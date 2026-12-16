@@ -1,6 +1,6 @@
 ---
 title: Сиёсати махфият
-description: Language via Chinese кадом маълумотро нигоҳ медорад.
+description: UniLing кадом маълумотро нигоҳ медорад.
 updated: 2026-12-16
 ---
 *Пешнавис.*

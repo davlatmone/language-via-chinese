@@ -1,8 +1,8 @@
 ---
 title: Loyiha haqida
-description: Language via Chinese — xitoy tilini biladiganlar uchun koreys va boshqa tillar kurslari.
+description: UniLing — xitoy tilini biladiganlar uchun koreys va boshqa tillar kurslari.
 ---
-**Language via Chinese** — xitoy tilini biladigan va keyingi tilni tezroq oʻrganmoqchi boʻlganlar uchun oʻquv sayti. Koreys lugʻatining yarmidan koʻpi xitoy tilidan kelgan (한자어).
+**UniLing** — xitoy tilini biladigan va keyingi tilni tezroq oʻrganmoqchi boʻlganlar uchun oʻquv sayti. Koreys lugʻatining yarmidan koʻpi xitoy tilidan kelgan (한자어).
 
 ## Qanday oʻrgatamiz
 

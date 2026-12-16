@@ -1,6 +1,6 @@
 ---
 title: Contact
-description: How to reach the authors of Language via Chinese.
+description: How to reach the authors of UniLing.
 ---
 Found a mistake in a lesson, want to suggest a topic or buy materials for a class? Write to us; we usually reply within a couple of days.
 

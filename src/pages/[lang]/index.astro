@@ -2,49 +2,114 @@
 import Base from '../../layouts/Base.astro';
 import Ad from '../../components/Ad.astro';
 import Share from '../../components/Share.astro';
-import { LANGS, useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
-import { koreanLessons, koreanCourse, totalMinutes } from '../../lib/data';
+import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
+import { koreanLessons } from '../../lib/data';
+import { TARGETS, VIA_EXAMPLES } from '../../lib/targets';
 import { scene } from '../../lib/art';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
 const l1 = koreanLessons[0];
-const mx = Math.max(...l1.blocks.map((b) => b.minutes));
-const blockName = (id: string) => String(id === 'gram' ? loc(l1.blockTitles?.gram, lang) || t('b_gram') : t('b_' + id)).split(':')[0];
-const courses = [
-  { id: 'korean', name: t('c_ko'), big: '한국어', cc: '#ff6b5b', cc2: '#ff9a3c', url: href(lang, 'korean'), meta: t('c_ko_p') },
-  { id: 'ja', name: t('c_ja'), big: '日本語', cc: '#ff5fa2', cc2: '#c45cf6', soon: true },
-  { id: 'vi', name: t('c_vi'), big: 'Tiếng Việt', cc: '#12b5a6', cc2: '#3bd47a', soon: true, latin: true },
-  { id: 'yue', name: t('c_yue'), big: '廣東話', cc: '#7c5cff', cc2: '#3b9cf6', soon: true },
-];
+const VIA = 'via-chinese/korean';
+const LEARN = 'learn/korean';
+// плавающие плитки: одно и то же слово из 漢字 в разных языках
 const floating = [
-  { h: '國', k: '국', x: 2, y: 8, r: -8 },
-  { h: '學', k: '학', x: 40, y: 2, r: 6 },
-  { h: '人', k: '인', x: 76, y: 4, r: -4 },
-  { h: '日', k: '일', x: 2, y: 50, r: 5 },
-  { h: '安', k: '안', x: 41, y: 74, r: -6 },
+  { h: '學生', k: '학생', c: 'ko', x: 0, y: 6, r: -7 },
+  { h: '学生', k: 'がくせい', c: 'ja', x: 58, y: 0, r: 5 },
+  { h: '學生', k: 'học sinh', c: 'vi', x: 0, y: 56, r: 4 },
+  { h: '國', k: '국', c: 'ko', x: 70, y: 70, r: -5 },
+];
+const principles = [
+  { n: 1, icon: '🔁', cc: '#2bb3a3' },
+  { n: 2, icon: '🧠', cc: '#8b5cf6' },
+  { n: 3, icon: '💬', cc: '#ff6b5b' },
+  { n: 4, icon: '⏱️', cc: '#3b6cf6' },
+  { n: 5, icon: '🌉', cc: '#ff8a1f' },
 ];
 ---
 <Base lang={lang} title={t('site')} description={t('s_hero_p')} nav="home">
-  <section class="hero2">
-    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+  <section class="hero3">
+    <div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="orb o3" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-txt">
-        <span class="badge">✨ {t('hero_badge')}</span>
+        <span class="badge">{t('slogan')}</span>
         <h1>{t('s_hero_t')}</h1>
         <p>{t('s_hero_p')}</p>
-        <div class="btns">
-          <a class="btn y big" href={href(lang, 'korean/' + l1.slug)}>{t('cta')} →</a>
-          <a class="btn g" href={href(lang, 'korean')}>{t('s_cta')}</a>
+        <div class="speak" role="group" aria-labelledby="speakT">
+          <b id="speakT">{t('speak_t')}</b>
+          <div class="speak-row">
+            {LANGS.map((l) => (
+              <a href={href(l.code)} data-l={l.code} lang={l.html} class={'sp-chip' + (l.code === lang ? ' on' : '')} aria-current={l.code === lang ? 'true' : undefined} style={`--lc:${l.color}`}>
+                <img src={`/flags/${l.flag}.svg`} width="22" height="16" alt="" /><span>{l.name}</span>
+              </a>
+            ))}
+          </div>
+          <small>{t('speak_p')}</small>
         </div>
-        <Share lang={lang} text={t('share_site') + t('s_hero_t')} onColor />
+        <div class="btns">
+          <a class="btn y big" href="#learn">{t('learn_t')} ↓</a>
+          <a class="btn g" href={href(lang, VIA + '/' + l1.slug)}>✨ {t('via_cta')}</a>
+        </div>
       </div>
       <div class="stage">
         <div set:html={scene(420, 'Minjun and Li Wei', false)} />
         {floating.map((f, i) => (
-          <span class="ft" style={`left:${f.x}%;top:${f.y}%;--d:${i * 0.7}s;--r:${f.r}deg`} aria-hidden="true"><b class="tc">{f.h}</b><i>→</i><b class="ko">{f.k}</b></span>
+          <span class={'ft ' + f.c} style={`left:${f.x}%;top:${f.y}%;--d:${i * 0.8}s;--r:${f.r}deg`} aria-hidden="true"><b class="tc">{f.h}</b><i>→</i><b class="kw">{f.k}</b></span>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="learn"><div class="wrap">
+    <h2>{t('learn_t')}</h2>
+    <p class="lead2">{t('learn_p')}</p>
+    <div class="targets">
+      {TARGETS.map((tg, i) => (
+        <article class={'tcard' + (tg.status === 'soon' ? ' soon' : '')} style={`--cc:${tg.cc};--cc2:${tg.cc2};--i:${i}`}>
+          <span class={'tglyph' + (tg.latin ? ' latin' : '')} aria-hidden="true">{tg.glyph}</span>
+          <span class="tnative" lang={tg.id === 'korean' ? 'ko' : tg.id === 'vietnamese' ? 'vi' : tg.id === 'japanese' ? 'ja' : 'zh'}>{tg.native}</span>
+          <h3>{t(tg.key)}</h3>
+          {tg.status === 'ready' ? (
+            <>
+              <span class="tmeta">{t('c_ko_p')}</span>
+              <div class="tbtns">
+                <a class="tb hi" href={href(lang, VIA)}>✨ {t('via_t')}</a>
+                <a class="tb" href={href(lang, LEARN)}>{t('mode_learn')}</a>
+              </div>
+            </>
+          ) : (
+            <>
+              <span class="tmeta">⏳ {t('soon')}</span>
+              {tg.via && <span class="tvia">✨ {t('via_t')}</span>}
+            </>
+          )}
+        </article>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="via" id="via">
+    <div class="wrap via-grid">
+      <div>
+        <span class="badge">✨ {t('via_badge')}</span>
+        <h2>{t('via_h')}</h2>
+        <p>{t('via_p')}</p>
+        <div class="btns">
+          <a class="btn y" href={href(lang, VIA)}>{t('via_cta')} →</a>
+        </div>
+        <small class="via-soon">{t('via_soon')}</small>
+      </div>
+      <div class="flips">
+        {VIA_EXAMPLES.map((e, i) => (
+          <button type="button" class="flip" style={`--cc:${e.cc};--i:${i}`} aria-label={`${e.hz} → ${e.word}`}>
+            <span class="fi">
+              <span class="ff front"><em>中文 → {e.tag}</em><b class="tc">{e.hz}</b><small>{e.py}</small></span>
+              <span class={'ff back ' + e.cls}><em>{e.tag}</em><b>{e.word}</b><small>{e.rd || t('via_word')}</small></span>
+            </span>
+          </button>
+        ))}
+        <p class="flip-hint">{t('via_word')} · {t('f_tap')}</p>
       </div>
     </div>
   </section>
@@ -67,52 +132,35 @@ const floating = [
       </div>
     </div>
     <p class="my-empty" data-my="empty">{t('my_empty')}</p>
-    <div class="btns"><a class="btn a" href={href(lang, 'korean/' + l1.slug)}>{t('my_go')} →</a></div>
-  </div></section>
-
-  <section class="band alt"><div class="wrap">
-    <h2>{t('courses_t')}</h2>
-    <div class="courses">
-      {courses.map((c) => c.soon ? (
-        <div class={'course soon'} style={`--cc:${c.cc};--cc2:${c.cc2}`}><span class={c.latin ? 'big latin' : 'big tc'}>{c.big}</span><b>{c.name}</b><span class="meta">⏳ {t('soon')}</span></div>
-      ) : (
-        <a class="course" href={c.url} style={`--cc:${c.cc};--cc2:${c.cc2}`}><span class="big">{c.big}</span><b>{c.name}</b><span>{loc(koreanCourse.title, lang)}</span><span class="meta">{c.meta}</span></a>
-      ))}
-    </div>
-  </div></section>
-
-  <section class="band"><div class="wrap">
-    <h2>{t('lang_t')}</h2>
-    <p class="lead" style="color:var(--mute);margin:0">{t('lang_p')}</p>
-    <div class="langs">
-      {LANGS.map((l) => <a class={'lang' + (l.code === lang ? ' on' : '')} href={href(l.code)} data-l={l.code} style={`--lc:${l.color}`}><span class="lg" aria-hidden="true">{l.glyph}</span><b>{l.name}</b><small>{l.desc}</small>{l.code === lang && <span class="here" aria-hidden="true">✓</span>}</a>)}
-    </div>
+    <div class="btns"><a class="btn a" href={href(lang, VIA + '/' + l1.slug)}>{t('my_go')} →</a></div>
   </div></section>
 
   <Ad lang={lang} slot="" />
 
-  <section class="band" id="method"><div class="wrap">
-    <h2>{t('method_t')}</h2>
-    <p style="color:var(--mute);max-width:46em">{t('method_p')}</p>
-    <div class="steps">
-      {l1.blocks.map((b) => (
-        <div class={'step' + (b.optional ? ' s-opt' : '') + (b.id === 'rest' ? ' s-rest' : '')}>
-          <span>{blockName(b.id)}</span><div class="bar" style={`width:${(b.minutes / mx) * 100}%`}></div><em>{b.minutes} {t('min')}</em>
+  <section class="band alt" id="method"><div class="wrap">
+    <h2>{t('method_short_t')}</h2>
+    <p class="lead2">{t('mp_p')}</p>
+    <div class="pr-grid">
+      {principles.map((p) => (
+        <div class="pr" style={`--cc:${p.cc};--i:${p.n}`}>
+          <span class="pr-ic" aria-hidden="true">{p.icon}</span>
+          <b>{t(`m${p.n}_t`)}</b>
+          <span>{t(`m${p.n}_p`)}</span>
         </div>
       ))}
     </div>
-    <p style="margin-top:14px;font-weight:700">{totalMinutes(l1, false)} {t('min')} + {totalMinutes(l1) - totalMinutes(l1, false)} {t('min')} ({blockName('gram')})</p>
+    <div class="btns"><a class="btn a" href={href(lang, 'method')}>{t('method_more')} →</a></div>
   </div></section>
 
-  <section class="band alt"><div class="wrap">
-    <h2>{t('why_t')}</h2>
-    <div class="why">
-      <div class="wc c1"><b>學生 학생</b>{t('why1')}</div><div class="wc c2"><b>國 → 국</b>{t('why2')}</div><div class="wc c3"><b>先生 ⚠</b>{t('why3')}</div>
-    </div>
+  <section class="band"><div class="wrap share-row">
+    <p><b>{t('site')}</b> · {t('slogan')}</p>
+    <Share lang={lang} text={t('share_site') + t('s_hero_t')} />
   </div></section>
 </Base>
 <script>
   import { renderMyProgress } from '../../scripts/progress';
   renderMyProgress();
   window.addEventListener('lvc:synced', renderMyProgress);
+  // карточки-перевёртыши: нажатие переворачивает (наведение — в CSS)
+  document.querySelectorAll<HTMLButtonElement>('.flip').forEach((b) => b.addEventListener('click', () => b.classList.toggle('on')));
 </script>

@@ -25,7 +25,7 @@ const words = koreanLessons.filter((l) => l.status === 'ready').flatMap((l) =>
       {words.map(({ w, lesson, key }) => (
         <div class="wt" data-key={key}>
           <span class="k" lang="ko">{w.ko}</span>
-          <a class="dl" href={href(lang, 'korean/' + lesson.slug)}>{t('dict_lesson')} {lesson.number}</a>
+          <a class="dl" href={href(lang, 'via-chinese/korean/' + lesson.slug)}>{t('dict_lesson')} {lesson.number}</a>
           <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : <span class="nat">{t('native')}</span>}</span><span></span>
           <span class="s"><span class="rom">{w.rom}</span>{w.pinyin && <> · <span class="py">{w.pinyin}</span></>}</span>
           <span class="s" style="color:var(--ink)">{loc(w.meaning, lang)}</span>
