@@ -1,6 +1,6 @@
 ---
 title: 联系方式
-description: 如何联系 Language via Chinese 的作者。
+description: 如何联系 UniLing 的作者。
 ---
 发现课程里有错误、想推荐新主题，或者想为班级购买资料？欢迎来信，我们一般在两三天内回复。
 

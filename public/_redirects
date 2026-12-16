@@ -1,0 +1,23 @@
+# Старые адреса курса (до ребрендинга UniLing) → режим «через китайский»
+/ru/korean/ /ru/via-chinese/korean/ 301
+/ru/korean/* /ru/via-chinese/korean/:splat 301
+/en/korean/ /en/via-chinese/korean/ 301
+/en/korean/* /en/via-chinese/korean/:splat 301
+/zh/korean/ /zh/via-chinese/korean/ 301
+/zh/korean/* /zh/via-chinese/korean/:splat 301
+/uz/korean/ /uz/via-chinese/korean/ 301
+/uz/korean/* /uz/via-chinese/korean/:splat 301
+/tg/korean/ /tg/via-chinese/korean/ 301
+/tg/korean/* /tg/via-chinese/korean/:splat 301
+
+# Разделы без своей страницы → единственный курс
+/ru/via-chinese/ /ru/via-chinese/korean/ 302
+/ru/learn/ /ru/learn/korean/ 302
+/en/via-chinese/ /en/via-chinese/korean/ 302
+/en/learn/ /en/learn/korean/ 302
+/zh/via-chinese/ /zh/via-chinese/korean/ 302
+/zh/learn/ /zh/learn/korean/ 302
+/uz/via-chinese/ /uz/via-chinese/korean/ 302
+/uz/learn/ /uz/learn/korean/ 302
+/tg/via-chinese/ /tg/via-chinese/korean/ 302
+/tg/learn/ /tg/learn/korean/ 302

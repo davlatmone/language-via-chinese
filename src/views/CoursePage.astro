@@ -1,12 +1,13 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import Ad from '../../../components/Ad.astro';
-import Share from '../../../components/Share.astro';
-import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
-import { koreanCourse, lessonBySlug, totalMinutes } from '../../../lib/data';
+import Base from '../layouts/Base.astro';
+import Ad from '../components/Ad.astro';
+import Share from '../components/Share.astro';
+import { useT, loc, href, type Lang } from '../lib/i18n';
+import { koreanCourse, lessonBySlug, totalMinutes } from '../lib/data';
 
-export const getStaticPaths = langPaths;
-const lang = Astro.params.lang as Lang;
+interface Props { lang: Lang; mode: 'via' | 'learn' }
+const { lang, mode } = Astro.props;
+const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
 const t = useT(lang);
 const title = loc(koreanCourse.title, lang);
 const topics = koreanCourse.topics.map((tp: any) => {
@@ -14,10 +15,11 @@ const topics = koreanCourse.topics.map((tp: any) => {
   return { ...tp, lesson, name: lesson ? loc(lesson.title, lang) : `${t('lesson_n')} ${tp.number}. ${loc(tp.title, lang)}` };
 });
 ---
-<Base lang={lang} title={title} description={t('course_p')} path="korean" nav="course">
+<Base lang={lang} title={title} description={t('course_p')} path={base} canonical="via-chinese/korean" nav="course">
   <section class="lhead"><div class="wrap">
     <div>
       <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_course')}</p>
+      <span class={'mode-pill ' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
       <h1>{title}</h1>
       <p>{t('course_p')}</p>
       <Share lang={lang} text={t('share_site') + title} onColor />
@@ -26,10 +28,11 @@ const topics = koreanCourse.topics.map((tp: any) => {
   </div></section>
 
   <section class="band"><div class="wrap">
+    {mode === 'learn' && <p class="learn-note">{t('learn_note')} <a href={href(lang, 'via-chinese/korean')}>{t('learn_note_a')} →</a></p>}
     <h2>{t('topics_t')}</h2>
     <div class="lessons">
       {topics.map((tp: any) => tp.lesson && tp.status === 'ready' ? (
-        <a class="ls main" href={href(lang, 'korean/' + tp.lesson.slug)}>
+        <a class="ls main" href={href(lang, base + '/' + tp.lesson.slug)}>
           <span class="hz">{tp.hz}</span>
           <b style="font-size:20px">{tp.name}</b>
           <span>{loc(tp.lesson.subtitle, lang)}</span>

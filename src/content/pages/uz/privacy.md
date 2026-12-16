@@ -1,6 +1,6 @@
 ---
 title: Maxfiylik siyosati
-description: Language via Chinese qanday maʼlumotlarni saqlaydi.
+description: UniLing qanday maʼlumotlarni saqlaydi.
 updated: 2026-12-16
 ---
 *Qoralama.*

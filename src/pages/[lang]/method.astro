@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import Share from '../../components/Share.astro';
+import { useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
+import { koreanLessons, totalMinutes } from '../../lib/data';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const l1 = koreanLessons[0];
+const blockName = (id: string) => String(id === 'gram' ? loc(l1.blockTitles?.gram, lang) || t('b_gram') : t('b_' + id)).split(':')[0];
+const ICON: Record<string, string> = { warm: '🔥', words: '🃏', gram: '🧩', text: '📖', rep: '🔁', rest: '☕', dlg: '💬', wrap: '✍️' };
+const COLOR: Record<string, string> = { warm: '#ff6b5b', words: '#ff8a1f', gram: '#ffc93c', text: '#8b5cf6', rep: '#3b6cf6', rest: '#2bb3a3', dlg: '#ff5fa2', wrap: '#12a37a' };
+const principles = [
+  { n: 1, icon: '🔁', cc: '#2bb3a3' },
+  { n: 2, icon: '🧠', cc: '#8b5cf6' },
+  { n: 3, icon: '💬', cc: '#ff6b5b' },
+  { n: 4, icon: '⏱️', cc: '#3b6cf6' },
+  { n: 5, icon: '🌉', cc: '#ff8a1f' },
+];
+const sr = [0, 1, 3, 7, 14, 30];
+---
+<Base lang={lang} title={t('mp_t')} description={t('mp_p')} path="method" nav="method">
+  <section class="mhead"><div class="wrap">
+    <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_method')}</p>
+    <h1>{t('mp_t')}</h1>
+    <p>{t('mp_p')}</p>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <ol class="pr-list">
+      {principles.map((p) => (
+        <li class="pr big" style={`--cc:${p.cc};--i:${p.n}`}>
+          <span class="pr-n" aria-hidden="true">{p.n}</span>
+          <span class="pr-ic" aria-hidden="true">{p.icon}</span>
+          <div><b>{t(`m${p.n}_t`)}</b><span>{t(`m${p.n}_p`)}</span></div>
+        </li>
+      ))}
+    </ol>
+  </div></section>
+
+  <section class="band alt"><div class="wrap">
+    <h2>{t('path_t')}</h2>
+    <p class="lead2">{t('method_p')} {t('path_p')}</p>
+    <ol class="lpath">
+      {l1.blocks.map((b, i) => (
+        <li class={'lp' + (b.optional ? ' lp-opt' : '')} style={`--cc:${COLOR[b.id] || '#2bb3a3'};--i:${i}`}>
+          <span class="lp-dot" aria-hidden="true">{ICON[b.id] || '•'}</span>
+          <b>{blockName(b.id)}</b>
+          <em>{b.minutes} {t('min')}</em>
+        </li>
+      ))}
+    </ol>
+    <p class="lp-total">⏱️ {totalMinutes(l1, false)} {t('min')} + {totalMinutes(l1) - totalMinutes(l1, false)} {t('min')} ({blockName('gram')})</p>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>{t('sr_t')}</h2>
+    <p class="lead2">{t('sr_p')}</p>
+    <div class="srline" role="list">
+      {sr.map((d, i) => (
+        <div class="sr" role="listitem" style={`--i:${i}`}>
+          <span class="sr-dot" style={`--s:${1 - i * 0.1}`}></span>
+          <b>{d === 0 ? t('sr_today') : '+' + d}</b>
+          <small>{d === 0 ? '✓' : t('day')}</small>
+        </div>
+      ))}
+    </div>
+    <div class="btns" style="margin-top:26px">
+      <a class="btn a big2" href={href(lang, 'via-chinese/korean/' + l1.slug)}>{t('method_cta')} →</a>
+    </div>
+    <div style="margin-top:22px"><Share lang={lang} text={t('mp_t') + ' · ' + t('slogan')} /></div>
+  </div></section>
+</Base>

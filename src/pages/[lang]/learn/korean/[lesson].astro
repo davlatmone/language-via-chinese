@@ -1,0 +1,13 @@
+---
+import LessonPage from '../../../../views/LessonPage.astro';
+import { LANG_CODES, type Lang } from '../../../../lib/i18n';
+import { koreanLessons, type Lesson } from '../../../../lib/data';
+
+export function getStaticPaths() {
+  return LANG_CODES.flatMap((lang) =>
+    koreanLessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
+  );
+}
+const { lesson } = Astro.props as { lesson: Lesson };
+---
+<LessonPage lang={Astro.params.lang as Lang} lesson={lesson} mode="learn" />

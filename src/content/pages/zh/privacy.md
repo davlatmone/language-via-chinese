@@ -1,6 +1,6 @@
 ---
 title: 隐私政策
-description: Language via Chinese 保存哪些数据以及如何使用。
+description: UniLing 保存哪些数据以及如何使用。
 updated: 2026-12-16
 ---
 *试用版草稿。上线广告和销售前请让律师审核。*

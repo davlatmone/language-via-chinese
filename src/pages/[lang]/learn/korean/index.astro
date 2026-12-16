@@ -1,0 +1,7 @@
+---
+import CoursePage from '../../../../views/CoursePage.astro';
+import { langPaths, type Lang } from '../../../../lib/i18n';
+
+export const getStaticPaths = langPaths;
+---
+<CoursePage lang={Astro.params.lang as Lang} mode="learn" />

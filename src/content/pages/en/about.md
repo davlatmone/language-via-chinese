@@ -1,8 +1,8 @@
 ---
 title: About
-description: Language via Chinese — Korean and other language courses for people who already know Chinese.
+description: "UniLing — learn languages in your own language: Korean now, with Chinese, Japanese and Vietnamese coming."
 ---
-**Language via Chinese** is a study site for people who know Chinese and want to learn their next language faster. More than half of Korean vocabulary is of Chinese origin (한자어). If you can read 學生, you can almost hear 학생.
+**UniLing** is a study site that explains languages in a language you understand: Russian, English, Chinese, Uzbek or Tajik. Its special feature is the “via Chinese” mode: more than half of Korean vocabulary is of Chinese origin (한자어), so if you can read 學生, you can almost hear 학생.
 
 ## How we teach
 

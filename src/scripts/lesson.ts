@@ -2,6 +2,7 @@
    Данные приходят из <script id="lesson-data"> (урок в JSON + строки интерфейса). */
 import { hzOf } from '../lib/hz';
 import { markToday, streak } from './progress';
+import { confetti } from './confetti';
 
 export function initLesson() {
   const dataEl = document.getElementById('lesson-data');
@@ -295,7 +296,7 @@ export function initLesson() {
       }
       case 'reveal': { const s = el.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); say(s.dataset.k || ''); } break; }
       case 'rest': restRun(); break;
-      case 'finish': { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); done.wrap = true; saveDone(); drawSched(); break; }
+      case 'finish': { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); done.wrap = true; saveDone(); drawSched(); confetti(); setTimeout(() => toast(t('fin_toast')), 2600); break; }
       case 'tplay': if (el.id === 'startBtn') { if (!tm.run) tPlay(); goto(activeBlocks()[tm.i] ? activeBlocks()[tm.i].id : BLOCKS[0].id); } else tPlay(); break;
       case 'tnext': { const bs = activeBlocks(); if (bs[tm.i]) { done[bs[tm.i].id] = true; saveDone(); } tSet(tm.i + 1); break; }
       case 'tjump': tSet(+d.i!); break;

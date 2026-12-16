@@ -1,0 +1,16 @@
+---
+/** Логотип UniLing: речевой пузырь с иероглифом 語 («язык, речь») и надпись. */
+interface Props { size?: number; word?: boolean; tag?: string }
+const { size = 40, word = true, tag } = Astro.props;
+---
+<span class="ul-logo">
+  <svg class="ul-mark" width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
+    <defs>
+      <linearGradient id="ulg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3cc9b8" /><stop offset="1" stop-color="#1e9c8e" /></linearGradient>
+    </defs>
+    <path d="M14 6h36a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10H30l-12 9v-9h-4A10 10 0 0 1 4 40V16A10 10 0 0 1 14 6z" fill="url(#ulg)" />
+    <path d="M14 10h20" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" />
+    <text x="32" y="39" text-anchor="middle" font-family="'Noto Serif TC','PMingLiU',serif" font-weight="600" font-size="28" fill="#fff">語</text>
+  </svg>
+  {word && <span class="ul-word"><b>Uni</b><em>Ling</em>{tag && <small>{tag}</small>}</span>}
+</span>

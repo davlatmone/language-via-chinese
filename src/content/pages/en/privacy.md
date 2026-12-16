@@ -1,6 +1,6 @@
 ---
 title: Privacy policy
-description: What data Language via Chinese keeps and how it is used.
+description: What data UniLing keeps and how it is used.
 updated: 2026-12-16
 ---
 *Draft for the pilot version. Have it reviewed by a lawyer before launching ads or sales.*

@@ -1,20 +1,18 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import Ad from '../../../components/Ad.astro';
-import Share from '../../../components/Share.astro';
-import { LANG_CODES, useT, ui, loc, href, langInfo, type Lang } from '../../../lib/i18n';
-import { koreanLessons, koreanCourse, totalMinutes, type Lesson } from '../../../lib/data';
-import { scene, avatar } from '../../../lib/art';
-import { hzOf } from '../../../lib/hz';
-import en from '../../../i18n/en.json';
+import Base from '../layouts/Base.astro';
+import Ad from '../components/Ad.astro';
+import Share from '../components/Share.astro';
+import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { koreanLessons, koreanCourse, totalMinutes, type Lesson } from '../lib/data';
+import { scene, avatar } from '../lib/art';
+import { hzOf } from '../lib/hz';
+import en from '../i18n/en.json';
 
-export function getStaticPaths() {
-  return LANG_CODES.flatMap((lang) =>
-    koreanLessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
-  );
-}
-const lang = Astro.params.lang as Lang;
-const { lesson } = Astro.props as { lesson: Lesson };
+interface Props { lang: Lang; lesson: Lesson; mode: 'via' | 'learn' }
+const { lang, lesson, mode } = Astro.props;
+// база адресов курса: /{lang}/via-chinese/korean/ или /{lang}/learn/korean/
+const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
+const canonicalPath = `via-chinese/korean/${lesson.slug}`;
 const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
@@ -33,12 +31,13 @@ const payload = {
   lesson, title: pageTitle,
 };
 ---
-<Base lang={lang} title={pageTitle} description={A(lesson.subtitle)} path={`korean/${lesson.slug}`} nav="course">
+<Base lang={lang} title={pageTitle} description={A(lesson.subtitle)} path={`${base}/${lesson.slug}`} canonical={canonicalPath} nav="course">
   <script type="application/json" id="lesson-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
   <div id="lesson" class="hide-hz">
     <section class="lhead"><div class="wrap">
       <div>
-        <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, 'korean')}>{t('nav_course')}</a></p>
+        <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, base)}>{t('nav_course')}</a></p>
+        <span class={'mode-pill ' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
         <h1>{pageTitle}</h1>
         <p>{A(lesson.subtitle)}</p>
         <Share lang={lang} text={t('share_lesson') + pageTitle} onColor label={false} />
@@ -47,6 +46,7 @@ const payload = {
       <div set:html={scene(300, `${sp.M.ko} · ${sp.W.ko}`)} />
     </div></section>
 
+    {mode === 'learn' && <div class="wrap"><p class="learn-note">{t('learn_note')} <a href={href(lang, canonicalPath)}>{t('learn_note_a')} →</a></p></div>}
     <nav class="bnav" aria-label={t('menu')}><div class="wrap">
       <div class="row scroll" id="chips">
         {lesson.blocks.map((b) => <button class="chip" data-act="goto" data-b={b.id}>{short(b.id)}</button>)}
@@ -204,8 +204,8 @@ const payload = {
       </div>
       <div class="share-box"><h3>{t('share_t')}</h3><Share lang={lang} text={t('share_lesson') + pageTitle} label={false} /></div>
       <nav class="lnav">
-        <a class="btn o" href={href(lang, 'korean')}>← {t('to_course')}</a>
-        {next && <a class="btn a" href={href(lang, 'korean/' + next.lesson)}>{t('lesson_next')} →</a>}
+        <a class="btn o" href={href(lang, base)}>← {t('to_course')}</a>
+        {next && <a class="btn a" href={href(lang, base + '/' + next.lesson)}>{t('lesson_next')} →</a>}
       </nav>
     </div></section>
   </div>
@@ -213,6 +213,6 @@ const payload = {
   <div id="toast" role="status" slot="after"></div>
 </Base>
 <script>
-  import { initLesson } from '../../../scripts/lesson';
+  import { initLesson } from '../scripts/lesson';
   initLesson();
 </script>
