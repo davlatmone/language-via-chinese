@@ -1,6 +1,7 @@
 ---
 // Словарь: все слова всех готовых уроков с поиском.
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import { useT, loc, href, langPaths, LANG_CODES, type Lang } from '../../lib/i18n';
 import { koreanLessons } from '../../lib/data';
 import { hzOf } from '../../lib/hz';
@@ -17,7 +18,7 @@ const words = koreanLessons.filter((l) => l.status === 'ready').flatMap((l) =>
 );
 ---
 <Base lang={lang} title={t('dict_t')} description={t('dict_p')} path="dictionary" nav="dict">
-  <section class="page-head"><div class="wrap"><h1 style="margin:0 0 8px">{t('dict_t')}</h1><p>{t('dict_p')}</p></div></section>
+  <PageHead tone="page" title={t('dict_t')} sub={t('dict_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('dict_t') }]} />
   <div class="wrap dict">
     <input class="tin dsearch" id="dq" type="search" placeholder={t('dict_search')} aria-label={t('dict_search')} autocomplete="off" />
     <p class="dcount" id="dcount">{words.length}</p>

@@ -115,7 +115,7 @@
   "s_cta": "Open the Korean course",
   "courses_t": "Courses",
   "c_ko": "Korean",
-  "c_ko_p": "Lesson 1 is ready, topics 2–6 are in progress.",
+  "c_ko_p": "Block 1 is ready: lessons 1–5 and a review.",
   "c_ja": "Japanese",
   "c_vi": "Vietnamese",
   "c_yue": "Cantonese",
@@ -350,5 +350,12 @@
   "x6_print_b": "Print or save PDF",
   "x6_print_h": "In the print dialog choose “Save as PDF” if you need a file.",
   "x6_back": "Back to the lesson",
-  "x6_finish": "Finish the unit"
+  "x6_finish": "Finish the unit",
+  "st_step": "Step {n} of {m}",
+  "st_opt": "optional",
+  "st_view": "Display",
+  "st_gram": "Include grammar (+30 min)",
+  "st_prev": "Back",
+  "st_next": "Next",
+  "st_finish": "Finish"
 }

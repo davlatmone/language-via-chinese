@@ -4,6 +4,7 @@ import { hzOf } from '../lib/hz';
 import { markToday } from './progress';
 import { confetti } from './confetti';
 import { logAttempt, enrollWords, trackTime } from './stats';
+import { getOpt } from './shell';
 
 export function initReview() {
   const el = document.getElementById('review-data');
@@ -26,9 +27,8 @@ export function initReview() {
   const P = `lvc_${ID}_`;
   const get = (k: string, d: any, g = false) => { try { const v = localStorage.getItem((g ? 'lvc_' : P) + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
   const set = (k: string, v: any, g = false) => { try { localStorage.setItem((g ? 'lvc_' : P) + k, JSON.stringify(v)); } catch (e) {} if (!g && k !== 'blocks') window.dispatchEvent(new CustomEvent('lvc:progress')); };
-  const opt = Object.assign({ py: true, rom: true, tr: true, hz: false }, get('opt', {}, true));
-  const done: Record<string, boolean> = get('done', {});
-  set('blocks', D.blocks.length);
+  const opt = getOpt();
+  window.addEventListener('lvc:opt', (e) => Object.assign(opt, (e as CustomEvent).detail));
 
   let toastT: any;
   const toast = (m: string) => { const e = $('#toast'); if (!e) return; e.textContent = m; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 3800); };
@@ -59,23 +59,10 @@ export function initReview() {
     nx();
   };
 
-  /* ---------- настройки показа ---------- */
-  const setCls = () => {
-    const l = $('#lesson'); if (!l) return;
-    l.className = ['rv-page', opt.py ? '' : 'hide-py', opt.rom ? '' : 'hide-rom', opt.tr ? '' : 'hide-tr', opt.hz ? '' : 'hide-hz'].join(' ').trim();
-  };
-  $$('input[data-act=opt]').forEach((i) => { (i as HTMLInputElement).checked = !!(opt as any)[i.dataset.o!]; });
-
-  /* ---------- отметки блоков ---------- */
-  const refreshDone = () => {
-    $$('.markd').forEach((b) => { const d = !!done[b.dataset.b!]; b.classList.toggle('dn', d); b.textContent = d ? '✓ ' + t('marked') : t('mark'); });
-    $$('#chips .chip').forEach((c) => c.classList.toggle('dn', !!done[c.dataset.b!]));
-  };
-  const markBlock = (b: string) => { if (!done[b]) { done[b] = true; set('done', done); refreshDone(); } };
-  const goto = (id: string) => {
-    const e = document.getElementById('b-' + id);
-    if (e) e.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-  };
+  /* ---------- шаги: отметки ведёт оболочка урока (shell.ts) ---------- */
+  const markBlock = (b: string) => window.dispatchEvent(new CustomEvent('lvc:mark', { detail: b }));
+  window.addEventListener('lvc:step', () => { if (hasTTS) speechSynthesis.cancel(); stopQ(); });
+  window.addEventListener('lvc:stepdone', (e) => { if ((e as CustomEvent).detail === 'dlg') logAttempt(ID, 'dlg', true); });
 
   /* ---------- вспоминание слов ---------- */
   const rc = { l: 0, order: [] as number[], i: 0, open: false, ok: 0, bad: [] as number[] };
@@ -152,16 +139,13 @@ export function initReview() {
   /* ---------- события ---------- */
   document.addEventListener('change', (ev) => {
     const i = ev.target as HTMLInputElement; const a = i.dataset && i.dataset.act;
-    if (a === 'opt') { (opt as any)[i.dataset.o!] = i.checked; set('opt', opt, true); setCls(); }
     if (a === 'selfck') { selfS[+i.dataset.i!] = i.checked; set('self', selfS); drawSelf(); if (selfS.filter(Boolean).length === D.self) markBlock('self'); }
   });
   document.addEventListener('click', (ev) => {
     const b = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!b) return; const a = b.dataset.act, d = b.dataset;
-    if (a !== 'goto' && a !== 'say') markToday();
+    if (a !== 'say') markToday();
     switch (a) {
       case 'say': say(d.t || ''); break;
-      case 'goto': goto(d.b!); break;
-      case 'done': done[d.b!] = !done[d.b!]; set('done', done); refreshDone(); break;
       case 'rcl': rc.l = +d.l!; $$('#rcf [data-act=rcl]').forEach((x) => x.classList.toggle('on', x === b)); newRc(); drawRc(); break;
       case 'rcopen': rc.open = true; drawRc(); say(W[rc.order[rc.i]].ko); break;
       case 'rcyes': case 'rcno': {
@@ -190,17 +174,14 @@ export function initReview() {
       case 'reveal': { const s = b.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); logAttempt(ID, 'dlg', true); say(s.dataset.k || ''); } break; }
       case 'rest': restRun(); break;
       case 'selfgo': selfRun(); break;
-      case 'finish': {
-        set('finished', new Date().toISOString().slice(0, 10));
-        D.blocks.forEach((x: any) => { done[x.id] = true; }); set('done', done); refreshDone();
-        enrollWords(W.map((w) => w.ko)); confetti(); setTimeout(() => toast(t('fin_toast')), 2200); break;
-      }
     }
   });
 
-  /* активный раздел при прокрутке */
-  const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { const id = (en.target as HTMLElement).id.slice(2); $$('#chips .chip').forEach((c) => c.classList.toggle('on', c.dataset.b === id)); } }), { rootMargin: '-40% 0px -55% 0px' });
-  $$('.blk').forEach((x) => io.observe(x));
-
-  setCls(); refreshDone(); newRc(); drawRc(); newTest(); drawTest(); drawSelf();
+  /* «Завершить» в оболочке */
+  window.addEventListener('lvc:finish', () => {
+    set('finished', new Date().toISOString().slice(0, 10));
+    D.blocks.forEach((x: any) => markBlock(x.id)); window.dispatchEvent(new CustomEvent('lvc:finished'));
+    enrollWords(W.map((w) => w.ko)); confetti(); setTimeout(() => toast(t('fin_toast')), 2200);
+  });
+  newRc(); drawRc(); newTest(); drawTest(); drawSelf();
 }

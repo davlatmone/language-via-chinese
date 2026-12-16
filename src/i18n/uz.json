@@ -115,7 +115,7 @@
   "s_cta": "Koreys tili kursini ochish",
   "courses_t": "Kurslar",
   "c_ko": "Koreys tili",
-  "c_ko_p": "1-dars tayyor, 2–6-mavzular tayyorlanmoqda.",
+  "c_ko_p": "1-blok tayyor: 1–5-darslar va xulosa.",
   "c_ja": "Yapon tili",
   "c_vi": "Vyetnam tili",
   "c_yue": "Kanton tili",
@@ -349,5 +349,12 @@
   "x6_print_b": "Chop etish yoki PDF",
   "x6_print_h": "Fayl kerak boʻlsa, «PDF sifatida saqlash»ni tanlang.",
   "x6_back": "Darsga qaytish",
-  "x6_finish": "Blokni yakunlash"
+  "x6_finish": "Blokni yakunlash",
+  "st_step": "{n}-qadam / {m}",
+  "st_opt": "ixtiyoriy",
+  "st_view": "Koʻrinish",
+  "st_gram": "Grammatika bilan (+30 daq)",
+  "st_prev": "Orqaga",
+  "st_next": "Keyingi",
+  "st_finish": "Yakunlash"
 }

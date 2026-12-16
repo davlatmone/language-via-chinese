@@ -1,6 +1,7 @@
 ---
 // Выжимка блока на одном листе A4: все слова, таблица грамматики и ключевые фразы. Печать или «Сохранить как PDF».
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { ph } from '../lib/ph';
 import { type Review } from '../lib/data';
 
 interface Props { lang: Lang; review: Review; mode: 'via' | 'learn' }
@@ -89,7 +90,7 @@ const title = `${A(r.title)} · ${t('site')}`;
 
     <h2>{A(r.blockTitles.self)}</h2>
     <div class="cols">
-      {r.selfcheck.map((c) => <div class="ph"><b>{c.lesson}</b><span class="ko">{c.say}</span></div>)}
+      {r.selfcheck.map((c) => <div class="ph"><b>{c.lesson}</b><span class="ko">{ph(c.say, lang)}</span></div>)}
     </div>
     <footer><span>{t('site')} · {t('slogan')}</span><span>{t('w_sched')}: +1 · +3 · +7 · +14 · +30</span></footer>
   </main>

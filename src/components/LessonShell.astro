@@ -1,0 +1,87 @@
+---
+// Общая оболочка урока (уроки 1–5, выжимки блоков; оба режима): шапка, полоса прогресса по шагам,
+// меню «Вид» (Aa · 文), один шаг на экране и кнопки «Назад / Далее / Завершить».
+// Шаги — компоненты <Step> внутри слота; логика в src/scripts/shell.ts.
+import PageHead from './PageHead.astro';
+import Base from '../layouts/Base.astro';
+import Ad from './Ad.astro';
+import { useT, href, type Lang } from '../lib/i18n';
+
+export type ShellStep = { id: string; title: string; minutes: number; optional?: boolean };
+export type ViewOpt = 'py' | 'rom' | 'tr' | 'hz' | 'script' | 'slow';
+interface Props {
+  lang: Lang; mode: 'via' | 'learn'; lessonId: string;
+  title: string; subtitle?: string; description?: string;
+  path: string; canonical: string;
+  steps: ShellStep[];
+  /** какие переключатели показать в меню «Вид» */
+  view: ViewOpt[];
+  /** адрес следующего урока: после «Завершить» кнопка ведёт туда */
+  nextUrl?: string;
+}
+const { lang, mode, lessonId, title, subtitle, description, path, canonical, steps, view, nextUrl } = Astro.props;
+const via = mode === 'via';
+const t = useT(lang);
+const courseUrl = href(lang, (via ? 'via-chinese' : 'learn') + '/korean');
+const minAll = steps.reduce((s, x) => s + x.minutes, 0);
+const minReq = steps.filter((x) => !x.optional).reduce((s, x) => s + x.minutes, 0);
+const hasOpt = steps.some((x) => x.optional);
+const optLabel: Record<string, string> = { py: 's_py', rom: 's_rom', tr: 's_tr', hz: 's_hz', slow: 's_slow' };
+const shell = { id: lessonId, steps, courseUrl, nextUrl: nextUrl || '' };
+---
+<Base lang={lang} title={title} description={description ?? subtitle} path={path} canonical={canonical} nav="course">
+  <slot name="head" slot="head" />
+  <script type="application/json" id="shell-data" set:html={JSON.stringify(shell).replace(/</g, '\\u003c')} slot="head" />
+  <div id="lesson" class="hide-hz">
+    <PageHead tone="lesson" title={title} sub={subtitle} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('nav_course'), href: courseUrl }]}>
+      <Fragment slot="meta">
+        <span class={'mode-pill m-' + mode}>{via ? '✨ ' + t('via_t') : t('mode_learn')}</span>
+        <span class="ph-badge">⏱ {minReq === minAll ? minAll : `${minReq}–${minAll}`} {t('min')}</span>
+      </Fragment>
+      {!via && <p class="lh-note">{t('learn_note')} <a href={href(lang, canonical)}>{t('learn_note_a')} →</a></p>}
+    </PageHead>
+
+    <div class="sbar"><div class="wrap">
+      <div class="ssegs" role="list">
+        {steps.map((s, i) => (
+          <button type="button" role="listitem" class="sseg" data-go={s.id} style={`flex:${s.minutes}`} aria-label={`${i + 1}. ${s.title}`} title={s.title}><i></i></button>
+        ))}
+      </div>
+      <div class="sline">
+        <div class="stxt">
+          <small class="snum"><span id="sNum" data-tpl={t('st_step')}>{String(t('st_step')).replace('{n}', '1').replace('{m}', String(steps.length))}</span> · <span id="sMin">{steps[0]?.minutes}</span> {t('min')}<span id="sOpt" class="sopt" hidden>{t('st_opt')}</span></small>
+          <h2 id="sTitle">{steps[0]?.title}</h2>
+        </div>
+        <button type="button" class="sclock" id="sClock" aria-label={t('tm_start')}>▶ <span>{String(steps[0]?.minutes ?? 0).padStart(2, '0')}:00</span></button>
+        <details class="vmenu">
+          <summary aria-label={t('st_view')}><span>Aa</span>{via && <span class="vz"> · 文</span>}</summary>
+          <div class="vpanel">
+            <b>{t('st_view')}</b>
+            {view.filter((k) => k !== 'script').map((k) => (
+              <label class="vrow"><span>{t(optLabel[k])}</span><input type="checkbox" class="sw" data-opt={k} /></label>
+            ))}
+            {view.includes('script') && (
+              <div class="vrow"><span>漢字</span><span class="seg">{['both', 'tc', 'sc'].map((s) => <button type="button" data-script={s}>{t('s_' + s)}</button>)}</span></div>
+            )}
+            {hasOpt && <label class="vrow vgram"><span>{t('st_gram')}</span><input type="checkbox" class="sw" id="sGram" /></label>}
+          </div>
+        </details>
+      </div>
+    </div></div>
+
+    <div class="lsteps" id="steps">
+      <slot />
+    </div>
+    <div class="wrap"><Ad lang={lang} /></div>
+
+    <nav class="snav" aria-label={t('menu')}><div class="wrap">
+      <button type="button" class="btn o" id="sPrev">← {t('st_prev')}</button>
+      <button type="button" class="btn b" id="sNext" data-next={t('st_next')} data-fin={t('st_finish')} data-after={nextUrl ? t('lesson_next') : t('to_course')}>{t('st_next')} →</button>
+    </div></nav>
+  </div>
+  <div id="toast" role="status" slot="after"></div>
+</Base>
+<script>
+  import { initShell } from '../scripts/shell';
+  initShell();
+</script>

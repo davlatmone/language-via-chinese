@@ -1,0 +1,11 @@
+---
+// Один шаг урока внутри <LessonShell>: показывается по одному, вводный текст сверху.
+interface Props { id: string; intro?: string; class?: string }
+const { id, intro, class: cls } = Astro.props;
+---
+<section class={'blk lstep' + (cls ? ' ' + cls : '')} id={'b-' + id} data-step={id}>
+  <div class="wrap">
+    {intro && <p class="lead">{intro}</p>}
+    <slot />
+  </div>
+</section>

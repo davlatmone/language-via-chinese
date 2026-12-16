@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import PageHead from '../../../components/PageHead.astro';
 import Ad from '../../../components/Ad.astro';
 import Share from '../../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
@@ -13,7 +14,9 @@ const free = items.filter((m) => m.type === 'free');
 const paid = items.filter((m) => m.type === 'paid');
 ---
 <Base lang={lang} title={t('m_t')} description={t('m_p')} path="materials" nav="materials">
-  <section class="page-head"><div class="wrap"><h1>{t('m_t')}</h1><p>{t('m_p')}</p><Share lang={lang} text={t('share_site') + t('m_t')} onColor /></div></section>
+  <PageHead tone="page" title={t('m_t')} sub={t('m_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('m_t') }]}>
+    <Share lang={lang} text={t('share_site') + t('m_t')} onColor />
+  </PageHead>
   <section class="band"><div class="wrap">
     <h2>{t('m_free')}</h2>
     <div class="mats">

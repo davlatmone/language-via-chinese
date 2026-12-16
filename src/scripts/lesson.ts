@@ -4,6 +4,8 @@ import { hzOf } from '../lib/hz';
 import { markToday, streak } from './progress';
 import { confetti } from './confetti';
 import { logAttempt, enrollWords, trackTime } from './stats';
+import { getOpt } from './shell';
+import { ph } from '../lib/ph';
 
 export function initLesson() {
   const dataEl = document.getElementById('lesson-data');
@@ -13,7 +15,7 @@ export function initLesson() {
   const U: Record<string, any> = D.ui;
   const LES = D.lesson;
   const t = (k: string): string => U[k] ?? k;
-  const A = (o: any): string => (o ? (o[L] ?? o.en ?? o.ru ?? '') : '');
+  const A = (o: any): string => ph(o ? (o[L] ?? o.en ?? o.ru ?? '') : '', L as any);
   const W: any[] = LES.words;
   const LEARN: boolean = !!D.learn; // обычный курс: без иероглифов
   const SINO = LEARN ? W : W.filter((w) => w.trad);
@@ -27,11 +29,9 @@ export function initLesson() {
     get(k: string, d: any, global = false) { try { const v = localStorage.getItem((global ? 'lvc_' : P) + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
     set(k: string, v: any, global = false) { try { localStorage.setItem((global ? 'lvc_' : P) + k, JSON.stringify(v)); } catch (e) {} if (!global && k !== 'blocks') window.dispatchEvent(new CustomEvent('lvc:progress')); },
   };
-  const opt = Object.assign({ py: true, rom: true, tr: true, hz: false, script: 'both', slow: false }, LS.get('opt', {}, true));
-  const saveOpt = () => LS.set('opt', opt, true);
+  const opt = getOpt();
   const known = new Set<string>(LS.get('known', []));
   const done: Record<string, boolean> = LS.get('done', {});
-  let withGram: boolean = LS.get('gram', true);
   // результаты упражнений для страницы «Прогресс»
   const rec = (s: 'words' | 'gram' | 'read' | 'dlg' | 'snd', ok: boolean, w?: string) => logAttempt(LES.id, s, ok, w);
   trackTime();
@@ -73,16 +73,6 @@ export function initLesson() {
       say(el.dataset.k || '', { keep: true, pitch: pitchOf ? pitchOf(el) : 1, end: () => setTimeout(nx, 450) });
     };
     nx();
-  };
-
-  /* ---------- display options ---------- */
-  const setLesClass = () => {
-    const l = $('#lesson'); if (!l) return;
-    l.className = [opt.py ? '' : 'hide-py', opt.rom ? '' : 'hide-rom', opt.tr ? '' : 'hide-tr', opt.hz ? '' : 'hide-hz', opt.script === 'tc' ? 'only-tc' : opt.script === 'sc' ? 'only-sc' : ''].join(' ').trim();
-  };
-  const syncOptUI = () => {
-    $$('input[data-act=opt]').forEach((i) => { (i as HTMLInputElement).checked = !!(opt as any)[i.dataset.o!]; });
-    $$('[data-act=script]').forEach((b) => b.classList.toggle('on', b.dataset.s === opt.script));
   };
 
   /* ---------- word list ---------- */
@@ -212,50 +202,13 @@ export function initLesson() {
     e.innerHTML = `<p class="fb ok">${t('w_saved')}</p><h3>${t('w_sched')}</h3><div class="sched">${[1, 3, 7, 14, 30].map((n) => `<div><b>${fmt.format(new Date(y, m - 1, d + n))}</b><small>+${n} ${t('day')}</small></div>`).join('')}</div>`;
   };
 
-  /* ---------- progress marks ---------- */
-  const activeBlocks = () => BLOCKS.filter((b) => withGram || !b.optional);
-  const refreshDone = () => {
-    $$('.markd').forEach((b) => { const d = !!done[b.dataset.b!]; b.classList.toggle('dn', d); b.textContent = d ? '✓ ' + t('marked') : t('mark'); });
-    $$('#chips .chip').forEach((c) => c.classList.toggle('dn', !!done[c.dataset.b!]));
-    LS.set('blocks', activeBlocks().length);
-  };
-  const saveDone = () => { LS.set('done', done); refreshDone(); };
-
-  /* ---------- lesson timer 60/90 ---------- */
-  const tm = { i: 0, left: 0, run: false, h: 0 as any };
-  const fmtT = (s: number) => pad(Math.floor(s / 60)) + ':' + pad(s % 60);
-  const totalMin = () => activeBlocks().reduce((s, b) => s + b.minutes, 0);
-  const goto = (id: string) => {
-    const el = document.getElementById('b-' + id);
-    if (el) el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-    $$('#chips .chip').forEach((c) => c.classList.toggle('on', c.dataset.b === id));
-  };
-  const drawTimer = () => {
-    const e = $('#tbar'); if (!e) return; e.hidden = false; const bs = activeBlocks();
-    if (tm.i >= bs.length) { e.innerHTML = `<div class="wrap"><div class="row"><span class="nm">${t('tm_end')}</span><button class="t pl" data-act="treset">${t('again')}</button></div></div>`; return; }
-    const b = bs[tm.i];
-    e.innerHTML = `<div class="segs">${bs.map((x, i) => `<button style="flex:${x.minutes}" class="${x.id === 'rest' ? 'rs' : ''}" data-act="tjump" data-i="${i}" aria-label="${esc(bTitle(x.id))}"><i style="width:${i < tm.i ? 100 : i === tm.i ? 100 * (1 - tm.left / (x.minutes * 60)) : 0}%"></i></button>`).join('')}</div>
-    <div class="wrap"><div class="row"><span class="nm">${esc(bTitle(b.id).split(':')[0])}<small>${esc(D.title)} · ${tm.i + 1}/${bs.length}</small></span>
-    ${BLOCKS.some((x) => x.optional) ? `<label><input type="checkbox" data-act="tgram"${withGram ? ' checked' : ''}>${t('tm_gram')}</label>` : ''}
-    <span class="clk" id="tclk">${fmtT(tm.left)}</span>
-    <button class="t pl" data-act="tplay">${tm.run ? t('tm_pause') : t('tm_start')}</button><button class="t nx" data-act="tnext">${t('tm_next')} ›</button></div></div>`;
-  };
+  /* ---------- шаги урока: оболочка (shell.ts) отмечает пройденное ---------- */
   let actx: AudioContext | undefined;
-  const audio = () => { try { actx = actx || new (window.AudioContext || (window as any).webkitAudioContext)(); } catch (e) {} return actx; };
-  const beep = () => { const a = audio(); if (!a) return; try { const o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.setValueAtTime(0.15, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.6); o.connect(g).connect(a.destination); o.start(); o.stop(a.currentTime + 0.6); } catch (e) {} };
-  const tick = () => {
-    tm.left--;
-    if (tm.left <= 0) {
-      beep(); const bs = activeBlocks(); done[bs[tm.i].id] = true; tm.i++;
-      if (tm.i >= bs.length) { tm.run = false; clearInterval(tm.h); } else { tm.left = bs[tm.i].minutes * 60; goto(bs[tm.i].id); }
-      saveDone(); drawTimer(); return;
-    }
-    const c = $('#tclk'); if (c) c.textContent = fmtT(tm.left);
-    const seg = $$('#tbar .segs i')[tm.i]; if (seg) seg.style.width = 100 * (1 - tm.left / (activeBlocks()[tm.i].minutes * 60)) + '%';
-  };
-  const tPlay = () => { if (tm.run) { tm.run = false; clearInterval(tm.h); } else { tm.run = true; clearInterval(tm.h); tm.h = setInterval(tick, 1000); audio(); } drawTimer(); };
-  const tSet = (i: number) => { const bs = activeBlocks(); tm.i = Math.max(0, Math.min(i, bs.length)); if (tm.i < bs.length) { tm.left = bs[tm.i].minutes * 60; goto(bs[tm.i].id); } drawTimer(); };
-  const setStartLabel = () => { const b = $('#startBtn'); if (b) b.textContent = `${t('tm_start')} · ${totalMin()} ${t('min')}`; };
+  const beep = () => { try { actx = actx || new (window.AudioContext || (window as any).webkitAudioContext)(); const o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = 880; g.gain.setValueAtTime(0.15, actx.currentTime); g.gain.exponentialRampToValueAtTime(0.001, actx.currentTime + 0.6); o.connect(g).connect(actx.destination); o.start(); o.stop(actx.currentTime + 0.6); } catch (e) {} };
+  const fmtT = (s: number) => pad(Math.floor(s / 60)) + ':' + pad(s % 60);
+  window.addEventListener('lvc:stepdone', (e) => { const id = (e as CustomEvent).detail; done[id] = true; if (id === 'text') rec('read', true); if (id === 'dlg') rec('dlg', true); });
+  window.addEventListener('lvc:step', () => { if (hasTTS) speechSynthesis.cancel(); stopQueue(); });
+  window.addEventListener('lvc:opt', (e) => Object.assign(opt, (e as CustomEvent).detail));
 
   let restH: any = null;
   const restRun = () => {
@@ -263,12 +216,9 @@ export function initLesson() {
     restH = setInterval(() => { s--; if (c) c.textContent = fmtT(Math.max(s, 0)); if (s <= 0) { clearInterval(restH); beep(); } }, 1000);
   };
 
+  const finish = () => { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); enrollWords(W.map((w) => w.ko)); window.dispatchEvent(new CustomEvent('lvc:mark', { detail: 'wrap' })); window.dispatchEvent(new CustomEvent('lvc:finished')); drawSched(); confetti(); setTimeout(() => toast(t('fin_toast')), 2600); };
+
   /* ---------- events ---------- */
-  document.addEventListener('change', (ev) => {
-    const el = ev.target as HTMLInputElement; const a = el.dataset && el.dataset.act;
-    if (a === 'opt') { (opt as any)[el.dataset.o!] = el.checked; saveOpt(); setLesClass(); }
-    if (a === 'tgram') { withGram = el.checked; LS.set('gram', withGram); tm.i = 0; tm.left = activeBlocks()[0].minutes * 60; drawTimer(); setStartLabel(); refreshDone(); }
-  });
   document.addEventListener('keydown', (ev) => {
     const el = ev.target as HTMLElement;
     if (ev.key === 'Enter' && el.id === 'binp') { ev.preventDefault(); checkBuild(); }
@@ -276,12 +226,9 @@ export function initLesson() {
   });
   document.addEventListener('click', (ev) => {
     const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!el) return; const a = el.dataset.act, d = el.dataset;
-    if (a !== 'goto' && a !== 'say' && markToday()) setTimeout(() => toast(t('streak_toast') + streak() + ' ' + t('streak_d')), 400);
+    if (a !== 'say' && markToday()) setTimeout(() => toast(t('streak_toast') + streak() + ' ' + t('streak_d')), 400);
     switch (a) {
       case 'say': say(d.t || ''); break;
-      case 'goto': goto(d.b!); break;
-      case 'done': done[d.b!] = !done[d.b!]; saveDone(); if (done[d.b!] && (d.b === 'text' || d.b === 'dlg')) rec(d.b === 'text' ? 'read' : 'dlg', true); break;
-      case 'script': opt.script = d.s!; saveOpt(); setLesClass(); syncOptUI(); break;
       case 'flip': deck.flip = !deck.flip; el.classList.toggle('fl', deck.flip); break;
       case 'dmode': deck.mode = d.m!; deck.flip = false; drawDeck(); break;
       case 'donly': deck.only = d.v === '1'; newDeck(false); drawDeck(); break;
@@ -319,23 +266,16 @@ export function initLesson() {
       }
       case 'reveal': { const s = el.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); rec('dlg', true); say(s.dataset.k || ''); } break; }
       case 'rest': restRun(); break;
-      case 'finish': { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); enrollWords(W.map((w) => w.ko)); done.wrap = true; saveDone(); drawSched(); confetti(); setTimeout(() => toast(t('fin_toast')), 2600); break; }
-      case 'tplay': if (el.id === 'startBtn') { if (!tm.run) tPlay(); goto(activeBlocks()[tm.i] ? activeBlocks()[tm.i].id : BLOCKS[0].id); } else tPlay(); break;
-      case 'tnext': { const bs = activeBlocks(); if (bs[tm.i]) { done[bs[tm.i].id] = true; saveDone(); } tSet(tm.i + 1); break; }
-      case 'tjump': tSet(+d.i!); break;
-      case 'treset': tm.run = false; clearInterval(tm.h); tSet(0); break;
+      case 'finish': finish(); break;
     }
   });
 
-  /* active chip on scroll */
-  const io = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { const id = (en.target as HTMLElement).id.slice(2); $$('#chips .chip').forEach((c) => c.classList.toggle('on', c.dataset.b === id)); } }), { rootMargin: '-40% 0px -55% 0px' });
-  $$('.blk').forEach((b) => io.observe(b));
-
+  /* «Завершить» в оболочке = сохранить итог урока */
+  window.addEventListener('lvc:finish', () => finish());
   /* ---------- init ---------- */
-  tm.left = activeBlocks()[0].minutes * 60;
-  setLesClass(); syncOptUI(); drawList(); refreshDone(); setStartLabel();
+  drawList();
   newDeck(false); newPairs(); newBuild();
-  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawRev(); drawSnd(); drawSched(); drawTimer();
+  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawRev(); drawSnd(); drawSched();
   const n = $<HTMLTextAreaElement>('#notes');
   if (n) { n.value = LS.get('notes', ''); n.addEventListener('input', () => LS.set('notes', n.value)); }
 
@@ -344,6 +284,6 @@ export function initLesson() {
     Object.assign(done, LS.get('done', {}));
     LS.get('known', []).forEach((k: string) => known.add(k));
     if (n && !n.value) n.value = LS.get('notes', '');
-    refreshDone(); drawList(); drawDeck(); drawSched();
+    drawList(); drawDeck(); drawSched();
   });
 }

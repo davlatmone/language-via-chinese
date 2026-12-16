@@ -1,6 +1,7 @@
 ---
 // Аккаунт: вход (ссылка на почту или Google), синхронизация, необязательный профиль, удаление аккаунта.
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import ShareStudio from '../../components/ShareStudio.astro';
 import { koreanLessons } from '../../lib/data';
 import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
@@ -13,7 +14,7 @@ const natives = ['Русский', 'English', '中文', 'Oʻzbekcha', 'Тоҷи�
 const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_err', 'prof_saved', 'prof_need', 'prof_cleared', 'del_confirm', 'del_done', 'del_btn'].map((k) => [k, t(k)]));
 ---
 <Base lang={lang} title={t('acc_t')} path="account" nav="account" noindex>
-  <section class="page-head"><div class="wrap"><h1 style="margin:0 0 8px">{t('acc_t')}</h1><p>{t('acc_p')}</p></div></section>
+  <PageHead tone="page" title={t('acc_t')} sub={t('acc_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('acc_t') }]} />
   <div class="wrap acc-wrap" id="acc" data-lang={lang} data-msgs={JSON.stringify(msgs)}>
     {!authOn ? (
       <div class="panel"><p style="margin:0">{t('acc_off')}</p></div>

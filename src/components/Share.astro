@@ -38,5 +38,12 @@ const t = useT(lang);
     });
     document.addEventListener('click', (e) => { if (box.open && !box.contains(e.target as Node)) box.open = false; });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') box.open = false; });
+    // не даём меню вылезти за правый край экрана
+    box.addEventListener('toggle', () => {
+      const pop = box.querySelector<HTMLElement>('.shm-pop');
+      if (!pop || !box.open) return;
+      pop.style.left = ''; pop.style.right = '';
+      if (pop.getBoundingClientRect().right > document.documentElement.clientWidth - 8) { pop.style.left = 'auto'; pop.style.right = '0'; }
+    });
   });
 </script>
