@@ -110,8 +110,8 @@
   "nav_privacy": "Maxfiylik",
   "menu": "Menyu",
   "lang_label": "Til",
-  "s_hero_t": "Tillarni oʻz tilingizda oʻrganing",
-  "s_hero_p": "Tushuntirishlar, tarjimalar va mashqlar oʻzingizga tushunarli tilda. Koreys tili ochiq, xitoy, yapon va vyetnam tillari tez orada. Xitoy tilini bilsangiz, siz uchun qisqa yoʻl bor.",
+  "s_hero_t": "Dunyo tillarida gapiring",
+  "s_hero_p": "Tushuntirishlar oʻzingizga tushunarli tilda. Koreys tili ochiq, xitoy, yapon va vyetnam tillari tez orada.",
   "s_cta": "Koreys tili kursini ochish",
   "courses_t": "Kurslar",
   "c_ko": "Koreys tili",
@@ -203,8 +203,6 @@
   "dict_none": "Hech narsa topilmadi",
   "dict_lesson": "Dars",
   "slogan": "Bitta yondashuv. Barcha tillar.",
-  "speak_t": "Men … gaplashaman",
-  "speak_p": "Bu tushuntirishlar va interfeys tili. Uni istalgan vaqtda oʻzgartirish mumkin.",
   "learn_t": "Qaysi tilni oʻrganmoqchisiz?",
   "learn_p": "Har bir kurs bir xil reja asosida. Oddiy kursni yoki «xitoy tili orqali» rejimini tanlang.",
   "c_zh": "Xitoy tili",
@@ -240,5 +238,9 @@
   "sr_p": "Darsdan keyin sayt takrorlash sanalarini oʻzi koʻrsatadi. Har safar kamroq vaqt ketadi, soʻz esa uzoqroq yodda qoladi.",
   "sr_today": "dars",
   "method_cta": "1-darsda sinab koʻring",
-  "fin_toast": "🎉 Dars tugadi! Barakalla."
+  "fin_toast": "🎉 Dars tugadi! Barakalla.",
+  "kicker": "Bitta yondashuv · Barcha tillar",
+  "hero_h": "*Dunyo* tillarida gapiring",
+  "cta_learn": "Oʻrganishni boshlash",
+  "site_lang": "Sayt tili:"
 }

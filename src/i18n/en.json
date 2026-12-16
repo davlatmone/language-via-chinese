@@ -110,8 +110,8 @@
   "nav_privacy": "Privacy",
   "menu": "Menu",
   "lang_label": "Language",
-  "s_hero_t": "Learn languages in your own language",
-  "s_hero_p": "Explanations, translations and exercises in a language you understand. Korean is open, with Chinese, Japanese and Vietnamese on the way. And if you know Chinese, there is a shortcut for you.",
+  "s_hero_t": "Speak the languages of the world",
+  "s_hero_p": "Explanations in a language you understand. Korean is open; Chinese, Japanese and Vietnamese are coming soon.",
   "s_cta": "Open the Korean course",
   "courses_t": "Courses",
   "c_ko": "Korean",
@@ -203,8 +203,6 @@
   "dict_none": "Nothing found",
   "dict_lesson": "Lesson",
   "slogan": "One approach. Every language.",
-  "speak_t": "I speak…",
-  "speak_p": "This is the language of explanations and the interface. You can change it at any time.",
   "learn_t": "What do you want to learn?",
   "learn_p": "Every course follows the same plan. Pick the regular course or the “via Chinese” mode.",
   "c_zh": "Chinese",
@@ -240,5 +238,9 @@
   "sr_p": "After the lesson the site shows your review dates. Each review takes less time, and the word stays longer.",
   "sr_today": "lesson",
   "method_cta": "Try it in Lesson 1",
-  "fin_toast": "🎉 Lesson complete! Keep it up."
+  "fin_toast": "🎉 Lesson complete! Keep it up.",
+  "kicker": "One approach · Every language",
+  "hero_h": "Speak the languages of the *world*",
+  "cta_learn": "Start learning",
+  "site_lang": "Site language:"
 }
