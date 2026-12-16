@@ -16,6 +16,7 @@ export interface SaveBarOpts {
 export function mountSaveBar(host: HTMLElement, o: SaveBarOpts) {
   const banner = document.createElement('div');
   banner.className = 'am-banner';
+  banner.dataset.banner = '';
   banner.hidden = true;
   const bar = document.createElement('div');
   bar.className = 'am-savebar';

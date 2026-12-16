@@ -96,9 +96,29 @@ a.am-stat:hover{transform:var(--lift,translateY(-3px))}
 .am-tip{background:linear-gradient(135deg,#12b5a6,#2f62d8);color:#fff;border:0}
 .am-tip p{opacity:.92;font-size:14px;margin:0 0 12px}
 .am-tip .btn svg{width:14px;height:14px}
-.am-soon{display:flex;gap:14px;align-items:flex-start;margin-top:16px;background:color-mix(in srgb,#ffc93c 12%,var(--card))}
-.am-soon-ic{font-size:24px}
-.am-soon p{margin:4px 0 0}
+/* файлы */
+.am-files{margin-bottom:16px;transition:opacity var(--d-2,240ms)}
+.am-files.busy{opacity:.6;pointer-events:none}
+.am-upbtn{cursor:pointer}
+.am-drop{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;padding:22px 16px;border:2px dashed var(--line);border-radius:14px;color:var(--mute);font-size:14px;cursor:pointer;
+ transition:border-color var(--d-2,240ms),background var(--d-2,240ms),transform var(--d-2,240ms) var(--ease-out,ease)}
+.am-drop b{color:var(--ink);font-size:15px}
+.am-drop:hover,.am-drop:focus-visible{border-color:var(--am-brand);outline:none}
+.am-drop.on{border-color:var(--am-brand);background:var(--am-tint);transform:scale(1.01)}
+.am-flist{list-style:none;margin:10px 0 0;padding:0}
+.am-flist li{display:flex;align-items:center;gap:6px;padding:8px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.am-flist li:last-child{border-bottom:0}
+.am-flist .am-empty{color:var(--mute);justify-content:center}
+.am-fic{width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--soft);font-size:22px;overflow:hidden;margin-right:6px}
+.am-fic img{width:100%;height:100%;object-fit:cover}
+.am-fname{display:flex;flex-direction:column;min-width:0}
+.am-fname b{overflow-wrap:anywhere}
+.am-fname small{color:var(--mute);font-size:13px}
+.am-mats{margin-bottom:16px}
+@media(max-width:760px){
+ .am-flist li .am-sp{flex-basis:100%;height:0}
+ .am-flist li{gap:4px}
+}
 .am-plain{list-style:none;margin:0;padding:0}
 .am-plain li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
 .am-plain li:last-child{border-bottom:0}

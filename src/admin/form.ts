@@ -65,7 +65,9 @@ export class Form {
         wrap.innerHTML = `<p class="am-note">${esc(f.label)}</p>`;
         return wrap;
       case 'str': case 'int': {
-        wrap.innerHTML = `${label()}<input id="${id}" class="${cls}" ${f.t === 'int' ? 'type="number" inputmode="numeric" step="1"' : 'type="text"'} value="${esc(v ?? '')}">`;
+        const opts = f.suggest?.() || [];
+        const dl = opts.length ? `<datalist id="${id}l">${opts.map((o) => `<option value="${esc(o)}">`).join('')}</datalist>` : '';
+        wrap.innerHTML = `${label()}<input id="${id}" class="${cls}" ${f.t === 'int' ? 'type="number" inputmode="numeric" step="1"' : 'type="text"'}${dl ? ` list="${id}l"` : ''} value="${esc(v ?? '')}">${dl}`;
         const inp = wrap.querySelector('input')!;
         inp.addEventListener('input', () => this.set(path, f.t === 'int' ? (inp.value === '' ? '' : parseInt(inp.value, 10)) : inp.value));
         return wrap;
@@ -184,9 +186,10 @@ export class Form {
       wrap.querySelector('.am-add')!.addEventListener('click', () => {
         const cur = getPath(this.data, path);
         const item = f.t === 'locList' ? emptyLoc() : (f.blank ? f.blank() : {});
+        const at = Array.isArray(cur) ? cur.length : 0;
         if (Array.isArray(cur)) cur.push(item); else this.set(path, [item]);
         this.onChange();
-        draw(arr.length);
+        draw(at);
         const items = wrap.querySelectorAll<HTMLElement>('.am-item');
         const last = items[items.length - 1];
         last?.querySelector<HTMLElement>('input,textarea,select')?.focus();
