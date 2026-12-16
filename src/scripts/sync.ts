@@ -3,6 +3,7 @@
    После входа локальные и облачные данные объединяются: блоки и слова — объединением, серия — объединением дней,
    заметки — берётся более длинная версия, дата завершения — более ранняя. */
 import { supabase } from '../lib/supabase';
+import { getLog, getSrs, getTime, setLog, setSrs, setTime, type LogItem, type SrsItem } from './stats';
 
 type Prog = { done: Record<string, boolean>; known: string[]; notes: string; finished: string | null };
 const read = <T,>(k: string, d: T): T => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
@@ -32,9 +33,10 @@ export const syncAll = (): Promise<void> => {
     const sb = supabase(); if (!sb) return;
     const { data: { session } } = await sb.auth.getSession(); if (!session) return;
     const uid = session.user.id;
-    const [{ data: rows, error: e1 }, { data: days, error: e2 }] = await Promise.all([
+    const [{ data: rows, error: e1 }, { data: days, error: e2 }, st] = await Promise.all([
       sb.from('lesson_progress').select('lesson_id,done,known,notes,finished'),
       sb.from('study_days').select('day'),
+      sb.from('learner_stats').select('srs,log,time_sec').maybeSingle(),
     ]);
     if (e1 || e2) throw e1 || e2;
     const ids = new Set([...localLessons(), ...(rows || []).map((r) => r.lesson_id)]);
@@ -49,6 +51,18 @@ export const syncAll = (): Promise<void> => {
     write('lvc_days', allDays);
     if (up.length) { const { error } = await sb.from('lesson_progress').upsert(up); if (error) throw error; }
     if (allDays.length) { const { error } = await sb.from('study_days').upsert(allDays.map((day) => ({ user_id: uid, day })), { ignoreDuplicates: true }); if (error) throw error; }
+    // статистика: журнал — объединение по id, слова — более свежая запись, время — максимум.
+    // Если миграцию learner_stats ещё не применили, этот шаг тихо пропускается.
+    if (!st.error) {
+      const cloud = (st.data || {}) as { srs?: Record<string, SrsItem>; log?: LogItem[]; time_sec?: number };
+      const byId = new Map<string, LogItem>(); for (const x of [...(cloud.log || []), ...getLog()]) byId.set(x.id, x);
+      const log = [...byId.values()].sort((a, b) => (a.d + a.id < b.d + b.id ? -1 : 1)).slice(-3000);
+      const srs = { ...(cloud.srs || {}) }; for (const [k, v] of Object.entries(getSrs())) if (!srs[k] || (srs[k].t || 0) < v.t) srs[k] = v;
+      const time = Math.max(getTime(), cloud.time_sec || 0);
+      setLog(log); setSrs(srs); setTime(time);
+      const { error } = await sb.from('learner_stats').upsert({ user_id: uid, srs, log, time_sec: time, updated_at: new Date().toISOString() });
+      if (error) throw error;
+    }
     write('lvc_synced_at', new Date().toISOString());
     window.dispatchEvent(new CustomEvent('lvc:synced'));
   })().finally(() => { busy = null; });
