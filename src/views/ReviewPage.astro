@@ -34,7 +34,7 @@ const payload = {
   lang, locale: langInfo(lang).locale, learn: !via, id: r.id, title: pageTitle,
   ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
   blocks: r.blocks, words, lessons: r.lessons.map((l) => ({ n: l.number, url: lessonUrl(l.number) })),
-  test: r.test.map((q) => ({ prompt: A(q.prompt), ko: q.ko, options: q.options.map((o) => (typeof o === 'string' ? o : A(o))), why: A(q.why), lesson: q.lesson })),
+  test: r.test.map((q) => ({ prompt: A(q.prompt), ko: q.ko, options: q.optionsL ? q.optionsL.map((o) => A(o)) : q.options, why: A(q.why), lesson: q.lesson })),
   self: r.selfcheck.length,
 };
 ---

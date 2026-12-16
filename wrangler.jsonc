@@ -1,11 +1,23 @@
 {
-  // Cloudflare Workers (static assets). Сборка: npm run build, деплой: npx wrangler deploy
+  // Cloudflare Workers: статические файлы сайта (dist) + маленький воркер для входа в админку (/api/*).
+  // Сборка: npm run build, деплой: npx wrangler deploy
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "language-via-chinese",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
-  }
+    "html_handling": "auto-trailing-slash",
+    // воркер запускается только для /api/*, остальные адреса отдаются как обычные файлы
+    "run_worker_first": ["/api/*"]
+  },
+  // Кому можно входить в админку (логины GitHub через запятую).
+  // GITHUB_CLIENT_ID и GITHUB_CLIENT_SECRET задаются в Cloudflare как Secret, не здесь.
+  "vars": {
+    "ALLOWED_GITHUB_USERS": "davlatmone"
+  },
+  // не стирать переменные, добавленные в панели Cloudflare, при каждом деплое
+  "keep_vars": true
 }

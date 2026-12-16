@@ -1,13 +1,28 @@
 <!doctype html>
-<html>
+<html lang="ru">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="noindex" />
-  <title>Админка · Language via Chinese</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Админка · UniLing</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 </head>
 <body>
-  <!-- Decap CMS. Вход через GitHub требует OAuth-прокси (см. README, раздел «Админка»). -->
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <!--
+    Decap CMS: правка уроков, страниц, строк и материалов через GitHub.
+    Настройки полей — config.yml (создаётся скриптом scripts/cms-config.mjs).
+    Вход через GitHub идёт через /api/auth на этом же сайте (worker/index.js), см. README → «Админка».
+  -->
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"></script>
+  <script>
+    (function () {
+      var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+      var cfg = { backend: { base_url: location.origin } };
+      // Локально (npx decap-server) правки пишутся прямо в файлы проекта, без входа
+      if (local) cfg.local_backend = true;
+      CMS.init({ config: cfg });
+    })();
+  </script>
 </body>
 </html>

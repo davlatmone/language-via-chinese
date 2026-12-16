@@ -17,7 +17,9 @@ export type Lesson = {
 };
 
 const mods = import.meta.glob<{ default: Lesson }>('../data/korean/lessons/*.json', { eager: true });
-export const koreanLessons: Lesson[] = Object.values(mods).map((m) => m.default).sort((a, b) => a.number - b.number);
+/** Черновики (status: "draft" в админке) на сайт не попадают: ни страниц, ни карточек, ни слов в словаре. */
+const published = (x: { status: string }) => x.status !== 'draft';
+export const koreanLessons: Lesson[] = Object.values(mods).map((m) => m.default).filter(published).sort((a, b) => a.number - b.number);
 export const koreanCourse = course;
 export const lessonBySlug = (slug: string) => koreanLessons.find((l) => l.slug === slug);
 
@@ -28,13 +30,13 @@ export type Review = {
   blockTitles: Record<string, Localized>; blockIntro: Record<string, Localized>;
   grammarTable: { pattern: string; meaning: Localized; example: string; zh: string; lesson: number }[];
   text: any[]; dialogue: Lesson['dialogue'];
-  test: { prompt: Localized; ko?: string; options: (string | Localized)[]; why: Localized; lesson: number }[];
+  test: { prompt: Localized; ko?: string; options?: string[]; optionsL?: Localized[]; why: Localized; lesson: number }[];
   selfcheck: { can: Localized; say: string; lesson: number }[];
   rest: Lesson['rest'];
   words: any[]; lessons: Lesson[];
 };
 const rmods = import.meta.glob<{ default: Omit<Review, 'words' | 'lessons'> }>('../data/korean/reviews/*.json', { eager: true });
-export const koreanReviews: Review[] = Object.values(rmods).map((m) => {
+export const koreanReviews: Review[] = Object.values(rmods).filter((m) => published(m.default)).map((m) => {
   const r = m.default;
   // блок = уроки с номерами меньше номера выжимки, после предыдущей выжимки
   const prev = Object.values(rmods).map((x) => x.default.number).filter((n) => n < r.number).sort((a, b) => b - a)[0] || 0;

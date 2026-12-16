@@ -8,9 +8,13 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check:data": "node scripts/check-data.mjs",
+    "check:data": "node scripts/check-data.mjs && node scripts/cms-config.mjs --check",
     "cf:dev": "npm run build && wrangler dev",
-    "deploy": "npm run build && wrangler deploy"
+    "deploy": "npm run build && wrangler deploy",
+    "fmt:data": "node scripts/fmt-data.mjs",
+    "cms:config": "node scripts/cms-config.mjs",
+    "test:auth": "node scripts/test-auth.mjs",
+    "test:cms": "node scripts/test-cms.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",
