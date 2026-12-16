@@ -13,6 +13,97 @@
   },
   "topics": [
     {
+      "number": 0.1,
+      "hz": "ㅏㅓㅗ",
+      "status": "ready",
+      "title": {
+        "ru": "Гласные и ㅇ ㄴ ㅁ ㄹ",
+        "en": "Vowels and ㅇ ㄴ ㅁ ㄹ",
+        "zh": "元音和 ㅇ ㄴ ㅁ ㄹ",
+        "uz": "Unlilar va ㅇ ㄴ ㅁ ㄹ",
+        "tg": "Садонокҳо ва ㅇ ㄴ ㅁ ㄹ"
+      },
+      "ko": "모음",
+      "lesson": "lesson-0-1",
+      "track": "learn"
+    },
+    {
+      "number": 0.2,
+      "hz": "ㄱㅑㅐ",
+      "status": "ready",
+      "title": {
+        "ru": "ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, гласные с «й», ㅐ ㅔ",
+        "en": "ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, y-vowels, ㅐ ㅔ",
+        "zh": "ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ、带 y 的元音、ㅐ ㅔ",
+        "uz": "ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, «y»li unlilar, ㅐ ㅔ",
+        "tg": "ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, садонокҳои «й», ㅐ ㅔ"
+      },
+      "ko": "자음",
+      "lesson": "lesson-0-2",
+      "track": "learn"
+    },
+    {
+      "number": 0.3,
+      "hz": "ㄱㅋㄲ",
+      "status": "ready",
+      "title": {
+        "ru": "Тройки согласных: ㄱ ㅋ ㄲ и другие",
+        "en": "Consonant triplets: ㄱ ㅋ ㄲ and more",
+        "zh": "三组辅音：ㄱ ㅋ ㄲ 等",
+        "uz": "Undosh uchliklari: ㄱ ㅋ ㄲ va boshqalar",
+        "tg": "Сегонаҳои ҳамсадо: ㄱ ㅋ ㄲ ва ғайра"
+      },
+      "ko": "센소리",
+      "lesson": "lesson-0-3",
+      "track": "learn"
+    },
+    {
+      "number": 0.4,
+      "hz": "ㅘㅢ받",
+      "status": "ready",
+      "title": {
+        "ru": "ㅘ ㅝ ㅢ и патчим",
+        "en": "ㅘ ㅝ ㅢ and final consonants",
+        "zh": "ㅘ ㅝ ㅢ 和收音",
+        "uz": "ㅘ ㅝ ㅢ va patchim",
+        "tg": "ㅘ ㅝ ㅢ ва патчим"
+      },
+      "ko": "받침",
+      "lesson": "lesson-0-4",
+      "track": "learn"
+    },
+    {
+      "number": 0.5,
+      "hz": "연음",
+      "status": "ready",
+      "title": {
+        "ru": "Правила чтения",
+        "en": "Reading rules",
+        "zh": "音变规则",
+        "uz": "Oʻqish qoidalari",
+        "tg": "Қоидаҳои хондан"
+      },
+      "ko": "발음",
+      "lesson": "lesson-0-5",
+      "track": "learn"
+    },
+    {
+      "number": 0.6,
+      "hz": "복습",
+      "status": "ready",
+      "title": {
+        "ru": "Выжимка блока 0",
+        "en": "Unit 0 review",
+        "zh": "第0单元总复习",
+        "uz": "0-blok xulosasi",
+        "tg": "Хулосаи блоки 0"
+      },
+      "ko": "복습",
+      "lesson": "lesson-0-6",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
       "number": 1,
       "lesson": "lesson-1",
       "hz": "安寧",

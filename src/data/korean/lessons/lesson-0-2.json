@@ -1,0 +1,1211 @@
+{
+  "id": "lesson-0-2",
+  "slug": "lesson-0-2",
+  "number": 0.2,
+  "status": "ready",
+  "track": "learn",
+  "hz": "ㄱㅑㅐ",
+  "title": {
+    "ru": "Урок 0.2. ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, гласные с «й», ㅐ ㅔ",
+    "en": "Lesson 0.2. ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, y-vowels, ㅐ ㅔ",
+    "zh": "第0.2课 · ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ、带 y 的元音、ㅐ ㅔ",
+    "uz": "0.2-dars. ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, «y»li unlilar, ㅐ ㅔ",
+    "tg": "Дарси 0.2. ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, садонокҳои «й», ㅐ ㅔ"
+  },
+  "subtitle": {
+    "ru": "Шесть новых согласных, гласные ㅑ ㅕ ㅛ ㅠ и две буквы для «э». После урока вы прочитаете почти любое простое слово. 18 слов, текст и диалог.",
+    "en": "Six new consonants, the vowels ㅑ ㅕ ㅛ ㅠ and two letters for “e”. After this lesson you can read almost any simple word. 18 words, a text and a dialogue.",
+    "zh": "六个新辅音、元音 ㅑ ㅕ ㅛ ㅠ，以及两个读“e”的字母。学完就能读出几乎所有简单的词。18个单词、课文和对话。",
+    "uz": "Oltita yangi undosh, ㅑ ㅕ ㅛ ㅠ unlilari va «e» uchun ikki harf. 18 soʻz, matn va dialog.",
+    "tg": "Шаш ҳамсадои нав, садонокҳои ㅑ ㅕ ㅛ ㅠ ва ду ҳарф барои «э». 18 калима, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Звуки и буквы: ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, ㅑ ㅕ ㅛ ㅠ, ㅐ ㅔ",
+      "en": "Sounds and letters: ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, ㅑ ㅕ ㅛ ㅠ, ㅐ ㅔ",
+      "zh": "发音和字母：ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ、ㅑ ㅕ ㅛ ㅠ、ㅐ ㅔ",
+      "uz": "Tovush va harflar: ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, ㅑ ㅕ ㅛ ㅠ, ㅐ ㅔ",
+      "tg": "Садо ва ҳарфҳо: ㄱ ㄷ ㅂ ㅅ ㅈ ㅎ, ㅑ ㅕ ㅛ ㅠ, ㅐ ㅔ"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по уроку 0.1: гласные, ㄹ и патчим ㅇ. Отвечайте вслух, потом нажимайте.",
+      "en": "Four questions on lesson 0.1: vowels, ㄹ and final ㅇ. Answer aloud, then tap.",
+      "zh": "四道0.1课的题：元音、ㄹ 和收音 ㅇ。先说出答案，再点击。",
+      "uz": "0.1-dars boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз дарси 0.1."
+    },
+    "words": {
+      "ru": "Слова только из знакомых букв. Читайте сами, потом нажимайте ▶ и сверяйтесь. Латиницу можно скрыть в меню «Aa».",
+      "en": "Every word uses only letters you know. Read it yourself first, then press ▶ to check. You can hide the romanization in the “Aa” menu.",
+      "zh": "每个词都只用学过的字母。先自己读，再点 ▶ 核对。拉丁转写可以在“Aa”菜单里隐藏。",
+      "uz": "Soʻzlar faqat tanish harflardan. Avval oʻzingiz oʻqing, keyin ▶ ni bosing.",
+      "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
+    },
+    "gram": {
+      "ru": "Шесть согласных, которые меняются в зависимости от места в слове, и новые гласные. Для каждого звука — как его произнести.",
+      "en": "Six consonants that change with their position in a word, plus new vowels. For each sound: how to say it.",
+      "zh": "六个随位置变化的辅音，以及新的元音。每个音都说明怎么发。",
+      "uz": "Soʻzdagi oʻrniga qarab oʻzgaradigan oltita undosh va yangi unlilar.",
+      "tg": "Шаш ҳамсадое, ки вобаста ба ҷой иваз мешаванд, ва садонокҳои нав."
+    },
+    "text": {
+      "ru": "Слова и короткие фразы. Следите, как ㄱ ㄷ ㅂ ㅈ звучат в начале слова и между гласными.",
+      "en": "Words and short phrases. Notice how ㄱ ㄷ ㅂ ㅈ sound at the start of a word and between vowels.",
+      "zh": "单词和短句。注意 ㄱ ㄷ ㅂ ㅈ 在词首和元音之间的读音变化。",
+      "uz": "Soʻz boshida va unlilar orasida ㄱ ㄷ ㅂ ㅈ qanday eshitilishiga eʼtibor bering.",
+      "tg": "Диққат кунед, ки ㄱ ㄷ ㅂ ㅈ дар аввал ва байни садонокҳо чӣ гуна садо медиҳанд."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: соберите слово из слогов или наберите его хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: build each word from syllables or type it in Hangul, then take a short quiz.",
+      "zh": "不看提示，快速检测：用音节拼出单词或直接用韩文输入，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni boʻgʻinlardan yigʻing yoki hangulda yozing, soʻng qisqa test.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро аз ҳиҷоҳо ҷамъ кунед ё бо хангул нависед, баъд тести кӯтоҳ."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун встречает Ли Вэя на набережной в Пусане. Послушайте, затем сыграйте одну из ролей.",
+      "en": "Minjun meets Li Wei on the seafront in Busan. Listen, then play one of the roles.",
+      "zh": "民俊在釜山海边接李伟。先听，再选一个角色练习。",
+      "uz": "Minjun Li Veyni Pusan sohilida kutib oladi.",
+      "tg": "Минҷун Ли Вейро дар соҳили Пусан пешвоз мегирад."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух все слова урока, закрыв латиницу. Повторение через 1, 3, 7, 14 и 30 дней закрепит буквы надолго.",
+      "en": "Read every word of the lesson aloud with the romanization covered. Reviewing after 1, 3, 7, 14 and 30 days makes the letters stick.",
+      "zh": "遮住拉丁字母，把本课所有单词大声读一遍。在第1、3、7、14、30天复习，字母记得更牢。",
+      "uz": "Lotin yozuvini yopib, darsdagi barcha soʻzlarni ovoz chiqarib oʻqing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Хатти лотиниро пӯшида, ҳамаи калимаҳои дарсро баланд хонед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается 우리?",
+        "en": "How do you read 우리?",
+        "zh": "우리 怎么读？",
+        "uz": "우리 qanday oʻqiladi?",
+        "tg": "우리 чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "uri",
+        "ori",
+        "eori"
+      ],
+      "answer": "uri",
+      "why": {
+        "ru": "ㅜ — «у», ㄹ между гласными — лёгкое [r].",
+        "en": "ㅜ is u, ㄹ between vowels is a light [r].",
+        "zh": "ㅜ 读 u，元音之间的 ㄹ 读 [r]。",
+        "uz": "ㅜ — u, ㄹ — [r].",
+        "tg": "ㅜ — u, ㄹ — [r]."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «вода»?",
+        "en": "Which word means “water”?",
+        "zh": "哪个词是“水”？",
+        "uz": "Qaysi soʻz «suv»?",
+        "tg": "Кадом калима «об» аст?"
+      },
+      "options": [
+        "물",
+        "문",
+        "눈"
+      ],
+      "answer": "물",
+      "why": {
+        "ru": "물 [mul] — вода, 문 — дверь, 눈 — глаз, снег.",
+        "en": "물 [mul] water, 문 door, 눈 eye / snow.",
+        "zh": "물 [mul] 水，문 门，눈 眼睛/雪。",
+        "uz": "물 suv, 문 eshik, 눈 koʻz.",
+        "tg": "물 об, 문 дар, 눈 чашм."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какая гласная — губы в улыбке, похоже на «ы»?",
+        "en": "Which vowel is said with spread lips, like “oo” with a smile?",
+        "zh": "哪个元音嘴角展开、舌头后缩？",
+        "uz": "Qaysi unli lablar choʻzilgan holda aytiladi?",
+        "tg": "Кадом садонок бо лабҳои кашида гуфта мешавад?"
+      },
+      "options": [
+        "ㅡ",
+        "ㅓ",
+        "ㅗ"
+      ],
+      "answer": "ㅡ",
+      "why": {
+        "ru": "ㅡ [eu] — губы растянуты; ㅓ — открыто, без округления; ㅗ — губы трубочкой.",
+        "en": "ㅡ [eu] spread lips; ㅓ open, unrounded; ㅗ rounded.",
+        "zh": "ㅡ [eu] 嘴角展开；ㅓ 嘴半张不圆；ㅗ 嘴唇收圆。",
+        "uz": "ㅡ — lablar choʻzilgan.",
+        "tg": "ㅡ — лабҳо кашида."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 응 («ага»)?",
+        "en": "How do you read 응 (“yeah”)?",
+        "zh": "응（“嗯”）怎么读？",
+        "uz": "응 qanday oʻqiladi?",
+        "tg": "응 чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "eung",
+        "ngeung",
+        "eu"
+      ],
+      "answer": "eung",
+      "why": {
+        "ru": "Первая ㅇ молчит, нижняя ㅇ — носовое [ng].",
+        "en": "The top ㅇ is silent, the bottom ㅇ is a nasal [ng].",
+        "zh": "上面的 ㅇ 不发音，下面的 ㅇ 读鼻音 [ng]。",
+        "uz": "Yuqoridagi ㅇ oʻqilmaydi, pastdagisi [ng].",
+        "tg": "ㅇ-и боло хомӯш, ㅇ-и поён [ng]."
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "가방",
+      "rom": "gabang",
+      "meaning": {
+        "ru": "сумка",
+        "en": "bag",
+        "zh": "包",
+        "uz": "sumka",
+        "tg": "халта"
+      }
+    },
+    {
+      "ko": "고기",
+      "rom": "gogi",
+      "meaning": {
+        "ru": "мясо",
+        "en": "meat",
+        "zh": "肉",
+        "uz": "goʻsht",
+        "tg": "гӯшт"
+      }
+    },
+    {
+      "ko": "바다",
+      "rom": "bada",
+      "meaning": {
+        "ru": "море",
+        "en": "sea",
+        "zh": "大海",
+        "uz": "dengiz",
+        "tg": "баҳр"
+      }
+    },
+    {
+      "ko": "사람",
+      "rom": "saram",
+      "meaning": {
+        "ru": "человек",
+        "en": "person",
+        "zh": "人",
+        "uz": "odam",
+        "tg": "одам"
+      }
+    },
+    {
+      "ko": "저",
+      "rom": "jeo",
+      "meaning": {
+        "ru": "я (вежливо)",
+        "en": "I (polite)",
+        "zh": "我（谦称）",
+        "uz": "men (hurmat bilan)",
+        "tg": "ман (боэҳтиром)"
+      }
+    },
+    {
+      "ko": "하나",
+      "rom": "hana",
+      "meaning": {
+        "ru": "один",
+        "en": "one",
+        "zh": "一",
+        "uz": "bir",
+        "tg": "як"
+      }
+    },
+    {
+      "ko": "여기",
+      "rom": "yeogi",
+      "meaning": {
+        "ru": "здесь",
+        "en": "here",
+        "zh": "这里",
+        "uz": "bu yerda",
+        "tg": "ин ҷо"
+      }
+    },
+    {
+      "ko": "어디",
+      "rom": "eodi",
+      "meaning": {
+        "ru": "где",
+        "en": "where",
+        "zh": "哪里",
+        "uz": "qayerda",
+        "tg": "куҷо"
+      }
+    },
+    {
+      "ko": "우유",
+      "rom": "uyu",
+      "meaning": {
+        "ru": "молоко",
+        "en": "milk",
+        "zh": "牛奶",
+        "uz": "sut",
+        "tg": "шир"
+      }
+    },
+    {
+      "ko": "요리",
+      "rom": "yori",
+      "meaning": {
+        "ru": "кулинария, блюдо",
+        "en": "cooking, dish",
+        "zh": "料理，做菜",
+        "uz": "taom, pazandalik",
+        "tg": "пухтупаз, таом"
+      }
+    },
+    {
+      "ko": "여자",
+      "rom": "yeoja",
+      "meaning": {
+        "ru": "женщина",
+        "en": "woman",
+        "zh": "女人",
+        "uz": "ayol",
+        "tg": "зан"
+      }
+    },
+    {
+      "ko": "남자",
+      "rom": "namja",
+      "meaning": {
+        "ru": "мужчина",
+        "en": "man",
+        "zh": "男人",
+        "uz": "erkak",
+        "tg": "мард"
+      }
+    },
+    {
+      "ko": "개",
+      "rom": "gae",
+      "meaning": {
+        "ru": "собака",
+        "en": "dog",
+        "zh": "狗",
+        "uz": "it",
+        "tg": "саг"
+      }
+    },
+    {
+      "ko": "네",
+      "rom": "ne",
+      "meaning": {
+        "ru": "да",
+        "en": "yes",
+        "zh": "是，对",
+        "uz": "ha",
+        "tg": "ҳа"
+      }
+    },
+    {
+      "ko": "아니요",
+      "rom": "aniyo",
+      "meaning": {
+        "ru": "нет",
+        "en": "no",
+        "zh": "不，不是",
+        "uz": "yoʻq",
+        "tg": "не"
+      }
+    },
+    {
+      "ko": "노래",
+      "rom": "norae",
+      "meaning": {
+        "ru": "песня",
+        "en": "song",
+        "zh": "歌",
+        "uz": "qoʻshiq",
+        "tg": "суруд"
+      }
+    },
+    {
+      "ko": "시계",
+      "rom": "sigye",
+      "meaning": {
+        "ru": "часы",
+        "en": "clock, watch",
+        "zh": "钟表",
+        "uz": "soat",
+        "tg": "соат"
+      },
+      "note": {
+        "ru": "читается [시게]",
+        "en": "pronounced [시게]",
+        "zh": "读作 [시게]",
+        "uz": "[시게] deb oʻqiladi",
+        "tg": "[시게] хонда мешавад"
+      }
+    },
+    {
+      "ko": "지도",
+      "rom": "jido",
+      "meaning": {
+        "ru": "карта",
+        "en": "map",
+        "zh": "地图",
+        "uz": "xarita",
+        "tg": "харита"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "ㄱ ㄷ ㅂ ㅈ: глухие в начале, звонкие внутри",
+          "en": "ㄱ ㄷ ㅂ ㅈ: voiceless at the start, voiced inside",
+          "zh": "ㄱ ㄷ ㅂ ㅈ：词首清，词中浊",
+          "uz": "ㄱ ㄷ ㅂ ㅈ: boshida jarangsiz, ichida jarangli",
+          "tg": "ㄱ ㄷ ㅂ ㅈ: дар аввал бесадо, дар дарун садонок"
+        },
+        "body": {
+          "ru": "Эти четыре согласные — <b>слабые</b>: произносятся мягко, с лёгким выдохом. <b>В начале слова</b> звучат почти глухо, что-то среднее между «к/г», «т/д», «п/б», «ч/дж». <b>Между гласными</b> и после ㄴ ㅁ ㄹ ㅇ становятся звонкими: 고기 [gogi], 바다 [bada], 지도 [jido]. Поэтому в латинице одно и то же ㄱ пишут то k, то g. <b>ㄱ</b> — задняя часть языка касается нёба. <b>ㄷ</b> — кончик языка за верхними зубами. <b>ㅂ</b> — губы сомкнуты. <b>ㅈ</b> — язык прижат к нёбу, как в мягком «ч».",
+          "en": "These four are <b>lax</b> consonants, said softly with a light puff of air. <b>At the start of a word</b> they sound nearly voiceless, between k/g, t/d, p/b, ch/j. <b>Between vowels</b> and after ㄴ ㅁ ㄹ ㅇ they become voiced: 고기 [gogi], 바다 [bada], 지도 [jido]. That’s why the same ㄱ is spelled k or g in romanization. <b>ㄱ</b>: back of the tongue on the soft palate. <b>ㄷ</b>: tongue tip behind the upper teeth. <b>ㅂ</b>: lips closed. <b>ㅈ</b>: tongue pressed to the palate, like a soft “ch”.",
+          "zh": "这四个是<b>松音</b>，发音轻，带一点气。<b>在词首</b>听起来接近清音，介于 k/g、t/d、p/b、ch/j 之间。<b>在两个元音之间</b>以及 ㄴ ㅁ ㄹ ㅇ 后面会变成浊音：고기 [gogi]、바다 [bada]、지도 [jido]。所以同一个 ㄱ 在拉丁转写里有时写 k，有时写 g。<b>ㄱ</b>：舌根贴软腭。<b>ㄷ</b>：舌尖抵上齿背。<b>ㅂ</b>：双唇闭合。<b>ㅈ</b>：舌面贴硬腭，像轻的 ch。",
+          "uz": "Bu toʻrt undosh <b>yumshoq</b>: yengil nafas bilan aytiladi. <b>Soʻz boshida</b> deyarli jarangsiz (k/g, t/d, p/b, ch/j oraligʻida). <b>Unlilar orasida</b> jarangli: 고기 [gogi], 바다 [bada], 지도 [jido].",
+          "tg": "Ин чор ҳамсадо <b>нарм</b> мебошанд. <b>Дар аввали калима</b> қариб бесадо (байни к/г, т/д, п/б, ч/ҷ). <b>Байни садонокҳо</b> садонок мешаванд: 고기 [gogi], 바다 [bada], 지도 [jido]."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㅅ и ㅎ",
+          "en": "ㅅ and ㅎ",
+          "zh": "ㅅ 和 ㅎ",
+          "uz": "ㅅ va ㅎ",
+          "tg": "ㅅ ва ㅎ"
+        },
+        "body": {
+          "ru": "<b>ㅅ s</b> — мягкое «с» с лёгким выдохом. Перед ㅣ и гласными с «й» (ㅑ ㅕ ㅛ ㅠ) звучит как мягкое «щ»: 시 [ɕi] — почти «щи». <b>ㅎ h</b> — лёгкий выдох из горла, как будто дышите на стекло. Между гласными и после ㄴ ㅁ ㄹ ㅇ часто почти пропадает (подробнее в уроке 0.5).",
+          "en": "<b>ㅅ s</b>: a soft “s” with a light breath. Before ㅣ and the y-vowels (ㅑ ㅕ ㅛ ㅠ) it sounds like “sh”: 시 is close to “she”. <b>ㅎ h</b>: a gentle breath from the throat, as if fogging a window. Between vowels and after ㄴ ㅁ ㄹ ㅇ it often almost disappears (more in lesson 0.5).",
+          "zh": "<b>ㅅ s</b>：轻柔的 s，带一点气。在 ㅣ 和带 y 的元音（ㅑ ㅕ ㅛ ㅠ）前面，舌面抬起，读成接近 sh 的音：시。<b>ㅎ h</b>：从喉咙轻轻呼气，像对着玻璃哈气。在元音之间以及 ㄴ ㅁ ㄹ ㅇ 后面常常几乎听不见（0.5课详细讲）。",
+          "uz": "<b>ㅅ s</b> — yumshoq «s». ㅣ va «y»li unlilar oldida «sh»ga yaqin: 시. <b>ㅎ h</b> — tomoqdan yengil nafas, unlilar orasida deyarli yoʻqoladi.",
+          "tg": "<b>ㅅ s</b> — «с»-и нарм. Пеш аз ㅣ ва садонокҳои «й» ба «ш» наздик: 시. <b>ㅎ h</b> — нафаси сабук аз гулӯ, байни садонокҳо қариб гум мешавад."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㅑ ㅕ ㅛ ㅠ: вторая чёрточка = «й»",
+          "en": "ㅑ ㅕ ㅛ ㅠ: a second stroke adds “y”",
+          "zh": "ㅑ ㅕ ㅛ ㅠ：多一笔就加 y",
+          "uz": "ㅑ ㅕ ㅛ ㅠ: ikkinchi chiziq = «y»",
+          "tg": "ㅑ ㅕ ㅛ ㅠ: хати дуюм = «й»"
+        },
+        "body": {
+          "ru": "Добавьте к гласной вторую чёрточку — и впереди появится «й»: ㅏ→<b>ㅑ ya</b> («я»), ㅓ→<b>ㅕ yeo</b> («йо», губы не округлять), ㅗ→<b>ㅛ yo</b> («йо», губы трубочкой), ㅜ→<b>ㅠ yu</b> («ю»). Пару ㅕ / ㅛ различают так же, как ㅓ / ㅗ: только губами.",
+          "en": "Add a second stroke and a “y” appears in front: ㅏ→<b>ㅑ ya</b>, ㅓ→<b>ㅕ yeo</b> (“yuh”, lips unrounded), ㅗ→<b>ㅛ yo</b> (lips rounded), ㅜ→<b>ㅠ yu</b> (“you”). Tell ㅕ from ㅛ the same way as ㅓ from ㅗ: by the lips only.",
+          "zh": "给元音多加一笔，前面就多了一个 y：ㅏ→<b>ㅑ ya</b>，ㅓ→<b>ㅕ yeo</b>（嘴唇不圆），ㅗ→<b>ㅛ yo</b>（嘴唇收圆），ㅜ→<b>ㅠ yu</b>。ㅕ 和 ㅛ 的区别跟 ㅓ 和 ㅗ 一样：只看嘴唇圆不圆。",
+          "uz": "Unliga ikkinchi chiziq qoʻshilsa, oldidan «y» paydo boʻladi: ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu.",
+          "tg": "Ба садонок хати дуюм илова кунед — пешаш «й» пайдо мешавад: ㅑ ya, ㅕ yeo, ㅛ yo, ㅠ yu."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㅐ и ㅔ: два «э»",
+          "en": "ㅐ and ㅔ: two ways to write “e”",
+          "zh": "ㅐ 和 ㅔ：两个“e”",
+          "uz": "ㅐ va ㅔ: ikki «e»",
+          "tg": "ㅐ ва ㅔ: ду «э»"
+        },
+        "body": {
+          "ru": "<b>ㅐ ae</b> и <b>ㅔ e</b> когда-то звучали по-разному (ㅐ — шире), но в современной речи оба — «э», как в слове «это». Различать их приходится по написанию: 개 «собака» и 게 «краб» звучат одинаково. С «й»: <b>ㅒ yae</b> и <b>ㅖ ye</b> — «е» (йэ), например 예 «да».",
+          "en": "<b>ㅐ ae</b> and <b>ㅔ e</b> used to differ (ㅐ was more open), but today both sound like “e” in “bed”. You tell them apart by spelling: 개 “dog” and 게 “crab” sound the same. With “y”: <b>ㅒ yae</b> and <b>ㅖ ye</b>, as in 예 “yes”.",
+          "zh": "<b>ㅐ ae</b> 和 <b>ㅔ e</b> 过去发音不同（ㅐ 嘴张得更大），现在都读 e。只能靠拼写区分：개“狗”和 게“螃蟹”读音一样。加 y：<b>ㅒ yae</b> 和 <b>ㅖ ye</b>，比如 예“是的”。",
+          "uz": "<b>ㅐ ae</b> va <b>ㅔ e</b> hozir ikkalasi ham «e». Imlo boʻyicha ajratiladi: 개 «it», 게 «qisqichbaqa». «y» bilan: ㅒ yae, ㅖ ye.",
+          "tg": "<b>ㅐ ae</b> ва <b>ㅔ e</b> ҳоло ҳар ду «э». Аз рӯи имло фарқ мекунанд: 개 «саг», 게 «харчанг». Бо «й»: ㅒ yae, ㅖ ye."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "ㄱ k / g",
+          "examples": "가방 · 고기",
+          "label": {
+            "ru": "между «к» и «г»; внутри слова — «г»",
+            "en": "between k and g; g inside a word",
+            "zh": "介于 k 和 g 之间，词中读 g",
+            "uz": "«k» va «g» oraligʻida",
+            "tg": "байни «к» ва «г»"
+          }
+        },
+        {
+          "form": "ㄷ t / d",
+          "examples": "바다 · 지도",
+          "label": {
+            "ru": "между «т» и «д»; внутри — «д»",
+            "en": "between t and d; d inside a word",
+            "zh": "介于 t 和 d 之间，词中读 d",
+            "uz": "«t» va «d» oraligʻida",
+            "tg": "байни «т» ва «д»"
+          }
+        },
+        {
+          "form": "ㅂ p / b",
+          "examples": "바다 · 아버지",
+          "label": {
+            "ru": "между «п» и «б»; внутри — «б»",
+            "en": "between p and b; b inside a word",
+            "zh": "介于 p 和 b 之间，词中读 b",
+            "uz": "«p» va «b» oraligʻida",
+            "tg": "байни «п» ва «б»"
+          }
+        },
+        {
+          "form": "ㅈ ch / j",
+          "examples": "저 · 남자",
+          "label": {
+            "ru": "мягкое «ч»; внутри — «дж»",
+            "en": "a soft ch; j inside a word",
+            "zh": "轻的 ch，词中读 j",
+            "uz": "yumshoq «ch»; ichida «j»",
+            "tg": "«ч»-и нарм; дар дарун «ҷ»"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "ㅅ s",
+          "examples": "사람 · 시계",
+          "label": {
+            "ru": "«с»; перед ㅣ — мягкое «щ»",
+            "en": "“s”; before ㅣ it’s close to “sh”",
+            "zh": "s；在 ㅣ 前接近 sh",
+            "uz": "«s»; ㅣ oldida «sh»",
+            "tg": "«с»; пеш аз ㅣ «ш»"
+          }
+        },
+        {
+          "form": "ㅎ h",
+          "examples": "하나 · 휴지",
+          "label": {
+            "ru": "лёгкий выдох, как англ. h",
+            "en": "a soft breath, like h in “hat”",
+            "zh": "从喉咙轻轻呼气",
+            "uz": "yengil «h»",
+            "tg": "«ҳ»-и сабук"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "ㅑ ya",
+          "examples": "야구 · 야",
+          "label": {
+            "ru": "как «я»",
+            "en": "like “ya” in “yard”",
+            "zh": "y + ㅏ",
+            "uz": "«ya» kabi",
+            "tg": "мисли «я»"
+          }
+        },
+        {
+          "form": "ㅕ yeo",
+          "examples": "여기 · 여자",
+          "label": {
+            "ru": "«йо», губы не округлять",
+            "en": "“yuh”, lips unrounded",
+            "zh": "y + ㅓ，嘴唇不圆",
+            "uz": "«yo», lablar yumaloq emas",
+            "tg": "«йо», лабҳо мудаввар не"
+          }
+        },
+        {
+          "form": "ㅛ yo",
+          "examples": "요리 · 아니요",
+          "label": {
+            "ru": "«йо», губы трубочкой",
+            "en": "“yo” with rounded lips",
+            "zh": "y + ㅗ，嘴唇收圆",
+            "uz": "«yo», lablar yumaloq",
+            "tg": "«йо», лабҳо мудаввар"
+          }
+        },
+        {
+          "form": "ㅠ yu",
+          "examples": "우유 · 휴지",
+          "label": {
+            "ru": "как «ю»",
+            "en": "like “you”",
+            "zh": "y + ㅜ",
+            "uz": "«yu» kabi",
+            "tg": "мисли «ю»"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "ㅐ ae",
+          "examples": "개 · 노래",
+          "label": {
+            "ru": "«э», как в «это»",
+            "en": "“e” as in “bed”",
+            "zh": "读 e",
+            "uz": "«e»",
+            "tg": "«э»"
+          }
+        },
+        {
+          "form": "ㅔ e",
+          "examples": "네 · 게",
+          "label": {
+            "ru": "тоже «э»: различаем по написанию",
+            "en": "also “e”: only the spelling differs",
+            "zh": "也读 e，只是写法不同",
+            "uz": "ham «e»",
+            "tg": "ҳам «э»"
+          }
+        },
+        {
+          "form": "ㅖ ye",
+          "examples": "예 · 시계",
+          "label": {
+            "ru": "«е» (йэ); после согласной часто просто «э»",
+            "en": "“ye”; after a consonant often just “e”",
+            "zh": "读 ye，在辅音后常读 e",
+            "uz": "«ye»",
+            "tg": "«е»"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "가 다 바 자 사 하",
+        "rom": "ga da ba ja sa ha",
+        "tr": {
+          "ru": "шесть новых согласных с ㅏ",
+          "en": "the six new consonants with ㅏ",
+          "zh": "六个新辅音配 ㅏ",
+          "uz": "yangi undoshlar ㅏ bilan",
+          "tg": "ҳамсадоҳои нав бо ㅏ"
+        }
+      },
+      {
+        "ko": "고기 · 바다 · 지도",
+        "rom": "gogi · bada · jido",
+        "tr": {
+          "ru": "мясо · море · карта",
+          "en": "meat · sea · map",
+          "zh": "肉 · 大海 · 地图",
+          "uz": "goʻsht · dengiz · xarita",
+          "tg": "гӯшт · баҳр · харита"
+        }
+      },
+      {
+        "ko": "사 · 서 · 시",
+        "rom": "sa · seo · si",
+        "tr": {
+          "ru": "ㅅ перед ㅣ мягче: «щи»",
+          "en": "ㅅ before ㅣ sounds like “shi”",
+          "zh": "ㅅ 在 ㅣ 前读得像 shi",
+          "uz": "ㅣ oldida ㅅ — «shi»",
+          "tg": "ㅅ пеш аз ㅣ — «ши»"
+        }
+      },
+      {
+        "ko": "야 여 요 유",
+        "rom": "ya yeo yo yu",
+        "tr": {
+          "ru": "четыре гласные с «й»",
+          "en": "four y-vowels",
+          "zh": "四个带 y 的元音",
+          "uz": "toʻrt «y»li unli",
+          "tg": "чор садоноки «й»"
+        }
+      },
+      {
+        "ko": "개 · 게 · 네",
+        "rom": "gae · ge · ne",
+        "tr": {
+          "ru": "собака · краб · да",
+          "en": "dog · crab · yes",
+          "zh": "狗 · 螃蟹 · 是",
+          "uz": "it · qisqichbaqa · ha",
+          "tg": "саг · харчанг · ҳа"
+        }
+      },
+      {
+        "ko": "여자 · 남자 · 사람",
+        "rom": "yeoja · namja · saram",
+        "tr": {
+          "ru": "женщина · мужчина · человек",
+          "en": "woman · man · person",
+          "zh": "女人 · 男人 · 人",
+          "uz": "ayol · erkak · odam",
+          "tg": "зан · мард · одам"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__방",
+        "options": [
+          "가",
+          "다",
+          "바"
+        ],
+        "answer": "가",
+        "why": {
+          "ru": "ㄱ в начале: 가방 [gabang] «сумка»",
+          "en": "ㄱ at the start: 가방 [gabang] “bag”",
+          "zh": "词首 ㄱ：가방 [gabang]“包”",
+          "uz": "가방 «sumka»",
+          "tg": "가방 «халта»"
+        },
+        "hint": {
+          "ru": "сумка · gabang",
+          "en": "bag · gabang",
+          "zh": "包 · gabang",
+          "uz": "sumka · gabang",
+          "tg": "халта · gabang"
+        }
+      },
+      {
+        "question": "바__",
+        "options": [
+          "다",
+          "라",
+          "자"
+        ],
+        "answer": "다",
+        "why": {
+          "ru": "ㄷ между гласными звонкое: 바다 [bada] «море»",
+          "en": "ㄷ between vowels is voiced: 바다 [bada] “sea”",
+          "zh": "元音之间 ㄷ 读浊音：바다 [bada]“大海”",
+          "uz": "바다 «dengiz»",
+          "tg": "바다 «баҳр»"
+        },
+        "hint": {
+          "ru": "море · bada",
+          "en": "sea · bada",
+          "zh": "大海 · bada",
+          "uz": "dengiz · bada",
+          "tg": "баҳр · bada"
+        }
+      },
+      {
+        "question": "__람",
+        "options": [
+          "사",
+          "하",
+          "자"
+        ],
+        "answer": "사",
+        "why": {
+          "ru": "ㅅ — «с»: 사람 [saram] «человек»",
+          "en": "ㅅ = s: 사람 [saram] “person”",
+          "zh": "ㅅ 读 s：사람 [saram]“人”",
+          "uz": "사람 «odam»",
+          "tg": "사람 «одам»"
+        },
+        "hint": {
+          "ru": "человек · saram",
+          "en": "person · saram",
+          "zh": "人 · saram",
+          "uz": "odam · saram",
+          "tg": "одам · saram"
+        }
+      },
+      {
+        "question": "우__",
+        "options": [
+          "유",
+          "우",
+          "요"
+        ],
+        "answer": "유",
+        "why": {
+          "ru": "ㅠ — «ю»: 우유 [uyu] «молоко»",
+          "en": "ㅠ = yu: 우유 [uyu] “milk”",
+          "zh": "ㅠ 读 yu：우유 [uyu]“牛奶”",
+          "uz": "우유 «sut»",
+          "tg": "우유 «шир»"
+        },
+        "hint": {
+          "ru": "молоко · uyu",
+          "en": "milk · uyu",
+          "zh": "牛奶 · uyu",
+          "uz": "sut · uyu",
+          "tg": "шир · uyu"
+        }
+      },
+      {
+        "question": "여__",
+        "options": [
+          "기",
+          "지",
+          "리"
+        ],
+        "answer": "기",
+        "why": {
+          "ru": "ㄱ между гласными — «г»: 여기 [yeogi] «здесь»",
+          "en": "ㄱ between vowels is g: 여기 [yeogi] “here”",
+          "zh": "元音之间 ㄱ 读 g：여기 [yeogi]“这里”",
+          "uz": "여기 «bu yerda»",
+          "tg": "여기 «ин ҷо»"
+        },
+        "hint": {
+          "ru": "здесь · yeogi",
+          "en": "here · yeogi",
+          "zh": "这里 · yeogi",
+          "uz": "bu yer · yeogi",
+          "tg": "ин ҷо · yeogi"
+        }
+      },
+      {
+        "question": "노__",
+        "options": [
+          "래",
+          "라",
+          "러"
+        ],
+        "answer": "래",
+        "why": {
+          "ru": "ㅐ — «э»: 노래 [norae] «песня»",
+          "en": "ㅐ = e: 노래 [norae] “song”",
+          "zh": "ㅐ 读 e：노래 [norae]“歌”",
+          "uz": "노래 «qoʻshiq»",
+          "tg": "노래 «суруд»"
+        },
+        "hint": {
+          "ru": "песня · norae",
+          "en": "song · norae",
+          "zh": "歌 · norae",
+          "uz": "qoʻshiq · norae",
+          "tg": "суруд · norae"
+        }
+      },
+      {
+        "question": "남__",
+        "options": [
+          "자",
+          "사",
+          "다"
+        ],
+        "answer": "자",
+        "why": {
+          "ru": "ㅈ после ㅁ звонкое «дж»: 남자 [namja] «мужчина»",
+          "en": "ㅈ after ㅁ is a voiced j: 남자 [namja] “man”",
+          "zh": "ㅁ 后的 ㅈ 读浊音 j：남자 [namja]“男人”",
+          "uz": "남자 «erkak»",
+          "tg": "남자 «мард»"
+        },
+        "hint": {
+          "ru": "мужчина · namja",
+          "en": "man · namja",
+          "zh": "男人 · namja",
+          "uz": "erkak · namja",
+          "tg": "мард · namja"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "가방 · 고기 · 바다",
+      "rom": "gabang · gogi · bada",
+      "tr": {
+        "ru": "сумка · мясо · море",
+        "en": "bag · meat · sea",
+        "zh": "包 · 肉 · 大海",
+        "uz": "sumka · goʻsht · dengiz",
+        "tg": "халта · гӯшт · баҳр"
+      },
+      "note": {
+        "ru": "ㄱ ㄷ между гласными звонкие: [gogi], [bada].",
+        "en": "ㄱ ㄷ between vowels are voiced: [gogi], [bada].",
+        "zh": "元音之间 ㄱ ㄷ 读浊音：[gogi]、[bada]。",
+        "uz": "Unlilar orasida jarangli.",
+        "tg": "Байни садонокҳо садонок."
+      }
+    },
+    {
+      "ko": "사람 · 시계 · 여자",
+      "rom": "saram · sigye · yeoja",
+      "tr": {
+        "ru": "человек · часы · женщина",
+        "en": "person · clock · woman",
+        "zh": "人 · 钟表 · 女人",
+        "uz": "odam · soat · ayol",
+        "tg": "одам · соат · зан"
+      },
+      "note": {
+        "ru": "시 звучит мягко, почти «щи».",
+        "en": "시 sounds soft, close to “shi”.",
+        "zh": "시 读得软，接近 shi。",
+        "uz": "시 — yumshoq «shi».",
+        "tg": "시 — «ши»-и нарм."
+      }
+    },
+    {
+      "ko": "하나 · 남자 · 노래",
+      "rom": "hana · namja · norae",
+      "tr": {
+        "ru": "один · мужчина · песня",
+        "en": "one · man · song",
+        "zh": "一 · 男人 · 歌",
+        "uz": "bir · erkak · qoʻshiq",
+        "tg": "як · мард · суруд"
+      }
+    },
+    {
+      "ko": "우유 · 요리 · 여기",
+      "rom": "uyu · yori · yeogi",
+      "tr": {
+        "ru": "молоко · блюдо · здесь",
+        "en": "milk · dish · here",
+        "zh": "牛奶 · 料理 · 这里",
+        "uz": "sut · taom · bu yer",
+        "tg": "шир · таом · ин ҷо"
+      },
+      "note": {
+        "ru": "ㅛ — губы трубочкой, ㅕ — без округления.",
+        "en": "ㅛ with rounded lips, ㅕ without.",
+        "zh": "ㅛ 嘴唇收圆，ㅕ 不圆。",
+        "uz": "ㅛ yumaloq, ㅕ yumaloq emas.",
+        "tg": "ㅛ мудаввар, ㅕ не."
+      }
+    },
+    {
+      "ko": "개 · 네",
+      "rom": "gae · ne",
+      "tr": {
+        "ru": "собака · да",
+        "en": "dog · yes",
+        "zh": "狗 · 是",
+        "uz": "it · ha",
+        "tg": "саг · ҳа"
+      },
+      "note": {
+        "ru": "ㅐ и ㅔ звучат одинаково: «кэ», «нэ».",
+        "en": "ㅐ and ㅔ sound the same.",
+        "zh": "ㅐ 和 ㅔ 读音一样。",
+        "uz": "ㅐ va ㅔ bir xil.",
+        "tg": "ㅐ ва ㅔ якхела."
+      }
+    },
+    {
+      "ko": "여기 바다!",
+      "rom": "Yeogi bada!",
+      "tr": {
+        "ru": "Вот и море!",
+        "en": "Here’s the sea!",
+        "zh": "这里就是大海！",
+        "uz": "Mana dengiz!",
+        "tg": "Ана баҳр!"
+      }
+    },
+    {
+      "ko": "우리 개 이름",
+      "rom": "uri gae ireum",
+      "tr": {
+        "ru": "кличка нашей собаки",
+        "en": "our dog’s name",
+        "zh": "我们家狗的名字",
+        "uz": "itimizning ismi",
+        "tg": "номи саги мо"
+      }
+    },
+    {
+      "ko": "어디? 여기!",
+      "rom": "Eodi? Yeogi!",
+      "tr": {
+        "ru": "Где? Здесь!",
+        "en": "Where? Here!",
+        "zh": "哪里？这里！",
+        "uz": "Qayerda? Shu yerda!",
+        "tg": "Куҷо? Ин ҷо!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이, 여기!",
+        "rom": "Riwei, yeogi!",
+        "tr": {
+          "ru": "Ли Вэй, я здесь!",
+          "en": "Li Wei, over here!",
+          "zh": "李伟，这边！",
+          "uz": "Li Vey, shu yerda!",
+          "tg": "Ли Вей, ин ҷо!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 네! 여기 어디예요?",
+        "rom": "A, ne! Yeogi eodiyeyo?",
+        "tr": {
+          "ru": "А, да! Где мы?",
+          "en": "Oh, hi! Where are we?",
+          "zh": "啊，来了！这是哪儿？",
+          "uz": "Ha! Bu yer qayer?",
+          "tg": "Ҳа! Ин ҷо куҷост?"
+        },
+        "note": {
+          "ru": "예요 / 이에요 — «это …». Подробно в уроке 1.",
+          "en": "예요 / 이에요 means “it is …”. Explained in lesson 1.",
+          "zh": "예요 / 이에요 意思是“是……”，第1课详细讲。",
+          "uz": "예요 — «bu …», 1-darsda.",
+          "tg": "예요 — «ин …», дар дарси 1."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "부산 바다예요.",
+        "rom": "Busan badayeyo.",
+        "tr": {
+          "ru": "Это море в Пусане.",
+          "en": "This is the sea in Busan.",
+          "zh": "这是釜山的海。",
+          "uz": "Bu Pusan dengizi.",
+          "tg": "Ин баҳри Пусан."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "우아! 바다!",
+        "rom": "Ua! Bada!",
+        "tr": {
+          "ru": "Ух ты! Море!",
+          "en": "Wow! The sea!",
+          "zh": "哇！大海！",
+          "uz": "Voy! Dengiz!",
+          "tg": "Вой! Баҳр!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "저 개 이름은?",
+        "rom": "Jeo gae ireumeun?",
+        "tr": {
+          "ru": "А как зовут вон ту собаку?",
+          "en": "And what’s that dog’s name?",
+          "zh": "那只狗叫什么？",
+          "uz": "Anovi itning ismi-chi?",
+          "tg": "Номи он саг чист?"
+        },
+        "note": {
+          "ru": "저 — здесь «тот, вон тот». А ещё 저 — вежливое «я».",
+          "en": "저 here means “that (over there)”; 저 is also a polite “I”.",
+          "zh": "这里的 저 是“那个”，저 也是谦称“我”。",
+          "uz": "저 — «anavi»; yana «men».",
+          "tg": "저 — «он»; инчунин «ман»."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 나도 몰라요.",
+        "rom": "Haha, nado mollayo.",
+        "tr": {
+          "ru": "Ха-ха, я тоже не знаю.",
+          "en": "Haha, I don’t know either.",
+          "zh": "哈哈，我也不知道。",
+          "uz": "Ha-ha, men ham bilmayman.",
+          "tg": "Ҳа-ҳа, ман ҳам намедонам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 이름 — 바다!",
+        "rom": "Geureom ireum — Bada!",
+        "tr": {
+          "ru": "Тогда назовём её «Бада» — «море»!",
+          "en": "Then let’s call it Bada, “sea”!",
+          "zh": "那就叫它“大海”吧！",
+          "uz": "Unda ismi — «Bada»!",
+          "tg": "Пас номаш — «Бада»!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "ㅂㅈㄷㄱㅅ ㅛㅕㅑㅐㅔ",
+    "fact": {
+      "ru": "Так выглядит верхний ряд корейской клавиатуры. В раскладке 두벌식 все согласные под левой рукой, все гласные — под правой. Слоги-квадраты компьютер собирает сам: нажимаете ㅎ, ㅏ, ㄴ — и получаете 한.",
+      "en": "This is the top row of a Korean keyboard. In the standard 두벌식 layout all consonants are under the left hand and all vowels under the right. The computer builds the blocks itself: type ㅎ, ㅏ, ㄴ and you get 한.",
+      "zh": "这是韩文键盘的第一排。标准的“两套式”（두벌식）键盘上，辅音都在左手，元音都在右手。电脑会自动拼成方块：依次按 ㅎ、ㅏ、ㄴ 就得到 한。",
+      "uz": "Bu koreys klaviaturasining yuqori qatori: undoshlar chap qoʻl ostida, unlilar — oʻngda. ㅎ, ㅏ, ㄴ bosilsa 한 chiqadi.",
+      "tg": "Ин сатри болоии клавиатураи кореягӣ: ҳамсадоҳо зери дасти чап, садонокҳо — рост. ㅎ, ㅏ, ㄴ — ва 한 пайдо мешавад."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Прочитайте вслух все 18 слов, закрыв латиницу. Найдите в них три слова, где ㄱ ㄷ ㅂ ㅈ звучат звонко, и запишите их. Попробуйте набрать 바다 и 우유 на корейской раскладке телефона.",
+      "en": "Read all 18 words aloud with the romanization covered. Find three words where ㄱ ㄷ ㅂ ㅈ are voiced and write them down. Try typing 바다 and 우유 on a Korean phone keyboard.",
+      "zh": "遮住拉丁字母，把18个词大声读一遍。找出三个 ㄱ ㄷ ㅂ ㅈ 读浊音的词写下来。试着在手机韩文键盘上打出 바다 和 우유。",
+      "uz": "18 soʻzni oʻqing. ㄱ ㄷ ㅂ ㅈ jarangli eshitiladigan uchta soʻzni yozing.",
+      "tg": "18 калимаро хонед. Се калимаеро, ки ㄱ ㄷ ㅂ ㅈ садонок мешаванд, нависед."
+    },
+    "summary": [
+      {
+        "ru": "Читаю ㄱ ㄷ ㅂ ㅈ и знаю: в начале слова глухо, между гласными звонко",
+        "en": "I can read ㄱ ㄷ ㅂ ㅈ: voiceless at the start, voiced between vowels",
+        "zh": "会读 ㄱ ㄷ ㅂ ㅈ：词首清，元音之间浊",
+        "uz": "ㄱ ㄷ ㅂ ㅈ ni oʻqiyman",
+        "tg": "ㄱ ㄷ ㅂ ㅈ-ро мехонам"
+      },
+      {
+        "ru": "Читаю ㅅ и ㅎ; знаю, что 시 звучит мягко",
+        "en": "I can read ㅅ and ㅎ; I know 시 sounds soft",
+        "zh": "会读 ㅅ 和 ㅎ，知道 시 读得软",
+        "uz": "ㅅ va ㅎ ni oʻqiyman",
+        "tg": "ㅅ ва ㅎ-ро мехонам"
+      },
+      {
+        "ru": "Читаю ㅑ ㅕ ㅛ ㅠ: вторая чёрточка = «й»",
+        "en": "I can read ㅑ ㅕ ㅛ ㅠ: the extra stroke = “y”",
+        "zh": "会读 ㅑ ㅕ ㅛ ㅠ：多一笔就是 y",
+        "uz": "ㅑ ㅕ ㅛ ㅠ ni oʻqiyman",
+        "tg": "ㅑ ㅕ ㅛ ㅠ-ро мехонам"
+      },
+      {
+        "ru": "Знаю, что ㅐ и ㅔ звучат одинаково",
+        "en": "I know ㅐ and ㅔ sound the same",
+        "zh": "知道 ㅐ 和 ㅔ 读音相同",
+        "uz": "ㅐ va ㅔ bir xil eshitiladi",
+        "tg": "ㅐ ва ㅔ якхела садо медиҳанд"
+      },
+      {
+        "ru": "Скажу: 네, 아니요, 여기, 어디",
+        "en": "I can say: 네, 아니요, 여기, 어디",
+        "zh": "会说：네、아니요、여기、어디",
+        "uz": "Ayta olaman: 네, 아니요, 여기, 어디",
+        "tg": "Гуфта метавонам: 네, 아니요, 여기, 어디"
+      }
+    ]
+  }
+}

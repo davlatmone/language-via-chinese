@@ -2,7 +2,7 @@
 // Выжимка блока на одном листе A4: все слова, таблица грамматики и ключевые фразы. Печать или «Сохранить как PDF».
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
-import { type Review } from '../lib/data';
+import { stripNum, type Review } from '../lib/data';
 
 interface Props { lang: Lang; review: Review; mode: 'via' | 'learn' }
 const { lang, review: r, mode } = Astro.props;
@@ -11,6 +11,7 @@ const base = (via ? 'via-chinese' : 'learn') + '/korean';
 const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const info = langInfo(lang);
+const col = (k: 'pat' | 'mean' | 'ex') => (r.tableCols?.[k] ? A(r.tableCols[k]) : t('x6_tbl_' + k));
 const title = `${A(r.title)} · ${t('site')}`;
 ---
 <!doctype html>
@@ -72,7 +73,7 @@ const title = `${A(r.title)} · ${t('site')}`;
 
     <h2>{A(r.blockTitles.gram)}</h2>
     <table>
-      <thead><tr><th>{t('x6_tbl_pat')}</th><th>{t('x6_tbl_mean')}</th><th>{t('x6_tbl_ex')}</th>{via && <th>中文</th>}<th>#</th></tr></thead>
+      <thead><tr><th>{col('pat')}</th><th>{col('mean')}</th><th>{col('ex')}</th>{via && <th>中文</th>}<th>#</th></tr></thead>
       <tbody>{r.grammarTable.map((g) => <tr><td class="k ko">{g.pattern}</td><td>{A(g.meaning)}</td><td class="ko">{g.example}</td>{via && <td>{g.zh}</td>}<td>{g.lesson}</td></tr>)}</tbody>
     </table>
 
@@ -80,7 +81,7 @@ const title = `${A(r.title)} · ${t('site')}`;
     <div class="words">
       {r.lessons.map((l) => (
         <>
-          <div class="lh">{l.number}. {A(l.title).replace(/^[^.]*\.\s*/, '').replace(/^第\d+课\s*·\s*/, '')}</div>
+          <div class="lh">{l.number}. {stripNum(A(l.title))}</div>
           {l.words.map((w: any) => (
             <div class="w"><span class="k ko">{w.ko}</span>{via && w.trad && <span class="tc">{w.trad}</span>}<span class="m">{A(w.meaning)}</span></div>
           ))}

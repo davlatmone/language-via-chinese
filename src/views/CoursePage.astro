@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
 import PageHead from '../components/PageHead.astro';
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
-import { koreanCourse, courseItem, totalMinutes } from '../lib/data';
+import { koreanCourse, courseItem, totalMinutes, topicsFor } from '../lib/data';
 
 interface Props { lang: Lang; mode: 'via' | 'learn' }
 const { lang, mode } = Astro.props;
@@ -11,16 +11,18 @@ const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
 const t = useT(lang);
 // заголовок по режиму: через китайский — название курса, обычный — «с нуля»
 const title = mode === 'via' ? loc(koreanCourse.title, lang) : t('learn_title');
-const topics = koreanCourse.topics.map((tp: any) => {
+// блок 0 «Хангыль и звуки» (track: learn) — только в обычном курсе
+const list = topicsFor(mode);
+const topics = list.map((tp: any) => {
   const lesson = tp.lesson ? courseItem(tp.lesson) : undefined;
   return { ...tp, lesson, name: lesson ? loc(lesson.title, lang) : `${t('lesson_n')} ${tp.number}. ${loc(tp.title, lang)}` };
 });
-const n = koreanCourse.topics.length;
+const n = list.length;
 const forms = t('l_forms') as Record<string, string>;
 const word = forms[new Intl.PluralRules(langInfo(lang).locale).select(n)] || forms.other;
 const stats = `${n} ${word} · 60 ${t('min')} · ${t('level_line')}`;
 const first = topics.find((x: any) => x.lesson && x.status === 'ready')?.lesson;
-const shown = koreanCourse.topics.slice(0, 3);
+const shown = list.slice(0, 3);
 const rest = n - shown.length;
 ---
 <Base lang={lang} title={title} description={t('course_p')} path={base} canonical="via-chinese/korean" nav="course">

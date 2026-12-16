@@ -1,0 +1,1160 @@
+{
+  "id": "lesson-0-1",
+  "slug": "lesson-0-1",
+  "number": 0.1,
+  "status": "ready",
+  "track": "learn",
+  "hz": "ㅏㅓㅗ",
+  "title": {
+    "ru": "Урок 0.1. Гласные и ㅇ ㄴ ㅁ ㄹ",
+    "en": "Lesson 0.1. Vowels and ㅇ ㄴ ㅁ ㄹ",
+    "zh": "第0.1课 · 元音和 ㅇ ㄴ ㅁ ㄹ",
+    "uz": "0.1-dars. Unlilar va ㅇ ㄴ ㅁ ㄹ",
+    "tg": "Дарси 0.1. Садонокҳо ва ㅇ ㄴ ㅁ ㄹ"
+  },
+  "subtitle": {
+    "ru": "Как устроен хангыль: слог-квадрат, 6 основных гласных и 4 «мягкие» согласные. 16 слов, практика чтения, текст и диалог.",
+    "en": "How Hangul works: the syllable block, 6 basic vowels and 4 soft consonants. 16 words, reading practice, a text and a dialogue.",
+    "zh": "韩文是怎样构成的：方块音节、6个基本元音和4个柔和的辅音。16个单词、朗读练习、课文和对话。",
+    "uz": "Hangul qanday tuzilgan: boʻgʻin-kvadrat, 6 asosiy unli va 4 undosh. 16 soʻz, oʻqish mashqi, matn va dialog.",
+    "tg": "Хангул чӣ тавр сохта шудааст: ҳиҷои мураббаъ, 6 садоноки асосӣ ва 4 ҳамсадо. 16 калима, машқи хондан, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Разминка: что такое хангыль",
+      "en": "Warm-up: what is Hangul",
+      "zh": "热身：什么是韩文",
+      "uz": "Qizish: hangul nima",
+      "tg": "Гармкунӣ: хангул чист"
+    },
+    "gram": {
+      "ru": "Звуки и буквы: гласные и ㅇ ㄴ ㅁ ㄹ",
+      "en": "Sounds and letters: vowels and ㅇ ㄴ ㅁ ㄹ",
+      "zh": "发音和字母：元音和 ㅇ ㄴ ㅁ ㄹ",
+      "uz": "Tovush va harflar: unlilar va ㅇ ㄴ ㅁ ㄹ",
+      "tg": "Садо ва ҳарфҳо: садонокҳо ва ㅇ ㄴ ㅁ ㄹ"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Хангыль придумали так, чтобы его можно было выучить за несколько дней. Попробуйте угадать ответы: объяснение появится сразу.",
+      "en": "Hangul was designed so that anyone could learn it in a few days. Try to guess the answers; the explanation appears right away.",
+      "zh": "韩文的设计初衷就是让人几天就能学会。试着猜猜答案，解释会马上出现。",
+      "uz": "Hangul bir necha kunda oʻrganish uchun yaratilgan. Javoblarni topishga urinib koʻring.",
+      "tg": "Хангулро тавре сохтаанд, ки дар чанд рӯз омӯхтан мумкин бошад. Ҷавобҳоро тахмин кунед."
+    },
+    "words": {
+      "ru": "Слова только из знакомых букв. Читайте сами, потом нажимайте ▶ и сверяйтесь. Латиницу можно скрыть в меню «Aa».",
+      "en": "Every word uses only letters you know. Read it yourself first, then press ▶ to check. You can hide the romanization in the “Aa” menu.",
+      "zh": "每个词都只用学过的字母。先自己读，再点 ▶ 核对。拉丁转写可以在“Aa”菜单里隐藏。",
+      "uz": "Soʻzlar faqat tanish harflardan. Avval oʻzingiz oʻqing, keyin ▶ ni bosing.",
+      "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
+    },
+    "gram": {
+      "ru": "Главная часть урока. Для каждого звука — как поставить рот и язык и на что он похож. Читайте строки вслух и сверяйтесь со звуком ▶.",
+      "en": "The core of the lesson. For each sound: how to shape your mouth and tongue, and what it resembles. Read the rows aloud and check with ▶.",
+      "zh": "本课的核心。每个音都说明嘴和舌头怎么放、听起来像什么。大声朗读每一行，再点 ▶ 核对。",
+      "uz": "Darsning asosiy qismi: har bir tovush uchun ogʻiz va til holati. Qatorlarni ovoz chiqarib oʻqing.",
+      "tg": "Қисми асосии дарс: барои ҳар садо — ҳолати даҳон ва забон. Сатрҳоро баланд хонед."
+    },
+    "text": {
+      "ru": "Короткие слова и фразы из знакомых букв. Прочитайте сами, потом послушайте.",
+      "en": "Short words and phrases made of letters you know. Read them yourself, then listen.",
+      "zh": "用学过的字母组成的短词和短句。先自己读，再听录音。",
+      "uz": "Tanish harflardan qisqa soʻz va iboralar. Avval oʻqing, keyin tinglang.",
+      "tg": "Калимаю ибораҳои кӯтоҳ аз ҳарфҳои шинос. Аввал хонед, баъд гӯш кунед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: соберите слово из слогов или наберите его хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: build each word from syllables or type it in Hangul, then take a short quiz.",
+      "zh": "不看提示，快速检测：用音节拼出单词或直接用韩文输入，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni boʻgʻinlardan yigʻing yoki hangulda yozing, soʻng qisqa test.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро аз ҳиҷоҳо ҷамъ кунед ё бо хангул нависед, баъд тести кӯтоҳ."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй показывает Минджуну фото своей семьи. Послушайте, затем сыграйте одну из ролей.",
+      "en": "Li Wei shows Minjun a photo of his family. Listen, then play one of the roles.",
+      "zh": "李伟给民俊看家人的照片。先听，再选一个角色练习。",
+      "uz": "Li Vey Minjunga oilasining suratini koʻrsatadi. Tinglang, soʻng rol oʻynang.",
+      "tg": "Ли Вей ба Минҷун акси оилаашро нишон медиҳад. Гӯш кунед, баъд нақш бозӣ кунед."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух все слова урока, закрыв латиницу. Повторение через 1, 3, 7, 14 и 30 дней закрепит буквы надолго.",
+      "en": "Read every word of the lesson aloud with the romanization covered. Reviewing after 1, 3, 7, 14 and 30 days makes the letters stick.",
+      "zh": "遮住拉丁字母，把本课所有单词大声读一遍。在第1、3、7、14、30天复习，字母记得更牢。",
+      "uz": "Lotin yozuvini yopib, darsdagi barcha soʻzlarni ovoz chiqarib oʻqing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Хатти лотиниро пӯшида, ҳамаи калимаҳои дарсро баланд хонед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Сколько букв в слоге 문?",
+        "en": "How many letters are in the syllable 문?",
+        "zh": "音节 문 由几个字母组成？",
+        "uz": "문 boʻgʻinida nechta harf bor?",
+        "tg": "Дар ҳиҷои 문 чанд ҳарф ҳаст?"
+      },
+      "options": [
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "3",
+      "why": {
+        "ru": "ㅁ + ㅜ + ㄴ: согласная, гласная и согласная внизу. Слог всегда собирается в квадрат.",
+        "en": "ㅁ + ㅜ + ㄴ: a consonant, a vowel and a consonant at the bottom. A syllable is always packed into a block.",
+        "zh": "ㅁ + ㅜ + ㄴ：辅音、元音，再加底下的辅音。音节总是拼成一个方块。",
+        "uz": "ㅁ + ㅜ + ㄴ: undosh, unli va pastdagi undosh.",
+        "tg": "ㅁ + ㅜ + ㄴ: ҳамсадо, садонок ва ҳамсадои поён."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какая буква в слоге 아 не звучит?",
+        "en": "Which letter in 아 is silent?",
+        "zh": "音节 아 里哪个字母不发音？",
+        "uz": "아 boʻgʻinida qaysi harf oʻqilmaydi?",
+        "tg": "Дар 아 кадом ҳарф талаффуз намешавад?"
+      },
+      "options": [
+        "ㅇ",
+        "ㅏ"
+      ],
+      "answer": "ㅇ",
+      "why": {
+        "ru": "ㅇ в начале слога — «пустое место»: гласная не пишется одна, ей нужна пара.",
+        "en": "ㅇ at the start of a syllable is a placeholder: a vowel is never written alone.",
+        "zh": "音节开头的 ㅇ 只占位置：元音不能单独书写。",
+        "uz": "Boʻgʻin boshidagi ㅇ — boʻsh joy belgisi.",
+        "tg": "ㅇ дар аввали ҳиҷо — ҷои холӣ."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 나?",
+        "en": "How do you read 나?",
+        "zh": "나 怎么读？",
+        "uz": "나 qanday oʻqiladi?",
+        "tg": "나 чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "na",
+        "an",
+        "ma"
+      ],
+      "answer": "na",
+      "why": {
+        "ru": "Слог читается слева направо: ㄴ [n] + ㅏ [a].",
+        "en": "Read a block left to right: ㄴ [n] + ㅏ [a].",
+        "zh": "方块从左往右读：ㄴ [n] + ㅏ [a]。",
+        "uz": "Chapdan oʻngga: ㄴ [n] + ㅏ [a].",
+        "tg": "Аз чап ба рост: ㄴ [n] + ㅏ [a]."
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "아이",
+      "rom": "ai",
+      "meaning": {
+        "ru": "ребёнок",
+        "en": "child",
+        "zh": "孩子",
+        "uz": "bola",
+        "tg": "кӯдак"
+      }
+    },
+    {
+      "ko": "오이",
+      "rom": "oi",
+      "meaning": {
+        "ru": "огурец",
+        "en": "cucumber",
+        "zh": "黄瓜",
+        "uz": "bodring",
+        "tg": "бодиринг"
+      }
+    },
+    {
+      "ko": "나",
+      "rom": "na",
+      "meaning": {
+        "ru": "я (неформально)",
+        "en": "I (casual)",
+        "zh": "我（非正式）",
+        "uz": "men (norasmiy)",
+        "tg": "ман (ғайрирасмӣ)"
+      }
+    },
+    {
+      "ko": "우리",
+      "rom": "uri",
+      "meaning": {
+        "ru": "мы; наш",
+        "en": "we; our",
+        "zh": "我们；我们的",
+        "uz": "biz; bizning",
+        "tg": "мо; аз мо"
+      }
+    },
+    {
+      "ko": "나라",
+      "rom": "nara",
+      "meaning": {
+        "ru": "страна",
+        "en": "country",
+        "zh": "国家",
+        "uz": "mamlakat",
+        "tg": "кишвар"
+      }
+    },
+    {
+      "ko": "나무",
+      "rom": "namu",
+      "meaning": {
+        "ru": "дерево",
+        "en": "tree",
+        "zh": "树",
+        "uz": "daraxt",
+        "tg": "дарахт"
+      }
+    },
+    {
+      "ko": "머리",
+      "rom": "meori",
+      "meaning": {
+        "ru": "голова; волосы",
+        "en": "head; hair",
+        "zh": "头；头发",
+        "uz": "bosh; soch",
+        "tg": "сар; мӯй"
+      }
+    },
+    {
+      "ko": "이름",
+      "rom": "ireum",
+      "meaning": {
+        "ru": "имя",
+        "en": "name",
+        "zh": "名字",
+        "uz": "ism",
+        "tg": "ном"
+      }
+    },
+    {
+      "ko": "어머니",
+      "rom": "eomeoni",
+      "meaning": {
+        "ru": "мать",
+        "en": "mother",
+        "zh": "母亲",
+        "uz": "ona",
+        "tg": "модар"
+      }
+    },
+    {
+      "ko": "엄마",
+      "rom": "eomma",
+      "meaning": {
+        "ru": "мама",
+        "en": "mom",
+        "zh": "妈妈",
+        "uz": "oyi",
+        "tg": "модарҷон"
+      }
+    },
+    {
+      "ko": "누나",
+      "rom": "nuna",
+      "meaning": {
+        "ru": "старшая сестра (говорит мужчина)",
+        "en": "older sister (said by a male)",
+        "zh": "姐姐（男性称呼）",
+        "uz": "opa (erkak aytadi)",
+        "tg": "хоҳари калон (мард мегӯяд)"
+      }
+    },
+    {
+      "ko": "언니",
+      "rom": "eonni",
+      "meaning": {
+        "ru": "старшая сестра (говорит женщина)",
+        "en": "older sister (said by a female)",
+        "zh": "姐姐（女性称呼）",
+        "uz": "opa (ayol aytadi)",
+        "tg": "хоҳари калон (зан мегӯяд)"
+      }
+    },
+    {
+      "ko": "물",
+      "rom": "mul",
+      "meaning": {
+        "ru": "вода",
+        "en": "water",
+        "zh": "水",
+        "uz": "suv",
+        "tg": "об"
+      }
+    },
+    {
+      "ko": "눈",
+      "rom": "nun",
+      "meaning": {
+        "ru": "глаз; снег",
+        "en": "eye; snow",
+        "zh": "眼睛；雪",
+        "uz": "koʻz; qor",
+        "tg": "чашм; барф"
+      }
+    },
+    {
+      "ko": "문",
+      "rom": "mun",
+      "meaning": {
+        "ru": "дверь",
+        "en": "door",
+        "zh": "门",
+        "uz": "eshik",
+        "tg": "дар"
+      }
+    },
+    {
+      "ko": "오늘",
+      "rom": "oneul",
+      "meaning": {
+        "ru": "сегодня",
+        "en": "today",
+        "zh": "今天",
+        "uz": "bugun",
+        "tg": "имрӯз"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Слог — это квадрат",
+          "en": "A syllable is a block",
+          "zh": "一个音节就是一个方块",
+          "uz": "Boʻgʻin — kvadrat",
+          "tg": "Ҳиҷо — мураббаъ"
+        },
+        "body": {
+          "ru": "Корейские буквы не идут в строку, как в русском, а собираются в <b>слоги-квадраты</b>: согласная + гласная (+ иногда согласная внизу). Читаем слева направо и сверху вниз. <b>Вертикальные</b> гласные (ㅏ ㅓ ㅣ) стоят справа от согласной, <b>горизонтальные</b> (ㅗ ㅜ ㅡ) — под ней. Слог не может начинаться с гласной, поэтому впереди ставят «пустую» ㅇ: 아 = ㅇ + ㅏ.",
+          "en": "Korean letters are not written in a row as in English: they are packed into <b>syllable blocks</b>: consonant + vowel (+ sometimes a consonant at the bottom). Read left to right, top to bottom. <b>Vertical</b> vowels (ㅏ ㅓ ㅣ) go to the right of the consonant, <b>horizontal</b> ones (ㅗ ㅜ ㅡ) go under it. A block can’t start with a vowel, so a silent ㅇ fills the first slot: 아 = ㅇ + ㅏ.",
+          "zh": "韩文字母不是一个接一个排成一行，而是拼成<b>方块音节</b>：辅音＋元音（有时下面再加一个辅音）。从左到右、从上到下读。<b>竖的</b>元音（ㅏ ㅓ ㅣ）写在辅音右边，<b>横的</b>元音（ㅗ ㅜ ㅡ）写在辅音下面。音节不能以元音开头，所以前面放一个不发音的 ㅇ：아 = ㅇ + ㅏ。",
+          "uz": "Koreys harflari qatorga emas, <b>boʻgʻin-kvadratlarga</b> yigʻiladi: undosh + unli (+ pastda undosh). Chapdan oʻngga, yuqoridan pastga oʻqiladi. <b>Tik</b> unlilar (ㅏ ㅓ ㅣ) undoshning oʻngida, <b>yotiq</b> unlilar (ㅗ ㅜ ㅡ) tagida. Boʻgʻin unli bilan boshlanmaydi: 아 = ㅇ + ㅏ.",
+          "tg": "Ҳарфҳои кореягӣ дар сатр не, балки дар <b>ҳиҷоҳои мураббаъ</b> ҷамъ мешаванд: ҳамсадо + садонок (+ ҳамсадо дар поён). Аз чап ба рост, аз боло ба поён хонед. Садонокҳои <b>амудӣ</b> (ㅏ ㅓ ㅣ) аз рости ҳамсадо, <b>уфуқӣ</b> (ㅗ ㅜ ㅡ) дар зери он. Ҳиҷо бо садонок сар намешавад: 아 = ㅇ + ㅏ."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Шесть основных гласных",
+          "en": "Six basic vowels",
+          "zh": "六个基本元音",
+          "uz": "Oltita asosiy unli",
+          "tg": "Шаш садоноки асосӣ"
+        },
+        "body": {
+          "ru": "<b>ㅏ a</b> — рот широко открыт, язык лежит внизу. <b>ㅓ eo</b> — рот открыт чуть меньше, губы <b>не</b> округлены, звук идёт из глубины горла. <b>ㅗ o</b> — губы округлены и вытянуты вперёд. <b>ㅜ u</b> — губы ещё уже, трубочкой. <b>ㅡ eu</b> — губы растянуты, как в улыбке, язык отодвинут назад. <b>ㅣ i</b> — губы растянуты, язык поднят вперёд. Главная пара для тренировки — <b>ㅓ и ㅗ</b>: отличаются только губами.",
+          "en": "<b>ㅏ a</b>: mouth wide open, tongue low. <b>ㅓ eo</b>: mouth a little less open, lips <b>not</b> rounded, the sound comes from the back of the throat. <b>ㅗ o</b>: lips rounded and pushed forward. <b>ㅜ u</b>: lips even tighter, like a small tube. <b>ㅡ eu</b>: lips spread as in a smile, tongue pulled back. <b>ㅣ i</b>: lips spread, tongue high and forward. The key pair to drill is <b>ㅓ vs ㅗ</b>: only the lips differ.",
+          "zh": "<b>ㅏ a</b>：嘴张大，舌头放低。<b>ㅓ eo</b>：嘴张得小一点，嘴唇<b>不</b>圆，声音从喉咙深处出来。<b>ㅗ o</b>：嘴唇收圆、向前突出。<b>ㅜ u</b>：嘴唇撮得更小更紧。<b>ㅡ eu</b>：嘴角向两边展开，像微笑，舌头往后缩。<b>ㅣ i</b>：嘴角展开，舌头抬高靠前。重点练习 <b>ㅓ 和 ㅗ</b>：只有嘴唇的形状不同。",
+          "uz": "<b>ㅏ a</b> — ogʻiz keng ochiq. <b>ㅓ eo</b> — ogʻiz ochiq, lablar <b>yumaloqlanmaydi</b>. <b>ㅗ o</b> — lablar yumaloq va oldinga choʻzilgan. <b>ㅜ u</b> — lablar naycha. <b>ㅡ eu</b> — lablar tabassumdagidek choʻzilgan, til orqaga. <b>ㅣ i</b> — lablar choʻzilgan, til oldinga. Asosiy juftlik: <b>ㅓ va ㅗ</b>.",
+          "tg": "<b>ㅏ a</b> — даҳон васеъ кушода. <b>ㅓ eo</b> — даҳон кушода, лабҳо <b>мудаввар нестанд</b>. <b>ㅗ o</b> — лабҳо мудаввар ва ба пеш. <b>ㅜ u</b> — лабҳо найчамонанд. <b>ㅡ eu</b> — лабҳо мисли табассум кашида, забон ба қафо. <b>ㅣ i</b> — лабҳо кашида, забон ба пеш. Ҷуфти асосӣ: <b>ㅓ ва ㅗ</b>."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Согласные ㅇ ㄴ ㅁ ㄹ",
+          "en": "Consonants ㅇ ㄴ ㅁ ㄹ",
+          "zh": "辅音 ㅇ ㄴ ㅁ ㄹ",
+          "uz": "ㅇ ㄴ ㅁ ㄹ undoshlari",
+          "tg": "Ҳамсадоҳои ㅇ ㄴ ㅁ ㄹ"
+        },
+        "body": {
+          "ru": "<b>ㅇ</b> — в начале слога молчит, в конце звучит как носовое [ng]: задняя часть языка прижата к нёбу, воздух идёт через нос. <b>ㄴ n</b> — кончик языка за верхними зубами. <b>ㅁ m</b> — губы сомкнуты. <b>ㄹ</b> — меняется по месту: <b>между гласными</b> это одно лёгкое касание кончиком языка [r] (легче и короче русского «р»), <b>в конце слога</b> — [l]: язык прижат к бугоркам за зубами и остаётся там.",
+          "en": "<b>ㅇ</b> is silent at the start of a block and sounds [ng] at the end: the back of the tongue presses the soft palate and air goes through the nose. <b>ㄴ n</b>: tongue tip behind the upper teeth. <b>ㅁ m</b>: lips closed. <b>ㄹ</b> depends on position: <b>between vowels</b> it is one quick tap of the tongue tip [r], <b>at the end of a block</b> it is [l]: the tongue presses the ridge behind the teeth and stays there.",
+          "zh": "<b>ㅇ</b> 在音节开头不发音，在末尾读鼻音 [ng]：舌根贴住软腭，气流从鼻腔出来。<b>ㄴ n</b>：舌尖抵住上齿背。<b>ㅁ m</b>：双唇闭合。<b>ㄹ</b> 随位置变化：<b>在两个元音之间</b>，舌尖在上齿龈轻轻弹一下 [r]；<b>在音节末尾</b>读 [l]，舌尖抵住上齿龈不放。",
+          "uz": "<b>ㅇ</b> — boʻgʻin boshida oʻqilmaydi, oxirida burun [ng] (oʻzbekcha «ng» kabi). <b>ㄴ n</b> — til uchi yuqori tishlar ortida. <b>ㅁ m</b> — lablar yopiq. <b>ㄹ</b> — <b>unlilar orasida</b> yengil [r] (bir urilish), <b>boʻgʻin oxirida</b> [l].",
+          "tg": "<b>ㅇ</b> — дар аввали ҳиҷо хомӯш, дар охир [ng]-и биниро медиҳад. <b>ㄴ n</b> — нӯги забон дар паси дандонҳои боло. <b>ㅁ m</b> — лабҳо пӯшида. <b>ㄹ</b> — <b>байни садонокҳо</b> [r]-и сабук (як зарба), <b>дар охири ҳиҷо</b> [l]."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "ㄴ + ㅏ = 나",
+          "examples": "나 · 너 · 니",
+          "label": {
+            "ru": "согласная + вертикальная гласная: рядом",
+            "en": "consonant + vertical vowel: side by side",
+            "zh": "辅音＋竖元音：左右排列",
+            "uz": "undosh + tik unli: yonma-yon",
+            "tg": "ҳамсадо + садоноки амудӣ: паҳлӯ ба паҳлӯ"
+          }
+        },
+        {
+          "form": "ㅁ + ㅗ = 모",
+          "examples": "모 · 무 · 므",
+          "label": {
+            "ru": "согласная + горизонтальная гласная: сверху вниз",
+            "en": "consonant + horizontal vowel: top to bottom",
+            "zh": "辅音＋横元音：上下排列",
+            "uz": "undosh + yotiq unli: ustma-ust",
+            "tg": "ҳамсадо + садоноки уфуқӣ: аз боло ба поён"
+          }
+        },
+        {
+          "form": "ㅁ + ㅜ + ㄹ = 물",
+          "examples": "물 · 문 · 눈",
+          "label": {
+            "ru": "согласная внизу — это патчим",
+            "en": "a consonant at the bottom is called batchim",
+            "zh": "底下的辅音叫“收音”",
+            "uz": "pastdagi undosh — patchim",
+            "tg": "ҳамсадои поён — патчим"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "ㅏ a",
+          "examples": "아이 · 나라",
+          "label": {
+            "ru": "как «а» в слове «мама»",
+            "en": "like “a” in “father”",
+            "zh": "嘴张大，舌头放低",
+            "uz": "oʻzbekcha «a» kabi",
+            "tg": "мисли «а»"
+          }
+        },
+        {
+          "form": "ㅓ eo",
+          "examples": "어머니 · 머리",
+          "label": {
+            "ru": "как «о», но губы не округлять",
+            "en": "like “u” in “cup”, deep in the throat",
+            "zh": "嘴半张，嘴唇不圆",
+            "uz": "«o»ga yaqin, lekin lablar yumaloqlanmaydi",
+            "tg": "ба «о» монанд, вале лабҳо мудаввар не"
+          }
+        },
+        {
+          "form": "ㅗ o",
+          "examples": "오이 · 오늘",
+          "label": {
+            "ru": "«о», губы вытянуты трубочкой",
+            "en": "“o” with rounded, pushed-out lips",
+            "zh": "嘴唇收圆、向前突出",
+            "uz": "«oʻ» kabi, lablar oldinga",
+            "tg": "лабҳо мудаввар ва ба пеш"
+          }
+        },
+        {
+          "form": "ㅜ u",
+          "examples": "우리 · 누나",
+          "label": {
+            "ru": "как «у»",
+            "en": "like “oo” in “moon”",
+            "zh": "嘴唇撮小撮紧",
+            "uz": "«u» kabi",
+            "tg": "мисли «у»"
+          }
+        },
+        {
+          "form": "ㅡ eu",
+          "examples": "이름 · 오늘",
+          "label": {
+            "ru": "похоже на «ы», губы в улыбке",
+            "en": "“oo” said with a smile, lips spread",
+            "zh": "嘴角展开像微笑，舌头后缩",
+            "uz": "lablar tabassumda, til orqada",
+            "tg": "ба «ы» монанд, лабҳо дар табассум"
+          }
+        },
+        {
+          "form": "ㅣ i",
+          "examples": "이름 · 머리",
+          "label": {
+            "ru": "как «и»",
+            "en": "like “ee” in “see”",
+            "zh": "嘴角展开，舌头抬高靠前",
+            "uz": "«i» kabi",
+            "tg": "мисли «и»"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "ㅇ — / ng",
+          "examples": "아이 · 응",
+          "label": {
+            "ru": "в начале молчит, в конце — «нг» в нос",
+            "en": "silent at the start, [ng] as in “sing” at the end",
+            "zh": "开头不发音，末尾读鼻音 ng",
+            "uz": "boshida oʻqilmaydi, oxirida «ng»",
+            "tg": "дар аввал хомӯш, дар охир «нг»"
+          }
+        },
+        {
+          "form": "ㄴ n",
+          "examples": "나라 · 언니",
+          "label": {
+            "ru": "как «н»",
+            "en": "like “n”",
+            "zh": "舌尖抵上齿背的鼻音",
+            "uz": "«n» kabi",
+            "tg": "мисли «н»"
+          }
+        },
+        {
+          "form": "ㅁ m",
+          "examples": "엄마 · 나무",
+          "label": {
+            "ru": "как «м»",
+            "en": "like “m”",
+            "zh": "双唇闭合的鼻音",
+            "uz": "«m» kabi",
+            "tg": "мисли «м»"
+          }
+        },
+        {
+          "form": "ㄹ r / l",
+          "examples": "나라 · 물",
+          "label": {
+            "ru": "между гласными — лёгкое «р», в конце — «л»",
+            "en": "a light tap [r] between vowels, [l] at the end",
+            "zh": "元音之间轻弹 [r]，末尾读 [l]",
+            "uz": "unlilar orasida «r», oxirida «l»",
+            "tg": "байни садонокҳо «р», дар охир «л»"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "아 어 오 우 으 이",
+        "rom": "a eo o u eu i",
+        "tr": {
+          "ru": "шесть основных гласных",
+          "en": "the six basic vowels",
+          "zh": "六个基本元音",
+          "uz": "oltita asosiy unli",
+          "tg": "шаш садоноки асосӣ"
+        }
+      },
+      {
+        "ko": "나 너 노 누 느 니",
+        "rom": "na neo no nu neu ni",
+        "tr": {
+          "ru": "ㄴ с каждой гласной",
+          "en": "ㄴ with each vowel",
+          "zh": "ㄴ 和每个元音",
+          "uz": "ㄴ har bir unli bilan",
+          "tg": "ㄴ бо ҳар садонок"
+        }
+      },
+      {
+        "ko": "마 머 모 무 므 미",
+        "rom": "ma meo mo mu meu mi",
+        "tr": {
+          "ru": "ㅁ с каждой гласной",
+          "en": "ㅁ with each vowel",
+          "zh": "ㅁ 和每个元音",
+          "uz": "ㅁ har bir unli bilan",
+          "tg": "ㅁ бо ҳар садонок"
+        }
+      },
+      {
+        "ko": "라 러 로 루 르 리",
+        "rom": "ra reo ro ru reu ri",
+        "tr": {
+          "ru": "ㄹ с каждой гласной",
+          "en": "ㄹ with each vowel",
+          "zh": "ㄹ 和每个元音",
+          "uz": "ㄹ har bir unli bilan",
+          "tg": "ㄹ бо ҳар садонок"
+        }
+      },
+      {
+        "ko": "안 · 암 · 알 · 앙",
+        "rom": "an · am · al · ang",
+        "tr": {
+          "ru": "четыре согласные внизу слога: n, m, l, ng",
+          "en": "four final consonants: n, m, l, ng",
+          "zh": "四个收音：n、m、l、ng",
+          "uz": "toʻrtta oxirgi undosh: n, m, l, ng",
+          "tg": "чор ҳамсадои охир: n, m, l, ng"
+        }
+      },
+      {
+        "ko": "어머니 · 누나 · 우리",
+        "rom": "eomeoni · nuna · uri",
+        "tr": {
+          "ru": "мама · старшая сестра · мы",
+          "en": "mother · older sister · we",
+          "zh": "妈妈 · 姐姐 · 我们",
+          "uz": "ona · opa · biz",
+          "tg": "модар · хоҳари калон · мо"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__이",
+        "options": [
+          "아",
+          "어",
+          "오"
+        ],
+        "answer": "아",
+        "why": {
+          "ru": "ㅏ — «а»: 아이 [ai] «ребёнок»",
+          "en": "ㅏ = a: 아이 [ai] “child”",
+          "zh": "ㅏ 读 a：아이 [ai]“孩子”",
+          "uz": "ㅏ — a: 아이 «bola»",
+          "tg": "ㅏ — a: 아이 «кӯдак»"
+        },
+        "hint": {
+          "ru": "ребёнок · ai",
+          "en": "child · ai",
+          "zh": "孩子 · ai",
+          "uz": "bola · ai",
+          "tg": "кӯдак · ai"
+        }
+      },
+      {
+        "question": "오__",
+        "options": [
+          "이",
+          "으",
+          "우"
+        ],
+        "answer": "이",
+        "why": {
+          "ru": "ㅣ — «и»: 오이 [oi] «огурец»",
+          "en": "ㅣ = i: 오이 [oi] “cucumber”",
+          "zh": "ㅣ 读 i：오이 [oi]“黄瓜”",
+          "uz": "ㅣ — i: 오이 «bodring»",
+          "tg": "ㅣ — i: 오이 «бодиринг»"
+        },
+        "hint": {
+          "ru": "огурец · oi",
+          "en": "cucumber · oi",
+          "zh": "黄瓜 · oi",
+          "uz": "bodring · oi",
+          "tg": "бодиринг · oi"
+        }
+      },
+      {
+        "question": "우__",
+        "options": [
+          "리",
+          "니",
+          "미"
+        ],
+        "answer": "리",
+        "why": {
+          "ru": "ㄹ между гласными — лёгкое [r]: 우리 [uri]",
+          "en": "ㄹ between vowels is a light [r]: 우리 [uri]",
+          "zh": "元音之间的 ㄹ 读 [r]：우리 [uri]",
+          "uz": "unlilar orasida ㄹ — [r]: 우리",
+          "tg": "байни садонокҳо ㄹ — [r]: 우리"
+        },
+        "hint": {
+          "ru": "мы · uri",
+          "en": "we · uri",
+          "zh": "我们 · uri",
+          "uz": "biz · uri",
+          "tg": "мо · uri"
+        }
+      },
+      {
+        "question": "나__",
+        "options": [
+          "라",
+          "러",
+          "로"
+        ],
+        "answer": "라",
+        "why": {
+          "ru": "ㅏ — рот широко: 나라 [nara] «страна»",
+          "en": "ㅏ, mouth wide open: 나라 [nara] “country”",
+          "zh": "ㅏ 嘴张大：나라 [nara]“国家”",
+          "uz": "ㅏ: 나라 «mamlakat»",
+          "tg": "ㅏ: 나라 «кишвар»"
+        },
+        "hint": {
+          "ru": "страна · nara",
+          "en": "country · nara",
+          "zh": "国家 · nara",
+          "uz": "mamlakat · nara",
+          "tg": "кишвар · nara"
+        }
+      },
+      {
+        "question": "어머__",
+        "options": [
+          "니",
+          "미",
+          "리"
+        ],
+        "answer": "니",
+        "why": {
+          "ru": "ㄴ — «н»: 어머니 [eomeoni] «мама»",
+          "en": "ㄴ = n: 어머니 [eomeoni] “mother”",
+          "zh": "ㄴ 读 n：어머니 [eomeoni]“母亲”",
+          "uz": "ㄴ — n: 어머니 «ona»",
+          "tg": "ㄴ — n: 어머니 «модар»"
+        },
+        "hint": {
+          "ru": "мать · eomeoni",
+          "en": "mother · eomeoni",
+          "zh": "母亲 · eomeoni",
+          "uz": "ona · eomeoni",
+          "tg": "модар · eomeoni"
+        }
+      },
+      {
+        "question": "이__",
+        "options": [
+          "름",
+          "롬",
+          "람"
+        ],
+        "answer": "름",
+        "why": {
+          "ru": "ㅡ — «ы» с улыбкой: 이름 [ireum] «имя»",
+          "en": "ㅡ = eu, lips spread: 이름 [ireum] “name”",
+          "zh": "ㅡ 读 eu，嘴角展开：이름 [ireum]“名字”",
+          "uz": "ㅡ — eu: 이름 «ism»",
+          "tg": "ㅡ — eu: 이름 «ном»"
+        },
+        "hint": {
+          "ru": "имя · ireum",
+          "en": "name · ireum",
+          "zh": "名字 · ireum",
+          "uz": "ism · ireum",
+          "tg": "ном · ireum"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "물",
+          "문",
+          "무"
+        ],
+        "answer": "물",
+        "why": {
+          "ru": "ㄹ в конце — [l]: 물 [mul] «вода». 문 — «дверь».",
+          "en": "ㄹ at the end is [l]: 물 [mul] “water”. 문 means “door”.",
+          "zh": "末尾的 ㄹ 读 [l]：물 [mul]“水”。문 是“门”。",
+          "uz": "oxirgi ㄹ — [l]: 물 «suv», 문 — «eshik»",
+          "tg": "ㄹ-и охир — [l]: 물 «об», 문 — «дар»"
+        },
+        "hint": {
+          "ru": "вода · mul",
+          "en": "water · mul",
+          "zh": "水 · mul",
+          "uz": "suv · mul",
+          "tg": "об · mul"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "나라 · 나무 · 누나",
+      "rom": "nara · namu · nuna",
+      "tr": {
+        "ru": "страна · дерево · старшая сестра",
+        "en": "country · tree · older sister",
+        "zh": "国家 · 树 · 姐姐",
+        "uz": "mamlakat · daraxt · opa",
+        "tg": "кишвар · дарахт · хоҳар"
+      },
+      "note": {
+        "ru": "ㄴ везде звучит как «н».",
+        "en": "ㄴ is always [n].",
+        "zh": "ㄴ 都读 [n]。",
+        "uz": "ㄴ doim [n].",
+        "tg": "ㄴ ҳамеша [n]."
+      }
+    },
+    {
+      "ko": "머리 · 어머니 · 엄마",
+      "rom": "meori · eomeoni · eomma",
+      "tr": {
+        "ru": "голова · мать · мама",
+        "en": "head · mother · mom",
+        "zh": "头 · 母亲 · 妈妈",
+        "uz": "bosh · ona · oyi",
+        "tg": "сар · модар · модарҷон"
+      },
+      "note": {
+        "ru": "ㅓ: губы не округлять — «мо-ри» было бы ошибкой.",
+        "en": "ㅓ: keep the lips unrounded; “mo-ri” would be wrong.",
+        "zh": "ㅓ：嘴唇不要圆，读成“mo-ri”就错了。",
+        "uz": "ㅓ: lablar yumaloq emas.",
+        "tg": "ㅓ: лабҳо мудаввар не."
+      }
+    },
+    {
+      "ko": "이름 · 오늘 · 언니",
+      "rom": "ireum · oneul · eonni",
+      "tr": {
+        "ru": "имя · сегодня · старшая сестра",
+        "en": "name · today · older sister",
+        "zh": "名字 · 今天 · 姐姐",
+        "uz": "ism · bugun · opa",
+        "tg": "ном · имрӯз · хоҳар"
+      },
+      "note": {
+        "ru": "ㅡ в 이름 и 오늘: губы растянуты.",
+        "en": "ㅡ in 이름 and 오늘: lips spread.",
+        "zh": "이름、오늘 里的 ㅡ：嘴角展开。",
+        "uz": "이름, 오늘dagi ㅡ: lablar choʻzilgan.",
+        "tg": "ㅡ дар 이름 ва 오늘: лабҳо кашида."
+      }
+    },
+    {
+      "ko": "물 · 문 · 눈",
+      "rom": "mul · mun · nun",
+      "tr": {
+        "ru": "вода · дверь · глаз",
+        "en": "water · door · eye",
+        "zh": "水 · 门 · 眼睛",
+        "uz": "suv · eshik · koʻz",
+        "tg": "об · дар · чашм"
+      },
+      "note": {
+        "ru": "Одна буква меняет слово: ㄹ или ㄴ внизу.",
+        "en": "One letter changes the word: ㄹ or ㄴ at the bottom.",
+        "zh": "一个字母就换了一个词：底下是 ㄹ 还是 ㄴ。",
+        "uz": "Bitta harf soʻzni oʻzgartiradi.",
+        "tg": "Як ҳарф калимаро иваз мекунад."
+      }
+    },
+    {
+      "ko": "우리 나라",
+      "rom": "uri nara",
+      "tr": {
+        "ru": "наша страна",
+        "en": "our country",
+        "zh": "我们国家",
+        "uz": "bizning mamlakat",
+        "tg": "кишвари мо"
+      },
+      "note": {
+        "ru": "Так корейцы говорят о своей стране.",
+        "en": "This is how Koreans refer to their own country.",
+        "zh": "韩国人这样称呼自己的国家。",
+        "uz": "Koreyslar oʻz mamlakatini shunday ataydi.",
+        "tg": "Кореягиҳо кишвари худро чунин мегӯянд."
+      }
+    },
+    {
+      "ko": "우리 엄마",
+      "rom": "uri eomma",
+      "tr": {
+        "ru": "моя мама (букв. «наша мама»)",
+        "en": "my mom (lit. “our mom”)",
+        "zh": "我妈妈（字面是“我们的妈妈”）",
+        "uz": "mening oyim (soʻzma-soʻz «bizning»)",
+        "tg": "модари ман (айнан «модари мо»)"
+      },
+      "note": {
+        "ru": "О своей семье говорят 우리 — «наш».",
+        "en": "Koreans say 우리 “our” about their own family.",
+        "zh": "说自己的家人用 우리“我们的”。",
+        "uz": "Oila haqida 우리 deyiladi.",
+        "tg": "Дар бораи оила 우리 мегӯянд."
+      }
+    },
+    {
+      "ko": "누나 이름",
+      "rom": "nuna ireum",
+      "tr": {
+        "ru": "имя старшей сестры",
+        "en": "older sister’s name",
+        "zh": "姐姐的名字",
+        "uz": "opaning ismi",
+        "tg": "номи хоҳар"
+      }
+    },
+    {
+      "ko": "엄마, 물!",
+      "rom": "eomma, mul!",
+      "tr": {
+        "ru": "Мама, воды!",
+        "en": "Mom, water!",
+        "zh": "妈妈，水！",
+        "uz": "Oyi, suv!",
+        "tg": "Модарҷон, об!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "우리 엄마.",
+        "rom": "Uri eomma.",
+        "tr": {
+          "ru": "Это моя мама.",
+          "en": "This is my mom.",
+          "zh": "这是我妈妈。",
+          "uz": "Bu mening oyim.",
+          "tg": "Ин модари ман."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 어머니!",
+        "rom": "A, eomeoni!",
+        "tr": {
+          "ru": "А, мама!",
+          "en": "Oh, your mother!",
+          "zh": "啊，是你母亲！",
+          "uz": "A, onangiz!",
+          "tg": "А, модаратон!"
+        },
+        "note": {
+          "ru": "О чужой маме вежливее 어머니.",
+          "en": "For someone else’s mom, 어머니 is more polite.",
+          "zh": "说别人的妈妈用 어머니 更礼貌。",
+          "uz": "Birovning onasi haqida 어머니.",
+          "tg": "Дар бораи модари каси дигар 어머니."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네. 우리 누나.",
+        "rom": "Ne. Uri nuna.",
+        "tr": {
+          "ru": "Да. А это моя старшая сестра.",
+          "en": "Yes. And this is my older sister.",
+          "zh": "对。这是我姐姐。",
+          "uz": "Ha. Bu mening opam.",
+          "tg": "Ҳа. Ин хоҳари калонии ман."
+        },
+        "note": {
+          "ru": "네 — «да». Буква ㅔ будет в уроке 0.2, пока запомните слово целиком.",
+          "en": "네 means “yes”. The letter ㅔ comes in lesson 0.2; learn the word as a whole for now.",
+          "zh": "네 是“是/对”。字母 ㅔ 在0.2课学，先整体记住。",
+          "uz": "네 — «ha». ㅔ harfi 0.2-darsda.",
+          "tg": "네 — «ҳа». Ҳарфи ㅔ дар дарси 0.2."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "누나 이름?",
+        "rom": "Nuna ireum?",
+        "tr": {
+          "ru": "Как зовут сестру?",
+          "en": "What’s your sister’s name?",
+          "zh": "你姐姐叫什么？",
+          "uz": "Opangizning ismi?",
+          "tg": "Номи хоҳаратон?"
+        },
+        "note": {
+          "ru": "Разговорно и коротко: «имя сестры?» с вопросительной интонацией.",
+          "en": "Casual and short: “sister’s name?” with rising intonation.",
+          "zh": "口语的简短说法，语调上扬。",
+          "uz": "Soʻzlashuvda qisqa savol.",
+          "tg": "Саволи кӯтоҳи гуфтугӯӣ."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "이름, 리나.",
+        "rom": "Ireum, Rina.",
+        "tr": {
+          "ru": "Её зовут Ли На.",
+          "en": "Her name is Li Na.",
+          "zh": "她叫李娜。",
+          "uz": "Ismi Li Na.",
+          "tg": "Номаш Ли На."
+        },
+        "note": {
+          "ru": "Китайское имя 李娜 по-корейски пишут 리나.",
+          "en": "The Chinese name Li Na is written 리나 in Korean.",
+          "zh": "中文名字“李娜”用韩文写作 리나。",
+          "uz": "Li Na ismi koreyscha 리나.",
+          "tg": "Номи Ли На ба кореягӣ 리나."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리나! 아, 이름 너무 예뻐요.",
+        "rom": "Rina! A, ireum neomu yeppeoyo.",
+        "tr": {
+          "ru": "Ли На! Какое красивое имя.",
+          "en": "Li Na! What a pretty name.",
+          "zh": "李娜！名字真好听。",
+          "uz": "Li Na! Juda chiroyli ism.",
+          "tg": "Ли На! Номи хеле зебо."
+        },
+        "note": {
+          "ru": "예뻐요 «красивый» — тоже целиком; ㅖ и ㅃ будут дальше.",
+          "en": "예뻐요 “pretty”: learn it as a whole; ㅖ and ㅃ come later.",
+          "zh": "예뻐요“漂亮”先整体记住，ㅖ 和 ㅃ 后面会学。",
+          "uz": "예뻐요 — butunlay yodlang.",
+          "tg": "예뻐요 — пурра ёд гиред."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "한글 · 1443",
+    "fact": {
+      "ru": "Хангыль создали по указу короля Седжона: работа была закончена в 1443 году, а в 1446-м алфавит обнародовали. Форма согласных повторяет органы речи: ㄴ — язык у нёба, ㅁ — сомкнутые губы. 9 октября в Корее отмечают День хангыля.",
+      "en": "Hangul was created at King Sejong’s command: finished in 1443 and announced in 1446. Consonant shapes mirror the speech organs: ㄴ is the tongue touching the ridge behind the teeth, ㅁ is closed lips. Korea celebrates Hangul Day on 9 October.",
+      "zh": "韩文是世宗大王下令创制的：1443年完成，1446年颁布。辅音的形状模仿发音器官：ㄴ 像舌头抵住上齿龈，ㅁ 像闭上的嘴唇。每年10月9日是韩国的“韩文日”。",
+      "uz": "Hangulni qirol Sejong buyrugʻi bilan yaratishgan: 1443-yilda tugatilib, 1446-yilda eʼlon qilingan. 9-oktabr — Hangul kuni.",
+      "tg": "Хангулро бо фармони шоҳ Сеҷон сохтаанд: соли 1443 тайёр ва соли 1446 эълон шуд. 9 октябр — Рӯзи хангул."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Закройте латиницу и прочитайте вслух все 16 слов. Запишите хангылем три слова, которые запомнили лучше всего, и попробуйте написать имя знакомого из этих букв (например 미나, 리나, 마리나).",
+      "en": "Cover the romanization and read all 16 words aloud. Write three words you remember best in Hangul, and try to write a friend’s name with these letters (for example 미나, 리나, 마리나).",
+      "zh": "遮住拉丁字母，把16个词大声读一遍。用韩文写下记得最牢的三个词，再试着用这些字母写一个朋友的名字（比如 미나、리나、마리나）。",
+      "uz": "Lotin yozuvini yopib, 16 soʻzni oʻqing. Eng yaxshi eslagan uchta soʻzni hangulda yozing.",
+      "tg": "Хатти лотиниро пӯшида, 16 калимаро хонед. Се калимаи беҳтар ёдгирифтаро бо хангул нависед."
+    },
+    "summary": [
+      {
+        "ru": "Знаю, что слог — квадрат: согласная + гласная (+ согласная внизу)",
+        "en": "I know a syllable is a block: consonant + vowel (+ final consonant)",
+        "zh": "知道音节是方块：辅音＋元音（＋收音）",
+        "uz": "Boʻgʻin — kvadrat: undosh + unli (+ patchim)",
+        "tg": "Ҳиҷо — мураббаъ: ҳамсадо + садонок (+ патчим)"
+      },
+      {
+        "ru": "Читаю 6 гласных: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ и различаю ㅓ и ㅗ",
+        "en": "I can read 6 vowels ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ and tell ㅓ from ㅗ",
+        "zh": "会读6个元音 ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ，分得清 ㅓ 和 ㅗ",
+        "uz": "6 unlini oʻqiyman: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ",
+        "tg": "6 садонокро мехонам: ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ"
+      },
+      {
+        "ru": "Читаю ㅇ ㄴ ㅁ ㄹ: ㅇ в начале молчит, ㄹ — [r] или [l]",
+        "en": "I can read ㅇ ㄴ ㅁ ㄹ: ㅇ is silent at the start, ㄹ is [r] or [l]",
+        "zh": "会读 ㅇ ㄴ ㅁ ㄹ：开头的 ㅇ 不发音，ㄹ 读 [r] 或 [l]",
+        "uz": "ㅇ ㄴ ㅁ ㄹ ni oʻqiyman",
+        "tg": "ㅇ ㄴ ㅁ ㄹ-ро мехонам"
+      },
+      {
+        "ru": "Прочитаю без подсказки: 아이, 우리, 이름, 물, 어머니",
+        "en": "I can read without help: 아이, 우리, 이름, 물, 어머니",
+        "zh": "不看提示能读：아이、우리、이름、물、어머니",
+        "uz": "Yordamsiz oʻqiyman: 아이, 우리, 이름, 물",
+        "tg": "Бе ёрӣ мехонам: 아이, 우리, 이름, 물"
+      }
+    ]
+  }
+}

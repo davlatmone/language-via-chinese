@@ -3,14 +3,14 @@ import Base from '../../layouts/Base.astro';
 import Ad from '../../components/Ad.astro';
 import Share from '../../components/Share.astro';
 import { LANGS, useT, href, langPaths, langInfo, type Lang } from '../../lib/i18n';
-import { koreanLessons } from '../../lib/data';
+import { firstViaLesson } from '../../lib/data';
 import { TARGETS, VIA_EXAMPLES } from '../../lib/targets';
 import { scene, avatar } from '../../lib/art';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
-const l1 = koreanLessons[0];
+const l1 = firstViaLesson;
 const VIA = 'via-chinese/korean';
 const LEARN = 'learn/korean';
 const cur = langInfo(lang);

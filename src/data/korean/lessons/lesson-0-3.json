@@ -1,0 +1,1279 @@
+{
+  "id": "lesson-0-3",
+  "slug": "lesson-0-3",
+  "number": 0.3,
+  "status": "ready",
+  "track": "learn",
+  "hz": "ㄱㅋㄲ",
+  "title": {
+    "ru": "Урок 0.3. Тройки согласных: ㄱ ㅋ ㄲ и другие",
+    "en": "Lesson 0.3. Consonant triplets: ㄱ ㅋ ㄲ and more",
+    "zh": "第0.3课 · 三组辅音：ㄱ ㅋ ㄲ 等",
+    "uz": "0.3-dars. Undosh uchliklari: ㄱ ㅋ ㄲ va boshqalar",
+    "tg": "Дарси 0.3. Сегонаҳои ҳамсадо: ㄱ ㅋ ㄲ ва ғайра"
+  },
+  "subtitle": {
+    "ru": "Главная трудность корейского произношения: слабые, придыхательные и напряжённые согласные. Учимся слышать и произносить разницу. 20 слов, текст и диалог в кафе.",
+    "en": "The trickiest part of Korean pronunciation: lax, aspirated and tense consonants. Learn to hear and say the difference. 20 words, a text and a café dialogue.",
+    "zh": "韩语发音最大的难点：松音、送气音和紧音。学会听出并发出它们的区别。20个单词、课文和咖啡馆对话。",
+    "uz": "Koreys talaffuzining eng qiyin joyi: yumshoq, nafasli va taranglashgan undoshlar. 20 soʻz, matn va dialog.",
+    "tg": "Ҷои аз ҳама душвори талаффузи кореягӣ: ҳамсадоҳои нарм, нафасдор ва шиддатнок. 20 калима, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Звуки: слабый, с выдохом, напряжённый",
+      "en": "Sounds: lax, aspirated, tense",
+      "zh": "发音：松音、送气音、紧音",
+      "uz": "Tovushlar: yumshoq, nafasli, tarang",
+      "tg": "Садоҳо: нарм, нафасдор, шиддатнок"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Повторим согласные и гласные урока 0.2.",
+      "en": "Let’s review the consonants and vowels from lesson 0.2.",
+      "zh": "复习0.2课的辅音和元音。",
+      "uz": "0.2-darsni takrorlaymiz.",
+      "tg": "Дарси 0.2-ро такрор мекунем."
+    },
+    "words": {
+      "ru": "Слова только из знакомых букв. Читайте сами, потом нажимайте ▶ и сверяйтесь. Латиницу можно скрыть в меню «Aa».",
+      "en": "Every word uses only letters you know. Read it yourself first, then press ▶ to check. You can hide the romanization in the “Aa” menu.",
+      "zh": "每个词都只用学过的字母。先自己读，再点 ▶ 核对。拉丁转写可以在“Aa”菜单里隐藏。",
+      "uz": "Soʻzlar faqat tanish harflardan. Avval oʻzingiz oʻqing, keyin ▶ ni bosing.",
+      "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
+    },
+    "gram": {
+      "ru": "Возьмите лист бумаги или поднесите ладонь ко рту: так проще всего почувствовать разницу между тремя видами согласных.",
+      "en": "Hold a sheet of paper or your palm in front of your mouth: it’s the easiest way to feel the difference between the three kinds of consonants.",
+      "zh": "拿一张纸或把手掌放在嘴前：这是感受三类辅音区别最简单的办法。",
+      "uz": "Ogʻzingiz oldiga qogʻoz yoki kaftingizni tuting: farqni his qilasiz.",
+      "tg": "Варақ ё кафи дастро назди даҳон гиред: фарқро ҳис мекунед."
+    },
+    "text": {
+      "ru": "Цены и вкусы. Следите за парами 사다 / 싸다, 자다 / 짜다.",
+      "en": "Prices and tastes. Watch the pairs 사다 / 싸다, 자다 / 짜다.",
+      "zh": "价格和味道。注意 사다 / 싸다、자다 / 짜다 这几对。",
+      "uz": "Narx va taʼm. 사다 / 싸다 juftiga eʼtibor bering.",
+      "tg": "Нарх ва таъм. Ба ҷуфти 사다 / 싸다 диққат кунед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: соберите слово из слогов или наберите его хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: build each word from syllables or type it in Hangul, then take a short quiz.",
+      "zh": "不看提示，快速检测：用音节拼出单词或直接用韩文输入，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni boʻgʻinlardan yigʻing yoki hangulda yozing, soʻng qisqa test.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро аз ҳиҷоҳо ҷамъ кунед ё бо хангул нависед, баъд тести кӯтоҳ."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун и Ли Вэй в кафе. Послушайте, затем сыграйте одну из ролей.",
+      "en": "Minjun and Li Wei at a café. Listen, then play one of the roles.",
+      "zh": "民俊和李伟在咖啡馆。先听，再选一个角色练习。",
+      "uz": "Minjun va Li Vey kafeda.",
+      "tg": "Минҷун ва Ли Вей дар қаҳвахона."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух все слова урока, закрыв латиницу. Повторение через 1, 3, 7, 14 и 30 дней закрепит буквы надолго.",
+      "en": "Read every word of the lesson aloud with the romanization covered. Reviewing after 1, 3, 7, 14 and 30 days makes the letters stick.",
+      "zh": "遮住拉丁字母，把本课所有单词大声读一遍。在第1、3、7、14、30天复习，字母记得更牢。",
+      "uz": "Lotin yozuvini yopib, darsdagi barcha soʻzlarni ovoz chiqarib oʻqing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Хатти лотиниро пӯшида, ҳамаи калимаҳои дарсро баланд хонед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Какое слово значит «человек»?",
+        "en": "Which word means “person”?",
+        "zh": "哪个词是“人”？",
+        "uz": "Qaysi soʻz «odam»?",
+        "tg": "Кадом калима «одам»?"
+      },
+      "options": [
+        "사람",
+        "하람",
+        "자람"
+      ],
+      "answer": "사람",
+      "why": {
+        "ru": "사람 [saram]: ㅅ — «с».",
+        "en": "사람 [saram]: ㅅ is s.",
+        "zh": "사람 [saram]：ㅅ 读 s。",
+        "uz": "사람 — odam.",
+        "tg": "사람 — одам."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 고기?",
+        "en": "How do you read 고기?",
+        "zh": "고기 怎么读？",
+        "uz": "고기 qanday oʻqiladi?",
+        "tg": "고기 чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "gogi",
+        "koki",
+        "goki"
+      ],
+      "answer": "gogi",
+      "why": {
+        "ru": "Вторая ㄱ стоит между гласными и звучит звонко.",
+        "en": "The second ㄱ is between vowels, so it’s voiced.",
+        "zh": "第二个 ㄱ 在元音之间，读浊音。",
+        "uz": "Ikkinchi ㄱ unlilar orasida — jarangli.",
+        "tg": "ㄱ-и дуюм байни садонокҳо — садонок."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какая буква читается как «ю»?",
+        "en": "Which letter sounds like “you”?",
+        "zh": "哪个字母读 yu？",
+        "uz": "Qaysi harf «yu»?",
+        "tg": "Кадом ҳарф «ю»?"
+      },
+      "options": [
+        "ㅠ",
+        "ㅛ",
+        "ㅕ"
+      ],
+      "answer": "ㅠ",
+      "why": {
+        "ru": "ㅠ = ㅜ + чёрточка: «ю».",
+        "en": "ㅠ = ㅜ plus a stroke: yu.",
+        "zh": "ㅠ = ㅜ 加一笔：yu。",
+        "uz": "ㅠ = ㅜ + chiziq.",
+        "tg": "ㅠ = ㅜ + хат."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 여기?",
+        "en": "How do you read 여기?",
+        "zh": "여기 怎么读？",
+        "uz": "여기 qanday oʻqiladi?",
+        "tg": "여기 чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "yeogi",
+        "yogi",
+        "yagi"
+      ],
+      "answer": "yeogi",
+      "why": {
+        "ru": "ㅕ — «йо» без округления губ; yogi было бы 요기.",
+        "en": "ㅕ is “yuh” with unrounded lips; “yogi” would be 요기.",
+        "zh": "ㅕ 嘴唇不圆；读成 yogi 就成了 요기。",
+        "uz": "ㅕ — yeo.",
+        "tg": "ㅕ — yeo."
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "커피",
+      "rom": "keopi",
+      "meaning": {
+        "ru": "кофе",
+        "en": "coffee",
+        "zh": "咖啡",
+        "uz": "qahva",
+        "tg": "қаҳва"
+      },
+      "loan": true
+    },
+    {
+      "ko": "차",
+      "rom": "cha",
+      "meaning": {
+        "ru": "чай; машина",
+        "en": "tea; car",
+        "zh": "茶；车",
+        "uz": "choy; mashina",
+        "tg": "чой; мошин"
+      }
+    },
+    {
+      "ko": "빵",
+      "rom": "ppang",
+      "meaning": {
+        "ru": "хлеб",
+        "en": "bread",
+        "zh": "面包",
+        "uz": "non",
+        "tg": "нон"
+      }
+    },
+    {
+      "ko": "쌀",
+      "rom": "ssal",
+      "meaning": {
+        "ru": "рис (крупа)",
+        "en": "rice (uncooked)",
+        "zh": "大米",
+        "uz": "guruch",
+        "tg": "биринҷ"
+      }
+    },
+    {
+      "ko": "딸",
+      "rom": "ttal",
+      "meaning": {
+        "ru": "дочь",
+        "en": "daughter",
+        "zh": "女儿",
+        "uz": "qiz (farzand)",
+        "tg": "духтар (фарзанд)"
+      }
+    },
+    {
+      "ko": "아빠",
+      "rom": "appa",
+      "meaning": {
+        "ru": "папа",
+        "en": "dad",
+        "zh": "爸爸",
+        "uz": "dada",
+        "tg": "падар"
+      }
+    },
+    {
+      "ko": "오빠",
+      "rom": "oppa",
+      "meaning": {
+        "ru": "старший брат (говорит женщина)",
+        "en": "older brother (said by a female)",
+        "zh": "哥哥（女性称呼）",
+        "uz": "aka (ayol aytadi)",
+        "tg": "бародари калон (зан мегӯяд)"
+      }
+    },
+    {
+      "ko": "토마토",
+      "rom": "tomato",
+      "meaning": {
+        "ru": "помидор",
+        "en": "tomato",
+        "zh": "西红柿",
+        "uz": "pomidor",
+        "tg": "помидор"
+      },
+      "loan": true
+    },
+    {
+      "ko": "피자",
+      "rom": "pija",
+      "meaning": {
+        "ru": "пицца",
+        "en": "pizza",
+        "zh": "比萨",
+        "uz": "pitsa",
+        "tg": "питса"
+      },
+      "loan": true
+    },
+    {
+      "ko": "바지",
+      "rom": "baji",
+      "meaning": {
+        "ru": "брюки",
+        "en": "trousers",
+        "zh": "裤子",
+        "uz": "shim",
+        "tg": "шим"
+      }
+    },
+    {
+      "ko": "치마",
+      "rom": "chima",
+      "meaning": {
+        "ru": "юбка",
+        "en": "skirt",
+        "zh": "裙子",
+        "uz": "yubka",
+        "tg": "юбка"
+      }
+    },
+    {
+      "ko": "코",
+      "rom": "ko",
+      "meaning": {
+        "ru": "нос",
+        "en": "nose",
+        "zh": "鼻子",
+        "uz": "burun",
+        "tg": "бинӣ"
+      }
+    },
+    {
+      "ko": "키",
+      "rom": "ki",
+      "meaning": {
+        "ru": "рост",
+        "en": "height",
+        "zh": "个子",
+        "uz": "boʻy",
+        "tg": "қад"
+      }
+    },
+    {
+      "ko": "또",
+      "rom": "tto",
+      "meaning": {
+        "ru": "опять, ещё",
+        "en": "again",
+        "zh": "又，再",
+        "uz": "yana",
+        "tg": "боз"
+      }
+    },
+    {
+      "ko": "찌개",
+      "rom": "jjigae",
+      "meaning": {
+        "ru": "рагу, густой суп",
+        "en": "stew",
+        "zh": "炖汤",
+        "uz": "shoʻrva",
+        "tg": "шӯрбо"
+      }
+    },
+    {
+      "ko": "사다",
+      "rom": "sada",
+      "meaning": {
+        "ru": "покупать",
+        "en": "to buy",
+        "zh": "买",
+        "uz": "sotib olmoq",
+        "tg": "харидан"
+      }
+    },
+    {
+      "ko": "싸다",
+      "rom": "ssada",
+      "meaning": {
+        "ru": "дешёвый",
+        "en": "cheap",
+        "zh": "便宜",
+        "uz": "arzon",
+        "tg": "арзон"
+      }
+    },
+    {
+      "ko": "비싸다",
+      "rom": "bissada",
+      "meaning": {
+        "ru": "дорогой",
+        "en": "expensive",
+        "zh": "贵",
+        "uz": "qimmat",
+        "tg": "қимат"
+      }
+    },
+    {
+      "ko": "짜다",
+      "rom": "jjada",
+      "meaning": {
+        "ru": "солёный",
+        "en": "salty",
+        "zh": "咸",
+        "uz": "shoʻr",
+        "tg": "шӯр"
+      }
+    },
+    {
+      "ko": "자다",
+      "rom": "jada",
+      "meaning": {
+        "ru": "спать",
+        "en": "to sleep",
+        "zh": "睡觉",
+        "uz": "uxlamoq",
+        "tg": "хобидан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Три вида согласных",
+          "en": "Three kinds of consonants",
+          "zh": "三类辅音",
+          "uz": "Undoshlarning uch turi",
+          "tg": "Се навъи ҳамсадо"
+        },
+        "body": {
+          "ru": "В корейском важно не «звонкий или глухой», как в русском, а <b>сколько воздуха и напряжения</b>. <b>Слабые</b> ㄱ ㄷ ㅂ ㅈ ㅅ — расслабленно, с лёгким выдохом. <b>Придыхательные</b> ㅋ ㅌ ㅍ ㅊ — сильная струя воздуха, «кх», «тх», «пх»: лист бумаги у рта заметно колышется. <b>Напряжённые</b> ㄲ ㄸ ㅃ ㅉ ㅆ — горло и язык напряжены, воздуха почти нет, звук твёрдый и резкий, как русское «к» в «скала»: бумага не двигается. Пишутся просто: придыхательные — с дополнительной чертой (ㄱ→ㅋ), напряжённые — удвоенной буквой (ㄱ→ㄲ).",
+          "en": "In Korean what matters is not voiced vs voiceless but <b>how much air and tension</b> you use. <b>Lax</b> ㄱ ㄷ ㅂ ㅈ ㅅ: relaxed, a light puff. <b>Aspirated</b> ㅋ ㅌ ㅍ ㅊ: a strong burst of air, stronger than English “k” in “key”: a sheet of paper in front of your mouth flutters. <b>Tense</b> ㄲ ㄸ ㅃ ㅉ ㅆ: throat and tongue tense, almost no air, a hard, clipped sound like the “k” in “sky”: the paper doesn’t move. The spelling helps: aspirated letters get an extra stroke (ㄱ→ㅋ), tense ones are doubled (ㄱ→ㄲ).",
+          "zh": "韩语辅音的关键不在清浊，而在<b>气流和紧张程度</b>。<b>松音</b> ㄱ ㄷ ㅂ ㅈ ㅅ：放松，只带一点气。<b>送气音</b> ㅋ ㅌ ㅍ ㅊ：强烈的气流冲出，嘴前的纸会明显抖动。<b>紧音</b> ㄲ ㄸ ㅃ ㅉ ㅆ：喉咙和舌头绷紧，几乎不出气，声音硬而短促，纸不动。写法也有规律：送气音多一笔（ㄱ→ㅋ），紧音是双写（ㄱ→ㄲ）。",
+          "uz": "Koreyschada «jarangli-jarangsiz» emas, <b>qancha havo va taranglik</b> muhim. <b>Yumshoq</b> ㄱ ㄷ ㅂ ㅈ ㅅ — boʻsh, yengil nafas. <b>Nafasli</b> ㅋ ㅌ ㅍ ㅊ — kuchli havo oqimi, qogʻoz qimirlaydi. <b>Tarang</b> ㄲ ㄸ ㅃ ㅉ ㅆ — tomoq taranglashgan, havo deyarli yoʻq, qogʻoz qimirlamaydi. Nafasli — qoʻshimcha chiziq (ㄱ→ㅋ), tarang — qoʻsh harf (ㄱ→ㄲ).",
+          "tg": "Дар кореягӣ на «садонок ё бесадо», балки <b>миқдори ҳаво ва шиддат</b> муҳим аст. <b>Нарм</b> ㄱ ㄷ ㅂ ㅈ ㅅ — озод, нафаси сабук. <b>Нафасдор</b> ㅋ ㅌ ㅍ ㅊ — ҷараёни қавии ҳаво, варақ меларзад. <b>Шиддатнок</b> ㄲ ㄸ ㅃ ㅉ ㅆ — гулӯ шиддатнок, ҳаво қариб нест, варақ намеҷунбад. Нафасдор — хати иловагӣ (ㄱ→ㅋ), шиддатнок — ҳарфи дукарата (ㄱ→ㄲ)."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㄷ ㅌ ㄸ и ㅂ ㅍ ㅃ",
+          "en": "ㄷ ㅌ ㄸ and ㅂ ㅍ ㅃ",
+          "zh": "ㄷ ㅌ ㄸ 和 ㅂ ㅍ ㅃ",
+          "uz": "ㄷ ㅌ ㄸ va ㅂ ㅍ ㅃ",
+          "tg": "ㄷ ㅌ ㄸ ва ㅂ ㅍ ㅃ"
+        },
+        "body": {
+          "ru": "Принцип тот же. <b>ㄷ ㅌ ㄸ</b> — кончик языка за верхними зубами: 달 «луна», 탈 «маска», 딸 «дочь». <b>ㅂ ㅍ ㅃ</b> — губы сомкнуты: 불 «огонь», 풀 «трава», 뿔 «рог». Для ㄸ и ㅃ сожмите губы или язык сильнее и «выстрелите» звук без воздуха.",
+          "en": "Same principle. <b>ㄷ ㅌ ㄸ</b>: tongue tip behind the upper teeth: 달 “moon”, 탈 “mask”, 딸 “daughter”. <b>ㅂ ㅍ ㅃ</b>: lips closed: 불 “fire”, 풀 “grass”, 뿔 “horn”. For ㄸ and ㅃ press harder and release the sound without air.",
+          "zh": "原理相同。<b>ㄷ ㅌ ㄸ</b>：舌尖抵上齿背：달“月亮”、탈“面具”、딸“女儿”。<b>ㅂ ㅍ ㅃ</b>：双唇闭合：불“火”、풀“草”、뿔“角”。发 ㄸ 和 ㅃ 时用力压紧，不送气地把音“弹”出来。",
+          "uz": "<b>ㄷ ㅌ ㄸ</b>: 달 «oy», 탈 «niqob», 딸 «qiz». <b>ㅂ ㅍ ㅃ</b>: 불 «olov», 풀 «oʻt», 뿔 «shox».",
+          "tg": "<b>ㄷ ㅌ ㄸ</b>: 달 «моҳ», 탈 «ниқоб», 딸 «духтар». <b>ㅂ ㅍ ㅃ</b>: 불 «оташ», 풀 «алаф», 뿔 «шох»."
+        },
+        "rules": [
+          "R2",
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㅈ ㅊ ㅉ и ㅅ ㅆ",
+          "en": "ㅈ ㅊ ㅉ and ㅅ ㅆ",
+          "zh": "ㅈ ㅊ ㅉ 和 ㅅ ㅆ",
+          "uz": "ㅈ ㅊ ㅉ va ㅅ ㅆ",
+          "tg": "ㅈ ㅊ ㅉ ва ㅅ ㅆ"
+        },
+        "body": {
+          "ru": "<b>ㅈ ㅊ ㅉ</b> — язык прижат к нёбу, как для «ч»: 자다 «спать», 차다 «холодный; пинать», 짜다 «солёный». <b>ㅅ ㅆ</b> — только пара, придыхательной нет: 사다 «покупать», 싸다 «дешёвый». ㅆ — твёрдое, «свистящее» «сс» без выдоха; перед ㅣ — твёрдое «щ»: 씨.",
+          "en": "<b>ㅈ ㅊ ㅉ</b>: tongue pressed to the palate as for “ch”: 자다 “to sleep”, 차다 “cold; to kick”, 짜다 “salty”. <b>ㅅ ㅆ</b> is only a pair, with no aspirated member: 사다 “to buy”, 싸다 “cheap”. ㅆ is a hard, hissing “ss” with no breath; before ㅣ it is a hard “sh”: 씨.",
+          "zh": "<b>ㅈ ㅊ ㅉ</b>：舌面贴硬腭：자다“睡觉”、차다“冷；踢”、짜다“咸”。<b>ㅅ ㅆ</b> 只有两个，没有送气音：사다“买”、싸다“便宜”。ㅆ 是用力、不送气的 ss；在 ㅣ 前读硬的 sh：씨。",
+          "uz": "<b>ㅈ ㅊ ㅉ</b>: 자다 «uxlamoq», 차다 «sovuq», 짜다 «shoʻr». <b>ㅅ ㅆ</b>: 사다 «sotib olmoq», 싸다 «arzon».",
+          "tg": "<b>ㅈ ㅊ ㅉ</b>: 자다 «хобидан», 차다 «хунук», 짜다 «шӯр». <b>ㅅ ㅆ</b>: 사다 «харидан», 싸다 «арзон»."
+        },
+        "rules": [
+          "R4",
+          "R5"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Подсказка: высота голоса",
+          "en": "A tip: voice pitch",
+          "zh": "小窍门：音高",
+          "uz": "Maslahat: ovoz balandligi",
+          "tg": "Маслиҳат: баландии овоз"
+        },
+        "body": {
+          "ru": "В сеульской речи после придыхательных и напряжённых согласных слог начинается <b>выше</b>, а после слабых — <b>ниже</b>. Скажите 달 спокойно и низко, а 탈 и 딸 — чуть выше. Корейцы слышат разницу во многом именно по высоте.",
+          "en": "In Seoul speech a syllable starts <b>higher</b> after aspirated and tense consonants and <b>lower</b> after lax ones. Say 달 calmly and low, 탈 and 딸 a little higher. Koreans hear the difference largely through pitch.",
+          "zh": "首尔话里，送气音和紧音后面的音节起音<b>偏高</b>，松音后面<b>偏低</b>。달 低而平地说，탈 和 딸 稍高一点。韩国人很大程度上就是靠音高来分辨的。",
+          "uz": "Nafasli va tarang undoshlardan keyin boʻgʻin <b>baland</b>, yumshoqdan keyin <b>past</b> boshlanadi.",
+          "tg": "Пас аз ҳамсадоҳои нафасдор ва шиддатнок ҳиҷо <b>баланд</b>, пас аз нарм <b>паст</b> оғоз мешавад."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "ㄱ",
+          "examples": "가다 · 고기",
+          "label": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          }
+        },
+        {
+          "form": "ㅋ",
+          "examples": "커피 · 코",
+          "label": {
+            "ru": "с выдохом: «кх», бумага колышется",
+            "en": "aspirated: a strong puff, “кh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          }
+        },
+        {
+          "form": "ㄲ",
+          "examples": "아까 · 꼬리",
+          "label": {
+            "ru": "напряжённый: твёрдое «к» без воздуха",
+            "en": "tense: a hard “к” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "ㄷ",
+          "examples": "달 · 다리",
+          "label": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          }
+        },
+        {
+          "form": "ㅌ",
+          "examples": "탈 · 토마토",
+          "label": {
+            "ru": "с выдохом: «тх», бумага колышется",
+            "en": "aspirated: a strong puff, “тh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          }
+        },
+        {
+          "form": "ㄸ",
+          "examples": "딸 · 또",
+          "label": {
+            "ru": "напряжённый: твёрдое «т» без воздуха",
+            "en": "tense: a hard “т” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "ㅂ",
+          "examples": "불 · 바지",
+          "label": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          }
+        },
+        {
+          "form": "ㅍ",
+          "examples": "풀 · 피자",
+          "label": {
+            "ru": "с выдохом: «пх», бумага колышется",
+            "en": "aspirated: a strong puff, “пh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          }
+        },
+        {
+          "form": "ㅃ",
+          "examples": "뿔 · 빵",
+          "label": {
+            "ru": "напряжённый: твёрдое «п» без воздуха",
+            "en": "tense: a hard “п” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "ㅈ",
+          "examples": "자다 · 지도",
+          "label": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          }
+        },
+        {
+          "form": "ㅊ",
+          "examples": "차 · 치마",
+          "label": {
+            "ru": "с выдохом: «чх», бумага колышется",
+            "en": "aspirated: a strong puff, “чh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          }
+        },
+        {
+          "form": "ㅉ",
+          "examples": "짜다 · 찌개",
+          "label": {
+            "ru": "напряжённый: твёрдое «ч» без воздуха",
+            "en": "tense: a hard “ч” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          }
+        }
+      ],
+      "R5": [
+        {
+          "form": "ㅅ",
+          "examples": "사다 · 살",
+          "label": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          }
+        },
+        {
+          "form": "ㅆ",
+          "examples": "싸다 · 쌀 · 씨",
+          "label": {
+            "ru": "напряжённый: твёрдое «сс»; перед ㅣ — «щ»",
+            "en": "tense: a hard “ss”; “sh” before ㅣ",
+            "zh": "紧音：用力的 ss，在 ㅣ 前读 sh",
+            "uz": "tarang «ss»",
+            "tg": "«сс»-и шиддатнок"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "가 · 카 · 까",
+        "rom": "ga · ka · kka",
+        "tr": {
+          "ru": "слабый · с выдохом · напряжённый",
+          "en": "lax · aspirated · tense",
+          "zh": "松音 · 送气音 · 紧音",
+          "uz": "yumshoq · nafasli · tarang",
+          "tg": "нарм · нафасдор · шиддатнок"
+        }
+      },
+      {
+        "ko": "다 · 타 · 따",
+        "rom": "da · ta · tta",
+        "tr": {
+          "ru": "то же для ㄷ",
+          "en": "the same for ㄷ",
+          "zh": "ㄷ 组",
+          "uz": "ㄷ uchun",
+          "tg": "барои ㄷ"
+        }
+      },
+      {
+        "ko": "바 · 파 · 빠",
+        "rom": "ba · pa · ppa",
+        "tr": {
+          "ru": "то же для ㅂ",
+          "en": "the same for ㅂ",
+          "zh": "ㅂ 组",
+          "uz": "ㅂ uchun",
+          "tg": "барои ㅂ"
+        }
+      },
+      {
+        "ko": "자 · 차 · 짜",
+        "rom": "ja · cha · jja",
+        "tr": {
+          "ru": "то же для ㅈ",
+          "en": "the same for ㅈ",
+          "zh": "ㅈ 组",
+          "uz": "ㅈ uchun",
+          "tg": "барои ㅈ"
+        }
+      },
+      {
+        "ko": "사 · 싸",
+        "rom": "sa · ssa",
+        "tr": {
+          "ru": "у ㅅ только пара",
+          "en": "ㅅ has only a pair",
+          "zh": "ㅅ 只有两个",
+          "uz": "ㅅ — faqat juft",
+          "tg": "ㅅ — танҳо ҷуфт"
+        }
+      },
+      {
+        "ko": "달 · 탈 · 딸",
+        "rom": "dal · tal · ttal",
+        "tr": {
+          "ru": "луна · маска · дочь",
+          "en": "moon · mask · daughter",
+          "zh": "月亮 · 面具 · 女儿",
+          "uz": "oy · niqob · qiz",
+          "tg": "моҳ · ниқоб · духтар"
+        }
+      },
+      {
+        "ko": "불 · 풀 · 뿔",
+        "rom": "bul · pul · ppul",
+        "tr": {
+          "ru": "огонь · трава · рог",
+          "en": "fire · grass · horn",
+          "zh": "火 · 草 · 角",
+          "uz": "olov · oʻt · shox",
+          "tg": "оташ · алаф · шох"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__피",
+        "options": [
+          "커",
+          "거",
+          "꺼"
+        ],
+        "answer": "커",
+        "why": {
+          "ru": "ㅋ с выдохом: 커피 [keopi] «кофе»",
+          "en": "aspirated ㅋ: 커피 [keopi] “coffee”",
+          "zh": "送气 ㅋ：커피 [keopi]“咖啡”",
+          "uz": "커피 «qahva»",
+          "tg": "커피 «қаҳва»"
+        },
+        "hint": {
+          "ru": "кофе · keopi",
+          "en": "coffee · keopi",
+          "zh": "咖啡 · keopi",
+          "uz": "qahva · keopi",
+          "tg": "қаҳва · keopi"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "딸",
+          "달",
+          "탈"
+        ],
+        "answer": "딸",
+        "why": {
+          "ru": "ㄸ напряжённый: 딸 «дочь». 달 — луна, 탈 — маска.",
+          "en": "tense ㄸ: 딸 “daughter”. 달 moon, 탈 mask.",
+          "zh": "紧音 ㄸ：딸“女儿”。달 月亮，탈 面具。",
+          "uz": "딸 «qiz»",
+          "tg": "딸 «духтар»"
+        },
+        "hint": {
+          "ru": "дочь · ttal",
+          "en": "daughter · ttal",
+          "zh": "女儿 · ttal",
+          "uz": "qiz · ttal",
+          "tg": "духтар · ttal"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "빵",
+          "방",
+          "팡"
+        ],
+        "answer": "빵",
+        "why": {
+          "ru": "ㅃ напряжённый: 빵 «хлеб». 방 — комната.",
+          "en": "tense ㅃ: 빵 “bread”. 방 means “room”.",
+          "zh": "紧音 ㅃ：빵“面包”。방 是“房间”。",
+          "uz": "빵 «non»",
+          "tg": "빵 «нон»"
+        },
+        "hint": {
+          "ru": "хлеб · ppang",
+          "en": "bread · ppang",
+          "zh": "面包 · ppang",
+          "uz": "non · ppang",
+          "tg": "нон · ppang"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "쌀",
+          "살"
+        ],
+        "answer": "쌀",
+        "why": {
+          "ru": "ㅆ напряжённый: 쌀 «рис (крупа)». 살 — «…лет», «плоть».",
+          "en": "tense ㅆ: 쌀 “rice (uncooked)”. 살 means “years old” or “flesh”.",
+          "zh": "紧音 ㅆ：쌀“大米”。살 是“岁；肉”。",
+          "uz": "쌀 «guruch»",
+          "tg": "쌀 «биринҷ»"
+        },
+        "hint": {
+          "ru": "рис · ssal",
+          "en": "rice · ssal",
+          "zh": "大米 · ssal",
+          "uz": "guruch · ssal",
+          "tg": "биринҷ · ssal"
+        }
+      },
+      {
+        "question": "아__",
+        "options": [
+          "빠",
+          "바",
+          "파"
+        ],
+        "answer": "빠",
+        "why": {
+          "ru": "아빠 [appa] «папа»: твёрдое ㅃ",
+          "en": "아빠 [appa] “dad”: tense ㅃ",
+          "zh": "아빠 [appa]“爸爸”：紧音 ㅃ",
+          "uz": "아빠 «dada»",
+          "tg": "아빠 «падар»"
+        },
+        "hint": {
+          "ru": "папа · appa",
+          "en": "dad · appa",
+          "zh": "爸爸 · appa",
+          "uz": "dada · appa",
+          "tg": "падар · appa"
+        }
+      },
+      {
+        "question": "__마",
+        "options": [
+          "치",
+          "지",
+          "찌"
+        ],
+        "answer": "치",
+        "why": {
+          "ru": "ㅊ с выдохом: 치마 [chima] «юбка»",
+          "en": "aspirated ㅊ: 치마 [chima] “skirt”",
+          "zh": "送气 ㅊ：치마 [chima]“裙子”",
+          "uz": "치마 «yubka»",
+          "tg": "치마 «юбка»"
+        },
+        "hint": {
+          "ru": "юбка · chima",
+          "en": "skirt · chima",
+          "zh": "裙子 · chima",
+          "uz": "yubka · chima",
+          "tg": "юбка · chima"
+        }
+      },
+      {
+        "question": "비__요",
+        "options": [
+          "싸",
+          "사"
+        ],
+        "answer": "싸",
+        "why": {
+          "ru": "비싸요 «дорого»: ㅆ. 사요 — «покупаю».",
+          "en": "비싸요 “it’s expensive”: ㅆ. 사요 means “I buy”.",
+          "zh": "비싸요“贵”：ㅆ。사요 是“买”。",
+          "uz": "비싸요 «qimmat»",
+          "tg": "비싸요 «қимат»"
+        },
+        "hint": {
+          "ru": "дорого · bissayo",
+          "en": "expensive · bissayo",
+          "zh": "贵 · bissayo",
+          "uz": "qimmat · bissayo",
+          "tg": "қимат · bissayo"
+        }
+      },
+      {
+        "question": "__개",
+        "options": [
+          "찌",
+          "지",
+          "치"
+        ],
+        "answer": "찌",
+        "why": {
+          "ru": "ㅉ напряжённый: 찌개 [jjigae] «рагу, суп-рагу»",
+          "en": "tense ㅉ: 찌개 [jjigae] “stew”",
+          "zh": "紧音 ㅉ：찌개 [jjigae]“炖汤”",
+          "uz": "찌개 «shoʻrva»",
+          "tg": "찌개 «шӯрбо»"
+        },
+        "hint": {
+          "ru": "рагу · jjigae",
+          "en": "stew · jjigae",
+          "zh": "炖汤 · jjigae",
+          "uz": "shoʻrva · jjigae",
+          "tg": "шӯрбо · jjigae"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "커피 · 차 · 빵",
+      "rom": "keopi · cha · ppang",
+      "tr": {
+        "ru": "кофе · чай · хлеб",
+        "en": "coffee · tea · bread",
+        "zh": "咖啡 · 茶 · 面包",
+        "uz": "qahva · choy · non",
+        "tg": "қаҳва · чой · нон"
+      },
+      "note": {
+        "ru": "ㅋ и ㅊ с выдохом, ㅃ — твёрдо и без воздуха.",
+        "en": "ㅋ and ㅊ with a puff, ㅃ hard with no air.",
+        "zh": "ㅋ、ㅊ 送气，ㅃ 紧而不送气。",
+        "uz": "ㅋ, ㅊ nafasli, ㅃ tarang.",
+        "tg": "ㅋ, ㅊ нафасдор, ㅃ шиддатнок."
+      }
+    },
+    {
+      "ko": "빵이 싸요.",
+      "rom": "Ppangi ssayo.",
+      "tr": {
+        "ru": "Хлеб дешёвый.",
+        "en": "The bread is cheap.",
+        "zh": "面包很便宜。",
+        "uz": "Non arzon.",
+        "tg": "Нон арзон."
+      },
+      "note": {
+        "ru": "-요 в конце — вежливое окончание. Подробно в блоке 1.",
+        "en": "The final -요 is a polite ending, explained in unit 1.",
+        "zh": "句末的 -요 是礼貌语尾，第一单元详细讲。",
+        "uz": "-요 — hurmat qoʻshimchasi.",
+        "tg": "-요 — пасванди эҳтиром."
+      }
+    },
+    {
+      "ko": "커피가 비싸요.",
+      "rom": "Keopiga bissayo.",
+      "tr": {
+        "ru": "Кофе дорогой.",
+        "en": "The coffee is expensive.",
+        "zh": "咖啡很贵。",
+        "uz": "Qahva qimmat.",
+        "tg": "Қаҳва қимат."
+      }
+    },
+    {
+      "ko": "찌개가 짜요.",
+      "rom": "Jjigaega jjayo.",
+      "tr": {
+        "ru": "Рагу солёное.",
+        "en": "The stew is salty.",
+        "zh": "炖汤很咸。",
+        "uz": "Shoʻrva shoʻr.",
+        "tg": "Шӯрбо шӯр."
+      }
+    },
+    {
+      "ko": "아빠, 또 피자?",
+      "rom": "Appa, tto pija?",
+      "tr": {
+        "ru": "Папа, опять пицца?",
+        "en": "Dad, pizza again?",
+        "zh": "爸爸，又是比萨？",
+        "uz": "Dada, yana pitsami?",
+        "tg": "Падар, боз питса?"
+      }
+    },
+    {
+      "ko": "달 · 탈 · 딸",
+      "rom": "dal · tal · ttal",
+      "tr": {
+        "ru": "луна · маска · дочь",
+        "en": "moon · mask · daughter",
+        "zh": "月亮 · 面具 · 女儿",
+        "uz": "oy · niqob · qiz",
+        "tg": "моҳ · ниқоб · духтар"
+      },
+      "note": {
+        "ru": "Три слова — три вида согласной.",
+        "en": "Three words, three kinds of consonant.",
+        "zh": "三个词，三类辅音。",
+        "uz": "Uch soʻz — uch tur.",
+        "tg": "Се калима — се навъ."
+      }
+    },
+    {
+      "ko": "쌀 · 살",
+      "rom": "ssal · sal",
+      "tr": {
+        "ru": "рис · …лет (о возрасте)",
+        "en": "rice · years old",
+        "zh": "大米 · 岁",
+        "uz": "guruch · yosh",
+        "tg": "биринҷ · сола"
+      }
+    },
+    {
+      "ko": "오빠 차예요.",
+      "rom": "Oppa chayeyo.",
+      "tr": {
+        "ru": "Это машина старшего брата.",
+        "en": "It’s my older brother’s car.",
+        "zh": "这是哥哥的车。",
+        "uz": "Bu akamning mashinasi.",
+        "tg": "Ин мошини бародар."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 커피?",
+        "rom": "Riwei ssi, keopi?",
+        "tr": {
+          "ru": "Ли Вэй, кофе?",
+          "en": "Li Wei, coffee?",
+          "zh": "李伟，喝咖啡吗？",
+          "uz": "Li Vey, qahva?",
+          "tg": "Ли Вей, қаҳва?"
+        },
+        "note": {
+          "ru": "씨 — вежливое обращение после имени: «господин / госпожа». ㅆ — твёрдое «щ».",
+          "en": "씨 after a name is a polite “Mr / Ms”; ㅆ here is a hard “sh”.",
+          "zh": "씨 放在名字后表示礼貌称呼；这里 ㅆ 读硬的 sh。",
+          "uz": "씨 — hurmat bilan murojaat.",
+          "tg": "씨 — муроҷиати боэҳтиром."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아니요, 차.",
+        "rom": "Aniyo, cha.",
+        "tr": {
+          "ru": "Нет, чай.",
+          "en": "No, tea.",
+          "zh": "不，喝茶。",
+          "uz": "Yoʻq, choy.",
+          "tg": "Не, чой."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "빵도?",
+        "rom": "Ppangdo?",
+        "tr": {
+          "ru": "И хлеб тоже?",
+          "en": "Some bread too?",
+          "zh": "面包也要吗？",
+          "uz": "Non ham?",
+          "tg": "Нон ҳам?"
+        },
+        "note": {
+          "ru": "도 — «тоже».",
+          "en": "도 means “too”.",
+          "zh": "도 是“也”。",
+          "uz": "도 — «ham».",
+          "tg": "도 — «ҳам»."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 빵이 싸요?",
+        "rom": "Ne! Ppangi ssayo?",
+        "tr": {
+          "ru": "Да! Хлеб дешёвый?",
+          "en": "Yes! Is the bread cheap?",
+          "zh": "要！面包便宜吗？",
+          "uz": "Ha! Non arzonmi?",
+          "tg": "Ҳа! Нон арзон аст?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 싸요. 커피가 비싸요.",
+        "rom": "Ne, ssayo. Keopiga bissayo.",
+        "tr": {
+          "ru": "Да, дешёвый. Дорогой тут кофе.",
+          "en": "Yes, it’s cheap. It’s the coffee that’s expensive.",
+          "zh": "便宜。贵的是咖啡。",
+          "uz": "Ha, arzon. Qahva qimmat.",
+          "tg": "Ҳа, арзон. Қаҳва қимат."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하. 그럼 빵 두 개!",
+        "rom": "Haha. Geureom ppang du gae!",
+        "tr": {
+          "ru": "Ха-ха. Тогда два хлеба!",
+          "en": "Haha. Then two pieces of bread!",
+          "zh": "哈哈，那就要两个面包！",
+          "uz": "Ha-ha. Unda ikkita non!",
+          "tg": "Ҳа-ҳа. Пас ду нон!"
+        },
+        "note": {
+          "ru": "두 개 — «две штуки». Счёт будет в блоке 1.",
+          "en": "두 개 means “two pieces”. Counting comes in unit 1.",
+          "zh": "두 개 是“两个”，数数在第一单元学。",
+          "uz": "두 개 — «ikkita».",
+          "tg": "두 개 — «дуто»."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "또 빵?",
+        "rom": "Tto ppang?",
+        "tr": {
+          "ru": "Опять хлеб?",
+          "en": "Bread again?",
+          "zh": "又是面包？",
+          "uz": "Yana nonmi?",
+          "tg": "Боз нон?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 또 빵!",
+        "rom": "Ne, tto ppang!",
+        "tr": {
+          "ru": "Да, опять хлеб!",
+          "en": "Yes, bread again!",
+          "zh": "对，又是面包！",
+          "uz": "Ha, yana non!",
+          "tg": "Ҳа, боз нон!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "Pusan → Busan",
+    "fact": {
+      "ru": "Раньше город писали латиницей Pusan, теперь — Busan. С 2000 года в Корее действует новая латиница (RR): слабую ㅂ стали писать как b. Звук не изменился: в начале слова это что-то среднее между «п» и «б».",
+      "en": "The city used to be spelled Pusan; now it’s Busan. In 2000 Korea adopted the Revised Romanization, which writes lax ㅂ as b. The sound itself didn’t change: at the start of a word it’s between p and b.",
+      "zh": "这座城市以前拼作 Pusan，现在拼作 Busan。2000年韩国开始使用新的罗马字（RR），松音 ㅂ 改写成 b。读音没变：在词首介于 p 和 b 之间。",
+      "uz": "Ilgari Pusan, endi Busan deb yoziladi: 2000-yildan yangi lotin yozuvi (RR).",
+      "tg": "Пештар Pusan, ҳоло Busan навишта мешавад: аз соли 2000 хатти нави лотинӣ (RR)."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Поднесите ладонь ко рту и прочитайте тройки 가 카 까, 다 타 따, 바 파 빠, 자 차 짜. Запишите три пары слов, которые различаются только видом согласной (например 달 / 딸, 사다 / 싸다).",
+      "en": "Hold your palm to your mouth and read the triplets 가 카 까, 다 타 따, 바 파 빠, 자 차 짜. Write down three word pairs that differ only in the kind of consonant (e.g. 달 / 딸, 사다 / 싸다).",
+      "zh": "把手掌放在嘴前，读 가 카 까、다 타 따、바 파 빠、자 차 짜。写下三对只差一个辅音类型的词（如 달 / 딸、사다 / 싸다）。",
+      "uz": "Kaftingizni ogʻzingizga tutib, uchliklarni oʻqing. Uch juft soʻz yozing (달 / 딸, 사다 / 싸다).",
+      "tg": "Кафро назди даҳон гирифта, сегонаҳоро хонед. Се ҷуфт калима нависед (달 / 딸, 사다 / 싸다)."
+    },
+    "summary": [
+      {
+        "ru": "Различаю слабые, придыхательные и напряжённые согласные",
+        "en": "I can tell lax, aspirated and tense consonants apart",
+        "zh": "分得清松音、送气音和紧音",
+        "uz": "Yumshoq, nafasli va tarang undoshlarni ajrataman",
+        "tg": "Ҳамсадоҳои нарм, нафасдор ва шиддатнокро фарқ мекунам"
+      },
+      {
+        "ru": "Читаю ㅋ ㅌ ㅍ ㅊ и ㄲ ㄸ ㅃ ㅉ ㅆ",
+        "en": "I can read ㅋ ㅌ ㅍ ㅊ and ㄲ ㄸ ㅃ ㅉ ㅆ",
+        "zh": "会读 ㅋ ㅌ ㅍ ㅊ 和 ㄲ ㄸ ㅃ ㅉ ㅆ",
+        "uz": "ㅋ ㅌ ㅍ ㅊ va ㄲ ㄸ ㅃ ㅉ ㅆ ni oʻqiyman",
+        "tg": "ㅋ ㅌ ㅍ ㅊ ва ㄲ ㄸ ㅃ ㅉ ㅆ-ро мехонам"
+      },
+      {
+        "ru": "Не путаю 사다 «покупать» и 싸다 «дешёвый»",
+        "en": "I don’t mix up 사다 “to buy” and 싸다 “cheap”",
+        "zh": "不混淆 사다“买”和 싸다“便宜”",
+        "uz": "사다 va 싸다 ni adashtirmayman",
+        "tg": "사다 ва 싸다-ро омехта намекунам"
+      },
+      {
+        "ru": "Скажу в кафе: 커피, 차, 빵, 비싸요, 싸요",
+        "en": "I can say at a café: 커피, 차, 빵, 비싸요, 싸요",
+        "zh": "在咖啡馆会说：커피、차、빵、비싸요、싸요",
+        "uz": "Kafeda ayta olaman: 커피, 차, 빵",
+        "tg": "Дар қаҳвахона мегӯям: 커피, 차, 빵"
+      }
+    ]
+  }
+}

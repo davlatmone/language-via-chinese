@@ -78,4 +78,4 @@ async function loadStrings() {
 }
 
 /** «Урок 1. Знакомство» → «Знакомство» (номер показываем отдельно) */
-function stripNum(t: string) { return t.replace(/^Урок\s*\d+\.\s*/, ''); }
+function stripNum(t: string) { return t.replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, ''); }

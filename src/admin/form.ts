@@ -64,12 +64,12 @@ export class Form {
       case 'note':
         wrap.innerHTML = `<p class="am-note">${esc(f.label)}</p>`;
         return wrap;
-      case 'str': case 'int': {
+      case 'str': case 'int': case 'num': {
         const opts = f.suggest?.() || [];
         const dl = opts.length ? `<datalist id="${id}l">${opts.map((o) => `<option value="${esc(o)}">`).join('')}</datalist>` : '';
-        wrap.innerHTML = `${label()}<input id="${id}" class="${cls}" ${f.t === 'int' ? 'type="number" inputmode="numeric" step="1"' : 'type="text"'}${dl ? ` list="${id}l"` : ''} value="${esc(v ?? '')}">${dl}`;
+        wrap.innerHTML = `${label()}<input id="${id}" class="${cls}" ${f.t === 'int' ? 'type="number" inputmode="numeric" step="1"' : f.t === 'num' ? 'type="number" inputmode="decimal" step="any"' : 'type="text"'}${dl ? ` list="${id}l"` : ''} value="${esc(v ?? '')}">${dl}`;
         const inp = wrap.querySelector('input')!;
-        inp.addEventListener('input', () => this.set(path, f.t === 'int' ? (inp.value === '' ? '' : parseInt(inp.value, 10)) : inp.value));
+        inp.addEventListener('input', () => this.set(path, f.t === 'int' ? (inp.value === '' ? '' : parseInt(inp.value, 10)) : f.t === 'num' ? (inp.value === '' ? '' : Number(inp.value)) : inp.value));
         return wrap;
       }
       case 'txt': {

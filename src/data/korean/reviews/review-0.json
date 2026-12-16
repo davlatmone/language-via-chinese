@@ -1,0 +1,1420 @@
+{
+  "id": "lesson-0-6",
+  "slug": "lesson-0-6",
+  "number": 0.6,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "복습",
+  "title": {
+    "ru": "Урок 0.6. Выжимка блока 0",
+    "en": "Lesson 0.6. Unit 0 review",
+    "zh": "第0.6课 · 第0单元总复习",
+    "uz": "0.6-dars. 0-blok xulosasi",
+    "tg": "Дарси 0.6. Хулосаи блоки 0"
+  },
+  "subtitle": {
+    "ru": "Весь хангыль на одной странице: схема звуков, все слова блока, текст, диалог и итоговый тест на 20 вопросов. Плюс таблица A4 для печати.",
+    "en": "All of Hangul on one page: a sound chart, every word of the unit, a text, a dialogue and a 20-question final test. Plus a printable A4 sheet.",
+    "zh": "韩文要点一页看完：发音总表、本单元全部单词、课文、对话和20道综合测试题，还有可打印的A4表格。",
+    "uz": "Butun hangul bir sahifada: tovushlar sxemasi, soʻzlar, matn, dialog va 20 savollik test. A4 jadval.",
+    "tg": "Тамоми хангул дар як саҳифа: нақшаи садоҳо, калимаҳо, матн, муколама ва тести 20-саволӣ. Ҷадвали A4."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Пять уроков — весь алфавит. Вот что вы уже умеете; нажмите на урок, чтобы вернуться к нему.",
+      "en": "Five lessons, the whole alphabet. Here’s what you can already do; tap a lesson to go back to it.",
+      "zh": "五课学完整个字母表。这是你已经掌握的内容，点击课程可以回去复习。",
+      "uz": "Besh dars — butun alifbo. Mana nimalarni bilasiz.",
+      "tg": "Панҷ дарс — тамоми алифбо. Ана чиҳоро медонед."
+    },
+    "words": {
+      "ru": "Все слова блока. Прочитайте слово сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Read each one yourself, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己读，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval oʻqing, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал хонед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Схема всех звуков хангыля в одной таблице. Закройте рукой столбец «Как звучат» и проверьте, помните ли вы правило.",
+      "en": "A chart of every Hangul sound in one table. Cover the “How they sound” column and check you remember each rule.",
+      "zh": "韩文全部发音一表看完。遮住“发音”一栏，看看规则还记不记得。",
+      "uz": "Barcha tovushlar bitta jadvalda.",
+      "tg": "Ҳамаи садоҳо дар як ҷадвал."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет о своей неделе в Корее — здесь слова из всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Li Wei writes about his week in Korea, using words from all five lessons. Read it aloud from start to finish.",
+      "zh": "李伟写了他在韩国的一周，用到了五课的单词。从头到尾大声读一遍。",
+      "uz": "Li Vey Koreyadagi haftasi haqida yozadi.",
+      "tg": "Ли Вей дар бораи ҳафтаи худ дар Корея менависад."
+    },
+    "dlg": {
+      "ru": "Сквозной диалог: Минджун проверяет, как Ли Вэй читает вывески. Сыграйте обе роли по очереди.",
+      "en": "A through-dialogue: Minjun tests how well Li Wei reads signs. Play both roles in turn.",
+      "zh": "综合对话：民俊考李伟读招牌。两个角色轮流练。",
+      "uz": "Minjun Li Veyning yozuvlarni oʻqishini tekshiradi.",
+      "tg": "Минҷун тафтиш мекунад, ки Ли Вей лавҳаҳоро чӣ тавр мехонад."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам блока 0. В конце — разбор ошибок со ссылками на уроки.",
+      "en": "20 questions covering all of unit 0. At the end you get a review of your mistakes with links to the lessons.",
+      "zh": "20道题覆盖第0单元全部内容。最后会有错题分析和对应课程的链接。",
+      "uz": "Barcha darslar boʻyicha 20 savol. Oxirida xatolar tahlili.",
+      "tg": "20 савол аз ҳамаи дарсҳо. Дар охир таҳлили хатоҳо."
+    },
+    "self": {
+      "ru": "Пять минут честной самопроверки: прочитайте строку-образец вслух и отметьте, что получается.",
+      "en": "Five minutes of honest self-check: read the sample line aloud and tick what you can do.",
+      "zh": "五分钟自我检查：大声读出示例，勾选你能做到的。",
+      "uz": "Besh daqiqa oʻzini tekshirish: namunani ovoz chiqarib oʻqing.",
+      "tg": "Панҷ дақиқа худсанҷӣ: намунаро баланд хонед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Схема звуков",
+      "en": "Sound chart",
+      "zh": "发音总表",
+      "uz": "Tovushlar sxemasi",
+      "tg": "Нақшаи садоҳо"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "tableCols": {
+    "pat": {
+      "ru": "Буквы",
+      "en": "Letters",
+      "zh": "字母",
+      "uz": "Harflar",
+      "tg": "Ҳарфҳо"
+    },
+    "mean": {
+      "ru": "Как звучат",
+      "en": "How they sound",
+      "zh": "发音",
+      "uz": "Qanday eshitiladi",
+      "tg": "Чӣ тавр садо медиҳанд"
+    },
+    "ex": {
+      "ru": "Примеры",
+      "en": "Examples",
+      "zh": "例词",
+      "uz": "Misollar",
+      "tg": "Мисолҳо"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ",
+      "meaning": {
+        "ru": "а · о без округления · о · у · ы с улыбкой · и",
+        "en": "a · eo (unrounded) · o · u · eu (spread lips) · i",
+        "zh": "a · eo（不圆）· o · u · eu（嘴角展开）· i",
+        "uz": "a · eo · o · u · eu · i",
+        "tg": "a · eo · o · u · eu · i"
+      },
+      "example": "아이 · 머리 · 오이 · 우리 · 이름",
+      "zh": "",
+      "lesson": 0.1
+    },
+    {
+      "pattern": "ㅇ",
+      "meaning": {
+        "ru": "в начале молчит, в конце [ng]",
+        "en": "silent at the start, [ng] at the end",
+        "zh": "开头不发音，末尾读 [ng]",
+        "uz": "boshida yoʻq, oxirida [ng]",
+        "tg": "дар аввал хомӯш, дар охир [ng]"
+      },
+      "example": "아이 · 응",
+      "zh": "",
+      "lesson": 0.1
+    },
+    {
+      "pattern": "ㄴ ㅁ ㄹ",
+      "meaning": {
+        "ru": "н · м · ㄹ: между гласными [r], в конце [l]",
+        "en": "n · m · ㄹ: [r] between vowels, [l] at the end",
+        "zh": "n · m · ㄹ：元音间 [r]，末尾 [l]",
+        "uz": "n · m · ㄹ: [r] / [l]",
+        "tg": "n · m · ㄹ: [r] / [l]"
+      },
+      "example": "나라 · 엄마 · 물",
+      "zh": "",
+      "lesson": 0.1
+    },
+    {
+      "pattern": "ㄱ ㄷ ㅂ ㅈ",
+      "meaning": {
+        "ru": "слабые: в начале почти глухие, между гласными звонкие",
+        "en": "lax: nearly voiceless at the start, voiced between vowels",
+        "zh": "松音：词首接近清音，元音间浊化",
+        "uz": "yumshoq: boshida jarangsiz, ichida jarangli",
+        "tg": "нарм: дар аввал бесадо, дар дарун садонок"
+      },
+      "example": "가방 · 고기 · 바다 · 지도",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "ㅅ ㅎ",
+      "meaning": {
+        "ru": "с (перед ㅣ — мягкое «щ») · лёгкий выдох h",
+        "en": "s (“sh” before ㅣ) · a soft h",
+        "zh": "s（ㅣ 前近 sh）· 轻的 h",
+        "uz": "s · h",
+        "tg": "s · h"
+      },
+      "example": "사람 · 시계 · 하나",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "ㅑ ㅕ ㅛ ㅠ",
+      "meaning": {
+        "ru": "я · йо без округления · йо · ю",
+        "en": "ya · yeo · yo · yu",
+        "zh": "ya · yeo · yo · yu",
+        "uz": "ya · yeo · yo · yu",
+        "tg": "ya · yeo · yo · yu"
+      },
+      "example": "야구 · 여기 · 요리 · 우유",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "ㅐ ㅔ · ㅒ ㅖ",
+      "meaning": {
+        "ru": "оба «э» · оба «е» (йэ)",
+        "en": "both “e” · both “ye”",
+        "zh": "都读 e · 都读 ye",
+        "uz": "«e» · «ye»",
+        "tg": "«э» · «е»"
+      },
+      "example": "개 · 네 · 예",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "ㄱ ㅋ ㄲ",
+      "meaning": {
+        "ru": "слабый · с выдохом · напряжённый",
+        "en": "lax · aspirated · tense",
+        "zh": "松音 · 送气音 · 紧音",
+        "uz": "yumshoq · nafasli · tarang",
+        "tg": "нарм · нафасдор · шиддатнок"
+      },
+      "example": "고기 · 커피 · 아까",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "ㄷ ㅌ ㄸ",
+      "meaning": {
+        "ru": "то же для «т»",
+        "en": "the same for t",
+        "zh": "t 组同理",
+        "uz": "t uchun",
+        "tg": "барои т"
+      },
+      "example": "달 · 탈 · 딸",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "ㅂ ㅍ ㅃ",
+      "meaning": {
+        "ru": "то же для «п»",
+        "en": "the same for p",
+        "zh": "p 组同理",
+        "uz": "p uchun",
+        "tg": "барои п"
+      },
+      "example": "불 · 풀 · 뿔",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "ㅈ ㅊ ㅉ",
+      "meaning": {
+        "ru": "то же для «ч»",
+        "en": "the same for ch",
+        "zh": "ch 组同理",
+        "uz": "ch uchun",
+        "tg": "барои ч"
+      },
+      "example": "자다 · 차 · 짜다",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "ㅅ ㅆ",
+      "meaning": {
+        "ru": "слабый · напряжённый",
+        "en": "lax · tense",
+        "zh": "松音 · 紧音",
+        "uz": "yumshoq · tarang",
+        "tg": "нарм · шиддатнок"
+      },
+      "example": "사다 · 싸다",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "ㅘ ㅝ ㅟ · ㅙ ㅞ ㅚ",
+      "meaning": {
+        "ru": "ва · во · ви · все три «уэ»",
+        "en": "wa · wo · wi · all three “we”",
+        "zh": "wa · wo · wi · 三个都读 we",
+        "uz": "va · vo · vi · ue",
+        "tg": "ва · во · ви · уэ"
+      },
+      "example": "사과 · 뭐 · 위 · 왜 · 회사",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "ㅢ",
+      "meaning": {
+        "ru": "в начале [ui], после согласной [i], частица 의 — [e]",
+        "en": "[ui] at the start, [i] after a consonant, the particle 의 is [e]",
+        "zh": "词首 [ui]，辅音后 [i]，助词 의 读 [e]",
+        "uz": "[ui] · [i] · [e]",
+        "tg": "[ui] · [i] · [e]"
+      },
+      "example": "의사 · 희망 [히망] · 우리의 [우리에]",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "받침",
+      "meaning": {
+        "ru": "в конце слога 7 звуков: k n t l m p ng",
+        "en": "7 final sounds: k n t l m p ng",
+        "zh": "收音只有7个：k n t l m p ng",
+        "uz": "7 ta oxirgi tovush",
+        "tg": "7 садои охир"
+      },
+      "example": "책 · 옷 [옫] · 밥 · 닭 [닥]",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "연음",
+      "meaning": {
+        "ru": "связывание: согласная переходит к ㅇ",
+        "en": "linking: a consonant moves onto ㅇ",
+        "zh": "连音：收音移到 ㅇ 上",
+        "uz": "bogʻlanish",
+        "tg": "пайвастшавӣ"
+      },
+      "example": "음악 [으막] · 한국어 [한구거]",
+      "zh": "",
+      "lesson": 0.5
+    },
+    {
+      "pattern": "비음화",
+      "meaning": {
+        "ru": "назализация: [k t p] + ㄴ ㅁ → [ng n m]",
+        "en": "nasalization: [k t p] + ㄴ ㅁ → [ng n m]",
+        "zh": "鼻音化：[k t p] + ㄴ ㅁ → [ng n m]",
+        "uz": "burun tovushiga oʻtish",
+        "tg": "биникунӣ"
+      },
+      "example": "감사합니다 [감사함니다] · 한국말 [한궁말]",
+      "zh": "",
+      "lesson": 0.5
+    },
+    {
+      "pattern": "ㅎ",
+      "meaning": {
+        "ru": "пропадает между гласными; рядом с ㄱ ㄷ ㅂ ㅈ даёт ㅋ ㅌ ㅍ ㅊ",
+        "en": "drops between vowels; with ㄱ ㄷ ㅂ ㅈ gives ㅋ ㅌ ㅍ ㅊ",
+        "zh": "元音间脱落；与 ㄱ ㄷ ㅂ ㅈ 合成 ㅋ ㅌ ㅍ ㅊ",
+        "uz": "yoʻqoladi yoki nafasli qiladi",
+        "tg": "гум мешавад ё нафасдор мекунад"
+      },
+      "example": "좋아요 [조아요] · 축하해요 [추카해요]",
+      "zh": "",
+      "lesson": 0.5
+    },
+    {
+      "pattern": "경음화",
+      "meaning": {
+        "ru": "после [k t p] — напряжённый звук",
+        "en": "after [k t p] a sound turns tense",
+        "zh": "[k t p] 后读紧音",
+        "uz": "[k t p] dan keyin tarang",
+        "tg": "пас аз [k t p] шиддатнок"
+      },
+      "example": "학교 [학꾜] · 식당 [식땅]",
+      "zh": "",
+      "lesson": 0.5
+    }
+  ],
+  "text": [
+    {
+      "ko": "오늘 부산 바다!",
+      "rom": "Oneul Busan bada!",
+      "tr": {
+        "ru": "Сегодня — море в Пусане!",
+        "en": "Today: the sea in Busan!",
+        "zh": "今天去了釜山的海边！",
+        "uz": "Bugun — Pusan dengizi!",
+        "tg": "Имрӯз — баҳри Пусан!"
+      }
+    },
+    {
+      "ko": "우리 누나 이름은 리나예요.",
+      "rom": "Uri nuna ireumeun Rinayeyo.",
+      "tr": {
+        "ru": "Мою старшую сестру зовут Ли На.",
+        "en": "My older sister’s name is Li Na.",
+        "zh": "我姐姐叫李娜。",
+        "uz": "Opamning ismi Li Na.",
+        "tg": "Номи хоҳарам Ли На."
+      },
+      "note": {
+        "ru": "[이르믄]: ㅁ переезжает к 은.",
+        "en": "[이르믄]: ㅁ moves onto 은.",
+        "zh": "[이르믄]：ㅁ 连到 은。",
+        "uz": "[이르믄]",
+        "tg": "[이르믄]"
+      }
+    },
+    {
+      "ko": "카페에서 커피하고 빵을 사요.",
+      "rom": "Kapeeseo keopihago ppangeul sayo.",
+      "tr": {
+        "ru": "В кафе покупаю кофе и хлеб.",
+        "en": "At the café I buy coffee and bread.",
+        "zh": "我在咖啡馆买咖啡和面包。",
+        "uz": "Kafedan qahva va non olaman.",
+        "tg": "Дар қаҳвахона қаҳва ва нон мехарам."
+      },
+      "note": {
+        "ru": "ㅋ ㅍ — с выдохом, ㅃ — напряжённая.",
+        "en": "ㅋ ㅍ aspirated, ㅃ tense.",
+        "zh": "ㅋ ㅍ 送气，ㅃ 紧音。",
+        "uz": "ㅋ ㅍ nafasli, ㅃ tarang.",
+        "tg": "ㅋ ㅍ нафасдор, ㅃ шиддатнок."
+      }
+    },
+    {
+      "ko": "빵이 싸요. 커피는 비싸요.",
+      "rom": "Ppangi ssayo. Keopineun bissayo.",
+      "tr": {
+        "ru": "Хлеб дешёвый. А кофе дорогой.",
+        "en": "The bread is cheap. The coffee is expensive.",
+        "zh": "面包便宜，咖啡贵。",
+        "uz": "Non arzon. Qahva qimmat.",
+        "tg": "Нон арзон. Қаҳва қимат."
+      }
+    },
+    {
+      "ko": "시장에서 사과하고 꽃을 사요.",
+      "rom": "Sijangeseo sagwahago kkocheul sayo.",
+      "tr": {
+        "ru": "На рынке покупаю яблоки и цветы.",
+        "en": "At the market I buy apples and flowers.",
+        "zh": "我在市场买苹果和花。",
+        "uz": "Bozordan olma va gul olaman.",
+        "tg": "Аз бозор себ ва гул мехарам."
+      },
+      "note": {
+        "ru": "[꼬츨]: перед гласной ㅊ снова звучит как ㅊ.",
+        "en": "[꼬츨]: before a vowel ㅊ is heard as ㅊ again.",
+        "zh": "[꼬츨]：在元音前 ㅊ 又读回 ㅊ。",
+        "uz": "[꼬츨]",
+        "tg": "[꼬츨]"
+      }
+    },
+    {
+      "ko": "한국 음식이 맛있어요.",
+      "rom": "Hanguk eumsigi masisseoyo.",
+      "tr": {
+        "ru": "Корейская еда вкусная.",
+        "en": "Korean food is tasty.",
+        "zh": "韩国菜很好吃。",
+        "uz": "Koreys taomi mazali.",
+        "tg": "Хӯроки кореягӣ болаззат."
+      },
+      "note": {
+        "ru": "[음시기 마시써요]",
+        "en": "[음시기 마시써요]",
+        "zh": "[음시기 마시써요]",
+        "uz": "[음시기 마시써요]",
+        "tg": "[음시기 마시써요]"
+      }
+    },
+    {
+      "ko": "한국어 공부, 좋아요!",
+      "rom": "Hangugeo gongbu, joayo!",
+      "tr": {
+        "ru": "Учить корейский — здорово!",
+        "en": "Studying Korean is great!",
+        "zh": "学韩语，真好！",
+        "uz": "Koreys tilini oʻrganish — zoʻr!",
+        "tg": "Омӯхтани кореягӣ — олӣ!"
+      },
+      "note": {
+        "ru": "[한구거 공부, 조아요]",
+        "en": "[한구거 공부, 조아요]",
+        "zh": "[한구거 공부，조아요]",
+        "uz": "[한구거 공부, 조아요]",
+        "tg": "[한구거 공부, 조아요]"
+      }
+    },
+    {
+      "ko": "감사합니다, 민준 씨!",
+      "rom": "Gamsahamnida, Minjun ssi!",
+      "tr": {
+        "ru": "Спасибо, Минджун!",
+        "en": "Thank you, Minjun!",
+        "zh": "谢谢你，民俊！",
+        "uz": "Rahmat, Minjun!",
+        "tg": "Ташаккур, Минҷун!"
+      },
+      "note": {
+        "ru": "[감사함니다]",
+        "en": "[감사함니다]",
+        "zh": "[감사함니다]",
+        "uz": "[감사함니다]",
+        "tg": "[감사함니다]"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 이거 읽어요?",
+        "rom": "Riwei ssi, igeo ilgeoyo?",
+        "tr": {
+          "ru": "Ли Вэй, прочитаешь, что тут написано?",
+          "en": "Li Wei, can you read this?",
+          "zh": "李伟，这个你会读吗？",
+          "uz": "Li Vey, buni oʻqiy olasizmi?",
+          "tg": "Ли Вей, инро мехонед?"
+        },
+        "note": {
+          "ru": "[일거요]",
+          "en": "[일거요]",
+          "zh": "[일거요]",
+          "uz": "[일거요]",
+          "tg": "[일거요]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 은행!",
+        "rom": "Eum… eunhaeng!",
+        "tr": {
+          "ru": "Хм… «Банк»!",
+          "en": "Hmm… “Bank”!",
+          "zh": "嗯……“银行”！",
+          "uz": "Hmm… «Bank»!",
+          "tg": "Ҳм… «Бонк»!"
+        },
+        "note": {
+          "ru": "[으냉]",
+          "en": "[으냉]",
+          "zh": "[으냉]",
+          "uz": "[으냉]",
+          "tg": "[으냉]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 좋아요! 이거는요?",
+        "rom": "Wa, joayo! Igeoneunyo?",
+        "tr": {
+          "ru": "Ух ты, отлично! А это?",
+          "en": "Wow, great! And this one?",
+          "zh": "哇，很好！那这个呢？",
+          "uz": "Voy, zoʻr! Bu-chi?",
+          "tg": "Вой, олӣ! Ин чӣ?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "식당.",
+        "rom": "Sikdang.",
+        "tr": {
+          "ru": "«Ресторан».",
+          "en": "“Restaurant”.",
+          "zh": "“餐厅”。",
+          "uz": "«Oshxona».",
+          "tg": "«Ошхона»."
+        },
+        "note": {
+          "ru": "[식땅]",
+          "en": "[식땅]",
+          "zh": "[식땅]",
+          "uz": "[식땅]",
+          "tg": "[식땅]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "맞아요! 그럼 이거?",
+        "rom": "Majayo! Geureom igeo?",
+        "tr": {
+          "ru": "Верно! А это?",
+          "en": "Right! How about this?",
+          "zh": "对！那这个呢？",
+          "uz": "Toʻgʻri! Bu-chi?",
+          "tg": "Дуруст! Ин-чӣ?"
+        },
+        "note": {
+          "ru": "[마자요]",
+          "en": "[마자요]",
+          "zh": "[마자요]",
+          "uz": "[마자요]",
+          "tg": "[마자요]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "학교!",
+        "rom": "Hakgyo!",
+        "tr": {
+          "ru": "«Школа»!",
+          "en": "“School”!",
+          "zh": "“学校”！",
+          "uz": "«Maktab»!",
+          "tg": "«Мактаб»!"
+        },
+        "note": {
+          "ru": "[학꾜]",
+          "en": "[학꾜]",
+          "zh": "[학꾜]",
+          "uz": "[학꾜]",
+          "tg": "[학꾜]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "한국어 진짜 잘해요!",
+        "rom": "Hangugeo jinjja jalhaeyo!",
+        "tr": {
+          "ru": "Ты отлично читаешь по-корейски!",
+          "en": "Your Korean is really good!",
+          "zh": "你的韩语真棒！",
+          "uz": "Koreys tilingiz zoʻr!",
+          "tg": "Кореягии шумо олӣ!"
+        },
+        "note": {
+          "ru": "[한구거 진짜 잘해요]",
+          "en": "[한구거 진짜 잘해요]",
+          "zh": "[한구거 진짜 잘해요]",
+          "uz": "[잘해요]",
+          "tg": "[잘해요]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아니에요. 받침이 아직 어려워요.",
+        "rom": "Anieyo. Batchimi ajik eoryeowoyo.",
+        "tr": {
+          "ru": "Да нет. Патчим пока трудный.",
+          "en": "Not really. Final consonants are still hard.",
+          "zh": "哪里哪里。收音还是很难。",
+          "uz": "Yoʻgʻ-e. Patchim hali qiyin.",
+          "tg": "Не. Патчим ҳоло душвор."
+        },
+        "note": {
+          "ru": "[바치미]: ㅊ переезжает к 이.",
+          "en": "[바치미]: ㅊ moves onto 이.",
+          "zh": "[바치미]：ㅊ 连到 이。",
+          "uz": "[바치미]",
+          "tg": "[바치미]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "괜찮아요. 연습, 또 연습!",
+        "rom": "Gwaenchanayo. Yeonseup, tto yeonseup!",
+        "tr": {
+          "ru": "Ничего. Практика и ещё раз практика!",
+          "en": "That’s okay. Practice, practice!",
+          "zh": "没关系。练习，再练习！",
+          "uz": "Hechqisi yoʻq. Mashq, yana mashq!",
+          "tg": "Ҳеҷ гап не. Машқ, боз машқ!"
+        },
+        "note": {
+          "ru": "[괜차나요]",
+          "en": "[괜차나요]",
+          "zh": "[괜차나요]",
+          "uz": "[괜차나요]",
+          "tg": "[괜차나요]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 감사합니다!",
+        "rom": "Ne, gamsahamnida!",
+        "tr": {
+          "ru": "Да, спасибо!",
+          "en": "Yes, thank you!",
+          "zh": "好的，谢谢！",
+          "uz": "Ha, rahmat!",
+          "tg": "Ҳа, ташаккур!"
+        },
+        "note": {
+          "ru": "[감사함니다]",
+          "en": "[감사함니다]",
+          "zh": "[감사함니다]",
+          "uz": "[감사함니다]",
+          "tg": "[감사함니다]"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "우리",
+      "options": [
+        "uri",
+        "ori",
+        "eori"
+      ],
+      "why": {
+        "ru": "ㅜ — «у», ㄹ между гласными — лёгкое [r].",
+        "en": "ㅜ is u; ㄹ between vowels is a light [r].",
+        "zh": "ㅜ 读 u，元音之间的 ㄹ 读 [r]。",
+        "uz": "ㅜ — u, ㄹ — [r].",
+        "tg": "ㅜ — u, ㄹ — [r]."
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "이름",
+      "optionsL": [
+        {
+          "ru": "имя",
+          "en": "name",
+          "zh": "名字",
+          "uz": "ism",
+          "tg": "ном"
+        },
+        {
+          "ru": "вода",
+          "en": "water",
+          "zh": "水",
+          "uz": "suv",
+          "tg": "об"
+        },
+        {
+          "ru": "страна",
+          "en": "country",
+          "zh": "国家",
+          "uz": "mamlakat",
+          "tg": "кишвар"
+        }
+      ],
+      "why": {
+        "ru": "이름 [ireum] — имя. Вода — 물, страна — 나라.",
+        "en": "이름 [ireum] is “name”. Water is 물, country is 나라.",
+        "zh": "이름 [ireum] 是“名字”。水是 물，国家是 나라。",
+        "uz": "이름 — ism.",
+        "tg": "이름 — ном."
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Какая гласная звучит как «о», но без округления губ?",
+        "en": "Which vowel is an “o”-like sound with unrounded lips?",
+        "zh": "哪个元音嘴唇不圆、声音从喉咙深处出来？",
+        "uz": "Qaysi unli lablar yumaloqlanmasdan aytiladi?",
+        "tg": "Кадом садонок бе мудаввар кардани лабҳо гуфта мешавад?"
+      },
+      "options": [
+        "ㅓ",
+        "ㅗ",
+        "ㅜ"
+      ],
+      "why": {
+        "ru": "ㅓ [eo] — губы не округлены; ㅗ — трубочкой; ㅜ — «у».",
+        "en": "ㅓ [eo] has unrounded lips; ㅗ is rounded; ㅜ is u.",
+        "zh": "ㅓ [eo] 嘴唇不圆；ㅗ 收圆；ㅜ 读 u。",
+        "uz": "ㅓ — lablar yumaloq emas.",
+        "tg": "ㅓ — лабҳо мудаввар не."
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Какая буква молчит в начале слога?",
+        "en": "Which letter is silent at the start of a syllable?",
+        "zh": "哪个字母在音节开头不发音？",
+        "uz": "Qaysi harf boʻgʻin boshida oʻqilmaydi?",
+        "tg": "Кадом ҳарф дар аввали ҳиҷо хомӯш аст?"
+      },
+      "options": [
+        "ㅇ",
+        "ㄴ",
+        "ㅁ"
+      ],
+      "why": {
+        "ru": "ㅇ в начале — пустое место, в конце — [ng].",
+        "en": "ㅇ is a placeholder at the start and [ng] at the end.",
+        "zh": "ㅇ 在开头只占位，在末尾读 [ng]。",
+        "uz": "ㅇ boshida oʻqilmaydi.",
+        "tg": "ㅇ дар аввал хомӯш."
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "바다",
+      "options": [
+        "bada",
+        "pata",
+        "bata"
+      ],
+      "why": {
+        "ru": "ㄷ между гласными звонкое: [bada].",
+        "en": "ㄷ between vowels is voiced: [bada].",
+        "zh": "元音之间的 ㄷ 读浊音：[bada]。",
+        "uz": "ㄷ unlilar orasida jarangli.",
+        "tg": "ㄷ байни садонокҳо садонок."
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «молоко»?",
+        "en": "Which word means “milk”?",
+        "zh": "哪个词是“牛奶”？",
+        "uz": "«Sut» qaysi?",
+        "tg": "«Шир» кадом аст?"
+      },
+      "options": [
+        "우유",
+        "우요",
+        "오유"
+      ],
+      "why": {
+        "ru": "우유 [uyu]: ㅠ — «ю».",
+        "en": "우유 [uyu]: ㅠ is yu.",
+        "zh": "우유 [uyu]：ㅠ 读 yu。",
+        "uz": "우유 — sut.",
+        "tg": "우유 — шир."
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "네",
+      "optionsL": [
+        {
+          "ru": "да",
+          "en": "yes",
+          "zh": "是",
+          "uz": "ha",
+          "tg": "ҳа"
+        },
+        {
+          "ru": "нет",
+          "en": "no",
+          "zh": "不",
+          "uz": "yoʻq",
+          "tg": "не"
+        },
+        {
+          "ru": "где",
+          "en": "where",
+          "zh": "哪里",
+          "uz": "qayerda",
+          "tg": "куҷо"
+        }
+      ],
+      "why": {
+        "ru": "네 — да, 아니요 — нет, 어디 — где.",
+        "en": "네 yes, 아니요 no, 어디 where.",
+        "zh": "네 是，아니요 不，어디 哪里。",
+        "uz": "네 — ha.",
+        "tg": "네 — ҳа."
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Какие две буквы сегодня звучат одинаково?",
+        "en": "Which two letters sound the same today?",
+        "zh": "哪两个字母现在读音相同？",
+        "uz": "Qaysi ikki harf bir xil eshitiladi?",
+        "tg": "Кадом ду ҳарф якхела садо медиҳанд?"
+      },
+      "options": [
+        "ㅐ · ㅔ",
+        "ㅓ · ㅗ",
+        "ㅑ · ㅕ"
+      ],
+      "why": {
+        "ru": "ㅐ и ㅔ — оба «э», различаются только на письме.",
+        "en": "ㅐ and ㅔ are both “e”; only the spelling differs.",
+        "zh": "ㅐ 和 ㅔ 都读 e，只是写法不同。",
+        "uz": "ㅐ va ㅔ — ikkalasi «e».",
+        "tg": "ㅐ ва ㅔ — ҳар ду «э»."
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «дочь»?",
+        "en": "Which word means “daughter”?",
+        "zh": "哪个词是“女儿”？",
+        "uz": "«Qiz (farzand)» qaysi?",
+        "tg": "«Духтар» кадом аст?"
+      },
+      "options": [
+        "딸",
+        "달",
+        "탈"
+      ],
+      "why": {
+        "ru": "딸 — напряжённая ㄸ. 달 — луна, 탈 — маска.",
+        "en": "딸 has tense ㄸ. 달 is moon, 탈 is mask.",
+        "zh": "딸 是紧音 ㄸ。달 月亮，탈 面具。",
+        "uz": "딸 — qiz.",
+        "tg": "딸 — духтар."
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "В какой букве сильный выдох (бумага у рта колышется)?",
+        "en": "Which letter has a strong puff of air (the paper flutters)?",
+        "zh": "哪个字母送气最强（嘴前的纸会抖）？",
+        "uz": "Qaysi harfda kuchli havo bor?",
+        "tg": "Дар кадом ҳарф ҳавои қавӣ ҳаст?"
+      },
+      "options": [
+        "ㅊ",
+        "ㅉ",
+        "ㅈ"
+      ],
+      "why": {
+        "ru": "ㅊ — придыхательная. ㅉ — напряжённая, без воздуха; ㅈ — слабая.",
+        "en": "ㅊ is aspirated. ㅉ is tense with no air; ㅈ is lax.",
+        "zh": "ㅊ 是送气音。ㅉ 是紧音，不送气；ㅈ 是松音。",
+        "uz": "ㅊ — nafasli.",
+        "tg": "ㅊ — нафасдор."
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "싸다",
+      "optionsL": [
+        {
+          "ru": "дешёвый",
+          "en": "cheap",
+          "zh": "便宜",
+          "uz": "arzon",
+          "tg": "арзон"
+        },
+        {
+          "ru": "покупать",
+          "en": "to buy",
+          "zh": "买",
+          "uz": "sotib olmoq",
+          "tg": "харидан"
+        },
+        {
+          "ru": "солёный",
+          "en": "salty",
+          "zh": "咸",
+          "uz": "shoʻr",
+          "tg": "шӯр"
+        }
+      ],
+      "why": {
+        "ru": "싸다 — дешёвый; 사다 — покупать; 짜다 — солёный.",
+        "en": "싸다 cheap; 사다 to buy; 짜다 salty.",
+        "zh": "싸다 便宜；사다 买；짜다 咸。",
+        "uz": "싸다 — arzon.",
+        "tg": "싸다 — арзон."
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Как пишется «хлеб»?",
+        "en": "How do you spell “bread”?",
+        "zh": "“面包”怎么写？",
+        "uz": "«Non» qanday yoziladi?",
+        "tg": "«Нон» чӣ тавр навишта мешавад?"
+      },
+      "options": [
+        "빵",
+        "방",
+        "팡"
+      ],
+      "why": {
+        "ru": "빵 — с напряжённой ㅃ. 방 — комната.",
+        "en": "빵 has tense ㅃ. 방 means “room”.",
+        "zh": "빵 是紧音 ㅃ。방 是“房间”。",
+        "uz": "빵 — non.",
+        "tg": "빵 — нон."
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "꽃",
+      "options": [
+        "[꼳]",
+        "[꼬]",
+        "[꼭]"
+      ],
+      "why": {
+        "ru": "ㅊ в конце слога звучит [t]: [꼳].",
+        "en": "Final ㅊ sounds [t]: [꼳].",
+        "zh": "收音 ㅊ 读 [t]：[꼳]。",
+        "uz": "Oxirgi ㅊ — [t].",
+        "tg": "ㅊ-и охир — [t]."
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "희망",
+      "options": [
+        "[히망]",
+        "[희망]",
+        "[흐망]"
+      ],
+      "why": {
+        "ru": "ㅢ после согласной читается [i]: [히망].",
+        "en": "ㅢ after a consonant is read [i]: [히망].",
+        "zh": "ㅢ 在辅音后读 [i]：[히망]。",
+        "uz": "Undoshdan keyin ㅢ — [i].",
+        "tg": "Пас аз ҳамсадо ㅢ — [i]."
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Сколько разных звуков бывает в конце слога?",
+        "en": "How many different sounds can end a syllable?",
+        "zh": "音节末尾有几种读音？",
+        "uz": "Boʻgʻin oxirida nechta tovush?",
+        "tg": "Дар охири ҳиҷо чанд садо?"
+      },
+      "options": [
+        "7",
+        "5",
+        "14"
+      ],
+      "why": {
+        "ru": "Семь: k n t l m p ng.",
+        "en": "Seven: k n t l m p ng.",
+        "zh": "七个：k n t l m p ng。",
+        "uz": "Yetti.",
+        "tg": "Ҳафт."
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "뭐",
+      "optionsL": [
+        {
+          "ru": "что",
+          "en": "what",
+          "zh": "什么",
+          "uz": "nima",
+          "tg": "чӣ"
+        },
+        {
+          "ru": "почему",
+          "en": "why",
+          "zh": "为什么",
+          "uz": "nega",
+          "tg": "чаро"
+        },
+        {
+          "ru": "где",
+          "en": "where",
+          "zh": "哪里",
+          "uz": "qayerda",
+          "tg": "куҷо"
+        }
+      ],
+      "why": {
+        "ru": "뭐 — что, 왜 — почему, 어디 — где.",
+        "en": "뭐 what, 왜 why, 어디 where.",
+        "zh": "뭐 什么，왜 为什么，어디 哪里。",
+        "uz": "뭐 — nima.",
+        "tg": "뭐 — чӣ."
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "한국어",
+      "options": [
+        "[한구거]",
+        "[한국어]",
+        "[항구거]"
+      ],
+      "why": {
+        "ru": "Связывание: ㄱ переезжает к «пустой» ㅇ.",
+        "en": "Linking: ㄱ moves to the silent ㅇ.",
+        "zh": "连音：ㄱ 移到后面的 ㅇ 上。",
+        "uz": "Bogʻlanish.",
+        "tg": "Пайвастшавӣ."
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "감사합니다",
+      "options": [
+        "[감사함니다]",
+        "[감사합니다]",
+        "[감사하니다]"
+      ],
+      "why": {
+        "ru": "Назализация: [p] перед ㄴ → [m].",
+        "en": "Nasalization: [p] before ㄴ becomes [m].",
+        "zh": "鼻音化：[p] 在 ㄴ 前变 [m]。",
+        "uz": "[p] → [m].",
+        "tg": "[p] → [m]."
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "좋아요",
+      "options": [
+        "[조아요]",
+        "[조하요]",
+        "[조타요]"
+      ],
+      "why": {
+        "ru": "ㅎ между гласными пропадает.",
+        "en": "ㅎ drops between vowels.",
+        "zh": "ㅎ 在元音之间脱落。",
+        "uz": "ㅎ yoʻqoladi.",
+        "tg": "ㅎ гум мешавад."
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Как это звучит на самом деле?",
+        "en": "How does it really sound?",
+        "zh": "实际读音是什么？",
+        "uz": "Aslida qanday eshitiladi?",
+        "tg": "Дар асл чӣ тавр садо медиҳад?"
+      },
+      "ko": "학교",
+      "options": [
+        "[학꾜]",
+        "[학교]",
+        "[하교]"
+      ],
+      "why": {
+        "ru": "После [k] слабая ㄱ становится напряжённой: [학꾜].",
+        "en": "After [k], lax ㄱ turns tense: [학꾜].",
+        "zh": "[k] 后松音 ㄱ 变紧音：[학꾜]。",
+        "uz": "[k] dan keyin tarang.",
+        "tg": "Пас аз [k] шиддатнок."
+      },
+      "lesson": 0.5
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Прочитать 6 основных гласных",
+        "en": "Read the 6 basic vowels",
+        "zh": "读出6个基本元音",
+        "uz": "6 asosiy unlini oʻqiy olaman",
+        "tg": "6 садоноки асосиро хонда метавонам"
+      },
+      "say": "아 어 오 우 으 이",
+      "lesson": 0.1
+    },
+    {
+      "can": {
+        "ru": "Прочитать слова из гласных и ㅇ ㄴ ㅁ ㄹ",
+        "en": "Read words made of vowels and ㅇ ㄴ ㅁ ㄹ",
+        "zh": "读出由元音和 ㅇ ㄴ ㅁ ㄹ 组成的词",
+        "uz": "Unli va ㅇ ㄴ ㅁ ㄹ dan soʻzlarni oʻqiyman",
+        "tg": "Калимаҳоро аз садонок ва ㅇ ㄴ ㅁ ㄹ мехонам"
+      },
+      "say": "우리 · 이름 · 어머니 · 물",
+      "lesson": 0.1
+    },
+    {
+      "can": {
+        "ru": "Сказать «да», «нет», «здесь», «где»",
+        "en": "Say “yes”, “no”, “here”, “where”",
+        "zh": "会说“是”“不”“这里”“哪里”",
+        "uz": "«ha», «yoʻq», «shu yer», «qayer» deya olaman",
+        "tg": "«ҳа», «не», «ин ҷо», «куҷо» гуфта метавонам"
+      },
+      "say": "네 · 아니요 · 여기 · 어디",
+      "lesson": 0.2
+    },
+    {
+      "can": {
+        "ru": "Прочитать гласные с «й» и ㅐ ㅔ",
+        "en": "Read the y-vowels and ㅐ ㅔ",
+        "zh": "读出带 y 的元音和 ㅐ ㅔ",
+        "uz": "«y»li unlilar va ㅐ ㅔ",
+        "tg": "Садонокҳои «й» ва ㅐ ㅔ"
+      },
+      "say": "야 여 요 유 · 개 · 네",
+      "lesson": 0.2
+    },
+    {
+      "can": {
+        "ru": "Произнести тройки согласных",
+        "en": "Say the consonant triplets",
+        "zh": "发出三组辅音",
+        "uz": "Undosh uchliklarini ayta olaman",
+        "tg": "Сегонаҳои ҳамсадоро гуфта метавонам"
+      },
+      "say": "가 카 까 · 다 타 따 · 바 파 빠 · 자 차 짜",
+      "lesson": 0.3
+    },
+    {
+      "can": {
+        "ru": "Заказать в кафе и спросить про цену",
+        "en": "Order at a café and ask about prices",
+        "zh": "在咖啡馆点东西、问价格",
+        "uz": "Kafeda buyurtma bera olaman",
+        "tg": "Дар қаҳвахона фармоиш дода метавонам"
+      },
+      "say": "커피 · 차 · 빵이 싸요? · 비싸요",
+      "lesson": 0.3
+    },
+    {
+      "can": {
+        "ru": "Прочитать сложные гласные и патчим",
+        "en": "Read compound vowels and final consonants",
+        "zh": "读出复合元音和收音",
+        "uz": "Murakkab unli va patchimni oʻqiyman",
+        "tg": "Садонокҳои мураккаб ва патчимро мехонам"
+      },
+      "say": "사과 · 뭐 · 의사 · 책 · 옷 · 밥",
+      "lesson": 0.4
+    },
+    {
+      "can": {
+        "ru": "Читать по правилам: связывание, назализация, ㅎ",
+        "en": "Read by the rules: linking, nasalization, ㅎ",
+        "zh": "按规则读：连音、鼻音化、ㅎ",
+        "uz": "Qoidalar boʻyicha oʻqiyman",
+        "tg": "Аз рӯи қоидаҳо мехонам"
+      },
+      "say": "한국어 · 감사합니다 · 좋아요 · 학교",
+      "lesson": 0.5
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "훈민정음 · 1446",
+    "fact": {
+      "ru": "Книга 훈민정음, в которой король Седжон объявил новый алфавит, называется «Правильные звуки для наставления народа». В ней прямо сказано: умный выучит буквы за утро, а не самый сообразительный — за десять дней. Рукопись с объяснением букв входит в реестр ЮНЕСКО «Память мира».",
+      "en": "The book 훈민정음, in which King Sejong announced the new alphabet, means “The correct sounds for instructing the people”. It says a wise person can learn the letters in a morning, and even a slow learner in ten days. The manuscript explaining the letters is on UNESCO’s Memory of the World Register.",
+      "zh": "世宗大王颁布新文字的书叫《训民正音》，意思是“教百姓的正确字音”。书里说：聪明的人一个早上就能学会，不太聪明的人十天也能学会。解释这些字母的写本已列入联合国教科文组织《世界记忆名录》。",
+      "uz": "훈민정음 — «xalqqa toʻgʻri tovushlarni oʻrgatish». Aqlli odam harflarni bir ertalabda, boshqalar oʻn kunda oʻrganadi, deyilgan.",
+      "tg": "훈민정음 — «садоҳои дуруст барои таълими мардум». Гуфта шудааст: доно ҳарфҳоро дар як субҳ, дигарон дар даҳ рӯз меомӯзанд."
+    }
+  }
+}

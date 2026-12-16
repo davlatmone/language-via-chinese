@@ -3,7 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import { useT, ui, loc, href, langPaths, type Lang } from '../../lib/i18n';
-import { koreanLessons, koreanCourse, courseItem } from '../../lib/data';
+import { koreanLessons, koreanCourse, courseItem, baseFor, firstViaLesson } from '../../lib/data';
 import { avatar } from '../../lib/art';
 
 export const getStaticPaths = langPaths;
@@ -18,7 +18,7 @@ const data = {
     const l = tp.lesson ? courseItem(tp.lesson) : undefined;
     return {
       n: tp.number, ko: tp.ko, title: loc(tp.title, lang), ready: !!(l && tp.status === 'ready'),
-      ...(l ? { id: l.id, url: href(lang, `${BASE}/${l.slug}`), blocks: l.blocks.length, hasGram: l.blocks.some((b) => b.id === 'gram') } : {}),
+      ...(l ? { id: l.id, url: href(lang, `${baseFor(l)}/${l.slug}`), blocks: l.blocks.length, hasGram: l.blocks.some((b) => b.id === 'gram') } : {}),
     };
   }),
   words: Object.fromEntries(koreanLessons.flatMap((l) => l.words.map((w: any) => [w.ko, { rom: w.rom, hz: w.trad || '', mean: String(loc(w.meaning, lang)), l: l.id }]))),
@@ -33,7 +33,7 @@ const data = {
       <div class="pg-av" aria-hidden="true"><Fragment set:html={avatar('M')} /><Fragment set:html={avatar('W')} /></div>
       <h2>{t('empty_t')}</h2>
       <p>{t('empty_p')}</p>
-      <a class="btn" href={href(lang, `${BASE}/${koreanLessons[0].slug}`)}>{t('cta')} →</a>
+      <a class="btn" href={href(lang, `${BASE}/${firstViaLesson.slug}`)}>{t('cta')} →</a>
     </section>
 
     <div class="pg-grid" id="pgMain" hidden>
