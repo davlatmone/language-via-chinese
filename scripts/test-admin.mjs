@@ -216,7 +216,7 @@ try {
   await page.waitForFunction(() => document.querySelector('.am-head h1')?.textContent === 'Знакомство');
   ok(true, 'клик по уроку открывает его экран');
   await page.goto(SITE + '/admin/#/translations');
-  await page.waitForSelector('.am-stats-5');
+  await page.waitForSelector('.am-trg tbody tr');
   await shot(page, '2-translations');
 
   /* тёмная тема */
@@ -462,6 +462,74 @@ try {
   await page.click('[data-dropdraft]');
   await page.click('dialog.am-dialog button[value=yes]');
   await page.waitForFunction(() => document.querySelector('[data-banner]')?.hidden);
+
+  /* переводы */
+  const I = (l) => `src/i18n/${l}.json`;
+  const origI = Object.fromEntries(['ru', 'en', 'zh', 'uz', 'tg'].map((l) => [l, readAt('main', I(l))]));
+  await page.goto('about:blank');
+  await page.goto(SITE + '/admin/#/translations');
+  await page.waitForSelector('.am-trg tbody tr', { timeout: 10000 });
+  ok((await note()).includes('Всё сохранено'), 'переводы: открытие ничего не меняет');
+  await page.fill('.am-search', 'cta2');
+  await page.waitForFunction(() => document.querySelectorAll('.am-trg tbody tr[data-i]').length === 1);
+  ok(true, 'переводы: поиск находит фразу');
+  await page.fill('.am-trg textarea[data-l="tg"]', 'Дарс чӣ тавр сохта шудааст');
+  ok((await note()).includes('несохранённые'), 'переводы: правка отмечена');
+  await page.fill('.am-search', '');
+  await page.waitForTimeout(300);
+  await page.click('.am-tabs [data-f="missing"]');
+  const missRows = await page.$$eval('.am-trg tbody tr[data-i]', (r) => r.length);
+  ok(missRows > 0 && missRows < 50, `переводы: фильтр «Не хватает» (${missRows})`);
+  await page.click('.am-tabs [data-f="all"]');
+  // вставка блока 2×2 из таблицы в EN/UZ первых строк
+  const before0 = await page.inputValue('.am-trg tr[data-i="0"] textarea[data-l="ru"]');
+  await page.focus('.am-trg tr[data-i="0"] textarea[data-l="en"]');
+  await page.evaluate(() => { const dt = new DataTransfer(); dt.setData('text/plain', 'Home!\tBosh!\nUniLing!\tUniLing!\n'); document.activeElement.dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true })); });
+  ok((await page.inputValue('.am-trg tr[data-i="1"] textarea[data-l="uz"]')) === 'UniLing!' && (await page.inputValue('.am-trg tr[data-i="0"] textarea[data-l="ru"]')) === before0, 'переводы: вставка блока клеток из таблицы');
+  await page.click('.am-tabs [data-f="changed"]');
+  const chRows = await page.$$eval('.am-trg tbody tr[data-i] td.k', (r) => r.map((x) => x.textContent));
+  ok(chRows.length === 3, 'переводы: фильтр «Изменено» ' + chRows.join(','));
+  await shot(page, '11-translations');
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  ok(readAt('admin/i18n', I('ru')) === origI.ru && readAt('main', I('tg')) === origI.tg && readAt('admin/i18n', I('tg')).includes('Дарс чӣ тавр сохта шудааст'), 'переводы: черновик в ветке, сайт не тронут, неизменённые файлы как были');
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  const tg1 = JSON.parse(readAt('main', I('tg'))), tg0 = JSON.parse(origI.tg);
+  const diffKeys = Object.keys(tg1).filter((k) => JSON.stringify(tg1[k]) !== JSON.stringify(tg0[k]));
+  ok(diffKeys.length === 1 && diffKeys[0] === 'cta2' && readAt('main', I('tg')) === JSON.stringify(tg1, null, 2) + '\n', 'переводы: опубликовано, в TJ изменена ровно одна фраза');
+  ok(!repo.refs.has('admin/i18n'), 'переводы: черновик удалён после публикации');
+
+  /* страницы */
+  const P = (l) => `src/content/pages/${l}/about.md`;
+  const pru = readAt('main', P('ru')), pen = readAt('main', P('en'));
+  await page.goto('about:blank');
+  await page.goto(SITE + '/admin/#/pages');
+  await page.waitForSelector('.am-plain-a');
+  await page.click('.am-plain-a[href="#/pages/about"]');
+  await page.waitForSelector('#pgB');
+  ok((await note()).includes('Всё сохранено'), 'страница: открытие ничего не меняет');
+  for (const l of ['en', 'zh', 'uz', 'tg', 'ru']) await page.click(`[data-lang=${l}]`);
+  ok((await note()).includes('Всё сохранено'), 'страница: переключение языков ничего не меняет');
+  await page.focus('#pgB');
+  await page.keyboard.press('Control+End');
+  await page.keyboard.type('\n\n## Контакты\n\nПишите нам.');
+  await page.waitForTimeout(200);
+  ok((await page.innerHTML('.am-prev-b')).includes('<h3>Контакты</h3>'), 'страница: предпросмотр с подзаголовком');
+  await page.click('[data-lang=en]');
+  await page.fill('#pgT', 'About UniLing');
+  await shot(page, '12-page');
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  const dru = readAt('admin/pages-about', P('ru')), den = readAt('admin/pages-about', P('en'));
+  ok(dru === pru + '\n\n## Контакты\n\nПишите нам.' || dru === pru.replace(/\n?$/, '') + '\n\n## Контакты\n\nПишите нам.', 'страница RU: изменён только текст, заголовок и описание байт в байт');
+  ok(den === pen.replace(/^title: .*$/m, 'title: About UniLing'), 'страница EN: изменена только строка заголовка');
+  ok(readAt('admin/pages-about', P('zh')) === readAt('main', P('zh')), 'страница: другие языки не тронуты');
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  ok(readAt('main', P('en')) === den && readAt('main', P('ru')) === dru, 'страница: опубликовано');
   ok(errs2.length === 0, 'редактор: нет ошибок JavaScript' + (errs2.length ? ': ' + errs2.join('; ') : ''));
   await ctx.close();
 
