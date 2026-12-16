@@ -1,0 +1,1662 @@
+{
+  "id": "lesson-09",
+  "slug": "lesson-9",
+  "number": 9,
+  "status": "ready",
+  "hz": "交通",
+  "title": {
+    "ru": "Урок 9. Транспорт",
+    "en": "Lesson 9. Getting around",
+    "zh": "第9课 · 交通出行",
+    "uz": "9-dars. Transport",
+    "tg": "Дарси 9. Нақлиёт"
+  },
+  "subtitle": {
+    "ru": "Сказать, на чём едете, откуда и куда, сколько ехать, и предложить поехать вместе. 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Say how you travel, from where to where and how long it takes, and suggest going together. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说坐什么去、从哪儿到哪儿、要多长时间，并约人一起去。20个单词、4个语法、课文和对话。",
+    "uz": "Nimada, qayerdan qayerga, qancha vaqt borishni aytish va birga borishni taklif qilish. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Бо чӣ, аз куҷо ба куҷо ва чанд вақт рафтанро гуфтан ва якҷоя рафтанро пешниҳод кардан. 20 калима, 4 мавзӯи грамматикӣ, матн ва гуфтугӯ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 8 и звуки",
+      "en": "Review of lesson 8 and sounds",
+      "zh": "复习第8课 · 发音规律",
+      "uz": "8-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 8 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: (으)로, 에서/까지, 걸려요, -(으)ㄹ까요?",
+      "en": "Grammar: (으)로, 에서/까지, 걸려요, -(으)ㄹ까요?",
+      "zh": "语法：(으)로、에서/까지、걸려요、-(으)ㄹ까요?",
+      "uz": "Grammatika: (으)로, 에서/까지, 걸려요, -(으)ㄹ까요?",
+      "tg": "Грамматика: (으)로, 에서/까지, 걸려요, -(으)ㄹ까요?"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 8: цены, «этот / тот» и счётные слова. Потом правила звуков для -an, -in и -ong.",
+      "en": "Recall lesson 8: prices, “this / that” and counters. Then sound rules for -an, -in and -ong.",
+      "zh": "复习第8课：价格、“这/那”和量词。再学 -an、-in、-ong 的规律。",
+      "uz": "8-darsni eslang: narxlar, «bu / u» va hisob soʻzlari. Keyin -an, -in, -ong qoidalari.",
+      "tg": "Дарси 8-ро ёд кунед: нархҳо, «ин / он» ва калимаҳои шумор. Баъд қоидаҳои -an, -in, -ong."
+    },
+    "words": {
+      "ru": "20 слов о транспорте. Главная ловушка урока — 汽車: по-корейски 기차 — это поезд, а не машина.",
+      "en": "20 transport words. The big trap of this lesson is 汽車: in Korean 기차 is a train, not a car.",
+      "zh": "20个交通词汇。本课最大的陷阱是“汽車”：韩语 기차 是火车，不是汽车。",
+      "uz": "Transport haqida 20 soʻz. Asosiy tuzoq — 汽車: koreyschada 기차 — poyezd.",
+      "tg": "20 калима дар бораи нақлиёт. Доми асосӣ — 汽車: дар кореягӣ 기차 — қатора."
+    },
+    "gram": {
+      "ru": "На чём едем, откуда и докуда, сколько занимает дорога и как сказать «давайте поедем?».",
+      "en": "How we travel, from where to where, how long it takes, and how to say “shall we go?”.",
+      "zh": "坐什么去、从哪儿到哪儿、要多长时间，以及怎么说“我们去吧？”。",
+      "uz": "Nimada, qayerdan qayergacha, qancha vaqt va «boraylikmi?».",
+      "tg": "Бо чӣ, аз куҷо то куҷо, чанд вақт ва «равем?»."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает, как добирается из Синчхона в Каннам и как поедет с Минджуном в Пусан. Найдите все (으)로 и 걸려요.",
+      "en": "Li Wei explains how he gets from Sinchon to Gangnam and how he’ll travel to Busan with Minjun. Find every (으)로 and 걸려요.",
+      "zh": "李伟说他怎么从新村去江南，以及怎么和民俊去釜山。找出所有的 (으)로 和 걸려요。",
+      "uz": "Li Vey Sinchondan Gangnamga qanday borishi va Busanga qanday borishini aytadi. (으)로 va 걸려요 ni toping.",
+      "tg": "Ли Вей мегӯяд, ки аз Синчхон ба Каннам чӣ тавр меравад ва бо Минҷун ба Пусан чӣ тавр меравад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун зовёт Ли Вэя в Пусан на выходные: обсуждают поезд, дорогу до вокзала и билеты. Послушайте, затем сыграйте роль.",
+      "en": "Minjun invites Li Wei to Busan for the weekend: they talk about the train, getting to the station and tickets. Listen, then play a role.",
+      "zh": "民俊约李伟周末去釜山：讨论火车、怎么去车站和买票。先听，再选一个角色。",
+      "uz": "Minjun Li Veyni dam olish kunlari Busanga taklif qiladi: poyezd, vokzal va chiptalar.",
+      "tg": "Минҷун Ли Вейро ба Пусан даъват мекунад: қатора, вокзал ва чиптаҳо."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Сколько это стоит?»",
+        "en": "“How much is this?”",
+        "zh": "“这个多少钱？”",
+        "uz": "«Bu qancha turadi?»",
+        "tg": "«Ин чанд пул?»"
+      },
+      "options": [
+        "이거 얼마예요?",
+        "이거 몇이에요?",
+        "이거 얼마 있어요?"
+      ],
+      "answer": "이거 얼마예요?",
+      "why": {
+        "ru": "цена → 얼마예요?",
+        "en": "price → 얼마예요?",
+        "zh": "问价 → 얼마예요?",
+        "uz": "narx → 얼마예요?",
+        "tg": "нарх → 얼마예요?"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«две чашки кофе»",
+        "en": "“two cups of coffee”",
+        "zh": "“两杯咖啡”",
+        "uz": "«ikki piyola qahva»",
+        "tg": "«ду пиёла қаҳва»"
+      },
+      "options": [
+        "커피 두 잔",
+        "커피 둘 잔",
+        "커피 이 잔"
+      ],
+      "answer": "커피 두 잔",
+      "why": {
+        "ru": "перед счётным словом 둘 → 두",
+        "en": "before a counter 둘 → 두",
+        "zh": "量词前 둘 → 두",
+        "uz": "hisob soʻzidan oldin 둘 → 두",
+        "tg": "пеш аз калимаи шумор 둘 → 두"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сделайте скидку, пожалуйста.»",
+        "en": "“Please give me a discount.”",
+        "zh": "“请便宜一点。”",
+        "uz": "«Iltimos, arzonroq qiling.»",
+        "tg": "«Лутфан, арзонтар кунед.»"
+      },
+      "options": [
+        "좀 깎아 주세요.",
+        "좀 깎고 주세요.",
+        "좀 깎아요 주세요."
+      ],
+      "answer": "좀 깎아 주세요.",
+      "why": {
+        "ru": "깎아요 − 요 + 주세요",
+        "en": "깎아요 − 요 + 주세요",
+        "zh": "깎아요 去掉 요 + 주세요",
+        "uz": "깎아요 − 요 + 주세요",
+        "tg": "깎아요 − 요 + 주세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«вон та обувь» (далеко от нас обоих)",
+        "en": "“those shoes over there” (far from both of us)",
+        "zh": "“那边那双鞋”（离我们都远）",
+        "uz": "«anavi poyabzal» (uzoqda)",
+        "tg": "«ана он пойафзол» (дур)"
+      },
+      "options": [
+        "저 신발",
+        "이 신발",
+        "그 신발"
+      ],
+      "answer": "저 신발",
+      "why": {
+        "ru": "далеко от обоих → 저",
+        "en": "far from both → 저",
+        "zh": "离两人都远 → 저",
+        "uz": "uzoq → 저",
+        "tg": "дур → 저"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«подарок»",
+        "en": "“present”",
+        "zh": "“礼物”",
+        "uz": "«sovgʻa»",
+        "tg": "«тӯҳфа»"
+      },
+      "options": [
+        "선물",
+        "선생",
+        "신발"
+      ],
+      "answer": "선물",
+      "why": {
+        "ru": "膳物 → 선물",
+        "en": "膳物 → 선물",
+        "zh": "膳物 → 선물",
+        "uz": "膳物 → 선물",
+        "tg": "膳物 → 선물"
+      }
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "-an → 안",
+      "examples": [
+        {
+          "hanja": "山",
+          "pinyin": "shān",
+          "hangul": "산"
+        },
+        {
+          "hanja": "漢",
+          "pinyin": "hàn",
+          "hangul": "한"
+        }
+      ]
+    },
+    {
+      "rule": "-in → 인",
+      "examples": [
+        {
+          "hanja": "新",
+          "pinyin": "xīn",
+          "hangul": "신"
+        },
+        {
+          "hanja": "民",
+          "pinyin": "mín",
+          "hangul": "민"
+        }
+      ]
+    },
+    {
+      "rule": "-ong → 옹 / 웅",
+      "examples": [
+        {
+          "hanja": "東",
+          "pinyin": "dōng",
+          "hangul": "동"
+        },
+        {
+          "hanja": "中",
+          "pinyin": "zhōng",
+          "hangul": "중"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "交",
+      "pinyin": "jiāo",
+      "answer": "교",
+      "options": [
+        "조",
+        "교",
+        "고"
+      ]
+    },
+    {
+      "hanja": "通",
+      "pinyin": "tōng",
+      "answer": "통",
+      "options": [
+        "통",
+        "동",
+        "공"
+      ]
+    },
+    {
+      "hanja": "空",
+      "pinyin": "kōng",
+      "answer": "공",
+      "options": [
+        "강",
+        "콩",
+        "공"
+      ]
+    },
+    {
+      "hanja": "車",
+      "pinyin": "chē",
+      "answer": "차",
+      "options": [
+        "차",
+        "자",
+        "사"
+      ]
+    },
+    {
+      "hanja": "發",
+      "pinyin": "fā",
+      "answer": "발",
+      "options": [
+        "파",
+        "발",
+        "바"
+      ]
+    },
+    {
+      "hanja": "到",
+      "pinyin": "dào",
+      "answer": "도",
+      "options": [
+        "토",
+        "조",
+        "도"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "교통",
+      "rom": "gyotong",
+      "trad": "交通",
+      "simp": "交通",
+      "pinyin": "jiāotōng",
+      "meaning": {
+        "ru": "транспорт, движение",
+        "en": "transport, traffic",
+        "zh": "交通",
+        "uz": "transport, harakat",
+        "tg": "нақлиёт, ҳаракат"
+      },
+      "note": {
+        "ru": "대중교통 — общественный транспорт",
+        "en": "대중교통 = public transport",
+        "zh": "대중교통＝公共交通",
+        "uz": "대중교통 — jamoat transporti",
+        "tg": "대중교통 — нақлиёти ҷамъиятӣ"
+      }
+    },
+    {
+      "ko": "버스",
+      "rom": "beoseu",
+      "meaning": {
+        "ru": "автобус",
+        "en": "bus",
+        "zh": "公共汽车",
+        "uz": "avtobus",
+        "tg": "автобус"
+      },
+      "loan": true
+    },
+    {
+      "ko": "택시",
+      "rom": "taeksi",
+      "meaning": {
+        "ru": "такси",
+        "en": "taxi",
+        "zh": "出租车",
+        "uz": "taksi",
+        "tg": "такси"
+      },
+      "loan": true
+    },
+    {
+      "ko": "기차",
+      "rom": "gicha",
+      "trad": "汽車",
+      "simp": "汽车",
+      "pinyin": "qìchē",
+      "meaning": {
+        "ru": "поезд",
+        "en": "train",
+        "zh": "火车",
+        "uz": "poyezd",
+        "tg": "қатора"
+      },
+      "warning": {
+        "ru": "в кит. 汽车 — автомобиль! Поезд — 火车, а машина по-корейски — 자동차 (自動車)",
+        "en": "In Chinese 汽车 is a car! A train is 火车, and “car” in Korean is 자동차 (自動車)",
+        "zh": "中文“汽车”是小汽车！韩语 기차 是火车，“汽车”是 자동차（自動車）",
+        "uz": "xitoychada 汽车 — avtomobil!",
+        "tg": "дар чинӣ 汽车 — мошин!"
+      }
+    },
+    {
+      "ko": "비행기",
+      "rom": "bihaenggi",
+      "trad": "飛行機",
+      "simp": "飞行机",
+      "pinyin": "fēixíngjī",
+      "meaning": {
+        "ru": "самолёт",
+        "en": "plane",
+        "zh": "飞机",
+        "uz": "samolyot",
+        "tg": "ҳавопаймо"
+      },
+      "warning": {
+        "ru": "в кит. просто 飞机; 飛行機 — полная форма, как в японском",
+        "en": "Chinese just says 飞机; 飛行機 is the full form, as in Japanese",
+        "zh": "中文说“飞机”；“飛行機”是完整说法，和日语一样",
+        "uz": "xitoychada 飞机",
+        "tg": "дар чинӣ 飞机"
+      }
+    },
+    {
+      "ko": "자전거",
+      "rom": "jajeongeo",
+      "trad": "自轉車",
+      "simp": "自转车",
+      "pinyin": "zìzhuànchē",
+      "meaning": {
+        "ru": "велосипед",
+        "en": "bicycle",
+        "zh": "自行车",
+        "uz": "velosiped",
+        "tg": "велосипед"
+      },
+      "warning": {
+        "ru": "в кит. 自行车; 車 в конце читается 거, а не 차",
+        "en": "Chinese says 自行车; here 車 is read 거, not 차",
+        "zh": "中文说“自行车”；这里的 車 读 거，不读 차",
+        "uz": "xitoychada 自行车; 車 → 거",
+        "tg": "дар чинӣ 自行车; 車 → 거"
+      }
+    },
+    {
+      "ko": "공항",
+      "rom": "gonghang",
+      "trad": "空港",
+      "simp": "空港",
+      "pinyin": "kōnggǎng",
+      "meaning": {
+        "ru": "аэропорт",
+        "en": "airport",
+        "zh": "机场",
+        "uz": "aeroport",
+        "tg": "фурудгоҳ"
+      },
+      "warning": {
+        "ru": "в кит. 机场; 空港 так говорят в Японии и Гонконге",
+        "en": "Chinese says 机场; 空港 is used in Japan and Hong Kong",
+        "zh": "中文说“机场”；“空港”是日本、香港的说法",
+        "uz": "xitoychada 机场",
+        "tg": "дар чинӣ 机场"
+      },
+      "note": {
+        "ru": "인천공항 — аэропорт Инчхон",
+        "en": "인천공항 = Incheon Airport",
+        "zh": "인천공항＝仁川机场",
+        "uz": "인천공항 — Inchxon aeroporti",
+        "tg": "인천공항 — фурудгоҳи Инчхон"
+      }
+    },
+    {
+      "ko": "표",
+      "rom": "pyo",
+      "trad": "票",
+      "simp": "票",
+      "pinyin": "piào",
+      "meaning": {
+        "ru": "билет",
+        "en": "ticket",
+        "zh": "票",
+        "uz": "chipta",
+        "tg": "чипта"
+      },
+      "note": {
+        "ru": "기차표 — билет на поезд",
+        "en": "기차표 = train ticket",
+        "zh": "기차표＝火车票",
+        "uz": "기차표 — poyezd chiptasi",
+        "tg": "기차표 — чиптаи қатора"
+      }
+    },
+    {
+      "ko": "정류장",
+      "rom": "jeongnyujang",
+      "trad": "停留場",
+      "simp": "停留场",
+      "pinyin": "tíngliúchǎng",
+      "meaning": {
+        "ru": "остановка",
+        "en": "bus stop",
+        "zh": "车站（公交站）",
+        "uz": "bekat",
+        "tg": "истгоҳ"
+      },
+      "warning": {
+        "ru": "в кит. 停留 — «задерживаться»; остановка — 车站, 公交站",
+        "en": "In Chinese 停留 means “to stay”; a bus stop is 车站 or 公交站",
+        "zh": "中文“停留”是逗留；公交站说“车站、公交站”",
+        "uz": "xitoychada 车站",
+        "tg": "дар чинӣ 车站"
+      },
+      "note": {
+        "ru": "читается [정뉴장]",
+        "en": "pronounced [정뉴장]",
+        "zh": "读作 [정뉴장]",
+        "uz": "[정뉴장]",
+        "tg": "[정뉴장]"
+      }
+    },
+    {
+      "ko": "출발",
+      "rom": "chulbal",
+      "trad": "出發",
+      "simp": "出发",
+      "pinyin": "chūfā",
+      "meaning": {
+        "ru": "отправление",
+        "en": "departure",
+        "zh": "出发",
+        "uz": "joʻnash",
+        "tg": "ҳаракат"
+      },
+      "note": {
+        "ru": "출발해요 — отправляется",
+        "en": "출발해요 = it departs",
+        "zh": "출발해요＝出发",
+        "uz": "출발해요 — joʻnaydi",
+        "tg": "출발해요 — ҳаракат мекунад"
+      }
+    },
+    {
+      "ko": "도착",
+      "rom": "dochak",
+      "trad": "到着",
+      "simp": "到着",
+      "pinyin": "dàozhuó",
+      "meaning": {
+        "ru": "прибытие",
+        "en": "arrival",
+        "zh": "到达",
+        "uz": "yetib kelish",
+        "tg": "расидан"
+      },
+      "warning": {
+        "ru": "в кит. 到达; 到着 — корейское и японское слово",
+        "en": "Chinese says 到达; 到着 is Korean and Japanese",
+        "zh": "中文说“到达”；“到着”是韩语、日语的说法",
+        "uz": "xitoychada 到达",
+        "tg": "дар чинӣ 到达"
+      },
+      "note": {
+        "ru": "도착해요 — прибывает",
+        "en": "도착해요 = it arrives",
+        "zh": "도착해요＝到达",
+        "uz": "도착해요 — yetib keladi",
+        "tg": "도착해요 — мерасад"
+      }
+    },
+    {
+      "ko": "타다",
+      "rom": "tada",
+      "meaning": {
+        "ru": "садиться (в транспорт), ехать на",
+        "en": "to get on, ride",
+        "zh": "坐、乘",
+        "uz": "minmoq",
+        "tg": "савор шудан"
+      },
+      "note": {
+        "ru": "→ 타요; с 을/를: 버스를 타요",
+        "en": "→ 타요; takes 을/를: 버스를 타요",
+        "zh": "→ 타요；用 을/를：버스를 타요＝坐公交",
+        "uz": "→ 타요; 버스를 타요",
+        "tg": "→ 타요; 버스를 타요"
+      }
+    },
+    {
+      "ko": "내리다",
+      "rom": "naerida",
+      "meaning": {
+        "ru": "выходить (из транспорта)",
+        "en": "to get off",
+        "zh": "下（车）",
+        "uz": "tushmoq",
+        "tg": "фуромадан"
+      },
+      "note": {
+        "ru": "→ 내려요; где — с 에서: 다음 역에서 내려요",
+        "en": "→ 내려요; where takes 에서: 다음 역에서 내려요",
+        "zh": "→ 내려요；在哪儿下用 에서",
+        "uz": "→ 내려요",
+        "tg": "→ 내려요"
+      }
+    },
+    {
+      "ko": "갈아타다",
+      "rom": "garatada",
+      "meaning": {
+        "ru": "пересаживаться",
+        "en": "to transfer, change",
+        "zh": "换乘",
+        "uz": "oʻtirib almashmoq",
+        "tg": "иваз кардан"
+      },
+      "note": {
+        "ru": "→ 갈아타요; 갈다 «менять» + 타다",
+        "en": "→ 갈아타요; 갈다 “change” + 타다",
+        "zh": "→ 갈아타요；갈다“换” + 타다“坐”",
+        "uz": "→ 갈아타요",
+        "tg": "→ 갈아타요"
+      }
+    },
+    {
+      "ko": "걸리다",
+      "rom": "geollida",
+      "meaning": {
+        "ru": "занимать (о времени)",
+        "en": "to take (time)",
+        "zh": "花（时间）、需要",
+        "uz": "vaqt olmoq",
+        "tg": "вақт гирифтан"
+      },
+      "note": {
+        "ru": "→ 걸려요: 삼십 분 걸려요",
+        "en": "→ 걸려요: 삼십 분 걸려요",
+        "zh": "→ 걸려요：삼십 분 걸려요＝要三十分钟",
+        "uz": "→ 걸려요",
+        "tg": "→ 걸려요"
+      }
+    },
+    {
+      "ko": "멀다",
+      "rom": "meolda",
+      "meaning": {
+        "ru": "далёкий, далеко",
+        "en": "far",
+        "zh": "远",
+        "uz": "uzoq",
+        "tg": "дур"
+      },
+      "note": {
+        "ru": "→ 멀어요",
+        "en": "→ 멀어요",
+        "zh": "→ 멀어요",
+        "uz": "→ 멀어요",
+        "tg": "→ 멀어요"
+      }
+    },
+    {
+      "ko": "가깝다",
+      "rom": "gakkapda",
+      "meaning": {
+        "ru": "близкий, близко",
+        "en": "near, close",
+        "zh": "近",
+        "uz": "yaqin",
+        "tg": "наздик"
+      },
+      "note": {
+        "ru": "→ 가까워요 (ㅂ → 워, подробнее в уроке 11)",
+        "en": "→ 가까워요 (ㅂ → 워, more in lesson 11)",
+        "zh": "→ 가까워요（ㅂ → 워，第11课详讲）",
+        "uz": "→ 가까워요",
+        "tg": "→ 가까워요"
+      }
+    },
+    {
+      "ko": "빠르다",
+      "rom": "ppareuda",
+      "meaning": {
+        "ru": "быстрый",
+        "en": "fast",
+        "zh": "快",
+        "uz": "tez",
+        "tg": "тез"
+      },
+      "note": {
+        "ru": "→ 빨라요 (르 → ㄹ라)",
+        "en": "→ 빨라요 (르 → ㄹ라)",
+        "zh": "→ 빨라요（르 → ㄹ라）",
+        "uz": "→ 빨라요",
+        "tg": "→ 빨라요"
+      }
+    },
+    {
+      "ko": "왼쪽",
+      "rom": "oenjjok",
+      "meaning": {
+        "ru": "левая сторона, налево",
+        "en": "left",
+        "zh": "左边",
+        "uz": "chap tomon",
+        "tg": "тарафи чап"
+      },
+      "note": {
+        "ru": "쪽 — «сторона»",
+        "en": "쪽 = side",
+        "zh": "쪽＝边",
+        "uz": "쪽 — tomon",
+        "tg": "쪽 — тараф"
+      }
+    },
+    {
+      "ko": "오른쪽",
+      "rom": "oreunjjok",
+      "meaning": {
+        "ru": "правая сторона, направо",
+        "en": "right",
+        "zh": "右边",
+        "uz": "oʻng tomon",
+        "tg": "тарафи рост"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. (으)로 — «на чём, чем»",
+          "en": "1. (으)로 — “by, with”",
+          "zh": "1. (으)로 ——“坐……、用……”",
+          "uz": "1. (으)로 — «nimada, nima bilan»",
+          "tg": "1. (으)로 — «бо чӣ»"
+        },
+        "body": {
+          "ru": "Частица средства: 버스로 가요 — еду на автобусе, 택시로 — на такси. После гласной и после ㄹ — 로 (지하철로), после других согласных — 으로 (현금으로 — наличными). Пешком — особое слово: 걸어서 가요.",
+          "en": "The particle of means: 버스로 가요 (I go by bus), 택시로 (by taxi). After a vowel or ㄹ use 로 (지하철로); after other consonants use 으로 (현금으로, in cash). On foot is a separate word: 걸어서 가요.",
+          "zh": "表示手段的助词：버스로 가요＝坐公交去，택시로＝坐出租车。元音或 ㄹ 收音后用 로（지하철로），其他收音后用 으로（현금으로＝用现金）。“走路去”单独说：걸어서 가요。",
+          "uz": "Vosita qoʻshimchasi: 버스로 가요. Unli va ㄹ dan keyin 로, boshqa undoshdan keyin 으로. Piyoda — 걸어서.",
+          "tg": "Пасванди восита: 버스로 가요. Баъди садонок ва ㄹ — 로, баъди ҳамсадоҳои дигар — 으로. Пиёда — 걸어서."
+        },
+        "via": {
+          "ru": "В китайском разные глаголы — 坐, 乘, 用, а в корейском одна частица после слова: 坐地铁去 → 지하철로 가요, 用现金 → 현금으로.",
+          "en": "Chinese uses different verbs — 坐, 乘, 用 — while Korean uses one particle after the noun: 坐地铁去 → 지하철로 가요, 用现金 → 현금으로.",
+          "zh": "中文用不同的动词“坐、乘、用”，韩语只用一个助词放在名词后：坐地铁去 → 지하철로 가요，用现金 → 현금으로。",
+          "uz": "坐地铁去 → 지하철로 가요.",
+          "tg": "坐地铁去 → 지하철로 가요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. 에서 … 까지 — «от … до …» (место)",
+          "en": "2. 에서 … 까지 — “from … to …” (places)",
+          "zh": "2. 에서 … 까지 ——“从……到……”（地点）",
+          "uz": "2. 에서 … 까지 — «…dan …gacha» (joy)",
+          "tg": "2. 에서 … 까지 — «аз … то …» (ҷой)"
+        },
+        "body": {
+          "ru": "Для мест «от» — 에서, «до» — 까지: 집에서 학교까지 — от дома до университета, 서울에서 부산까지. Для времени, как в уроке 7, — 부터 … 까지. 에서 вы уже знаете как «где делаем» — здесь это ещё и «откуда».",
+          "en": "For places, “from” is 에서 and “to” is 까지: 집에서 학교까지 (from home to university), 서울에서 부산까지. For time, as in lesson 7, it is 부터 … 까지. You know 에서 as “where something happens”; here it also means “from where”.",
+          "zh": "地点的“从”用 에서，“到”用 까지：집에서 학교까지＝从家到学校，서울에서 부산까지。时间还是第7课的 부터 … 까지。에서 你学过表示“在哪儿做”，这里还表示“从哪儿”。",
+          "uz": "Joy: 에서 … 까지: 집에서 학교까지. Vaqt: 부터 … 까지.",
+          "tg": "Ҷой: 에서 … 까지: 집에서 학교까지. Вақт: 부터 … 까지."
+        },
+        "via": {
+          "ru": "Китайское 从 делится на два: 从家 → 집에서 (место), 从九点 → 아홉 시부터 (время). А 到 в обоих случаях — 까지.",
+          "en": "Chinese 从 splits in two: 从家 → 집에서 (place), 从九点 → 아홉 시부터 (time). 到 is 까지 in both cases.",
+          "zh": "中文的“从”分成两个：从家 → 집에서（地点），从九点 → 아홉 시부터（时间）。“到”都是 까지。",
+          "uz": "从家 → 집에서, 从九点 → 아홉 시부터, 到 → 까지.",
+          "tg": "从家 → 집에서, 从九点 → 아홉 시부터, 到 → 까지."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. 걸려요 — «занимает (время)»",
+          "en": "3. 걸려요 — “it takes (time)”",
+          "zh": "3. 걸려요 ——“要（多长时间）”",
+          "uz": "3. 걸려요 — «vaqt oladi»",
+          "tg": "3. 걸려요 — «вақт мегирад»"
+        },
+        "body": {
+          "ru": "Время + 걸려요: 삼십 분 걸려요 — занимает 30 минут, 두 시간 걸려요 — два часа. Минуты — сино-корейскими числами, часы длительности — исконными + 시간 (не 시!). Вопрос: 얼마나 걸려요? — сколько времени? Около — 쯤: 한 시간쯤.",
+          "en": "Time + 걸려요: 삼십 분 걸려요 (it takes 30 minutes), 두 시간 걸려요 (two hours). Minutes use Sino-Korean numbers; hours of duration use native numbers + 시간 (not 시!). The question is 얼마나 걸려요? (how long does it take?). “About” is 쯤: 한 시간쯤.",
+          "zh": "时间 + 걸려요：삼십 분 걸려요＝要三十分钟，두 시간 걸려요＝要两个小时。分钟用汉字词数字，“几个小时”用固有词 + 시간（不是 시！）。问：얼마나 걸려요?＝要多久？“左右”是 쯤：한 시간쯤。",
+          "uz": "Vaqt + 걸려요: 삼십 분 걸려요, 두 시간 걸려요. Savol: 얼마나 걸려요? Taxminan — 쯤.",
+          "tg": "Вақт + 걸려요: 삼십 분 걸려요, 두 시간 걸려요. Савол: 얼마나 걸려요? Тахминан — 쯤."
+        },
+        "via": {
+          "ru": "要三十分钟 → 삼십 분 걸려요: время стоит перед глаголом. 两点 — 두 시, а 两个小时 — 두 시간, как 点 и 小时.",
+          "en": "要三十分钟 → 삼십 분 걸려요: the time comes before the verb. 两点 is 두 시, while 两个小时 is 두 시간 — just like 点 vs 小时.",
+          "zh": "要三十分钟 → 삼십 분 걸려요：时间放在动词前。两点＝두 시，两个小时＝두 시간，就像“点”和“小时”。",
+          "uz": "两点 — 두 시, 两个小时 — 두 시간.",
+          "tg": "两点 — 두 시, 两个小时 — 두 시간."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      },
+      {
+        "title": {
+          "ru": "4. -(으)ㄹ까요? — «давайте …? / может, …?»",
+          "en": "4. -(으)ㄹ까요? — “shall we …?”",
+          "zh": "4. -(으)ㄹ까요? ——“……吧？”“要不要……？”",
+          "uz": "4. -(으)ㄹ까요? — «…aylikmi?»",
+          "tg": "4. -(으)ㄹ까요? — «… кунем?»"
+        },
+        "body": {
+          "ru": "Предложение-вопрос: основа + ㄹ까요? после гласной (가다 → 갈까요?, 타다 → 탈까요?), + 을까요? после согласной (먹다 → 먹을까요?). 같이 갈까요? — пойдём вместе? Ответ: 네, 좋아요! или 네, 가요!",
+          "en": "A suggestion as a question: stem + ㄹ까요? after a vowel (가다 → 갈까요?, 타다 → 탈까요?), + 을까요? after a consonant (먹다 → 먹을까요?). 같이 갈까요? = Shall we go together? Answer: 네, 좋아요! or 네, 가요!",
+          "zh": "用问句提出建议：元音结尾的词干 + ㄹ까요?（가다 → 갈까요?，타다 → 탈까요?），辅音结尾 + 을까요?（먹다 → 먹을까요?）。같이 갈까요?＝一起去吧？回答：네, 좋아요! 或 네, 가요!",
+          "uz": "Taklif-savol: unlidan keyin ㄹ까요? (갈까요?), undoshdan keyin 을까요? (먹을까요?).",
+          "tg": "Пешниҳод-савол: баъди садонок ㄹ까요? (갈까요?), баъди ҳамсадо 을까요? (먹을까요?)."
+        },
+        "via": {
+          "ru": "Это 我们……吧？ или 要不要……？: 我们坐出租车吧？ → 택시를 탈까요? Вопросительная интонация обязательна.",
+          "en": "It is 我们……吧？ or 要不要……？: 我们坐出租车吧？ → 택시를 탈까요? Use a rising, question intonation.",
+          "zh": "相当于“我们……吧？”“要不要……？”：我们坐出租车吧？ → 택시를 탈까요? 要用疑问语调。",
+          "uz": "我们坐出租车吧？ → 택시를 탈까요?",
+          "tg": "我们坐出租车吧？ → 택시를 탈까요?"
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": [
+          "CMP4"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "N로",
+          "examples": "버스로 · 기차로 · 지하철로",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音或 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "N으로",
+          "examples": "현금으로 · 이호선으로",
+          "label": {
+            "ru": "после других согласных",
+            "en": "after other consonants",
+            "zh": "其他收音后",
+            "uz": "boshqa undoshdan keyin",
+            "tg": "баъди ҳамсадоҳои дигар"
+          }
+        },
+        {
+          "form": "걸어서",
+          "examples": "걸어서 가요 · 걸어서 십 분",
+          "label": {
+            "ru": "пешком",
+            "en": "on foot",
+            "zh": "走路",
+            "uz": "piyoda",
+            "tg": "пиёда"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N에서 N까지",
+          "examples": "집에서 학교까지 · 서울에서 부산까지",
+          "label": {
+            "ru": "место: от … до …",
+            "en": "place: from … to …",
+            "zh": "地点：从……到……",
+            "uz": "joy",
+            "tg": "ҷой"
+          }
+        },
+        {
+          "form": "N부터 N까지",
+          "examples": "아홉 시부터 여섯 시까지",
+          "label": {
+            "ru": "время (урок 7)",
+            "en": "time (lesson 7)",
+            "zh": "时间（第7课）",
+            "uz": "vaqt",
+            "tg": "вақт"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "얼마나 걸려요?",
+          "examples": "학교까지 얼마나 걸려요?",
+          "label": {
+            "ru": "сколько ехать?",
+            "en": "how long?",
+            "zh": "要多久？",
+            "uz": "qancha vaqt?",
+            "tg": "чанд вақт?"
+          }
+        },
+        {
+          "form": "{num} 분 · {num} 시간 걸려요",
+          "examples": "삼십 분 걸려요 · 두 시간쯤 걸려요",
+          "label": {
+            "ru": "занимает",
+            "en": "it takes",
+            "zh": "要……",
+            "uz": "oladi",
+            "tg": "мегирад"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-ㄹ까요?",
+          "examples": "갈까요? · 탈까요? · 만날까요?",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-을까요?",
+          "examples": "먹을까요? · 앉을까요?",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "我<mark>坐地铁</mark>去学校。",
+        "ko": "저는 <mark>지하철로</mark> 학교에 가요.",
+        "order": "我 · 坐地铁 · 去 · 学校 → 저는 · 지하철로 · 학교에 · 가요"
+      },
+      "CMP2": {
+        "zh": "<mark>从</mark>家<mark>到</mark>学校很远。",
+        "ko": "집<mark>에서</mark> 학교<mark>까지</mark> 멀어요.",
+        "order": "从 · 家 · 到 · 学校 · 很远 → 집 · 에서 · 학교 · 까지 · 멀어요"
+      },
+      "CMP3": {
+        "zh": "坐地铁<mark>要</mark>三十分钟。",
+        "ko": "지하철로 삼십 분 <mark>걸려요</mark>.",
+        "order": "坐地铁 · 要 · 三十分钟 → 지하철로 · 삼십 분 · 걸려요"
+      },
+      "CMP4": {
+        "zh": "我们坐出租车<mark>吧</mark>？",
+        "ko": "우리 택시를 <mark>탈까요</mark>?",
+        "order": "我们 · 坐 · 出租车 · 吧 → 우리 · 택시를 · 탈까요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "저는 지하철로 학교에 가요.",
+        "hanja": "저는 <em>地下鐵</em>로 <em>學校</em>에 가요.",
+        "rom": "Jeoneun jihacheollo hakgyoe gayo.",
+        "tr": {
+          "ru": "Я езжу в университет на метро.",
+          "en": "I go to university by subway.",
+          "zh": "我坐地铁去学校。",
+          "uz": "Men universitetga metroda boraman.",
+          "tg": "Ман ба донишгоҳ бо метро меравам."
+        },
+        "note": {
+          "ru": "지하철로 читается [지하철로]",
+          "en": "지하철로 is read [지하철로]",
+          "zh": "지하철로 读作 [지하철로]",
+          "uz": "[지하철로]",
+          "tg": "[지하철로]"
+        }
+      },
+      {
+        "ko": "신촌에서 강남까지 지하철로 사십 분 걸려요.",
+        "hanja": "<em>新村</em>에서 <em>江南</em>까지 <em>地下鐵</em>로 <em>四十</em> <em>分</em> 걸려요.",
+        "rom": "Sinchoneseo Gangnamkkaji jihacheollo sasip bun geollyeoyo.",
+        "tr": {
+          "ru": "От Синчхона до Каннама на метро — сорок минут.",
+          "en": "From Sinchon to Gangnam it takes forty minutes by subway.",
+          "zh": "从新村到江南坐地铁要四十分钟。",
+          "uz": "Sinchondan Gangnamgacha metroda qirq daqiqa.",
+          "tg": "Аз Синчхон то Каннам бо метро чил дақиқа."
+        }
+      },
+      {
+        "ko": "서울에서 부산까지 기차로 두 시간 반쯤 걸려요.",
+        "hanja": "서울에서 <em>釜山</em>까지 <em>汽車</em>로 두 <em>時間</em> <em>半</em>쯤 걸려요.",
+        "rom": "Seoureseo Busankkaji gicharo du sigan banjjeum geollyeoyo.",
+        "tr": {
+          "ru": "От Сеула до Пусана на поезде — около двух с половиной часов.",
+          "en": "From Seoul to Busan it takes about two and a half hours by train.",
+          "zh": "从首尔到釜山坐火车要两个半小时左右。",
+          "uz": "Seuldan Busangacha poyezdda ikki yarim soatcha.",
+          "tg": "Аз Сеул то Пусан бо қатора тақрибан ду ниму соат."
+        },
+        "note": {
+          "ru": "쯤 — «примерно»",
+          "en": "쯤 = about",
+          "zh": "쯤＝左右",
+          "uz": "쯤 — taxminan",
+          "tg": "쯤 — тахминан"
+        }
+      },
+      {
+        "ko": "다음 역에서 내려요.",
+        "hanja": "다음 <em>驛</em>에서 내려요.",
+        "rom": "Daeum yeogeseo naeryeoyo.",
+        "tr": {
+          "ru": "Выходим на следующей станции.",
+          "en": "We get off at the next station.",
+          "zh": "下一站下车。",
+          "uz": "Keyingi bekatda tushamiz.",
+          "tg": "Дар истгоҳи навбатӣ мефуроем."
+        }
+      },
+      {
+        "ko": "시청역에서 1호선으로 갈아타요.",
+        "hanja": "<em>市廳驛</em>에서 <em>一號線</em>으로 갈아타요.",
+        "rom": "Sicheongyeogeseo iroseoneuro garatayo.",
+        "tr": {
+          "ru": "На станции «Мэрия» пересаживаемся на линию 1.",
+          "en": "At City Hall station we change to line 1.",
+          "zh": "在市厅站换乘1号线。",
+          "uz": "«Meriya» bekatida 1-liniyaga oʻtamiz.",
+          "tg": "Дар истгоҳи «Мэрия» ба хати 1 мегузарем."
+        },
+        "note": {
+          "ru": "1호선 [일호선] — линия 1 (一號線); 으로 — «на что» пересаживаемся",
+          "en": "1호선 [일호선] = line 1 (一號線); 으로 marks what you change to",
+          "zh": "1호선 [일호선]＝1号线；으로 表示换成什么",
+          "uz": "1호선 — 1-liniya",
+          "tg": "1호선 — хати 1"
+        }
+      },
+      {
+        "ko": "시간이 없어요. 택시를 탈까요?",
+        "hanja": "<em>時間</em>이 없어요. 택시를 탈까요?",
+        "rom": "Sigani eopseoyo. Taeksireul talkkayo?",
+        "tr": {
+          "ru": "Времени нет. Может, возьмём такси?",
+          "en": "We’re short of time. Shall we take a taxi?",
+          "zh": "没时间了。我们打车吧？",
+          "uz": "Vaqt yoʻq. Taksiga oʻtiraylikmi?",
+          "tg": "Вақт нест. Такси гирем?"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 버스__ 가요.",
+        "options": [
+          "로",
+          "으로"
+        ],
+        "answer": "로",
+        "why": {
+          "ru": "스 — гласная → 로",
+          "en": "스 ends in a vowel → 로",
+          "zh": "스 无收音 → 로",
+          "uz": "스 — unli → 로",
+          "tg": "스 — садонок → 로"
+        }
+      },
+      {
+        "question": "지하철__ 가요.",
+        "options": [
+          "로",
+          "으로"
+        ],
+        "answer": "로",
+        "why": {
+          "ru": "после ㄹ тоже 로",
+          "en": "after ㄹ also 로",
+          "zh": "ㄹ 收音后也用 로",
+          "uz": "ㄹ dan keyin ham 로",
+          "tg": "баъди ㄹ ҳам 로"
+        }
+      },
+      {
+        "question": "현금__ 계산해요.",
+        "options": [
+          "으로",
+          "로"
+        ],
+        "answer": "으로",
+        "why": {
+          "ru": "금 — согласная ㅁ → 으로",
+          "en": "금 ends in ㅁ → 으로",
+          "zh": "금 有收音 ㅁ → 으로",
+          "uz": "금 — undosh → 으로",
+          "tg": "금 — ҳамсадо → 으로"
+        }
+      },
+      {
+        "question": "집__ 학교까지 멀어요.",
+        "options": [
+          "에서",
+          "부터"
+        ],
+        "answer": "에서",
+        "why": {
+          "ru": "«от» о месте → 에서",
+          "en": "“from” a place → 에서",
+          "zh": "地点的“从” → 에서",
+          "uz": "joydan → 에서",
+          "tg": "аз ҷой → 에서"
+        }
+      },
+      {
+        "question": "학교까지 얼마나 __?",
+        "options": [
+          "걸려요",
+          "있어요"
+        ],
+        "answer": "걸려요",
+        "why": {
+          "ru": "сколько занимает → 걸려요",
+          "en": "how long it takes → 걸려요",
+          "zh": "要多久 → 걸려요",
+          "uz": "qancha vaqt → 걸려요",
+          "tg": "чанд вақт → 걸려요"
+        }
+      },
+      {
+        "question": "기차로 두 __ 걸려요.",
+        "options": [
+          "시간",
+          "시"
+        ],
+        "answer": "시간",
+        "why": {
+          "ru": "длительность → 시간; 시 — время на часах",
+          "en": "duration → 시간; 시 is clock time",
+          "zh": "时长 → 시간；시 是钟点",
+          "uz": "davomiylik → 시간",
+          "tg": "давомнокӣ → 시간"
+        }
+      },
+      {
+        "question": "우리 택시를 __?",
+        "options": [
+          "탈까요",
+          "타을까요"
+        ],
+        "answer": "탈까요",
+        "why": {
+          "ru": "타 — гласная → ㄹ까요",
+          "en": "타 ends in a vowel → ㄹ까요",
+          "zh": "타 无收音 → ㄹ까요",
+          "uz": "타 — unli → ㄹ까요",
+          "tg": "타 — садонок → ㄹ까요"
+        }
+      },
+      {
+        "question": "같이 점심을 __?",
+        "options": [
+          "먹을까요",
+          "먹까요"
+        ],
+        "answer": "먹을까요",
+        "why": {
+          "ru": "먹 — согласная → 을까요",
+          "en": "먹 ends in a consonant → 을까요",
+          "zh": "먹 有收音 → 을까요",
+          "uz": "먹 — undosh → 을까요",
+          "tg": "먹 — ҳамсадо → 을까요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "저는 신촌에 살아요. 민준 씨 회사는 강남에 있어요.",
+      "hanja": "저는 <em>新村</em>에 살아요. 민준 <em>氏</em> <em>會社</em>는 <em>江南</em>에 있어요.",
+      "rom": "Jeoneun Sinchone sarayo. Minjun ssi hoesaneun Gangname isseoyo.",
+      "tr": {
+        "ru": "Я живу в Синчхоне. Компания Минджуна — в Каннаме.",
+        "en": "I live in Sinchon. Minjun’s company is in Gangnam.",
+        "zh": "我住在新村，民俊的公司在江南。",
+        "uz": "Men Sinchonda yashayman. Minjunning kompaniyasi Gangnamda.",
+        "tg": "Ман дар Синчхон зиндагӣ мекунам. Ширкати Минҷун дар Каннам."
+      },
+      "note": {
+        "ru": "살아요 — «живу» (살다); где живу — с 에",
+        "en": "살아요 = I live (살다); where you live takes 에",
+        "zh": "살아요＝住（살다）；住在哪儿用 에",
+        "uz": "살아요 — yashayman",
+        "tg": "살아요 — зиндагӣ мекунам"
+      }
+    },
+    {
+      "ko": "신촌에서 강남까지 조금 멀어요.",
+      "hanja": "<em>新村</em>에서 <em>江南</em>까지 조금 멀어요.",
+      "rom": "Sinchoneseo Gangnamkkaji jogeum meoreoyo.",
+      "tr": {
+        "ru": "От Синчхона до Каннама довольно далеко.",
+        "en": "It’s quite far from Sinchon to Gangnam.",
+        "zh": "从新村到江南有点儿远。",
+        "uz": "Sinchondan Gangnamgacha biroz uzoq.",
+        "tg": "Аз Синчхон то Каннам каме дур аст."
+      }
+    },
+    {
+      "ko": "저는 보통 지하철로 가요. 2호선을 타요.",
+      "hanja": "저는 <em>普通</em> <em>地下鐵</em>로 가요. <em>二號線</em>을 타요.",
+      "rom": "Jeoneun botong jihacheollo gayo. Ihoseoneul tayo.",
+      "tr": {
+        "ru": "Обычно я езжу на метро, по линии 2.",
+        "en": "I usually go by subway. I take line 2.",
+        "zh": "我一般坐地铁去，坐2号线。",
+        "uz": "Odatda metroda boraman. 2-liniyaga minaman.",
+        "tg": "Одатан бо метро меравам. Ба хати 2 савор мешавам."
+      },
+      "note": {
+        "ru": "2호선 [이호선] — линия 2",
+        "en": "2호선 [이호선] = line 2",
+        "zh": "2호선 [이호선]＝2号线",
+        "uz": "2호선 — 2-liniya",
+        "tg": "2호선 — хати 2"
+      }
+    },
+    {
+      "ko": "신촌역에서 강남역까지 사십 분쯤 걸려요.",
+      "hanja": "<em>新村驛</em>에서 <em>江南驛</em>까지 <em>四十</em> <em>分</em>쯤 걸려요.",
+      "rom": "Sinchonyeogeseo Gangnamyeokkkaji sasip bunjjeum geollyeoyo.",
+      "tr": {
+        "ru": "От станции Синчхон до станции Каннам — минут сорок.",
+        "en": "From Sinchon station to Gangnam station it takes about forty minutes.",
+        "zh": "从新村站到江南站要四十分钟左右。",
+        "uz": "Sinchon bekatidan Gangnam bekatigacha qirq daqiqacha.",
+        "tg": "Аз истгоҳи Синчхон то Каннам тақрибан чил дақиқа."
+      }
+    },
+    {
+      "ko": "버스도 있어요. 하지만 버스는 길이 막혀요.",
+      "rom": "Beoseudo isseoyo. Hajiman beoseuneun giri makyeoyo.",
+      "tr": {
+        "ru": "Есть и автобус. Но на автобусе — пробки.",
+        "en": "There’s a bus too. But the bus gets stuck in traffic.",
+        "zh": "也有公交车，但是公交车会堵车。",
+        "uz": "Avtobus ham bor. Lekin avtobusda tirbandlik.",
+        "tg": "Автобус ҳам ҳаст. Аммо автобус дар роҳбандӣ мемонад."
+      },
+      "note": {
+        "ru": "길이 막혀요 — «дорога забита, пробка»",
+        "en": "길이 막혀요 = the road is jammed",
+        "zh": "길이 막혀요＝堵车",
+        "uz": "길이 막혀요 — tirbandlik",
+        "tg": "길이 막혀요 — роҳбандӣ"
+      }
+    },
+    {
+      "ko": "택시는 빨라요. 하지만 비싸요.",
+      "rom": "Taeksineun ppallayo. Hajiman bissayo.",
+      "tr": {
+        "ru": "Такси быстрое, но дорогое.",
+        "en": "Taxis are fast, but expensive.",
+        "zh": "出租车快，但是贵。",
+        "uz": "Taksi tez, lekin qimmat.",
+        "tg": "Такси тез, аммо қиммат."
+      }
+    },
+    {
+      "ko": "다음 주말에는 민준 씨하고 부산에 가요. 기차로 가요.",
+      "hanja": "다음 <em>週末</em>에는 민준 <em>氏</em>하고 <em>釜山</em>에 가요. <em>汽車</em>로 가요.",
+      "rom": "Daeum jumareneun Minjun ssihago Busane gayo. Gicharo gayo.",
+      "tr": {
+        "ru": "В следующие выходные я еду с Минджуном в Пусан. На поезде.",
+        "en": "Next weekend I’m going to Busan with Minjun. By train.",
+        "zh": "下周末我和民俊去釜山，坐火车去。",
+        "uz": "Keyingi dam olish kunlari Minjun bilan Busanga boraman. Poyezdda.",
+        "tg": "Рӯзҳои истироҳати оянда бо Минҷун ба Пусан меравам. Бо қатора."
+      }
+    },
+    {
+      "ko": "서울역에서 아침 여덟 시에 출발하고 열 시 반쯤 부산역에 도착해요.",
+      "hanja": "서울<em>驛</em>에서 아침 여덟 <em>時</em>에 <em>出發</em>하고 열 <em>時</em> <em>半</em>쯤 <em>釜山驛</em>에 <em>到着</em>해요.",
+      "rom": "Seouryeogeseo achim yeodeol sie chulbalhago yeol si banjjeum Busanyeoge dochakaeyo.",
+      "tr": {
+        "ru": "Отправляемся с Сеульского вокзала в восемь утра и примерно в половине одиннадцатого прибываем в Пусан.",
+        "en": "We leave Seoul Station at eight in the morning and arrive at Busan Station at about half past ten.",
+        "zh": "早上八点从首尔站出发，十点半左右到釜山站。",
+        "uz": "Seul vokzalidan ertalab sakkizda joʻnab, oʻn yarimda Busanga yetib boramiz.",
+        "tg": "Аз вокзали Сеул соати ҳашти субҳ ҳаракат карда, тақрибан даҳуним ба Пусан мерасем."
+      },
+      "note": {
+        "ru": "도착해요 читается [도차캐요]",
+        "en": "도착해요 is read [도차캐요]",
+        "zh": "도착해요 读作 [도차캐요]",
+        "uz": "[도차캐요]",
+        "tg": "[도차캐요]"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 다음 주말에 부산에 같이 갈까요?",
+        "hanja": "리웨이 <em>氏</em>, 다음 <em>週末</em>에 <em>釜山</em>에 같이 갈까요?",
+        "rom": "Riwei ssi, daeum jumare Busane gachi galkkayo?",
+        "tr": {
+          "ru": "Ли Вэй, давайте в следующие выходные съездим вместе в Пусан?",
+          "en": "Li Wei, shall we go to Busan together next weekend?",
+          "zh": "李伟，下周末一起去釜山吧？",
+          "uz": "Li Vey, keyingi dam olish kunlari Busanga birga boraylikmi?",
+          "tg": "Ли Вей, рӯзҳои истироҳати оянда якҷоя ба Пусан равем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 부산까지 뭐로 가요? 비행기로 가요?",
+        "hanja": "좋아요! <em>釜山</em>까지 뭐로 가요? <em>飛行機</em>로 가요?",
+        "rom": "Joayo! Busankkaji mworo gayo? Bihaenggiro gayo?",
+        "tr": {
+          "ru": "Давайте! А на чём поедем? На самолёте?",
+          "en": "Sure! How do we get to Busan? By plane?",
+          "zh": "好啊！去釜山坐什么？坐飞机吗？",
+          "uz": "Mayli! Busanga nimada boramiz? Samolyotdami?",
+          "tg": "Хуб! Ба Пусан бо чӣ меравем? Бо ҳавопаймо?"
+        },
+        "note": {
+          "ru": "뭐로 — «на чём»",
+          "en": "뭐로 = by what",
+          "zh": "뭐로＝坐什么",
+          "uz": "뭐로 — nimada",
+          "tg": "뭐로 — бо чӣ"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 기차로 가요. KTX가 정말 빨라요.",
+        "hanja": "아니요, <em>汽車</em>로 가요. KTX가 정말 빨라요.",
+        "rom": "Aniyo, gicharo gayo. Keitiekseuga jeongmal ppallayo.",
+        "tr": {
+          "ru": "Нет, на поезде. KTX очень быстрый.",
+          "en": "No, by train. The KTX is really fast.",
+          "zh": "不，坐火车。KTX 特别快。",
+          "uz": "Yoʻq, poyezdda. KTX juda tez.",
+          "tg": "Не, бо қатора. KTX хеле тез."
+        },
+        "note": {
+          "ru": "KTX — корейский скоростной поезд",
+          "en": "KTX is Korea’s high-speed train",
+          "zh": "KTX＝韩国高铁",
+          "uz": "KTX — tezyurar poyezd",
+          "tg": "KTX — қатораи тезгард"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "기차요? 중국어로 汽车는 자동차예요. 하하!",
+        "hanja": "<em>汽車</em>요? <em>中國語</em>로 汽车는 <em>自動車</em>예요. 하하!",
+        "rom": "Gichayo? Junggugeoro qìchēneun jadongchayeyo. Haha!",
+        "tr": {
+          "ru": "Поезд? По-китайски 汽车 — это машина. Ха-ха!",
+          "en": "A train? In Chinese 汽车 means a car. Haha!",
+          "zh": "기차？中文的“汽车”是小汽车。哈哈！",
+          "uz": "Poyezdmi? Xitoychada 汽车 — avtomobil. Ha-ha!",
+          "tg": "Қатора? Дар чинӣ 汽车 — мошин. Ҳа-ҳа!"
+        },
+        "note": {
+          "ru": "중국어 (中國語) — китайский язык",
+          "en": "중국어 (中國語) = Chinese language",
+          "zh": "중국어（中國語）＝中文",
+          "uz": "중국어 — xitoy tili",
+          "tg": "중국어 — забони чинӣ"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "재미있어요! 한국어로 자동차는 보통 \"차\"예요. 마시는 \"차\"도 있어요.",
+        "hanja": "재미있어요! <em>韓國語</em>로 <em>自動車</em>는 <em>普通</em> \"<em>車</em>\"예요. 마시는 \"<em>茶</em>\"도 있어요.",
+        "rom": "Jaemiisseoyo! Hangugeoro jadongchaneun botong \"cha\"yeyo. Masineun \"cha\"do isseoyo.",
+        "tr": {
+          "ru": "Забавно! По-корейски машина обычно просто «ча». И чай, который пьют, — тоже «ча».",
+          "en": "Funny! In Korean a car is usually just “cha”. And the tea you drink is “cha” too.",
+          "zh": "真有意思！韩语里汽车一般就叫“차”。喝的茶也叫“차”。",
+          "uz": "Qiziq! Koreyschada mashina odatda «cha». Ichiladigan choy ham «cha».",
+          "tg": "Ҷолиб! Дар кореягӣ мошин одатан «ча». Чойи нӯшиданӣ ҳам «ча»."
+        },
+        "note": {
+          "ru": "차 — и 車 «машина», и 茶 «чай»; 마시는 — «который пьют»",
+          "en": "차 is both 車 “car” and 茶 “tea”; 마시는 = that you drink",
+          "zh": "차 既是“車”也是“茶”；마시는＝喝的",
+          "uz": "차 — 車 ham, 茶 ham",
+          "tg": "차 — ҳам 車, ҳам 茶"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하, 헷갈려요! 서울역에서 몇 시에 출발해요?",
+        "hanja": "하하, 헷갈려요! 서울<em>驛</em>에서 몇 <em>時</em>에 <em>出發</em>해요?",
+        "rom": "Haha, hetgallyeoyo! Seouryeogeseo myeot sie chulbalhaeyo?",
+        "tr": {
+          "ru": "Ха-ха, путаница! Во сколько отправляемся с Сеульского вокзала?",
+          "en": "Haha, that’s confusing! What time do we leave Seoul Station?",
+          "zh": "哈哈，搞混了！几点从首尔站出发？",
+          "uz": "Ha-ha, adashib ketaman! Seul vokzalidan soat nechada joʻnaymiz?",
+          "tg": "Ҳа-ҳа, омехта мешавад! Аз вокзали Сеул соати чанд ҳаракат мекунем?"
+        },
+        "note": {
+          "ru": "헷갈려요 — «путаюсь, сбивает с толку»",
+          "en": "헷갈려요 = it’s confusing",
+          "zh": "헷갈려요＝搞混、容易混",
+          "uz": "헷갈려요 — adashaman",
+          "tg": "헷갈려요 — омехта мекунам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아침 여덟 시에 출발해요. 두 시간 반쯤 걸려요.",
+        "hanja": "아침 여덟 <em>時</em>에 <em>出發</em>해요. 두 <em>時間</em> <em>半</em>쯤 걸려요.",
+        "rom": "Achim yeodeol sie chulbalhaeyo. Du sigan banjjeum geollyeoyo.",
+        "tr": {
+          "ru": "В восемь утра. Ехать около двух с половиной часов.",
+          "en": "At eight in the morning. It takes about two and a half hours.",
+          "zh": "早上八点出发，要两个半小时左右。",
+          "uz": "Ertalab sakkizda. Ikki yarim soatcha yuradi.",
+          "tg": "Соати ҳашти субҳ. Тақрибан ду ниму соат."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "신촌에서 서울역까지는 어떻게 가요?",
+        "hanja": "<em>新村</em>에서 서울<em>驛</em>까지는 어떻게 가요?",
+        "rom": "Sinchoneseo Seouryeokkkajineun eotteoke gayo?",
+        "tr": {
+          "ru": "А от Синчхона до Сеульского вокзала как доехать?",
+          "en": "And how do I get from Sinchon to Seoul Station?",
+          "zh": "从新村到首尔站怎么走？",
+          "uz": "Sinchondan Seul vokzaligacha qanday boriladi?",
+          "tg": "Аз Синчхон то вокзали Сеул чӣ тавр равам?"
+        },
+        "note": {
+          "ru": "어떻게 — «как»",
+          "en": "어떻게 = how",
+          "zh": "어떻게＝怎么",
+          "uz": "어떻게 — qanday",
+          "tg": "어떻게 — чӣ тавр"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "버스로 이십 분쯤 걸려요. 아니면 지하철 2호선을 타고 시청역에서 1호선으로 갈아타요.",
+        "hanja": "버스로 <em>二十</em> <em>分</em>쯤 걸려요. 아니면 <em>地下鐵</em> <em>二號線</em>을 타고 <em>市廳驛</em>에서 <em>一號線</em>으로 갈아타요.",
+        "rom": "Beoseuro isip bunjjeum geollyeoyo. Animyeon jihacheol ihoseoneul tago Sicheongyeogeseo iroseoneuro garatayo.",
+        "tr": {
+          "ru": "На автобусе минут двадцать. Или на метро: по линии 2 и на станции «Мэрия» пересадка на линию 1.",
+          "en": "About twenty minutes by bus. Or take subway line 2 and change to line 1 at City Hall.",
+          "zh": "坐公交二十分钟左右。或者坐地铁2号线，在市厅站换乘1号线。",
+          "uz": "Avtobusda yigirma daqiqacha. Yoki metroning 2-liniyasi, «Meriya»da 1-liniyaga oʻtasiz.",
+          "tg": "Бо автобус тақрибан бист дақиқа. Ё бо метро хати 2, дар «Мэрия» ба хати 1 мегузаред."
+        },
+        "note": {
+          "ru": "아니면 — «или»; 시청 (市廳) — мэрия",
+          "en": "아니면 = or; 시청 (市廳) = City Hall",
+          "zh": "아니면＝或者；시청（市廳）＝市政府",
+          "uz": "아니면 — yoki",
+          "tg": "아니면 — ё"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "버스가 편해요. 정류장이 집 앞에 있어요.",
+        "hanja": "버스가 <em>便</em>해요. <em>停留場</em>이 집 앞에 있어요.",
+        "rom": "Beoseuga pyeonhaeyo. Jeongnyujangi jip ape isseoyo.",
+        "tr": {
+          "ru": "Автобус удобнее. Остановка прямо у дома.",
+          "en": "The bus is easier. The stop is right in front of my house.",
+          "zh": "公交方便，车站就在我家门口。",
+          "uz": "Avtobus qulay. Bekat uyim oldida.",
+          "tg": "Автобус қулай. Истгоҳ дар назди хонаам."
+        },
+        "note": {
+          "ru": "편해요 (便) — «удобно»; ⚠ не путать с 便宜 «дешёвый»",
+          "en": "편해요 (便) = convenient; ⚠ not 便宜 “cheap”",
+          "zh": "편해요（便）＝方便；⚠ 不是“便宜”",
+          "uz": "편해요 — qulay",
+          "tg": "편해요 — қулай"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 표는 제가 인터넷으로 살게요.",
+        "hanja": "좋아요. <em>票</em>는 제가 인터넷으로 살게요.",
+        "rom": "Joayo. Pyoneun jega inteonesseuro salgeyo.",
+        "tr": {
+          "ru": "Хорошо. Билеты я куплю через интернет.",
+          "en": "Great. I’ll buy the tickets online.",
+          "zh": "好。票我在网上买。",
+          "uz": "Yaxshi. Chiptalarni internetdan olaman.",
+          "tg": "Хуб. Чиптаҳоро ман аз интернет мехарам."
+        },
+        "note": {
+          "ru": "인터넷으로 — «через интернет» (으로 — способ)",
+          "en": "인터넷으로 = online (으로 marks the means)",
+          "zh": "인터넷으로＝在网上（으로 表示方式）",
+          "uz": "인터넷으로 — internet orqali",
+          "tg": "인터넷으로 — тавассути интернет"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "고마워요! 그럼 일곱 시 반에 서울역에서 만날까요?",
+        "hanja": "고마워요! 그럼 일곱 <em>時</em> <em>半</em>에 서울<em>驛</em>에서 만날까요?",
+        "rom": "Gomawoyo! Geureom ilgop si bane Seouryeogeseo mannalkkayo?",
+        "tr": {
+          "ru": "Спасибо! Тогда встретимся в половине восьмого на вокзале?",
+          "en": "Thanks! Then shall we meet at Seoul Station at half past seven?",
+          "zh": "谢谢！那七点半在首尔站见吧？",
+          "uz": "Rahmat! Unda yetti yarimda vokzalda uchrashamizmi?",
+          "tg": "Ташаккур! Пас соати ҳафтуним дар вокзал вохӯрем?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 좋아요. 기차 안에서 김밥 먹어요!",
+        "hanja": "네, 좋아요. <em>汽車</em> 안에서 김밥 먹어요!",
+        "rom": "Ne, joayo. Gicha aneseo gimbap meogeoyo!",
+        "tr": {
+          "ru": "Да, отлично. В поезде поедим кимпап!",
+          "en": "Yes, great. Let’s eat gimbap on the train!",
+          "zh": "好。在火车上吃紫菜包饭吧！",
+          "uz": "Ha, zoʻr. Poyezdda kimpap yeymiz!",
+          "tg": "Ҳа, хуб. Дар қатора кимпап мехӯрем!"
+        },
+        "note": {
+          "ru": "김밥 — рисовые роллы в водорослях; 안에서 — «внутри»",
+          "en": "김밥 = rice rolls in seaweed; 안에서 = inside",
+          "zh": "김밥＝紫菜包饭；안에서＝在里面",
+          "uz": "김밥 — kimpap",
+          "tg": "김밥 — кимпап"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "北京 · 베이징 · 북경",
+    "fact": {
+      "ru": "Китайские города корейцы сегодня называют почти по-китайски: 北京 — 베이징, 上海 — 상하이. Но в старых книгах и вывесках вы встретите корейское чтение иероглифов: 북경, 상해. А корейские города китайцы читают по-своему: 釜山 — Fǔshān, хотя сами корейцы говорят 부산.",
+      "en": "Today Koreans call Chinese cities almost as Chinese does: 北京 is 베이징, 上海 is 상하이. In older books and signs you will still see the Korean readings of the characters: 북경, 상해. And Chinese reads Korean cities its own way: 釜山 is Fǔshān, while Koreans say 부산.",
+      "zh": "现在韩国人称呼中国城市基本按中文发音：北京 → 베이징，上海 → 상하이。但在老书和招牌上还能看到汉字的韩语读音：북경、상해。反过来，中文把釜山读成 Fǔshān，韩国人自己说 부산。",
+      "uz": "Bugun koreyslar Xitoy shaharlarini xitoycha ataydi: 北京 — 베이징. Eski kitoblarda 북경 uchraydi.",
+      "tg": "Имрӯз кореягиҳо шаҳрҳои Чинро чинӣ мегӯянд: 北京 — 베이징. Дар китобҳои кӯҳна 북경 вомехӯрад."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, как вы добираетесь. Шаблоны: {place}에서 {place}까지 {transport}(으)로 가요 — 집에서 학교까지 버스로 가요, от дома до университета еду на автобусе; {num} 분 걸려요 — 이십 분 걸려요, занимает двадцать минут; 같이 {action}(으)ㄹ까요? — 같이 갈까요?, пойдём вместе?",
+      "en": "Describe how you get around. Patterns: {place}에서 {place}까지 {transport}(으)로 가요 — 집에서 학교까지 버스로 가요, I take the bus from home to university; {num} 분 걸려요 — 이십 분 걸려요, it takes twenty minutes; 같이 {action}(으)ㄹ까요? — 같이 갈까요?, shall we go together?",
+      "zh": "说说你怎么出行。句型：{place}에서 {place}까지 {transport}(으)로 가요 —— 집에서 학교까지 버스로 가요，从家到学校坐公交；{num} 분 걸려요 —— 이십 분 걸려요，要二十分钟；같이 {action}(으)ㄹ까요? —— 같이 갈까요?，一起去吧？",
+      "uz": "Qanday borishingizni ayting. Andozalar: {place}에서 {place}까지 {transport}(으)로 가요 — 집에서 학교까지 버스로 가요; {num} 분 걸려요 — 이십 분 걸려요; 같이 {action}(으)ㄹ까요? — 같이 갈까요?",
+      "tg": "Чӣ тавр меравед, нақл кунед. Қолибҳо: {place}에서 {place}까지 {transport}(으)로 가요 — 집에서 학교까지 버스로 가요; {num} 분 걸려요 — 이십 분 걸려요; 같이 {action}(으)ㄹ까요? — 같이 갈까요?"
+    },
+    "summary": [
+      {
+        "ru": "Называть транспорт: 버스, 택시, 지하철, 기차, 비행기, 자전거",
+        "en": "Name transport: 버스, 택시, 지하철, 기차, 비행기, 자전거",
+        "zh": "说出交通工具：버스、택시、지하철、기차、비행기、자전거",
+        "uz": "Transport: 버스, 택시, 지하철, 기차, 비행기, 자전거",
+        "tg": "Нақлиёт: 버스, 택시, 지하철, 기차, 비행기, 자전거"
+      },
+      {
+        "ru": "Говорить, на чём и откуда-куда: {transport}(으)로, 에서 … 까지",
+        "en": "Say how and from where to where: {transport}(으)로, 에서 … 까지",
+        "zh": "说坐什么、从哪儿到哪儿：{transport}(으)로、에서 … 까지",
+        "uz": "Nimada va qayerdan-qayerga: (으)로, 에서 … 까지",
+        "tg": "Бо чӣ ва аз куҷо-ба куҷо: (으)로, 에서 … 까지"
+      },
+      {
+        "ru": "Спрашивать и говорить, сколько ехать: 얼마나 걸려요? — 삼십 분 걸려요",
+        "en": "Ask and say how long it takes: 얼마나 걸려요? — 삼십 분 걸려요",
+        "zh": "问和说要多久：얼마나 걸려요? —— 삼십 분 걸려요",
+        "uz": "Qancha vaqt: 얼마나 걸려요? — 삼십 분 걸려요",
+        "tg": "Чанд вақт: 얼마나 걸려요? — 삼십 분 걸려요"
+      },
+      {
+        "ru": "Предлагать: 같이 갈까요? 택시를 탈까요?",
+        "en": "Make suggestions: 같이 갈까요? 택시를 탈까요?",
+        "zh": "提出建议：같이 갈까요? 택시를 탈까요?",
+        "uz": "Taklif: 같이 갈까요?",
+        "tg": "Пешниҳод: 같이 갈까요?"
+      }
+    ]
+  }
+}

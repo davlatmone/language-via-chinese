@@ -155,7 +155,7 @@ x-strings: &strings
   - { name: s_cta, label: s_cta, widget: string, hint: "RU: Открыть курс корейского", required: false }
   - { name: courses_t, label: courses_t, widget: string, hint: "RU: Курсы", required: false }
   - { name: c_ko, label: c_ko, widget: string, hint: "RU: Корейский", required: false }
-  - { name: c_ko_p, label: c_ko_p, widget: string, hint: "RU: Готов блок 1: уроки 1–5 и выжимка.", required: false }
+  - { name: c_ko_p, label: c_ko_p, widget: string, hint: "RU: Готовы блоки 1 и 2: уроки 1–11 и две выжимки.", required: false }
   - { name: c_ja, label: c_ja, widget: string, hint: "RU: Японский", required: false }
   - { name: c_vi, label: c_vi, widget: string, hint: "RU: Вьетнамский", required: false }
   - { name: c_yue, label: c_yue, widget: string, hint: "RU: Кантонский", required: false }

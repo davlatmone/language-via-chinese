@@ -15,6 +15,10 @@ const LABELS: Record<string, Record<Lang, string>> = {
   action: { ru: 'действие', en: 'action', zh: '动作', uz: 'harakat', tg: 'амал' },
   food: { ru: 'еда', en: 'food', zh: '食物', uz: 'taom', tg: 'хӯрок' },
   person: { ru: 'человек', en: 'person', zh: '人', uz: 'kishi', tg: 'шахс' },
+  transport: { ru: 'транспорт', en: 'transport', zh: '交通工具', uz: 'transport', tg: 'нақлиёт' },
+  day: { ru: 'день недели', en: 'day', zh: '星期几', uz: 'hafta kuni', tg: 'рӯзи ҳафта' },
+  body: { ru: 'часть тела', en: 'body part', zh: '身体部位', uz: 'tana aʼzosi', tg: 'узви бадан' },
+  hobby: { ru: 'хобби', en: 'hobby', zh: '爱好', uz: 'qiziqish', tg: 'шавқ' },
 };
 
 const RE = new RegExp(`\\{(${Object.keys(LABELS).join('|')})\\}`, 'g');

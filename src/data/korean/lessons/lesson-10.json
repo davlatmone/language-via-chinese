@@ -1,0 +1,1657 @@
+{
+  "id": "lesson-10",
+  "slug": "lesson-10",
+  "number": 10,
+  "status": "ready",
+  "hz": "健康",
+  "title": {
+    "ru": "Урок 10. Здоровье",
+    "en": "Lesson 10. Health",
+    "zh": "第10课 · 健康与看病",
+    "uz": "10-dars. Salomatlik",
+    "tg": "Дарси 10. Саломатӣ"
+  },
+  "subtitle": {
+    "ru": "Сказать, что болит, рассказать о вчерашнем дне и дать совет. 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Say what hurts, talk about yesterday and give advice. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说哪儿不舒服、讲昨天发生的事、给别人建议。20个单词、4个语法、课文和对话。",
+    "uz": "Qayer ogʻrishini aytish, kecha haqida gapirish va maslahat berish. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Гуфтани он ки куҷо дард мекунад, дар бораи дирӯз гап задан ва маслиҳат додан. 20 калима, 4 мавзӯи грамматикӣ, матн ва гуфтугӯ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 9 и звуки",
+      "en": "Review of lesson 9 and sounds",
+      "zh": "复习第9课 · 发音规律",
+      "uz": "9-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 9 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: прошедшее время, 아파요, -(으)세요, -지 마세요",
+      "en": "Grammar: past tense, 아파요, -(으)세요, -지 마세요",
+      "zh": "语法：过去时、아파요、-(으)세요、-지 마세요",
+      "uz": "Grammatika: oʻtgan zamon, 아파요, -(으)세요, -지 마세요",
+      "tg": "Грамматика: замони гузашта, 아파요, -(으)세요, -지 마세요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 9: на чём едем, откуда-куда и сколько ехать. Потом «скрытые» окончания 入声 в слогах, которые в путунхуа звучат как yao, shi, re.",
+      "en": "Recall lesson 9: how we travel, from where to where and how long it takes. Then the hidden 入声 endings in syllables that sound like yao, shi or re in Mandarin.",
+      "zh": "复习第9课：坐什么、从哪儿到哪儿、要多久。再看普通话里读 yao、shi、re 的字，韩语里藏着的入声韵尾。",
+      "uz": "9-darsni eslang. Keyin yao, shi, re boʻgʻinlaridagi yashirin 入声.",
+      "tg": "Дарси 9-ро ёд кунед. Баъд 入声-и пинҳон дар ҳиҷоҳои yao, shi, re."
+    },
+    "words": {
+      "ru": "20 слов о теле и самочувствии. Ложные друзья: 感氣, 藥局, 疲困 и 操心 — по-китайски так не скажут или скажут о другом.",
+      "en": "20 words about the body and how you feel. False friends: 感氣, 藥局, 疲困 and 操心 — Chinese either doesn’t use them or means something else.",
+      "zh": "20个关于身体和健康的词。假朋友：感氣、藥局、疲困、操心——中文要么不这么说，要么意思不同。",
+      "uz": "Tana va salomatlik haqida 20 soʻz. Soxta doʻstlar: 感氣, 藥局, 疲困, 操心.",
+      "tg": "20 калима дар бораи бадан ва саломатӣ. Дӯстони бардурӯғ: 感氣, 藥局, 疲困, 操心."
+    },
+    "gram": {
+      "ru": "Наконец-то прошедшее время! И ещё: как сказать «болит», как вежливо посоветовать и как сказать «не надо».",
+      "en": "The past tense at last! Plus how to say “it hurts”, how to give polite advice and how to say “don’t”.",
+      "zh": "终于学过去时了！还有：怎么说“疼”、怎么礼貌地建议、怎么说“别……”。",
+      "uz": "Nihoyat oʻtgan zamon! Yana: «ogʻriydi», maslahat va «…mang».",
+      "tg": "Ниҳоят замони гузашта! Боз: «дард мекунад», маслиҳат ва «накунед»."
+    },
+    "text": {
+      "ru": "Ли Вэй простудился и рассказывает, как прошёл вчерашний день. Найдите все глаголы в прошедшем времени.",
+      "en": "Li Wei has caught a cold and tells us about yesterday. Find every verb in the past tense.",
+      "zh": "李伟感冒了，讲述昨天的经过。找出所有过去时的动词。",
+      "uz": "Li Vey shamollab qoldi va kechagi kunini aytib beradi. Oʻtgan zamondagi feʼllarni toping.",
+      "tg": "Ли Вей шамол хӯрд ва дар бораи дирӯз нақл мекунад. Феълҳои замони гузаштаро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун звонит Ли Вэю: спрашивает, что случилось, и даёт советы. Послушайте, затем сыграйте роль.",
+      "en": "Minjun calls Li Wei, asks what happened and gives him advice. Listen, then play a role.",
+      "zh": "民俊给李伟打电话，问他怎么了，并给他建议。先听，再选一个角色。",
+      "uz": "Minjun Li Veyga qoʻngʻiroq qilib, nima boʻlganini soʻraydi va maslahat beradi.",
+      "tg": "Минҷун ба Ли Вей занг зада, мепурсад чӣ шуд ва маслиҳат медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я еду на автобусе.»",
+        "en": "“I go by bus.”",
+        "zh": "“我坐公交去。”",
+        "uz": "«Avtobusda boraman.»",
+        "tg": "«Бо автобус меравам.»"
+      },
+      "options": [
+        "버스로 가요.",
+        "버스으로 가요.",
+        "버스에 가요."
+      ],
+      "answer": "버스로 가요.",
+      "why": {
+        "ru": "스 — гласная → 로",
+        "en": "스 ends in a vowel → 로",
+        "zh": "스 无收音 → 로",
+        "uz": "스 — unli → 로",
+        "tg": "스 — садонок → 로"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«От дома до университета далеко.»",
+        "en": "“It’s far from home to university.”",
+        "zh": "“从家到学校很远。”",
+        "uz": "«Uydan universitetgacha uzoq.»",
+        "tg": "«Аз хона то донишгоҳ дур аст.»"
+      },
+      "options": [
+        "집에서 학교까지 멀어요.",
+        "집부터 학교에 멀어요.",
+        "집에서 학교에서 멀어요."
+      ],
+      "answer": "집에서 학교까지 멀어요.",
+      "why": {
+        "ru": "место: 에서 … 까지",
+        "en": "places: 에서 … 까지",
+        "zh": "地点：에서 … 까지",
+        "uz": "joy: 에서 … 까지",
+        "tg": "ҷой: 에서 … 까지"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Занимает час.»",
+        "en": "“It takes an hour.”",
+        "zh": "“要一个小时。”",
+        "uz": "«Bir soat oladi.»",
+        "tg": "«Як соат мегирад.»"
+      },
+      "options": [
+        "한 시간 걸려요.",
+        "한 시 걸려요.",
+        "일 시간 걸려요."
+      ],
+      "answer": "한 시간 걸려요.",
+      "why": {
+        "ru": "длительность — исконное число + 시간",
+        "en": "duration: native number + 시간",
+        "zh": "时长：固有词 + 시간",
+        "uz": "davomiylik: 한 시간",
+        "tg": "давомнокӣ: 한 시간"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Может, возьмём такси?»",
+        "en": "“Shall we take a taxi?”",
+        "zh": "“我们打车吧？”",
+        "uz": "«Taksiga oʻtiraylikmi?»",
+        "tg": "«Такси гирем?»"
+      },
+      "options": [
+        "택시를 탈까요?",
+        "택시가 탈까요?",
+        "택시를 타을까요?"
+      ],
+      "answer": "택시를 탈까요?",
+      "why": {
+        "ru": "타다 + ㄹ까요; транспорт — с 을/를",
+        "en": "타다 + ㄹ까요; the vehicle takes 을/를",
+        "zh": "타다 + ㄹ까요；交通工具用 을/를",
+        "uz": "타다 + ㄹ까요",
+        "tg": "타다 + ㄹ까요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«поезд»",
+        "en": "“train”",
+        "zh": "“火车”",
+        "uz": "«poyezd»",
+        "tg": "«қатора»"
+      },
+      "options": [
+        "기차",
+        "자동차",
+        "기사"
+      ],
+      "answer": "기차",
+      "why": {
+        "ru": "汽車 → 기차 — по-корейски это поезд ⚠",
+        "en": "汽車 → 기차 — in Korean it is a train ⚠",
+        "zh": "汽車 → 기차，韩语是火车 ⚠",
+        "uz": "汽車 → 기차 ⚠",
+        "tg": "汽車 → 기차 ⚠"
+      }
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "入声 -k: yao, xue → 약, 학",
+      "examples": [
+        {
+          "hanja": "藥",
+          "pinyin": "yào",
+          "hangul": "약"
+        },
+        {
+          "hanja": "學",
+          "pinyin": "xué",
+          "hangul": "학"
+        }
+      ]
+    },
+    {
+      "rule": "入声 -p: shi, ru → 십, 입",
+      "examples": [
+        {
+          "hanja": "十",
+          "pinyin": "shí",
+          "hangul": "십"
+        },
+        {
+          "hanja": "入",
+          "pinyin": "rù",
+          "hangul": "입"
+        }
+      ]
+    },
+    {
+      "rule": "入声 -t: re, yue → 열, 월",
+      "examples": [
+        {
+          "hanja": "熱",
+          "pinyin": "rè",
+          "hangul": "열"
+        },
+        {
+          "hanja": "月",
+          "pinyin": "yuè",
+          "hangul": "월"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "局",
+      "pinyin": "jú",
+      "answer": "국",
+      "options": [
+        "구",
+        "국",
+        "주"
+      ]
+    },
+    {
+      "hanja": "病",
+      "pinyin": "bìng",
+      "answer": "병",
+      "options": [
+        "병",
+        "방",
+        "빙"
+      ]
+    },
+    {
+      "hanja": "氣",
+      "pinyin": "qì",
+      "answer": "기",
+      "options": [
+        "지",
+        "치",
+        "기"
+      ]
+    },
+    {
+      "hanja": "身",
+      "pinyin": "shēn",
+      "answer": "신",
+      "options": [
+        "신",
+        "선",
+        "진"
+      ]
+    },
+    {
+      "hanja": "骨",
+      "pinyin": "gǔ",
+      "answer": "골",
+      "options": [
+        "고",
+        "골",
+        "구"
+      ]
+    },
+    {
+      "hanja": "急",
+      "pinyin": "jí",
+      "answer": "급",
+      "options": [
+        "기",
+        "즉",
+        "급"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "건강",
+      "rom": "geongang",
+      "trad": "健康",
+      "simp": "健康",
+      "pinyin": "jiànkāng",
+      "meaning": {
+        "ru": "здоровье; здоровый",
+        "en": "health; healthy",
+        "zh": "健康",
+        "uz": "salomatlik",
+        "tg": "саломатӣ"
+      },
+      "note": {
+        "ru": "건강해요 — здоров(а)",
+        "en": "건강해요 = (I am) healthy",
+        "zh": "건강해요＝健康",
+        "uz": "건강해요 — sogʻman",
+        "tg": "건강해요 — солимам"
+      }
+    },
+    {
+      "ko": "몸",
+      "rom": "mom",
+      "meaning": {
+        "ru": "тело",
+        "en": "body",
+        "zh": "身体",
+        "uz": "tana",
+        "tg": "бадан"
+      },
+      "note": {
+        "ru": "몸이 안 좋아요 — нехорошо себя чувствую",
+        "en": "몸이 안 좋아요 = I don’t feel well",
+        "zh": "몸이 안 좋아요＝身体不舒服",
+        "uz": "몸이 안 좋아요 — mazam yoʻq",
+        "tg": "몸이 안 좋아요 — ҳолам хуб нест"
+      }
+    },
+    {
+      "ko": "머리",
+      "rom": "meori",
+      "meaning": {
+        "ru": "голова; волосы",
+        "en": "head; hair",
+        "zh": "头；头发",
+        "uz": "bosh; soch",
+        "tg": "сар; мӯй"
+      }
+    },
+    {
+      "ko": "배",
+      "rom": "bae",
+      "meaning": {
+        "ru": "живот",
+        "en": "stomach, belly",
+        "zh": "肚子",
+        "uz": "qorin",
+        "tg": "шикам"
+      },
+      "note": {
+        "ru": "омонимы: 배 — ещё «груша» и «корабль»",
+        "en": "homonyms: 배 also means “pear” and “ship”",
+        "zh": "同音词：배 还是“梨”和“船”",
+        "uz": "omonim: «nok», «kema»",
+        "tg": "омоним: «нок», «киштӣ»"
+      }
+    },
+    {
+      "ko": "목",
+      "rom": "mok",
+      "meaning": {
+        "ru": "горло; шея",
+        "en": "throat; neck",
+        "zh": "嗓子；脖子",
+        "uz": "tomoq; boʻyin",
+        "tg": "гулӯ; гардан"
+      }
+    },
+    {
+      "ko": "감기",
+      "rom": "gamgi",
+      "trad": "感氣",
+      "simp": "感气",
+      "pinyin": "gǎnqì",
+      "meaning": {
+        "ru": "простуда",
+        "en": "a cold",
+        "zh": "感冒",
+        "uz": "shamollash",
+        "tg": "шамолхӯрӣ"
+      },
+      "warning": {
+        "ru": "в кит. — 感冒; 感氣 не говорят",
+        "en": "Chinese says 感冒, never 感氣",
+        "zh": "中文说“感冒”，不说“感氣”",
+        "uz": "xitoychada 感冒",
+        "tg": "дар чинӣ 感冒"
+      },
+      "note": {
+        "ru": "감기에 걸렸어요 — простудился",
+        "en": "감기에 걸렸어요 = I caught a cold",
+        "zh": "감기에 걸렸어요＝感冒了",
+        "uz": "감기에 걸렸어요 — shamolladim",
+        "tg": "감기에 걸렸어요 — шамол хӯрдам"
+      }
+    },
+    {
+      "ko": "열",
+      "rom": "yeol",
+      "trad": "熱",
+      "simp": "热",
+      "pinyin": "rè",
+      "meaning": {
+        "ru": "жар, температура",
+        "en": "fever",
+        "zh": "发烧；热度",
+        "uz": "isitma",
+        "tg": "табларза"
+      },
+      "note": {
+        "ru": "열이 나요 — температура (букв. «жар выходит»); омоним 열 — «десять»",
+        "en": "열이 나요 = I have a fever; homonym 열 = “ten”",
+        "zh": "열이 나요＝发烧；同音词 열＝“十”",
+        "uz": "열이 나요 — isitmam bor",
+        "tg": "열이 나요 — таб дорам"
+      }
+    },
+    {
+      "ko": "기침",
+      "rom": "gichim",
+      "meaning": {
+        "ru": "кашель",
+        "en": "cough",
+        "zh": "咳嗽",
+        "uz": "yoʻtal",
+        "tg": "сулфа"
+      },
+      "note": {
+        "ru": "기침을 해요 — кашляю",
+        "en": "기침을 해요 = I cough",
+        "zh": "기침을 해요＝咳嗽",
+        "uz": "기침을 해요 — yoʻtalaman",
+        "tg": "기침을 해요 — сулфа мекунам"
+      }
+    },
+    {
+      "ko": "약",
+      "rom": "yak",
+      "trad": "藥",
+      "simp": "药",
+      "pinyin": "yào",
+      "meaning": {
+        "ru": "лекарство",
+        "en": "medicine",
+        "zh": "药",
+        "uz": "dori",
+        "tg": "дору"
+      },
+      "note": {
+        "ru": "약을 먹어요 — пью лекарство (как 吃药)",
+        "en": "약을 먹어요 = I take medicine (like 吃药)",
+        "zh": "약을 먹어요＝吃药",
+        "uz": "약을 먹어요 — dori ichaman",
+        "tg": "약을 먹어요 — дору мехӯрам"
+      }
+    },
+    {
+      "ko": "약국",
+      "rom": "yakguk",
+      "trad": "藥局",
+      "simp": "药局",
+      "pinyin": "yàojú",
+      "meaning": {
+        "ru": "аптека",
+        "en": "pharmacy",
+        "zh": "药店",
+        "uz": "dorixona",
+        "tg": "дорухона"
+      },
+      "warning": {
+        "ru": "в кит. говорят 药店 или 药房",
+        "en": "Chinese says 药店 or 药房",
+        "zh": "中文说“药店、药房”",
+        "uz": "xitoychada 药店",
+        "tg": "дар чинӣ 药店"
+      },
+      "note": {
+        "ru": "читается [약꾹]",
+        "en": "pronounced [약꾹]",
+        "zh": "读作 [약꾹]",
+        "uz": "[약꾹]",
+        "tg": "[약꾹]"
+      }
+    },
+    {
+      "ko": "환자",
+      "rom": "hwanja",
+      "trad": "患者",
+      "simp": "患者",
+      "pinyin": "huànzhě",
+      "meaning": {
+        "ru": "больной, пациент",
+        "en": "patient",
+        "zh": "病人、患者",
+        "uz": "bemor",
+        "tg": "бемор"
+      },
+      "note": {
+        "ru": "в кор. это обычное слово, в кит. 患者 звучит книжно",
+        "en": "In Korean it is an everyday word; in Chinese 患者 sounds formal",
+        "zh": "韩语是日常用语，中文“患者”偏书面",
+        "uz": "koreyschada oddiy soʻz",
+        "tg": "дар кореягӣ калимаи оддӣ"
+      }
+    },
+    {
+      "ko": "아프다",
+      "rom": "apeuda",
+      "meaning": {
+        "ru": "болеть; больной",
+        "en": "to hurt; to be sick",
+        "zh": "疼；生病",
+        "uz": "ogʻrimoq",
+        "tg": "дард кардан"
+      },
+      "note": {
+        "ru": "→ 아파요; прош. 아팠어요",
+        "en": "→ 아파요; past 아팠어요",
+        "zh": "→ 아파요；过去 아팠어요",
+        "uz": "→ 아파요",
+        "tg": "→ 아파요"
+      }
+    },
+    {
+      "ko": "피곤하다",
+      "rom": "pigonhada",
+      "trad": "疲困",
+      "simp": "疲困",
+      "pinyin": "píkùn",
+      "meaning": {
+        "ru": "устать, быть уставшим",
+        "en": "to be tired",
+        "zh": "累、疲劳",
+        "uz": "charchamoq",
+        "tg": "хаста шудан"
+      },
+      "warning": {
+        "ru": "в кит. 疲困 почти не говорят — 累, 疲劳",
+        "en": "Chinese rarely says 疲困 — it uses 累 or 疲劳",
+        "zh": "中文很少说“疲困”，一般说“累、疲劳”",
+        "uz": "xitoychada 累",
+        "tg": "дар чинӣ 累"
+      },
+      "note": {
+        "ru": "→ 피곤해요",
+        "en": "→ 피곤해요",
+        "zh": "→ 피곤해요",
+        "uz": "→ 피곤해요",
+        "tg": "→ 피곤해요"
+      }
+    },
+    {
+      "ko": "쉬다",
+      "rom": "swida",
+      "meaning": {
+        "ru": "отдыхать",
+        "en": "to rest",
+        "zh": "休息",
+        "uz": "dam olmoq",
+        "tg": "истироҳат кардан"
+      },
+      "note": {
+        "ru": "→ 쉬어요; 쉬세요 — отдохните",
+        "en": "→ 쉬어요; 쉬세요 = please rest",
+        "zh": "→ 쉬어요；쉬세요＝请休息",
+        "uz": "→ 쉬어요; 쉬세요",
+        "tg": "→ 쉬어요; 쉬세요"
+      }
+    },
+    {
+      "ko": "괜찮다",
+      "rom": "gwaenchanta",
+      "meaning": {
+        "ru": "в порядке, ничего",
+        "en": "to be OK, fine",
+        "zh": "没事、不要紧",
+        "uz": "yaxshi, hech gap emas",
+        "tg": "хуб, ҳеҷ гап не"
+      },
+      "note": {
+        "ru": "→ 괜찮아요 [괜차나요]",
+        "en": "→ 괜찮아요 [괜차나요]",
+        "zh": "→ 괜찮아요 [괜차나요]",
+        "uz": "→ 괜찮아요",
+        "tg": "→ 괜찮아요"
+      }
+    },
+    {
+      "ko": "조심하다",
+      "rom": "josimhada",
+      "trad": "操心",
+      "simp": "操心",
+      "pinyin": "cāoxīn",
+      "meaning": {
+        "ru": "быть осторожным, беречься",
+        "en": "to be careful",
+        "zh": "小心、注意",
+        "uz": "ehtiyot boʻlmoq",
+        "tg": "эҳтиёт шудан"
+      },
+      "warning": {
+        "ru": "в кит. 操心 — «хлопотать, волноваться»; в кор. — «будьте осторожны»",
+        "en": "In Chinese 操心 means “to worry, fuss”; in Korean it means “be careful”",
+        "zh": "中文“操心”是费心、担心；韩语是“小心”",
+        "uz": "xitoychada «tashvishlanmoq»",
+        "tg": "дар чинӣ «ташвиш кашидан»"
+      },
+      "note": {
+        "ru": "몸 조심하세요 — берегите себя",
+        "en": "몸 조심하세요 = take care of yourself",
+        "zh": "몸 조심하세요＝保重身体",
+        "uz": "몸 조심하세요 — oʻzingizni asrang",
+        "tg": "몸 조심하세요 — худро нигоҳ доред"
+      }
+    },
+    {
+      "ko": "걱정하다",
+      "rom": "geokjeonghada",
+      "meaning": {
+        "ru": "волноваться, беспокоиться",
+        "en": "to worry",
+        "zh": "担心",
+        "uz": "xavotirlanmoq",
+        "tg": "ташвиш кашидан"
+      },
+      "note": {
+        "ru": "→ 걱정해요; 걱정하지 마세요 — не волнуйтесь",
+        "en": "→ 걱정해요; 걱정하지 마세요 = don’t worry",
+        "zh": "→ 걱정해요；걱정하지 마세요＝别担心",
+        "uz": "→ 걱정해요",
+        "tg": "→ 걱정해요"
+      }
+    },
+    {
+      "ko": "많이",
+      "rom": "mani",
+      "meaning": {
+        "ru": "много, сильно",
+        "en": "a lot, very much",
+        "zh": "很多；很",
+        "uz": "koʻp, qattiq",
+        "tg": "бисёр, сахт"
+      },
+      "note": {
+        "ru": "читается [마니]: 많이 아파요 — сильно болит",
+        "en": "pronounced [마니]: 많이 아파요 = it hurts a lot",
+        "zh": "读作 [마니]：많이 아파요＝很疼",
+        "uz": "[마니]",
+        "tg": "[마니]"
+      }
+    },
+    {
+      "ko": "푹",
+      "rom": "puk",
+      "meaning": {
+        "ru": "как следует, крепко (спать, отдыхать)",
+        "en": "soundly, well (sleep, rest)",
+        "zh": "好好地（休息、睡）",
+        "uz": "yaxshilab",
+        "tg": "хуб, сахт"
+      },
+      "note": {
+        "ru": "푹 쉬세요 — хорошенько отдохните",
+        "en": "푹 쉬세요 = get some good rest",
+        "zh": "푹 쉬세요＝好好休息",
+        "uz": "푹 쉬세요",
+        "tg": "푹 쉬세요"
+      }
+    },
+    {
+      "ko": "주사",
+      "rom": "jusa",
+      "trad": "注射",
+      "simp": "注射",
+      "pinyin": "zhùshè",
+      "meaning": {
+        "ru": "укол",
+        "en": "injection, shot",
+        "zh": "打针、注射",
+        "uz": "ukol",
+        "tg": "сӯзандору"
+      },
+      "note": {
+        "ru": "주사를 맞아요 — мне делают укол",
+        "en": "주사를 맞아요 = I get a shot",
+        "zh": "주사를 맞아요＝打针",
+        "uz": "주사를 맞아요 — ukol oldim",
+        "tg": "주사를 맞아요 — сӯзандору гирифтам"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. Прошедшее время: -았어요 / -었어요 / 했어요",
+          "en": "1. Past tense: -았어요 / -었어요 / 했어요",
+          "zh": "1. 过去时：-았어요 / -었어요 / 했어요",
+          "uz": "1. Oʻtgan zamon: -았어요 / -었어요 / 했어요",
+          "tg": "1. Замони гузашта: -았어요 / -었어요 / 했어요"
+        },
+        "body": {
+          "ru": "Выбор как в настоящем времени (урок 5): гласный ㅏ, ㅗ → -았어요 (가다 → 갔어요, 보다 → 봤어요), другие → -었어요 (먹다 → 먹었어요, 마시다 → 마셨어요), 하다 → 했어요 (공부했어요). Всё просто: вместо 요 настоящего берём ㅆ어요: 가요 → 갔어요, 먹어요 → 먹었어요.",
+          "en": "The choice works as in the present (lesson 5): vowel ㅏ, ㅗ → -았어요 (가다 → 갔어요, 보다 → 봤어요), others → -었어요 (먹다 → 먹었어요, 마시다 → 마셨어요), 하다 → 했어요 (공부했어요). Simply put, add ㅆ and 어요 to the present form: 가요 → 갔어요, 먹어요 → 먹었어요.",
+          "zh": "选择方法和现在时一样（第5课）：元音 ㅏ、ㅗ → -았어요（가다 → 갔어요，보다 → 봤어요），其他 → -었어요（먹다 → 먹었어요，마시다 → 마셨어요），하다 → 했어요（공부했어요）。简单说就是在现在时上加 ㅆ어요：가요 → 갔어요，먹어요 → 먹었어요。",
+          "uz": "ㅏ, ㅗ → -았어요 (갔어요), boshqa → -었어요 (먹었어요), 하다 → 했어요.",
+          "tg": "ㅏ, ㅗ → -았어요 (갔어요), дигар → -었어요 (먹었어요), 하다 → 했어요."
+        },
+        "via": {
+          "ru": "В китайском прошлое видно по 了 и 过 или по слову 昨天, а глагол не меняется. В корейском прошлое всегда внутри глагола: 我昨天去了医院 → 어제 병원에 갔어요.",
+          "en": "In Chinese you see the past from 了, 过 or a word like 昨天, while the verb stays the same. In Korean the past is always inside the verb: 我昨天去了医院 → 어제 병원에 갔어요.",
+          "zh": "中文靠“了、过”或“昨天”表示过去，动词本身不变。韩语的过去时一定在动词里：我昨天去了医院 → 어제 병원에 갔어요。",
+          "uz": "我昨天去了医院 → 어제 병원에 갔어요.",
+          "tg": "我昨天去了医院 → 어제 병원에 갔어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. N이/가 아파요 — «болит»",
+          "en": "2. N이/가 아파요 — “… hurts”",
+          "zh": "2. N이/가 아파요 ——“……疼”",
+          "uz": "2. N이/가 아파요 — «… ogʻriydi»",
+          "tg": "2. N이/가 아파요 — «… дард мекунад»"
+        },
+        "body": {
+          "ru": "Что болит — с 이/가: 머리가 아파요 — болит голова, 배가 아파요 — живот, 목이 아파요 — горло. В 아프다 гласный ㅡ выпадает: 아프 + 아요 → 아파요. Так же 바쁘다 → 바빠요 (занят), 크다 → 커요 (урок 8). «Сильно» — 많이: 많이 아파요.",
+          "en": "The part that hurts takes 이/가: 머리가 아파요 (I have a headache), 배가 아파요 (stomach), 목이 아파요 (throat). In 아프다 the vowel ㅡ drops: 아프 + 아요 → 아파요. The same happens in 바쁘다 → 바빠요 (busy) and 크다 → 커요 (lesson 8). “A lot” is 많이: 많이 아파요.",
+          "zh": "哪儿疼用 이/가：머리가 아파요＝头疼，배가 아파요＝肚子疼，목이 아파요＝嗓子疼。아프다 的 ㅡ 会脱落：아프 + 아요 → 아파요。바쁘다 → 바빠요（忙）、크다 → 커요（第8课）也一样。“很”用 많이：많이 아파요。",
+          "uz": "Ogʻrigan joy — 이/가: 머리가 아파요. ㅡ tushadi: 아파요.",
+          "tg": "Ҷои дардманд — 이/가: 머리가 아파요. ㅡ меафтад: 아파요."
+        },
+        "via": {
+          "ru": "Как в китайском 我头疼: «голова — болит». 头 → 머리가, 疼 → 아파요. А «я заболел» — 我病了 → 아팠어요 / 아파요.",
+          "en": "Just like Chinese 我头疼: “head — hurts”. 头 → 머리가, 疼 → 아파요. “I’m sick” (我病了) → 아파요 / 아팠어요.",
+          "zh": "和中文“我头疼”一样，是“头—疼”的结构：头 → 머리가，疼 → 아파요。“我病了” → 아파요 / 아팠어요。",
+          "uz": "我头疼 → 머리가 아파요.",
+          "tg": "我头疼 → 머리가 아파요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. -(으)세요 — «пожалуйста, сделайте»",
+          "en": "3. -(으)세요 — “please do …”",
+          "zh": "3. -(으)세요 ——“请……”",
+          "uz": "3. -(으)세요 — «…ing, iltimos»",
+          "tg": "3. -(으)세요 — «лутфан, … кунед»"
+        },
+        "body": {
+          "ru": "Вежливая просьба или совет: основа на гласную + 세요 (쉬다 → 쉬세요 — отдохните, 가다 → 가세요 — идите), на согласную + 으세요 (앉다 → 앉으세요 — садитесь). Глагол 먹다 в вежливой просьбе особый: 드세요 — ешьте, принимайте (лекарство).",
+          "en": "A polite request or advice: a stem ending in a vowel + 세요 (쉬다 → 쉬세요, please rest; 가다 → 가세요, please go), a stem ending in a consonant + 으세요 (앉다 → 앉으세요, please sit). The verb 먹다 is special here: 드세요 = please eat, take (medicine).",
+          "zh": "礼貌的请求或建议：元音结尾的词干 + 세요（쉬다 → 쉬세요＝请休息，가다 → 가세요＝请走），辅音结尾 + 으세요（앉다 → 앉으세요＝请坐）。먹다 比较特殊：드세요＝请吃、请服（药）。",
+          "uz": "Unlidan keyin 세요 (쉬세요), undoshdan keyin 으세요 (앉으세요). 먹다 → 드세요.",
+          "tg": "Баъди садонок 세요 (쉬세요), баъди ҳамсадо 으세요 (앉으세요). 먹다 → 드세요."
+        },
+        "via": {
+          "ru": "Это 请 + глагол или «您……吧»: 请坐 → 앉으세요, 请您好好休息 → 푹 쉬세요. Знакомое 안녕히 가세요 из урока 1 — тоже -세요: «идите с миром».",
+          "en": "It is 请 + verb, or 您……吧: 请坐 → 앉으세요, 请您好好休息 → 푹 쉬세요. 안녕히 가세요 from lesson 1 is the same -세요: “go in peace”.",
+          "zh": "相当于“请……”“您……吧”：请坐 → 앉으세요，请您好好休息 → 푹 쉬세요。第1课的 안녕히 가세요 也是 -세요：“请慢走”。",
+          "uz": "请坐 → 앉으세요, 请好好休息 → 푹 쉬세요.",
+          "tg": "请坐 → 앉으세요, 请好好休息 → 푹 쉬세요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -지 마세요 — «не надо, не делайте»",
+          "en": "4. -지 마세요 — “please don’t …”",
+          "zh": "4. -지 마세요 ——“别……”",
+          "uz": "4. -지 마세요 — «…mang»",
+          "tg": "4. -지 마세요 — «накунед»"
+        },
+        "body": {
+          "ru": "Основа + 지 마세요: 걱정하다 → 걱정하지 마세요 — не волнуйтесь, 마시다 → 커피를 마시지 마세요 — не пейте кофе, 가다 → 가지 마세요 — не уходите. Форма одна для любых глаголов, гласные не меняются.",
+          "en": "Stem + 지 마세요: 걱정하다 → 걱정하지 마세요 (don’t worry), 마시다 → 커피를 마시지 마세요 (don’t drink coffee), 가다 → 가지 마세요 (don’t go). One form for all verbs; the vowels don’t change.",
+          "zh": "词干 + 지 마세요：걱정하다 → 걱정하지 마세요＝别担心，마시다 → 커피를 마시지 마세요＝别喝咖啡，가다 → 가지 마세요＝别走。所有动词都一样，元音不变。",
+          "uz": "Oʻzak + 지 마세요: 걱정하지 마세요, 마시지 마세요.",
+          "tg": "Асос + 지 마세요: 걱정하지 마세요, 마시지 마세요."
+        },
+        "via": {
+          "ru": "Это 别 / 不要: 别担心 → 걱정하지 마세요, 不要喝咖啡 → 커피를 마시지 마세요. Только «не» стоит в самом конце.",
+          "en": "It is 别 / 不要: 别担心 → 걱정하지 마세요, 不要喝咖啡 → 커피를 마시지 마세요. Only the “don’t” comes at the very end.",
+          "zh": "就是“别、不要”：别担心 → 걱정하지 마세요，不要喝咖啡 → 커피를 마시지 마세요。只是“别”放在最后。",
+          "uz": "别担心 → 걱정하지 마세요.",
+          "tg": "别担心 → 걱정하지 마세요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": [
+          "CMP4"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-았어요",
+          "examples": "갔어요 · 봤어요 · 아팠어요",
+          "label": {
+            "ru": "гласный ㅏ, ㅗ",
+            "en": "vowel ㅏ, ㅗ",
+            "zh": "元音 ㅏ、ㅗ",
+            "uz": "unli ㅏ, ㅗ",
+            "tg": "садоноки ㅏ, ㅗ"
+          }
+        },
+        {
+          "form": "-었어요",
+          "examples": "먹었어요 · 마셨어요 · 쉬었어요",
+          "label": {
+            "ru": "другие гласные",
+            "en": "other vowels",
+            "zh": "其他元音",
+            "uz": "boshqa unlilar",
+            "tg": "садонокҳои дигар"
+          }
+        },
+        {
+          "form": "했어요",
+          "examples": "공부했어요 · 전화했어요",
+          "label": {
+            "ru": "глаголы на 하다",
+            "en": "하다 verbs",
+            "zh": "하다 动词",
+            "uz": "하다 feʼllari",
+            "tg": "феълҳои 하다"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N이 아파요",
+          "examples": "목이 아파요 · 몸이 아파요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "有收音",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "N가 아파요",
+          "examples": "머리가 아파요 · 배가 아파요",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "无收音",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-세요",
+          "examples": "쉬세요 · 가세요 · 조심하세요",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-으세요",
+          "examples": "앉으세요 · 읽으세요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "드세요",
+          "examples": "약을 드세요 · 많이 드세요",
+          "label": {
+            "ru": "вежливое «ешьте»",
+            "en": "polite “eat”",
+            "zh": "礼貌的“吃”",
+            "uz": "muloyim «yeng»",
+            "tg": "боадабона «хӯред»"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-지 마세요",
+          "examples": "걱정하지 마세요 · 가지 마세요 · 마시지 마세요",
+          "label": {
+            "ru": "не делайте",
+            "en": "don’t",
+            "zh": "别……",
+            "uz": "…mang",
+            "tg": "накунед"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "我昨天去<mark>了</mark>医院。",
+        "ko": "저는 어제 병원에 <mark>갔어요</mark>.",
+        "order": "我 · 昨天 · 去了 · 医院 → 저는 · 어제 · 병원에 · 갔어요"
+      },
+      "CMP2": {
+        "zh": "我<mark>头</mark>疼。",
+        "ko": "<mark>머리가</mark> 아파요.",
+        "order": "头 · 疼 → 머리가 · 아파요"
+      },
+      "CMP4": {
+        "zh": "<mark>别</mark>担心。",
+        "ko": "걱정하지 <mark>마세요</mark>.",
+        "order": "别 · 担心 → 걱정하지 · 마세요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "어제 병원에 갔어요.",
+        "hanja": "어제 <em>病院</em>에 갔어요.",
+        "rom": "Eoje byeongwone gasseoyo.",
+        "tr": {
+          "ru": "Вчера я ходил в больницу.",
+          "en": "Yesterday I went to the hospital.",
+          "zh": "我昨天去了医院。",
+          "uz": "Kecha kasalxonaga bordim.",
+          "tg": "Дирӯз ба беморхона рафтам."
+        }
+      },
+      {
+        "ko": "감기에 걸렸어요. 열도 나요.",
+        "hanja": "<em>感氣</em>에 걸렸어요. <em>熱</em>도 나요.",
+        "rom": "Gamgie geollyeosseoyo. Yeoldo nayo.",
+        "tr": {
+          "ru": "Я простудился. И температура есть.",
+          "en": "I’ve caught a cold. I have a fever too.",
+          "zh": "我感冒了，还发烧。",
+          "uz": "Shamolladim. Isitmam ham bor.",
+          "tg": "Шамол хӯрдам. Таб ҳам дорам."
+        },
+        "note": {
+          "ru": "걸리다 — тот же глагол, что «занимает время» в уроке 9: болезнь «цепляется»",
+          "en": "걸리다 is the same verb as “take time” in lesson 9: an illness “catches” you",
+          "zh": "걸리다 和第9课“花时间”是同一个动词：病“挂”上了",
+          "uz": "걸리다 — 9-darsdagi feʼl",
+          "tg": "걸리다 — феъли дарси 9"
+        }
+      },
+      {
+        "ko": "머리가 아파요. 목도 아파요.",
+        "rom": "Meoriga apayo. Mokdo apayo.",
+        "tr": {
+          "ru": "Болит голова. И горло тоже.",
+          "en": "I have a headache. My throat hurts too.",
+          "zh": "头疼，嗓子也疼。",
+          "uz": "Boshim ogʻriyapti. Tomogʻim ham.",
+          "tg": "Сарам дард мекунад. Гулӯям ҳам."
+        }
+      },
+      {
+        "ko": "하루에 세 번 약을 드세요.",
+        "hanja": "하루에 세 <em>番</em> <em>藥</em>을 드세요.",
+        "rom": "Harue se beon yageul deuseyo.",
+        "tr": {
+          "ru": "Принимайте лекарство три раза в день.",
+          "en": "Take the medicine three times a day.",
+          "zh": "一天吃三次药。",
+          "uz": "Kuniga uch marta dori iching.",
+          "tg": "Рӯзе се бор дору хӯред."
+        },
+        "note": {
+          "ru": "하루에 세 번 — «три раза в день» (번 — раз)",
+          "en": "하루에 세 번 = three times a day (번 = time)",
+          "zh": "하루에 세 번＝一天三次（번＝次）",
+          "uz": "하루에 세 번 — kuniga uch marta",
+          "tg": "하루에 세 번 — рӯзе се бор"
+        }
+      },
+      {
+        "ko": "집에서 푹 쉬세요.",
+        "rom": "Jibeseo puk swiseyo.",
+        "tr": {
+          "ru": "Хорошенько отдохните дома.",
+          "en": "Get some good rest at home.",
+          "zh": "在家好好休息吧。",
+          "uz": "Uyda yaxshilab dam oling.",
+          "tg": "Дар хона хуб истироҳат кунед."
+        }
+      },
+      {
+        "ko": "걱정하지 마세요. 괜찮아요.",
+        "rom": "Geokjeonghaji maseyo. Gwaenchanayo.",
+        "tr": {
+          "ru": "Не волнуйтесь. Всё в порядке.",
+          "en": "Don’t worry. It’s fine.",
+          "zh": "别担心，没事。",
+          "uz": "Xavotir olmang. Hammasi joyida.",
+          "tg": "Ташвиш накашед. Ҳамааш хуб."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "어제 학교에 __.",
+        "options": [
+          "갔어요",
+          "가었어요"
+        ],
+        "answer": "갔어요",
+        "why": {
+          "ru": "가 + 았어요 → 갔어요",
+          "en": "가 + 았어요 → 갔어요",
+          "zh": "가 + 았어요 → 갔어요",
+          "uz": "가 + 았어요 → 갔어요",
+          "tg": "가 + 았어요 → 갔어요"
+        }
+      },
+      {
+        "question": "어제 약을 먹__.",
+        "options": [
+          "었어요",
+          "았어요"
+        ],
+        "answer": "었어요",
+        "why": {
+          "ru": "먹 — гласный ㅓ → -었어요",
+          "en": "먹 has ㅓ → -었어요",
+          "zh": "먹 的元音是 ㅓ → -었어요",
+          "uz": "먹 — ㅓ → -었어요",
+          "tg": "먹 — ㅓ → -었어요"
+        }
+      },
+      {
+        "question": "어제 도서관에서 공부__.",
+        "options": [
+          "했어요",
+          "하았어요"
+        ],
+        "answer": "했어요",
+        "why": {
+          "ru": "하다 → 했어요",
+          "en": "하다 → 했어요",
+          "zh": "하다 → 했어요",
+          "uz": "하다 → 했어요",
+          "tg": "하다 → 했어요"
+        }
+      },
+      {
+        "question": "머리__ 아파요.",
+        "options": [
+          "가",
+          "를"
+        ],
+        "answer": "가",
+        "why": {
+          "ru": "что болит → 이/가; 리 — гласная → 가",
+          "en": "what hurts → 이/가; 리 ends in a vowel → 가",
+          "zh": "哪儿疼 → 이/가；리 无收音 → 가",
+          "uz": "nima ogʻriydi → 가",
+          "tg": "чӣ дард мекунад → 가"
+        }
+      },
+      {
+        "question": "배가 많이 __.",
+        "options": [
+          "아파요",
+          "아프어요"
+        ],
+        "answer": "아파요",
+        "why": {
+          "ru": "ㅡ выпадает: 아프 + 아요 → 아파요",
+          "en": "ㅡ drops: 아프 + 아요 → 아파요",
+          "zh": "ㅡ 脱落：아프 + 아요 → 아파요",
+          "uz": "ㅡ tushadi → 아파요",
+          "tg": "ㅡ меафтад → 아파요"
+        }
+      },
+      {
+        "question": "집에서 푹 __.",
+        "options": [
+          "쉬세요",
+          "쉬으세요"
+        ],
+        "answer": "쉬세요",
+        "why": {
+          "ru": "쉬 — гласная → 세요",
+          "en": "쉬 ends in a vowel → 세요",
+          "zh": "쉬 无收音 → 세요",
+          "uz": "쉬 — unli → 세요",
+          "tg": "쉬 — садонок → 세요"
+        }
+      },
+      {
+        "question": "여기에 앉__.",
+        "options": [
+          "으세요",
+          "세요"
+        ],
+        "answer": "으세요",
+        "why": {
+          "ru": "앉 — согласная → 으세요",
+          "en": "앉 ends in a consonant → 으세요",
+          "zh": "앉 有收音 → 으세요",
+          "uz": "앉 — undosh → 으세요",
+          "tg": "앉 — ҳамсадо → 으세요"
+        }
+      },
+      {
+        "question": "걱정하__ 마세요.",
+        "options": [
+          "지",
+          "고"
+        ],
+        "answer": "지",
+        "why": {
+          "ru": "«не надо» → -지 마세요",
+          "en": "“don’t” → -지 마세요",
+          "zh": "“别” → -지 마세요",
+          "uz": "«…mang» → -지 마세요",
+          "tg": "«накунед» → -지 마세요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "어제 아침에 머리가 많이 아팠어요.",
+      "rom": "Eoje achime meoriga mani apasseoyo.",
+      "tr": {
+        "ru": "Вчера утром у меня сильно болела голова.",
+        "en": "Yesterday morning I had a bad headache.",
+        "zh": "昨天早上我头很疼。",
+        "uz": "Kecha ertalab boshim qattiq ogʻridi.",
+        "tg": "Дирӯз субҳ сарам сахт дард кард."
+      }
+    },
+    {
+      "ko": "열도 나고 기침도 했어요.",
+      "hanja": "<em>熱</em>도 나고 기침도 했어요.",
+      "rom": "Yeoldo nago gichimdo haesseoyo.",
+      "tr": {
+        "ru": "Была температура, и я кашлял.",
+        "en": "I had a fever and a cough.",
+        "zh": "还发烧、咳嗽。",
+        "uz": "Isitmam ham chiqdi, yoʻtaldim ham.",
+        "tg": "Таб ҳам дошт, сулфа ҳам кардам."
+      },
+      "note": {
+        "ru": "-고 здесь — «и» между двумя фактами",
+        "en": "Here -고 simply means “and” between two facts",
+        "zh": "这里 -고 表示并列“还……”",
+        "uz": "-고 — «va»",
+        "tg": "-고 — «ва»"
+      }
+    },
+    {
+      "ko": "그래서 학교에 안 갔어요.",
+      "hanja": "그래서 <em>學校</em>에 안 갔어요.",
+      "rom": "Geuraeseo hakgyoe an gasseoyo.",
+      "tr": {
+        "ru": "Поэтому в университет я не пошёл.",
+        "en": "So I didn’t go to university.",
+        "zh": "所以我没去学校。",
+        "uz": "Shuning uchun universitetga bormadim.",
+        "tg": "Барои ҳамин ба донишгоҳ нарафтам."
+      },
+      "note": {
+        "ru": "안 + прошедшее: 안 갔어요 — «не пошёл»",
+        "en": "안 + past: 안 갔어요 = didn’t go",
+        "zh": "안 + 过去时：안 갔어요＝没去",
+        "uz": "안 갔어요 — bormadim",
+        "tg": "안 갔어요 — нарафтам"
+      }
+    },
+    {
+      "ko": "오후에 집 근처 병원에 갔어요.",
+      "hanja": "<em>午後</em>에 집 <em>近處</em> <em>病院</em>에 갔어요.",
+      "rom": "Ohue jip geuncheo byeongwone gasseoyo.",
+      "tr": {
+        "ru": "Днём я сходил в больницу рядом с домом.",
+        "en": "In the afternoon I went to a clinic near my home.",
+        "zh": "下午去了家附近的医院。",
+        "uz": "Tushdan keyin uy yaqinidagi kasalxonaga bordim.",
+        "tg": "Баъд аз зӯҳр ба беморхонаи наздики хона рафтам."
+      }
+    },
+    {
+      "ko": "의사 선생님이 말했어요. \"감기예요. 약을 먹고 푹 쉬세요.\"",
+      "hanja": "<em>醫師</em> <em>先生</em>님이 말했어요. \"<em>感氣</em>예요. <em>藥</em>을 먹고 푹 쉬세요.\"",
+      "rom": "Uisa seonsaengnimi malhaesseoyo. \"Gamgiyeyo. Yageul meokgo puk swiseyo.\"",
+      "tr": {
+        "ru": "Врач сказал: «Это простуда. Примите лекарство и хорошенько отдохните».",
+        "en": "The doctor said, “It’s a cold. Take some medicine and get plenty of rest.”",
+        "zh": "医生说：“是感冒。吃药，好好休息。”",
+        "uz": "Shifokor dedi: «Shamollash. Dori ichib, yaxshilab dam oling».",
+        "tg": "Духтур гуфт: «Шамолхӯрӣ. Дору хӯрда, хуб истироҳат кунед»."
+      },
+      "note": {
+        "ru": "말했어요 — «сказал» (말하다)",
+        "en": "말했어요 = said (말하다)",
+        "zh": "말했어요＝说了（말하다）",
+        "uz": "말했어요 — dedi",
+        "tg": "말했어요 — гуфт"
+      }
+    },
+    {
+      "ko": "약국에서 약을 사고 집에 왔어요.",
+      "hanja": "<em>藥局</em>에서 <em>藥</em>을 사고 집에 왔어요.",
+      "rom": "Yakgugeseo yageul sago jibe wasseoyo.",
+      "tr": {
+        "ru": "Я купил лекарство в аптеке и пришёл домой.",
+        "en": "I bought medicine at the pharmacy and came home.",
+        "zh": "在药店买了药就回家了。",
+        "uz": "Dorixonadan dori olib, uyga keldim.",
+        "tg": "Аз дорухона дору харида, ба хона омадам."
+      },
+      "note": {
+        "ru": "왔어요 — «пришёл» (오다 → 와요 → 왔어요)",
+        "en": "왔어요 = came (오다 → 와요 → 왔어요)",
+        "zh": "왔어요＝来了（오다 → 와요 → 왔어요）",
+        "uz": "왔어요 — keldim",
+        "tg": "왔어요 — омадам"
+      }
+    },
+    {
+      "ko": "저녁에 민준 씨가 전화했어요.",
+      "hanja": "저녁에 민준 <em>氏</em>가 <em>電話</em>했어요.",
+      "rom": "Jeonyeoge Minjun ssiga jeonhwahaesseoyo.",
+      "tr": {
+        "ru": "Вечером позвонил Минджун.",
+        "en": "In the evening Minjun called.",
+        "zh": "晚上民俊给我打了电话。",
+        "uz": "Kechqurun Minjun qoʻngʻiroq qildi.",
+        "tg": "Бегоҳ Минҷун занг зад."
+      },
+      "note": {
+        "ru": "전화 (電話) — телефон; 전화해요 — звоню",
+        "en": "전화 (電話) = phone; 전화해요 = I call",
+        "zh": "전화（電話）＝电话；전화해요＝打电话",
+        "uz": "전화 — telefon",
+        "tg": "전화 — телефон"
+      }
+    },
+    {
+      "ko": "오늘은 많이 괜찮아요. 하지만 아직 조금 피곤해요.",
+      "hanja": "오늘은 많이 괜찮아요. 하지만 아직 조금 <em>疲困</em>해요.",
+      "rom": "Oneureun mani gwaenchanayo. Hajiman ajik jogeum pigonhaeyo.",
+      "tr": {
+        "ru": "Сегодня мне намного лучше. Но я ещё немного уставший.",
+        "en": "Today I’m much better. But I’m still a bit tired.",
+        "zh": "今天好多了，但还有点儿累。",
+        "uz": "Bugun ancha yaxshiman. Lekin hali biroz charchaganman.",
+        "tg": "Имрӯз хеле беҳтарам. Аммо ҳоло каме хастаам."
+      },
+      "note": {
+        "ru": "아직 — «ещё, пока»",
+        "en": "아직 = still, yet",
+        "zh": "아직＝还",
+        "uz": "아직 — hali",
+        "tg": "아직 — ҳоло"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "여보세요? 리웨이 씨, 오늘 학교에 안 갔어요?",
+        "hanja": "여보세요? 리웨이 <em>氏</em>, 오늘 <em>學校</em>에 안 갔어요?",
+        "rom": "Yeoboseyo? Riwei ssi, oneul hakgyoe an gasseoyo?",
+        "tr": {
+          "ru": "Алло? Ли Вэй, вы сегодня не ходили в университет?",
+          "en": "Hello? Li Wei, didn’t you go to university today?",
+          "zh": "喂？李伟，你今天没去学校吗？",
+          "uz": "Allo? Li Vey, bugun universitetga bormadingizmi?",
+          "tg": "Алло? Ли Вей, имрӯз ба донишгоҳ нарафтед?"
+        },
+        "note": {
+          "ru": "여보세요 — «алло»",
+          "en": "여보세요 = hello (on the phone)",
+          "zh": "여보세요＝喂（打电话）",
+          "uz": "여보세요 — allo",
+          "tg": "여보세요 — алло"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네… 감기에 걸렸어요. 어제부터 머리가 아파요.",
+        "hanja": "네… <em>感氣</em>에 걸렸어요. 어제부터 머리가 아파요.",
+        "rom": "Ne… gamgie geollyeosseoyo. Eojebuteo meoriga apayo.",
+        "tr": {
+          "ru": "Да… Я простудился. Со вчерашнего дня болит голова.",
+          "en": "No… I caught a cold. I’ve had a headache since yesterday.",
+          "zh": "嗯……我感冒了，从昨天开始头疼。",
+          "uz": "Ha… Shamolladim. Kechadan beri boshim ogʻriyapti.",
+          "tg": "Ҳа… Шамол хӯрдам. Аз дирӯз сарам дард мекунад."
+        },
+        "note": {
+          "ru": "네 здесь — «да, верно, не ходил»; 어제부터 — «со вчерашнего дня»",
+          "en": "네 here means “right, I didn’t”; 어제부터 = since yesterday",
+          "zh": "这里 네 表示“对，没去”；어제부터＝从昨天开始",
+          "uz": "어제부터 — kechadan beri",
+          "tg": "어제부터 — аз дирӯз"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아이고! 열도 있어요?",
+        "hanja": "아이고! <em>熱</em>도 있어요?",
+        "rom": "Aigo! Yeoldo isseoyo?",
+        "tr": {
+          "ru": "Ой-ой! А температура есть?",
+          "en": "Oh no! Do you have a fever too?",
+          "zh": "哎呀！也发烧吗？",
+          "uz": "Voy! Isitma ham bormi?",
+          "tg": "Вой! Таб ҳам ҳаст?"
+        },
+        "note": {
+          "ru": "아이고 — «ой, ах» (сочувствие, удивление)",
+          "en": "아이고 = oh dear (sympathy, surprise)",
+          "zh": "아이고＝哎呀",
+          "uz": "아이고 — voy",
+          "tg": "아이고 — вой"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아침에는 열이 많이 났어요. 지금은 조금 괜찮아요.",
+        "hanja": "아침에는 <em>熱</em>이 많이 났어요. <em>只今</em>은 조금 괜찮아요.",
+        "rom": "Achimeneun yeori mani nasseoyo. Jigeumeun jogeum gwaenchanayo.",
+        "tr": {
+          "ru": "Утром была высокая температура. Сейчас немного получше.",
+          "en": "In the morning I had a high fever. Now I’m a bit better.",
+          "zh": "早上烧得很厉害，现在好一点儿了。",
+          "uz": "Ertalab isitmam baland edi. Hozir biroz yaxshi.",
+          "tg": "Субҳ таби баланд дошт. Ҳоло каме беҳтар."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "병원에 갔어요?",
+        "hanja": "<em>病院</em>에 갔어요?",
+        "rom": "Byeongwone gasseoyo?",
+        "tr": {
+          "ru": "В больницу ходили?",
+          "en": "Did you go to the doctor?",
+          "zh": "去医院了吗？",
+          "uz": "Kasalxonaga bordingizmi?",
+          "tg": "Ба беморхона рафтед?"
+        },
+        "note": {
+          "ru": "병원 — и больница, и клиника, и поликлиника",
+          "en": "병원 covers hospitals and clinics",
+          "zh": "병원 指医院和诊所",
+          "uz": "병원 — kasalxona, klinika",
+          "tg": "병원 — беморхона, клиника"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 오후에 갔어요. 주사도 맞았어요.",
+        "hanja": "네, <em>午後</em>에 갔어요. <em>注射</em>도 맞았어요.",
+        "rom": "Ne, ohue gasseoyo. Jusado majasseoyo.",
+        "tr": {
+          "ru": "Да, днём сходил. Даже укол сделали.",
+          "en": "Yes, I went in the afternoon. I even got a shot.",
+          "zh": "去了，下午去的，还打了针。",
+          "uz": "Ha, tushdan keyin bordim. Ukol ham oldim.",
+          "tg": "Ҳа, баъд аз зӯҳр рафтам. Сӯзандору ҳам гирифтам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "약은 먹었어요?",
+        "hanja": "<em>藥</em>은 먹었어요?",
+        "rom": "Yageun meogeosseoyo?",
+        "tr": {
+          "ru": "А лекарство пили?",
+          "en": "Have you taken your medicine?",
+          "zh": "吃药了吗？",
+          "uz": "Dori ichdingizmi?",
+          "tg": "Дору хӯрдед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 약국에서 약을 샀어요. 하루에 세 번 먹어요.",
+        "hanja": "네, <em>藥局</em>에서 <em>藥</em>을 샀어요. 하루에 세 <em>番</em> 먹어요.",
+        "rom": "Ne, yakgugeseo yageul sasseoyo. Harue se beon meogeoyo.",
+        "tr": {
+          "ru": "Да, купил в аптеке. Пью три раза в день.",
+          "en": "Yes, I bought it at the pharmacy. I take it three times a day.",
+          "zh": "吃了，在药店买的，一天吃三次。",
+          "uz": "Ha, dorixonadan oldim. Kuniga uch marta ichaman.",
+          "tg": "Ҳа, аз дорухона харидам. Рӯзе се бор мехӯрам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "오늘은 공부하지 마세요. 집에서 푹 쉬세요.",
+        "hanja": "오늘은 <em>工夫</em>하지 마세요. 집에서 푹 쉬세요.",
+        "rom": "Oneureun gongbuhaji maseyo. Jibeseo puk swiseyo.",
+        "tr": {
+          "ru": "Сегодня не занимайтесь. Отдыхайте дома как следует.",
+          "en": "Don’t study today. Get some proper rest at home.",
+          "zh": "今天别学习了，在家好好休息。",
+          "uz": "Bugun dars qilmang. Uyda yaxshilab dam oling.",
+          "tg": "Имрӯз дарс нахонед. Дар хона хуб истироҳат кунед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하지만 내일 시험이 있어요…",
+        "hanja": "하지만 <em>來日</em> <em>試驗</em>이 있어요…",
+        "rom": "Hajiman naeil siheomi isseoyo…",
+        "tr": {
+          "ru": "Но завтра у меня экзамен…",
+          "en": "But I have an exam tomorrow…",
+          "zh": "可是明天有考试……",
+          "uz": "Lekin ertaga imtihonim bor…",
+          "tg": "Аммо фардо имтиҳон дорам…"
+        },
+        "note": {
+          "ru": "⚠ 시험 (試驗) — «экзамен»; в кит. 试验 — «эксперимент», а экзамен — 考试",
+          "en": "⚠ 시험 (試驗) = exam; in Chinese 试验 means “experiment” — an exam is 考试",
+          "zh": "⚠ 시험（試驗）＝考试；中文“试验”是实验的意思",
+          "uz": "⚠ 시험 — imtihon",
+          "tg": "⚠ 시험 — имтиҳон"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "건강이 제일 중요해요! 걱정하지 마세요.",
+        "hanja": "<em>健康</em>이 <em>第一</em> <em>重要</em>해요! 걱정하지 마세요.",
+        "rom": "Geongangi jeil jungyohaeyo! Geokjeonghaji maseyo.",
+        "tr": {
+          "ru": "Здоровье важнее всего! Не волнуйтесь.",
+          "en": "Health comes first! Don’t worry.",
+          "zh": "健康最重要！别担心。",
+          "uz": "Salomatlik eng muhim! Xavotir olmang.",
+          "tg": "Саломатӣ аз ҳама муҳим! Ташвиш накашед."
+        },
+        "note": {
+          "ru": "제일 (第一) — «самый»; 중요해요 (重要) — «важно»",
+          "en": "제일 (第一) = most; 중요해요 (重要) = important",
+          "zh": "제일（第一）＝最；중요해요（重要）＝重要",
+          "uz": "제일 — eng; 중요해요 — muhim",
+          "tg": "제일 — аз ҳама; 중요해요 — муҳим"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 알겠어요. 오늘은 일찍 잘게요.",
+        "rom": "Ne, algesseoyo. Oneureun iljjik jalgeyo.",
+        "tr": {
+          "ru": "Хорошо, понял. Сегодня лягу пораньше.",
+          "en": "OK, got it. I’ll go to bed early tonight.",
+          "zh": "好，知道了。今天我早点儿睡。",
+          "uz": "Xoʻp, tushundim. Bugun erta yotaman.",
+          "tg": "Хуб, фаҳмидам. Имрӯз барвақт мехобам."
+        },
+        "note": {
+          "ru": "일찍 — «рано»; 잘게요 — «лягу спать» (-ㄹ게요, урок 5)",
+          "en": "일찍 = early; 잘게요 = I’ll sleep (-ㄹ게요, lesson 5)",
+          "zh": "일찍＝早；잘게요＝我会睡（-ㄹ게요，第5课）",
+          "uz": "일찍 — erta",
+          "tg": "일찍 — барвақт"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 몸 조심하세요! 내일 또 전화할게요.",
+        "hanja": "좋아요. 몸 <em>操心</em>하세요! <em>來日</em> 또 <em>電話</em>할게요.",
+        "rom": "Joayo. Mom josimhaseyo! Naeil tto jeonhwahalgeyo.",
+        "tr": {
+          "ru": "Вот и хорошо. Берегите себя! Завтра ещё позвоню.",
+          "en": "Good. Take care of yourself! I’ll call again tomorrow.",
+          "zh": "好。保重身体！明天我再给你打电话。",
+          "uz": "Yaxshi. Oʻzingizni asrang! Ertaga yana qoʻngʻiroq qilaman.",
+          "tg": "Хуб. Худро нигоҳ доред! Фардо боз занг мезанам."
+        },
+        "note": {
+          "ru": "몸 조심하세요 — «берегите себя»; 또 — «снова»",
+          "en": "몸 조심하세요 = take care; 또 = again",
+          "zh": "몸 조심하세요＝保重；또＝又、再",
+          "uz": "또 — yana",
+          "tg": "또 — боз"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "吃药 · 약을 먹어요",
+    "fact": {
+      "ru": "Как и в китайском, в корейском лекарство «едят»: 吃药 — 약을 먹어요. А вот 試驗 разошлось: в Корее 시험 — это экзамен, а в Китае 试验 — эксперимент. Так что если кореец говорит, что у него завтра 시험, он не в лаборатории, а за партой.",
+      "en": "As in Chinese, Korean “eats” medicine: 吃药 → 약을 먹어요. But 試驗 went separate ways: in Korea 시험 is an exam, while in China 试验 is an experiment. So when a Korean says they have a 시험 tomorrow, they mean a desk, not a lab.",
+      "zh": "和中文一样，韩语也说“吃药”：약을 먹어요。但“試驗”意思分开了：韩语 시험 是考试，中文“试验”是实验。韩国朋友说明天有 시험，是要去考场，不是去实验室。",
+      "uz": "Xitoychadagidek, koreyschada ham dorini «yeyishadi»: 약을 먹어요. 시험 — imtihon, xitoycha 试验 — tajriba.",
+      "tg": "Мисли чинӣ, дар кореягӣ дору «мехӯранд»: 약을 먹어요. 시험 — имтиҳон, чинӣ 试验 — таҷриба."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, как вы болели. Шаблоны: {body}이/가 아파요 — 머리가 아파요, болит голова; 어제 {place}에 갔어요 — 어제 병원에 갔어요, вчера ходил в больницу; {action}지 마세요 — 걱정하지 마세요, не волнуйтесь.",
+      "en": "Describe a time you were ill. Patterns: {body}이/가 아파요 — 머리가 아파요, I have a headache; 어제 {place}에 갔어요 — 어제 병원에 갔어요, yesterday I went to the hospital; {action}지 마세요 — 걱정하지 마세요, don’t worry.",
+      "zh": "说说你生病的经历。句型：{body}이/가 아파요 —— 머리가 아파요，头疼；어제 {place}에 갔어요 —— 어제 병원에 갔어요，昨天去了医院；{action}지 마세요 —— 걱정하지 마세요，别担心。",
+      "uz": "Kasal boʻlganingizni aytib bering. Andozalar: {body}이/가 아파요 — 머리가 아파요; 어제 {place}에 갔어요 — 어제 병원에 갔어요; {action}지 마세요 — 걱정하지 마세요.",
+      "tg": "Чӣ тавр бемор шуданатонро нақл кунед. Қолибҳо: {body}이/가 아파요 — 머리가 아파요; 어제 {place}에 갔어요 — 어제 병원에 갔어요; {action}지 마세요 — 걱정하지 마세요."
+    },
+    "summary": [
+      {
+        "ru": "Называть части тела и симптомы: 머리, 배, 목, 감기, 열, 기침",
+        "en": "Name body parts and symptoms: 머리, 배, 목, 감기, 열, 기침",
+        "zh": "说出身体部位和症状：머리、배、목、감기、열、기침",
+        "uz": "Tana va alomatlar: 머리, 배, 목, 감기, 열, 기침",
+        "tg": "Бадан ва аломатҳо: 머리, 배, 목, 감기, 열, 기침"
+      },
+      {
+        "ru": "Говорить о прошлом: 갔어요, 먹었어요, 했어요",
+        "en": "Talk about the past: 갔어요, 먹었어요, 했어요",
+        "zh": "说过去的事：갔어요、먹었어요、했어요",
+        "uz": "Oʻtgan zamon: 갔어요, 먹었어요, 했어요",
+        "tg": "Замони гузашта: 갔어요, 먹었어요, 했어요"
+      },
+      {
+        "ru": "Говорить, что болит: {body}이/가 아파요",
+        "en": "Say what hurts: {body}이/가 아파요",
+        "zh": "说哪儿疼：{body}이/가 아파요",
+        "uz": "Nima ogʻriydi: {body}이/가 아파요",
+        "tg": "Чӣ дард мекунад: {body}이/가 아파요"
+      },
+      {
+        "ru": "Советовать и запрещать: 푹 쉬세요, 걱정하지 마세요",
+        "en": "Give advice and say “don’t”: 푹 쉬세요, 걱정하지 마세요",
+        "zh": "建议和劝阻：푹 쉬세요、걱정하지 마세요",
+        "uz": "Maslahat: 푹 쉬세요, 걱정하지 마세요",
+        "tg": "Маслиҳат: 푹 쉬세요, 걱정하지 마세요"
+      }
+    ]
+  }
+}

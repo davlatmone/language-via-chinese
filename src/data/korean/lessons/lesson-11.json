@@ -1,0 +1,1594 @@
+{
+  "id": "lesson-11",
+  "slug": "lesson-11",
+  "number": 11,
+  "status": "ready",
+  "hz": "趣味",
+  "title": {
+    "ru": "Урок 11. Погода и хобби",
+    "en": "Lesson 11. Weather and hobbies",
+    "zh": "第11课 · 天气与爱好",
+    "uz": "11-dars. Ob-havo va qiziqishlar",
+    "tg": "Дарси 11. Обу ҳаво ва шавқҳо"
+  },
+  "subtitle": {
+    "ru": "Поговорить о погоде и временах года, рассказать о хобби и планах. 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Talk about the weather and seasons, your hobbies and your plans. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "聊天气和季节，说说爱好和计划。20个单词、4个语法、课文和对话。",
+    "uz": "Ob-havo, fasllar, qiziqishlar va rejalar haqida gapirish. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Дар бораи обу ҳаво, фаслҳо, шавқҳо ва нақшаҳо гап задан. 20 калима, 4 мавзӯи грамматикӣ, матн ва гуфтугӯ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 10 и звуки",
+      "en": "Review of lesson 10 and sounds",
+      "zh": "复习第10课 · 发音规律",
+      "uz": "10-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 10 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄹ 거예요, ㅂ → 워, -는 것, -지만",
+      "en": "Grammar: -(으)ㄹ 거예요, ㅂ → 워, -는 것, -지만",
+      "zh": "语法：-(으)ㄹ 거예요、ㅂ → 워、-는 것、-지만",
+      "uz": "Grammatika: -(으)ㄹ 거예요, ㅂ → 워, -는 것, -지만",
+      "tg": "Грамматика: -(으)ㄹ 거예요, ㅂ → 워, -는 것, -지만"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 10: прошедшее время, «болит» и советы. Потом правила звуков для слогов на y-, -iao и yu.",
+      "en": "Recall lesson 10: the past tense, “it hurts” and advice. Then sound rules for syllables with y-, -iao and yu.",
+      "zh": "复习第10课：过去时、“疼”和建议。再学 y-、-iao、yu 开头的字的规律。",
+      "uz": "10-darsni eslang: oʻtgan zamon, «ogʻriydi» va maslahat. Keyin y-, -iao, yu qoidalari.",
+      "tg": "Дарси 10-ро ёд кунед: замони гузашта, «дард мекунад» ва маслиҳат. Баъд қоидаҳои y-, -iao, yu."
+    },
+    "words": {
+      "ru": "20 слов о погоде, сезонах и увлечениях. Ложные друзья: 趣味, 映畫 и 水泳 — по-китайски хобби, кино и плавание называются иначе.",
+      "en": "20 words about weather, seasons and pastimes. False friends: 趣味, 映畫 and 水泳 — Chinese has other words for hobby, film and swimming.",
+      "zh": "20个关于天气、季节和爱好的词。假朋友：趣味、映畫、水泳——中文的“爱好、电影、游泳”说法不同。",
+      "uz": "Ob-havo, fasllar va qiziqishlar haqida 20 soʻz. Soxta doʻstlar: 趣味, 映畫, 水泳.",
+      "tg": "20 калима дар бораи обу ҳаво, фаслҳо ва шавқҳо. Дӯстони бардурӯғ: 趣味, 映畫, 水泳."
+    },
+    "gram": {
+      "ru": "Будущее время, «холодно / жарко» с хитрой ㅂ, «люблю делать» и «но» — и вы сможете строить планы на выходные.",
+      "en": "The future tense, “cold / hot” with a tricky ㅂ, “I like doing” and “but” — enough to make weekend plans.",
+      "zh": "将来时、带“调皮”ㅂ 的“冷/热”、“喜欢做……”和“但是”，学完就能安排周末了。",
+      "uz": "Kelasi zamon, ㅂ bilan «sovuq / issiq», «…ni yoqtiraman» va «lekin».",
+      "tg": "Замони оянда, «хунук / гарм» бо ㅂ, «… карданро дӯст медорам» ва «аммо»."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о корейских временах года и своём хобби. Найдите все -(으)ㄹ 거예요 и -지만.",
+      "en": "Li Wei talks about the Korean seasons and his hobby. Find every -(으)ㄹ 거예요 and -지만.",
+      "zh": "李伟介绍韩国的四季和自己的爱好。找出所有的 -(으)ㄹ 거예요 和 -지만。",
+      "uz": "Li Vey Koreya fasllari va qiziqishi haqida gapiradi. -(으)ㄹ 거예요 va -지만 ni toping.",
+      "tg": "Ли Вей дар бораи фаслҳои Корея ва шавқи худ нақл мекунад. -(으)ㄹ 거예요 ва -지만-ро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун и Ли Вэй смотрят прогноз погоды, договариваются о походе в горы и говорят о хобби. Послушайте, затем сыграйте роль.",
+      "en": "Minjun and Li Wei check the forecast, plan a hike and talk about hobbies. Listen, then play a role.",
+      "zh": "民俊和李伟看天气预报，约好去爬山，还聊起了爱好。先听，再选一个角色。",
+      "uz": "Minjun va Li Vey ob-havoni koʻrib, toqqa chiqishni rejalashtiradi va qiziqishlar haqida gaplashadi.",
+      "tg": "Минҷун ва Ли Вей обу ҳаворо дида, ба кӯҳ рафтанро нақша мекунанд ва дар бораи шавқҳо гап мезананд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Вчера я ходил в больницу.»",
+        "en": "“Yesterday I went to the hospital.”",
+        "zh": "“我昨天去了医院。”",
+        "uz": "«Kecha kasalxonaga bordim.»",
+        "tg": "«Дирӯз ба беморхона рафтам.»"
+      },
+      "options": [
+        "어제 병원에 갔어요.",
+        "어제 병원에 가었어요.",
+        "어제 병원에 가요었어요."
+      ],
+      "answer": "어제 병원에 갔어요.",
+      "why": {
+        "ru": "가 + 았어요 → 갔어요",
+        "en": "가 + 았어요 → 갔어요",
+        "zh": "가 + 았어요 → 갔어요",
+        "uz": "가 + 았어요 → 갔어요",
+        "tg": "가 + 았어요 → 갔어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Болит голова.»",
+        "en": "“I have a headache.”",
+        "zh": "“头疼。”",
+        "uz": "«Boshim ogʻriyapti.»",
+        "tg": "«Сарам дард мекунад.»"
+      },
+      "options": [
+        "머리가 아파요.",
+        "머리를 아파요.",
+        "머리가 아프어요."
+      ],
+      "answer": "머리가 아파요.",
+      "why": {
+        "ru": "что болит → 이/가; 아프 + 아요 → 아파요",
+        "en": "what hurts → 이/가; 아프 + 아요 → 아파요",
+        "zh": "哪儿疼 → 이/가；아프 + 아요 → 아파요",
+        "uz": "가; 아파요",
+        "tg": "가; 아파요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Хорошенько отдохните.»",
+        "en": "“Get some good rest.”",
+        "zh": "“好好休息。”",
+        "uz": "«Yaxshilab dam oling.»",
+        "tg": "«Хуб истироҳат кунед.»"
+      },
+      "options": [
+        "푹 쉬세요.",
+        "푹 쉬으세요.",
+        "푹 쉬지 마세요."
+      ],
+      "answer": "푹 쉬세요.",
+      "why": {
+        "ru": "쉬 — гласная → 세요",
+        "en": "쉬 ends in a vowel → 세요",
+        "zh": "쉬 无收音 → 세요",
+        "uz": "쉬 → 세요",
+        "tg": "쉬 → 세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Не волнуйтесь.»",
+        "en": "“Don’t worry.”",
+        "zh": "“别担心。”",
+        "uz": "«Xavotir olmang.»",
+        "tg": "«Ташвиш накашед.»"
+      },
+      "options": [
+        "걱정하지 마세요.",
+        "걱정하고 마세요.",
+        "걱정 안 마세요."
+      ],
+      "answer": "걱정하지 마세요.",
+      "why": {
+        "ru": "«не надо» → -지 마세요",
+        "en": "“don’t” → -지 마세요",
+        "zh": "“别” → -지 마세요",
+        "uz": "-지 마세요",
+        "tg": "-지 마세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«экзамен»",
+        "en": "“exam”",
+        "zh": "“考试”",
+        "uz": "«imtihon»",
+        "tg": "«имтиҳон»"
+      },
+      "options": [
+        "시험",
+        "실험",
+        "시간"
+      ],
+      "answer": "시험",
+      "why": {
+        "ru": "試驗 → 시험 — экзамен ⚠; 실험 (實驗) — эксперимент",
+        "en": "試驗 → 시험 = exam ⚠; 실험 (實驗) = experiment",
+        "zh": "試驗 → 시험＝考试 ⚠；실험（實驗）＝实验",
+        "uz": "試驗 → 시험 ⚠",
+        "tg": "試驗 → 시험 ⚠"
+      }
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "y- → ㅇ",
+      "examples": [
+        {
+          "hanja": "音",
+          "pinyin": "yīn",
+          "hangul": "음"
+        },
+        {
+          "hanja": "遊",
+          "pinyin": "yóu",
+          "hangul": "유"
+        }
+      ]
+    },
+    {
+      "rule": "-iao → ㅛ (yo)",
+      "examples": [
+        {
+          "hanja": "料",
+          "pinyin": "liào",
+          "hangul": "료"
+        },
+        {
+          "hanja": "校",
+          "pinyin": "xiào",
+          "hangul": "교"
+        }
+      ]
+    },
+    {
+      "rule": "yu, -ü → 우 / 운",
+      "examples": [
+        {
+          "hanja": "雨",
+          "pinyin": "yǔ",
+          "hangul": "우"
+        },
+        {
+          "hanja": "雲",
+          "pinyin": "yún",
+          "hangul": "운"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "映",
+      "pinyin": "yìng",
+      "answer": "영",
+      "options": [
+        "양",
+        "영",
+        "앙"
+      ]
+    },
+    {
+      "hanja": "季",
+      "pinyin": "jì",
+      "answer": "계",
+      "options": [
+        "계",
+        "기",
+        "지"
+      ]
+    },
+    {
+      "hanja": "節",
+      "pinyin": "jié",
+      "answer": "절",
+      "options": [
+        "제",
+        "결",
+        "절"
+      ]
+    },
+    {
+      "hanja": "夏",
+      "pinyin": "xià",
+      "answer": "하",
+      "options": [
+        "하",
+        "사",
+        "가"
+      ]
+    },
+    {
+      "hanja": "泳",
+      "pinyin": "yǒng",
+      "answer": "영",
+      "options": [
+        "용",
+        "영",
+        "양"
+      ]
+    },
+    {
+      "hanja": "趣",
+      "pinyin": "qù",
+      "answer": "취",
+      "options": [
+        "추",
+        "쥐",
+        "취"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "날씨",
+      "rom": "nalssi",
+      "meaning": {
+        "ru": "погода",
+        "en": "weather",
+        "zh": "天气",
+        "uz": "ob-havo",
+        "tg": "обу ҳаво"
+      },
+      "note": {
+        "ru": "날씨가 어때요? — какая погода?",
+        "en": "날씨가 어때요? = What’s the weather like?",
+        "zh": "날씨가 어때요?＝天气怎么样？",
+        "uz": "날씨가 어때요? — havo qanday?",
+        "tg": "날씨가 어때요? — ҳаво чӣ хел?"
+      }
+    },
+    {
+      "ko": "계절",
+      "rom": "gyejeol",
+      "trad": "季節",
+      "simp": "季节",
+      "pinyin": "jìjié",
+      "meaning": {
+        "ru": "время года, сезон",
+        "en": "season",
+        "zh": "季节",
+        "uz": "fasl",
+        "tg": "фасл"
+      },
+      "note": {
+        "ru": "사계절 (四季節) — четыре времени года",
+        "en": "사계절 (四季節) = the four seasons",
+        "zh": "사계절（四季節）＝四季",
+        "uz": "사계절 — toʻrt fasl",
+        "tg": "사계절 — чор фасл"
+      }
+    },
+    {
+      "ko": "봄",
+      "rom": "bom",
+      "meaning": {
+        "ru": "весна",
+        "en": "spring",
+        "zh": "春天",
+        "uz": "bahor",
+        "tg": "баҳор"
+      }
+    },
+    {
+      "ko": "여름",
+      "rom": "yeoreum",
+      "meaning": {
+        "ru": "лето",
+        "en": "summer",
+        "zh": "夏天",
+        "uz": "yoz",
+        "tg": "тобистон"
+      }
+    },
+    {
+      "ko": "가을",
+      "rom": "gaeul",
+      "meaning": {
+        "ru": "осень",
+        "en": "autumn",
+        "zh": "秋天",
+        "uz": "kuz",
+        "tg": "тирамоҳ"
+      }
+    },
+    {
+      "ko": "겨울",
+      "rom": "gyeoul",
+      "meaning": {
+        "ru": "зима",
+        "en": "winter",
+        "zh": "冬天",
+        "uz": "qish",
+        "tg": "зимистон"
+      }
+    },
+    {
+      "ko": "비",
+      "rom": "bi",
+      "meaning": {
+        "ru": "дождь",
+        "en": "rain",
+        "zh": "雨",
+        "uz": "yomgʻir",
+        "tg": "борон"
+      },
+      "note": {
+        "ru": "비가 와요 — идёт дождь (букв. «дождь приходит»)",
+        "en": "비가 와요 = it’s raining (lit. “rain comes”)",
+        "zh": "비가 와요＝下雨（字面“雨来”）",
+        "uz": "비가 와요 — yomgʻir yogʻyapti",
+        "tg": "비가 와요 — борон меборад"
+      }
+    },
+    {
+      "ko": "눈",
+      "rom": "nun",
+      "meaning": {
+        "ru": "снег; глаз",
+        "en": "snow; eye",
+        "zh": "雪；眼睛",
+        "uz": "qor; koʻz",
+        "tg": "барф; чашм"
+      },
+      "note": {
+        "ru": "눈이 와요 — идёт снег",
+        "en": "눈이 와요 = it’s snowing",
+        "zh": "눈이 와요＝下雪",
+        "uz": "눈이 와요 — qor yogʻyapti",
+        "tg": "눈이 와요 — барф меборад"
+      }
+    },
+    {
+      "ko": "춥다",
+      "rom": "chupda",
+      "meaning": {
+        "ru": "холодный (о погоде)",
+        "en": "cold (weather)",
+        "zh": "冷",
+        "uz": "sovuq",
+        "tg": "хунук"
+      },
+      "note": {
+        "ru": "→ 추워요 (ㅂ → 워)",
+        "en": "→ 추워요 (ㅂ → 워)",
+        "zh": "→ 추워요（ㅂ → 워）",
+        "uz": "→ 추워요",
+        "tg": "→ 추워요"
+      }
+    },
+    {
+      "ko": "덥다",
+      "rom": "deopda",
+      "meaning": {
+        "ru": "жаркий",
+        "en": "hot (weather)",
+        "zh": "热",
+        "uz": "issiq",
+        "tg": "гарм"
+      },
+      "note": {
+        "ru": "→ 더워요 (ㅂ → 워)",
+        "en": "→ 더워요 (ㅂ → 워)",
+        "zh": "→ 더워요（ㅂ → 워）",
+        "uz": "→ 더워요",
+        "tg": "→ 더워요"
+      }
+    },
+    {
+      "ko": "따뜻하다",
+      "rom": "ttatteuthada",
+      "meaning": {
+        "ru": "тёплый",
+        "en": "warm",
+        "zh": "暖和",
+        "uz": "iliq",
+        "tg": "гарм, мулоим"
+      },
+      "note": {
+        "ru": "→ 따뜻해요 [따뜨태요]",
+        "en": "→ 따뜻해요 [따뜨태요]",
+        "zh": "→ 따뜻해요 [따뜨태요]",
+        "uz": "→ 따뜻해요",
+        "tg": "→ 따뜻해요"
+      }
+    },
+    {
+      "ko": "시원하다",
+      "rom": "siwonhada",
+      "meaning": {
+        "ru": "прохладный, свежий",
+        "en": "cool, refreshing",
+        "zh": "凉快；爽",
+        "uz": "salqin",
+        "tg": "салқин"
+      },
+      "note": {
+        "ru": "→ 시원해요; говорят и о горячем супе: «ох, хорошо!»",
+        "en": "→ 시원해요; also said of hot soup: “ah, that’s good!”",
+        "zh": "→ 시원해요；喝热汤时也说，意思是“爽、舒服”",
+        "uz": "→ 시원해요",
+        "tg": "→ 시원해요"
+      }
+    },
+    {
+      "ko": "취미",
+      "rom": "chwimi",
+      "trad": "趣味",
+      "simp": "趣味",
+      "pinyin": "qùwèi",
+      "meaning": {
+        "ru": "хобби, увлечение",
+        "en": "hobby",
+        "zh": "爱好",
+        "uz": "qiziqish, xobbi",
+        "tg": "шавқ, машғулият"
+      },
+      "warning": {
+        "ru": "в кит. 趣味 — «интерес, забавность»; хобби — 爱好",
+        "en": "In Chinese 趣味 means “interest, fun”; a hobby is 爱好",
+        "zh": "中文“趣味”是“有趣、兴味”；爱好说“爱好”",
+        "uz": "xitoychada 趣味 — «qiziqarlilik»",
+        "tg": "дар чинӣ 趣味 — «ҷолибӣ»"
+      },
+      "note": {
+        "ru": "취미가 뭐예요? — какое у вас хобби?",
+        "en": "취미가 뭐예요? = What’s your hobby?",
+        "zh": "취미가 뭐예요?＝你的爱好是什么？",
+        "uz": "취미가 뭐예요?",
+        "tg": "취미가 뭐예요?"
+      }
+    },
+    {
+      "ko": "영화",
+      "rom": "yeonghwa",
+      "trad": "映畫",
+      "simp": "映画",
+      "pinyin": "yìnghuà",
+      "meaning": {
+        "ru": "кино, фильм",
+        "en": "film, movie",
+        "zh": "电影",
+        "uz": "kino, film",
+        "tg": "кино, филм"
+      },
+      "warning": {
+        "ru": "в кит. — 电影; 映畫 — корейское и японское слово",
+        "en": "Chinese says 电影; 映畫 is Korean and Japanese",
+        "zh": "中文说“电影”；“映畫”是韩语、日语的说法",
+        "uz": "xitoychada 电影",
+        "tg": "дар чинӣ 电影"
+      },
+      "note": {
+        "ru": "영화를 봐요 — смотрю кино",
+        "en": "영화를 봐요 = I watch a film",
+        "zh": "영화를 봐요＝看电影",
+        "uz": "영화를 봐요 — kino koʻraman",
+        "tg": "영화를 봐요 — кино мебинам"
+      }
+    },
+    {
+      "ko": "음악",
+      "rom": "eumak",
+      "trad": "音樂",
+      "simp": "音乐",
+      "pinyin": "yīnyuè",
+      "meaning": {
+        "ru": "музыка",
+        "en": "music",
+        "zh": "音乐",
+        "uz": "musiqa",
+        "tg": "мусиқӣ"
+      },
+      "note": {
+        "ru": "樂 здесь читается 악; 음악을 들어요 — слушаю музыку",
+        "en": "樂 is read 악 here; 음악을 들어요 = I listen to music",
+        "zh": "樂 这里读 악；음악을 들어요＝听音乐",
+        "uz": "음악을 들어요 — musiqa tinglayman",
+        "tg": "음악을 들어요 — мусиқӣ гӯш мекунам"
+      }
+    },
+    {
+      "ko": "등산",
+      "rom": "deungsan",
+      "trad": "登山",
+      "simp": "登山",
+      "pinyin": "dēngshān",
+      "meaning": {
+        "ru": "поход в горы",
+        "en": "hiking",
+        "zh": "爬山、登山",
+        "uz": "togʻga chiqish",
+        "tg": "кӯҳнавардӣ"
+      },
+      "note": {
+        "ru": "등산해요 — хожу в горы; в Корее это любимое хобби",
+        "en": "등산해요 = I go hiking; a favourite Korean pastime",
+        "zh": "등산해요＝爬山；韩国人非常喜欢的爱好",
+        "uz": "등산해요",
+        "tg": "등산해요"
+      }
+    },
+    {
+      "ko": "여행",
+      "rom": "yeohaeng",
+      "trad": "旅行",
+      "simp": "旅行",
+      "pinyin": "lǚxíng",
+      "meaning": {
+        "ru": "путешествие",
+        "en": "travel, trip",
+        "zh": "旅行、旅游",
+        "uz": "sayohat",
+        "tg": "сафар"
+      },
+      "note": {
+        "ru": "旅 в начале слова — 여 (не 려); 여행해요 — путешествую",
+        "en": "旅 at the start of a word is 여 (not 려); 여행해요 = I travel",
+        "zh": "旅 在词首读 여（不读 려）；여행해요＝旅行",
+        "uz": "여행해요 — sayohat qilaman",
+        "tg": "여행해요 — сафар мекунам"
+      }
+    },
+    {
+      "ko": "수영",
+      "rom": "suyeong",
+      "trad": "水泳",
+      "simp": "水泳",
+      "pinyin": "shuǐyǒng",
+      "meaning": {
+        "ru": "плавание",
+        "en": "swimming",
+        "zh": "游泳",
+        "uz": "suzish",
+        "tg": "шиноварӣ"
+      },
+      "warning": {
+        "ru": "в кит. — 游泳; 水泳 не говорят",
+        "en": "Chinese says 游泳, not 水泳",
+        "zh": "中文说“游泳”，不说“水泳”",
+        "uz": "xitoychada 游泳",
+        "tg": "дар чинӣ 游泳"
+      },
+      "note": {
+        "ru": "수영해요 — плаваю",
+        "en": "수영해요 = I swim",
+        "zh": "수영해요＝游泳",
+        "uz": "수영해요 — suzaman",
+        "tg": "수영해요 — шино мекунам"
+      }
+    },
+    {
+      "ko": "노래",
+      "rom": "norae",
+      "meaning": {
+        "ru": "песня",
+        "en": "song",
+        "zh": "歌",
+        "uz": "qoʻshiq",
+        "tg": "суруд"
+      },
+      "note": {
+        "ru": "노래해요 — пою; 노래방 — караоке",
+        "en": "노래해요 = I sing; 노래방 = karaoke room",
+        "zh": "노래해요＝唱歌；노래방＝练歌房、KTV",
+        "uz": "노래방 — karaoke",
+        "tg": "노래방 — караоке"
+      }
+    },
+    {
+      "ko": "오다",
+      "rom": "oda",
+      "meaning": {
+        "ru": "приходить; идти (о дожде, снеге)",
+        "en": "to come; to fall (rain, snow)",
+        "zh": "来；下（雨、雪）",
+        "uz": "kelmoq; yogʻmoq",
+        "tg": "омадан; боридан"
+      },
+      "note": {
+        "ru": "→ 와요; прош. 왔어요",
+        "en": "→ 와요; past 왔어요",
+        "zh": "→ 와요；过去 왔어요",
+        "uz": "→ 와요",
+        "tg": "→ 와요"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄹ 거예요 — будущее и «наверное»",
+          "en": "1. -(으)ㄹ 거예요 — future and “probably”",
+          "zh": "1. -(으)ㄹ 거예요 —— 将来、推测",
+          "uz": "1. -(으)ㄹ 거예요 — kelasi zamon",
+          "tg": "1. -(으)ㄹ 거예요 — замони оянда"
+        },
+        "body": {
+          "ru": "Основа на гласную + ㄹ 거예요 (가다 → 갈 거예요, 오다 → 올 거예요), на согласную + 을 거예요 (먹다 → 먹을 거예요). О себе — план: 주말에 등산할 거예요 — в выходные пойду в горы. О погоде и других — предположение: 내일 비가 올 거예요 — завтра, наверное, будет дождь.",
+          "en": "Stem ending in a vowel + ㄹ 거예요 (가다 → 갈 거예요, 오다 → 올 거예요); ending in a consonant + 을 거예요 (먹다 → 먹을 거예요). About yourself it is a plan: 주말에 등산할 거예요 (I’m going hiking at the weekend). About the weather or others it is a guess: 내일 비가 올 거예요 (it will probably rain tomorrow).",
+          "zh": "元音结尾的词干 + ㄹ 거예요（가다 → 갈 거예요，오다 → 올 거예요），辅音结尾 + 을 거예요（먹다 → 먹을 거예요）。说自己是计划：주말에 등산할 거예요＝周末我要去爬山；说天气或别人是推测：내일 비가 올 거예요＝明天会下雨。",
+          "uz": "Unlidan keyin ㄹ 거예요 (갈 거예요), undoshdan keyin 을 거예요 (먹을 거예요). Reja yoki taxmin.",
+          "tg": "Баъди садонок ㄹ 거예요 (갈 거예요), баъди ҳамсадо 을 거예요 (먹을 거예요). Нақша ё тахмин."
+        },
+        "via": {
+          "ru": "Это и 要 / 打算 (план), и 会 (предположение): 周末我要去爬山 → 주말에 등산할 거예요, 明天会下雨 → 내일 비가 올 거예요.",
+          "en": "It covers both 要 / 打算 (plans) and 会 (guesses): 周末我要去爬山 → 주말에 등산할 거예요, 明天会下雨 → 내일 비가 올 거예요.",
+          "zh": "同时相当于“要、打算”（计划）和“会”（推测）：周末我要去爬山 → 주말에 등산할 거예요，明天会下雨 → 내일 비가 올 거예요。",
+          "uz": "要 / 会: 明天会下雨 → 내일 비가 올 거예요.",
+          "tg": "要 / 会: 明天会下雨 → 내일 비가 올 거예요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. ㅂ → 워: 춥다 → 추워요",
+          "en": "2. ㅂ → 워: 춥다 → 추워요",
+          "zh": "2. ㅂ → 워：춥다 → 추워요",
+          "uz": "2. ㅂ → 워: 춥다 → 추워요",
+          "tg": "2. ㅂ → 워: 춥다 → 추워요"
+        },
+        "body": {
+          "ru": "У многих прилагательных на ㅂ перед -아요/-어요 согласная ㅂ превращается в 우, и выходит 워: 춥다 → 추워요, 덥다 → 더워요, 가깝다 → 가까워요 (урок 9), 맵다 → 매워요 (остро). В прошедшем так же: 추웠어요, 더웠어요. Знакомое 반가워요 из урока 1 — тоже отсюда (반갑다). Но 입다 (надевать) — правильный: 입어요.",
+          "en": "In many adjectives ending in ㅂ, the ㅂ turns into 우 before -아요/-어요, giving 워: 춥다 → 추워요, 덥다 → 더워요, 가깝다 → 가까워요 (lesson 9), 맵다 → 매워요 (spicy). The past works the same way: 추웠어요, 더웠어요. 반가워요 from lesson 1 comes from 반갑다 too. But 입다 (to wear) is regular: 입어요.",
+          "zh": "很多以 ㅂ 结尾的形容词，在 -아요/-어요 前 ㅂ 变成 우，合成 워：춥다 → 추워요，덥다 → 더워요，가깝다 → 가까워요（第9课），맵다 → 매워요（辣）。过去时也一样：추웠어요、더웠어요。第1课的 반가워요 就来自 반갑다。但 입다（穿）是规则的：입어요。",
+          "uz": "ㅂ → 워: 추워요, 더워요, 가까워요. 반가워요 ham shunday. 입다 → 입어요.",
+          "tg": "ㅂ → 워: 추워요, 더워요, 가까워요. 반가워요 ҳам. 입다 → 입어요."
+        },
+        "via": {
+          "ru": "В китайском прилагательные не меняются (冷, 热), поэтому эту форму надо просто запомнить: 很冷 → 추워요, 很热 → 더워요.",
+          "en": "Chinese adjectives never change (冷, 热), so you simply have to memorise this: 很冷 → 추워요, 很热 → 더워요.",
+          "zh": "中文形容词没有变化（冷、热），这个变化只能记住：很冷 → 추워요，很热 → 더워요。",
+          "uz": "冷 → 추워요, 热 → 더워요.",
+          "tg": "冷 → 추워요, 热 → 더워요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -는 것을 좋아해요 — «люблю (делать)»",
+          "en": "3. -는 것을 좋아해요 — “I like (doing)”",
+          "zh": "3. -는 것을 좋아해요 ——“喜欢（做）……”",
+          "uz": "3. -는 것을 좋아해요 — «…ni yoqtiraman»",
+          "tg": "3. -는 것을 좋아해요 — «… карданро дӯст медорам»"
+        },
+        "body": {
+          "ru": "Чтобы любить не предмет, а действие, превращаем глагол в «то, что делаю»: основа + 는 것: 영화를 보다 → 영화 보는 것을 좋아해요 — люблю смотреть кино, 노래하다 → 노래하는 것. В разговоре 것을 сокращают до 걸: 보는 걸 좋아해요. О хобби проще: 제 취미는 수영이에요 — моё хобби — плавание.",
+          "en": "To like an action rather than a thing, turn the verb into “the doing of it”: stem + 는 것: 영화를 보다 → 영화 보는 것을 좋아해요 (I like watching films), 노래하다 → 노래하는 것. In speech 것을 shrinks to 걸: 보는 걸 좋아해요. For hobbies it is simpler: 제 취미는 수영이에요 (my hobby is swimming).",
+          "zh": "喜欢的不是东西而是动作时，把动词变成“做……的事”：词干 + 는 것：영화를 보다 → 영화 보는 것을 좋아해요＝喜欢看电影，노래하다 → 노래하는 것。口语里 것을 缩成 걸：보는 걸 좋아해요。说爱好更简单：제 취미는 수영이에요＝我的爱好是游泳。",
+          "uz": "Oʻzak + 는 것: 영화 보는 것을 좋아해요. Soʻzlashuvda 걸. 제 취미는 수영이에요.",
+          "tg": "Асос + 는 것: 영화 보는 것을 좋아해요. Дар гуфтугӯ 걸. 제 취미는 수영이에요."
+        },
+        "via": {
+          "ru": "В китайском 喜欢 спокойно стоит перед глаголом (喜欢看电影). В корейском глагол сначала надо «упаковать» в 것 — это как 的事: 看电影的事 → 영화 보는 것.",
+          "en": "In Chinese 喜欢 simply goes before a verb (喜欢看电影). In Korean the verb must first be “wrapped” in 것, much like 的事: 看电影的事 → 영화 보는 것.",
+          "zh": "中文“喜欢”可以直接加动词（喜欢看电影）。韩语要先把动词“打包”成 것，有点像“……的事”：看电影的事 → 영화 보는 것。",
+          "uz": "喜欢看电影 → 영화 보는 것을 좋아해요.",
+          "tg": "喜欢看电影 → 영화 보는 것을 좋아해요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      },
+      {
+        "title": {
+          "ru": "4. -지만 — «но, хотя»",
+          "en": "4. -지만 — “but, although”",
+          "zh": "4. -지만 ——“虽然……但是……”",
+          "uz": "4. -지만 — «lekin»",
+          "tg": "4. -지만 — «аммо»"
+        },
+        "body": {
+          "ru": "Основа + 지만 соединяет два противоположных факта: 춥지만 좋아요 — холодно, но хорошо; 비싸지만 맛있어요 — дорого, но вкусно; 산은 힘들지만 재미있어요. С прошедшим: 비가 왔지만 등산했어요. Отдельным словом в начале предложения — 하지만.",
+          "en": "Stem + 지만 joins two contrasting facts: 춥지만 좋아요 (it’s cold, but nice), 비싸지만 맛있어요 (expensive, but tasty), 산은 힘들지만 재미있어요. With the past: 비가 왔지만 등산했어요. As a separate word at the start of a sentence use 하지만.",
+          "zh": "词干 + 지만 连接两个相反的事实：춥지만 좋아요＝虽然冷，但是很好；비싸지만 맛있어요＝贵但好吃；산은 힘들지만 재미있어요。过去时：비가 왔지만 등산했어요。放在句首单独用是 하지만。",
+          "uz": "Oʻzak + 지만: 춥지만 좋아요. Gap boshida — 하지만.",
+          "tg": "Асос + 지만: 춥지만 좋아요. Дар аввали ҷумла — 하지만."
+        },
+        "via": {
+          "ru": "Это 虽然…但是…, но склеено в одно окончание у первого глагола: 虽然冷，但是很好 → 춥지만 좋아요.",
+          "en": "It is 虽然…但是…, but glued into one ending on the first verb: 虽然冷，但是很好 → 춥지만 좋아요.",
+          "zh": "就是“虽然……但是……”，只是合成一个词尾，加在前一个动词上：虽然冷，但是很好 → 춥지만 좋아요。",
+          "uz": "虽然冷，但是很好 → 춥지만 좋아요.",
+          "tg": "虽然冷，但是很好 → 춥지만 좋아요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": [
+          "CMP4"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-ㄹ 거예요",
+          "examples": "갈 거예요 · 올 거예요 · 등산할 거예요",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-을 거예요",
+          "examples": "먹을 거예요 · 찍을 거예요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "ㅂ + 어요 → 워요",
+          "examples": "추워요 · 더워요 · 가까워요 · 매워요",
+          "label": {
+            "ru": "настоящее",
+            "en": "present",
+            "zh": "现在",
+            "uz": "hozirgi",
+            "tg": "ҳозира"
+          }
+        },
+        {
+          "form": "ㅂ + 었어요 → 웠어요",
+          "examples": "추웠어요 · 더웠어요",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-는 것을 좋아해요",
+          "examples": "영화 보는 것을 좋아해요 · 노래하는 걸 좋아해요",
+          "label": {
+            "ru": "люблю делать",
+            "en": "I like doing",
+            "zh": "喜欢做",
+            "uz": "yoqtiraman",
+            "tg": "дӯст медорам"
+          }
+        },
+        {
+          "form": "제 취미는 N이에요/예요",
+          "examples": "제 취미는 등산이에요 · 제 취미는 여행이에요",
+          "label": {
+            "ru": "моё хобби",
+            "en": "my hobby is",
+            "zh": "我的爱好是",
+            "uz": "mening qiziqishim",
+            "tg": "шавқи ман"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "A/V-지만",
+          "examples": "춥지만 좋아요 · 비싸지만 맛있어요",
+          "label": {
+            "ru": "но, хотя",
+            "en": "but, although",
+            "zh": "虽然……但是",
+            "uz": "lekin",
+            "tg": "аммо"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "明天<mark>会</mark>下雨。",
+        "ko": "내일 비가 <mark>올 거예요</mark>.",
+        "order": "明天 · 会 · 下雨 → 내일 · 비가 · 올 거예요"
+      },
+      "CMP3": {
+        "zh": "我喜欢<mark>看电影</mark>。",
+        "ko": "저는 <mark>영화 보는 것</mark>을 좋아해요.",
+        "order": "我 · 喜欢 · 看电影 → 저는 · 영화 보는 것을 · 좋아해요"
+      },
+      "CMP4": {
+        "zh": "<mark>虽然</mark>冷，<mark>但是</mark>很好。",
+        "ko": "<mark>춥지만</mark> 좋아요.",
+        "order": "虽然冷 · 但是很好 → 춥지만 · 좋아요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "내일은 비가 올 거예요.",
+        "hanja": "<em>來日</em>은 비가 올 거예요.",
+        "rom": "Naeireun biga ol geoyeyo.",
+        "tr": {
+          "ru": "Завтра, наверное, будет дождь.",
+          "en": "It will probably rain tomorrow.",
+          "zh": "明天会下雨。",
+          "uz": "Ertaga yomgʻir yogʻsa kerak.",
+          "tg": "Фардо шояд борон борад."
+        }
+      },
+      {
+        "ko": "주말에 친구하고 등산할 거예요.",
+        "hanja": "<em>週末</em>에 <em>親舊</em>하고 <em>登山</em>할 거예요.",
+        "rom": "Jumare chinguhago deungsanhal geoyeyo.",
+        "tr": {
+          "ru": "В выходные пойду с другом в горы.",
+          "en": "At the weekend I’m going hiking with a friend.",
+          "zh": "周末我要和朋友去爬山。",
+          "uz": "Dam olish kunlari doʻstim bilan toqqa chiqaman.",
+          "tg": "Дар рӯзҳои истироҳат бо дӯстам ба кӯҳ меравам."
+        }
+      },
+      {
+        "ko": "서울의 겨울은 정말 추워요.",
+        "rom": "Seourui gyeoureun jeongmal chuwoyo.",
+        "tr": {
+          "ru": "Зима в Сеуле очень холодная.",
+          "en": "Winter in Seoul is really cold.",
+          "zh": "首尔的冬天真冷。",
+          "uz": "Seulda qish juda sovuq.",
+          "tg": "Зимистони Сеул хеле хунук."
+        }
+      },
+      {
+        "ko": "제 취미는 수영이에요.",
+        "hanja": "제 <em>趣味</em>는 <em>水泳</em>이에요.",
+        "rom": "Je chwimineun suyeongieyo.",
+        "tr": {
+          "ru": "Моё хобби — плавание.",
+          "en": "My hobby is swimming.",
+          "zh": "我的爱好是游泳。",
+          "uz": "Mening qiziqishim — suzish.",
+          "tg": "Шавқи ман — шиноварӣ."
+        }
+      },
+      {
+        "ko": "저는 영화 보는 것을 좋아해요.",
+        "hanja": "저는 <em>映畫</em> 보는 것을 좋아해요.",
+        "rom": "Jeoneun yeonghwa boneun geoseul joahaeyo.",
+        "tr": {
+          "ru": "Я люблю смотреть кино.",
+          "en": "I like watching films.",
+          "zh": "我喜欢看电影。",
+          "uz": "Men kino koʻrishni yaxshi koʻraman.",
+          "tg": "Ман тамошои киноро дӯст медорам."
+        }
+      },
+      {
+        "ko": "여름은 덥지만 바다가 좋아요.",
+        "rom": "Yeoreumeun deopjiman badaga joayo.",
+        "tr": {
+          "ru": "Летом жарко, зато море — прекрасно.",
+          "en": "Summer is hot, but the sea is lovely.",
+          "zh": "夏天虽然热，但是大海很好。",
+          "uz": "Yoz issiq, lekin dengiz ajoyib.",
+          "tg": "Тобистон гарм, аммо баҳр олӣ."
+        },
+        "note": {
+          "ru": "바다 — море",
+          "en": "바다 = sea",
+          "zh": "바다＝大海",
+          "uz": "바다 — dengiz",
+          "tg": "바다 — баҳр"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "내일 부산에 __.",
+        "options": [
+          "갈 거예요",
+          "가을 거예요"
+        ],
+        "answer": "갈 거예요",
+        "why": {
+          "ru": "가 — гласная → ㄹ 거예요",
+          "en": "가 ends in a vowel → ㄹ 거예요",
+          "zh": "가 无收音 → ㄹ 거예요",
+          "uz": "가 → ㄹ 거예요",
+          "tg": "가 → ㄹ 거예요"
+        }
+      },
+      {
+        "question": "저녁에 비빔밥을 먹__ 거예요.",
+        "options": [
+          "을",
+          "ㄹ"
+        ],
+        "answer": "을",
+        "why": {
+          "ru": "먹 — согласная → 을 거예요",
+          "en": "먹 ends in a consonant → 을 거예요",
+          "zh": "먹 有收音 → 을 거예요",
+          "uz": "먹 → 을 거예요",
+          "tg": "먹 → 을 거예요"
+        }
+      },
+      {
+        "question": "오늘 너무 __!",
+        "options": [
+          "추워요",
+          "춥어요"
+        ],
+        "answer": "추워요",
+        "hint": {
+          "ru": "춥다",
+          "en": "춥다",
+          "zh": "춥다",
+          "uz": "춥다",
+          "tg": "춥다"
+        },
+        "why": {
+          "ru": "ㅂ + 어요 → 워요",
+          "en": "ㅂ + 어요 → 워요",
+          "zh": "ㅂ + 어요 → 워요",
+          "uz": "ㅂ → 워요",
+          "tg": "ㅂ → 워요"
+        }
+      },
+      {
+        "question": "어제는 정말 __.",
+        "options": [
+          "더웠어요",
+          "덥었어요"
+        ],
+        "answer": "더웠어요",
+        "hint": {
+          "ru": "덥다",
+          "en": "덥다",
+          "zh": "덥다",
+          "uz": "덥다",
+          "tg": "덥다"
+        },
+        "why": {
+          "ru": "ㅂ + 었어요 → 웠어요",
+          "en": "ㅂ + 었어요 → 웠어요",
+          "zh": "ㅂ + 었어요 → 웠어요",
+          "uz": "ㅂ → 웠어요",
+          "tg": "ㅂ → 웠어요"
+        }
+      },
+      {
+        "question": "저는 음악 듣는 __을 좋아해요.",
+        "options": [
+          "것",
+          "거예요"
+        ],
+        "answer": "것",
+        "why": {
+          "ru": "действие → «-는 것»",
+          "en": "an action → -는 것",
+          "zh": "动作 → -는 것",
+          "uz": "harakat → -는 것",
+          "tg": "амал → -는 것"
+        }
+      },
+      {
+        "question": "제 취미__ 등산이에요.",
+        "options": [
+          "는",
+          "를"
+        ],
+        "answer": "는",
+        "why": {
+          "ru": "тема «что касается хобби» → 는",
+          "en": "topic “as for my hobby” → 는",
+          "zh": "话题“我的爱好” → 는",
+          "uz": "mavzu → 는",
+          "tg": "мавзӯъ → 는"
+        }
+      },
+      {
+        "question": "날씨는 춥__ 좋아요.",
+        "options": [
+          "지만",
+          "고"
+        ],
+        "answer": "지만",
+        "hint": {
+          "ru": "холодно, но хорошо",
+          "en": "cold, but nice",
+          "zh": "虽然冷，但是很好",
+          "uz": "sovuq, lekin yaxshi",
+          "tg": "хунук, аммо хуб"
+        },
+        "why": {
+          "ru": "противопоставление → -지만",
+          "en": "contrast → -지만",
+          "zh": "转折 → -지만",
+          "uz": "qarama-qarshi → -지만",
+          "tg": "муқобил → -지만"
+        }
+      },
+      {
+        "question": "밖에 비가 __.",
+        "options": [
+          "와요",
+          "오어요"
+        ],
+        "answer": "와요",
+        "why": {
+          "ru": "오 + 아요 → 와요",
+          "en": "오 + 아요 → 와요",
+          "zh": "오 + 아요 → 와요",
+          "uz": "오 → 와요",
+          "tg": "오 → 와요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "한국에는 사계절이 있어요. 봄, 여름, 가을, 겨울이에요.",
+      "hanja": "<em>韓國</em>에는 <em>四季節</em>이 있어요. 봄, 여름, 가을, 겨울이에요.",
+      "rom": "Hangugeneun sagyejeori isseoyo. Bom, yeoreum, gaeul, gyeourieyo.",
+      "tr": {
+        "ru": "В Корее четыре времени года: весна, лето, осень и зима.",
+        "en": "Korea has four seasons: spring, summer, autumn and winter.",
+        "zh": "韩国有四季：春、夏、秋、冬。",
+        "uz": "Koreyada toʻrt fasl bor: bahor, yoz, kuz, qish.",
+        "tg": "Дар Корея чор фасл ҳаст: баҳор, тобистон, тирамоҳ, зимистон."
+      }
+    },
+    {
+      "ko": "서울의 여름은 덥고 비가 많이 와요.",
+      "rom": "Seourui yeoreumeun deopgo biga mani wayo.",
+      "tr": {
+        "ru": "Лето в Сеуле жаркое, и много дождей.",
+        "en": "Summer in Seoul is hot, and it rains a lot.",
+        "zh": "首尔的夏天又热，雨又多。",
+        "uz": "Seulda yoz issiq va koʻp yomgʻir yogʻadi.",
+        "tg": "Тобистони Сеул гарм ва борон бисёр меборад."
+      },
+      "note": {
+        "ru": "의 — «Сеула» (урок 2)",
+        "en": "의 = of (lesson 2)",
+        "zh": "의＝的（第2课）",
+        "uz": "의 — …ning",
+        "tg": "의 — …и"
+      }
+    },
+    {
+      "ko": "겨울은 정말 추워요. 눈도 와요.",
+      "rom": "Gyeoureun jeongmal chuwoyo. Nundo wayo.",
+      "tr": {
+        "ru": "Зима очень холодная. Бывает и снег.",
+        "en": "Winter is really cold. It snows too.",
+        "zh": "冬天真冷，还下雪。",
+        "uz": "Qish juda sovuq. Qor ham yogʻadi.",
+        "tg": "Зимистон хеле хунук. Барф ҳам меборад."
+      }
+    },
+    {
+      "ko": "저는 가을을 제일 좋아해요. 가을은 시원하고 정말 좋아요.",
+      "hanja": "저는 가을을 <em>第一</em> 좋아해요. 가을은 시원하고 정말 좋아요.",
+      "rom": "Jeoneun gaeureul jeil joahaeyo. Gaeureun siwonhago jeongmal joayo.",
+      "tr": {
+        "ru": "Больше всего я люблю осень. Осенью свежо и очень хорошо.",
+        "en": "I like autumn best. Autumn is cool and really lovely.",
+        "zh": "我最喜欢秋天。秋天凉快，特别好。",
+        "uz": "Men kuzni eng yaxshi koʻraman. Kuz salqin va juda yaxshi.",
+        "tg": "Ман тирамоҳро аз ҳама бештар дӯст медорам. Тирамоҳ салқин ва хеле хуб."
+      }
+    },
+    {
+      "ko": "제 취미는 사진이에요. 주말에 공원에서 사진을 찍어요.",
+      "hanja": "제 <em>趣味</em>는 <em>寫眞</em>이에요. <em>週末</em>에 <em>公園</em>에서 <em>寫眞</em>을 찍어요.",
+      "rom": "Je chwimineun sajinieyo. Jumare gongwoneseo sajineul jjigeoyo.",
+      "tr": {
+        "ru": "Моё хобби — фотография. По выходным я фотографирую в парке.",
+        "en": "My hobby is photography. At weekends I take photos in the park.",
+        "zh": "我的爱好是摄影。周末在公园拍照。",
+        "uz": "Mening qiziqishim — suratga olish. Dam olish kunlari bogʻda suratga olaman.",
+        "tg": "Шавқи ман — аксбардорӣ. Дар рӯзҳои истироҳат дар боғ акс мегирам."
+      },
+      "note": {
+        "ru": "사진을 찍다 — фотографировать",
+        "en": "사진을 찍다 = to take photos",
+        "zh": "사진을 찍다＝拍照",
+        "uz": "사진을 찍다 — suratga olmoq",
+        "tg": "사진을 찍다 — акс гирифтан"
+      }
+    },
+    {
+      "ko": "민준 씨 취미는 등산이에요. 매주 산에 가요.",
+      "hanja": "민준 <em>氏</em> <em>趣味</em>는 <em>登山</em>이에요. <em>每週</em> <em>山</em>에 가요.",
+      "rom": "Minjun ssi chwimineun deungsanieyo. Maeju sane gayo.",
+      "tr": {
+        "ru": "Хобби Минджуна — походы в горы. Он ходит в горы каждую неделю.",
+        "en": "Minjun’s hobby is hiking. He goes to the mountains every week.",
+        "zh": "民俊的爱好是爬山，他每周都去山上。",
+        "uz": "Minjunning qiziqishi — togʻga chiqish. Har hafta toqqa boradi.",
+        "tg": "Шавқи Минҷун — кӯҳнавардӣ. Ҳар ҳафта ба кӯҳ меравад."
+      },
+      "note": {
+        "ru": "매주 (每週) — каждую неделю; 산 (山) — гора",
+        "en": "매주 (每週) = every week; 산 (山) = mountain",
+        "zh": "매주（每週）＝每周；산（山）＝山",
+        "uz": "매주 — har hafta; 산 — togʻ",
+        "tg": "매주 — ҳар ҳафта; 산 — кӯҳ"
+      }
+    },
+    {
+      "ko": "이번 주말에 같이 북한산에 갈 거예요.",
+      "hanja": "이번 <em>週末</em>에 같이 <em>北漢山</em>에 갈 거예요.",
+      "rom": "Ibeon jumare gachi Bukhansane gal geoyeyo.",
+      "tr": {
+        "ru": "В эти выходные мы вместе пойдём на гору Пукхансан.",
+        "en": "This weekend we’re going to Bukhansan together.",
+        "zh": "这个周末我们要一起去北汉山。",
+        "uz": "Shu dam olish kunlari birga Puxansan togʻiga boramiz.",
+        "tg": "Ҳамин рӯзҳои истироҳат якҷоя ба кӯҳи Пукхансан меравем."
+      },
+      "note": {
+        "ru": "북한산 — гора на севере Сеула",
+        "en": "북한산 is a mountain in northern Seoul",
+        "zh": "북한산＝首尔北部的山",
+        "uz": "북한산 — Seuldagi togʻ",
+        "tg": "북한산 — кӯҳ дар Сеул"
+      }
+    },
+    {
+      "ko": "산은 힘들지만 사진을 많이 찍을 거예요!",
+      "hanja": "<em>山</em>은 힘들지만 <em>寫眞</em>을 많이 찍을 거예요!",
+      "rom": "Saneun himdeuljiman sajineul mani jjigeul geoyeyo!",
+      "tr": {
+        "ru": "В горы ходить тяжело, но я сделаю много фотографий!",
+        "en": "Climbing is hard, but I’m going to take lots of photos!",
+        "zh": "爬山虽然累，但是我要拍很多照片！",
+        "uz": "Togʻ ogʻir, lekin koʻp surat olaman!",
+        "tg": "Кӯҳ душвор, аммо бисёр акс мегирам!"
+      },
+      "note": {
+        "ru": "힘들다 — тяжело, утомительно",
+        "en": "힘들다 = hard, tiring",
+        "zh": "힘들다＝累、辛苦",
+        "uz": "힘들다 — ogʻir",
+        "tg": "힘들다 — душвор"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 토요일 날씨 봤어요?",
+        "hanja": "리웨이 <em>氏</em>, <em>土曜日</em> 날씨 봤어요?",
+        "rom": "Riwei ssi, toyoil nalssi bwasseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, вы видели прогноз на субботу?",
+          "en": "Li Wei, have you seen the weather for Saturday?",
+          "zh": "李伟，你看星期六的天气了吗？",
+          "uz": "Li Vey, shanba ob-havosini koʻrdingizmi?",
+          "tg": "Ли Вей, обу ҳавои шанберо дидед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아니요. 날씨가 어때요?",
+        "rom": "Aniyo. Nalssiga eottaeyo?",
+        "tr": {
+          "ru": "Нет. А какая будет погода?",
+          "en": "No. What’s it like?",
+          "zh": "没有。天气怎么样？",
+          "uz": "Yoʻq. Havo qanday?",
+          "tg": "Не. Ҳаво чӣ хел?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "토요일에는 비가 올 거예요. 일요일은 맑을 거예요.",
+        "hanja": "<em>土曜日</em>에는 비가 올 거예요. <em>日曜日</em>은 맑을 거예요.",
+        "rom": "Toyoireneun biga ol geoyeyo. Iryoireun malgeul geoyeyo.",
+        "tr": {
+          "ru": "В субботу будет дождь. А в воскресенье — ясно.",
+          "en": "It’ll rain on Saturday. Sunday will be clear.",
+          "zh": "星期六会下雨，星期天会是晴天。",
+          "uz": "Shanba yomgʻir yogʻadi. Yakshanba ochiq boʻladi.",
+          "tg": "Шанбе борон меборад. Якшанбе соф мешавад."
+        },
+        "note": {
+          "ru": "맑다 — ясный; читается [막따], 맑을 [말글]",
+          "en": "맑다 = clear; pronounced [막따], 맑을 [말글]",
+          "zh": "맑다＝晴朗；读 [막따]，맑을 读 [말글]",
+          "uz": "맑다 — ochiq",
+          "tg": "맑다 — соф"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 일요일에 등산할까요?",
+        "hanja": "그럼 <em>日曜日</em>에 <em>登山</em>할까요?",
+        "rom": "Geureom iryoire deungsanhalkkayo?",
+        "tr": {
+          "ru": "Тогда пойдём в горы в воскресенье?",
+          "en": "Then shall we go hiking on Sunday?",
+          "zh": "那星期天去爬山吧？",
+          "uz": "Unda yakshanba toqqa chiqaylikmi?",
+          "tg": "Пас якшанбе ба кӯҳ равем?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요! 그런데 일요일은 조금 추울 거예요. 따뜻한 옷을 입으세요.",
+        "hanja": "좋아요! 그런데 <em>日曜日</em>은 조금 추울 거예요. 따뜻한 옷을 입으세요.",
+        "rom": "Joayo! Geureonde iryoireun jogeum chuul geoyeyo. Ttatteuthan oseul ibeuseyo.",
+        "tr": {
+          "ru": "Давайте! Но в воскресенье будет прохладно. Оденьтесь потеплее.",
+          "en": "Sure! But Sunday will be a bit cold. Wear something warm.",
+          "zh": "好！不过星期天会有点儿冷，穿暖和点儿。",
+          "uz": "Mayli! Lekin yakshanba biroz sovuq boʻladi. Issiq kiyining.",
+          "tg": "Хуб! Аммо якшанбе каме хунук мешавад. Либоси гарм пӯшед."
+        },
+        "note": {
+          "ru": "추울 거예요 ← 춥다; 따뜻한 — «тёплый» перед словом; 입다 — надевать",
+          "en": "추울 거예요 ← 춥다; 따뜻한 = warm (before a noun); 입다 = to wear",
+          "zh": "추울 거예요 ← 춥다；따뜻한＝暖和的（放在名词前）；입다＝穿",
+          "uz": "입다 — kiyinmoq",
+          "tg": "입다 — пӯшидан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "괜찮아요. 베이징 겨울은 더 추워요!",
+        "rom": "Gwaenchanayo. Beijing gyeoureun deo chuwoyo!",
+        "tr": {
+          "ru": "Ничего. В Пекине зима ещё холоднее!",
+          "en": "No problem. Winter in Beijing is even colder!",
+          "zh": "没事。北京的冬天更冷！",
+          "uz": "Hechqisi yoʻq. Pekinda qish yanada sovuqroq!",
+          "tg": "Ҳеҷ гап не. Зимистони Пекин хунуктар аст!"
+        },
+        "note": {
+          "ru": "더 — «более»; 베이징 — Пекин, родной город Ли Вэя",
+          "en": "더 = more; 베이징 is Beijing, Li Wei’s home town",
+          "zh": "더＝更；베이징＝北京，李伟的家乡",
+          "uz": "더 — yanada",
+          "tg": "더 — бештар"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 그래요? 리웨이 씨는 취미가 뭐예요?",
+        "hanja": "하하, 그래요? 리웨이 <em>氏</em>는 <em>趣味</em>가 뭐예요?",
+        "rom": "Haha, geuraeyo? Riwei ssineun chwimiga mwoyeyo?",
+        "tr": {
+          "ru": "Ха-ха, правда? А какое у вас хобби?",
+          "en": "Haha, really? What’s your hobby, Li Wei?",
+          "zh": "哈哈，是吗？李伟，你的爱好是什么？",
+          "uz": "Ha-ha, shundaymi? Sizning qiziqishingiz nima?",
+          "tg": "Ҳа-ҳа, рост? Шавқи шумо чист?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "저는 사진 찍는 것을 좋아해요. 그리고 가끔 노래방에 가요.",
+        "hanja": "저는 <em>寫眞</em> 찍는 것을 좋아해요. 그리고 가끔 노래<em>房</em>에 가요.",
+        "rom": "Jeoneun sajin jjingneun geoseul joahaeyo. Geurigo gakkeum noraebange gayo.",
+        "tr": {
+          "ru": "Я люблю фотографировать. А ещё иногда хожу в караоке.",
+          "en": "I like taking photos. And sometimes I go to karaoke.",
+          "zh": "我喜欢拍照，有时候也去练歌房。",
+          "uz": "Men suratga olishni yaxshi koʻraman. Baʼzan karaokega boraman.",
+          "tg": "Ман акс гирифтанро дӯст медорам. Баъзан ба караоке меравам."
+        },
+        "note": {
+          "ru": "찍는 читается [찡는]; 노래방 — караоке (노래 + 房 «комната»)",
+          "en": "찍는 is read [찡는]; 노래방 = karaoke (노래 + 房 “room”)",
+          "zh": "찍는 读作 [찡는]；노래방＝练歌房（노래 + 房）",
+          "uz": "노래방 — karaoke",
+          "tg": "노래방 — караоке"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 저도 노래방 좋아해요! 하지만 노래는 잘 못해요.",
+        "hanja": "와, 저도 노래<em>房</em> 좋아해요! 하지만 노래는 잘 못해요.",
+        "rom": "Wa, jeodo noraebang joahaeyo! Hajiman noraeneun jal motaeyo.",
+        "tr": {
+          "ru": "О, я тоже люблю караоке! Но пою не очень.",
+          "en": "Oh, I love karaoke too! But I’m not a good singer.",
+          "zh": "哇，我也喜欢练歌房！不过我唱得不好。",
+          "uz": "Voy, men ham karaokeni yaxshi koʻraman! Lekin yaxshi kuylay olmayman.",
+          "tg": "Во, ман ҳам караокеро дӯст медорам! Аммо хуб суруд хонда наметавонам."
+        },
+        "note": {
+          "ru": "잘 못해요 [잘 모태요] — «не умею хорошо»",
+          "en": "잘 못해요 [잘 모태요] = I’m not good at it",
+          "zh": "잘 못해요 [잘 모태요]＝做得不好",
+          "uz": "잘 못해요 — yaxshi qila olmayman",
+          "tg": "잘 못해요 — хуб наметавонам"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "괜찮아요! 등산하고 노래방에 갈까요?",
+        "hanja": "괜찮아요! <em>登山</em>하고 노래<em>房</em>에 갈까요?",
+        "rom": "Gwaenchanayo! Deungsanhago noraebange galkkayo?",
+        "tr": {
+          "ru": "Ничего страшного! Сходим после гор в караоке?",
+          "en": "That’s fine! Shall we go to karaoke after the hike?",
+          "zh": "没关系！爬完山去练歌房吧？",
+          "uz": "Hechqisi yoʻq! Toqdan keyin karaokega boraylikmi?",
+          "tg": "Ҳеҷ гап не! Баъди кӯҳ ба караоке равем?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요! 산에서 제 사진도 많이 찍어 주세요.",
+        "hanja": "좋아요! <em>山</em>에서 제 <em>寫眞</em>도 많이 찍어 주세요.",
+        "rom": "Joayo! Saneseo je sajindo mani jjigeo juseyo.",
+        "tr": {
+          "ru": "Отлично! И сфотографируйте меня в горах побольше.",
+          "en": "Great! And take lots of photos of me on the mountain.",
+          "zh": "好！在山上也多给我拍几张照片吧。",
+          "uz": "Zoʻr! Togʻda meni ham koʻp suratga oling.",
+          "tg": "Хуб! Дар кӯҳ аз ман ҳам бисёр акс гиред."
+        },
+        "note": {
+          "ru": "찍어 주세요 — «сфотографируйте (для меня)» (урок 8)",
+          "en": "찍어 주세요 = please take (for me) (lesson 8)",
+          "zh": "찍어 주세요＝请帮我拍（第8课）",
+          "uz": "찍어 주세요 — suratga oling",
+          "tg": "찍어 주세요 — акс гиред"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "물론이죠! 그럼 일요일에 봐요!",
+        "hanja": "<em>勿論</em>이죠! 그럼 <em>日曜日</em>에 봐요!",
+        "rom": "Mullonijyo! Geureom iryoire bwayo!",
+        "tr": {
+          "ru": "Конечно! Тогда до воскресенья!",
+          "en": "Of course! See you on Sunday then!",
+          "zh": "当然！那星期天见！",
+          "uz": "Albatta! Unda yakshanba koʻrishamiz!",
+          "tg": "Албатта! Пас то якшанбе!"
+        },
+        "note": {
+          "ru": "물론 (勿論) — «конечно»; -이죠 — «ну конечно же»",
+          "en": "물론 (勿論) = of course; -이죠 adds “naturally”",
+          "zh": "물론（勿論）＝当然；-이죠 表示“当然啦”",
+          "uz": "물론 — albatta",
+          "tg": "물론 — албатта"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "시원하다 · 爽",
+    "fact": {
+      "ru": "시원하다 значит «прохладно, свежо». Но корейцы говорят 아, 시원하다! и над горячим супом, и в горячей бане — в смысле «ох, хорошо, полегчало». Ближе всего китайское 爽 или 舒服. Не удивляйтесь, когда Минджун скажет 시원해요 над кипящим супом.",
+      "en": "시원하다 means “cool, fresh”. Yet Koreans say 아, 시원하다! over a hot soup or in a hot bath, meaning “ah, that feels good”. The closest Chinese is 爽 or 舒服. Don’t be surprised when Minjun says 시원해요 over a boiling stew.",
+      "zh": "시원하다 本义是“凉快、清爽”。可是韩国人喝热汤、泡热水澡时也会说 아, 시원하다!，意思是“爽、舒服”。民俊对着滚烫的汤说 시원해요，别奇怪。",
+      "uz": "시원하다 — «salqin», lekin issiq shoʻrva ustida ham «oh, rohat!» deyiladi.",
+      "tg": "시원하다 — «салқин», аммо бо шӯрбои гарм ҳам «оҳ, роҳат!» мегӯянд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о погоде, хобби и планах. Шаблоны: 오늘은 날씨가 {action} — 오늘은 날씨가 추워요, сегодня холодно; 제 취미는 {hobby}이에요/예요 — 제 취미는 수영이에요, моё хобби — плавание; 주말에 {action}(으)ㄹ 거예요 — 주말에 등산할 거예요, в выходные пойду в горы.",
+      "en": "Talk about the weather, your hobbies and plans. Patterns: 오늘은 날씨가 {action} — 오늘은 날씨가 추워요, it’s cold today; 제 취미는 {hobby}이에요/예요 — 제 취미는 수영이에요, my hobby is swimming; 주말에 {action}(으)ㄹ 거예요 — 주말에 등산할 거예요, I’m going hiking at the weekend.",
+      "zh": "谈谈天气、爱好和计划。句型：오늘은 날씨가 {action} —— 오늘은 날씨가 추워요，今天很冷；제 취미는 {hobby}이에요/예요 —— 제 취미는 수영이에요，我的爱好是游泳；주말에 {action}(으)ㄹ 거예요 —— 주말에 등산할 거예요，周末我要去爬山。",
+      "uz": "Ob-havo, qiziqish va rejalar haqida ayting. Andozalar: 오늘은 날씨가 {action} — 오늘은 날씨가 추워요; 제 취미는 {hobby}이에요/예요 — 제 취미는 수영이에요; 주말에 {action}(으)ㄹ 거예요 — 주말에 등산할 거예요.",
+      "tg": "Дар бораи обу ҳаво, шавқ ва нақшаҳо гӯед. Қолибҳо: 오늘은 날씨가 {action} — 오늘은 날씨가 추워요; 제 취미는 {hobby}이에요/예요 — 제 취미는 수영이에요; 주말에 {action}(으)ㄹ 거예요 — 주말에 등산할 거예요."
+    },
+    "summary": [
+      {
+        "ru": "Говорить о погоде и временах года: 봄, 여름, 가을, 겨울; 비가 와요, 추워요, 더워요",
+        "en": "Talk about weather and seasons: 봄, 여름, 가을, 겨울; 비가 와요, 추워요, 더워요",
+        "zh": "谈天气和季节：봄、여름、가을、겨울；비가 와요、추워요、더워요",
+        "uz": "Ob-havo va fasllar: 봄, 여름, 가을, 겨울; 추워요",
+        "tg": "Обу ҳаво ва фаслҳо: 봄, 여름, 가을, 겨울; 추워요"
+      },
+      {
+        "ru": "Говорить о планах и предположениях: -(으)ㄹ 거예요",
+        "en": "Talk about plans and guesses: -(으)ㄹ 거예요",
+        "zh": "说计划和推测：-(으)ㄹ 거예요",
+        "uz": "Rejalar: -(으)ㄹ 거예요",
+        "tg": "Нақшаҳо: -(으)ㄹ 거예요"
+      },
+      {
+        "ru": "Рассказывать о хобби: 제 취미는 {hobby}이에요/예요; -는 것을 좋아해요",
+        "en": "Talk about hobbies: 제 취미는 {hobby}이에요/예요; -는 것을 좋아해요",
+        "zh": "谈爱好：제 취미는 {hobby}이에요/예요；-는 것을 좋아해요",
+        "uz": "Qiziqishlar: 제 취미는 …; -는 것을 좋아해요",
+        "tg": "Шавқҳо: 제 취미는 …; -는 것을 좋아해요"
+      },
+      {
+        "ru": "Противопоставлять: -지만, 하지만",
+        "en": "Contrast ideas: -지만, 하지만",
+        "zh": "表示转折：-지만、하지만",
+        "uz": "Qarama-qarshilik: -지만",
+        "tg": "Муқобилият: -지만"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1603 @@
+{
+  "id": "lesson-07",
+  "slug": "lesson-7",
+  "number": 7,
+  "status": "ready",
+  "hz": "日常",
+  "title": {
+    "ru": "Урок 7. Распорядок дня",
+    "en": "Lesson 7. Daily routine",
+    "zh": "第7课 · 日常作息",
+    "uz": "7-dars. Kun tartibi",
+    "tg": "Дарси 7. Тартиби рӯз"
+  },
+  "subtitle": {
+    "ru": "Рассказать, как проходят ваш день и неделя. 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Talk about your day and your week. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说说你的一天和一周。20个单词、4个语法、课文和对话。",
+    "uz": "Kuningiz va haftangiz haqida gapirish. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Дар бораи рӯз ва ҳафтаи худ гап задан. 20 калима, 4 мавзӯи грамматикӣ, матн ва гуфтугӯ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 5 и звуки",
+      "en": "Review of lesson 5 and sounds",
+      "zh": "复习第5课 · 发音规律",
+      "uz": "5-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 5 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: 안, -고, 부터/까지, дни недели",
+      "en": "Grammar: 안, -고, 부터/까지, days of the week",
+      "zh": "语法：안、-고、부터/까지、星期",
+      "uz": "Grammatika: 안, -고, 부터/까지, hafta kunlari",
+      "tg": "Грамматика: 안, -고, 부터/까지, рӯзҳои ҳафта"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 5: еда, заказ и «хочу». Потом правила звуков для согласных d-, t-, b-, p-, z-, c-.",
+      "en": "Recall lesson 5: food, ordering and “I want”. Then sound rules for the consonants d-, t-, b-, p-, z-, c-.",
+      "zh": "复习第5课：饮食、点菜和“想”。再学声母 d-、t-、b-、p-、z-、c- 的规律。",
+      "uz": "5-darsni eslang: ovqat, buyurtma va «xohlayman». Keyin d-, t-, b-, p-, z-, c- undoshlari qoidalari.",
+      "tg": "Дарси 5-ро ёд кунед: хӯрок, фармоиш ва «мехоҳам». Баъд қоидаҳои ҳамсадоҳои d-, t-, b-, p-, z-, c-."
+    },
+    "words": {
+      "ru": "20 слов о том, как проходит день: утро, работа, учёба, спорт и дни недели. Названия дней — чистые иероглифы 月火水木金土日.",
+      "en": "20 words about the day: morning, work, study, exercise and the days of the week. The day names are pure characters: 月火水木金土日.",
+      "zh": "20个关于一天作息的词：早上、上班、上课、运动和星期。星期的名称就是汉字“月火水木金土日”。",
+      "uz": "Kun haqida 20 soʻz: ertalab, ish, oʻqish, sport va hafta kunlari. Kun nomlari — 月火水木金土日 ieroglifari.",
+      "tg": "20 калима дар бораи рӯз: субҳ, кор, таҳсил, варзиш ва рӯзҳои ҳафта. Номи рӯзҳо — иероглифҳои 月火水木金土日."
+    },
+    "gram": {
+      "ru": "Как сказать «не», «и потом», «с … до …» и «по субботам» — этого хватит, чтобы описать любую неделю.",
+      "en": "How to say “not”, “and then”, “from … to …” and “on Saturdays” — enough to describe any week.",
+      "zh": "学会说“不”“然后”“从……到……”和“星期六”，就能描述任何一周。",
+      "uz": "«Emas», «keyin», «…dan …gacha» va «shanba kuni» deyishni oʻrganamiz.",
+      "tg": "«Не», «баъд», «аз … то …» ва «рӯзи шанбе»-ро гуфтанро меомӯзем."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о своём обычном дне и о дне Минджуна. Найдите все -고 и все 안.",
+      "en": "Li Wei describes his usual day and Minjun’s. Find every -고 and every 안.",
+      "zh": "李伟介绍自己和民俊平常的一天。找出所有的 -고 和 안。",
+      "uz": "Li Vey oddiy kunini va Minjunning kunini aytib beradi. Hamma -고 va 안 ni toping.",
+      "tg": "Ли Вей дар бораи рӯзи одии худ ва рӯзи Минҷун нақл мекунад. Ҳамаи -고 ва 안-ро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун и Ли Вэй сравнивают свои дни и договариваются вместе позаниматься спортом в субботу. Послушайте, затем сыграйте роль.",
+      "en": "Minjun and Li Wei compare their days and plan to work out together on Saturday. Listen, then play a role.",
+      "zh": "民俊和李伟比较各自的作息，约好星期六一起运动。先听，再选一个角色。",
+      "uz": "Minjun va Li Vey kunlarini solishtirib, shanba kuni birga sport qilishga kelishadi.",
+      "tg": "Минҷун ва Ли Вей рӯзҳои худро муқоиса карда, рӯзи шанбе якҷоя варзиш карданро қарор медиҳанд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я пью кофе.»",
+        "en": "“I drink coffee.”",
+        "zh": "“我喝咖啡。”",
+        "uz": "«Men qahva ichaman.»",
+        "tg": "«Ман қаҳва менӯшам.»"
+      },
+      "options": [
+        "저는 커피를 마셔요.",
+        "저는 커피을 마셔요.",
+        "저는 커피가 마셔요."
+      ],
+      "answer": "저는 커피를 마셔요.",
+      "why": {
+        "ru": "피 — гласная → 를",
+        "en": "피 ends in a vowel → 를",
+        "zh": "피 无收音 → 를",
+        "uz": "피 — unli → 를",
+        "tg": "피 — садонок → 를"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Хочу пить воду.»",
+        "en": "“I want to drink water.”",
+        "zh": "“我想喝水。”",
+        "uz": "«Suv ichgim keladi.»",
+        "tg": "«Об нӯшидан мехоҳам.»"
+      },
+      "options": [
+        "물을 마시고 싶어요.",
+        "물을 마셔요 싶어요.",
+        "물를 마시고 싶어요."
+      ],
+      "answer": "물을 마시고 싶어요.",
+      "why": {
+        "ru": "основа + 고 싶어요; 물 — согласная → 을",
+        "en": "stem + 고 싶어요; 물 ends in a consonant → 을",
+        "zh": "词干 + 고 싶어요；물 有收音 → 을",
+        "uz": "oʻzak + 고 싶어요; 물 → 을",
+        "tg": "асос + 고 싶어요; 물 → 을"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Меню, пожалуйста.»",
+        "en": "“The menu, please.”",
+        "zh": "“请给我菜单。”",
+        "uz": "«Menyu bering, iltimos.»",
+        "tg": "«Меню диҳед, лутфан.»"
+      },
+      "options": [
+        "메뉴 주세요.",
+        "메뉴 싶어요.",
+        "메뉴 있어요."
+      ],
+      "answer": "메뉴 주세요.",
+      "why": {
+        "ru": "просьба «дайте» → 주세요",
+        "en": "asking for something → 주세요",
+        "zh": "请给我 → 주세요",
+        "uz": "soʻrov → 주세요",
+        "tg": "хоҳиш → 주세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я люблю кимчи.»",
+        "en": "“I like kimchi.”",
+        "zh": "“我喜欢泡菜。”",
+        "uz": "«Men kimchini yaxshi koʻraman.»",
+        "tg": "«Ман кимчиро дӯст медорам.»"
+      },
+      "options": [
+        "저는 김치를 좋아해요.",
+        "저는 김치를 좋아하요.",
+        "저는 김치가 좋아해요."
+      ],
+      "answer": "저는 김치를 좋아해요.",
+      "why": {
+        "ru": "하다 → 해요",
+        "en": "하다 → 해요",
+        "zh": "하다 → 해요",
+        "uz": "하다 → 해요",
+        "tg": "하다 → 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Очень вкусно!»",
+        "en": "“It’s really tasty!”",
+        "zh": "“真好吃！”",
+        "uz": "«Juda mazali!»",
+        "tg": "«Хеле болаззат!»"
+      },
+      "options": [
+        "정말 맛있어요!",
+        "정말 맛있아요!",
+        "정말 맛없어요!"
+      ],
+      "answer": "정말 맛있어요!",
+      "why": {
+        "ru": "последний гласный ㅣ → -어요",
+        "en": "last vowel ㅣ → -어요",
+        "zh": "最后元音 ㅣ → -어요",
+        "uz": "oxirgi unli ㅣ → -어요",
+        "tg": "садоноки охир ㅣ → -어요"
+      }
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "d- → ㄷ, t- → ㅌ",
+      "examples": [
+        {
+          "hanja": "大",
+          "pinyin": "dà",
+          "hangul": "대"
+        },
+        {
+          "hanja": "土",
+          "pinyin": "tǔ",
+          "hangul": "토"
+        }
+      ]
+    },
+    {
+      "rule": "b- → ㅂ, p- → ㅍ",
+      "examples": [
+        {
+          "hanja": "北",
+          "pinyin": "běi",
+          "hangul": "북"
+        },
+        {
+          "hanja": "品",
+          "pinyin": "pǐn",
+          "hangul": "품"
+        }
+      ]
+    },
+    {
+      "rule": "z- → ㅈ, c- → ㅊ",
+      "examples": [
+        {
+          "hanja": "子",
+          "pinyin": "zǐ",
+          "hangul": "자"
+        },
+        {
+          "hanja": "草",
+          "pinyin": "cǎo",
+          "hangul": "초"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "動",
+      "pinyin": "dòng",
+      "answer": "동",
+      "options": [
+        "통",
+        "동",
+        "공"
+      ]
+    },
+    {
+      "hanja": "退",
+      "pinyin": "tuì",
+      "answer": "퇴",
+      "options": [
+        "퇴",
+        "되",
+        "회"
+      ]
+    },
+    {
+      "hanja": "半",
+      "pinyin": "bàn",
+      "answer": "반",
+      "options": [
+        "판",
+        "만",
+        "반"
+      ]
+    },
+    {
+      "hanja": "曜",
+      "pinyin": "yào",
+      "answer": "요",
+      "options": [
+        "요",
+        "오",
+        "야"
+      ]
+    },
+    {
+      "hanja": "末",
+      "pinyin": "mò",
+      "answer": "말",
+      "options": [
+        "마",
+        "말",
+        "막"
+      ]
+    },
+    {
+      "hanja": "再",
+      "pinyin": "zài",
+      "answer": "재",
+      "options": [
+        "채",
+        "새",
+        "재"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "일상",
+      "rom": "ilsang",
+      "trad": "日常",
+      "simp": "日常",
+      "pinyin": "rìcháng",
+      "meaning": {
+        "ru": "повседневная жизнь, будни",
+        "en": "daily life",
+        "zh": "日常（生活）",
+        "uz": "kundalik hayot",
+        "tg": "ҳаёти ҳаррӯза"
+      },
+      "note": {
+        "ru": "일상생활 — повседневная жизнь",
+        "en": "일상생활 = everyday life",
+        "zh": "일상생활＝日常生活",
+        "uz": "일상생활 — kundalik hayot",
+        "tg": "일상생활 — ҳаёти ҳаррӯза"
+      }
+    },
+    {
+      "ko": "아침",
+      "rom": "achim",
+      "meaning": {
+        "ru": "утро; завтрак",
+        "en": "morning; breakfast",
+        "zh": "早上；早饭",
+        "uz": "ertalab; nonushta",
+        "tg": "субҳ; наҳорӣ"
+      },
+      "note": {
+        "ru": "아침을 먹어요 — завтракаю",
+        "en": "아침을 먹어요 = I have breakfast",
+        "zh": "아침을 먹어요＝吃早饭",
+        "uz": "아침을 먹어요 — nonushta qilaman",
+        "tg": "아침을 먹어요 — наҳорӣ мехӯрам"
+      }
+    },
+    {
+      "ko": "점심",
+      "rom": "jeomsim",
+      "trad": "點心",
+      "simp": "点心",
+      "pinyin": "diǎnxin",
+      "meaning": {
+        "ru": "обед; полдень",
+        "en": "lunch; midday",
+        "zh": "午饭；中午",
+        "uz": "tushlik",
+        "tg": "хӯроки нисфирӯзӣ"
+      },
+      "warning": {
+        "ru": "в кит. 点心 — сладости, закуски (дим-сам); в кор. — обед",
+        "en": "In Chinese 点心 means snacks or dim sum; in Korean it is lunch",
+        "zh": "中文“点心”是小吃、糕点；韩语是午饭",
+        "uz": "xitoychada — shirinlik; koreyschada — tushlik",
+        "tg": "дар чинӣ — газак; дар кореягӣ — хӯроки нисфирӯзӣ"
+      }
+    },
+    {
+      "ko": "저녁",
+      "rom": "jeonyeok",
+      "meaning": {
+        "ru": "вечер; ужин",
+        "en": "evening; dinner",
+        "zh": "晚上；晚饭",
+        "uz": "kechqurun; kechki ovqat",
+        "tg": "бегоҳ; хӯроки шом"
+      }
+    },
+    {
+      "ko": "일어나다",
+      "rom": "ireonada",
+      "meaning": {
+        "ru": "вставать, просыпаться",
+        "en": "to get up, wake up",
+        "zh": "起床",
+        "uz": "turmoq, uygʻonmoq",
+        "tg": "хестан, бедор шудан"
+      },
+      "note": {
+        "ru": "→ 일어나요",
+        "en": "→ 일어나요",
+        "zh": "→ 일어나요",
+        "uz": "→ 일어나요",
+        "tg": "→ 일어나요"
+      }
+    },
+    {
+      "ko": "자다",
+      "rom": "jada",
+      "meaning": {
+        "ru": "спать",
+        "en": "to sleep",
+        "zh": "睡觉",
+        "uz": "uxlamoq",
+        "tg": "хобидан"
+      },
+      "note": {
+        "ru": "→ 자요",
+        "en": "→ 자요",
+        "zh": "→ 자요",
+        "uz": "→ 자요",
+        "tg": "→ 자요"
+      }
+    },
+    {
+      "ko": "씻다",
+      "rom": "ssitda",
+      "meaning": {
+        "ru": "мыться, умываться",
+        "en": "to wash (oneself)",
+        "zh": "洗（脸、澡）",
+        "uz": "yuvinmoq",
+        "tg": "шустушӯ кардан"
+      },
+      "note": {
+        "ru": "→ 씻어요 [씨서요]",
+        "en": "→ 씻어요 [씨서요]",
+        "zh": "→ 씻어요 [씨서요]",
+        "uz": "→ 씻어요",
+        "tg": "→ 씻어요"
+      }
+    },
+    {
+      "ko": "일하다",
+      "rom": "ilhada",
+      "meaning": {
+        "ru": "работать",
+        "en": "to work",
+        "zh": "工作",
+        "uz": "ishlamoq",
+        "tg": "кор кардан"
+      },
+      "note": {
+        "ru": "→ 일해요; 일 — работа, дело",
+        "en": "→ 일해요; 일 = work, a job",
+        "zh": "→ 일해요；일＝工作、事情",
+        "uz": "→ 일해요; 일 — ish",
+        "tg": "→ 일해요; 일 — кор"
+      }
+    },
+    {
+      "ko": "출근",
+      "rom": "chulgeun",
+      "trad": "出勤",
+      "simp": "出勤",
+      "pinyin": "chūqín",
+      "meaning": {
+        "ru": "выход на работу, дорога на работу",
+        "en": "going to work",
+        "zh": "上班",
+        "uz": "ishga borish",
+        "tg": "ба кор рафтан"
+      },
+      "warning": {
+        "ru": "в кит. 出勤 — «присутствовать на работе»; «ехать на работу» — 上班",
+        "en": "In Chinese 出勤 means “to be present at work”; “go to work” is 上班",
+        "zh": "中文“出勤”是出勤率的出勤；“去上班”说“上班”",
+        "uz": "xitoychada — «ishda hozir boʻlish»",
+        "tg": "дар чинӣ — «дар кор ҳозир будан»"
+      },
+      "note": {
+        "ru": "출근해요 — иду на работу",
+        "en": "출근해요 = I go to work",
+        "zh": "출근해요＝上班",
+        "uz": "출근해요 — ishga boraman",
+        "tg": "출근해요 — ба кор меравам"
+      }
+    },
+    {
+      "ko": "퇴근",
+      "rom": "toegeun",
+      "trad": "退勤",
+      "simp": "退勤",
+      "pinyin": "tuìqín",
+      "meaning": {
+        "ru": "уход с работы",
+        "en": "leaving work",
+        "zh": "下班",
+        "uz": "ishdan qaytish",
+        "tg": "аз кор баргаштан"
+      },
+      "warning": {
+        "ru": "в кит. 退勤 не говорят — это 下班",
+        "en": "Chinese does not use 退勤 — it says 下班",
+        "zh": "中文不说“退勤”，说“下班”",
+        "uz": "xitoychada 下班 deyiladi",
+        "tg": "дар чинӣ 下班 мегӯянд"
+      },
+      "note": {
+        "ru": "퇴근 후에 — после работы",
+        "en": "퇴근 후에 = after work",
+        "zh": "퇴근 후에＝下班以后",
+        "uz": "퇴근 후에 — ishdan keyin",
+        "tg": "퇴근 후에 — баъд аз кор"
+      }
+    },
+    {
+      "ko": "운동",
+      "rom": "undong",
+      "trad": "運動",
+      "simp": "运动",
+      "pinyin": "yùndòng",
+      "meaning": {
+        "ru": "спорт, тренировка",
+        "en": "exercise, sport",
+        "zh": "运动；锻炼",
+        "uz": "sport, mashq",
+        "tg": "варзиш"
+      },
+      "note": {
+        "ru": "운동해요 — занимаюсь спортом",
+        "en": "운동해요 = I work out",
+        "zh": "운동해요＝运动、锻炼",
+        "uz": "운동해요 — sport qilaman",
+        "tg": "운동해요 — варзиш мекунам"
+      }
+    },
+    {
+      "ko": "주말",
+      "rom": "jumal",
+      "trad": "週末",
+      "simp": "周末",
+      "pinyin": "zhōumò",
+      "meaning": {
+        "ru": "выходные",
+        "en": "weekend",
+        "zh": "周末",
+        "uz": "dam olish kunlari",
+        "tg": "рӯзҳои истироҳат"
+      }
+    },
+    {
+      "ko": "요일",
+      "rom": "yoil",
+      "trad": "曜日",
+      "simp": "曜日",
+      "pinyin": "yàorì",
+      "meaning": {
+        "ru": "день недели",
+        "en": "day of the week",
+        "zh": "星期（几）",
+        "uz": "hafta kuni",
+        "tg": "рӯзи ҳафта"
+      },
+      "warning": {
+        "ru": "в кит. дни недели — 星期一…; 曜日 — корейская и японская система",
+        "en": "Chinese says 星期一…; 曜日 is the Korean and Japanese system",
+        "zh": "中文说“星期一……”；“曜日”是韩语、日语的说法",
+        "uz": "xitoychada 星期一… deyiladi",
+        "tg": "дар чинӣ 星期一… мегӯянд"
+      },
+      "note": {
+        "ru": "무슨 요일이에요? — какой день недели?",
+        "en": "무슨 요일이에요? = What day is it?",
+        "zh": "무슨 요일이에요?＝星期几？",
+        "uz": "무슨 요일이에요? — qaysi kun?",
+        "tg": "무슨 요일이에요? — кадом рӯз?"
+      }
+    },
+    {
+      "ko": "월요일",
+      "rom": "woryoil",
+      "trad": "月曜日",
+      "simp": "月曜日",
+      "pinyin": "yuèyàorì",
+      "meaning": {
+        "ru": "понедельник",
+        "en": "Monday",
+        "zh": "星期一",
+        "uz": "dushanba",
+        "tg": "душанбе"
+      },
+      "note": {
+        "ru": "月 — Луна",
+        "en": "月 = the Moon",
+        "zh": "月＝月亮",
+        "uz": "月 — Oy",
+        "tg": "月 — Моҳ"
+      }
+    },
+    {
+      "ko": "금요일",
+      "rom": "geumyoil",
+      "trad": "金曜日",
+      "simp": "金曜日",
+      "pinyin": "jīnyàorì",
+      "meaning": {
+        "ru": "пятница",
+        "en": "Friday",
+        "zh": "星期五",
+        "uz": "juma",
+        "tg": "ҷумъа"
+      },
+      "note": {
+        "ru": "金 — Венера («металл»)",
+        "en": "金 = Venus (“metal”)",
+        "zh": "金＝金星",
+        "uz": "金 — Zuhra",
+        "tg": "金 — Зуҳра"
+      }
+    },
+    {
+      "ko": "토요일",
+      "rom": "toyoil",
+      "trad": "土曜日",
+      "simp": "土曜日",
+      "pinyin": "tǔyàorì",
+      "meaning": {
+        "ru": "суббота",
+        "en": "Saturday",
+        "zh": "星期六",
+        "uz": "shanba",
+        "tg": "шанбе"
+      },
+      "note": {
+        "ru": "土 — Сатурн («земля»)",
+        "en": "土 = Saturn (“earth”)",
+        "zh": "土＝土星",
+        "uz": "土 — Saturn",
+        "tg": "土 — Зуҳал"
+      }
+    },
+    {
+      "ko": "일요일",
+      "rom": "iryoil",
+      "trad": "日曜日",
+      "simp": "日曜日",
+      "pinyin": "rìyàorì",
+      "meaning": {
+        "ru": "воскресенье",
+        "en": "Sunday",
+        "zh": "星期天",
+        "uz": "yakshanba",
+        "tg": "якшанбе"
+      },
+      "note": {
+        "ru": "日 — Солнце; читается [이료일]",
+        "en": "日 = the Sun; pronounced [이료일]",
+        "zh": "日＝太阳；读作 [이료일]",
+        "uz": "日 — Quyosh",
+        "tg": "日 — Офтоб"
+      }
+    },
+    {
+      "ko": "보통",
+      "rom": "botong",
+      "trad": "普通",
+      "simp": "普通",
+      "pinyin": "pǔtōng",
+      "meaning": {
+        "ru": "обычно; обычный",
+        "en": "usually; ordinary",
+        "zh": "通常、一般；普通",
+        "uz": "odatda; oddiy",
+        "tg": "одатан; оддӣ"
+      },
+      "warning": {
+        "ru": "в кор. чаще наречие «обычно»: 보통 일곱 시에 일어나요",
+        "en": "In Korean it is mostly an adverb, “usually”: 보통 일곱 시에 일어나요",
+        "zh": "韩语常作副词“通常”：보통 일곱 시에 일어나요＝通常七点起床",
+        "uz": "koreyschada koʻpincha «odatda»",
+        "tg": "дар кореягӣ бештар «одатан»"
+      }
+    },
+    {
+      "ko": "자주",
+      "rom": "jaju",
+      "meaning": {
+        "ru": "часто",
+        "en": "often",
+        "zh": "经常",
+        "uz": "tez-tez",
+        "tg": "аксар вақт"
+      }
+    },
+    {
+      "ko": "가끔",
+      "rom": "gakkeum",
+      "meaning": {
+        "ru": "иногда",
+        "en": "sometimes",
+        "zh": "有时候",
+        "uz": "baʼzan",
+        "tg": "баъзан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 안 — «не»",
+          "en": "1. 안 — “not”",
+          "zh": "1. 안 ——“不”",
+          "uz": "1. 안 — «emas»",
+          "tg": "1. 안 — «не»"
+        },
+        "body": {
+          "ru": "Ставим 안 прямо перед глаголом: 가요 → 안 가요 — не иду, 먹어요 → 안 먹어요 — не ем. У глаголов «слово + 하다» 안 встаёт между ними: 운동해요 → 운동 안 해요, 일해요 → 일 안 해요. Но 좋아해요 — одно слово: 안 좋아해요. А «нет, не имеется» — по-прежнему 없어요.",
+          "en": "Put 안 right before the verb: 가요 → 안 가요 (I don’t go), 먹어요 → 안 먹어요 (I don’t eat). With “noun + 하다” verbs 안 goes between them: 운동해요 → 운동 안 해요, 일해요 → 일 안 해요. But 좋아해요 is one word: 안 좋아해요. “There isn’t / I don’t have” is still 없어요.",
+          "zh": "把 안 放在动词前：가요 → 안 가요＝不去，먹어요 → 안 먹어요＝不吃。“名词 + 하다”的动词，안 插在中间：운동해요 → 운동 안 해요，일해요 → 일 안 해요。但 좋아해요 是一个词：안 좋아해요。“没有”还是用 없어요。",
+          "uz": "Feʼldan oldin 안: 가요 → 안 가요, 먹어요 → 안 먹어요. «Soʻz + 하다» feʼllarida oʻrtada: 운동 안 해요. «Yoʻq» — 없어요.",
+          "tg": "Пеш аз феъл 안: 가요 → 안 가요, 먹어요 → 안 먹어요. Дар феълҳои «калима + 하다» дар миён: 운동 안 해요. «Нест» — 없어요."
+        },
+        "via": {
+          "ru": "안 — это 不: 不去 → 안 가요, 不吃 → 안 먹어요. А 不是 — это 아니에요, 没有 — 없어요: три разных «не», как и в китайском.",
+          "en": "안 is 不: 不去 → 안 가요, 不吃 → 안 먹어요. 不是 is 아니에요 and 没有 is 없어요 — three different “nots”, just like in Chinese.",
+          "zh": "안 就是“不”：不去 → 안 가요，不吃 → 안 먹어요。“不是”是 아니에요，“没有”是 없어요，和中文一样分三种。",
+          "uz": "안 — bu 不: 不去 → 안 가요. 不是 — 아니에요, 没有 — 없어요.",
+          "tg": "안 — ин 不: 不去 → 안 가요. 不是 — 아니에요, 没有 — 없어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. -고 — «и (потом)»",
+          "en": "2. -고 — “and (then)”",
+          "zh": "2. -고 ——“……然后……”",
+          "uz": "2. -고 — «va (keyin)»",
+          "tg": "2. -고 — «ва (баъд)»"
+        },
+        "body": {
+          "ru": "Основа глагола (без -다) + 고 связывает два действия по порядку: 씻다 → 씻고 자요 — умываюсь и ложусь спать, 먹다 → 아침을 먹고 학교에 가요 — завтракаю и иду в университет. Вежливое окончание -아요/-어요 стоит только у последнего глагола.",
+          "en": "Verb stem (without -다) + 고 links two actions in order: 씻다 → 씻고 자요 (I wash and go to bed), 먹다 → 아침을 먹고 학교에 가요 (I have breakfast and go to school). Only the last verb takes the polite ending -아요/-어요.",
+          "zh": "动词词干（去掉 -다）+ 고，把两个动作按顺序连起来：씻다 → 씻고 자요＝洗漱后睡觉，먹다 → 아침을 먹고 학교에 가요＝吃完早饭去学校。礼貌词尾 -아요/-어요 只加在最后一个动词上。",
+          "uz": "Oʻzak + 고 ikki harakatni ketma-ket bogʻlaydi: 씻고 자요, 아침을 먹고 학교에 가요. Oxirgi feʼlgina -아요/-어요 oladi.",
+          "tg": "Асос + 고 ду амалро пай дар пай мепайвандад: 씻고 자요, 아침을 먹고 학교에 가요. Танҳо феъли охир -아요/-어요 мегирад."
+        },
+        "via": {
+          "ru": "Это 然后 / 了…再…: 吃了早饭去学校 → 아침을 먹고 학교에 가요. Основа та же, что в -고 싶어요 из урока 5.",
+          "en": "It works like 然后 or 了…再…: 吃了早饭去学校 → 아침을 먹고 학교에 가요. The stem is the same as in -고 싶어요 from lesson 5.",
+          "zh": "相当于“……然后……”“……了再……”：吃了早饭去学校 → 아침을 먹고 학교에 가요。词干和第5课的 -고 싶어요 一样。",
+          "uz": "然后 kabi: 吃了早饭去学校 → 아침을 먹고 학교에 가요.",
+          "tg": "Мисли 然后: 吃了早饭去学校 → 아침을 먹고 학교에 가요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. 부터 … 까지 — «с … до …»",
+          "en": "3. 부터 … 까지 — “from … to …”",
+          "zh": "3. 부터 … 까지 ——“从……到……”",
+          "uz": "3. 부터 … 까지 — «…dan …gacha»",
+          "tg": "3. 부터 … 까지 — «аз … то …»"
+        },
+        "body": {
+          "ru": "부터 — «с, начиная с», 까지 — «до». Обе частицы ставятся после времени или дня: 아홉 시부터 여섯 시까지 일해요 — работаю с девяти до шести; 월요일부터 금요일까지 — с понедельника по пятницу. Можно и по одной: 열 시까지 자요 — сплю до десяти.",
+          "en": "부터 means “from, starting at”, 까지 means “until”. Both go after a time or a day: 아홉 시부터 여섯 시까지 일해요 (I work from nine to six); 월요일부터 금요일까지 (Monday to Friday). Each works alone too: 열 시까지 자요 (I sleep until ten).",
+          "zh": "부터＝从……开始，까지＝到……为止，都放在时间或星期后面：아홉 시부터 여섯 시까지 일해요＝从九点工作到六点；월요일부터 금요일까지＝从星期一到星期五。也可以单用：열 시까지 자요＝睡到十点。",
+          "uz": "부터 — «…dan», 까지 — «…gacha»: 아홉 시부터 여섯 시까지 일해요. Alohida ham: 열 시까지 자요.",
+          "tg": "부터 — «аз», 까지 — «то»: 아홉 시부터 여섯 시까지 일해요. Алоҳида ҳам: 열 시까지 자요."
+        },
+        "via": {
+          "ru": "从九点到六点 → 아홉 시부터 여섯 시까지: порядок как в китайском, только 从 и 到 превращаются в частицы после слова.",
+          "en": "从九点到六点 → 아홉 시부터 여섯 시까지: same order as Chinese, but 从 and 到 become particles after the word.",
+          "zh": "从九点到六点 → 아홉 시부터 여섯 시까지：顺序和中文一样，只是“从”“到”变成放在后面的助词。",
+          "uz": "从九点到六点 → 아홉 시부터 여섯 시까지: tartib bir xil, faqat qoʻshimchalar soʻzdan keyin.",
+          "tg": "从九点到六点 → 아홉 시부터 여섯 시까지: тартиб якхела, танҳо пасвандҳо баъди калима."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      },
+      {
+        "title": {
+          "ru": "4. Дни недели и «как часто»",
+          "en": "4. Days of the week and “how often”",
+          "zh": "4. 星期和频率",
+          "uz": "4. Hafta kunlari va «qanchalik tez-tez»",
+          "tg": "4. Рӯзҳои ҳафта ва «чанд вақт»"
+        },
+        "body": {
+          "ru": "Семь дней: 월 · 화 · 수 · 목 · 금 · 토 · 일 + 요일. С днём ставим 에: 토요일에 운동해요 — в субботу занимаюсь спортом; 주말에 — в выходные. Слова частоты стоят перед глаголом: 매일 — каждый день, 보통 — обычно, 자주 — часто, 가끔 — иногда.",
+          "en": "Seven days: 월 · 화 · 수 · 목 · 금 · 토 · 일 + 요일. Add 에 for “on”: 토요일에 운동해요 (I work out on Saturday); 주말에 (at the weekend). Frequency words go before the verb: 매일 every day, 보통 usually, 자주 often, 가끔 sometimes.",
+          "zh": "七天：월 · 화 · 수 · 목 · 금 · 토 · 일 + 요일。“在星期几”加 에：토요일에 운동해요＝星期六运动；주말에＝周末。频率副词放在动词前：매일 每天，보통 通常，자주 经常，가끔 有时候。",
+          "uz": "Yetti kun: 월 · 화 · 수 · 목 · 금 · 토 · 일 + 요일. Kun bilan 에: 토요일에. Chastota soʻzlari feʼldan oldin: 매일, 보통, 자주, 가끔.",
+          "tg": "Ҳафт рӯз: 월 · 화 · 수 · 목 · 금 · 토 · 일 + 요일. Бо рӯз 에: 토요일에. Калимаҳои басомад пеш аз феъл: 매일, 보통, 자주, 가끔."
+        },
+        "via": {
+          "ru": "Дни недели — это «семь светил» 七曜: 月 Луна, 火 Марс, 水 Меркурий, 木 Юпитер, 金 Венера, 土 Сатурн, 日 Солнце. Порядок как в 星期一…星期天: с понедельника.",
+          "en": "The days are the “seven luminaries” 七曜: 月 Moon, 火 Mars, 水 Mercury, 木 Jupiter, 金 Venus, 土 Saturn, 日 Sun. They run in the same order as 星期一…星期天, starting on Monday.",
+          "zh": "韩语的星期是“七曜”：月、火、水、木、金、土、日，和“星期一……星期天”顺序一样，从星期一开始。",
+          "uz": "Hafta kunlari — 七曜: 月, 火, 水, 木, 金, 土, 日.",
+          "tg": "Рӯзҳои ҳафта — 七曜: 月, 火, 水, 木, 金, 土, 日."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "안 + V",
+          "examples": "안 가요 · 안 먹어요 · 안 자요",
+          "label": {
+            "ru": "обычный глагол",
+            "en": "ordinary verb",
+            "zh": "一般动词",
+            "uz": "oddiy feʼl",
+            "tg": "феъли оддӣ"
+          }
+        },
+        {
+          "form": "N 안 해요",
+          "examples": "운동 안 해요 · 일 안 해요 · 공부 안 해요",
+          "label": {
+            "ru": "глаголы «слово + 하다»",
+            "en": "“noun + 하다” verbs",
+            "zh": "“名词 + 하다”动词",
+            "uz": "«soʻz + 하다» feʼllari",
+            "tg": "феълҳои «калима + 하다»"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-고 V",
+          "examples": "씻고 자요 · 아침을 먹고 출근해요",
+          "label": {
+            "ru": "сначала …, потом …",
+            "en": "first …, then …",
+            "zh": "先……然后……",
+            "uz": "avval …, keyin …",
+            "tg": "аввал …, баъд …"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N부터",
+          "examples": "아홉 시부터 · 월요일부터",
+          "label": {
+            "ru": "с …",
+            "en": "from …",
+            "zh": "从……",
+            "uz": "…dan",
+            "tg": "аз …"
+          }
+        },
+        {
+          "form": "N까지",
+          "examples": "여섯 시까지 · 금요일까지",
+          "label": {
+            "ru": "до …",
+            "en": "until …",
+            "zh": "到……",
+            "uz": "…gacha",
+            "tg": "то …"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "월 화 수 목 금 토 일 + 요일",
+          "examples": "월요일 · 수요일 · 일요일",
+          "label": {
+            "ru": "дни недели",
+            "en": "days of the week",
+            "zh": "星期",
+            "uz": "hafta kunlari",
+            "tg": "рӯзҳои ҳафта"
+          }
+        },
+        {
+          "form": "N에",
+          "examples": "토요일에 · 주말에 · 아침에",
+          "label": {
+            "ru": "когда",
+            "en": "when",
+            "zh": "什么时候",
+            "uz": "qachon",
+            "tg": "кай"
+          }
+        },
+        {
+          "form": "매일 · 보통 · 자주 · 가끔",
+          "examples": "가끔 운동해요 · 보통 일곱 시에 일어나요",
+          "label": {
+            "ru": "как часто",
+            "en": "how often",
+            "zh": "频率",
+            "uz": "qanchalik tez-tez",
+            "tg": "чанд вақт"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "我周末<mark>不</mark>去学校。",
+        "ko": "저는 주말에 학교에 <mark>안</mark> 가요.",
+        "order": "我 · 周末 · 不 · 去 · 学校 → 저는 · 주말에 · 학교에 · 안 · 가요"
+      },
+      "CMP2": {
+        "zh": "我吃<mark>了</mark>早饭<mark>去</mark>学校。",
+        "ko": "저는 아침을 <mark>먹고</mark> 학교에 가요.",
+        "order": "吃了早饭 · 去学校 → 아침을 먹고 · 학교에 가요"
+      },
+      "CMP3": {
+        "zh": "<mark>从</mark>九点<mark>到</mark>六点工作。",
+        "ko": "아홉 시<mark>부터</mark> 여섯 시<mark>까지</mark> 일해요.",
+        "order": "从 · 九点 · 到 · 六点 · 工作 → 아홉 시 · 부터 · 여섯 시 · 까지 · 일해요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "저는 보통 일곱 시에 일어나요.",
+        "hanja": "저는 <em>普通</em> 일곱 <em>時</em>에 일어나요.",
+        "rom": "Jeoneun botong ilgop sie ireonayo.",
+        "tr": {
+          "ru": "Обычно я встаю в семь.",
+          "en": "I usually get up at seven.",
+          "zh": "我通常七点起床。",
+          "uz": "Men odatda soat yettida turaman.",
+          "tg": "Ман одатан соати ҳафт мехезам."
+        }
+      },
+      {
+        "ko": "민준 씨는 아홉 시부터 여섯 시까지 일해요.",
+        "hanja": "민준 <em>氏</em>는 아홉 <em>時</em>부터 여섯 <em>時</em>까지 일해요.",
+        "rom": "Minjun ssineun ahop sibuteo yeoseot sikkaji ilhaeyo.",
+        "tr": {
+          "ru": "Минджун работает с девяти до шести.",
+          "en": "Minjun works from nine to six.",
+          "zh": "民俊从九点工作到六点。",
+          "uz": "Minjun soat toʻqqizdan oltigacha ishlaydi.",
+          "tg": "Минҷун аз соати нӯҳ то шаш кор мекунад."
+        }
+      },
+      {
+        "ko": "저는 아침을 먹고 학교에 가요.",
+        "hanja": "저는 아침을 먹고 <em>學校</em>에 가요.",
+        "rom": "Jeoneun achimeul meokgo hakgyoe gayo.",
+        "tr": {
+          "ru": "Я завтракаю и иду в университет.",
+          "en": "I have breakfast and then go to school.",
+          "zh": "我吃完早饭去学校。",
+          "uz": "Nonushta qilib, maktabga boraman.",
+          "tg": "Наҳорӣ хӯрда, ба мактаб меравам."
+        }
+      },
+      {
+        "ko": "주말에는 일 안 해요.",
+        "hanja": "<em>週末</em>에는 일 안 해요.",
+        "rom": "Jumareneun il an haeyo.",
+        "tr": {
+          "ru": "В выходные я не работаю.",
+          "en": "I don’t work at weekends.",
+          "zh": "周末我不工作。",
+          "uz": "Dam olish kunlari ishlamayman.",
+          "tg": "Дар рӯзҳои истироҳат кор намекунам."
+        },
+        "note": {
+          "ru": "일하다 → 일 안 해요",
+          "en": "일하다 → 일 안 해요",
+          "zh": "일하다 → 일 안 해요",
+          "uz": "일하다 → 일 안 해요",
+          "tg": "일하다 → 일 안 해요"
+        }
+      },
+      {
+        "ko": "리웨이 씨는 가끔 운동해요.",
+        "hanja": "리웨이 <em>氏</em>는 가끔 <em>運動</em>해요.",
+        "rom": "Riwei ssineun gakkeum undonghaeyo.",
+        "tr": {
+          "ru": "Ли Вэй иногда занимается спортом.",
+          "en": "Li Wei sometimes works out.",
+          "zh": "李伟有时候运动。",
+          "uz": "Li Vey baʼzan sport bilan shugʻullanadi.",
+          "tg": "Ли Вей баъзан варзиш мекунад."
+        }
+      },
+      {
+        "ko": "오늘은 무슨 요일이에요? — 금요일이에요.",
+        "hanja": "오늘은 무슨 <em>曜日</em>이에요? — <em>金曜日</em>이에요.",
+        "rom": "Oneureun museun yoirieyo? — Geumyoirieyo.",
+        "tr": {
+          "ru": "Какой сегодня день недели? — Пятница.",
+          "en": "What day is it today? — It’s Friday.",
+          "zh": "今天星期几？——星期五。",
+          "uz": "Bugun qaysi kun? — Juma.",
+          "tg": "Имрӯз кадом рӯз аст? — Ҷумъа."
+        },
+        "note": {
+          "ru": "무슨 — «какой»",
+          "en": "무슨 = what, which",
+          "zh": "무슨＝什么",
+          "uz": "무슨 — qaysi",
+          "tg": "무슨 — кадом"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 아침을 __ 먹어요.",
+        "options": [
+          "안",
+          "아니"
+        ],
+        "answer": "안",
+        "why": {
+          "ru": "«не» перед глаголом → 안",
+          "en": "“not” before a verb → 안",
+          "zh": "动词前的“不” → 안",
+          "uz": "feʼldan oldin → 안",
+          "tg": "пеш аз феъл → 안"
+        }
+      },
+      {
+        "question": "주말에는 __.",
+        "options": [
+          "공부 안 해요",
+          "안 공부해요"
+        ],
+        "answer": "공부 안 해요",
+        "why": {
+          "ru": "하다-глагол: 안 между словом и 해요",
+          "en": "하다 verb: 안 goes between the noun and 해요",
+          "zh": "하다 动词：안 放在名词和 해요 之间",
+          "uz": "하다 feʼli: 안 oʻrtada",
+          "tg": "феъли 하다: 안 дар миён"
+        },
+        "hint": {
+          "ru": "공부하다",
+          "en": "공부하다",
+          "zh": "공부하다",
+          "uz": "공부하다",
+          "tg": "공부하다"
+        }
+      },
+      {
+        "question": "밥을 먹__ 학교에 가요.",
+        "options": [
+          "고",
+          "어요"
+        ],
+        "answer": "고",
+        "why": {
+          "ru": "два действия по порядку → -고",
+          "en": "two actions in a row → -고",
+          "zh": "两个动作先后 → -고",
+          "uz": "ikki harakat → -고",
+          "tg": "ду амал → -고"
+        }
+      },
+      {
+        "question": "저는 씻__ 자요.",
+        "options": [
+          "고",
+          "어"
+        ],
+        "answer": "고",
+        "why": {
+          "ru": "씻다 → 씻고",
+          "en": "씻다 → 씻고",
+          "zh": "씻다 → 씻고",
+          "uz": "씻다 → 씻고",
+          "tg": "씻다 → 씻고"
+        }
+      },
+      {
+        "question": "아홉 시__ 여섯 시까지 일해요.",
+        "options": [
+          "부터",
+          "까지"
+        ],
+        "answer": "부터",
+        "why": {
+          "ru": "«с» → 부터",
+          "en": "“from” → 부터",
+          "zh": "“从” → 부터",
+          "uz": "«…dan» → 부터",
+          "tg": "«аз» → 부터"
+        }
+      },
+      {
+        "question": "월요일부터 금요일__ 수업이 있어요.",
+        "options": [
+          "까지",
+          "부터"
+        ],
+        "answer": "까지",
+        "why": {
+          "ru": "«до» → 까지",
+          "en": "“until” → 까지",
+          "zh": "“到” → 까지",
+          "uz": "«…gacha» → 까지",
+          "tg": "«то» → 까지"
+        }
+      },
+      {
+        "question": "토요일__ 운동해요.",
+        "options": [
+          "에",
+          "에서"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "когда → 에",
+          "en": "when → 에",
+          "zh": "时间 → 에",
+          "uz": "qachon → 에",
+          "tg": "кай → 에"
+        }
+      },
+      {
+        "question": "수요일 = __ 曜日",
+        "options": [
+          "水",
+          "火"
+        ],
+        "answer": "水",
+        "why": {
+          "ru": "수 = 水 «вода», 화 = 火 «огонь»",
+          "en": "수 = 水 “water”, 화 = 火 “fire”",
+          "zh": "수＝水，화＝火",
+          "uz": "수 = 水, 화 = 火",
+          "tg": "수 = 水, 화 = 火"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "저는 보통 아침 일곱 시에 일어나요.",
+      "hanja": "저는 <em>普通</em> 아침 일곱 <em>時</em>에 일어나요.",
+      "rom": "Jeoneun botong achim ilgop sie ireonayo.",
+      "tr": {
+        "ru": "Обычно я встаю в семь утра.",
+        "en": "I usually get up at seven in the morning.",
+        "zh": "我通常早上七点起床。",
+        "uz": "Men odatda ertalab soat yettida turaman.",
+        "tg": "Ман одатан субҳ соати ҳафт мехезам."
+      }
+    },
+    {
+      "ko": "씻고 아침을 먹어요.",
+      "rom": "Ssitgo achimeul meogeoyo.",
+      "tr": {
+        "ru": "Умываюсь и завтракаю.",
+        "en": "I wash and have breakfast.",
+        "zh": "洗漱完吃早饭。",
+        "uz": "Yuvinib, nonushta qilaman.",
+        "tg": "Шуста, наҳорӣ мехӯрам."
+      }
+    },
+    {
+      "ko": "월요일부터 금요일까지 학교에 수업이 있어요.",
+      "hanja": "<em>月曜日</em>부터 <em>金曜日</em>까지 <em>學校</em>에 <em>授業</em>이 있어요.",
+      "rom": "Woryoilbuteo geumyoilkkaji hakgyoe sueobi isseoyo.",
+      "tr": {
+        "ru": "С понедельника по пятницу у меня занятия в университете.",
+        "en": "From Monday to Friday I have classes at university.",
+        "zh": "从星期一到星期五，我在学校有课。",
+        "uz": "Dushanbadan jumagacha universitetda darslarim bor.",
+        "tg": "Аз душанбе то ҷумъа дар донишгоҳ дарс дорам."
+      }
+    },
+    {
+      "ko": "수업은 아홉 시부터 세 시까지예요.",
+      "hanja": "<em>授業</em>은 아홉 <em>時</em>부터 세 <em>時</em>까지예요.",
+      "rom": "Sueobeun ahop sibuteo se sikkajiyeyo.",
+      "tr": {
+        "ru": "Занятия — с девяти до трёх.",
+        "en": "Classes are from nine to three.",
+        "zh": "课从九点到三点。",
+        "uz": "Darslar toʻqqizdan uchgacha.",
+        "tg": "Дарсҳо аз нӯҳ то се."
+      },
+      "note": {
+        "ru": "까지 + 예요 — «до … (длится)»",
+        "en": "까지 + 예요 = “(it lasts) until …”",
+        "zh": "까지 + 예요＝“到……为止”",
+        "uz": "까지 + 예요 — «…gacha»",
+        "tg": "까지 + 예요 — «то …»"
+      }
+    },
+    {
+      "ko": "수업 후에 도서관에서 공부하고 저녁을 먹어요.",
+      "hanja": "<em>授業</em> <em>後</em>에 <em>圖書館</em>에서 <em>工夫</em>하고 저녁을 먹어요.",
+      "rom": "Sueop hue doseogwaneseo gongbuhago jeonyeogeul meogeoyo.",
+      "tr": {
+        "ru": "После занятий занимаюсь в библиотеке и ужинаю.",
+        "en": "After class I study in the library and then have dinner.",
+        "zh": "下课后在图书馆学习，然后吃晚饭。",
+        "uz": "Darsdan keyin kutubxonada oʻqib, kechki ovqat yeyman.",
+        "tg": "Баъд аз дарс дар китобхона хонда, хӯроки шом мехӯрам."
+      }
+    },
+    {
+      "ko": "민준 씨는 아홉 시에 출근하고 여섯 시에 퇴근해요.",
+      "hanja": "민준 <em>氏</em>는 아홉 <em>時</em>에 <em>出勤</em>하고 여섯 <em>時</em>에 <em>退勤</em>해요.",
+      "rom": "Minjun ssineun ahop sie chulgeunhago yeoseot sie toegeunhaeyo.",
+      "tr": {
+        "ru": "Минджун приходит на работу в девять и уходит в шесть.",
+        "en": "Minjun starts work at nine and leaves at six.",
+        "zh": "民俊九点上班，六点下班。",
+        "uz": "Minjun soat toʻqqizda ishga kelib, oltida ketadi.",
+        "tg": "Минҷун соати нӯҳ ба кор омада, соати шаш меравад."
+      }
+    },
+    {
+      "ko": "민준 씨는 퇴근 후에 자주 운동해요. 저는 가끔 운동해요.",
+      "hanja": "민준 <em>氏</em>는 <em>退勤</em> <em>後</em>에 자주 <em>運動</em>해요. 저는 가끔 <em>運動</em>해요.",
+      "rom": "Minjun ssineun toegeun hue jaju undonghaeyo. Jeoneun gakkeum undonghaeyo.",
+      "tr": {
+        "ru": "Минджун после работы часто занимается спортом. А я — иногда.",
+        "en": "Minjun often works out after work. I do sometimes.",
+        "zh": "民俊下班后经常运动。我有时候运动。",
+        "uz": "Minjun ishdan keyin tez-tez sport qiladi. Men baʼzan.",
+        "tg": "Минҷун баъд аз кор аксар варзиш мекунад. Ман баъзан."
+      }
+    },
+    {
+      "ko": "주말에는 학교에 안 가요. 일요일에는 열 시까지 자요!",
+      "hanja": "<em>週末</em>에는 <em>學校</em>에 안 가요. <em>日曜日</em>에는 열 <em>時</em>까지 자요!",
+      "rom": "Jumareneun hakgyoe an gayo. Iryoireneun yeol sikkaji jayo!",
+      "tr": {
+        "ru": "В выходные в университет не хожу. В воскресенье сплю до десяти!",
+        "en": "At weekends I don’t go to university. On Sundays I sleep until ten!",
+        "zh": "周末不去学校。星期天睡到十点！",
+        "uz": "Dam olish kunlari universitetga bormayman. Yakshanba kuni oʻngacha uxlayman!",
+        "tg": "Дар рӯзҳои истироҳат ба донишгоҳ намеравам. Якшанбе то даҳ мехобам!"
+      },
+      "note": {
+        "ru": "에는 — «а вот в …» (выделяет время)",
+        "en": "에는 = “as for on …” (highlights the time)",
+        "zh": "에는＝“在……（的话）”，强调时间",
+        "uz": "에는 — vaqtni ajratadi",
+        "tg": "에는 — вақтро ҷудо мекунад"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 보통 몇 시에 일어나요?",
+        "hanja": "리웨이 <em>氏</em>, <em>普通</em> 몇 <em>時</em>에 일어나요?",
+        "rom": "Riwei ssi, botong myeot sie ireonayo?",
+        "tr": {
+          "ru": "Ли Вэй, во сколько вы обычно встаёте?",
+          "en": "Li Wei, what time do you usually get up?",
+          "zh": "李伟，你通常几点起床？",
+          "uz": "Li Vey, odatda soat nechada turasiz?",
+          "tg": "Ли Вей, одатан соати чанд мехезед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "일곱 시에 일어나요. 민준 씨는요?",
+        "hanja": "일곱 <em>時</em>에 일어나요. 민준 <em>氏</em>는요?",
+        "rom": "Ilgop sie ireonayo. Minjun ssineunyo?",
+        "tr": {
+          "ru": "В семь. А вы?",
+          "en": "At seven. And you?",
+          "zh": "七点起床。你呢？",
+          "uz": "Yettida. Siz-chi?",
+          "tg": "Соати ҳафт. Шумо чӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저는 여섯 시에 일어나요. 아침에 운동하고 출근해요.",
+        "hanja": "저는 여섯 <em>時</em>에 일어나요. 아침에 <em>運動</em>하고 <em>出勤</em>해요.",
+        "rom": "Jeoneun yeoseot sie ireonayo. Achime undonghago chulgeunhaeyo.",
+        "tr": {
+          "ru": "Я встаю в шесть. Утром тренируюсь, потом еду на работу.",
+          "en": "I get up at six. I work out in the morning and then go to work.",
+          "zh": "我六点起床。早上运动完去上班。",
+          "uz": "Men oltida turaman. Ertalab sport qilib, ishga boraman.",
+          "tg": "Ман соати шаш мехезам. Субҳ варзиш карда, ба кор меравам."
+        },
+        "note": {
+          "ru": "아침에 — «утром» (아침 + 에)",
+          "en": "아침에 = in the morning (아침 + 에)",
+          "zh": "아침에＝早上（아침 + 에）",
+          "uz": "아침에 — ertalab",
+          "tg": "아침에 — субҳ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 정말 부지런해요! 저는 아침에 운동 안 해요.",
+        "hanja": "와, 정말 부지런해요! 저는 아침에 <em>運動</em> 안 해요.",
+        "rom": "Wa, jeongmal bujireonhaeyo! Jeoneun achime undong an haeyo.",
+        "tr": {
+          "ru": "Ого, какой вы трудолюбивый! Я по утрам не тренируюсь.",
+          "en": "Wow, you’re so disciplined! I don’t work out in the mornings.",
+          "zh": "哇，你真勤快！我早上不运动。",
+          "uz": "Voy, juda gʻayratlisiz! Men ertalab sport qilmayman.",
+          "tg": "Во, шумо хеле боғайрат! Ман субҳ варзиш намекунам."
+        },
+        "note": {
+          "ru": "부지런해요 — «трудолюбивый, усердный»",
+          "en": "부지런해요 = hard-working, diligent",
+          "zh": "부지런해요＝勤快",
+          "uz": "부지런해요 — gʻayratli",
+          "tg": "부지런해요 — боғайрат"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "회사는 아홉 시부터 여섯 시까지예요. 그래서 아침에 시간이 있어요.",
+        "hanja": "<em>會社</em>는 아홉 <em>時</em>부터 여섯 <em>時</em>까지예요. 그래서 아침에 <em>時間</em>이 있어요.",
+        "rom": "Hoesaneun ahop sibuteo yeoseot sikkajiyeyo. Geuraeseo achime sigani isseoyo.",
+        "tr": {
+          "ru": "Работа у меня с девяти до шести. Поэтому утром есть время.",
+          "en": "Work is from nine to six. So I have time in the morning.",
+          "zh": "公司是九点到六点，所以早上有时间。",
+          "uz": "Ish toʻqqizdan oltigacha. Shuning uchun ertalab vaqtim bor.",
+          "tg": "Кор аз нӯҳ то шаш. Барои ҳамин субҳ вақт дорам."
+        },
+        "note": {
+          "ru": "그래서 — «поэтому»",
+          "en": "그래서 = so, therefore",
+          "zh": "그래서＝所以",
+          "uz": "그래서 — shuning uchun",
+          "tg": "그래서 — барои ҳамин"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "주말에도 일해요?",
+        "hanja": "<em>週末</em>에도 일해요?",
+        "rom": "Jumaredo ilhaeyo?",
+        "tr": {
+          "ru": "А в выходные тоже работаете?",
+          "en": "Do you work at weekends too?",
+          "zh": "周末也工作吗？",
+          "uz": "Dam olish kunlari ham ishlaysizmi?",
+          "tg": "Дар рӯзҳои истироҳат ҳам кор мекунед?"
+        },
+        "note": {
+          "ru": "에도 — «и в …, тоже в …»",
+          "en": "에도 = “on … too”",
+          "zh": "에도＝在……也",
+          "uz": "에도 — …da ham",
+          "tg": "에도 — дар … ҳам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 토요일하고 일요일에는 일 안 해요.",
+        "hanja": "아니요, <em>土曜日</em>하고 <em>日曜日</em>에는 일 안 해요.",
+        "rom": "Aniyo, toyoilhago iryoireneun il an haeyo.",
+        "tr": {
+          "ru": "Нет, в субботу и воскресенье я не работаю.",
+          "en": "No, I don’t work on Saturdays and Sundays.",
+          "zh": "不，星期六和星期天不工作。",
+          "uz": "Yoʻq, shanba va yakshanba ishlamayman.",
+          "tg": "Не, шанбе ва якшанбе кор намекунам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "저도 주말에는 수업이 없어요. 보통 늦게까지 자요.",
+        "hanja": "저도 <em>週末</em>에는 <em>授業</em>이 없어요. <em>普通</em> 늦게까지 자요.",
+        "rom": "Jeodo jumareneun sueobi eopseoyo. Botong neutgekkaji jayo.",
+        "tr": {
+          "ru": "У меня в выходные тоже нет занятий. Обычно сплю допоздна.",
+          "en": "I don’t have classes at weekends either. I usually sleep in.",
+          "zh": "我周末也没课，通常睡到很晚。",
+          "uz": "Menda ham dam olish kunlari dars yoʻq. Odatda kech turaman.",
+          "tg": "Ман ҳам дар рӯзҳои истироҳат дарс надорам. Одатан то дер мехобам."
+        },
+        "note": {
+          "ru": "늦게 — «поздно»; 늦게까지 — «до позднего часа»",
+          "en": "늦게 = late; 늦게까지 = until late",
+          "zh": "늦게＝晚；늦게까지＝到很晚",
+          "uz": "늦게 — kech",
+          "tg": "늦게 — дер"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 이번 토요일에 같이 운동해요!",
+        "hanja": "그럼 이번 <em>土曜日</em>에 같이 <em>運動</em>해요!",
+        "rom": "Geureom ibeon toyoire gachi undonghaeyo!",
+        "tr": {
+          "ru": "Тогда давайте в эту субботу потренируемся вместе!",
+          "en": "Then let’s work out together this Saturday!",
+          "zh": "那这个星期六一起运动吧！",
+          "uz": "Unda shu shanba birga sport qilaylik!",
+          "tg": "Пас ҳамин шанбе якҷоя варзиш кунем!"
+        },
+        "note": {
+          "ru": "이번 — «этот, ближайший»; 같이 — «вместе»; -아요/-어요 здесь — «давайте»",
+          "en": "이번 = this (coming); 같이 = together; here -아요/-어요 means “let’s”",
+          "zh": "이번＝这次、这个；같이＝一起；这里 -아요/-어요 表示“……吧”",
+          "uz": "이번 — shu; 같이 — birga",
+          "tg": "이번 — ҳамин; 같이 — якҷоя"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 몇 시에 만나요?",
+        "hanja": "좋아요! 몇 <em>時</em>에 만나요?",
+        "rom": "Joayo! Myeot sie mannayo?",
+        "tr": {
+          "ru": "Отлично! Во сколько встречаемся?",
+          "en": "Great! What time shall we meet?",
+          "zh": "好啊！几点见？",
+          "uz": "Yaxshi! Soat nechada uchrashamiz?",
+          "tg": "Хуб! Соати чанд вомехӯрем?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아침 아홉 시 어때요?",
+        "hanja": "아침 아홉 <em>時</em> 어때요?",
+        "rom": "Achim ahop si eottaeyo?",
+        "tr": {
+          "ru": "Как насчёт девяти утра?",
+          "en": "How about nine in the morning?",
+          "zh": "早上九点怎么样？",
+          "uz": "Ertalab soat toʻqqiz qalay?",
+          "tg": "Соати нӯҳи субҳ чӣ хел?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 토요일에는 아홉 시에 안 일어나요. 열한 시는 어때요?",
+        "hanja": "음… <em>土曜日</em>에는 아홉 <em>時</em>에 안 일어나요. 열한 <em>時</em>는 어때요?",
+        "rom": "Eum… toyoireneun ahop sie an ireonayo. Yeolhan sineun eottaeyo?",
+        "tr": {
+          "ru": "Хм… В субботу я в девять не встаю. А в одиннадцать?",
+          "en": "Hmm… On Saturdays I’m not up at nine. How about eleven?",
+          "zh": "嗯……星期六我九点起不来。十一点怎么样？",
+          "uz": "Hmm… Shanba kuni toʻqqizda turmayman. Oʻn birda-chi?",
+          "tg": "Ҳм… Шанбе соати нӯҳ намехезам. Соати ёздаҳ чӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 좋아요. 그럼 열한 시에 공원에서 만나요!",
+        "hanja": "하하, 좋아요. 그럼 열한 <em>時</em>에 <em>公園</em>에서 만나요!",
+        "rom": "Haha, joayo. Geureom yeolhan sie gongwoneseo mannayo!",
+        "tr": {
+          "ru": "Ха-ха, хорошо. Тогда в одиннадцать в парке!",
+          "en": "Haha, fine. Then let’s meet in the park at eleven!",
+          "zh": "哈哈，好。那十一点在公园见！",
+          "uz": "Ha-ha, mayli. Unda oʻn birda bogʻda uchrashamiz!",
+          "tg": "Ҳа-ҳа, хуб. Пас соати ёздаҳ дар боғ вомехӯрем!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "月火水木金土日 · 월화수목금토일",
+    "fact": {
+      "ru": "Корейские дни недели — это «семь светил»: Луна, Марс (火), Меркурий (水), Юпитер (木), Венера (金), Сатурн (土) и Солнце. Ту же систему используют в Японии: 月曜日 там читается «гэцуёби». Тому, кто знает иероглифы, учить почти нечего.",
+      "en": "Korean weekdays are the “seven luminaries”: Moon, Mars (火), Mercury (水), Jupiter (木), Venus (金), Saturn (土) and Sun. Japan uses the same system: 月曜日 is read getsuyōbi there. If you know the characters, there is almost nothing to learn.",
+      "zh": "韩语星期用的是“七曜”：月、火、水、木、金、土、日。日本也用同一套，月曜日读作 getsuyōbi。认识汉字的人几乎不用背。",
+      "uz": "Koreyscha hafta kunlari — «yetti yoritgich»: Oy, Mars (火), Merkuriy (水), Yupiter (木), Zuhra (金), Saturn (土) va Quyosh. Yaponiyada ham shunday.",
+      "tg": "Рӯзҳои ҳафтаи кореягӣ — «ҳафт ситора»: Моҳ, Миррих (火), Аторуд (水), Муштарӣ (木), Зуҳра (金), Зуҳал (土) ва Офтоб. Дар Ҷопон ҳам ҳамин тавр."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свой обычный день. Шаблоны: 저는 보통 {num} 시에 일어나요 — 저는 보통 일곱 시에 일어나요, обычно я встаю в семь; {num} 시부터 {num} 시까지 {action} — 아홉 시부터 여섯 시까지 일해요, работаю с девяти до шести; {action}고 {action} — 씻고 아침을 먹어요, умываюсь и завтракаю.",
+      "en": "Describe your usual day. Patterns: 저는 보통 {num} 시에 일어나요 — 저는 보통 일곱 시에 일어나요, I usually get up at seven; {num} 시부터 {num} 시까지 {action} — 아홉 시부터 여섯 시까지 일해요, I work from nine to six; {action}고 {action} — 씻고 아침을 먹어요, I wash and have breakfast.",
+      "zh": "描述你平常的一天。句型：저는 보통 {num} 시에 일어나요 —— 저는 보통 일곱 시에 일어나요，我通常七点起床；{num} 시부터 {num} 시까지 {action} —— 아홉 시부터 여섯 시까지 일해요，从九点工作到六点；{action}고 {action} —— 씻고 아침을 먹어요，洗漱完吃早饭。",
+      "uz": "Oddiy kuningizni tasvirlang. Andozalar: 저는 보통 {num} 시에 일어나요 — 저는 보통 일곱 시에 일어나요, odatda yettida turaman; {num} 시부터 {num} 시까지 {action} — 아홉 시부터 여섯 시까지 일해요, toʻqqizdan oltigacha ishlayman; {action}고 {action} — 씻고 아침을 먹어요, yuvinib nonushta qilaman.",
+      "tg": "Рӯзи одии худро тасвир кунед. Қолибҳо: 저는 보통 {num} 시에 일어나요 — 저는 보통 일곱 시에 일어나요, одатан соати ҳафт мехезам; {num} 시부터 {num} 시까지 {action} — 아홉 시부터 여섯 시까지 일해요, аз нӯҳ то шаш кор мекунам; {action}고 {action} — 씻고 아침을 먹어요, шуста наҳорӣ мехӯрам."
+    },
+    "summary": [
+      {
+        "ru": "Называть время дня и дни недели: 아침, 점심, 저녁, 월요일 … 일요일, 주말",
+        "en": "Name times of day and days of the week: 아침, 점심, 저녁, 월요일 … 일요일, 주말",
+        "zh": "说出一天的时段和星期：아침、점심、저녁、월요일……일요일、주말",
+        "uz": "Kun vaqtlari va hafta kunlari: 아침, 점심, 저녁, 월요일 … 일요일, 주말",
+        "tg": "Вақтҳои рӯз ва рӯзҳои ҳафта: 아침, 점심, 저녁, 월요일 … 일요일, 주말"
+      },
+      {
+        "ru": "Говорить «не»: 안 가요, 운동 안 해요",
+        "en": "Say “not”: 안 가요, 운동 안 해요",
+        "zh": "说“不”：안 가요、운동 안 해요",
+        "uz": "«Emas»: 안 가요, 운동 안 해요",
+        "tg": "«Не»: 안 가요, 운동 안 해요"
+      },
+      {
+        "ru": "Соединять действия по порядку: {action}고 {action} — 씻고 자요, умываюсь и сплю",
+        "en": "Link actions in order: {action}고 {action} — 씻고 자요, I wash and go to bed",
+        "zh": "按顺序连接动作：{action}고 {action} —— 씻고 자요，洗漱后睡觉",
+        "uz": "Harakatlarni bogʻlash: {action}고 {action} — 씻고 자요",
+        "tg": "Амалҳоро пайвастан: {action}고 {action} — 씻고 자요"
+      },
+      {
+        "ru": "Говорить «с … до …» и «как часто»: 부터 … 까지, 매일, 보통, 자주, 가끔",
+        "en": "Say “from … to …” and “how often”: 부터 … 까지, 매일, 보통, 자주, 가끔",
+        "zh": "说“从……到……”和频率：부터 … 까지、매일、보통、자주、가끔",
+        "uz": "«…dan …gacha» va chastota: 부터 … 까지, 매일, 보통, 자주, 가끔",
+        "tg": "«аз … то …» ва басомад: 부터 … 까지, 매일, 보통, 자주, 가끔"
+      }
+    ]
+  }
+}
