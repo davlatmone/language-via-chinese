@@ -12,42 +12,78 @@ const l1 = koreanLessons[0];
 const mx = Math.max(...l1.blocks.map((b) => b.minutes));
 const blockName = (id: string) => String(id === 'gram' ? loc(l1.blockTitles?.gram, lang) || t('b_gram') : t('b_' + id)).split(':')[0];
 const courses = [
-  { id: 'korean', name: t('c_ko'), big: '한국어', cc: '#d8402f', url: href(lang, 'korean'), meta: t('c_ko_p') },
-  { id: 'ja', name: t('c_ja'), big: '日本語', cc: '#d6336c', soon: true },
-  { id: 'vi', name: t('c_vi'), big: 'Tiếng Việt', cc: '#0a8f6a', soon: true, latin: true },
-  { id: 'yue', name: t('c_yue'), big: '廣東話', cc: '#6a3fd0', soon: true },
+  { id: 'korean', name: t('c_ko'), big: '한국어', cc: '#ff6b5b', cc2: '#ff9a3c', url: href(lang, 'korean'), meta: t('c_ko_p') },
+  { id: 'ja', name: t('c_ja'), big: '日本語', cc: '#ff5fa2', cc2: '#c45cf6', soon: true },
+  { id: 'vi', name: t('c_vi'), big: 'Tiếng Việt', cc: '#12b5a6', cc2: '#3bd47a', soon: true, latin: true },
+  { id: 'yue', name: t('c_yue'), big: '廣東話', cc: '#7c5cff', cc2: '#3b9cf6', soon: true },
+];
+const floating = [
+  { h: '國', k: '국', x: 2, y: 8, r: -8 },
+  { h: '學', k: '학', x: 40, y: 2, r: 6 },
+  { h: '人', k: '인', x: 76, y: 4, r: -4 },
+  { h: '日', k: '일', x: 2, y: 50, r: 5 },
+  { h: '安', k: '안', x: 41, y: 74, r: -6 },
 ];
 ---
 <Base lang={lang} title={t('site')} description={t('s_hero_p')} nav="home">
-  <section class="hero"><div class="wrap">
-    <div>
-      <h1>{t('s_hero_t')}</h1>
-      <p>{t('s_hero_p')}</p>
-      <div class="btns">
-        <a class="btn y" href={href(lang, 'korean/' + l1.slug)}>{t('cta')}</a>
-        <a class="btn g" href={href(lang, 'korean')}>{t('s_cta')}</a>
+  <section class="hero2">
+    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <span class="badge">✨ {t('hero_badge')}</span>
+        <h1>{t('s_hero_t')}</h1>
+        <p>{t('s_hero_p')}</p>
+        <div class="btns">
+          <a class="btn y big" href={href(lang, 'korean/' + l1.slug)}>{t('cta')} →</a>
+          <a class="btn g" href={href(lang, 'korean')}>{t('s_cta')}</a>
+        </div>
       </div>
-      <div class="big-tiles"><div><span class="tc">學生</span><b>학생</b></div><div><span class="tc">中國</span><b>중국</b></div><div><span class="tc">先生</span><b>선생 ⚠</b></div></div>
+      <div class="stage">
+        <div set:html={scene(420, 'Minjun and Li Wei', false)} />
+        {floating.map((f, i) => (
+          <span class="ft" style={`left:${f.x}%;top:${f.y}%;--d:${i * 0.7}s;--r:${f.r}deg`} aria-hidden="true"><b class="tc">{f.h}</b><i>→</i><b class="ko">{f.k}</b></span>
+        ))}
+      </div>
     </div>
-    <div set:html={scene(420)} />
+  </section>
+
+  <section class="band my" id="my" data-lesson={l1.id} data-blocks={l1.blocks.length} data-words={l1.words.length}><div class="wrap">
+    <h2>{t('my_t')}</h2>
+    <div class="mygrid">
+      <div class="mt streak">
+        <span class="flame" aria-hidden="true">🔥</span>
+        <div><b class="num" data-my="streak">0</b> <span>{t('streak_d')}</span></div>
+        <div class="week" aria-label={t('week')}>{[0, 1, 2, 3, 4, 5, 6].map(() => <i></i>)}</div>
+      </div>
+      <div class="mt ring-t">
+        <div class="ring" data-my="ring" style="--p:0"><b data-my="pct">0%</b></div>
+        <span>{t('l_done')}</span>
+      </div>
+      <div class="mt words-t">
+        <b class="num" data-my="known">0</b><span>/ {l1.words.length} {t('known_w')}</span>
+        <div class="wbar"><i data-my="wbar" style="width:0%"></i></div>
+      </div>
+    </div>
+    <p class="my-empty" data-my="empty">{t('my_empty')}</p>
+    <div class="btns"><a class="btn a" href={href(lang, 'korean/' + l1.slug)}>{t('my_go')} →</a></div>
   </div></section>
 
-  <section class="band"><div class="wrap">
+  <section class="band alt"><div class="wrap">
     <h2>{t('courses_t')}</h2>
     <div class="courses">
       {courses.map((c) => c.soon ? (
-        <div class={'course soon'} style={`--cc:${c.cc}`}><span class={c.latin ? 'big' : 'big tc'} style={c.latin ? 'font:800 32px/1.1 var(--hd)' : ''}>{c.big}</span><b>{c.name}</b><span class="meta">{t('soon')}</span></div>
+        <div class={'course soon'} style={`--cc:${c.cc};--cc2:${c.cc2}`}><span class={c.latin ? 'big latin' : 'big tc'}>{c.big}</span><b>{c.name}</b><span class="meta">⏳ {t('soon')}</span></div>
       ) : (
-        <a class="course" href={c.url} style={`--cc:${c.cc}`}><span class="big">{c.big}</span><b>{c.name}</b><span>{loc(koreanCourse.title, lang)}</span><span class="meta">{c.meta}</span></a>
+        <a class="course" href={c.url} style={`--cc:${c.cc};--cc2:${c.cc2}`}><span class="big">{c.big}</span><b>{c.name}</b><span>{loc(koreanCourse.title, lang)}</span><span class="meta">{c.meta}</span></a>
       ))}
     </div>
   </div></section>
 
-  <section class="band alt"><div class="wrap">
+  <section class="band"><div class="wrap">
     <h2>{t('lang_t')}</h2>
     <p class="lead" style="color:var(--mute);margin:0">{t('lang_p')}</p>
     <div class="langs">
-      {LANGS.map((l) => <a class={'lang' + (l.code === lang ? ' on' : '')} href={href(l.code)} data-l={l.code} style={`--lc:${l.color}`}><b>{l.name}</b><small>{l.desc}</small></a>)}
+      {LANGS.map((l) => <a class={'lang' + (l.code === lang ? ' on' : '')} href={href(l.code)} data-l={l.code} style={`--lc:${l.color}`}><span class="lg" aria-hidden="true">{l.glyph}</span><b>{l.name}</b><small>{l.desc}</small>{l.code === lang && <span class="here" aria-hidden="true">✓</span>}</a>)}
     </div>
   </div></section>
 
@@ -69,7 +105,11 @@ const courses = [
   <section class="band alt"><div class="wrap">
     <h2>{t('why_t')}</h2>
     <div class="why">
-      <div><b>學生 학생</b>{t('why1')}</div><div><b>國 → 국</b>{t('why2')}</div><div><b>先生 ⚠</b>{t('why3')}</div>
+      <div class="wc c1"><b>學生 학생</b>{t('why1')}</div><div class="wc c2"><b>國 → 국</b>{t('why2')}</div><div class="wc c3"><b>先生 ⚠</b>{t('why3')}</div>
     </div>
   </div></section>
 </Base>
+<script>
+  import { renderMyProgress } from '../../scripts/progress';
+  renderMyProgress();
+</script>

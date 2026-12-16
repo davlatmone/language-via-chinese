@@ -8,12 +8,12 @@ export type Lang = 'ru' | 'en' | 'zh' | 'uz' | 'tg';
 export type Localized<T = string> = Partial<Record<Lang, T>>;
 
 /** Языки интерфейса. draft: true — черновой перевод (показывается плашка). color — цвет языка. */
-export const LANGS: { code: Lang; name: string; desc: string; html: string; locale: string; color: string; draft?: boolean }[] = [
-  { code: 'ru', name: 'Русский', desc: 'Полная версия', html: 'ru', locale: 'ru-RU', color: '#2f62d8' },
-  { code: 'en', name: 'English', desc: 'Full version', html: 'en', locale: 'en-GB', color: '#7a3fe0' },
-  { code: 'zh', name: '中文', desc: '简体 · 讲解用中文', html: 'zh-Hans', locale: 'zh-CN', color: '#d8402f' },
-  { code: 'uz', name: 'Oʻzbekcha', desc: 'Qoralama tarjima', html: 'uz-Latn', locale: 'uz-Latn-UZ', color: '#0f9a74', draft: true },
-  { code: 'tg', name: 'Тоҷикӣ', desc: 'Тарҷумаи пешакӣ', html: 'tg', locale: 'tg-TJ', color: '#e07800', draft: true },
+export const LANGS: { code: Lang; name: string; desc: string; html: string; locale: string; color: string; glyph: string; draft?: boolean }[] = [
+  { code: 'ru', name: 'Русский', desc: 'Полная версия', html: 'ru', locale: 'ru-RU', color: '#3b6cf6', glyph: 'Яя' },
+  { code: 'en', name: 'English', desc: 'Full version', html: 'en', locale: 'en-GB', color: '#8b5cf6', glyph: 'Aa' },
+  { code: 'zh', name: '中文', desc: '简体 · 讲解用中文', html: 'zh-Hans', locale: 'zh-CN', color: '#ef3e4a', glyph: '中' },
+  { code: 'uz', name: 'Oʻzbekcha', desc: 'Qoralama tarjima', html: 'uz-Latn', locale: 'uz-Latn-UZ', color: '#10b3a3', glyph: 'Oʻ', draft: true },
+  { code: 'tg', name: 'Тоҷикӣ', desc: 'Тарҷумаи пешакӣ', html: 'tg', locale: 'tg-TJ', color: '#ff8a1f', glyph: 'Ҷҷ', draft: true },
 ];
 export const LANG_CODES = LANGS.map((l) => l.code);
 export const DEFAULT_LANG: Lang = 'ru';

@@ -142,5 +142,15 @@
   "contact_email": "Elektron pochta",
   "contact_tg": "Telegram",
   "lesson_next": "Keyingi dars",
-  "to_course": "Barcha mavzular"
+  "to_course": "Barcha mavzular",
+  "my_t": "Natijalaringiz",
+  "streak": "Ketma-ket",
+  "streak_d": "kun",
+  "known_w": "tanish soʻz",
+  "l_done": "1-dars bajarildi",
+  "my_empty": "Ketma-ketlik birinchi mashgʻulotdan boshlanadi.",
+  "my_go": "Darsni davom ettirish",
+  "streak_toast": "🔥 Ketma-ket: ",
+  "week": "Oxirgi 7 kun",
+  "hero_badge": "Har hafta yangi dars"
 }

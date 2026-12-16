@@ -38,16 +38,16 @@ const tile = (x: number, y: number, h: string, k: string, r: number) =>
   `<g transform="translate(${x} ${y}) rotate(${r})"><rect width="92" height="52" rx="12" fill="#fff" stroke="#e3e6ee"/><text x="22" y="36" text-anchor="middle" font-family="Noto Serif TC,serif" font-size="26" fill="#141a2b">${h}</text><text x="48" y="34" font-size="14" fill="#9aa4bb">→</text><text x="74" y="36" text-anchor="middle" font-family="Noto Sans KR,sans-serif" font-weight="700" font-size="24" fill="#1d4ea0">${k}</text></g>`;
 
 /** Сцена знакомства: Минджун и Ли Вэй. h — высота (300 или 420). */
-export const scene = (h: number, label = 'Minjun and Li Wei') => `<svg class="scene" viewBox="0 0 560 ${h}" role="img" aria-label="${label}">
+export const scene = (h: number, label = 'Minjun and Li Wei', tiles = true) => `<svg class="scene" viewBox="0 0 560 ${h}" role="img" aria-label="${label}">
 <defs><clipPath id="cp${h}"><rect width="560" height="${h}" rx="22"/></clipPath></defs><g clip-path="url(#cp${h})">
-<rect width="560" height="${h}" fill="#f4f1ea"/>
-<circle cx="452" cy="96" r="70" fill="#f5b82e"/>
-<path d="M0 ${h - 150} Q90 ${h - 230} 180 ${h - 170} T360 ${h - 190} T560 ${h - 160} V${h} H0Z" fill="#c9d8f2"/>
-<path d="M0 ${h - 110} Q120 ${h - 170} 250 ${h - 120} T560 ${h - 130} V${h} H0Z" fill="#9db7e6"/>
+<rect width="560" height="${h}" fill="#e9faf6"/>
+<circle class="sunc" cx="452" cy="96" r="70" fill="#ffc93c"/>
+<path d="M0 ${h - 150} Q90 ${h - 230} 180 ${h - 170} T360 ${h - 190} T560 ${h - 160} V${h} H0Z" fill="#b6ebe2"/>
+<path d="M0 ${h - 110} Q120 ${h - 170} 250 ${h - 120} T560 ${h - 130} V${h} H0Z" fill="#7fd9cb"/>
 <g fill="none" stroke="#d8402f" stroke-width="3" opacity=".25"><path d="M30 40 q20 -20 40 0 t40 0"/><path d="M30 60 q20 -20 40 0 t40 0"/></g>
-${h >= 400 ? tile(36, 96, '國', '국', -6) + tile(214, 40, '學', '학', 4) + tile(236, 180, '人', '인', -3) : ''}
-<g transform="translate(160 ${h - 130}) scale(1.55)">${person('M')}</g>
-<g transform="translate(400 ${h - 128}) scale(1.55)">${person('W')}</g>
-${bubble(40, Math.max(16, h - 330), 190, '안녕하세요!', 120, '#1d4ea0', '#fff')}
-${bubble(290, Math.max(36, h - 310), 230, '만나서 반가워요', 120, '#ffffff', '#d8402f')}
+${h >= 400 && tiles ? tile(36, 96, '國', '국', -6) + tile(214, 40, '學', '학', 4) + tile(236, 180, '人', '인', -3) : ''}
+<g transform="translate(160 ${h - 130}) scale(1.55)"><g class="bob">${person('M')}</g></g>
+<g transform="translate(400 ${h - 128}) scale(1.55)"><g class="bob b2">${person('W')}</g></g>
+<g class="bub">${bubble(40, Math.max(16, h - 330), 190, '안녕하세요!', 120, '#1d4ea0', '#fff')}
+${bubble(290, Math.max(36, h - 310), 230, '만나서 반가워요', 120, '#ffffff', '#d8402f')}</g>
 </g></svg>`;
