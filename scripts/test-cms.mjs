@@ -31,9 +31,9 @@ const wait = async (url) => { for (let i = 0; i < 60; i++) { try { await fetch(u
 const serverBin = process.env.DECAP_SERVER || 'npx';
 start(serverBin, serverBin === 'npx' ? ['-y', 'decap-server'] : [], { GIT_REPO_DIRECTORY: ROOT, PORT: '8081' });
 // сайт: уже запущенный astro preview или новый
-try { await fetch(SITE + '/admin/'); } catch { start('npx', ['astro', 'preview', '--port', new URL(SITE).port]); }
+try { await fetch(SITE + '/admin/decap/'); } catch { start('npx', ['astro', 'preview', '--port', new URL(SITE).port]); }
 await wait('http://localhost:8081/api/v1');
-await wait(SITE + '/admin/');
+await wait(SITE + '/admin/decap/');
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1400, height: 900 } });
@@ -41,7 +41,7 @@ const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 page.on('dialog', (d) => d.accept());
 // локальная проверка: публикация сразу в файлы (редакционный режим проверяется на GitHub)
-await page.route('**/admin/config.yml', async (route) => {
+await page.route('**/admin/decap/config.yml', async (route) => {
   const r = await route.fetch();
   route.fulfill({ response: r, body: (await r.text()).replace('publish_mode: editorial_workflow', 'publish_mode: simple') });
 });
@@ -55,7 +55,7 @@ if (process.env.DECAP_DIST) {
 let fails = 0;
 const ok = (c, m) => { console.log((c ? '✓ ' : '✗ ') + m); if (!c) fails++; };
 
-await page.goto(SITE + '/admin/');
+await page.goto(SITE + '/admin/decap/');
 // локальный режим: кнопка входа без GitHub
 const login = page.getByRole('button', { name: /login|войти/i });
 await login.waitFor({ timeout: 60000 });
@@ -74,7 +74,7 @@ entries.push(['settings', 'materials'], ['settings', 'site']);
 
 for (const [col, slug] of entries) {
   const isFile = ['course', 'strings', 'settings'].includes(col);
-  await page.goto(`${SITE}/admin/#/collections/${col}/${isFile ? 'entries' : 'entries'}/${slug}`);
+  await page.goto(`${SITE}/admin/decap/#/collections/${col}/${isFile ? 'entries' : 'entries'}/${slug}`);
   try {
     // поле для пробной правки: простое текстовое поле без проверки формата
     const FIELD = { lessons: 'hz', reviews: 'hz', course: 'color', pages: 'title', strings: 'brand', settings: slug === 'site' ? 'name' : 'format' };

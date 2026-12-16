@@ -1,4 +1,4 @@
-// Генератор настроек админки Decap CMS: public/admin/config.yml.
+// Генератор настроек админки Decap CMS: public/admin/decap/config.yml.
 // Схема коллекций повторяет структуру JSON-файлов сайта поле в поле, чтобы сохранение
 // в админке не стирало и не переставляло данные. Строки интерфейса берутся из src/i18n/ru.json.
 //
@@ -6,7 +6,7 @@
 //   npm run cms:config -- --check — только проверить, что config.yml актуален (для check:data)
 import fs from 'node:fs';
 
-const OUT = 'public/admin/config.yml';
+const OUT = 'public/admin/decap/config.yml';
 const LANGS = ['ru', 'en', 'zh', 'uz', 'tg'];
 const LANG_NAMES = { ru: 'Русский', en: 'English', zh: '中文', uz: 'Oʻzbekcha', tg: 'Тоҷикӣ' };
 
@@ -241,7 +241,7 @@ function yaml(v, ind = 0) {
 
 const out = `# Админка Decap CMS. ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ: правьте scripts/cms-config.mjs и запускайте npm run cms:config.
 # Схема полей совпадает с JSON-файлами сайта, поэтому сохранение без правок ничего не меняет (проверка: npm run test:cms).
-# Вход через GitHub идёт через /api/auth (worker/index.js), адрес сайта подставляет admin/index.html.
+# Вход через GitHub идёт через /api/auth (worker/index.js), адрес сайта подставляет admin/decap/index.html.
 
 # Поля строк интерфейса (одинаковые для всех языков)
 x-strings: &strings

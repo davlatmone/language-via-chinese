@@ -1,0 +1,33 @@
+---
+/**
+ * Своя админка UniLing (вместо Decap CMS). Вся логика — в src/admin/, данные читаются и пишутся через GitHub.
+ * Вход: /api/auth и /api/callback в worker/index.js (не менялись). Старая админка временно лежит в /admin/decap/.
+ */
+import '../../styles/global.css';
+import '../../admin/admin.css';
+---
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2bb3a3" />
+  <title>Админка UniLing</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+SC:wght@600&family=Noto+Serif+TC:wght@600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet" />
+  <script is:inline>
+    try { var th = localStorage.getItem('lvc_theme'); if (th) document.documentElement.dataset.theme = th; } catch (e) {}
+  </script>
+</head>
+<body class="am-body">
+  <div id="admin"><div class="am-login"><p class="am-mute">Загрузка админки…</p></div></div>
+  <noscript><p style="padding:24px">Для админки нужен включённый JavaScript.</p></noscript>
+  <script>
+    import { start } from '../../admin/app';
+    start();
+  </script>
+</body>
+</html>
