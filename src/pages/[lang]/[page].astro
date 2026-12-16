@@ -1,8 +1,9 @@
 ---
 // Текстовые страницы из Markdown: src/content/pages/<язык>/<страница>.md
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import site from '../../data/site.json';
-import { useT, type Lang } from '../../lib/i18n';
+import { useT, href, type Lang } from '../../lib/i18n';
 
 export function getStaticPaths() {
   const mods = import.meta.glob<any>('../../content/pages/*/*.md', { eager: true });
@@ -19,7 +20,7 @@ const t = useT(lang);
 const nav = (['about', 'privacy', 'contacts'].includes(page) ? page : undefined) as any;
 ---
 <Base lang={lang} title={frontmatter.title} description={frontmatter.description} path={page} nav={nav}>
-  <section class="page-head"><div class="wrap"><h1 style="margin:0">{frontmatter.title}</h1></div></section>
+  <PageHead tone="page" title={frontmatter.title} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: frontmatter.title }]} />
   <div class="wrap"><article class="prose">
     <Content />
     {page === 'contacts' && (

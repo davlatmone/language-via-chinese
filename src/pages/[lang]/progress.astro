@@ -1,6 +1,7 @@
 ---
 // «Мой прогресс»: всё считается в браузере из localStorage (и облака, если вход настроен).
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import { useT, ui, loc, href, langPaths, type Lang } from '../../lib/i18n';
 import { koreanLessons, koreanCourse, courseItem } from '../../lib/data';
 import { avatar } from '../../lib/art';
@@ -25,11 +26,7 @@ const data = {
 ---
 <Base lang={lang} title={t('pg_t')} description={t('pg_p')} path="progress" nav="progress">
   <script type="application/json" id="pg-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} slot="head" />
-  <section class="mhead"><div class="wrap">
-    <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('pg_t')}</p>
-    <h1>{t('pg_t')}</h1>
-    <p>{t('pg_p')}</p>
-  </div></section>
+  <PageHead tone="info" title={t('pg_t')} sub={t('pg_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('pg_t') }]} />
 
   <div class="wrap pg" id="pg">
     <section class="pg-empty" id="pgEmpty" hidden>

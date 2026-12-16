@@ -1,0 +1,38 @@
+---
+/**
+ * Единая шапка страницы: крошки → бейджи (slot meta) → заголовок → описание → действия.
+ * Справа может быть колонка (slot aside), например карта уроков на странице курса.
+ * tone задаёт только цвет фона, отступы и шрифты у всех одинаковые.
+ */
+interface Props {
+  crumbs?: { label: string; href?: string }[];
+  title: string;
+  sub?: string;
+  tone: 'lesson' | 'course' | 'info' | 'page';
+  ariaNav?: string;
+}
+const { crumbs = [], title, sub, tone, ariaNav } = Astro.props;
+const toneCls = { lesson: 'lhead', course: 'chead', info: 'mhead', page: 'page-head' }[tone];
+const aside = Astro.slots.has('aside');
+---
+<section class={`phead ${toneCls}${aside ? ' has-aside' : ''}`}>
+  <div class="wrap ph-in">
+    <div class="ph-main">
+      {crumbs.length > 0 && (
+        <nav class="crumbs" aria-label={ariaNav}>
+          {crumbs.map((c, i) => (
+            <>
+              {i > 0 && <span aria-hidden="true">›</span>}
+              {c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+            </>
+          ))}
+        </nav>
+      )}
+      {Astro.slots.has('meta') && <div class="ph-meta"><slot name="meta" /></div>}
+      <h1>{title}</h1>
+      {sub && <p class="ph-sub">{sub}</p>}
+      <slot />
+    </div>
+    {aside && <div class="ph-aside"><slot name="aside" /></div>}
+  </div>
+</section>

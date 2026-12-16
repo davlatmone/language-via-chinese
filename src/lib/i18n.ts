@@ -3,6 +3,7 @@ import en from '../i18n/en.json';
 import zh from '../i18n/zh.json';
 import uz from '../i18n/uz.json';
 import tg from '../i18n/tg.json';
+import { ph } from './ph';
 
 export type Lang = 'ru' | 'en' | 'zh' | 'uz' | 'tg';
 export type Localized<T = string> = Partial<Record<Lang, T>>;
@@ -31,8 +32,10 @@ export const useT = (l: Lang) => (k: string): any => {
 };
 
 /** Значение из объекта {ru, en, zh, uz, tg} с запасным английским. */
-export const loc = <T = string>(o: Localized<T> | undefined, l: Lang): T | '' =>
-  (o ? (o[l] ?? o.en ?? o.ru) : '') as T | '';
+export const loc = <T = string>(o: Localized<T> | undefined, l: Lang): T | '' => {
+  const v = o ? (o[l] ?? o.en ?? o.ru) : '';
+  return (typeof v === 'string' ? ph(v, l) : v) as T | '';
+};
 
 /** Путь страницы для языка: href(l, 'korean/lesson-1') → /ru/korean/lesson-1/ */
 export const href = (l: Lang, path = '') => {

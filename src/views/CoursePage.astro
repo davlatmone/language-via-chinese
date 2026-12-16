@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
+import PageHead from '../components/PageHead.astro';
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { koreanCourse, courseItem, totalMinutes } from '../lib/data';
 
@@ -23,19 +24,15 @@ const shown = koreanCourse.topics.slice(0, 3);
 const rest = n - shown.length;
 ---
 <Base lang={lang} title={title} description={t('course_p')} path={base} canonical="via-chinese/korean" nav="course">
-  <section class="chead"><div class="wrap chead-grid">
-    <div class="chead-txt">
-      <nav class="crumbs" aria-label={t('menu')}><a href={href(lang)}>{t('home')}</a><span aria-hidden="true">›</span><span>{t('c_ko')}</span></nav>
-      <span class={'mode-pill m-' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
-      <h1>{title}</h1>
-      <p class="cstats">{stats}</p>
+  <PageHead tone="course" title={title} sub={stats} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('c_ko') }]}>
+    <span slot="meta" class={'mode-pill m-' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
       <div class="cbtns">
         {first && <a class="cb main" href={href(lang, base + '/' + first.slug)}>{t('cta')} →</a>}
         {mode === 'via'
           ? <a class="cb line" href={href(lang, 'learn/korean')}>{t('mode_learn')}</a>
           : <a class="cb line" href={href(lang, 'via-chinese/korean')}>✨ {t('via_t')}</a>}
       </div>
-    </div>
+    <Fragment slot="aside">
     <div class="cmap" aria-label={t('map_t')}>
       <b class="cmap-t">{t('map_t')}</b>
       <ol>
@@ -49,7 +46,8 @@ const rest = n - shown.length;
         {rest > 0 && <li class="more" style="--o:.4">{String(t('more_n')).replace('{n}', String(rest))}</li>}
       </ol>
     </div>
-  </div></section>
+    </Fragment>
+  </PageHead>
 
   <section class="band"><div class="wrap">
     {mode === 'learn' && <p class="learn-note one">ℹ️ {t('learn_note_s')}</p>}

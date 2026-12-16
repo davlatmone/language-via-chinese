@@ -1160,11 +1160,11 @@
   },
   "wrap": {
     "prompt": {
-      "ru": "Напишите 3–5 предложений о себе по образцу урока. Например: 저는 ○○예요. 저는 ○○ 사람이에요.",
-      "en": "Write 3–5 sentences about yourself following the lesson. For example: 저는 ○○예요. 저는 ○○ 사람이에요.",
-      "zh": "模仿课文写3到5句话介绍自己。例如：저는 ○○예요. 저는 ○○ 사람이에요.",
-      "uz": "Dars namunasi asosida oʻzingiz haqingizda 3–5 gap yozing. Masalan: 저는 ○○예요.",
-      "tg": "Мувофиқи намунаи дарс дар бораи худ 3–5 ҷумла нависед. Масалан: 저는 ○○예요."
+      "ru": "Напишите 3–5 предложений о себе по образцу урока. Шаблоны: 저는 {name}이에요/예요 — 저는 리웨이예요, я Ли Вэй; 저는 {country} 사람이에요 — 저는 중국 사람이에요, я из Китая; 저는 {job}이에요/예요 — 저는 학생이에요, я студент.",
+      "en": "Write 3–5 sentences about yourself following the lesson. Patterns: 저는 {name}이에요/예요 — 저는 리웨이예요, I’m Li Wei; 저는 {country} 사람이에요 — 저는 중국 사람이에요, I’m from China; 저는 {job}이에요/예요 — 저는 학생이에요, I’m a student.",
+      "zh": "模仿课文写3到5句话介绍自己。句型：저는 {name}이에요/예요 —— 저는 리웨이예요，我是李伟；저는 {country} 사람이에요 —— 저는 중국 사람이에요，我是中国人；저는 {job}이에요/예요 —— 저는 학생이에요，我是学生。",
+      "uz": "Dars namunasi asosida oʻzingiz haqingizda 3–5 gap yozing. Andozalar: 저는 {name}이에요/예요 — 저는 리웨이예요, men Li Vey; 저는 {country} 사람이에요 — 저는 중국 사람이에요, men Xitoydanman.",
+      "tg": "Мувофиқи намунаи дарс дар бораи худ 3–5 ҷумла нависед. Қолибҳо: 저는 {name}이에요/예요 — 저는 리웨이예요, ман Ли Вэй; 저는 {country} 사람이에요 — 저는 중국 사람이에요, ман аз Чин."
     },
     "summary": [
       {

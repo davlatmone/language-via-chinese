@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
 import Share from '../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
 import { koreanLessons, totalMinutes } from '../../lib/data';
@@ -21,11 +22,7 @@ const principles = [
 const sr = [0, 1, 3, 7, 14, 30];
 ---
 <Base lang={lang} title={t('mp_t')} description={t('mp_p')} path="method" nav="method">
-  <section class="mhead"><div class="wrap">
-    <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_method')}</p>
-    <h1>{t('mp_t')}</h1>
-    <p>{t('mp_p')}</p>
-  </div></section>
+  <PageHead tone="info" title={t('mp_t')} sub={t('mp_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('nav_method') }]} />
 
   <section class="band"><div class="wrap">
     <ol class="pr-list">
