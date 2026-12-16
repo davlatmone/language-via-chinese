@@ -526,7 +526,7 @@ footer{padding-bottom:40px}
 .fbrand .ul-word{display:inline-flex;font:800 22px/1 var(--hd)}
 
 /* hero */
-.hero3{position:relative;overflow:hidden;color:#fff;background:linear-gradient(125deg,#1fb3a1 0%,#2f8fd8 48%,#7a5cf0 100%)}
+.hero3{position:relative;overflow-x:clip;overflow-y:visible;color:#fff;background:linear-gradient(125deg,#1fb3a1 0%,#2f8fd8 48%,#7a5cf0 100%)}
 :root[data-theme=dark] .hero3{background:linear-gradient(125deg,#0f6e64 0%,#1d4f8f 50%,#47308f 100%)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero3{background:linear-gradient(125deg,#0f6e64 0%,#1d4f8f 50%,#47308f 100%)}}
 .hero3 h1{font-size:clamp(34px,5.4vw,60px);text-shadow:0 3px 0 rgba(0,0,0,.08);text-wrap:balance}
@@ -1010,7 +1010,7 @@ section.band{padding:var(--sec) 0}
 .vmenu summary::-webkit-details-marker{display:none}
 .vmenu[open] summary{border-color:var(--brand);color:var(--brand2)}
 .vz{font-family:var(--tc)}
-.vpanel{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:min(320px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 18px 40px rgba(20,26,43,.18);padding:14px;display:grid;gap:4px;max-height:calc(100dvh - var(--top-h) - 220px);overflow:auto;overscroll-behavior:contain}
+.vpanel{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:min(320px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:0 18px 40px rgba(20,26,43,.18);padding:14px;display:grid;gap:4px;overflow:auto;overscroll-behavior:contain}
 .vpanel>b{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:4px}
 .vrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;font-size:15px;cursor:pointer}
 .vrow .seg button{min-height:34px;padding:0 10px}
@@ -1129,3 +1129,10 @@ html.theme-vt::view-transition-new(root){animation:420ms var(--ease-io) both m-f
   .rv{opacity:1;transform:none}
   @view-transition{navigation:none}
 }
+
+/* выпадающие меню: если внизу нет места — открываются вверх (класс up ставит scripts/motion.ts) */
+.sdd.up ul,.ldd.up .ldd-list,.vmenu.up .vpanel,.shm.up .shm-pop{top:auto;bottom:calc(100% + 6px)}
+.sdd.up[open] ul,.shm.up[open] .shm-pop{transform-origin:bottom left}
+.ldd.up[open] .ldd-list,.vmenu.up[open] .vpanel{transform-origin:bottom right}
+.sdd ul,.ldd-list,.vpanel,.shm-pop{z-index:70}
+.sbar:has(.vmenu[open]){z-index:60}
