@@ -401,6 +401,67 @@ try {
   const course = JSON.parse(readAt('main', 'src/data/korean/course.json'));
   const t7 = course.topics.find((t) => t.number === 7);
   ok(JSON.parse(readAt('main', L7)).status === 'ready' && t7 && t7.lesson === 'lesson-7' && t7.status === 'ready', 'публикация урока 7 включает его карточку в программе курса');
+
+  /* таблица слов */
+  const L4 = 'src/data/korean/lessons/lesson-04.json';
+  const orig4 = readAt('main', L4);
+  await openLesson('lessons', 'lesson-04');
+  await page.click('.am-steps button:has-text("Слова")');
+  await page.waitForSelector('.am-grid tbody tr');
+  const nWords = JSON.parse(orig4).words.length;
+  ok((await page.$$eval('.am-grid tbody tr[data-r]', (r) => r.length)) === nWords, `таблица: ${nWords} слов, как в файле`);
+  ok(await page.isHidden('.am-prev'), 'таблица слов занимает всю ширину (предпросмотр по кнопке)');
+  // правка перевода: клик, Enter, текст, Enter
+  await page.click('.am-grid tr[data-r="0"] td[data-c="5"]');
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Control+a');
+  await page.keyboard.type('город (правка)');
+  await page.keyboard.press('Enter');
+  ok((await page.textContent('.am-grid tr[data-r="0"] td[data-c="5"]')) === 'город (правка)', 'таблица: правка клетки через Enter');
+  ok(await page.isVisible('.am-grid tr[data-r="1"] td[data-c="5"].sel'), 'таблица: после Enter выделение ниже');
+  // ввод с клавиатуры сразу в клетку и Tab
+  for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowLeft');
+  const rom1 = await page.textContent('.am-grid tr[data-r="1"] td[data-c="1"]');
+  await page.keyboard.type('qq');
+  ok(await page.isVisible('.am-grid td.editing'), 'таблица: ввод с клавиатуры сразу открывает клетку');
+  await page.keyboard.press('Escape');
+  ok((await page.textContent('.am-grid tr[data-r="1"] td[data-c="1"]')) === rom1, 'таблица: Esc отменяет ввод');
+  // вставка из Google Таблиц с заголовками
+  await page.click('.am-grid tr[data-r="2"] td[data-c="0"]');
+  const tsv = 'Хангыль\tЛатиница\t繁\t简\tПиньинь\tПеревод\tEN\n친구\tchingu\t親舊\t亲旧\tqīnjiù\tдруг\tfriend\n가수\tgasu\t歌手\t歌手\tgēshǒu\t"певец,\nпевица"\tsinger\n바다\tbada\t\t\t\t\tsea\n';
+  const paste = (text) => page.evaluate((t) => { const dt = new DataTransfer(); dt.setData('text/plain', t); document.querySelector('.am-grid').dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true })); }, text);
+  await paste(tsv);
+  await page.waitForSelector('.am-grid-note');
+  ok((await page.$$eval('.am-grid tbody tr.new', (r) => r.length)) === 3, 'вставка из таблицы: 3 новые строки подсвечены');
+  ok((await page.textContent('.am-grid tr[data-r="3"] td[data-c="0"]')) === '친구', 'вставка: строки встали после выделенной, столбцы по заголовкам');
+  ok(await page.isVisible('.am-grid tr[data-r="5"] td[data-c="5"].empty'), 'вставка: пустой перевод отмечен красным');
+  await shot(page, '10-words-paste');
+  // отмена и повтор
+  await page.click('.am-grid tr[data-r="0"] td[data-c="0"]');
+  await page.keyboard.press('Control+z');
+  ok((await page.$$eval('.am-grid tbody tr[data-r]', (r) => r.length)) === nWords, 'Ctrl+Z отменяет вставку');
+  await page.keyboard.press('Control+y');
+  ok((await page.$$eval('.am-grid tbody tr[data-r]', (r) => r.length)) === nWords + 3, 'Ctrl+Y возвращает вставку');
+  // перевод для «바다» и перенос строки вверх
+  await page.click('.am-grid tr[data-r="5"] td[data-c="5"]');
+  await page.keyboard.press('F2');
+  await page.keyboard.type('море');
+  await page.keyboard.press('Enter');
+  await page.click('.am-grid tr[data-r="5"] td[data-c="0"]');
+  await page.keyboard.press('Alt+ArrowUp');
+  ok((await page.textContent('.am-grid tr[data-r="4"] td[data-c="0"]')) === '바다', 'Alt+↑ поднимает строку');
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  const d4 = JSON.parse(readAt('admin/korean-lessons-lesson-04', L4));
+  const o4 = JSON.parse(orig4);
+  ok(d4.words.length === nWords + 3 && d4.words[0].meaning.ru === 'город (правка)', 'таблица: правки и вставка сохранены');
+  ok(JSON.stringify(d4.words[3]) === JSON.stringify({ ko: '친구', rom: 'chingu', trad: '親舊', simp: '亲旧', pinyin: 'qīnjiù', meaning: { ru: 'друг', en: 'friend', zh: '', uz: '', tg: '' } }), 'новое слово: ключи как у остальных слов, пустых лишних нет');
+  ok(d4.words[5].meaning.ru === 'певец,\nпевица' || d4.words[5].meaning.ru === 'певец,\nпевица'.trim(), 'вставка: клетка с переносом строки из Google Таблиц');
+  ok(JSON.stringify(d4.words[4]) === JSON.stringify({ ko: '바다', rom: 'bada', meaning: { ru: 'море', en: 'sea', zh: '', uz: '', tg: '' } }), 'слово без иероглифов: ключей trad/simp/pinyin нет');
+  ok(JSON.stringify({ ...d4, words: null }) === JSON.stringify({ ...o4, words: null }) && JSON.stringify(d4.words.slice(6)) === JSON.stringify(o4.words.slice(3)), 'остальные данные урока не тронуты');
+  await page.click('[data-dropdraft]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-banner]')?.hidden);
   ok(errs2.length === 0, 'редактор: нет ошибок JavaScript' + (errs2.length ? ': ' + errs2.join('; ') : ''));
   await ctx.close();
 
