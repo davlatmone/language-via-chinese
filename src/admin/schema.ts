@@ -5,7 +5,7 @@
  */
 
 export type FieldType =
-  | 'str' | 'txt' | 'int' | 'bool' | 'sel'
+  | 'str' | 'txt' | 'int' | 'num' | 'bool' | 'sel' // num: число с дробью (номера блока 0: 0.1…)
   | 'loc' | 'locTxt' // текст на 5 языках, показывается язык из вкладок
   | 'lines'          // список строк, по одной на строке
   | 'list'           // список объектов
@@ -94,7 +94,8 @@ const mainFields = (kind: 'lesson' | 'review'): Field[] => [
   { k: 'title', t: 'loc', label: 'Название', hint: kind === 'lesson' ? 'Например: «Урок 7. Погода»' : undefined },
   { k: 'subtitle', t: 'locTxt', label: 'Описание (под названием и в карточке курса)' },
   { k: 'hz', t: 'str', label: 'Иероглифы темы для карточки', zh: true },
-  { k: 'number', t: 'int', label: 'Номер урока' },
+  { k: 'track', t: 'sel', label: 'В каких курсах', opts: [['', 'В обоих курсах'], ['learn', 'Только в обычном курсе (без китайского)']], hint: 'Блок 0 «Хангыль и звуки» — только в обычном курсе: в курсе «через китайский» будет своя фонетика.' },
+  { k: 'number', t: 'num', label: 'Номер урока', hint: 'Обычно 1, 2, 3… Уроки блока 0 «Хангыль и звуки» — 0.1–0.6, они идут перед уроком 1.' },
   blocksField(Object.entries(BLOCK_NAMES).filter(([id]) => (kind === 'lesson' ? !['map', 'test', 'self'].includes(id) : !['warm', 'rep', 'wrap'].includes(id))) as [string, string][]),
 ];
 
@@ -198,10 +199,13 @@ export const REVIEW_STEPS: Step[] = [
   {
     id: 'gram', block: 'gram', title: 'Грамматика', fields: [
       ownTitle('gram'), intro('gram'),
+      { k: 'tableCols.pat', t: 'loc', label: 'Подпись 1-го столбца (необязательно)', hint: 'Если пусто — «Конструкция».' },
+      { k: 'tableCols.mean', t: 'loc', label: 'Подпись 2-го столбца (необязательно)', hint: 'Если пусто — «Значение».' },
+      { k: 'tableCols.ex', t: 'loc', label: 'Подпись 3-го столбца (необязательно)', hint: 'Если пусто — «Пример».' },
       {
         k: 'grammarTable', t: 'list', label: 'Таблица грамматики', add: 'Строка', sum: (x) => `${x.pattern} · ${strip(ru(x.meaning))}`,
         blank: () => ({ pattern: '', meaning: emptyLoc(), example: '', zh: '', lesson: 1 }),
-        of: [{ k: 'pattern', t: 'str', label: 'Конструкция', ko: true }, { k: 'meaning', t: 'loc', label: 'Значение' }, { k: 'example', t: 'str', label: 'Пример', ko: true }, { k: 'zh', t: 'str', label: 'Китайская параллель', zh: true }, { k: 'lesson', t: 'int', label: 'Из урока' }],
+        of: [{ k: 'pattern', t: 'str', label: 'Конструкция', ko: true }, { k: 'meaning', t: 'loc', label: 'Значение' }, { k: 'example', t: 'str', label: 'Пример', ko: true }, { k: 'zh', t: 'str', label: 'Китайская параллель', zh: true }, { k: 'lesson', t: 'num', label: 'Из урока' }],
       },
     ],
   },
@@ -220,7 +224,7 @@ export const REVIEW_STEPS: Step[] = [
           { k: 'options', t: 'lines', label: 'Варианты по-корейски (первый — правильный, сайт перемешает)', ko: true },
           { k: 'optionsL', t: 'locList', label: 'Или варианты переводом (первый — правильный)', add: 'Вариант' },
           { k: 'why', t: 'locTxt', label: 'Пояснение' },
-          { k: 'lesson', t: 'int', label: 'Из урока' },
+          { k: 'lesson', t: 'num', label: 'Из урока' },
         ],
       },
     ],
@@ -231,7 +235,7 @@ export const REVIEW_STEPS: Step[] = [
       {
         k: 'selfcheck', t: 'list', label: '«Я могу…»', add: 'Пункт', sum: (x) => strip(ru(x.can)) || '…',
         blank: () => ({ can: emptyLoc(), say: '', ex: '', lesson: 1 }),
-        of: [{ k: 'can', t: 'loc', label: 'Я могу…' }, { k: 'say', t: 'str', label: 'Шаблон (пометки {name}, {place}…)', ko: true }, { k: 'ex', t: 'str', label: 'Пример', ko: true }, { k: 'lesson', t: 'int', label: 'Урок' }],
+        of: [{ k: 'can', t: 'loc', label: 'Я могу…' }, { k: 'say', t: 'str', label: 'Шаблон (пометки {name}, {place}…)', ko: true }, { k: 'ex', t: 'str', label: 'Пример', ko: true }, { k: 'lesson', t: 'num', label: 'Урок' }],
       },
     ],
   },

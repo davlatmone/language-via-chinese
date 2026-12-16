@@ -3,12 +3,12 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import Share from '../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
-import { koreanLessons, totalMinutes } from '../../lib/data';
+import { firstViaLesson, totalMinutes } from '../../lib/data';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
-const l1 = koreanLessons[0];
+const l1 = firstViaLesson;
 const blockName = (id: string) => String(id === 'gram' ? loc(l1.blockTitles?.gram, lang) || t('b_gram') : t('b_' + id)).split(':')[0];
 const ICON: Record<string, string> = { warm: '🔥', words: '🃏', gram: '🧩', text: '📖', rep: '🔁', rest: '☕', dlg: '💬', wrap: '✍️' };
 const COLOR: Record<string, string> = { warm: '#ff6b5b', words: '#ff8a1f', gram: '#ffc93c', text: '#8b5cf6', rep: '#3b6cf6', rest: '#2bb3a3', dlg: '#ff5fa2', wrap: '#12a37a' };

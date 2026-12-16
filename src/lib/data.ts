@@ -3,7 +3,7 @@ import type { Localized } from './i18n';
 
 export type Block = { id: string; minutes: number; optional: boolean };
 export type Lesson = {
-  id: string; slug: string; number: number; status: string; hz: string;
+  id: string; slug: string; number: number; status: string; hz: string; track?: 'learn';
   title: Localized; subtitle: Localized; blocks: Block[];
   blockTitles?: Record<string, Localized>; blockIntro: Record<string, Localized>;
   soundRules: { rule: string; examples: { hanja: string; pinyin: string; hangul: string }[] }[];
@@ -25,7 +25,8 @@ export const lessonBySlug = (slug: string) => koreanLessons.find((l) => l.slug =
 
 /* Урок-выжимка (повторение блока): свои блоки, слова собираются из уроков блока */
 export type Review = {
-  id: string; slug: string; number: number; status: string; kind: 'review'; hz: string;
+  id: string; slug: string; number: number; status: string; kind: 'review'; hz: string; track?: 'learn';
+  tableCols?: { pat?: Localized; mean?: Localized; ex?: Localized };
   title: Localized; subtitle: Localized; blocks: Block[];
   blockTitles: Record<string, Localized>; blockIntro: Record<string, Localized>;
   grammarTable: { pattern: string; meaning: Localized; example: string; zh: string; lesson: number }[];
@@ -47,3 +48,18 @@ export const reviewBySlug = (slug: string) => koreanReviews.find((r) => r.slug =
 /** Урок или выжимка по адресу — для карточек курса и прогресса */
 export const courseItem = (slug: string): Lesson | Review | undefined => lessonBySlug(slug) || reviewBySlug(slug);
 export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
+
+/**
+ * Режим курса: via — «через китайский», learn — обычный.
+ * Уроки с track: "learn" (блок 0 «Хангыль и звуки», номера 0.1–0.6) есть только в обычном курсе.
+ */
+export type Mode = 'via' | 'learn';
+export const inMode = (x: { track?: string } | undefined, mode: Mode) => !!x && (mode === 'learn' || x.track !== 'learn');
+/** Темы программы курса для режима */
+export const topicsFor = (mode: Mode) => koreanCourse.topics.filter((tp: any) => mode === 'learn' || tp.track !== 'learn');
+/** Первый урок курса «через китайский» (главная, «Метод», кабинет) */
+export const firstViaLesson = koreanLessons.find((l) => l.track !== 'learn') || koreanLessons[0];
+/** Адрес курса, где есть этот урок: уроки блока 0 только в обычном курсе */
+export const baseFor = (x: { track?: string }) => (x.track === 'learn' ? 'learn' : 'via-chinese') + '/korean';
+/** «Урок 0.1. Гласные» → «Гласные»; «第1课 · 认识» → «认识»; «1-dars. Tanishuv» → «Tanishuv» */
+export const stripNum = (s: string) => String(s).replace(/^(第[\d.]+课\s*·\s*|\D*?\d+(?:\.\d+)?(?:-dars)?\.\s*)/u, '');

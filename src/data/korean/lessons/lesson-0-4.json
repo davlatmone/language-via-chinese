@@ -1,0 +1,1350 @@
+{
+  "id": "lesson-0-4",
+  "slug": "lesson-0-4",
+  "number": 0.4,
+  "status": "ready",
+  "track": "learn",
+  "hz": "ㅘㅢ받",
+  "title": {
+    "ru": "Урок 0.4. ㅘ ㅝ ㅢ и патчим",
+    "en": "Lesson 0.4. ㅘ ㅝ ㅢ and final consonants",
+    "zh": "第0.4课 · ㅘ ㅝ ㅢ 和收音",
+    "uz": "0.4-dars. ㅘ ㅝ ㅢ va patchim",
+    "tg": "Дарси 0.4. ㅘ ㅝ ㅢ ва патчим"
+  },
+  "subtitle": {
+    "ru": "Сложные гласные из двух частей и согласные в конце слога: пишется много букв, а звучат только 7. 18 слов, текст и диалог на рынке.",
+    "en": "Two-part vowels and consonants at the end of a syllable: many letters are written, but only 7 sounds are heard. 18 words, a text and a market dialogue.",
+    "zh": "由两部分组成的复合元音，以及音节末尾的辅音：写法很多，读音只有7个。18个单词、课文和市场对话。",
+    "uz": "Ikki qismli unlilar va boʻgʻin oxiridagi undoshlar: faqat 7 tovush. 18 soʻz, matn va dialog.",
+    "tg": "Садонокҳои дуқисма ва ҳамсадоҳои охири ҳиҷо: танҳо 7 садо. 18 калима, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Звуки: сложные гласные и 7 финалей",
+      "en": "Sounds: compound vowels and the 7 finals",
+      "zh": "发音：复合元音和7个收音",
+      "uz": "Tovushlar: murakkab unlilar va 7 oxirgi tovush",
+      "tg": "Садоҳо: садонокҳои мураккаб ва 7 садои охир"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Повторим тройки согласных из урока 0.3.",
+      "en": "Let’s review the consonant triplets from lesson 0.3.",
+      "zh": "复习0.3课的三组辅音。",
+      "uz": "0.3-darsni takrorlaymiz.",
+      "tg": "Дарси 0.3-ро такрор мекунем."
+    },
+    "words": {
+      "ru": "Слова только из знакомых букв. Читайте сами, потом нажимайте ▶ и сверяйтесь. Латиницу можно скрыть в меню «Aa».",
+      "en": "Every word uses only letters you know. Read it yourself first, then press ▶ to check. You can hide the romanization in the “Aa” menu.",
+      "zh": "每个词都只用学过的字母。先自己读，再点 ▶ 核对。拉丁转写可以在“Aa”菜单里隐藏。",
+      "uz": "Soʻzlar faqat tanish harflardan. Avval oʻzingiz oʻqing, keyin ▶ ni bosing.",
+      "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
+    },
+    "gram": {
+      "ru": "Две темы: гласные, которые читаются «в одно движение», и согласные внизу слога. В квадратных скобках — как слово звучит на самом деле.",
+      "en": "Two topics: vowels read in one glide, and consonants at the bottom of a block. Square brackets show how a word really sounds.",
+      "zh": "两个内容：一口气读出的复合元音，以及音节底下的辅音。方括号里是实际读音。",
+      "uz": "Ikki mavzu: murakkab unlilar va patchim. Qavs ichida — haqiqiy talaffuz.",
+      "tg": "Ду мавзӯъ: садонокҳои мураккаб ва патчим. Дар қавс — талаффузи аслӣ."
+    },
+    "text": {
+      "ru": "Список покупок Ли Вэя. Обратите внимание на заметки о произношении.",
+      "en": "Li Wei’s shopping list. Note the pronunciation tips.",
+      "zh": "李伟的购物清单。注意发音提示。",
+      "uz": "Li Veyning xaridlar roʻyxati.",
+      "tg": "Рӯйхати хариди Ли Вей."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: соберите слово из слогов или наберите его хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: build each word from syllables or type it in Hangul, then take a short quiz.",
+      "zh": "不看提示，快速检测：用音节拼出单词或直接用韩文输入，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni boʻgʻinlardan yigʻing yoki hangulda yozing, soʻng qisqa test.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро аз ҳиҷоҳо ҷамъ кунед ё бо хангул нависед, баъд тести кӯтоҳ."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун и Ли Вэй на рынке. Послушайте, затем сыграйте одну из ролей.",
+      "en": "Minjun and Li Wei at the market. Listen, then play one of the roles.",
+      "zh": "民俊和李伟在市场。先听，再选一个角色练习。",
+      "uz": "Minjun va Li Vey bozorda.",
+      "tg": "Минҷун ва Ли Вей дар бозор."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух все слова урока, закрыв латиницу. Повторение через 1, 3, 7, 14 и 30 дней закрепит буквы надолго.",
+      "en": "Read every word of the lesson aloud with the romanization covered. Reviewing after 1, 3, 7, 14 and 30 days makes the letters stick.",
+      "zh": "遮住拉丁字母，把本课所有单词大声读一遍。在第1、3、7、14、30天复习，字母记得更牢。",
+      "uz": "Lotin yozuvini yopib, darsdagi barcha soʻzlarni ovoz chiqarib oʻqing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Хатти лотиниро пӯшида, ҳамаи калимаҳои дарсро баланд хонед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как будет «дочь»?",
+        "en": "Which word means “daughter”?",
+        "zh": "哪个词是“女儿”？",
+        "uz": "«Qiz (farzand)» qaysi?",
+        "tg": "«Духтар» кадом аст?"
+      },
+      "options": [
+        "딸",
+        "달",
+        "탈"
+      ],
+      "answer": "딸",
+      "why": {
+        "ru": "ㄸ — напряжённая. 달 — луна, 탈 — маска.",
+        "en": "ㄸ is tense. 달 is moon, 탈 is mask.",
+        "zh": "ㄸ 是紧音。달 是月亮，탈 是面具。",
+        "uz": "ㄸ — tarang.",
+        "tg": "ㄸ — шиддатнок."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «кофе»?",
+        "en": "Which word means “coffee”?",
+        "zh": "哪个词是“咖啡”？",
+        "uz": "«Qahva» qaysi?",
+        "tg": "«Қаҳва» кадом аст?"
+      },
+      "options": [
+        "커피",
+        "거피",
+        "꺼피"
+      ],
+      "answer": "커피",
+      "why": {
+        "ru": "Придыхательные ㅋ и ㅍ — с сильным выдохом.",
+        "en": "Aspirated ㅋ and ㅍ, with a strong puff.",
+        "zh": "送气音 ㅋ 和 ㅍ。",
+        "uz": "Nafasli ㅋ va ㅍ.",
+        "tg": "Нафасдор ㅋ ва ㅍ."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "В каком слоге самый сильный выдох?",
+        "en": "Which syllable has the strongest puff of air?",
+        "zh": "哪个音节送气最强？",
+        "uz": "Qaysi boʻgʻinda havo eng kuchli?",
+        "tg": "Дар кадом ҳиҷо ҳаво аз ҳама қавӣ?"
+      },
+      "options": [
+        "파",
+        "빠",
+        "바"
+      ],
+      "answer": "파",
+      "why": {
+        "ru": "ㅍ — придыхательный; ㅃ — напряжённый, без воздуха; ㅂ — слабый.",
+        "en": "ㅍ is aspirated; ㅃ is tense with no air; ㅂ is lax.",
+        "zh": "ㅍ 送气；ㅃ 紧音不送气；ㅂ 松音。",
+        "uz": "ㅍ — nafasli.",
+        "tg": "ㅍ — нафасдор."
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «дешёвый»?",
+        "en": "Which word means “cheap”?",
+        "zh": "哪个词是“便宜”？",
+        "uz": "«Arzon» qaysi?",
+        "tg": "«Арзон» кадом аст?"
+      },
+      "options": [
+        "싸다",
+        "사다"
+      ],
+      "answer": "싸다",
+      "why": {
+        "ru": "싸다 — дешёвый, 사다 — покупать.",
+        "en": "싸다 cheap, 사다 to buy.",
+        "zh": "싸다 便宜，사다 买。",
+        "uz": "싸다 arzon, 사다 sotib olmoq.",
+        "tg": "싸다 арзон, 사다 харидан."
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "사과",
+      "rom": "sagwa",
+      "meaning": {
+        "ru": "яблоко",
+        "en": "apple",
+        "zh": "苹果",
+        "uz": "olma",
+        "tg": "себ"
+      }
+    },
+    {
+      "ko": "과일",
+      "rom": "gwail",
+      "meaning": {
+        "ru": "фрукты",
+        "en": "fruit",
+        "zh": "水果",
+        "uz": "meva",
+        "tg": "мева"
+      }
+    },
+    {
+      "ko": "뭐",
+      "rom": "mwo",
+      "meaning": {
+        "ru": "что",
+        "en": "what",
+        "zh": "什么",
+        "uz": "nima",
+        "tg": "чӣ"
+      }
+    },
+    {
+      "ko": "왜",
+      "rom": "wae",
+      "meaning": {
+        "ru": "почему",
+        "en": "why",
+        "zh": "为什么",
+        "uz": "nega",
+        "tg": "чаро"
+      }
+    },
+    {
+      "ko": "회사",
+      "rom": "hoesa",
+      "meaning": {
+        "ru": "компания, фирма",
+        "en": "company",
+        "zh": "公司",
+        "uz": "kompaniya",
+        "tg": "ширкат"
+      }
+    },
+    {
+      "ko": "의사",
+      "rom": "uisa",
+      "meaning": {
+        "ru": "врач",
+        "en": "doctor",
+        "zh": "医生",
+        "uz": "shifokor",
+        "tg": "духтур"
+      }
+    },
+    {
+      "ko": "위",
+      "rom": "wi",
+      "meaning": {
+        "ru": "верх; над",
+        "en": "top; above",
+        "zh": "上面",
+        "uz": "ust",
+        "tg": "боло"
+      }
+    },
+    {
+      "ko": "돼지",
+      "rom": "dwaeji",
+      "meaning": {
+        "ru": "свинья",
+        "en": "pig",
+        "zh": "猪",
+        "uz": "choʻchqa",
+        "tg": "хук"
+      }
+    },
+    {
+      "ko": "책",
+      "rom": "chaek",
+      "meaning": {
+        "ru": "книга",
+        "en": "book",
+        "zh": "书",
+        "uz": "kitob",
+        "tg": "китоб"
+      }
+    },
+    {
+      "ko": "밥",
+      "rom": "bap",
+      "meaning": {
+        "ru": "варёный рис; еда",
+        "en": "cooked rice; meal",
+        "zh": "米饭；饭",
+        "uz": "guruch; ovqat",
+        "tg": "биринҷ; хӯрок"
+      }
+    },
+    {
+      "ko": "옷",
+      "rom": "ot",
+      "meaning": {
+        "ru": "одежда",
+        "en": "clothes",
+        "zh": "衣服",
+        "uz": "kiyim",
+        "tg": "либос"
+      },
+      "note": {
+        "ru": "читается [옫]",
+        "en": "pronounced [옫]",
+        "zh": "读作 [옫]",
+        "uz": "[옫] deb oʻqiladi",
+        "tg": "[옫] хонда мешавад"
+      }
+    },
+    {
+      "ko": "꽃",
+      "rom": "kkot",
+      "meaning": {
+        "ru": "цветок",
+        "en": "flower",
+        "zh": "花",
+        "uz": "gul",
+        "tg": "гул"
+      },
+      "note": {
+        "ru": "читается [꼳]",
+        "en": "pronounced [꼳]",
+        "zh": "读作 [꼳]",
+        "uz": "[꼳] deb oʻqiladi",
+        "tg": "[꼳] хонда мешавад"
+      }
+    },
+    {
+      "ko": "앞",
+      "rom": "ap",
+      "meaning": {
+        "ru": "перед, впереди",
+        "en": "front",
+        "zh": "前面",
+        "uz": "old",
+        "tg": "пеш"
+      },
+      "note": {
+        "ru": "читается [압]",
+        "en": "pronounced [압]",
+        "zh": "读作 [압]",
+        "uz": "[압] deb oʻqiladi",
+        "tg": "[압] хонда мешавад"
+      }
+    },
+    {
+      "ko": "밖",
+      "rom": "bak",
+      "meaning": {
+        "ru": "снаружи",
+        "en": "outside",
+        "zh": "外面",
+        "uz": "tashqari",
+        "tg": "берун"
+      },
+      "note": {
+        "ru": "читается [박]",
+        "en": "pronounced [박]",
+        "zh": "读作 [박]",
+        "uz": "[박] deb oʻqiladi",
+        "tg": "[박] хонда мешавад"
+      }
+    },
+    {
+      "ko": "맛",
+      "rom": "mat",
+      "meaning": {
+        "ru": "вкус",
+        "en": "taste",
+        "zh": "味道",
+        "uz": "taʼm",
+        "tg": "таъм"
+      },
+      "note": {
+        "ru": "читается [맏]",
+        "en": "pronounced [맏]",
+        "zh": "读作 [맏]",
+        "uz": "[맏] deb oʻqiladi",
+        "tg": "[맏] хонда мешавад"
+      }
+    },
+    {
+      "ko": "값",
+      "rom": "gap",
+      "meaning": {
+        "ru": "цена",
+        "en": "price",
+        "zh": "价格",
+        "uz": "narx",
+        "tg": "нарх"
+      },
+      "note": {
+        "ru": "читается [갑]",
+        "en": "pronounced [갑]",
+        "zh": "读作 [갑]",
+        "uz": "[갑] deb oʻqiladi",
+        "tg": "[갑] хонда мешавад"
+      }
+    },
+    {
+      "ko": "닭",
+      "rom": "dak",
+      "meaning": {
+        "ru": "курица",
+        "en": "chicken",
+        "zh": "鸡",
+        "uz": "tovuq",
+        "tg": "мурғ"
+      },
+      "note": {
+        "ru": "читается [닥]",
+        "en": "pronounced [닥]",
+        "zh": "读作 [닥]",
+        "uz": "[닥] deb oʻqiladi",
+        "tg": "[닥] хонда мешавад"
+      }
+    },
+    {
+      "ko": "읽다",
+      "rom": "ikda",
+      "meaning": {
+        "ru": "читать",
+        "en": "to read",
+        "zh": "读",
+        "uz": "oʻqimoq",
+        "tg": "хондан"
+      },
+      "note": {
+        "ru": "читается [익따]",
+        "en": "pronounced [익따]",
+        "zh": "读作 [익따]",
+        "uz": "[익따] deb oʻqiladi",
+        "tg": "[익따] хонда мешавад"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Сложные гласные: два в одном",
+          "en": "Compound vowels: two in one",
+          "zh": "复合元音：两个合成一个",
+          "uz": "Murakkab unlilar",
+          "tg": "Садонокҳои мураккаб"
+        },
+        "body": {
+          "ru": "Две гласные пишутся вместе и читаются в одно движение, первая становится коротким «у»-призвуком [w]: ㅗ+ㅏ = <b>ㅘ wa</b>, ㅜ+ㅓ = <b>ㅝ wo</b> (губы сначала округлены, потом раскрываются), ㅜ+ㅣ = <b>ㅟ wi</b>. Три буквы <b>ㅙ wae, ㅞ we, ㅚ oe</b> в живой речи звучат почти одинаково — «уэ»: 왜 «почему», 회사 «компания».",
+          "en": "Two vowels are written together and read in one glide; the first becomes a short [w]: ㅗ+ㅏ = <b>ㅘ wa</b>, ㅜ+ㅓ = <b>ㅝ wo</b> (lips start rounded, then open), ㅜ+ㅣ = <b>ㅟ wi</b>. The three letters <b>ㅙ wae, ㅞ we, ㅚ oe</b> sound almost the same in everyday speech, “we” as in “wet”: 왜 “why”, 회사 “company”.",
+          "zh": "两个元音写在一起，一口气读出，前一个变成短促的 [w]：ㅗ+ㅏ = <b>ㅘ wa</b>，ㅜ+ㅓ = <b>ㅝ wo</b>（嘴唇先圆后张开），ㅜ+ㅣ = <b>ㅟ wi</b>。<b>ㅙ wae、ㅞ we、ㅚ oe</b> 在日常口语里几乎一样，都读 we：왜“为什么”，회사“公司”。",
+          "uz": "Ikki unli birga yoziladi va bitta harakatda oʻqiladi: <b>ㅘ wa</b>, <b>ㅝ wo</b>, <b>ㅟ wi</b>. <b>ㅙ ㅞ ㅚ</b> deyarli bir xil — «ue»: 왜, 회사.",
+          "tg": "Ду садонок якҷоя навишта ва бо як ҳаракат хонда мешаванд: <b>ㅘ wa</b>, <b>ㅝ wo</b>, <b>ㅟ wi</b>. <b>ㅙ ㅞ ㅚ</b> қариб якхела — «уэ»: 왜, 회사."
+        },
+        "rules": [
+          "R1",
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "ㅢ: три чтения",
+          "en": "ㅢ: three readings",
+          "zh": "ㅢ 的三种读法",
+          "uz": "ㅢ: uch xil oʻqilishi",
+          "tg": "ㅢ: се хел хондан"
+        },
+        "body": {
+          "ru": "<b>ㅢ ui</b> = ㅡ + ㅣ: губы растянуты, «ы» быстро переходит в «и». <b>В начале слова</b> так и читается: 의사 [의사] «врач». <b>После согласной</b> — просто [i]: 희망 [히망] «надежда». <b>Частица 의</b> «чей, (кого-то)» в речи обычно звучит [e]: 우리의 [우리에].",
+          "en": "<b>ㅢ ui</b> = ㅡ + ㅣ: lips spread, “eu” glides quickly into “i”. <b>At the start of a word</b> it’s read that way: 의사 [의사] “doctor”. <b>After a consonant</b> it’s just [i]: 희망 [히망] “hope”. <b>The particle 의</b> “of, ’s” usually sounds [e]: 우리의 [우리에].",
+          "zh": "<b>ㅢ ui</b> = ㅡ + ㅣ：嘴角展开，eu 很快滑到 i。<b>在词首</b>就这样读：의사 [의사]“医生”。<b>在辅音后面</b>只读 [i]：희망 [히망]“希望”。<b>助词 의</b>（“……的”）口语里一般读 [e]：우리의 [우리에]。",
+          "uz": "<b>ㅢ ui</b>: soʻz boshida [의] — 의사; undoshdan keyin [i] — 희망 [히망]; 의 yuklamasi [e] — 우리의 [우리에].",
+          "tg": "<b>ㅢ ui</b>: дар аввал [의] — 의사; пас аз ҳамсадо [i] — 희망 [히망]; пасванди 의 [e] — 우리의 [우리에]."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Патчим: в конце слога только 7 звуков",
+          "en": "Batchim: only 7 sounds at the end of a syllable",
+          "zh": "收音：音节末尾只有7个音",
+          "uz": "Patchim: oxirida faqat 7 tovush",
+          "tg": "Патчим: дар охир танҳо 7 садо"
+        },
+        "body": {
+          "ru": "Согласная внизу слога называется <b>патчим</b> (받침, «подставка»). Букв там бывает много, а звучат только 7: <b>[k] [n] [t] [l] [m] [p] [ng]</b>. Конечные [k] [t] [p] не «взрываются»: рот закрывается и замирает, воздух не выходит. ㄱ ㅋ ㄲ → [k]; ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ → [t]; ㅂ ㅍ → [p]. Поэтому 옷 «одежда», 낮 «день», 꽃 «цветок» кончаются одинаково: [옫], [낟], [꼳].",
+          "en": "A consonant at the bottom of a block is called <b>batchim</b> (받침, “support”). Many letters can go there, but only 7 sounds are heard: <b>[k] [n] [t] [l] [m] [p] [ng]</b>. Final [k] [t] [p] are not released: your mouth closes and stops, no air comes out. ㄱ ㅋ ㄲ → [k]; ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ → [t]; ㅂ ㅍ → [p]. So 옷 “clothes”, 낮 “daytime” and 꽃 “flower” all end the same way: [옫], [낟], [꼳].",
+          "zh": "音节底下的辅音叫<b>收音</b>（받침）。能写在下面的字母很多，但读出来只有7个音：<b>[k] [n] [t] [l] [m] [p] [ng]</b>。末尾的 [k] [t] [p] 不爆破：口腔闭合就停住，不出气。ㄱ ㅋ ㄲ → [k]；ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ → [t]；ㅂ ㅍ → [p]。所以 옷“衣服”、낮“白天”、꽃“花”的结尾读音一样：[옫]、[낟]、[꼳]。",
+          "uz": "Boʻgʻin tagidagi undosh — <b>patchim</b> (받침). Harflar koʻp, tovush esa 7 ta: <b>[k] [n] [t] [l] [m] [p] [ng]</b>. Oxirgi [k] [t] [p] portlamaydi. ㄱ ㅋ ㄲ → [k]; ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ → [t]; ㅂ ㅍ → [p].",
+          "tg": "Ҳамсадои зери ҳиҷо — <b>патчим</b> (받침). Ҳарфҳо бисёр, садо 7 то: <b>[k] [n] [t] [l] [m] [p] [ng]</b>. [k] [t] [p]-и охир намеканад. ㄱ ㅋ ㄲ → [k]; ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ → [t]; ㅂ ㅍ → [p]."
+        },
+        "rules": [
+          "R4",
+          "R5"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Две буквы внизу",
+          "en": "Two letters at the bottom",
+          "zh": "双收音",
+          "uz": "Pastda ikki harf",
+          "tg": "Ду ҳарф дар поён"
+        },
+        "body": {
+          "ru": "Иногда внизу стоят две согласные. Перед паузой или согласной читается <b>только одна</b>: 닭 [닥] «курица», 값 [갑] «цена», 앉다 [안따] «сидеть», 읽다 [익따] «читать». Какая именно — запоминается вместе со словом; таких слов немного.",
+          "en": "Sometimes two consonants sit at the bottom. Before a pause or a consonant <b>only one</b> is read: 닭 [닥] “chicken”, 값 [갑] “price”, 앉다 [안따] “to sit”, 읽다 [익따] “to read”. Which one is learned with the word; there aren’t many such words.",
+          "zh": "有时底下有两个辅音。在停顿或辅音前<b>只读一个</b>：닭 [닥]“鸡”、값 [갑]“价格”、앉다 [안따]“坐”、읽다 [익따]“读”。读哪一个跟着单词记，这样的词不多。",
+          "uz": "Baʼzan pastda ikki undosh boʻladi, <b>bittasi</b> oʻqiladi: 닭 [닥], 값 [갑], 읽다 [익따].",
+          "tg": "Баъзан дар поён ду ҳамсадо меояд, <b>яке</b> хонда мешавад: 닭 [닥], 값 [갑], 읽다 [익따]."
+        },
+        "rules": [
+          "R6"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "ㅘ wa",
+          "examples": "사과 · 과일",
+          "label": {
+            "ru": "«ва» одним движением",
+            "en": "“wa” in one glide",
+            "zh": "ㅗ + ㅏ，一口气读 wa",
+            "uz": "«va»",
+            "tg": "«ва»"
+          }
+        },
+        {
+          "form": "ㅝ wo",
+          "examples": "뭐 · 원",
+          "label": {
+            "ru": "«во», губы раскрываются",
+            "en": "“wo” as in “won”",
+            "zh": "ㅜ + ㅓ，嘴唇先圆后开",
+            "uz": "«vo»",
+            "tg": "«во»"
+          }
+        },
+        {
+          "form": "ㅟ wi",
+          "examples": "위 · 귀",
+          "label": {
+            "ru": "«ви», губы сначала трубочкой",
+            "en": "“wee”, lips rounded first",
+            "zh": "ㅜ + ㅣ，读 wi",
+            "uz": "«vi»",
+            "tg": "«ви»"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "ㅙ · ㅞ · ㅚ",
+          "examples": "왜 · 웨이터 · 회사",
+          "label": {
+            "ru": "все три почти одинаково: «уэ»",
+            "en": "all three sound almost alike: “we”",
+            "zh": "三个读音几乎一样：we",
+            "uz": "uchalasi «ue»",
+            "tg": "ҳар се «уэ»"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "의 [ui]",
+          "examples": "의사 · 의자",
+          "label": {
+            "ru": "в начале слова: «ы-и»",
+            "en": "at the start of a word: “eu-i”",
+            "zh": "词首读 ui",
+            "uz": "soʻz boshida",
+            "tg": "дар аввал"
+          }
+        },
+        {
+          "form": "희 → [히]",
+          "examples": "희망 · 무늬",
+          "label": {
+            "ru": "после согласной: просто «и»",
+            "en": "after a consonant: just “i”",
+            "zh": "辅音后读 i",
+            "uz": "undoshdan keyin [i]",
+            "tg": "пас аз ҳамсадо [i]"
+          }
+        },
+        {
+          "form": "…의 → [에]",
+          "examples": "우리의 · 저의",
+          "label": {
+            "ru": "частица «чей»: «э»",
+            "en": "the particle “of”: [e]",
+            "zh": "助词“的”读 e",
+            "uz": "yuklama [e]",
+            "tg": "пасванд [e]"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "[k] ← ㄱ ㅋ ㄲ",
+          "examples": "책 · 부엌 · 밖",
+          "label": {
+            "ru": "язык закрывает горло, без взрыва",
+            "en": "back of tongue closes, no release",
+            "zh": "舌根堵住，不爆破",
+            "uz": "til orqasi yopadi",
+            "tg": "қафои забон мебандад"
+          }
+        },
+        {
+          "form": "[t] ← ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ",
+          "examples": "옷 · 낮 · 꽃 · 밭",
+          "label": {
+            "ru": "кончик языка за зубами и замирает",
+            "en": "tongue tip on the ridge, stops",
+            "zh": "舌尖抵住上齿龈停住",
+            "uz": "til uchi tish ortida",
+            "tg": "нӯги забон паси дандон"
+          }
+        },
+        {
+          "form": "[p] ← ㅂ ㅍ",
+          "examples": "밥 · 앞 · 입",
+          "label": {
+            "ru": "губы смыкаются и замирают",
+            "en": "lips close and stop",
+            "zh": "双唇闭合停住",
+            "uz": "lablar yopiladi",
+            "tg": "лабҳо пӯшида"
+          }
+        }
+      ],
+      "R5": [
+        {
+          "form": "[n] [m]",
+          "examples": "산 · 밤",
+          "label": {
+            "ru": "как «н», «м»",
+            "en": "like n, m",
+            "zh": "鼻音 n、m",
+            "uz": "n, m",
+            "tg": "н, м"
+          }
+        },
+        {
+          "form": "[l]",
+          "examples": "말 · 발",
+          "label": {
+            "ru": "«л», язык остаётся у зубов",
+            "en": "l, the tongue stays up",
+            "zh": "l，舌尖不放",
+            "uz": "l",
+            "tg": "л"
+          }
+        },
+        {
+          "form": "[ng]",
+          "examples": "강 · 방",
+          "label": {
+            "ru": "«нг» в нос",
+            "en": "ng as in “sing”",
+            "zh": "鼻音 ng",
+            "uz": "ng",
+            "tg": "нг"
+          }
+        }
+      ],
+      "R6": [
+        {
+          "form": "닭 [닥] · 값 [갑]",
+          "examples": "닭 · 값 · 읽다 · 앉다",
+          "label": {
+            "ru": "из двух букв читается одна",
+            "en": "only one of the two is read",
+            "zh": "两个字母只读一个",
+            "uz": "bittasi oʻqiladi",
+            "tg": "яке хонда мешавад"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "와 · 워 · 위 · 의",
+        "rom": "wa · wo · wi · ui",
+        "tr": {
+          "ru": "сложные гласные",
+          "en": "compound vowels",
+          "zh": "复合元音",
+          "uz": "murakkab unlilar",
+          "tg": "садонокҳои мураккаб"
+        }
+      },
+      {
+        "ko": "사과 · 뭐 · 회사",
+        "rom": "sagwa · mwo · hoesa",
+        "tr": {
+          "ru": "яблоко · что · компания",
+          "en": "apple · what · company",
+          "zh": "苹果 · 什么 · 公司",
+          "uz": "olma · nima · kompaniya",
+          "tg": "себ · чӣ · ширкат"
+        }
+      },
+      {
+        "ko": "의사 · 희망 · 우리의",
+        "rom": "uisa · huimang · uriui",
+        "tr": {
+          "ru": "врач · надежда · наш (чей)",
+          "en": "doctor · hope · our",
+          "zh": "医生 · 希望 · 我们的",
+          "uz": "shifokor · umid · bizning",
+          "tg": "духтур · умед · аз мо"
+        }
+      },
+      {
+        "ko": "책 · 부엌 · 밖",
+        "rom": "chaek · bueok · bak",
+        "tr": {
+          "ru": "книга · кухня · снаружи: всё кончается на [k]",
+          "en": "book · kitchen · outside: all end in [k]",
+          "zh": "书 · 厨房 · 外面：都收 [k]",
+          "uz": "kitob · oshxona · tashqari: [k]",
+          "tg": "китоб · ошхона · берун: [k]"
+        }
+      },
+      {
+        "ko": "옷 · 꽃 · 낮",
+        "rom": "ot · kkot · nat",
+        "tr": {
+          "ru": "одежда · цветок · день: всё [t]",
+          "en": "clothes · flower · daytime: all [t]",
+          "zh": "衣服 · 花 · 白天：都收 [t]",
+          "uz": "kiyim · gul · kunduz: [t]",
+          "tg": "либос · гул · рӯз: [t]"
+        }
+      },
+      {
+        "ko": "밥 · 앞",
+        "rom": "bap · ap",
+        "tr": {
+          "ru": "рис, еда · перед: [p]",
+          "en": "rice, meal · front: [p]",
+          "zh": "饭 · 前面：[p]",
+          "uz": "guruch, ovqat · old: [p]",
+          "tg": "хӯрок · пеш: [p]"
+        }
+      },
+      {
+        "ko": "닭 · 값 · 읽다",
+        "rom": "dak · gap · ikda",
+        "tr": {
+          "ru": "курица · цена · читать",
+          "en": "chicken · price · to read",
+          "zh": "鸡 · 价格 · 读",
+          "uz": "tovuq · narx · oʻqimoq",
+          "tg": "мурғ · нарх · хондан"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "사__",
+        "options": [
+          "과",
+          "고",
+          "가"
+        ],
+        "answer": "과",
+        "why": {
+          "ru": "ㅘ: 사과 [sagwa] «яблоко»",
+          "en": "ㅘ: 사과 [sagwa] “apple”",
+          "zh": "ㅘ：사과 [sagwa]“苹果”",
+          "uz": "사과 «olma»",
+          "tg": "사과 «себ»"
+        },
+        "hint": {
+          "ru": "яблоко · sagwa",
+          "en": "apple · sagwa",
+          "zh": "苹果 · sagwa",
+          "uz": "olma · sagwa",
+          "tg": "себ · sagwa"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "뭐",
+          "머",
+          "모"
+        ],
+        "answer": "뭐",
+        "why": {
+          "ru": "ㅝ: 뭐 [mwo] «что»",
+          "en": "ㅝ: 뭐 [mwo] “what”",
+          "zh": "ㅝ：뭐 [mwo]“什么”",
+          "uz": "뭐 «nima»",
+          "tg": "뭐 «чӣ»"
+        },
+        "hint": {
+          "ru": "что · mwo",
+          "en": "what · mwo",
+          "zh": "什么 · mwo",
+          "uz": "nima · mwo",
+          "tg": "чӣ · mwo"
+        }
+      },
+      {
+        "question": "__사",
+        "options": [
+          "의",
+          "이",
+          "으"
+        ],
+        "answer": "의",
+        "why": {
+          "ru": "ㅢ в начале слова: 의사 [uisa] «врач». 이사 — переезд.",
+          "en": "ㅢ at the start: 의사 [uisa] “doctor”. 이사 means “moving house”.",
+          "zh": "词首 ㅢ：의사 [uisa]“医生”。이사 是“搬家”。",
+          "uz": "의사 «shifokor»",
+          "tg": "의사 «духтур»"
+        },
+        "hint": {
+          "ru": "врач · uisa",
+          "en": "doctor · uisa",
+          "zh": "医生 · uisa",
+          "uz": "shifokor · uisa",
+          "tg": "духтур · uisa"
+        }
+      },
+      {
+        "question": "__사",
+        "options": [
+          "회",
+          "해",
+          "후"
+        ],
+        "answer": "회",
+        "why": {
+          "ru": "ㅚ: 회사 [hoesa] «компания», звучит «хуэ-»",
+          "en": "ㅚ: 회사 [hoesa] “company”, sounds like “hwe-”",
+          "zh": "ㅚ：회사 [hoesa]“公司”",
+          "uz": "회사 «kompaniya»",
+          "tg": "회사 «ширкат»"
+        },
+        "hint": {
+          "ru": "компания · hoesa",
+          "en": "company · hoesa",
+          "zh": "公司 · hoesa",
+          "uz": "kompaniya · hoesa",
+          "tg": "ширкат · hoesa"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "책",
+          "채",
+          "챙"
+        ],
+        "answer": "책",
+        "why": {
+          "ru": "ㄱ внизу — [k]: 책 [chaek] «книга»",
+          "en": "final ㄱ is [k]: 책 [chaek] “book”",
+          "zh": "收音 ㄱ 读 [k]：책 [chaek]“书”",
+          "uz": "책 «kitob»",
+          "tg": "책 «китоб»"
+        },
+        "hint": {
+          "ru": "книга · chaek",
+          "en": "book · chaek",
+          "zh": "书 · chaek",
+          "uz": "kitob · chaek",
+          "tg": "китоб · chaek"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "밥",
+          "바",
+          "밤"
+        ],
+        "answer": "밥",
+        "why": {
+          "ru": "ㅂ внизу — [p]: 밥 «рис, еда». 밤 — ночь.",
+          "en": "final ㅂ is [p]: 밥 “rice, meal”. 밤 means “night”.",
+          "zh": "收音 ㅂ 读 [p]：밥“饭”。밤 是“夜晚”。",
+          "uz": "밥 «ovqat», 밤 «tun»",
+          "tg": "밥 «хӯрок», 밤 «шаб»"
+        },
+        "hint": {
+          "ru": "рис, еда · bap",
+          "en": "rice, meal · bap",
+          "zh": "饭 · bap",
+          "uz": "ovqat · bap",
+          "tg": "хӯрок · bap"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "꽃",
+          "꼬",
+          "꼭"
+        ],
+        "answer": "꽃",
+        "why": {
+          "ru": "ㅊ внизу звучит [t]: 꽃 [꼳] «цветок». 꼭 — «обязательно».",
+          "en": "final ㅊ sounds [t]: 꽃 [꼳] “flower”. 꼭 means “surely”.",
+          "zh": "收音 ㅊ 读 [t]：꽃 [꼳]“花”。꼭 是“一定”。",
+          "uz": "꽃 «gul»",
+          "tg": "꽃 «гул»"
+        },
+        "hint": {
+          "ru": "цветок · kkot",
+          "en": "flower · kkot",
+          "zh": "花 · kkot",
+          "uz": "gul · kkot",
+          "tg": "гул · kkot"
+        }
+      },
+      {
+        "question": "__",
+        "options": [
+          "값",
+          "갑",
+          "가"
+        ],
+        "answer": "값",
+        "why": {
+          "ru": "Звучат одинаково [갑], но «цена» пишется 값.",
+          "en": "Both sound [갑], but “price” is spelled 값.",
+          "zh": "读音都是 [갑]，但“价格”写作 값。",
+          "uz": "값 «narx»",
+          "tg": "값 «нарх»"
+        },
+        "hint": {
+          "ru": "цена · gap",
+          "en": "price · gap",
+          "zh": "价格 · gap",
+          "uz": "narx · gap",
+          "tg": "нарх · gap"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "오늘 뭐 사요?",
+      "rom": "Oneul mwo sayo?",
+      "tr": {
+        "ru": "Что сегодня покупаем?",
+        "en": "What are we buying today?",
+        "zh": "今天买什么？",
+        "uz": "Bugun nima olamiz?",
+        "tg": "Имрӯз чӣ мехарем?"
+      }
+    },
+    {
+      "ko": "사과, 과일, 닭",
+      "rom": "sagwa, gwail, dak",
+      "tr": {
+        "ru": "яблоки, фрукты, курицу",
+        "en": "apples, fruit, chicken",
+        "zh": "苹果、水果、鸡",
+        "uz": "olma, meva, tovuq",
+        "tg": "себ, мева, мурғ"
+      },
+      "note": {
+        "ru": "닭 [닥]: из двух букв внизу читается одна.",
+        "en": "닭 [닥]: only one of the two final letters is read.",
+        "zh": "닭 [닥]：两个收音只读一个。",
+        "uz": "닭 [닥].",
+        "tg": "닭 [닥]."
+      }
+    },
+    {
+      "ko": "책 한 권",
+      "rom": "chaek han gwon",
+      "tr": {
+        "ru": "одну книгу",
+        "en": "one book",
+        "zh": "一本书",
+        "uz": "bitta kitob",
+        "tg": "як китоб"
+      },
+      "note": {
+        "ru": "책: [k] в конце не «взрывается». 권 — счётное слово для книг.",
+        "en": "책: final [k] is not released. 권 counts books.",
+        "zh": "책：收音 [k] 不爆破。권 是书的量词。",
+        "uz": "권 — kitob uchun sanoq soʻz.",
+        "tg": "권 — ҳисобкунаки китоб."
+      }
+    },
+    {
+      "ko": "꽃 한 송이",
+      "rom": "kkot han songi",
+      "tr": {
+        "ru": "один цветок",
+        "en": "one flower",
+        "zh": "一朵花",
+        "uz": "bitta gul",
+        "tg": "як гул"
+      },
+      "note": {
+        "ru": "꽃 [꼳].",
+        "en": "꽃 [꼳].",
+        "zh": "꽃 [꼳]。",
+        "uz": "꽃 [꼳].",
+        "tg": "꽃 [꼳]."
+      }
+    },
+    {
+      "ko": "옷? 안 사요.",
+      "rom": "Ot? An sayo.",
+      "tr": {
+        "ru": "Одежду? Не покупаю.",
+        "en": "Clothes? Not buying.",
+        "zh": "衣服？不买。",
+        "uz": "Kiyim? Olmayman.",
+        "tg": "Либос? Намехарам."
+      },
+      "note": {
+        "ru": "옷 [옫]. 안 — «не».",
+        "en": "옷 [옫]. 안 means “not”.",
+        "zh": "옷 [옫]。안 是“不”。",
+        "uz": "옷 [옫]. 안 — «emas».",
+        "tg": "옷 [옫]. 안 — «на»."
+      }
+    },
+    {
+      "ko": "회사 앞 가게",
+      "rom": "hoesa ap gage",
+      "tr": {
+        "ru": "магазин перед офисом",
+        "en": "the shop in front of the office",
+        "zh": "公司前面的商店",
+        "uz": "ofis oldidagi doʻkon",
+        "tg": "мағоза дар назди идора"
+      },
+      "note": {
+        "ru": "앞 [압]: ㅍ внизу — [p].",
+        "en": "앞 [압]: final ㅍ is [p].",
+        "zh": "앞 [압]：收音 ㅍ 读 [p]。",
+        "uz": "앞 [압].",
+        "tg": "앞 [압]."
+      }
+    },
+    {
+      "ko": "의사 선생님",
+      "rom": "uisa seonsaengnim",
+      "tr": {
+        "ru": "доктор (вежливо)",
+        "en": "the doctor (polite)",
+        "zh": "医生（尊称）",
+        "uz": "shifokor (hurmat bilan)",
+        "tg": "духтур (боэҳтиром)"
+      },
+      "note": {
+        "ru": "의 в начале слова — [의].",
+        "en": "의 at the start of a word is read [의].",
+        "zh": "词首的 의 读 [의]。",
+        "uz": "Soʻz boshida [의].",
+        "tg": "Дар аввал [의]."
+      }
+    },
+    {
+      "ko": "왜? 값이 싸요!",
+      "rom": "Wae? Gapsi ssayo!",
+      "tr": {
+        "ru": "Почему? Потому что дёшево!",
+        "en": "Why? Because it’s cheap!",
+        "zh": "为什么？因为便宜！",
+        "uz": "Nega? Arzon!",
+        "tg": "Чаро? Арзон!"
+      },
+      "note": {
+        "ru": "값이 [갑씨]: вторая буква «переезжает» к следующему слогу. Это урок 0.5.",
+        "en": "값이 [갑씨]: the second letter moves to the next syllable. That’s lesson 0.5.",
+        "zh": "값이 [갑씨]：第二个收音移到下一个音节，0.5课讲。",
+        "uz": "값이 [갑씨] — 0.5-dars.",
+        "tg": "값이 [갑씨] — дарси 0.5."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 이거 뭐예요?",
+        "rom": "Minjun ssi, igeo mwoyeyo?",
+        "tr": {
+          "ru": "Минджун, что это?",
+          "en": "Minjun, what’s this?",
+          "zh": "民俊，这是什么？",
+          "uz": "Minjun, bu nima?",
+          "tg": "Минҷун, ин чист?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "배예요. 과일이에요.",
+        "rom": "Baeyeyo. Gwairieyo.",
+        "tr": {
+          "ru": "Это груша. Фрукт такой.",
+          "en": "It’s a pear. A kind of fruit.",
+          "zh": "这是梨，一种水果。",
+          "uz": "Bu nok. Meva.",
+          "tg": "Ин нок. Мева."
+        },
+        "note": {
+          "ru": "과일이에요 [과이리에요]: ㄹ переходит к следующему слогу.",
+          "en": "과일이에요 [과이리에요]: ㄹ moves to the next syllable.",
+          "zh": "과일이에요 [과이리에요]：ㄹ 连到下一个音节。",
+          "uz": "[과이리에요]",
+          "tg": "[과이리에요]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 커요! 사과도 있어요?",
+        "rom": "Wa, keoyo! Sagwado isseoyo?",
+        "tr": {
+          "ru": "Ух ты, какая большая! А яблоки есть?",
+          "en": "Wow, it’s big! Are there apples too?",
+          "zh": "哇，好大！也有苹果吗？",
+          "uz": "Voy, katta! Olma ham bormi?",
+          "tg": "Вой, калон! Себ ҳам ҳаст?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 여기 사과.",
+        "rom": "Ne, yeogi sagwa.",
+        "tr": {
+          "ru": "Да, вот яблоки.",
+          "en": "Yes, here are the apples.",
+          "zh": "有，苹果在这儿。",
+          "uz": "Ha, mana olma.",
+          "tg": "Ҳа, ана себ."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "값이 얼마예요?",
+        "rom": "Gapsi eolmayeyo?",
+        "tr": {
+          "ru": "Сколько стоит?",
+          "en": "How much is it?",
+          "zh": "多少钱？",
+          "uz": "Narxi qancha?",
+          "tg": "Нархаш чанд?"
+        },
+        "note": {
+          "ru": "값이 [갑씨].",
+          "en": "값이 [갑씨].",
+          "zh": "값이 [갑씨]。",
+          "uz": "[갑씨]",
+          "tg": "[갑씨]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "삼천 원이에요.",
+        "rom": "Samcheon wonieyo.",
+        "tr": {
+          "ru": "Три тысячи вон.",
+          "en": "Three thousand won.",
+          "zh": "三千韩元。",
+          "uz": "Uch ming von.",
+          "tg": "Се ҳазор вон."
+        },
+        "note": {
+          "ru": "Числа — в уроке 3 блока 1.",
+          "en": "Numbers come in lesson 3.",
+          "zh": "数字在第3课学。",
+          "uz": "Sonlar 3-darsda.",
+          "tg": "Рақамҳо дар дарси 3."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "왜 이렇게 싸요?",
+        "rom": "Wae ireoke ssayo?",
+        "tr": {
+          "ru": "Почему так дёшево?",
+          "en": "Why is it so cheap?",
+          "zh": "怎么这么便宜？",
+          "uz": "Nega bunchalik arzon?",
+          "tg": "Чаро ин қадар арзон?"
+        },
+        "note": {
+          "ru": "이렇게 [이러케]: ㅎ + ㄱ = ㅋ, урок 0.5.",
+          "en": "이렇게 [이러케]: ㅎ + ㄱ = ㅋ, lesson 0.5.",
+          "zh": "이렇게 [이러케]：ㅎ + ㄱ = ㅋ，0.5课讲。",
+          "uz": "[이러케]",
+          "tg": "[이러케]"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "시장이니까요!",
+        "rom": "Sijanginikkayo!",
+        "tr": {
+          "ru": "Так это же рынок!",
+          "en": "Because it’s a market!",
+          "zh": "因为这是市场嘛！",
+          "uz": "Chunki bu bozor!",
+          "tg": "Чунки ин бозор!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "닭 · 치킨 · 치맥",
+    "fact": {
+      "ru": "Живая курица и курятина по-корейски — 닭 [닥]. А жареная курица из кафе — 치킨, от английского chicken. Курицу с пивом (맥주) корейцы так любят, что придумали для неё слово 치맥.",
+      "en": "A chicken, or chicken meat, is 닭 [닥] in Korean. Fried chicken from a restaurant is 치킨, from English. Koreans love fried chicken with beer (맥주) so much that the combo has its own word: 치맥.",
+      "zh": "活鸡和鸡肉韩语叫 닭 [닥]，店里的炸鸡叫 치킨（来自英语 chicken）。韩国人太爱炸鸡配啤酒（맥주）了，干脆造了个词：치맥。",
+      "uz": "Tovuq — 닭 [닥], qovurilgan tovuq — 치킨. Tovuq va pivo (맥주) — 치맥.",
+      "tg": "Мурғ — 닭 [닥], мурғи бирён — 치킨. Мурғ бо пиво (맥주) — 치맥."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Выпишите слова урока в три столбика по последнему звуку: [k], [t], [p]. Прочитайте вслух 사과, 뭐, 회사, 의사 и проверьте себя кнопкой ▶.",
+      "en": "Sort the lesson words into three columns by their final sound: [k], [t], [p]. Read 사과, 뭐, 회사, 의사 aloud and check yourself with ▶.",
+      "zh": "把本课单词按收音 [k]、[t]、[p] 分成三列。大声读 사과、뭐、회사、의사，再点 ▶ 核对。",
+      "uz": "Soʻzlarni oxirgi tovushiga koʻra uch ustunga yozing: [k], [t], [p].",
+      "tg": "Калимаҳоро аз рӯи садои охир ба се сутун нависед: [k], [t], [p]."
+    },
+    "summary": [
+      {
+        "ru": "Читаю ㅘ ㅝ ㅟ и знаю, что ㅙ ㅞ ㅚ звучат почти одинаково",
+        "en": "I can read ㅘ ㅝ ㅟ and know ㅙ ㅞ ㅚ sound almost alike",
+        "zh": "会读 ㅘ ㅝ ㅟ，知道 ㅙ ㅞ ㅚ 读音几乎相同",
+        "uz": "ㅘ ㅝ ㅟ ni oʻqiyman",
+        "tg": "ㅘ ㅝ ㅟ-ро мехонам"
+      },
+      {
+        "ru": "Знаю три чтения ㅢ: 의사, 희망 [히망], 우리의 [우리에]",
+        "en": "I know the three readings of ㅢ: 의사, 희망 [히망], 우리의 [우리에]",
+        "zh": "知道 ㅢ 的三种读法：의사、희망 [히망]、우리의 [우리에]",
+        "uz": "ㅢ ning uch oʻqilishini bilaman",
+        "tg": "Се хели хондани ㅢ-ро медонам"
+      },
+      {
+        "ru": "Знаю 7 звуков патчима: k n t l m p ng",
+        "en": "I know the 7 final sounds: k n t l m p ng",
+        "zh": "知道7个收音：k n t l m p ng",
+        "uz": "7 ta oxirgi tovushni bilaman",
+        "tg": "7 садои охирро медонам"
+      },
+      {
+        "ru": "Прочитаю: 책, 옷 [옫], 꽃 [꼳], 밥, 값 [갑], 닭 [닥]",
+        "en": "I can read: 책, 옷 [옫], 꽃 [꼳], 밥, 값 [갑], 닭 [닥]",
+        "zh": "会读：책、옷 [옫]、꽃 [꼳]、밥、값 [갑]、닭 [닥]",
+        "uz": "Oʻqiyman: 책, 옷, 꽃, 밥, 값, 닭",
+        "tg": "Мехонам: 책, 옷, 꽃, 밥, 값, 닭"
+      }
+    ]
+  }
+}

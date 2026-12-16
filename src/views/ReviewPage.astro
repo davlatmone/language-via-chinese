@@ -5,7 +5,7 @@ import LessonShell from '../components/LessonShell.astro';
 import Step from '../components/Step.astro';
 import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
-import { koreanCourse, totalMinutes, type Review } from '../lib/data';
+import { koreanCourse, topicsFor, totalMinutes, type Review } from '../lib/data';
 import { avatar } from '../lib/art';
 import en from '../i18n/en.json';
 
@@ -18,6 +18,8 @@ const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(r.blocks.map((b) => [b.id, b]));
 const bTitle = (id: string) => (r.blockTitles?.[id] ? A(r.blockTitles[id]) : t('b_' + id));
+// свои подписи столбцов таблицы (у блока 0 — «Буквы · Как звучит · Пример»)
+const col = (k: 'pat' | 'mean' | 'ex') => (r.tableCols?.[k] ? A(r.tableCols[k]) : t('x6_tbl_' + k));
 const fill = (s: string, o: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(o[k] ?? ''));
 const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 const sp = r.dialogue.speakers;
@@ -27,7 +29,7 @@ const lessonUrl = (n: number) => { const l = r.lessons.find((x) => x.number === 
 const words = r.words.map((w: any) => ({ ko: w.ko, rom: w.rom, l: w.l, mean: A(w.meaning), ...(via && w.trad ? { trad: w.trad, simp: w.simp, pinyin: w.pinyin } : {}) }));
 const topics = koreanCourse.topics as any[];
 const steps = r.blocks.map((b) => ({ id: b.id, title: b.id === 'rest' ? t('b_rest') : bTitle(b.id), minutes: b.minutes, optional: b.optional }));
-const ready = topics.filter((x) => x.status === 'ready' && x.lesson);
+const ready = topicsFor(mode).filter((x: any) => x.status === 'ready' && x.lesson);
 const nx = ready[ready.findIndex((x) => x.lesson === r.slug) + 1];
 const nextUrl = nx ? href(lang, base + '/' + nx.lesson) : undefined;
 const payload = {
@@ -88,7 +90,7 @@ const payload = {
     <Step id="gram" intro={A(r.blockIntro.gram)}>
       <div class="rv-scroll">
         <table class="rv-tbl rv-g">
-          <thead><tr><th>{t('x6_tbl_pat')}</th><th>{t('x6_tbl_mean')}</th><th>{t('x6_tbl_ex')}</th>{via && <th>{t('x6_tbl_zh')}</th>}<th>{t('x6_tbl_l')}</th></tr></thead>
+          <thead><tr><th>{col('pat')}</th><th>{col('mean')}</th><th>{col('ex')}</th>{via && <th>{t('x6_tbl_zh')}</th>}<th>{t('x6_tbl_l')}</th></tr></thead>
           <tbody>
             {r.grammarTable.map((g) => (
               <tr><td lang="ko" class="k">{g.pattern}</td><td>{A(g.meaning)}</td><td lang="ko" class="ex">{g.example}</td>{via && <td class="zh">{g.zh}</td>}<td><a href={lessonUrl(g.lesson)}>{g.lesson}</a></td></tr>

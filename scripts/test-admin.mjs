@@ -224,9 +224,15 @@ try {
   }
   await page.click('.am-nav a[href="#/lessons"]');
   await page.waitForSelector('.am-list tbody tr');
+  // первым в списке идёт блок 0 «Хангыль и звуки» (номера 0.1–0.6), урок 1 — после него
   await page.click('.am-list tbody tr >> nth=0');
+  await page.waitForFunction(() => document.querySelector('.am-head h1')?.textContent === 'Гласные и ㅇ ㄴ ㅁ ㄹ');
+  ok(true, 'клик по уроку открывает его экран (урок 0.1)');
+  await page.goto(SITE + '/admin/#/lessons');
+  await page.waitForSelector('.am-list tbody tr');
+  await page.click('.am-list tbody tr:has-text("Знакомство")');
   await page.waitForFunction(() => document.querySelector('.am-head h1')?.textContent === 'Знакомство');
-  ok(true, 'клик по уроку открывает его экран');
+  ok(true, 'урок 1 «Знакомство» открывается из списка');
   await page.goto(SITE + '/admin/#/translations');
   await page.waitForSelector('.am-trg tbody tr');
   await shot(page, '2-translations');
@@ -295,7 +301,7 @@ try {
   };
 
   // открыть все уроки и выжимку, пройти все шаги и языки: ничего не должно «поменяться» само
-  for (const [sec, id] of [['lessons', 'lesson-01'], ['lessons', 'lesson-02'], ['lessons', 'lesson-04'], ['lessons', 'lesson-05'], ['reviews', 'lesson-06'], ['lessons', 'lesson-07'], ['lessons', 'lesson-08'], ['lessons', 'lesson-09'], ['lessons', 'lesson-10'], ['lessons', 'lesson-11'], ['reviews', 'lesson-12']]) {
+  for (const [sec, id] of [['lessons', 'lesson-0-1'], ['lessons', 'lesson-0-2'], ['lessons', 'lesson-0-3'], ['lessons', 'lesson-0-4'], ['lessons', 'lesson-0-5'], ['reviews', 'lesson-0-6'], ['lessons', 'lesson-01'], ['lessons', 'lesson-02'], ['lessons', 'lesson-04'], ['lessons', 'lesson-05'], ['reviews', 'lesson-06'], ['lessons', 'lesson-07'], ['lessons', 'lesson-08'], ['lessons', 'lesson-09'], ['lessons', 'lesson-10'], ['lessons', 'lesson-11'], ['reviews', 'lesson-12']]) {
     await openLesson(sec, id);
     await allSteps();
     ok((await note()).includes('Всё сохранено') && await page.isDisabled('[data-save]'), `${id}: просмотр всех шагов и языков ничего не меняет`);
@@ -626,12 +632,13 @@ try {
   await page.waitForSelector('.am-set .am-item', { timeout: 10000 });
   for (const l of ['en', 'zh', 'uz', 'tg', 'ru']) await page.click(`.am-set [data-lang=${l}]`);
   ok((await note()).includes('Всё сохранено'), 'темы курса: открытие и языки ничего не меняют');
-  await page.click('.am-set .am-item >> nth=1 >> summary');
-  await page.fill('.am-set .am-item >> nth=1 >> .am-f-loc input', 'Моя семья');
+  const fam = JSON.parse(c0).topics.findIndex((t) => t.title.ru === 'Семья'); // перед ней — блок 0
+  await page.click(`.am-set .am-item >> nth=${fam} >> summary`);
+  await page.fill(`.am-set .am-item >> nth=${fam} >> .am-f-loc input`, 'Моя семья');
   await page.click('[data-save]');
   await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
   const cd = JSON.parse(readAt('admin/korean-course', C));
-  ok(cd.topics[1].title.ru === 'Моя семья' && readAt('admin/korean-course', C) === c0.replace('"ru": "Семья"', '"ru": "Моя семья"') && readAt('main', C) === c0, 'темы курса: черновик, изменено только название темы');
+  ok(cd.topics[fam].title.ru === 'Моя семья' && readAt('admin/korean-course', C) === c0.replace('"ru": "Семья"', '"ru": "Моя семья"') && readAt('main', C) === c0, 'темы курса: черновик, изменено только название темы');
   await page.click('[data-dropdraft]');
   await page.click('dialog.am-dialog button[value=yes]');
   await page.waitForFunction(() => document.querySelector('[data-banner]')?.hidden !== false);

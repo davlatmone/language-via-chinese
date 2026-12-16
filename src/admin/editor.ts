@@ -124,7 +124,7 @@ export async function openEditor(o: EditorOpts) {
     const dirty = changed();
     setDirty(dirty ? 'правки урока' : null);
     const t = (data.title && (data.title.ru || data.title.en)) || data.id;
-    $('[data-title]').textContent = String(t).replace(/^Урок\s*\d+\.\s*/, '');
+    $('[data-title]').textContent = String(t).replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '');
     $('[data-num]').textContent = String(data.number ?? '');
     statusSw.checked = data.status !== 'draft';
     ($('[data-site]') as HTMLAnchorElement).href = `/ru/learn/korean/${data.slug}/`;
@@ -252,10 +252,10 @@ export async function openEditor(o: EditorOpts) {
     await openEditor(o);
   }
 
-  function title() { return `${kind === 'review' ? 'выжимка' : 'урок'} ${data.number} «${String(data.title?.ru || data.id).replace(/^Урок\s*\d+\.\s*/, '')}»`; }
+  function title() { return `${kind === 'review' ? 'выжимка' : 'урок'} ${data.number} «${String(data.title?.ru || data.id).replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '')}»`; }
   function check(): string {
     if (!data.title?.ru?.trim()) return 'Заполните название урока (RU)';
-    if (!Number.isInteger(data.number) || data.number < 1) return 'Номер урока должен быть целым числом';
+    if (!validNumber(data.number)) return 'Номер урока: целое число от 1 или урок блока 0 вида 0.1–0.9';
     for (const q of [...(data.review || []), ...(kind === 'lesson' ? (data.grammar?.exercise || []) : [])]) {
       if (q.answer && Array.isArray(q.options) && q.options.length && !q.options.includes(q.answer)) return `Правильный ответ «${q.answer}» не совпадает ни с одним вариантом`;
     }
@@ -279,7 +279,7 @@ async function courseChange(d: any, kind: 'lesson' | 'review'): Promise<FileChan
     if (want !== 'ready') return null;
     // «Урок 7. Погода», «7-dars. …», «第7课 · …» → «Погода»
     const title = Object.fromEntries(Object.entries(d.title || {}).map(([k, v]) => [k, String(v).replace(/^(第\s*\d+\s*课|\d+-dars|[^\s\d]+\s+\d+)\s*[.·:]?\s*/u, '').trim()]));
-    t = { number: d.number, lesson: d.slug, hz: d.hz || '', status: 'ready', title, ...(kind === 'review' ? { kind: 'review' } : {}) };
+    t = { number: d.number, lesson: d.slug, hz: d.hz || '', status: 'ready', title, ...(kind === 'review' ? { kind: 'review' } : {}), ...(d.track ? { track: d.track } : {}) };
     c.topics.push(t);
     c.topics.sort((a: any, b: any) => a.number - b.number);
   } else {
@@ -293,8 +293,16 @@ async function courseChange(d: any, kind: 'lesson' | 'review'): Promise<FileChan
 /** Новый урок: файл-заготовка в main со статусом «черновик» (на сайте не виден). */
 export async function createLesson(number: number, lesson: any): Promise<string> {
   const path = `${PATHS.lessons}/${lesson.id}.json`;
-  await commitFiles(MAIN, [{ path, text: fmt(lesson), expect: null }], `Админка: новый урок ${number} «${lesson.title.ru.replace(/^Урок\s*\d+\.\s*/, '')}» (черновик)`);
+  await commitFiles(MAIN, [{ path, text: fmt(lesson), expect: null }], `Админка: новый урок ${number} «${lesson.title.ru.replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '')}» (черновик)`);
   return path;
+}
+
+/** Номер урока: 1, 2, 3… или 0.1–0.9 для блока 0 «Хангыль и звуки» (идёт перед уроком 1) */
+export function validNumber(n: unknown): boolean {
+  if (typeof n !== 'number' || !Number.isFinite(n) || n <= 0) return false;
+  if (Number.isInteger(n)) return true;
+  const d = Math.round(n * 10);
+  return n < 1 && Math.abs(n * 10 - d) < 1e-9;
 }
 
 export const editorDirty = () => !!isDirty();

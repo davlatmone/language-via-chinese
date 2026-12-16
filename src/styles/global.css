@@ -935,6 +935,7 @@ section.band{padding:var(--sec) 0}
 .stxt{flex:1;min-width:0}
 .snum{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand2)}
 .sopt{white-space:nowrap;display:inline-block;margin-left:8px;padding:1px 8px;border-radius:var(--r-pill);background:var(--yel);color:#141a2b;letter-spacing:0;text-transform:none}
+.sopt[hidden]{display:none}
 #sTitle{font:800 20px/1.25 "Noto Sans",system-ui,sans-serif;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vmenu{position:relative;flex:none}
 .vmenu summary::-webkit-details-marker{display:none}

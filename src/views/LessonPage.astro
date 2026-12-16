@@ -4,7 +4,7 @@ import Step from '../components/Step.astro';
 import ShareStudio from '../components/ShareStudio.astro';
 import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
-import { koreanLessons, koreanCourse, totalMinutes, type Lesson } from '../lib/data';
+import { topicsFor, totalMinutes, type Lesson } from '../lib/data';
 import { avatar } from '../lib/art';
 import { hzOf } from '../lib/hz';
 import en from '../i18n/en.json';
@@ -24,13 +24,16 @@ const canonicalPath = `via-chinese/korean/${lesson.slug}`;
 const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
-const bTitle = (id: string) => (!via && id === 'warm' ? String(t('b_warm_learn')).replace('{n}', String(lesson.number - 1)) : lesson.blockTitles?.[id] ? A(lesson.blockTitles[id]) : t('b_' + id));
+// программа курса в этом режиме: следующий урок и номер прошлого (у блока 0 номера 0.1–0.6)
+const ready = topicsFor(mode).filter((x: any) => x.status === 'ready' && x.lesson);
+const idx = ready.findIndex((x: any) => x.lesson === lesson.slug);
+const next = ready[idx + 1] as any;
+const prevN = idx > 0 ? (ready[idx - 1] as any).number : undefined;
+// уроки только обычного курса (track: learn) пишут свои названия шагов и для разминки
+const bTitle = (id: string) => (!via && id === 'warm' && !(lesson.track === 'learn' && lesson.blockTitles?.warm) ? String(t('b_warm_learn')).replace('{n}', String(prevN ?? '')) : lesson.blockTitles?.[id] ? A(lesson.blockTitles[id]) : t('b_' + id));
 const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 const g = lesson.grammar;
 const sp = lesson.dialogue.speakers;
-const ready = koreanCourse.topics.filter((x: any) => x.status === 'ready' && x.lesson);
-const idx = ready.findIndex((x: any) => x.lesson === lesson.slug);
-const next = ready[idx + 1] as any;
 const pageTitle = A(lesson.title);
 // данные для интерактивных упражнений (клиентский скрипт)
 const payload = {
@@ -45,7 +48,7 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
   <script type="application/json" id="lesson-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
     {/* ---------- 1. разминка ---------- */}
     {B.warm && <Step id="warm" intro={A(lesson.blockIntro.warm)}>
-      {rv.length > 0 && <div class="panel"><h3>{String(t('rev_t')).replace('{n}', String(lesson.number - 1))}</h3><p class="sub">{t('rev_p')}</p><div id="revq"></div></div>}
+      {rv.length > 0 && <div class="panel">{prevN !== undefined && <h3>{String(t('rev_t')).replace('{n}', String(prevN))}</h3>}{lesson.track !== 'learn' && <p class="sub">{t('rev_p')}</p>}<div id="revq"></div></div>}
       {via && <><div class="rules">
         {lesson.soundRules.map((s) => (
           <div class="rule"><b>{s.rule}</b><div class="ex">{s.examples.map((e) => <div><big>{e.hanja}</big> <big>{e.hangul}</big><br /><span class="py">{e.pinyin}</span></div>)}</div></div>

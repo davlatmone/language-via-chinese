@@ -280,11 +280,12 @@ const COURSE_FIELDS: Field[] = [
     sum: (x: any) => `${x?.number ?? '?'}. ${x?.title?.ru || '…'}  ·  ${x?.status === 'ready' ? 'готово' : 'скоро'}`,
     blank: () => ({ number: 0, hz: '', status: 'soon', ko: '', title: emptyLoc() }),
     of: [
-      { k: 'number', t: 'int', label: 'Номер' },
+      { k: 'number', t: 'num', label: 'Номер' },
       { k: 'title', t: 'loc', label: 'Тема' },
       { k: 'ko', t: 'str', label: 'По-корейски', ko: true },
       { k: 'hz', t: 'str', label: 'Иероглифами', zh: true },
       { k: 'status', t: 'sel', label: 'Статус', opts: [['ready', 'Готово'], ['soon', 'Скоро']] },
+      { k: 'track', t: 'sel', label: 'В каких курсах', opts: [['', 'В обоих курсах'], ['learn', 'Только в обычном курсе (без китайского)']] },
       { k: 'lesson', t: 'str', label: 'Урок (адрес)', hint: 'Например lesson-7. Пусто — карточка без ссылки.' },
     ],
   },
