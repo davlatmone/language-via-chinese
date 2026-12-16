@@ -208,9 +208,11 @@ try {
   ok(await page.evaluate(() => localStorage.getItem('uniling_admin_token')) === 'gho_TEST', 'после входа токен сохранён');
   ok((await page.textContent('.am-head h1')).includes('Davlat'), 'главная: приветствие по имени');
   const rows = await page.$$eval('.am-list tbody tr', (t) => t.length);
-  ok(rows === 6, `главная: 5 уроков и выжимка в списке (${rows})`);
+  const nLessons = fs.readdirSync('src/data/korean/lessons').filter((f) => f.endsWith('.json')).length;
+  const nReviews = fs.readdirSync('src/data/korean/reviews').filter((f) => f.endsWith('.json')).length;
+  ok(rows === nLessons + nReviews, `главная: ${nLessons} уроков и ${nReviews} выжимки в списке (${rows})`);
   ok(await page.isVisible('.am-pill.ch'), 'урок с веткой черновика помечен «Есть правки»');
-  ok((await page.textContent('[data-count=lessons]')) === '5', 'счётчик уроков в меню');
+  ok((await page.textContent('[data-count=lessons]')) === String(nLessons), 'счётчик уроков в меню');
   await page.waitForTimeout(500);
   await shot(page, '1-home');
 
@@ -293,7 +295,7 @@ try {
   };
 
   // открыть все уроки и выжимку, пройти все шаги и языки: ничего не должно «поменяться» само
-  for (const [sec, id] of [['lessons', 'lesson-01'], ['lessons', 'lesson-02'], ['lessons', 'lesson-04'], ['lessons', 'lesson-05'], ['reviews', 'lesson-06']]) {
+  for (const [sec, id] of [['lessons', 'lesson-01'], ['lessons', 'lesson-02'], ['lessons', 'lesson-04'], ['lessons', 'lesson-05'], ['reviews', 'lesson-06'], ['lessons', 'lesson-07'], ['lessons', 'lesson-08'], ['lessons', 'lesson-09'], ['lessons', 'lesson-10'], ['lessons', 'lesson-11'], ['reviews', 'lesson-12']]) {
     await openLesson(sec, id);
     await allSteps();
     ok((await note()).includes('Всё сохранено') && await page.isDisabled('[data-save]'), `${id}: просмотр всех шагов и языков ничего не меняет`);
@@ -400,17 +402,20 @@ try {
   await page.fill('dialog.am-dialog input', 'Погода');
   await page.click('dialog.am-dialog button[value=yes]');
   await page.waitForSelector('.am-steps button', { timeout: 10000 });
-  const L7 = 'src/data/korean/lessons/lesson-07.json';
-  const new7 = readAt('main', L7) && JSON.parse(readAt('main', L7));
-  ok(new7 && new7.status === 'draft' && new7.title.ru === 'Урок 7. Погода' && page.url().includes('lesson-07'), 'новый урок 7 создан черновиком и открыт');
-  await page.fill('.am-f-loc input >> nth=0', 'Урок 7. Погода и времена года');
+  // номер нового урока — следующий после всех уроков и выжимок
+  const nums = ['lessons', 'reviews'].flatMap((d) => fs.readdirSync(`src/data/korean/${d}`).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(`src/data/korean/${d}/${f}`, 'utf8')).number));
+  const N = Math.max(...nums) + 1;
+  const LN = `src/data/korean/lessons/lesson-${String(N).padStart(2, '0')}.json`;
+  const newN = readAt('main', LN) && JSON.parse(readAt('main', LN));
+  ok(newN && newN.status === 'draft' && newN.title.ru === `Урок ${N}. Погода` && page.url().includes(`lesson-${String(N).padStart(2, '0')}`), `новый урок ${N} создан черновиком и открыт`);
+  await page.fill('.am-f-loc input >> nth=0', `Урок ${N}. Погода и времена года`);
   await page.check('[data-status]', { force: true });
   await page.click('[data-pub]');
   await page.click('dialog.am-dialog button[value=yes]');
   await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
   const course = JSON.parse(readAt('main', 'src/data/korean/course.json'));
-  const t7 = course.topics.find((t) => t.number === 7);
-  ok(JSON.parse(readAt('main', L7)).status === 'ready' && t7 && t7.lesson === 'lesson-7' && t7.status === 'ready', 'публикация урока 7 включает его карточку в программе курса');
+  const tN = course.topics.find((t) => t.number === N);
+  ok(JSON.parse(readAt('main', LN)).status === 'ready' && tN && tN.lesson === `lesson-${N}` && tN.status === 'ready', `публикация урока ${N} включает его карточку в программе курса`);
 
   /* таблица слов */
   const L4 = 'src/data/korean/lessons/lesson-04.json';

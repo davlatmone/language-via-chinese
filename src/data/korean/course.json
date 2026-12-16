@@ -96,6 +96,91 @@
       "ko": "복습",
       "lesson": "lesson-6",
       "kind": "review"
+    },
+    {
+      "number": 7,
+      "hz": "日常",
+      "status": "ready",
+      "title": {
+        "ru": "Распорядок дня",
+        "en": "Daily routine",
+        "zh": "日常作息",
+        "uz": "Kun tartibi",
+        "tg": "Тартиби рӯз"
+      },
+      "ko": "일상",
+      "lesson": "lesson-7"
+    },
+    {
+      "number": 8,
+      "hz": "市場",
+      "status": "ready",
+      "title": {
+        "ru": "Покупки",
+        "en": "Shopping",
+        "zh": "购物",
+        "uz": "Xarid",
+        "tg": "Харид"
+      },
+      "ko": "시장",
+      "lesson": "lesson-8"
+    },
+    {
+      "number": 9,
+      "hz": "交通",
+      "status": "ready",
+      "title": {
+        "ru": "Транспорт",
+        "en": "Getting around",
+        "zh": "交通出行",
+        "uz": "Transport",
+        "tg": "Нақлиёт"
+      },
+      "ko": "교통",
+      "lesson": "lesson-9"
+    },
+    {
+      "number": 10,
+      "hz": "健康",
+      "status": "ready",
+      "title": {
+        "ru": "Здоровье",
+        "en": "Health",
+        "zh": "健康与看病",
+        "uz": "Salomatlik",
+        "tg": "Саломатӣ"
+      },
+      "ko": "건강",
+      "lesson": "lesson-10"
+    },
+    {
+      "number": 11,
+      "hz": "趣味",
+      "status": "ready",
+      "title": {
+        "ru": "Погода и хобби",
+        "en": "Weather and hobbies",
+        "zh": "天气与爱好",
+        "uz": "Ob-havo va qiziqishlar",
+        "tg": "Обу ҳаво ва шавқҳо"
+      },
+      "ko": "취미",
+      "lesson": "lesson-11"
+    },
+    {
+      "number": 12,
+      "hz": "復習",
+      "status": "ready",
+      "title": {
+        "ru": "Выжимка блока 2",
+        "en": "Unit 2 review",
+        "zh": "第二单元总复习",
+        "uz": "2-blok xulosasi",
+        "tg": "Хулосаи блоки 2"
+      },
+      "ko": "복습",
+      "lesson": "lesson-12",
+      "kind": "review"
     }
   ]
 }

@@ -1,0 +1,1687 @@
+{
+  "id": "lesson-08",
+  "slug": "lesson-8",
+  "number": 8,
+  "status": "ready",
+  "hz": "市場",
+  "title": {
+    "ru": "Урок 8. Покупки",
+    "en": "Lesson 8. Shopping",
+    "zh": "第8课 · 购物",
+    "uz": "8-dars. Xarid",
+    "tg": "Дарси 8. Харид"
+  },
+  "subtitle": {
+    "ru": "Спросить цену, выбрать вещь, посчитать покупки и попросить скидку. 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Ask the price, choose an item, count what you buy and ask for a discount. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "问价、挑东西、数数量、讲价。20个单词、4个语法、课文和对话。",
+    "uz": "Narx soʻrash, narsa tanlash, sanash va chegirma soʻrash. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Нарх пурсидан, чиз интихоб кардан, шумурдан ва тахфиф хостан. 20 калима, 4 мавзӯи грамматикӣ, матн ва гуфтугӯ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 7 и звуки",
+      "en": "Review of lesson 7 and sounds",
+      "zh": "复习第7课 · 发音规律",
+      "uz": "7-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 7 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: 이/그/저, 얼마예요, счётные слова, -아/어 주세요",
+      "en": "Grammar: 이/그/저, 얼마예요, counters, -아/어 주세요",
+      "zh": "语法：이/그/저、얼마예요、量词、-아/어 주세요",
+      "uz": "Grammatika: 이/그/저, 얼마예요, hisob soʻzlari, -아/어 주세요",
+      "tg": "Грамматика: 이/그/저, 얼마예요, калимаҳои шумор, -아/어 주세요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 7: распорядок дня, 안 и -고. Потом правила звуков для -ang, -ing и слогов ge-, he-.",
+      "en": "Recall lesson 7: daily routine, 안 and -고. Then sound rules for -ang, -ing and the syllables ge-, he-.",
+      "zh": "复习第7课：作息、안 和 -고。再学 -ang、-ing 以及 ge-、he- 的规律。",
+      "uz": "7-darsni eslang: kun tartibi, 안 va -고. Keyin -ang, -ing, ge-, he- qoidalari.",
+      "tg": "Дарси 7-ро ёд кунед: тартиби рӯз, 안 ва -고. Баъд қоидаҳои -ang, -ing, ge-, he-."
+    },
+    "words": {
+      "ru": "20 слов для магазина и рынка. Осторожно: 物件, 割引, 膳物 и 領收證 звучат знакомо, но по-китайски так не говорят.",
+      "en": "20 words for shops and markets. Careful: 物件, 割引, 膳物 and 領收證 look familiar, but Chinese does not use them this way.",
+      "zh": "20个购物用词。注意：物件、割引、膳物、領收證 看着眼熟，但中文不这么说。",
+      "uz": "Doʻkon va bozor uchun 20 soʻz. Diqqat: 物件, 割引, 膳物, 領收證 — xitoychada boshqacha.",
+      "tg": "20 калима барои мағоза ва бозор. Диққат: 物件, 割引, 膳物, 領收證 — дар чинӣ дигар хел."
+    },
+    "gram": {
+      "ru": "«Этот / тот», «сколько стоит», как считать одежду и бутылки и как вежливо попросить что-то сделать.",
+      "en": "“This / that”, “how much is it”, how to count clothes and bottles, and how to politely ask someone to do something.",
+      "zh": "“这/那”、“多少钱”、怎么数衣服和瓶子，以及怎么礼貌地请别人做事。",
+      "uz": "«Bu / u», «qancha turadi», kiyim va shishalarni sanash, iltimos qilish.",
+      "tg": "«Ин / он», «чанд пул», шумурдани либос ва шиша, хоҳиш кардан."
+    },
+    "text": {
+      "ru": "Ли Вэй покупает подарок старшей сестре на рынке Тондэмун. Найдите все цены и прочитайте их вслух.",
+      "en": "Li Wei buys a present for his older sister at Dongdaemun Market. Find every price and read it aloud.",
+      "zh": "李伟在东大门市场给姐姐买礼物。找出所有价格并大声读出来。",
+      "uz": "Li Vey Dongdemun bozorida opasiga sovgʻa oladi. Hamma narxlarni toping va oʻqing.",
+      "tg": "Ли Вей дар бозори Тондэмун барои хоҳари калонаш тӯҳфа мехарад. Ҳамаи нархҳоро ёбед ва хонед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун выбирает подарок для младшей сестры Суа в универмаге, Ли Вэй помогает. Послушайте, затем сыграйте роль.",
+      "en": "Minjun is choosing a present for his younger sister Sua at a department store, and Li Wei helps. Listen, then play a role.",
+      "zh": "民俊在百货商店给妹妹秀雅挑礼物，李伟帮忙。先听，再选一个角色。",
+      "uz": "Minjun univermagda singlisi Sua uchun sovgʻa tanlaydi, Li Vey yordam beradi.",
+      "tg": "Минҷун дар универмаг барои хоҳари хурдиаш Суа тӯҳфа интихоб мекунад, Ли Вей кӯмак мекунад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я не завтракаю.»",
+        "en": "“I don’t have breakfast.”",
+        "zh": "“我不吃早饭。”",
+        "uz": "«Men nonushta qilmayman.»",
+        "tg": "«Ман наҳорӣ намехӯрам.»"
+      },
+      "options": [
+        "저는 아침을 안 먹어요.",
+        "저는 안 아침을 먹어요.",
+        "저는 아침을 아니 먹어요."
+      ],
+      "answer": "저는 아침을 안 먹어요.",
+      "why": {
+        "ru": "안 — прямо перед глаголом",
+        "en": "안 goes right before the verb",
+        "zh": "안 紧挨在动词前",
+        "uz": "안 — feʼldan oldin",
+        "tg": "안 — пеш аз феъл"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«В субботу я не учусь.»",
+        "en": "“I don’t study on Saturdays.”",
+        "zh": "“星期六我不学习。”",
+        "uz": "«Shanba kuni oʻqimayman.»",
+        "tg": "«Шанбе ман дарс намехонам.»"
+      },
+      "options": [
+        "토요일에는 공부 안 해요.",
+        "토요일에는 공부 아니 해요.",
+        "토요일에는 공부 안 있어요."
+      ],
+      "answer": "토요일에는 공부 안 해요.",
+      "why": {
+        "ru": "공부하다 → 공부 안 해요",
+        "en": "공부하다 → 공부 안 해요",
+        "zh": "공부하다 → 공부 안 해요",
+        "uz": "공부하다 → 공부 안 해요",
+        "tg": "공부하다 → 공부 안 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«с девяти до шести»",
+        "en": "“from nine to six”",
+        "zh": "“从九点到六点”",
+        "uz": "«toʻqqizdan oltigacha»",
+        "tg": "«аз нӯҳ то шаш»"
+      },
+      "options": [
+        "아홉 시부터 여섯 시까지",
+        "아홉 시까지 여섯 시부터",
+        "아홉 시부터 여섯 시에"
+      ],
+      "answer": "아홉 시부터 여섯 시까지",
+      "why": {
+        "ru": "с → 부터, до → 까지",
+        "en": "from → 부터, until → 까지",
+        "zh": "从 → 부터，到 → 까지",
+        "uz": "…dan → 부터, …gacha → 까지",
+        "tg": "аз → 부터, то → 까지"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Умываюсь и ложусь спать.»",
+        "en": "“I wash and go to bed.”",
+        "zh": "“我洗漱完睡觉。”",
+        "uz": "«Yuvinib, uxlayman.»",
+        "tg": "«Шуста, мехобам.»"
+      },
+      "options": [
+        "씻고 자요.",
+        "씻어요 자요.",
+        "씻고 자고."
+      ],
+      "answer": "씻고 자요.",
+      "why": {
+        "ru": "-고 у первого глагола, -요 у последнего",
+        "en": "-고 on the first verb, -요 on the last",
+        "zh": "前一个动词用 -고，最后一个用 -요",
+        "uz": "birinchisida -고, oxirgisida -요",
+        "tg": "дар аввалӣ -고, дар охирӣ -요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«пятница»",
+        "en": "“Friday”",
+        "zh": "“星期五”",
+        "uz": "«juma»",
+        "tg": "«ҷумъа»"
+      },
+      "options": [
+        "금요일",
+        "목요일",
+        "토요일"
+      ],
+      "answer": "금요일",
+      "why": {
+        "ru": "金曜日 → 금요일",
+        "en": "金曜日 → 금요일",
+        "zh": "金曜日 → 금요일",
+        "uz": "金曜日 → 금요일",
+        "tg": "金曜日 → 금요일"
+      }
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "-ang → 앙 (ㅏ + ㅇ)",
+      "examples": [
+        {
+          "hanja": "場",
+          "pinyin": "chǎng",
+          "hangul": "장"
+        },
+        {
+          "hanja": "商",
+          "pinyin": "shāng",
+          "hangul": "상"
+        }
+      ]
+    },
+    {
+      "rule": "-ing → 영 / 엉 (ㅕ, ㅓ + ㅇ)",
+      "examples": [
+        {
+          "hanja": "明",
+          "pinyin": "míng",
+          "hangul": "명"
+        },
+        {
+          "hanja": "京",
+          "pinyin": "jīng",
+          "hangul": "경"
+        }
+      ]
+    },
+    {
+      "rule": "ge-, ke-, he- → 가, 하",
+      "examples": [
+        {
+          "hanja": "歌",
+          "pinyin": "gē",
+          "hangul": "가"
+        },
+        {
+          "hanja": "河",
+          "pinyin": "hé",
+          "hangul": "하"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "價",
+      "pinyin": "jià",
+      "answer": "가",
+      "options": [
+        "자",
+        "가",
+        "하"
+      ]
+    },
+    {
+      "hanja": "市",
+      "pinyin": "shì",
+      "answer": "시",
+      "options": [
+        "시",
+        "지",
+        "사"
+      ]
+    },
+    {
+      "hanja": "現",
+      "pinyin": "xiàn",
+      "answer": "현",
+      "options": [
+        "선",
+        "연",
+        "현"
+      ]
+    },
+    {
+      "hanja": "物",
+      "pinyin": "wù",
+      "answer": "물",
+      "options": [
+        "우",
+        "물",
+        "무"
+      ]
+    },
+    {
+      "hanja": "名",
+      "pinyin": "míng",
+      "answer": "명",
+      "options": [
+        "명",
+        "망",
+        "민"
+      ]
+    },
+    {
+      "hanja": "貨",
+      "pinyin": "huò",
+      "answer": "화",
+      "options": [
+        "호",
+        "화",
+        "와"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "시장",
+      "rom": "sijang",
+      "trad": "市場",
+      "simp": "市场",
+      "pinyin": "shìchǎng",
+      "meaning": {
+        "ru": "рынок, базар",
+        "en": "market",
+        "zh": "市场",
+        "uz": "bozor",
+        "tg": "бозор"
+      },
+      "note": {
+        "ru": "동대문 시장 — рынок Тондэмун",
+        "en": "동대문 시장 = Dongdaemun Market",
+        "zh": "동대문 시장＝东大门市场",
+        "uz": "동대문 시장 — Dongdemun bozori",
+        "tg": "동대문 시장 — бозори Тондэмун"
+      }
+    },
+    {
+      "ko": "가게",
+      "rom": "gage",
+      "meaning": {
+        "ru": "магазин, лавка",
+        "en": "shop, store",
+        "zh": "商店、小店",
+        "uz": "doʻkon",
+        "tg": "мағоза"
+      },
+      "note": {
+        "ru": "옷 가게 — магазин одежды",
+        "en": "옷 가게 = clothes shop",
+        "zh": "옷 가게＝服装店",
+        "uz": "옷 가게 — kiyim doʻkoni",
+        "tg": "옷 가게 — мағозаи либос"
+      }
+    },
+    {
+      "ko": "백화점",
+      "rom": "baekhwajeom",
+      "trad": "百貨店",
+      "simp": "百货店",
+      "pinyin": "bǎihuòdiàn",
+      "meaning": {
+        "ru": "универмаг",
+        "en": "department store",
+        "zh": "百货商店",
+        "uz": "univermag",
+        "tg": "универмаг"
+      },
+      "note": {
+        "ru": "читается [배콰점]",
+        "en": "pronounced [배콰점]",
+        "zh": "读作 [배콰점]",
+        "uz": "[배콰점] deb oʻqiladi",
+        "tg": "[배콰점] хонда мешавад"
+      }
+    },
+    {
+      "ko": "물건",
+      "rom": "mulgeon",
+      "trad": "物件",
+      "simp": "物件",
+      "pinyin": "wùjiàn",
+      "meaning": {
+        "ru": "вещь, товар",
+        "en": "thing, goods",
+        "zh": "东西、商品",
+        "uz": "narsa, mol",
+        "tg": "чиз, мол"
+      },
+      "warning": {
+        "ru": "в кит. 物件 — книжное «предмет»; в кор. обычное «вещь, товар»",
+        "en": "In Chinese 物件 is a formal “object”; in Korean it is the everyday “thing, goods”",
+        "zh": "中文“物件”偏书面；韩语就是日常的“东西、商品”",
+        "uz": "xitoychada kitobiy; koreyschada «narsa»",
+        "tg": "дар чинӣ китобӣ; дар кореягӣ «чиз»"
+      }
+    },
+    {
+      "ko": "옷",
+      "rom": "ot",
+      "meaning": {
+        "ru": "одежда",
+        "en": "clothes",
+        "zh": "衣服",
+        "uz": "kiyim",
+        "tg": "либос"
+      },
+      "note": {
+        "ru": "옷이 [오시]",
+        "en": "옷이 is read [오시]",
+        "zh": "옷이 读作 [오시]",
+        "uz": "옷이 [오시]",
+        "tg": "옷이 [오시]"
+      }
+    },
+    {
+      "ko": "신발",
+      "rom": "sinbal",
+      "meaning": {
+        "ru": "обувь",
+        "en": "shoes",
+        "zh": "鞋",
+        "uz": "poyabzal",
+        "tg": "пойафзол"
+      }
+    },
+    {
+      "ko": "가격",
+      "rom": "gagyeok",
+      "trad": "價格",
+      "simp": "价格",
+      "pinyin": "jiàgé",
+      "meaning": {
+        "ru": "цена",
+        "en": "price",
+        "zh": "价格",
+        "uz": "narx",
+        "tg": "нарх"
+      }
+    },
+    {
+      "ko": "얼마",
+      "rom": "eolma",
+      "meaning": {
+        "ru": "сколько (о цене)",
+        "en": "how much",
+        "zh": "多少（钱）",
+        "uz": "qancha",
+        "tg": "чанд"
+      },
+      "note": {
+        "ru": "얼마예요? — сколько стоит?",
+        "en": "얼마예요? = How much is it?",
+        "zh": "얼마예요?＝多少钱？",
+        "uz": "얼마예요? — qancha turadi?",
+        "tg": "얼마예요? — чанд пул?"
+      }
+    },
+    {
+      "ko": "사다",
+      "rom": "sada",
+      "meaning": {
+        "ru": "покупать",
+        "en": "to buy",
+        "zh": "买",
+        "uz": "sotib olmoq",
+        "tg": "харидан"
+      },
+      "note": {
+        "ru": "→ 사요",
+        "en": "→ 사요",
+        "zh": "→ 사요",
+        "uz": "→ 사요",
+        "tg": "→ 사요"
+      }
+    },
+    {
+      "ko": "팔다",
+      "rom": "palda",
+      "meaning": {
+        "ru": "продавать",
+        "en": "to sell",
+        "zh": "卖",
+        "uz": "sotmoq",
+        "tg": "фурӯхтан"
+      },
+      "note": {
+        "ru": "→ 팔아요",
+        "en": "→ 팔아요",
+        "zh": "→ 팔아요",
+        "uz": "→ 팔아요",
+        "tg": "→ 팔아요"
+      }
+    },
+    {
+      "ko": "비싸다",
+      "rom": "bissada",
+      "meaning": {
+        "ru": "дорогой",
+        "en": "expensive",
+        "zh": "贵",
+        "uz": "qimmat",
+        "tg": "қиммат"
+      },
+      "note": {
+        "ru": "→ 비싸요",
+        "en": "→ 비싸요",
+        "zh": "→ 비싸요",
+        "uz": "→ 비싸요",
+        "tg": "→ 비싸요"
+      }
+    },
+    {
+      "ko": "싸다",
+      "rom": "ssada",
+      "meaning": {
+        "ru": "дешёвый",
+        "en": "cheap",
+        "zh": "便宜",
+        "uz": "arzon",
+        "tg": "арзон"
+      },
+      "note": {
+        "ru": "→ 싸요; есть омоним 싸다 — «заворачивать»",
+        "en": "→ 싸요; there is also a homonym 싸다, “to wrap”",
+        "zh": "→ 싸요；还有同音词 싸다“包”",
+        "uz": "→ 싸요",
+        "tg": "→ 싸요"
+      }
+    },
+    {
+      "ko": "할인",
+      "rom": "harin",
+      "trad": "割引",
+      "simp": "割引",
+      "pinyin": "gēyǐn",
+      "meaning": {
+        "ru": "скидка",
+        "en": "discount",
+        "zh": "打折、折扣",
+        "uz": "chegirma",
+        "tg": "тахфиф"
+      },
+      "warning": {
+        "ru": "в кит. «скидка» — 打折; и считают наоборот: 20% 할인 = 八折",
+        "en": "Chinese says 打折, and counts the other way: 20% 할인 = 八折",
+        "zh": "中文说“打折”，而且算法相反：20% 할인＝打八折",
+        "uz": "xitoychada 打折; 20% 할인 = 八折",
+        "tg": "дар чинӣ 打折; 20% 할인 = 八折"
+      },
+      "note": {
+        "ru": "할인해요 — делают скидку",
+        "en": "할인해요 = (they) give a discount",
+        "zh": "할인해요＝打折",
+        "uz": "할인해요 — chegirma qiladi",
+        "tg": "할인해요 — тахфиф медиҳад"
+      }
+    },
+    {
+      "ko": "현금",
+      "rom": "hyeongeum",
+      "trad": "現金",
+      "simp": "现金",
+      "pinyin": "xiànjīn",
+      "meaning": {
+        "ru": "наличные",
+        "en": "cash",
+        "zh": "现金",
+        "uz": "naqd pul",
+        "tg": "пули нақд"
+      }
+    },
+    {
+      "ko": "카드",
+      "rom": "kadeu",
+      "meaning": {
+        "ru": "карта (банковская)",
+        "en": "(bank) card",
+        "zh": "卡；银行卡",
+        "uz": "karta",
+        "tg": "корт"
+      },
+      "loan": true
+    },
+    {
+      "ko": "영수증",
+      "rom": "yeongsujeung",
+      "trad": "領收證",
+      "simp": "领收证",
+      "pinyin": "lǐngshōuzhèng",
+      "meaning": {
+        "ru": "чек",
+        "en": "receipt",
+        "zh": "收据、小票",
+        "uz": "chek",
+        "tg": "чек"
+      },
+      "warning": {
+        "ru": "в кит. говорят 收据, 小票 или 发票",
+        "en": "Chinese says 收据, 小票 or 发票",
+        "zh": "中文说“收据、小票、发票”",
+        "uz": "xitoychada 收据, 小票",
+        "tg": "дар чинӣ 收据, 小票"
+      },
+      "note": {
+        "ru": "領 в начале слова → 영 (не 령)",
+        "en": "領 at the start of a word → 영 (not 령)",
+        "zh": "領 在词首读 영（不读 령）",
+        "uz": "soʻz boshida 領 → 영",
+        "tg": "дар аввали калима 領 → 영"
+      }
+    },
+    {
+      "ko": "선물",
+      "rom": "seonmul",
+      "trad": "膳物",
+      "simp": "膳物",
+      "pinyin": "shànwù",
+      "meaning": {
+        "ru": "подарок",
+        "en": "present, gift",
+        "zh": "礼物",
+        "uz": "sovgʻa",
+        "tg": "тӯҳфа"
+      },
+      "warning": {
+        "ru": "в кит. 膳物 нет — говорят 礼物",
+        "en": "Chinese has no 膳物 — it says 礼物",
+        "zh": "中文没有“膳物”，说“礼物”",
+        "uz": "xitoychada 礼物",
+        "tg": "дар чинӣ 礼物"
+      }
+    },
+    {
+      "ko": "색",
+      "rom": "saek",
+      "trad": "色",
+      "simp": "色",
+      "pinyin": "sè",
+      "meaning": {
+        "ru": "цвет",
+        "en": "colour",
+        "zh": "颜色",
+        "uz": "rang",
+        "tg": "ранг"
+      },
+      "note": {
+        "ru": "разговорное — 색깔; 빨간색 — красный цвет",
+        "en": "colloquially 색깔; 빨간색 = red",
+        "zh": "口语也说 색깔；빨간색＝红色",
+        "uz": "soʻzlashuvda 색깔",
+        "tg": "гуфтугӯӣ 색깔"
+      }
+    },
+    {
+      "ko": "크다",
+      "rom": "keuda",
+      "meaning": {
+        "ru": "большой",
+        "en": "big",
+        "zh": "大",
+        "uz": "katta",
+        "tg": "калон"
+      },
+      "note": {
+        "ru": "→ 커요 (ㅡ выпадает)",
+        "en": "→ 커요 (ㅡ drops)",
+        "zh": "→ 커요（ㅡ 脱落）",
+        "uz": "→ 커요",
+        "tg": "→ 커요"
+      }
+    },
+    {
+      "ko": "작다",
+      "rom": "jakda",
+      "meaning": {
+        "ru": "маленький",
+        "en": "small",
+        "zh": "小",
+        "uz": "kichik",
+        "tg": "хурд"
+      },
+      "note": {
+        "ru": "→ 작아요",
+        "en": "→ 작아요",
+        "zh": "→ 작아요",
+        "uz": "→ 작아요",
+        "tg": "→ 작아요"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 이 / 그 / 저 — «этот, тот, вон тот»",
+          "en": "1. 이 / 그 / 저 — “this, that, that over there”",
+          "zh": "1. 이 / 그 / 저 ——“这、那、那边那个”",
+          "uz": "1. 이 / 그 / 저 — «bu, u, anavi»",
+          "tg": "1. 이 / 그 / 저 — «ин, он, ана он»"
+        },
+        "body": {
+          "ru": "이 — рядом со мной, 그 — рядом с собеседником, 저 — далеко от обоих: 이 가방, 그 옷, 저 신발. Без существительного — 이거 / 그거 / 저거 («эта вещь»): 이거 얼마예요? Так же устроены 여기 / 거기 / 저기 — здесь, там, вон там.",
+          "en": "이 is near me, 그 is near you, 저 is far from both of us: 이 가방, 그 옷, 저 신발. Without a noun use 이거 / 그거 / 저거 (“this one”): 이거 얼마예요? 여기 / 거기 / 저기 (here, there, over there) work the same way.",
+          "zh": "이 离我近，그 离对方近，저 离两人都远：이 가방、그 옷、저 신발。不带名词时说 이거 / 그거 / 저거（这个/那个）：이거 얼마예요? 여기 / 거기 / 저기（这儿/那儿/那边）也是一样的道理。",
+          "uz": "이 — menga yaqin, 그 — suhbatdoshga, 저 — ikkalamizdan uzoq. Otsiz: 이거 / 그거 / 저거.",
+          "tg": "이 — ба ман наздик, 그 — ба ҳамсуҳбат, 저 — аз ҳарду дур. Бе исм: 이거 / 그거 / 저거."
+        },
+        "via": {
+          "ru": "В китайском два слова — 这 и 那, в корейском три: 那 делится на 그 (у вас) и 저 (вон там). 这个多少钱？ → 이거 얼마예요?",
+          "en": "Chinese has two words, 这 and 那; Korean has three, because 那 splits into 그 (by you) and 저 (over there). 这个多少钱？ → 이거 얼마예요?",
+          "zh": "中文只有“这、那”，韩语有三个：“那”分成 그（你那儿的）和 저（那边的）。这个多少钱？ → 이거 얼마예요?",
+          "uz": "Xitoychada 这 va 那, koreyschada uchta: 그 va 저.",
+          "tg": "Дар чинӣ 这 ва 那, дар кореягӣ се: 그 ва 저."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. 얼마예요? — «сколько стоит?»",
+          "en": "2. 얼마예요? — “how much is it?”",
+          "zh": "2. 얼마예요? ——“多少钱？”",
+          "uz": "2. 얼마예요? — «qancha turadi?»",
+          "tg": "2. 얼마예요? — «чанд пул?»"
+        },
+        "body": {
+          "ru": "Вещь + 얼마예요?: 이 가방 얼마예요? Ответ — сино-корейские числа + 원: 삼만 원이에요 — 30 000 вон, 이만 오천 원 — 25 000. Цена за штуку — с 에: 한 개에 천 원 — по тысяче вон за штуку.",
+          "en": "Item + 얼마예요?: 이 가방 얼마예요? The answer uses Sino-Korean numbers + 원: 삼만 원이에요 (30,000 won), 이만 오천 원 (25,000). Price per item takes 에: 한 개에 천 원 (1,000 won each).",
+          "zh": "东西 + 얼마예요?：이 가방 얼마예요? 回答用汉字词数字 + 원：삼만 원이에요＝三万韩元，이만 오천 원＝两万五。单价用 에：한 개에 천 원＝一个一千韩元。",
+          "uz": "Narsa + 얼마예요?: 이 가방 얼마예요? Javob: 삼만 원이에요. Donasi — 에: 한 개에 천 원.",
+          "tg": "Чиз + 얼마예요?: 이 가방 얼마예요? Ҷавоб: 삼만 원이에요. Донааш — 에: 한 개에 천 원."
+        },
+        "via": {
+          "ru": "多少钱 → 얼마예요; 三万 → 삼만: корейцы тоже считают десятками тысяч (萬 만), как китайцы, — 30 000 это «три 萬».",
+          "en": "多少钱 → 얼마예요; 三万 → 삼만: Koreans also count in ten-thousands (萬 만) like Chinese, so 30,000 is “three 萬”.",
+          "zh": "多少钱 → 얼마예요；三万 → 삼만：韩语和中文一样以“万”为单位。",
+          "uz": "多少钱 → 얼마예요; 三万 → 삼만.",
+          "tg": "多少钱 → 얼마예요; 三万 → 삼만."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. Счётные слова: 개, 벌, 켤레, 잔, 병, 장",
+          "en": "3. Counters: 개, 벌, 켤레, 잔, 병, 장",
+          "zh": "3. 量词：개、벌、켤레、잔、병、장",
+          "uz": "3. Hisob soʻzlari: 개, 벌, 켤레, 잔, 병, 장",
+          "tg": "3. Калимаҳои шумор: 개, 벌, 켤레, 잔, 병, 장"
+        },
+        "body": {
+          "ru": "Порядок: предмет + исконное число + счётное слово: 티셔츠 두 벌 — две футболки, 신발 한 켤레 — пара обуви, 물 한 병 — бутылка воды, 커피 두 잔 — две чашки кофе. 개 — для любых предметов, 장 — для плоских (билет, бумага). Числа 하나, 둘, 셋, 넷 перед счётным словом становятся 한, 두, 세, 네.",
+          "en": "Order: item + native number + counter: 티셔츠 두 벌 (two T-shirts), 신발 한 켤레 (a pair of shoes), 물 한 병 (a bottle of water), 커피 두 잔 (two cups of coffee). 개 is for things in general, 장 for flat things (tickets, paper). Before a counter 하나, 둘, 셋, 넷 become 한, 두, 세, 네.",
+          "zh": "顺序：东西 + 固有词数字 + 量词：티셔츠 두 벌＝两件T恤，신발 한 켤레＝一双鞋，물 한 병＝一瓶水，커피 두 잔＝两杯咖啡。개 用于一般东西，장 用于扁平的东西（票、纸）。하나、둘、셋、넷 在量词前变成 한、두、세、네。",
+          "uz": "Tartib: narsa + son + hisob soʻzi: 티셔츠 두 벌, 신발 한 켤레, 물 한 병, 커피 두 잔.",
+          "tg": "Тартиб: чиз + рақам + калимаи шумор: 티셔츠 두 벌, 신발 한 켤레, 물 한 병, 커피 두 잔."
+        },
+        "via": {
+          "ru": "Это ваши 量词, только они стоят после предмета: 两件T恤 → 티셔츠 두 벌. Часть из них — те же иероглифы: 瓶 병, 張 장, 盞 잔, 個 개.",
+          "en": "These are your 量词, but they come after the item: 两件T恤 → 티셔츠 두 벌. Some are the same characters: 瓶 병, 張 장, 盞 잔, 個 개.",
+          "zh": "就是中文的量词，只是放在名词后面：两件T恤 → 티셔츠 두 벌。有些就是同一个汉字：瓶 병、張 장、盞 잔、個 개。",
+          "uz": "Bu 量词, faqat otdan keyin: 两件T恤 → 티셔츠 두 벌. 瓶 병, 張 장.",
+          "tg": "Ин 量词, танҳо баъди исм: 两件T恤 → 티셔츠 두 벌. 瓶 병, 張 장."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      },
+      {
+        "title": {
+          "ru": "4. -아/어 주세요 — «сделайте, пожалуйста»",
+          "en": "4. -아/어 주세요 — “please do …”",
+          "zh": "4. -아/어 주세요 ——“请（为我）……”",
+          "uz": "4. -아/어 주세요 — «…ib bering»",
+          "tg": "4. -아/어 주세요 — «… карда диҳед»"
+        },
+        "body": {
+          "ru": "Берём вежливую форму без 요 и добавляем 주세요: 깎아요 → 깎아 주세요 — сделайте скидку, 바꿔요 → 바꿔 주세요 — поменяйте, 포장해요 → 포장해 주세요 — упакуйте. Отдельно запомните 보여 주세요 — покажите. С 좀 звучит мягче: 좀 깎아 주세요.",
+          "en": "Take the polite form without 요 and add 주세요: 깎아요 → 깎아 주세요 (give me a discount), 바꿔요 → 바꿔 주세요 (exchange it), 포장해요 → 포장해 주세요 (wrap it). Learn 보여 주세요 (show me) as a set phrase. 좀 makes it softer: 좀 깎아 주세요.",
+          "zh": "把礼貌形去掉 요，加 주세요：깎아요 → 깎아 주세요＝便宜点儿吧，바꿔요 → 바꿔 주세요＝请帮我换，포장해요 → 포장해 주세요＝请包起来。보여 주세요（请给我看看）当固定说法记。加 좀 更委婉：좀 깎아 주세요。",
+          "uz": "Muloyim shakl − 요 + 주세요: 깎아 주세요, 바꿔 주세요, 포장해 주세요. 보여 주세요 — koʻrsating.",
+          "tg": "Шакли боадабона − 요 + 주세요: 깎아 주세요, 바꿔 주세요, 포장해 주세요. 보여 주세요 — нишон диҳед."
+        },
+        "via": {
+          "ru": "Это 请 + глагол + 一下: 请便宜一点 → 좀 깎아 주세요, 请帮我包一下 → 포장해 주세요. 주세요 из урока 5 — то же «дайте», только теперь «дайте сделанное».",
+          "en": "It is 请 + verb + 一下: 请便宜一点 → 좀 깎아 주세요, 请帮我包一下 → 포장해 주세요. It is the same 주세요 as in lesson 5, “give”, now meaning “do it for me”.",
+          "zh": "相当于“请……一下”：请便宜一点 → 좀 깎아 주세요，请帮我包一下 → 포장해 주세요。就是第5课的 주세요，“给我”变成了“为我做”。",
+          "uz": "请…一下: 请便宜一点 → 좀 깎아 주세요.",
+          "tg": "请…一下: 请便宜一点 → 좀 깎아 주세요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": [
+          "CMP4"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "이 N · 이거",
+          "examples": "이 가방 · 이거 얼마예요?",
+          "label": {
+            "ru": "рядом со мной",
+            "en": "near me",
+            "zh": "离我近",
+            "uz": "menga yaqin",
+            "tg": "ба ман наздик"
+          }
+        },
+        {
+          "form": "그 N · 그거",
+          "examples": "그 옷 · 그거 주세요",
+          "label": {
+            "ru": "рядом с вами",
+            "en": "near you",
+            "zh": "离你近",
+            "uz": "sizga yaqin",
+            "tg": "ба шумо наздик"
+          }
+        },
+        {
+          "form": "저 N · 저거",
+          "examples": "저 신발 · 저거 보여 주세요",
+          "label": {
+            "ru": "далеко от обоих",
+            "en": "far from both",
+            "zh": "离两人都远",
+            "uz": "ikkalamizdan uzoq",
+            "tg": "аз ҳарду дур"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N 얼마예요?",
+          "examples": "이 가방 얼마예요?",
+          "label": {
+            "ru": "сколько стоит?",
+            "en": "how much?",
+            "zh": "多少钱？",
+            "uz": "qancha?",
+            "tg": "чанд пул?"
+          }
+        },
+        {
+          "form": "{num} 원이에요",
+          "examples": "삼만 원이에요 · 이만 오천 원이에요",
+          "label": {
+            "ru": "цена",
+            "en": "price",
+            "zh": "价格",
+            "uz": "narx",
+            "tg": "нарх"
+          }
+        },
+        {
+          "form": "한 개에 {num} 원",
+          "examples": "한 개에 천 원 · 한 병에 이천 원",
+          "label": {
+            "ru": "за штуку",
+            "en": "each",
+            "zh": "单价",
+            "uz": "donasi",
+            "tg": "донааш"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "개 · 장",
+          "examples": "사과 세 개 · 표 두 장",
+          "label": {
+            "ru": "вещи · плоское",
+            "en": "things · flat things",
+            "zh": "个 · 张",
+            "uz": "narsa · yassi",
+            "tg": "чиз · ҳамвор"
+          }
+        },
+        {
+          "form": "벌 · 켤레",
+          "examples": "티셔츠 두 벌 · 신발 한 켤레",
+          "label": {
+            "ru": "одежда · пара обуви",
+            "en": "clothes · a pair of shoes",
+            "zh": "件 · 双",
+            "uz": "kiyim · juft",
+            "tg": "либос · ҷуфт"
+          }
+        },
+        {
+          "form": "잔 · 병",
+          "examples": "커피 두 잔 · 물 한 병",
+          "label": {
+            "ru": "чашка · бутылка",
+            "en": "cup · bottle",
+            "zh": "杯 · 瓶",
+            "uz": "piyola · shisha",
+            "tg": "пиёла · шиша"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-아 주세요",
+          "examples": "깎아 주세요 · 봐 주세요",
+          "label": {
+            "ru": "гласный ㅏ, ㅗ",
+            "en": "vowel ㅏ, ㅗ",
+            "zh": "元音 ㅏ、ㅗ",
+            "uz": "unli ㅏ, ㅗ",
+            "tg": "садоноки ㅏ, ㅗ"
+          }
+        },
+        {
+          "form": "-어 주세요",
+          "examples": "바꿔 주세요 · 보여 주세요",
+          "label": {
+            "ru": "другие гласные",
+            "en": "other vowels",
+            "zh": "其他元音",
+            "uz": "boshqa unlilar",
+            "tg": "садонокҳои дигар"
+          }
+        },
+        {
+          "form": "N해 주세요",
+          "examples": "포장해 주세요 · 할인해 주세요",
+          "label": {
+            "ru": "глаголы на 하다",
+            "en": "하다 verbs",
+            "zh": "하다 动词",
+            "uz": "하다 feʼllari",
+            "tg": "феълҳои 하다"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "<mark>这个</mark>多少钱？",
+        "ko": "<mark>이거</mark> 얼마예요?",
+        "order": "这个 · 多少钱 → 이거 · 얼마예요"
+      },
+      "CMP2": {
+        "zh": "一<mark>个</mark>一千韩元。",
+        "ko": "한 <mark>개에</mark> 천 원이에요.",
+        "order": "一个 · 一千韩元 → 한 개에 · 천 원이에요"
+      },
+      "CMP3": {
+        "zh": "我买<mark>两件</mark>T恤。",
+        "ko": "저는 티셔츠 <mark>두 벌</mark>을 사요.",
+        "order": "我 · 买 · 两件 · T恤 → 저는 · 티셔츠 · 두 벌을 · 사요"
+      },
+      "CMP4": {
+        "zh": "请<mark>便宜</mark>一点。",
+        "ko": "좀 <mark>깎아</mark> 주세요.",
+        "order": "请 · 便宜 · 一点 → 좀 · 깎아 · 주세요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "이 가방 얼마예요? — 삼만 원이에요.",
+        "hanja": "이 가방 얼마예요? — <em>三萬</em> 원이에요.",
+        "rom": "I gabang eolmayeyo? — Samman wonieyo.",
+        "tr": {
+          "ru": "Сколько стоит эта сумка? — 30 000 вон.",
+          "en": "How much is this bag? — 30,000 won.",
+          "zh": "这个包多少钱？——三万韩元。",
+          "uz": "Bu sumka qancha? — 30 000 von.",
+          "tg": "Ин сумка чанд пул? — 30 000 вон."
+        },
+        "note": {
+          "ru": "가방 — сумка",
+          "en": "가방 = bag",
+          "zh": "가방＝包",
+          "uz": "가방 — sumka",
+          "tg": "가방 — сумка"
+        }
+      },
+      {
+        "ko": "그 옷은 너무 비싸요.",
+        "rom": "Geu oseun neomu bissayo.",
+        "tr": {
+          "ru": "Та одежда слишком дорогая.",
+          "en": "Those clothes are too expensive.",
+          "zh": "那件衣服太贵了。",
+          "uz": "U kiyim juda qimmat.",
+          "tg": "Он либос хеле қиммат."
+        },
+        "note": {
+          "ru": "너무 — «слишком»",
+          "en": "너무 = too",
+          "zh": "너무＝太",
+          "uz": "너무 — juda",
+          "tg": "너무 — хеле"
+        }
+      },
+      {
+        "ko": "사과 한 개에 천 원이에요.",
+        "hanja": "사과 한 <em>個</em>에 <em>千</em> 원이에요.",
+        "rom": "Sagwa han gaee cheon wonieyo.",
+        "tr": {
+          "ru": "Яблоки — по тысяче вон за штуку.",
+          "en": "Apples are 1,000 won each.",
+          "zh": "苹果一个一千韩元。",
+          "uz": "Olma donasi ming von.",
+          "tg": "Себ донааш ҳазор вон."
+        },
+        "note": {
+          "ru": "사과 — яблоко",
+          "en": "사과 = apple",
+          "zh": "사과＝苹果",
+          "uz": "사과 — olma",
+          "tg": "사과 — себ"
+        }
+      },
+      {
+        "ko": "티셔츠 두 벌하고 신발 한 켤레를 사고 싶어요.",
+        "rom": "Tisyeocheu du beolhago sinbal han kyeollereul sago sipeoyo.",
+        "tr": {
+          "ru": "Хочу купить две футболки и пару обуви.",
+          "en": "I want to buy two T-shirts and a pair of shoes.",
+          "zh": "我想买两件T恤和一双鞋。",
+          "uz": "Ikkita futbolka va bir juft poyabzal olmoqchiman.",
+          "tg": "Ду футболка ва як ҷуфт пойафзол харидан мехоҳам."
+        }
+      },
+      {
+        "ko": "좀 깎아 주세요!",
+        "rom": "Jom kkakka juseyo!",
+        "tr": {
+          "ru": "Сделайте, пожалуйста, скидку!",
+          "en": "Could you give me a discount, please?",
+          "zh": "便宜点儿吧！",
+          "uz": "Iltimos, arzonroq qiling!",
+          "tg": "Лутфан, арзонтар кунед!"
+        },
+        "note": {
+          "ru": "깎다 — «срезать» → торговаться",
+          "en": "깎다 = to cut → to haggle",
+          "zh": "깎다＝削 → 讲价",
+          "uz": "깎다 — savdolashmoq",
+          "tg": "깎다 — савдо кардан"
+        }
+      },
+      {
+        "ko": "이거 다른 색도 있어요?",
+        "hanja": "이거 다른 <em>色</em>도 있어요?",
+        "rom": "Igeo dareun saekdo isseoyo?",
+        "tr": {
+          "ru": "А такое есть другого цвета?",
+          "en": "Do you have this in another colour?",
+          "zh": "这个有别的颜色吗？",
+          "uz": "Bunning boshqa rangi bormi?",
+          "tg": "Ин ранги дигар дорад?"
+        },
+        "note": {
+          "ru": "다른 — «другой»",
+          "en": "다른 = other, different",
+          "zh": "다른＝别的",
+          "uz": "다른 — boshqa",
+          "tg": "다른 — дигар"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__ 얼마예요?",
+        "options": [
+          "그거",
+          "이거",
+          "저거"
+        ],
+        "answer": "그거",
+        "hint": {
+          "ru": "вещь в руках у собеседника",
+          "en": "the item is in the other person’s hands",
+          "zh": "东西在对方手里",
+          "uz": "narsa suhbatdoshning qoʻlida",
+          "tg": "чиз дар дасти ҳамсуҳбат"
+        },
+        "why": {
+          "ru": "рядом с собеседником → 그",
+          "en": "near the listener → 그",
+          "zh": "离对方近 → 그",
+          "uz": "suhbatdoshga yaqin → 그",
+          "tg": "ба ҳамсуҳбат наздик → 그"
+        }
+      },
+      {
+        "question": "__ 신발 얼마예요?",
+        "options": [
+          "저",
+          "이"
+        ],
+        "answer": "저",
+        "hint": {
+          "ru": "вон те, на дальней полке",
+          "en": "those over there, on the far shelf",
+          "zh": "远处架子上的那双",
+          "uz": "anavi, uzoqdagi",
+          "tg": "ана он, дар дур"
+        },
+        "why": {
+          "ru": "далеко от обоих → 저",
+          "en": "far from both → 저",
+          "zh": "离两人都远 → 저",
+          "uz": "uzoq → 저",
+          "tg": "дур → 저"
+        }
+      },
+      {
+        "question": "사과 한 개__ 천 원이에요.",
+        "options": [
+          "에",
+          "를"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "цена за штуку → 에",
+          "en": "price per item → 에",
+          "zh": "单价 → 에",
+          "uz": "donasi → 에",
+          "tg": "донааш → 에"
+        }
+      },
+      {
+        "question": "티셔츠 두 __ 사요.",
+        "options": [
+          "벌",
+          "켤레",
+          "잔"
+        ],
+        "answer": "벌",
+        "why": {
+          "ru": "одежда → 벌",
+          "en": "clothes → 벌",
+          "zh": "衣服 → 벌",
+          "uz": "kiyim → 벌",
+          "tg": "либос → 벌"
+        }
+      },
+      {
+        "question": "커피 한 __ 주세요.",
+        "options": [
+          "잔",
+          "병",
+          "장"
+        ],
+        "answer": "잔",
+        "why": {
+          "ru": "чашка → 잔 (盞)",
+          "en": "cup → 잔 (盞)",
+          "zh": "杯 → 잔（盞）",
+          "uz": "piyola → 잔",
+          "tg": "пиёла → 잔"
+        }
+      },
+      {
+        "question": "물 한 __ 주세요.",
+        "options": [
+          "병",
+          "벌"
+        ],
+        "answer": "병",
+        "hint": {
+          "ru": "бутылка",
+          "en": "a bottle",
+          "zh": "一瓶",
+          "uz": "shisha",
+          "tg": "шиша"
+        },
+        "why": {
+          "ru": "бутылка → 병 (瓶)",
+          "en": "bottle → 병 (瓶)",
+          "zh": "瓶 → 병",
+          "uz": "shisha → 병",
+          "tg": "шиша → 병"
+        }
+      },
+      {
+        "question": "좀 깎__ 주세요.",
+        "options": [
+          "아",
+          "어"
+        ],
+        "answer": "아",
+        "why": {
+          "ru": "깎 — гласный ㅏ → -아",
+          "en": "깎 has the vowel ㅏ → -아",
+          "zh": "깎 的元音是 ㅏ → -아",
+          "uz": "깎 — ㅏ → -아",
+          "tg": "깎 — ㅏ → -아"
+        }
+      },
+      {
+        "question": "이 신발 좀 보여 __.",
+        "options": [
+          "주세요",
+          "싶어요"
+        ],
+        "answer": "주세요",
+        "why": {
+          "ru": "просьба «покажите» → 보여 주세요",
+          "en": "request “show me” → 보여 주세요",
+          "zh": "请给我看 → 보여 주세요",
+          "uz": "koʻrsating → 보여 주세요",
+          "tg": "нишон диҳед → 보여 주세요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "다음 주 월요일은 누나 생일이에요.",
+      "hanja": "다음 <em>週</em> <em>月曜日</em>은 누나 <em>生日</em>이에요.",
+      "rom": "Daeum ju woryoireun nuna saengirieyo.",
+      "tr": {
+        "ru": "В следующий понедельник у старшей сестры день рождения.",
+        "en": "Next Monday is my older sister’s birthday.",
+        "zh": "下星期一是我姐姐的生日。",
+        "uz": "Keyingi dushanba opamning tugʻilgan kuni.",
+        "tg": "Душанбеи оянда зодрӯзи хоҳари калонам аст."
+      },
+      "note": {
+        "ru": "다음 주 — следующая неделя",
+        "en": "다음 주 = next week",
+        "zh": "다음 주＝下周",
+        "uz": "다음 주 — keyingi hafta",
+        "tg": "다음 주 — ҳафтаи оянда"
+      }
+    },
+    {
+      "ko": "그래서 오늘 동대문 시장에 가요. 선물을 사고 싶어요.",
+      "hanja": "그래서 오늘 <em>東大門</em> <em>市場</em>에 가요. <em>膳物</em>을 사고 싶어요.",
+      "rom": "Geuraeseo oneul Dongdaemun sijange gayo. Seonmureul sago sipeoyo.",
+      "tr": {
+        "ru": "Поэтому сегодня я еду на рынок Тондэмун. Хочу купить подарок.",
+        "en": "So today I’m going to Dongdaemun Market. I want to buy a present.",
+        "zh": "所以今天我去东大门市场，想买礼物。",
+        "uz": "Shuning uchun bugun Dongdemun bozoriga boraman. Sovgʻa olmoqchiman.",
+        "tg": "Барои ҳамин имрӯз ба бозори Тондэмун меравам. Тӯҳфа харидан мехоҳам."
+      }
+    },
+    {
+      "ko": "시장에는 가게가 정말 많아요. 옷, 신발, 가방… 다 있어요.",
+      "hanja": "<em>市場</em>에는 가게가 정말 많아요. 옷, 신발, 가방… 다 있어요.",
+      "rom": "Sijangeneun gagega jeongmal manayo. Ot, sinbal, gabang… da isseoyo.",
+      "tr": {
+        "ru": "На рынке очень много лавок. Одежда, обувь, сумки — всё есть.",
+        "en": "There are lots of shops at the market. Clothes, shoes, bags — they have everything.",
+        "zh": "市场里商店特别多。衣服、鞋、包……什么都有。",
+        "uz": "Bozorda doʻkonlar juda koʻp. Kiyim, poyabzal, sumka — hammasi bor.",
+        "tg": "Дар бозор мағозаҳо хеле зиёданд. Либос, пойафзол, сумка — ҳама ҳаст."
+      },
+      "note": {
+        "ru": "많아요 [마나요] — «много»; 다 — «всё»",
+        "en": "많아요 [마나요] = there are many; 다 = all",
+        "zh": "많아요 [마나요]＝多；다＝全部",
+        "uz": "많아요 — koʻp; 다 — hammasi",
+        "tg": "많아요 — бисёр; 다 — ҳама"
+      }
+    },
+    {
+      "ko": "백화점은 비싸요. 하지만 시장은 싸요.",
+      "hanja": "<em>百貨店</em>은 비싸요. 하지만 <em>市場</em>은 싸요.",
+      "rom": "Baekhwajeomeun bissayo. Hajiman sijangeun ssayo.",
+      "tr": {
+        "ru": "В универмаге дорого. А на рынке дёшево.",
+        "en": "Department stores are expensive. But the market is cheap.",
+        "zh": "百货商店贵，但是市场便宜。",
+        "uz": "Univermag qimmat. Lekin bozor arzon.",
+        "tg": "Универмаг қиммат. Аммо бозор арзон."
+      },
+      "note": {
+        "ru": "하지만 — «но»",
+        "en": "하지만 = but",
+        "zh": "하지만＝但是",
+        "uz": "하지만 — lekin",
+        "tg": "하지만 — аммо"
+      }
+    },
+    {
+      "ko": "가방 가게에서 빨간색 가방을 봐요.",
+      "hanja": "가방 가게에서 빨간<em>色</em> 가방을 봐요.",
+      "rom": "Gabang gageeseo ppalgansaek gabangeul bwayo.",
+      "tr": {
+        "ru": "В магазине сумок я вижу красную сумку.",
+        "en": "In a bag shop I see a red bag.",
+        "zh": "我在包店看到一个红色的包。",
+        "uz": "Sumka doʻkonida qizil sumkani koʻraman.",
+        "tg": "Дар мағозаи сумка сумкаи сурхро мебинам."
+      }
+    },
+    {
+      "ko": "가격은 오만 원이에요. 조금 비싸요.",
+      "hanja": "<em>價格</em>은 <em>五萬</em> 원이에요. 조금 비싸요.",
+      "rom": "Gagyeogeun oman wonieyo. Jogeum bissayo.",
+      "tr": {
+        "ru": "Цена — 50 000 вон. Немного дорого.",
+        "en": "The price is 50,000 won. A bit expensive.",
+        "zh": "价格是五万韩元，有点儿贵。",
+        "uz": "Narxi 50 000 von. Biroz qimmat.",
+        "tg": "Нархаш 50 000 вон. Каме қиммат."
+      }
+    },
+    {
+      "ko": "«사장님, 좀 깎아 주세요!» 사장님이 만 원 할인해 줘요.",
+      "hanja": "«<em>社長</em>님, 좀 깎아 주세요!» <em>社長</em>님이 <em>萬</em> 원 <em>割引</em>해 줘요.",
+      "rom": "«Sajangnim, jom kkakka juseyo!» Sajangnimi man won harinhae jwoyo.",
+      "tr": {
+        "ru": "«Хозяин, сделайте скидку!» — и хозяин сбавляет десять тысяч вон.",
+        "en": "“Could you give me a discount?” — and the owner takes off 10,000 won.",
+        "zh": "“老板，便宜点儿吧！”老板给我便宜了一万韩元。",
+        "uz": "«Xoʻjayin, arzonroq qiling!» — u oʻn ming von chegirma qiladi.",
+        "tg": "«Соҳиб, арзонтар кунед!» — ва ӯ даҳ ҳазор вон тахфиф медиҳад."
+      },
+      "note": {
+        "ru": "사장님 (社長) — так обращаются к хозяину лавки; ⚠ в кит. 社长 — глава организации",
+        "en": "사장님 (社長) is how you address a shop owner; ⚠ in Chinese 社长 is the head of an organisation",
+        "zh": "사장님（社長）＝老板，对店主的称呼；⚠ 中文“社长”是社团、报社的负责人",
+        "uz": "사장님 — doʻkon egasiga murojaat",
+        "tg": "사장님 — муроҷиат ба соҳиби мағоза"
+      }
+    },
+    {
+      "ko": "사만 원! 싸고 좋아요. 영수증도 받아요.",
+      "hanja": "<em>四萬</em> 원! 싸고 좋아요. <em>領收證</em>도 받아요.",
+      "rom": "Saman won! Ssago joayo. Yeongsujeungdo badayo.",
+      "tr": {
+        "ru": "40 000 вон! Дёшево и хорошо. Беру и чек.",
+        "en": "40,000 won! Cheap and nice. I take the receipt too.",
+        "zh": "四万韩元！又便宜又好。我还拿了收据。",
+        "uz": "40 000 von! Arzon va yaxshi. Chekni ham olaman.",
+        "tg": "40 000 вон! Арзон ва хуб. Чекро ҳам мегирам."
+      },
+      "note": {
+        "ru": "-고 с прилагательными — «и»: 싸고 좋아요; 받아요 — получаю",
+        "en": "With adjectives -고 means “and”: 싸고 좋아요; 받아요 = I receive",
+        "zh": "形容词 + 고＝又……又……：싸고 좋아요；받아요＝收到",
+        "uz": "싸고 좋아요 — arzon va yaxshi",
+        "tg": "싸고 좋아요 — арзон ва хуб"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 수아 생일 선물을 사고 싶어요. 같이 봐요!",
+        "hanja": "리웨이 <em>氏</em>, 수아 <em>生日</em> <em>膳物</em>을 사고 싶어요. 같이 봐요!",
+        "rom": "Riwei ssi, Sua saengil seonmureul sago sipeoyo. Gachi bwayo!",
+        "tr": {
+          "ru": "Ли Вэй, хочу купить Суа подарок на день рождения. Давайте посмотрим вместе!",
+          "en": "Li Wei, I want to buy Sua a birthday present. Let’s look together!",
+          "zh": "李伟，我想给秀雅买生日礼物。一起看看吧！",
+          "uz": "Li Vey, Suaga tugʻilgan kun sovgʻasi olmoqchiman. Birga koʻraylik!",
+          "tg": "Ли Вей, мехоҳам ба Суа тӯҳфаи зодрӯз харам. Якҷоя бинем!"
+        },
+        "note": {
+          "ru": "수아 — младшая сестра Минджуна",
+          "en": "수아 is Minjun’s younger sister",
+          "zh": "수아＝民俊的妹妹",
+          "uz": "수아 — Minjunning singlisi",
+          "tg": "수아 — хоҳари хурдии Минҷун"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 수아 씨는 뭐 좋아해요?",
+        "hanja": "좋아요! 수아 <em>氏</em>는 뭐 좋아해요?",
+        "rom": "Joayo! Sua ssineun mwo joahaeyo?",
+        "tr": {
+          "ru": "Давайте! А что Суа любит?",
+          "en": "Sure! What does Sua like?",
+          "zh": "好啊！秀雅喜欢什么？",
+          "uz": "Mayli! Sua nimani yoqtiradi?",
+          "tg": "Хуб! Суа чиро дӯст медорад?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "옷하고 가방을 좋아해요.",
+        "rom": "Otago gabangeul joahaeyo.",
+        "tr": {
+          "ru": "Одежду и сумки.",
+          "en": "She likes clothes and bags.",
+          "zh": "她喜欢衣服和包。",
+          "uz": "Kiyim va sumkalarni.",
+          "tg": "Либос ва сумкаҳоро."
+        },
+        "note": {
+          "ru": "옷하고 читается [오타고]",
+          "en": "옷하고 is read [오타고]",
+          "zh": "옷하고 读作 [오타고]",
+          "uz": "옷하고 [오타고]",
+          "tg": "옷하고 [오타고]"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 이 가방 어때요? 색이 예뻐요.",
+        "hanja": "그럼 이 가방 어때요? <em>色</em>이 예뻐요.",
+        "rom": "Geureom i gabang eottaeyo? Saegi yeppeoyo.",
+        "tr": {
+          "ru": "Тогда как вам эта сумка? Красивый цвет.",
+          "en": "Then how about this bag? The colour is pretty.",
+          "zh": "那这个包怎么样？颜色很漂亮。",
+          "uz": "Unda bu sumka qalay? Rangi chiroyli.",
+          "tg": "Пас ин сумка чӣ хел? Рангаш зебо."
+        },
+        "note": {
+          "ru": "예뻐요 — «красивый»",
+          "en": "예뻐요 = pretty",
+          "zh": "예뻐요＝漂亮",
+          "uz": "예뻐요 — chiroyli",
+          "tg": "예뻐요 — зебо"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "음, 그 가방은 너무 커요. 저 작은 가방은 얼마예요?",
+        "rom": "Eum, geu gabangeun neomu keoyo. Jeo jageun gabangeun eolmayeyo?",
+        "tr": {
+          "ru": "Хм, та сумка слишком большая. А вон та маленькая сколько стоит?",
+          "en": "Hmm, that bag is too big. How much is that small one over there?",
+          "zh": "嗯，那个包太大了。那边那个小的多少钱？",
+          "uz": "Hmm, u sumka juda katta. Anavi kichigi qancha?",
+          "tg": "Ҳм, он сумка хеле калон. Ана он хурдаш чанд пул?"
+        },
+        "note": {
+          "ru": "그 — сумка у Ли Вэя в руках; 작은 — «маленький» перед словом",
+          "en": "그 — the bag is in Li Wei’s hands; 작은 = small (before a noun)",
+          "zh": "그：包在李伟手里；작은＝小的（放在名词前）",
+          "uz": "그 — Li Veyning qoʻlida; 작은 — kichik",
+          "tg": "그 — дар дасти Ли Вей; 작은 — хурд"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "저거요? 팔만 구천 원이에요.",
+        "hanja": "저거요? <em>八萬</em> <em>九千</em> 원이에요.",
+        "rom": "Jeogeoyo? Palman gucheon wonieyo.",
+        "tr": {
+          "ru": "Вон та? 89 000 вон.",
+          "en": "That one? 89,000 won.",
+          "zh": "那个吗？八万九千韩元。",
+          "uz": "Anavimi? 89 000 von.",
+          "tg": "Ана онӣ? 89 000 вон."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 비싸요! 백화점은 정말 비싸요.",
+        "hanja": "와, 비싸요! <em>百貨店</em>은 정말 비싸요.",
+        "rom": "Wa, bissayo! Baekhwajeomeun jeongmal bissayo.",
+        "tr": {
+          "ru": "Ого, дорого! В универмаге правда дорого.",
+          "en": "Wow, that’s expensive! Department stores really are pricey.",
+          "zh": "哇，好贵！百货商店真贵。",
+          "uz": "Voy, qimmat! Univermag haqiqatan qimmat.",
+          "tg": "Во, қиммат! Универмаг воқеан қиммат."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그런데 오늘 이십 퍼센트 할인이에요!",
+        "hanja": "그런데 오늘 <em>二十</em> 퍼센트 <em>割引</em>이에요!",
+        "rom": "Geureonde oneul isip peosenteu harinieyo!",
+        "tr": {
+          "ru": "Зато сегодня скидка двадцать процентов!",
+          "en": "But today there’s 20% off!",
+          "zh": "不过今天打八折！",
+          "uz": "Lekin bugun yigirma foiz chegirma!",
+          "tg": "Аммо имрӯз бист фоиз тахфиф!"
+        },
+        "note": {
+          "ru": "⚠ 20% 할인 = 八折 (платите 80%), а не 二折!",
+          "en": "⚠ 20% 할인 = 八折 in Chinese (you pay 80%), not 二折!",
+          "zh": "⚠ 20% 할인＝打八折，不是二折！",
+          "uz": "⚠ 20% 할인 — 80% toʻlaysiz",
+          "tg": "⚠ 20% 할인 — 80% пардохт мекунед"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "정말요? 그럼 얼마예요?",
+        "rom": "Jeongmallyo? Geureom eolmayeyo?",
+        "tr": {
+          "ru": "Правда? Тогда сколько выходит?",
+          "en": "Really? Then how much is it?",
+          "zh": "真的吗？那多少钱？",
+          "uz": "Rostdanmi? Unda qancha?",
+          "tg": "Рост? Пас чанд пул?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "칠만 천이백 원이에요.",
+        "hanja": "<em>七萬</em> <em>千二百</em> 원이에요.",
+        "rom": "Chilman cheonibaek wonieyo.",
+        "tr": {
+          "ru": "71 200 вон.",
+          "en": "71,200 won.",
+          "zh": "七万一千二百韩元。",
+          "uz": "71 200 von.",
+          "tg": "71 200 вон."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요, 이거 살게요! 저기요, 선물이에요. 포장해 주세요.",
+        "hanja": "좋아요, 이거 살게요! 저기요, <em>膳物</em>이에요. <em>包裝</em>해 주세요.",
+        "rom": "Joayo, igeo salgeyo! Jeogiyo, seonmurieyo. Pojanghae juseyo.",
+        "tr": {
+          "ru": "Хорошо, беру! Извините, это подарок. Упакуйте, пожалуйста.",
+          "en": "OK, I’ll take it! Excuse me, it’s a present. Please wrap it.",
+          "zh": "好，我买这个！您好，这是礼物，请帮我包起来。",
+          "uz": "Yaxshi, olaman! Kechirasiz, bu sovgʻa. Oʻrab bering.",
+          "tg": "Хуб, мехарам! Бубахшед, ин тӯҳфа аст. Печонда диҳед."
+        },
+        "note": {
+          "ru": "살게요 — «куплю» (урок 5); 포장 (包裝) — упаковка",
+          "en": "살게요 = I’ll buy it (lesson 5); 포장 (包裝) = wrapping",
+          "zh": "살게요＝我买（第5课）；포장（包裝）＝包装",
+          "uz": "살게요 — olaman; 포장 — qadoq",
+          "tg": "살게요 — мехарам; 포장 — бастабандӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 영수증도 꼭 받아요! 그리고… 저 배고파요. 점심 먹고 가요!",
+        "hanja": "민준 <em>氏</em>, <em>領收證</em>도 꼭 받아요! 그리고… 저 배고파요. <em>點心</em> 먹고 가요!",
+        "rom": "Minjun ssi, yeongsujeungdo kkok badayo! Geurigo… jeo baegopayo. Jeomsim meokgo gayo!",
+        "tr": {
+          "ru": "Минджун, обязательно возьмите чек! И… я голоден. Давайте пообедаем и пойдём!",
+          "en": "Minjun, make sure you get the receipt! And… I’m hungry. Let’s have lunch before we go!",
+          "zh": "民俊，一定要拿收据！还有……我饿了。吃完午饭再走吧！",
+          "uz": "Minjun, chekni albatta oling! Va… och qoldim. Tushlik qilib ketaylik!",
+          "tg": "Минҷун, чекро ҳатман гиред! Ва… гурусна шудам. Хӯроки нисфирӯзӣ хӯрда равем!"
+        },
+        "note": {
+          "ru": "꼭 — «обязательно»; 배고파요 — «я голоден»",
+          "en": "꼭 = be sure to; 배고파요 = I’m hungry",
+          "zh": "꼭＝一定；배고파요＝饿了",
+          "uz": "꼭 — albatta; 배고파요 — ochman",
+          "tg": "꼭 — ҳатман; 배고파요 — гуруснаам"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "割引 · 打折 · 할인",
+    "fact": {
+      "ru": "Китайцы и корейцы считают скидку с разных концов. В Китае 八折 — «платите 80%». В Корее пишут, сколько снимают: 20% 할인 или 20% 세일. Увидели в Сеуле «70% SALE» — это китайское 三折, огромная скидка!",
+      "en": "Chinese and Korean shops count discounts from opposite ends. In China 八折 means “pay 80%”. In Korea the sign shows what is taken off: 20% 할인 or 20% 세일. So “70% SALE” in Seoul is the Chinese 三折 — a huge discount!",
+      "zh": "中韩两国的折扣算法正好相反。中文“八折”是付80%，韩国写的是减掉多少：20% 할인、20% 세일。在首尔看到“70% SALE”，就是中文的“三折”，非常划算！",
+      "uz": "Xitoyda 八折 — «80% toʻlang». Koreyada qancha olib tashlanishi yoziladi: 20% 할인. «70% SALE» — bu 三折!",
+      "tg": "Дар Чин 八折 — «80% пардохт кунед». Дар Корея чанд кам мешавад, менависанд: 20% 할인. «70% SALE» — ин 三折!"
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите покупку. Шаблоны: 이 {thing} 얼마예요? — 이 가방 얼마예요?, сколько стоит эта сумка?; {thing} 두 개 주세요 — 사과 두 개 주세요, два яблока, пожалуйста; {thing}이/가 너무 비싸요 — 이 옷이 너무 비싸요, эта одежда слишком дорогая.",
+      "en": "Describe a purchase. Patterns: 이 {thing} 얼마예요? — 이 가방 얼마예요?, how much is this bag?; {thing} 두 개 주세요 — 사과 두 개 주세요, two apples, please; {thing}이/가 너무 비싸요 — 이 옷이 너무 비싸요, these clothes are too expensive.",
+      "zh": "描述一次购物。句型：이 {thing} 얼마예요? —— 이 가방 얼마예요?，这个包多少钱？；{thing} 두 개 주세요 —— 사과 두 개 주세요，请给我两个苹果；{thing}이/가 너무 비싸요 —— 이 옷이 너무 비싸요，这件衣服太贵了。",
+      "uz": "Xaridni tasvirlang. Andozalar: 이 {thing} 얼마예요? — 이 가방 얼마예요?, bu sumka qancha?; {thing} 두 개 주세요 — 사과 두 개 주세요, ikkita olma bering; {thing}이/가 너무 비싸요 — 이 옷이 너무 비싸요, bu kiyim juda qimmat.",
+      "tg": "Харидро тасвир кунед. Қолибҳо: 이 {thing} 얼마예요? — 이 가방 얼마예요?, ин сумка чанд пул?; {thing} 두 개 주세요 — 사과 두 개 주세요, ду себ диҳед; {thing}이/가 너무 비싸요 — 이 옷이 너무 비싸요, ин либос хеле қиммат."
+    },
+    "summary": [
+      {
+        "ru": "Называть магазины и вещи: 시장, 가게, 백화점, 옷, 신발, 선물",
+        "en": "Name shops and things: 시장, 가게, 백화점, 옷, 신발, 선물",
+        "zh": "说出商店和东西：시장、가게、백화점、옷、신발、선물",
+        "uz": "Doʻkon va narsalar: 시장, 가게, 백화점, 옷, 신발, 선물",
+        "tg": "Мағозаҳо ва чизҳо: 시장, 가게, 백화점, 옷, 신발, 선물"
+      },
+      {
+        "ru": "Спрашивать и называть цену: 이거 얼마예요? — 삼만 원이에요",
+        "en": "Ask and give prices: 이거 얼마예요? — 삼만 원이에요",
+        "zh": "问价和说价格：이거 얼마예요? —— 삼만 원이에요",
+        "uz": "Narx: 이거 얼마예요? — 삼만 원이에요",
+        "tg": "Нарх: 이거 얼마예요? — 삼만 원이에요"
+      },
+      {
+        "ru": "Указывать: 이 / 그 / 저, 이거 / 그거 / 저거",
+        "en": "Point things out: 이 / 그 / 저, 이거 / 그거 / 저거",
+        "zh": "指东西：이 / 그 / 저、이거 / 그거 / 저거",
+        "uz": "Koʻrsatish: 이 / 그 / 저",
+        "tg": "Нишон додан: 이 / 그 / 저"
+      },
+      {
+        "ru": "Считать покупки и просить: 두 벌, 한 켤레, 한 병; 깎아 주세요, 포장해 주세요",
+        "en": "Count purchases and make requests: 두 벌, 한 켤레, 한 병; 깎아 주세요, 포장해 주세요",
+        "zh": "数东西并提出请求：두 벌、한 켤레、한 병；깎아 주세요、포장해 주세요",
+        "uz": "Sanash va soʻrash: 두 벌, 한 병; 깎아 주세요",
+        "tg": "Шумурдан ва хоҳиш: 두 벌, 한 병; 깎아 주세요"
+      }
+    ]
+  }
+}
