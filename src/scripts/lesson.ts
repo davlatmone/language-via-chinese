@@ -3,6 +3,7 @@
 import { hzOf } from '../lib/hz';
 import { markToday, streak } from './progress';
 import { confetti } from './confetti';
+import { logAttempt, enrollWords, trackTime } from './stats';
 
 export function initLesson() {
   const dataEl = document.getElementById('lesson-data');
@@ -29,6 +30,9 @@ export function initLesson() {
   const known = new Set<string>(LS.get('known', []));
   const done: Record<string, boolean> = LS.get('done', {});
   let withGram: boolean = LS.get('gram', true);
+  // результаты упражнений для страницы «Прогресс»
+  const rec = (s: 'words' | 'gram' | 'read' | 'dlg' | 'snd', ok: boolean, w?: string) => logAttempt(LES.id, s, ok, w);
+  trackTime();
 
   /* ---------- helpers ---------- */
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T | null;
@@ -156,6 +160,7 @@ export function initLesson() {
   const checkBuild = () => {
     const inp = $<HTMLInputElement>('#binp'); if (!inp || build.st) return; const w = build.items[build.i];
     const ok = inp.value.replace(/\s/g, '') === w.ko.replace(/\s/g, ''); const fb = $('#bfb')!;
+    rec('words', ok, w.ko);
     if (ok) { build.score++; build.st = 'ok'; fb.className = 'fb ok'; fb.textContent = t('right') + ' ' + w.ko + ' · ' + w.rom; say(w.ko); setTimeout(() => { build.i++; prepBuild(); drawBuild(); }, 1300); }
     else { fb.className = 'fb bad'; fb.textContent = t('wrong') + w.ko + ' · ' + w.rom; }
   };
@@ -260,19 +265,20 @@ export function initLesson() {
     switch (a) {
       case 'say': say(d.t || ''); break;
       case 'goto': goto(d.b!); break;
-      case 'done': done[d.b!] = !done[d.b!]; saveDone(); break;
+      case 'done': done[d.b!] = !done[d.b!]; saveDone(); if (done[d.b!] && (d.b === 'text' || d.b === 'dlg')) rec(d.b === 'text' ? 'read' : 'dlg', true); break;
       case 'script': opt.script = d.s!; saveOpt(); setLesClass(); syncOptUI(); break;
       case 'flip': deck.flip = !deck.flip; el.classList.toggle('fl', deck.flip); break;
       case 'dmode': deck.mode = d.m!; deck.flip = false; drawDeck(); break;
       case 'donly': deck.only = d.v === '1'; newDeck(false); drawDeck(); break;
       case 'dshuf': case 'dagain': newDeck(true); drawDeck(); break;
-      case 'dyes': case 'dno': { const w = W[deck.order[deck.pos]]; if (a === 'dyes') { known.add(w.ko); deck.kn++; } else known.delete(w.ko); LS.set('known', [...known]); deck.pos++; deck.flip = false; drawDeck(); drawList(); break; }
-      case 'qans': { const Q = quizzes[d.q!]; const q = Q.qs[Q.i]; if (Q.res[Q.i] !== undefined) break; q.pick = +d.j!; Q.res[Q.i] = q.opts[+d.j!] === q.w; drawQuiz(d.q!); say(q.w.ko); break; }
+      case 'dyes': case 'dno': { const w = W[deck.order[deck.pos]]; rec('words', a === 'dyes', w.ko); if (a === 'dyes') { known.add(w.ko); deck.kn++; } else known.delete(w.ko); LS.set('known', [...known]); deck.pos++; deck.flip = false; drawDeck(); drawList(); break; }
+      case 'qans': { const Q = quizzes[d.q!]; const q = Q.qs[Q.i]; if (Q.res[Q.i] !== undefined) break; q.pick = +d.j!; Q.res[Q.i] = q.opts[+d.j!] === q.w; rec('words', Q.res[Q.i], q.w.ko); drawQuiz(d.q!); say(q.w.ko); break; }
       case 'qnext': quizzes[d.q!].i++; drawQuiz(d.q!); break;
       case 'qagain': quizzes[d.q!] = { qs: mkQuiz(), i: 0, res: [] }; drawQuiz(d.q!); break;
       case 'pl': pairs.sel = +d.i!; drawPairs(); break;
       case 'pr': {
         if (pairs.sel == null) break; const l1 = pairs.items[pairs.sel], r = pairs.right[+d.i!];
+        rec('words', l1 === r, l1.ko);
         if (l1 === r) { pairs.ok.add(l1.ko); pairs.sel = null; say(l1.ko); drawPairs(); } else { el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); }
         break;
       }
@@ -282,10 +288,10 @@ export function initLesson() {
       case 'bchk': checkBuild(); break;
       case 'bskip': build.i++; prepBuild(); drawBuild(); break;
       case 'bagain': newBuild(); drawBuild(); break;
-      case 'fans': fill.ans[+d.i!] = d.v!; drawFill(); if (d.v === FILL[+d.i!].answer) say(FILL[+d.i!].question.replace('__', d.v)); break;
+      case 'fans': if (fill.ans[+d.i!] === undefined) rec('gram', d.v === FILL[+d.i!].answer); fill.ans[+d.i!] = d.v!; drawFill(); if (d.v === FILL[+d.i!].answer) say(FILL[+d.i!].question.replace('__', d.v)); break;
       case 'fagain': fill.ans = {}; drawFill(); break;
-      case 'sans': snd.ans[+d.i!] = d.v!; drawSnd(); say(SQ[+d.i!].answer); break;
-      case 'playtxt': playList('#txt .sn'); break;
+      case 'sans': if (snd.ans[+d.i!] === undefined) rec('snd', d.v === SQ[+d.i!].answer); snd.ans[+d.i!] = d.v!; drawSnd(); say(SQ[+d.i!].answer); break;
+      case 'playtxt': rec('read', true); playList('#txt .sn'); break;
       case 'playdlg': playList('#dlgl .sn', (e) => (e.dataset.s === 'M' ? 0.85 : 1.2)); break;
       case 'stop': if (hasTTS) speechSynthesis.cancel(); stopQueue(); break;
       case 'role': {
@@ -294,9 +300,9 @@ export function initLesson() {
         $$('#dlgl .sn').forEach((s) => { s.classList.toggle('me', !!r && s.dataset.s === r); s.classList.remove('rv'); });
         const h = $('#roleh'); if (h) h.hidden = !r; break;
       }
-      case 'reveal': { const s = el.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); say(s.dataset.k || ''); } break; }
+      case 'reveal': { const s = el.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); rec('dlg', true); say(s.dataset.k || ''); } break; }
       case 'rest': restRun(); break;
-      case 'finish': { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); done.wrap = true; saveDone(); drawSched(); confetti(); setTimeout(() => toast(t('fin_toast')), 2600); break; }
+      case 'finish': { const n = $<HTMLTextAreaElement>('#notes'); if (n) LS.set('notes', n.value); LS.set('finished', ymd(new Date())); enrollWords(W.map((w) => w.ko)); done.wrap = true; saveDone(); drawSched(); confetti(); setTimeout(() => toast(t('fin_toast')), 2600); break; }
       case 'tplay': if (el.id === 'startBtn') { if (!tm.run) tPlay(); goto(activeBlocks()[tm.i] ? activeBlocks()[tm.i].id : BLOCKS[0].id); } else tPlay(); break;
       case 'tnext': { const bs = activeBlocks(); if (bs[tm.i]) { done[bs[tm.i].id] = true; saveDone(); } tSet(tm.i + 1); break; }
       case 'tjump': tSet(+d.i!); break;

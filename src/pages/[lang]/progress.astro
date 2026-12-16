@@ -1,0 +1,90 @@
+---
+// «Мой прогресс»: всё считается в браузере из localStorage (и облака, если вход настроен).
+import Base from '../../layouts/Base.astro';
+import { useT, ui, loc, href, langPaths, type Lang } from '../../lib/i18n';
+import { koreanLessons, koreanCourse } from '../../lib/data';
+import { avatar } from '../../lib/art';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const BASE = 'via-chinese/korean';
+const keys = Object.keys(ui('en')).filter((k) => /^(pg_|tip_|sk_|w_|rv_|acc|blocks_n|locked|empty_|t_h|min|streak_d|day)/.test(k));
+const data = {
+  lang,
+  ui: Object.fromEntries(keys.map((k) => [k, t(k)])),
+  course: koreanCourse.topics.map((tp: any) => {
+    const l = tp.lesson ? koreanLessons.find((x) => x.slug === tp.lesson) : undefined;
+    return {
+      n: tp.number, ko: tp.ko, title: loc(tp.title, lang), ready: !!(l && tp.status === 'ready'),
+      ...(l ? { id: l.id, url: href(lang, `${BASE}/${l.slug}`), blocks: l.blocks.length, hasGram: l.blocks.some((b) => b.id === 'gram') } : {}),
+    };
+  }),
+  words: Object.fromEntries(koreanLessons.flatMap((l) => l.words.map((w: any) => [w.ko, { rom: w.rom, hz: w.trad || '', mean: String(loc(w.meaning, lang)), l: l.id }]))),
+};
+---
+<Base lang={lang} title={t('pg_t')} description={t('pg_p')} path="progress" nav="progress">
+  <script type="application/json" id="pg-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} slot="head" />
+  <section class="mhead"><div class="wrap">
+    <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('pg_t')}</p>
+    <h1>{t('pg_t')}</h1>
+    <p>{t('pg_p')}</p>
+  </div></section>
+
+  <div class="wrap pg" id="pg">
+    <section class="pg-empty" id="pgEmpty" hidden>
+      <div class="pg-av" aria-hidden="true"><Fragment set:html={avatar('M')} /><Fragment set:html={avatar('W')} /></div>
+      <h2>{t('empty_t')}</h2>
+      <p>{t('empty_p')}</p>
+      <a class="hb main" href={href(lang, `${BASE}/${koreanLessons[0].slug}`)}>{t('cta')} →</a>
+    </section>
+
+    <div class="pg-grid" id="pgMain" hidden>
+      <section class="pc pc-sum">
+        <div class="pg-ring" style="--p:0"><b data-k="pct">0%</b><small>{t('pg_course')}</small></div>
+        <div class="pg-sum">
+          <b class="pg-big" data-k="done"></b>
+          <span class="pg-mute" data-k="left"></span>
+          <div class="pg-facts">
+            <span><i aria-hidden="true">🔥</i><b data-k="streak">0</b> {t('streak_d')}</span>
+            <span><i aria-hidden="true">⏱</i><b data-k="time">0</b> {t('pg_time')}</span>
+          </div>
+          <a class="hb main" data-k="cont" href="#"></a>
+        </div>
+      </section>
+
+      <section class="pc pc-tip" data-k="tipbox">
+        <span class="pc-l">💡 {t('tip_t')}</span>
+        <p class="tip-txt" data-k="tip"></p>
+        <a class="hb line" data-k="tipbtn" href="#"></a>
+      </section>
+
+      <section class="pc pc-words">
+        <span class="pc-l">{t('words_t')}</span>
+        <div class="wcnt">
+          <div class="wc-good"><b data-k="good">0</b><span>{t('w_good')}</span></div>
+          <div class="wc-learn"><b data-k="learning">0</b><span>{t('w_learn')}</span></div>
+          <div class="wc-forget"><b data-k="forget">0</b><span>{t('w_forget')}</span></div>
+        </div>
+        <div class="wbar3" aria-hidden="true"><i class="g" data-k="bg"></i><i class="l" data-k="bl"></i><i class="f" data-k="bf"></i></div>
+        <button type="button" class="hb main rv-open" data-k="rv">{t('rv_btn')}</button>
+        <small class="pg-mute" data-k="rvnote"></small>
+      </section>
+
+      <section class="pc pc-lessons">
+        <span class="pc-l">{t('lessons_t')}</span>
+        <div data-k="lessons"></div>
+      </section>
+    </div>
+  </div>
+
+  <dialog class="rv" id="rv" aria-labelledby="rvT">
+    <div class="rv-head"><b id="rvT">{t('rv_title')}</b><span class="rv-n" data-k="rvpos"></span><button type="button" class="rv-x" data-rv="close" aria-label={t('rv_close')}>✕</button></div>
+    <div class="rv-card" data-k="rvcard"></div>
+    <div class="rv-acts" data-k="rvacts"></div>
+  </dialog>
+</Base>
+<script>
+  import { initProgressPage } from '../../scripts/progress-page';
+  initProgressPage();
+</script>
