@@ -152,5 +152,11 @@
   "my_go": "继续学习",
   "streak_toast": "🔥 连续学习：",
   "week": "最近7天",
-  "hero_badge": "每周更新一课"
+  "hero_badge": "每周更新一课",
+  "share_t": "分享",
+  "share_copy": "链接",
+  "share_copied": "链接已复制",
+  "share_ig": "链接已复制，可以粘贴到 Instagram 快拍、帖子或私信里。",
+  "share_lesson": "我在借中文学韩语：",
+  "share_site": "会中文，学韩语："
 }

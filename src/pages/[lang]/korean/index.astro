@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Ad from '../../../components/Ad.astro';
+import Share from '../../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
 import { koreanCourse, lessonBySlug, totalMinutes } from '../../../lib/data';
 
@@ -19,6 +20,7 @@ const topics = koreanCourse.topics.map((tp: any) => {
       <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_course')}</p>
       <h1>{title}</h1>
       <p>{t('course_p')}</p>
+      <Share lang={lang} text={t('share_site') + title} onColor />
     </div>
     <div style="font:900 clamp(64px,14vw,120px)/1 var(--ko);text-align:center">한국어<div style="font:600 .4em var(--tc);opacity:.85">韓國語</div></div>
   </div></section>

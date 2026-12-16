@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Ad from '../../components/Ad.astro';
+import Share from '../../components/Share.astro';
 import { LANGS, useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
 import { koreanLessons, koreanCourse, totalMinutes } from '../../lib/data';
 import { scene } from '../../lib/art';
@@ -37,6 +38,7 @@ const floating = [
           <a class="btn y big" href={href(lang, 'korean/' + l1.slug)}>{t('cta')} →</a>
           <a class="btn g" href={href(lang, 'korean')}>{t('s_cta')}</a>
         </div>
+        <Share lang={lang} text={t('share_site') + t('s_hero_t')} onColor />
       </div>
       <div class="stage">
         <div set:html={scene(420, 'Minjun and Li Wei', false)} />

@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Ad from '../../../components/Ad.astro';
+import Share from '../../../components/Share.astro';
 import { LANG_CODES, useT, ui, loc, href, langInfo, type Lang } from '../../../lib/i18n';
 import { koreanLessons, koreanCourse, totalMinutes, type Lesson } from '../../../lib/data';
 import { scene, avatar } from '../../../lib/art';
@@ -40,6 +41,7 @@ const payload = {
         <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, 'korean')}>{t('nav_course')}</a></p>
         <h1>{pageTitle}</h1>
         <p>{A(lesson.subtitle)}</p>
+        <Share lang={lang} text={t('share_lesson') + pageTitle} onColor label={false} />
         <div class="btns"><button class="btn y" data-act="tplay" id="startBtn">{t('tm_start')} · {totalMinutes(lesson)} {t('min')}</button></div>
       </div>
       <div set:html={scene(300, `${sp.M.ko} · ${sp.W.ko}`)} />
@@ -200,6 +202,7 @@ const payload = {
           <div class="btns"><button class="btn b" data-act="finish">{t('w_save')}</button></div><div id="sched"></div>
         </div>
       </div>
+      <div class="share-box"><h3>{t('share_t')}</h3><Share lang={lang} text={t('share_lesson') + pageTitle} label={false} /></div>
       <nav class="lnav">
         <a class="btn o" href={href(lang, 'korean')}>← {t('to_course')}</a>
         {next && <a class="btn a" href={href(lang, 'korean/' + next.lesson)}>{t('lesson_next')} →</a>}

@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import Share from '../../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
 import { lessonBySlug } from '../../../lib/data';
 import { hzOf } from '../../../lib/hz';
@@ -16,6 +17,7 @@ const lesson = lessonBySlug('lesson-1')!;
       <h1>{t('cards_print_t')}</h1>
       <p style="color:var(--mute);max-width:44em">{t('cards_print_p')}</p>
       <button class="btn a" type="button" onclick="window.print()">{t('m_print')}</button>
+      <Share lang={lang} text={t('cards_print_t') + ' · ' + t('site')} />
     </div>
     <div class="pcards">
       {lesson.words.map((w: any) => (

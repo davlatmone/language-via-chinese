@@ -152,5 +152,11 @@
   "my_go": "Darsni davom ettirish",
   "streak_toast": "🔥 Ketma-ket: ",
   "week": "Oxirgi 7 kun",
-  "hero_badge": "Har hafta yangi dars"
+  "hero_badge": "Har hafta yangi dars",
+  "share_t": "Ulashish",
+  "share_copy": "Havola",
+  "share_copied": "Havola nusxalandi",
+  "share_ig": "Havola nusxalandi. Uni Instagram hikoyasi, posti yoki xabariga qoʻying.",
+  "share_lesson": "Xitoy tili orqali koreys tilini oʻrganyapman: ",
+  "share_site": "Xitoy tilini biladiganlar uchun koreys tili: "
 }
