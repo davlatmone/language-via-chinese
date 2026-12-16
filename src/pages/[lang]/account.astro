@@ -1,5 +1,5 @@
 ---
-// Аккаунт: вход (ссылка на почту или Google), синхронизация, необязательный профиль, удаление аккаунта.
+// Аккаунт: вход (логин и пароль; ссылка на почту и Google — по PUBLIC_AUTH_METHODS), синхронизация, необязательный профиль, удаление аккаунта.
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import ShareStudio from '../../components/ShareStudio.astro';
@@ -10,8 +10,11 @@ export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
 const authOn = Boolean(import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY);
+// Способы входа задаются переменной сборки PUBLIC_AUTH_METHODS через запятую: password, email, google.
+// По умолчанию только password (логин и пароль). Пример для запуска: PUBLIC_AUTH_METHODS=password,email,google
+const methods = new Set((import.meta.env.PUBLIC_AUTH_METHODS || 'password').split(',').map((m: string) => m.trim()));
 const natives = ['Русский', 'English', '中文', 'Oʻzbekcha', 'Тоҷикӣ', '한국어', 'Қазақша', 'Кыргызча', 'Türkmençe', 'Українська'];
-const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_err', 'prof_saved', 'prof_need', 'prof_cleared', 'del_confirm', 'del_done', 'del_btn'].map((k) => [k, t(k)]));
+const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_err', 'acc_bad', 'prof_saved', 'prof_need', 'prof_cleared', 'del_confirm', 'del_done', 'del_btn'].map((k) => [k, t(k)]));
 ---
 <Base lang={lang} title={t('acc_t')} path="account" nav="account" noindex>
   <PageHead tone="page" title={t('acc_t')} sub={t('acc_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('acc_t') }]} />
@@ -24,15 +27,29 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
 
         <section id="signedOut" class="panel" hidden>
           <p class="sub">{t('acc_local')}</p>
-          <button class="btn sec gbtn" id="googleBtn" type="button">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
-            {t('acc_google')}
-          </button>
-          <p class="or"><span>{t('acc_or')}</span></p>
-          <form id="emailForm" class="eform">
-            <label for="email">{t('acc_email')}</label>
-            <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn" type="submit">{t('acc_send')}</button></div>
-          </form>
+          {methods.has('password') && (
+            <form id="passForm" class="eform pform">
+              <label for="login">{t('acc_login')}</label>
+              <input class="tin" id="login" name="login" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="user1" />
+              <label for="pass">{t('acc_pass')}</label>
+              <input class="tin" id="pass" name="pass" type="password" required minlength="6" autocomplete="current-password" />
+              <button class="btn" type="submit">{t('acc_signin')}</button>
+            </form>
+          )}
+          {methods.has('password') && (methods.has('google') || methods.has('email')) && <p class="or"><span>{t('acc_or')}</span></p>}
+          {methods.has('google') && (
+            <button class="btn sec gbtn" id="googleBtn" type="button">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
+              {t('acc_google')}
+            </button>
+          )}
+          {methods.has('google') && methods.has('email') && <p class="or"><span>{t('acc_or')}</span></p>}
+          {methods.has('email') && (
+            <form id="emailForm" class="eform">
+              <label for="email">{t('acc_email')}</label>
+              <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn" type="submit">{t('acc_send')}</button></div>
+            </form>
+          )}
           <p class="fb" id="outMsg" role="status"></p>
         </section>
 
@@ -101,6 +118,18 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
       (f.elements.namedItem('consent') as HTMLInputElement).checked = !!data?.consent_profile;
     };
 
+    // Логин без «@» превращается в почту вида user1@uniling.test (так тестовые пользователи создаются в Supabase).
+    const LOGIN_DOMAIN = 'uniling.test';
+    $('passForm')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const login = $<HTMLInputElement>('login').value.trim().toLowerCase();
+      const email = login.includes('@') ? login : login + '@' + LOGIN_DOMAIN;
+      const btn = (e.target as HTMLFormElement).querySelector('button')!; btn.disabled = true;
+      const { error } = await sb.auth.signInWithPassword({ email, password: $<HTMLInputElement>('pass').value });
+      btn.disabled = false;
+      if (error) { msg('outMsg', /invalid/i.test(error.message) ? M.acc_bad : M.acc_err + error.message, false); return; }
+      $<HTMLInputElement>('pass').value = ''; msg('outMsg', '');
+    });
     $('googleBtn')?.addEventListener('click', async () => {
       const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: back } });
       if (error) msg('outMsg', M.acc_err + error.message, false);

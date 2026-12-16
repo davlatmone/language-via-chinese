@@ -95,14 +95,31 @@ npm run deploy
 только с согласием. На странице `/<язык>/account/` можно очистить профиль или удалить аккаунт со всеми данными.
 Пока переменные Supabase не заданы, кнопка «Войти» не показывается, а сайт работает как раньше.
 
+### Тестовый вход по логину и паролю (сейчас)
+
+По умолчанию на странице аккаунта показан только вход «логин и пароль». Логин без «@» превращается в почту
+`<логин>@uniling.test`, поэтому `user1` входит как `user1@uniling.test`; обычную почту тоже можно ввести.
+Пароли в коде и репозитории не хранятся.
+
+1. Authentication → Sign In / Providers → Email: включено; **Confirm email** выключите (для теста).
+2. Authentication → Users → Add user → Create new user: почта `user1@uniling.test`, пароль, галочка **Auto Confirm User**.
+3. **Перед запуском** удалите тестового пользователя: Authentication → Users → строка `user1@uniling.test` → ⋯ →
+   Delete user (его прогресс и профиль удалятся каскадно). Затем включите обратно Confirm email.
+
+Способы входа задаёт переменная сборки `PUBLIC_AUTH_METHODS` (через запятую): `password` (по умолчанию),
+`email` (ссылка на почту), `google`. Для запуска с Google и ссылкой: `PUBLIC_AUTH_METHODS=password,email,google`
+или `email,google`, если вход по паролю больше не нужен.
+
 ### Настройка по шагам
 
 1. **Создайте проект** на [supabase.com](https://supabase.com) → New project. Регион выберите ближе к ученикам (например, Frankfurt).
 2. **Создайте таблицы.** SQL Editor → New query → вставьте весь файл
-   `supabase/migrations/20261216000000_init.sql` → Run. Он создаёт таблицы `profiles`, `lesson_progress`,
-   `study_days`, включает Row Level Security (каждый видит только свои строки) и функцию удаления аккаунта.
+   `supabase/migrations/20261216000000_init.sql` → Run, затем так же `20261216120000_learner_stats.sql`.
+   Они создают таблицы `profiles`, `lesson_progress`, `study_days`, `learner_stats`, включают Row Level Security
+   (каждый видит только свои строки), функцию удаления аккаунта и выдают права роли `authenticated`
+   (новые проекты Supabase с 2026 года не открывают таблицы для сайта автоматически).
 3. **Адреса сайта.** Authentication → URL Configuration:
-   - Site URL: `https://ваш-домен`
+   - Site URL: `https://ваш-домен` (сейчас `https://language-via-chinese.davlat-mone.workers.dev`)
    - Redirect URLs: `https://ваш-домен/*/account/` (и `http://localhost:4321/*/account/` для разработки)
 4. **Вход по почте** включён по умолчанию (Authentication → Sign In / Providers → Email). Встроенная почта
    Supabase отправляет мало писем в час; для запуска подключите свой SMTP (Authentication → Emails → SMTP Settings).
@@ -113,7 +130,9 @@ npm run deploy
 6. **Ключи.** Project Settings → API Keys: скопируйте Project URL и **publishable** ключ (`sb_publishable_…`;
    в старых проектах — `anon` public). **Secret / service_role ключ никуда не вставляйте**: сайту он не нужен.
 7. **Переменные в Cloudflare.** Workers & Pages → проект → Settings → Build → Variables and secrets
-   (переменные сборки, не переменные воркера):
+   (переменные **сборки**, тип Text; в Settings → Variables and Secrets воркера они не работают, потому что
+   ключи нужны при `npm run build`, а не во время работы воркера). Если сайт выкладывается командой
+   `npm run deploy` со своего компьютера, вместо этого положите их в файл `.env`:
    - `PUBLIC_SUPABASE_URL` = `https://<проект>.supabase.co`
    - `PUBLIC_SUPABASE_ANON_KEY` = publishable ключ
    

@@ -431,6 +431,7 @@ footer{padding-bottom:40px}
 .eform label{font-weight:600}
 .erow{display:flex;gap:10px;flex-wrap:wrap}.erow .tin{flex:1 1 220px}.erow .btn{margin-top:6px}
 .gbtn{width:100%}
+.pform{display:grid;gap:4px}.pform label+.tin{margin-bottom:10px}.pform .btn{width:100%;margin-top:6px}
 .or{display:flex;align-items:center;gap:10px;color:var(--mute);margin:16px 0}
 .or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
