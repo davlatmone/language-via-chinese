@@ -1,0 +1,50 @@
+---
+// Кнопки «Поделиться»: Telegram и WhatsApp — обычные share-ссылки; Instagram не даёт веб-ссылки для шаринга,
+// поэтому на телефоне открываем системное меню (Web Share API), а на компьютере копируем ссылку с подсказкой.
+import { useT, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; text: string; hash?: string; onColor?: boolean; label?: boolean }
+const { lang, text, hash = '', onColor = false, label = true } = Astro.props;
+const t = useT(lang);
+const I = {
+  tg: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21.4 4.2 2.9 11.3c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.8-1.4-1.4zM8.7 13.9l9.4-5.9c.5-.3.9-.1.5.2l-8 7.2-.3 3.4-1.6-4.9z"/></svg>',
+  wa: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>',
+  ig: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>',
+  ln: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
+};
+---
+<div class={'share' + (onColor ? ' on-color' : '')} data-text={text} data-hash={hash} data-copied={t('share_copied')} data-ig={t('share_ig')}>
+  {label && <span class="share-l">{t('share_t')}:</span>}
+  <a class="sh tg" data-net="tg" href="https://t.me/share/url" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram"><Fragment set:html={I.tg} /><span>Telegram</span></a>
+  <a class="sh wa" data-net="wa" href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><Fragment set:html={I.wa} /><span>WhatsApp</span></a>
+  <button class="sh ig" data-net="ig" type="button" aria-label="Instagram" title="Instagram"><Fragment set:html={I.ig} /><span>Instagram</span></button>
+  <button class="sh ln" data-net="copy" type="button" aria-label={t('share_copy')} title={t('share_copy')}><Fragment set:html={I.ln} /><span>{t('share_copy')}</span></button>
+  <span class="share-msg" role="status" aria-live="polite"></span>
+</div>
+<script>
+  const pageUrl = (box: HTMLElement) => {
+    const u = new URL(location.href); u.search = ''; u.hash = box.dataset.hash || '';
+    u.searchParams.set('utm_source', 'share'); return u.href;
+  };
+  const copy = async (s: string) => {
+    try { await navigator.clipboard.writeText(s); return true; } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = s; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (er) {} ta.remove(); return ok;
+    }
+  };
+  const say = (box: HTMLElement, msg: string) => {
+    const m = box.querySelector<HTMLElement>('.share-msg'); if (!m) return;
+    m.textContent = msg; m.classList.add('on'); clearTimeout((m as any)._t); (m as any)._t = setTimeout(() => m.classList.remove('on'), 4500);
+  };
+  document.querySelectorAll<HTMLElement>('.share').forEach((box) => {
+    const url = pageUrl(box); const text = box.dataset.text || document.title;
+    box.querySelector<HTMLAnchorElement>('[data-net=tg]')!.href = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`;
+    box.querySelector<HTMLAnchorElement>('[data-net=wa]')!.href = `https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}`;
+    box.querySelector('[data-net=copy]')!.addEventListener('click', async () => { if (await copy(url)) say(box, box.dataset.copied || ''); });
+    box.querySelector('[data-net=ig]')!.addEventListener('click', async () => {
+      const mobile = matchMedia('(pointer: coarse)').matches;
+      if (mobile && navigator.share) { try { await navigator.share({ title: document.title, text, url }); return; } catch (e) { if ((e as Error).name === 'AbortError') return; } }
+      if (await copy(url)) say(box, box.dataset.ig || '');
+      if (mobile) setTimeout(() => { location.href = 'instagram://story-camera'; }, 900);
+    });
+  });
+</script>

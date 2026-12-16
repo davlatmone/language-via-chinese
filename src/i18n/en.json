@@ -152,5 +152,11 @@
   "my_go": "Continue the lesson",
   "streak_toast": "🔥 Streak: ",
   "week": "Last 7 days",
-  "hero_badge": "A new lesson every week"
+  "hero_badge": "A new lesson every week",
+  "share_t": "Share",
+  "share_copy": "Link",
+  "share_copied": "Link copied",
+  "share_ig": "Link copied. Paste it into an Instagram story, post or message.",
+  "share_lesson": "I’m learning Korean through Chinese: ",
+  "share_site": "Korean for people who know Chinese: "
 }

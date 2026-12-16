@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Ad from '../../../components/Ad.astro';
+import Share from '../../../components/Share.astro';
 import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
 import materials from '../../../data/materials.json';
 
@@ -12,12 +13,12 @@ const free = items.filter((m) => m.type === 'free');
 const paid = items.filter((m) => m.type === 'paid');
 ---
 <Base lang={lang} title={t('m_t')} description={t('m_p')} path="materials" nav="materials">
-  <section class="page-head"><div class="wrap"><h1>{t('m_t')}</h1><p>{t('m_p')}</p></div></section>
+  <section class="page-head"><div class="wrap"><h1>{t('m_t')}</h1><p>{t('m_p')}</p><Share lang={lang} text={t('share_site') + t('m_t')} onColor /></div></section>
   <section class="band"><div class="wrap">
     <h2>{t('m_free')}</h2>
     <div class="mats">
       {free.map((m) => (
-        <article class="mat">
+        <article class="mat" id={m.id}>
           <span class="tag">{t('m_free')}</span>
           <h3>{loc(m.title, lang)}</h3>
           <span class="fmt">{m.format}</span>
@@ -25,6 +26,7 @@ const paid = items.filter((m) => m.type === 'paid');
           <div class="btns">
             {m.file ? <a class="btn a" href={m.file} download>{t('m_dl')}</a> : <a class="btn a" href={href(lang, m.page)}>{t('m_open')}</a>}
           </div>
+          <Share lang={lang} text={loc(m.title, lang) + ' · ' + t('site')} hash={m.id} label={false} />
         </article>
       ))}
     </div>
@@ -35,7 +37,7 @@ const paid = items.filter((m) => m.type === 'paid');
     <p style="color:var(--mute);margin:0">{t('m_pay_note')}</p>
     <div class="mats">
       {paid.map((m) => (
-        <article class="mat paid">
+        <article class="mat paid" id={m.id}>
           <span class="tag">{t('m_paid')}</span>
           <h3>{loc(m.title, lang)}</h3>
           <span class="fmt">{m.format}</span>
@@ -46,6 +48,7 @@ const paid = items.filter((m) => m.type === 'paid');
               ? <a class="btn y" href={m.payUrl} target="_blank" rel="noopener">{t('m_buy')}</a>
               : <span class="btn o" aria-disabled="true">{t('m_soon')}</span>}
           </div>
+          <Share lang={lang} text={loc(m.title, lang) + ' · ' + t('site')} hash={m.id} label={false} />
         </article>
       ))}
     </div>
