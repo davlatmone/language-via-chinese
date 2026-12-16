@@ -11,7 +11,8 @@ export type FieldType =
   | 'list'           // список объектов
   | 'locList'        // список текстов на 5 языках
   | 'obj'            // вложенный объект
-  | 'note';          // пояснение без поля
+  | 'note'           // пояснение без поля
+  | 'grid';          // таблица слов (на телефоне — карточки)
 
 export interface Field {
   k: string;            // путь в JSON (через точку), относительно текущего объекта
@@ -96,6 +97,20 @@ const mainFields = (kind: 'lesson' | 'review'): Field[] => [
   blocksField(Object.entries(BLOCK_NAMES).filter(([id]) => (kind === 'lesson' ? !['map', 'test', 'self'].includes(id) : !['warm', 'rep', 'wrap'].includes(id))) as [string, string][]),
 ];
 
+/* ---------- слово (карточка на телефоне; на компьютере — таблица grid.ts) ---------- */
+const WORD_FIELDS: Field[] = [
+  { k: 'ko', t: 'str', label: 'Хангыль', ko: true },
+  { k: 'rom', t: 'str', label: 'Латиница' },
+  { k: 'meaning', t: 'loc', label: 'Перевод' },
+  { k: 'trad', t: 'str', label: 'Иероглифы 繁', zh: true },
+  { k: 'simp', t: 'str', label: 'Иероглифы 简', zh: true },
+  { k: 'pinyin', t: 'str', label: 'Пиньинь' },
+  { k: 'warning', t: 'locTxt', label: '⚠ Ложный друг: чем отличается' },
+  { k: 'note', t: 'locTxt', label: 'Заметка' },
+  { k: 'suffix', t: 'str', label: 'Окончание (хвост слова)', ko: true },
+  { k: 'loan', t: 'bool', label: 'Заимствование (не из иероглифов)' },
+];
+
 /* ---------- урок ---------- */
 const grammar: Field[] = [
   ownTitle('gram'), intro('gram'),
@@ -159,7 +174,7 @@ export const LESSON_STEPS: Step[] = [
       },
     ],
   },
-  { id: 'words', block: 'words', title: 'Слова', fields: [ownTitle('words'), intro('words'), { k: 'words', t: 'note', label: 'Таблица слов как в Excel (со вставкой из Google Таблиц) — следующий этап. Пока слова видны в предпросмотре справа.' }] },
+  { id: 'words', block: 'words', title: 'Слова', fields: [ownTitle('words'), intro('words'), { k: 'words', t: 'grid', label: 'Слова', of: WORD_FIELDS }] },
   { id: 'gram', block: 'gram', title: 'Грамматика', fields: grammar },
   { id: 'text', block: 'text', title: 'Текст', fields: [ownTitle('text'), intro('text'), { k: 'text', t: 'list', label: 'Строки текста', add: 'Строка', open: true, of: line, sum: lineSum, blank: lineBlank }] },
   { id: 'rep', block: 'rep', title: 'Повторение', fields: [ownTitle('rep'), intro('rep'), { k: '', t: 'note', label: 'Задания повторения сайт собирает сам из слов урока.' }] },

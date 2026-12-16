@@ -6,6 +6,7 @@ import type { Field } from './schema';
 import { emptyLoc } from './schema';
 import { esc, ask } from './ui';
 import { LANG_LABEL } from './data';
+import { wordsGrid } from './grid';
 
 type Path = (string | number)[];
 
@@ -124,6 +125,14 @@ export class Form {
         wrap.append(d);
         return wrap;
       }
+      case 'grid':
+        if (matchMedia('(max-width:760px)').matches) {
+          // на телефоне таблица неудобна: слова карточками
+          return this.list({ ...f, t: 'list', label: 'Слова', add: 'Слово', blank: () => ({ ko: '', rom: '', meaning: emptyLoc() }),
+            sum: (x: any) => `${x.ko || '…'}${x.trad ? '  ' + x.trad : ''}  ·  ${x.meaning?.[this.lang] || x.meaning?.ru || ''}` }, path, wrap);
+        }
+        wrap.append(wordsGrid(this, path));
+        return wrap;
       case 'list': case 'locList':
         return this.list(f, path, wrap);
     }

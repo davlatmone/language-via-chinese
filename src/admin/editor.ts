@@ -100,6 +100,8 @@ export async function openEditor(o: EditorOpts) {
     $('[data-step]').textContent = s.title;
     el.querySelectorAll<HTMLElement>('[data-lang]').forEach((b) => { b.classList.toggle('on', b.dataset.lang === form.lang); b.setAttribute('aria-selected', String(b.dataset.lang === form.lang)); });
     form.render(fieldsEl, s.fields);
+    // таблице слов нужна вся ширина: предпросмотр на этом шаге прячем (он доступен кнопкой 👁)
+    el.querySelector('.am-ed')!.classList.toggle('am-wide', s.fields.some((f) => f.t === 'grid'));
     fieldsEl.classList.remove('am-in'); void fieldsEl.offsetWidth; fieldsEl.classList.add('am-in');
     drawPreview();
   }
