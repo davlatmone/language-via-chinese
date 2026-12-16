@@ -1,0 +1,1558 @@
+{
+  "id": "lesson-03",
+  "slug": "lesson-3",
+  "number": 3,
+  "status": "ready",
+  "hz": "數字",
+  "title": {
+    "ru": "Урок 3. Числа и время",
+    "en": "Lesson 3. Numbers and time",
+    "zh": "第3课 · 数字与时间",
+    "uz": "3-dars. Sonlar va vaqt",
+    "tg": "Дарси 3. Рақамҳо ва вақт"
+  },
+  "subtitle": {
+    "ru": "Две системы чисел, часы, возраст и цены. 21 слово, 3 грамматические темы, текст и диалог.",
+    "en": "Two number systems, telling time, age and prices. 21 words, 3 grammar points, a text and a dialogue.",
+    "zh": "两套数字、钟点、年龄和价钱。21个单词、3个语法、课文和对话。",
+    "uz": "Ikki xil sonlar, soat, yosh va narx. 21 soʻz, 3 grammatik mavzu, matn va dialog.",
+    "tg": "Ду низоми рақамҳо, соат, син ва нарх. 21 калима, 3 мавзӯи грамматикӣ, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 2 и звуки",
+      "en": "Review of lesson 2 and sounds",
+      "zh": "复习第2课 · 发音规律",
+      "uz": "2-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 2 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: числа, время, 에",
+      "en": "Grammar: numbers, time, 에",
+      "zh": "语法：数字、时间、에",
+      "uz": "Grammatika: sonlar, vaqt, 에",
+      "tg": "Грамматика: рақамҳо, вақт, 에"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 2: выберите правильную фразу о семье. Потом новые правила звуков: zh-, ch-, sh-, w- и r-.",
+      "en": "Recall lesson 2: pick the correct sentence about family. Then new sound rules: zh-, ch-, sh-, w- and r-.",
+      "zh": "复习第2课：选出关于家人的正确句子。再学新规律：zh、ch、sh、w、r。",
+      "uz": "2-darsni eslang: toʻgʻri gapni tanlang. Keyin yangi tovush qoidalari.",
+      "tg": "Дарси 2-ро ёд кунед: ҷумлаи дурустро интихоб кунед. Баъд қоидаҳои нав."
+    },
+    "words": {
+      "ru": "21 слово о времени и счёте. Сами числа — в грамматике: там их удобнее учить системой.",
+      "en": "21 words about time and counting. The numbers themselves are in the grammar block, where they’re easier to learn as a system.",
+      "zh": "21个关于时间和计数的词。数字本身放在语法部分，成体系地学更容易。",
+      "uz": "Vaqt va sanash haqida 21 soʻz. Sonlarning oʻzi — grammatikada.",
+      "tg": "21 калима дар бораи вақт ва шумориш. Худи рақамҳо — дар грамматика."
+    },
+    "gram": {
+      "ru": "В корейском две системы чисел. Главное — знать, какую когда брать.",
+      "en": "Korean has two number systems. The key is knowing which one to use when.",
+      "zh": "韩语有两套数字，关键是知道什么时候用哪一套。",
+      "uz": "Koreys tilida ikki xil son bor. Asosiysi — qaysi birini qachon ishlatish.",
+      "tg": "Дар кореягӣ ду низоми рақам ҳаст. Муҳим — кай кадомашро истифода бурдан."
+    },
+    "text": {
+      "ru": "У Ли Вэя день рождения. Слушайте каждую фразу и следите, какие числа где стоят.",
+      "en": "It’s Li Wei’s birthday. Listen to each line and notice which numbers are used where.",
+      "zh": "今天是李伟的生日。逐句听，注意每处用的是哪套数字。",
+      "uz": "Li Veyning tugʻilgan kuni. Har bir gapni tinglang.",
+      "tg": "Зодрӯзи Ли Вей. Ҳар ҷумларо гӯш кунед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун спрашивает время, а Ли Вэй приглашает его на день рождения. Послушайте, затем сыграйте роль.",
+      "en": "Minjun asks the time, and Li Wei invites him to a birthday party. Listen, then play a role.",
+      "zh": "民俊问时间，李伟邀请他参加生日派对。先听，再选一个角色。",
+      "uz": "Minjun vaqtni soʻraydi, Li Vey uni tugʻilgan kunga taklif qiladi.",
+      "tg": "Минҷун вақтро мепурсад, Ли Вей ӯро ба зодрӯз даъват мекунад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days makes the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Это моя младшая сестра.»",
+        "en": "“This is my younger sister.”",
+        "zh": "“这是我妹妹。”",
+        "uz": "«Bu mening singlim.»",
+        "tg": "«Ин хоҳари хурдиам.»"
+      },
+      "options": [
+        "제 여동생이에요.",
+        "저 여동생이에요.",
+        "제 여동생예요."
+      ],
+      "answer": "제 여동생이에요.",
+      "why": {
+        "ru": "«мой» — 제; 생 — согласная → 이에요",
+        "en": "“my” is 제; 생 → 이에요",
+        "zh": "“我的”＝제；생 有收音 → 이에요",
+        "uz": "«mening» — 제",
+        "tg": "«аз ман» — 제"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Мужчина: «У меня есть старший брат.»",
+        "en": "A man: “I have an older brother.”",
+        "zh": "男性说：“我有哥哥。”",
+        "uz": "Erkak: «Akam bor.»",
+        "tg": "Мард: «Бародари калон дорам.»"
+      },
+      "options": [
+        "저는 형이 있어요.",
+        "저는 오빠가 있어요.",
+        "저는 형가 있어요."
+      ],
+      "answer": "저는 형이 있어요.",
+      "why": {
+        "ru": "мужчина говорит 형; 형 — согласная → 이",
+        "en": "a man says 형; 형 → 이",
+        "zh": "男性说 형；형 有收音 → 이",
+        "uz": "erkak — 형",
+        "tg": "мард — 형"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Отец и мать» (с 와/과)",
+        "en": "“Father and mother” (with 와/과)",
+        "zh": "“爸爸和妈妈”（用 와/과）",
+        "uz": "«Ota va ona» (와/과)",
+        "tg": "«Падар ва модар» (와/과)"
+      },
+      "options": [
+        "아버지와 어머니",
+        "아버지과 어머니",
+        "아버지의 어머니"
+      ],
+      "answer": "아버지와 어머니",
+      "why": {
+        "ru": "지 — гласная → 와",
+        "en": "지 ends in a vowel → 와",
+        "zh": "지 无收音 → 와",
+        "uz": "지 — unli → 와",
+        "tg": "지 — садонок → 와"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«У Ли Вэя нет фотографии.»",
+        "en": "“Li Wei doesn’t have a photo.”",
+        "zh": "“李伟没有照片。”",
+        "uz": "«Li Veyda surat yoʻq.»",
+        "tg": "«Ли Вей акс надорад.»"
+      },
+      "options": [
+        "리웨이 씨는 사진이 없어요.",
+        "리웨이 씨는 사진가 없어요.",
+        "리웨이 씨는 사진이 아니에요."
+      ],
+      "answer": "리웨이 씨는 사진이 없어요."
+    },
+    {
+      "prompt": {
+        "ru": "«Кто это?»",
+        "en": "“Who is it?”",
+        "zh": "“是谁？”",
+        "uz": "«Bu kim?»",
+        "tg": "«Ин кист?»"
+      },
+      "options": [
+        "누구예요?",
+        "뭐예요?",
+        "누구이에요?"
+      ],
+      "answer": "누구예요?"
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "zh-, ch-, sh- → ㅈ, ㅊ, ㅅ",
+      "examples": [
+        {
+          "hanja": "時",
+          "pinyin": "shí",
+          "hangul": "시"
+        },
+        {
+          "hanja": "數",
+          "pinyin": "shù",
+          "hangul": "수"
+        }
+      ]
+    },
+    {
+      "rule": "w- (из m-) → ㅁ",
+      "examples": [
+        {
+          "hanja": "萬",
+          "pinyin": "wàn",
+          "hangul": "만"
+        },
+        {
+          "hanja": "文",
+          "pinyin": "wén",
+          "hangul": "문"
+        }
+      ]
+    },
+    {
+      "rule": "r- → ㅇ",
+      "examples": [
+        {
+          "hanja": "日",
+          "pinyin": "rì",
+          "hangul": "일"
+        },
+        {
+          "hanja": "二",
+          "pinyin": "èr",
+          "hangul": "이"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "四",
+      "pinyin": "sì",
+      "answer": "사",
+      "options": [
+        "사",
+        "시",
+        "수"
+      ]
+    },
+    {
+      "hanja": "七",
+      "pinyin": "qī",
+      "answer": "칠",
+      "options": [
+        "치",
+        "칠",
+        "기"
+      ]
+    },
+    {
+      "hanja": "九",
+      "pinyin": "jiǔ",
+      "answer": "구",
+      "options": [
+        "주",
+        "구",
+        "추"
+      ]
+    },
+    {
+      "hanja": "萬",
+      "pinyin": "wàn",
+      "answer": "만",
+      "options": [
+        "완",
+        "만",
+        "반"
+      ]
+    },
+    {
+      "hanja": "時",
+      "pinyin": "shí",
+      "answer": "시",
+      "options": [
+        "시",
+        "지",
+        "히"
+      ]
+    },
+    {
+      "hanja": "分",
+      "pinyin": "fēn",
+      "answer": "분",
+      "options": [
+        "펀",
+        "분",
+        "훈"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "숫자",
+      "rom": "sutja",
+      "trad": "數字",
+      "simp": "数字",
+      "pinyin": "shùzì",
+      "meaning": {
+        "ru": "цифра, число",
+        "en": "number, digit",
+        "zh": "数字",
+        "uz": "raqam, son",
+        "tg": "рақам, адад"
+      },
+      "note": {
+        "ru": "читается [숟짜]",
+        "en": "pronounced [숟짜]",
+        "zh": "读作 [숟짜]",
+        "uz": "[숟짜] deb oʻqiladi",
+        "tg": "[숟짜] хонда мешавад"
+      }
+    },
+    {
+      "ko": "시간",
+      "rom": "sigan",
+      "trad": "時間",
+      "simp": "时间",
+      "pinyin": "shíjiān",
+      "meaning": {
+        "ru": "время; час (длительность)",
+        "en": "time; hour (duration)",
+        "zh": "时间；小时",
+        "uz": "vaqt; soat (davomiylik)",
+        "tg": "вақт; соат (давомот)"
+      },
+      "warning": {
+        "ru": "в кор. ещё и «час» как длительность: 두 시간 — два часа (两个小时)",
+        "en": "In Korean also “hour” as a length of time: 두 시간 = two hours (两个小时)",
+        "zh": "韩语还表示“小时”：두 시간＝两个小时",
+        "uz": "koreyschada «soat» ham: 두 시간 — ikki soat",
+        "tg": "дар кореягӣ «соат» ҳам: 두 시간 — ду соат"
+      }
+    },
+    {
+      "ko": "시",
+      "rom": "si",
+      "trad": "時",
+      "simp": "时",
+      "pinyin": "shí",
+      "meaning": {
+        "ru": "час (на часах)",
+        "en": "o’clock",
+        "zh": "点（钟点）",
+        "uz": "soat (vaqt)",
+        "tg": "соат (вақт)"
+      },
+      "note": {
+        "ru": "세 시 — три часа (三点)",
+        "en": "세 시 = three o’clock (三点)",
+        "zh": "세 시＝三点",
+        "uz": "세 시 — soat uch",
+        "tg": "세 시 — соати се"
+      }
+    },
+    {
+      "ko": "분",
+      "rom": "bun",
+      "trad": "分",
+      "simp": "分",
+      "pinyin": "fēn",
+      "meaning": {
+        "ru": "минута",
+        "en": "minute",
+        "zh": "分（钟）",
+        "uz": "daqiqa",
+        "tg": "дақиқа"
+      }
+    },
+    {
+      "ko": "반",
+      "rom": "ban",
+      "trad": "半",
+      "simp": "半",
+      "pinyin": "bàn",
+      "meaning": {
+        "ru": "половина",
+        "en": "half",
+        "zh": "半",
+        "uz": "yarim",
+        "tg": "ним"
+      },
+      "note": {
+        "ru": "세 시 반 — 3:30 (三点半)",
+        "en": "세 시 반 = 3:30 (三点半)",
+        "zh": "세 시 반＝三点半",
+        "uz": "세 시 반 — 3:30",
+        "tg": "세 시 반 — 3:30"
+      }
+    },
+    {
+      "ko": "지금",
+      "rom": "jigeum",
+      "trad": "只今",
+      "simp": "只今",
+      "pinyin": "zhǐjīn",
+      "meaning": {
+        "ru": "сейчас",
+        "en": "now",
+        "zh": "现在",
+        "uz": "hozir",
+        "tg": "ҳозир"
+      },
+      "warning": {
+        "ru": "в кит. 只今 — устаревшее «ныне»; «сейчас» — 现在",
+        "en": "In Chinese 只今 is archaic; “now” is 现在",
+        "zh": "中文“只今”是古语，现在说“现在”",
+        "uz": "xitoychada eskirgan; «hozir» — 现在",
+        "tg": "дар чинӣ кӯҳна; «ҳозир» — 现在"
+      }
+    },
+    {
+      "ko": "오늘",
+      "rom": "oneul",
+      "meaning": {
+        "ru": "сегодня",
+        "en": "today",
+        "zh": "今天",
+        "uz": "bugun",
+        "tg": "имрӯз"
+      }
+    },
+    {
+      "ko": "내일",
+      "rom": "naeil",
+      "trad": "來日",
+      "simp": "来日",
+      "pinyin": "láirì",
+      "meaning": {
+        "ru": "завтра",
+        "en": "tomorrow",
+        "zh": "明天",
+        "uz": "ertaga",
+        "tg": "фардо"
+      },
+      "warning": {
+        "ru": "в кит. 来日 — «грядущие дни»; «завтра» — 明天",
+        "en": "In Chinese 来日 means “days to come”; “tomorrow” is 明天",
+        "zh": "中文“来日”指将来的日子，“明天”才是 내일",
+        "uz": "xitoychada «kelajak kunlar»; «ertaga» — 明天",
+        "tg": "дар чинӣ «рӯзҳои оянда»; «фардо» — 明天"
+      }
+    },
+    {
+      "ko": "어제",
+      "rom": "eoje",
+      "meaning": {
+        "ru": "вчера",
+        "en": "yesterday",
+        "zh": "昨天",
+        "uz": "kecha",
+        "tg": "дирӯз"
+      }
+    },
+    {
+      "ko": "오전",
+      "rom": "ojeon",
+      "trad": "午前",
+      "simp": "午前",
+      "pinyin": "wǔqián",
+      "meaning": {
+        "ru": "до полудня (AM)",
+        "en": "morning, a.m.",
+        "zh": "上午",
+        "uz": "tushgacha (AM)",
+        "tg": "то нисфирӯзӣ (AM)"
+      },
+      "note": {
+        "ru": "в кит. чаще 上午",
+        "en": "Chinese usually says 上午",
+        "zh": "中文常说“上午”",
+        "uz": "xitoychada 上午",
+        "tg": "дар чинӣ 上午"
+      }
+    },
+    {
+      "ko": "오후",
+      "rom": "ohu",
+      "trad": "午後",
+      "simp": "午后",
+      "pinyin": "wǔhòu",
+      "meaning": {
+        "ru": "после полудня (PM)",
+        "en": "afternoon, p.m.",
+        "zh": "下午",
+        "uz": "tushdan keyin (PM)",
+        "tg": "баъд аз нисфирӯзӣ (PM)"
+      }
+    },
+    {
+      "ko": "매일",
+      "rom": "maeil",
+      "trad": "每日",
+      "simp": "每日",
+      "pinyin": "měirì",
+      "meaning": {
+        "ru": "каждый день",
+        "en": "every day",
+        "zh": "每天",
+        "uz": "har kuni",
+        "tg": "ҳар рӯз"
+      }
+    },
+    {
+      "ko": "생일",
+      "rom": "saengil",
+      "trad": "生日",
+      "simp": "生日",
+      "pinyin": "shēngrì",
+      "meaning": {
+        "ru": "день рождения",
+        "en": "birthday",
+        "zh": "生日",
+        "uz": "tugʻilgan kun",
+        "tg": "зодрӯз"
+      }
+    },
+    {
+      "ko": "축하",
+      "rom": "chukha",
+      "trad": "祝賀",
+      "simp": "祝贺",
+      "pinyin": "zhùhè",
+      "meaning": {
+        "ru": "поздравление",
+        "en": "congratulations",
+        "zh": "祝贺",
+        "uz": "tabrik",
+        "tg": "табрик"
+      },
+      "note": {
+        "ru": "생일 축하해요! — с днём рождения!",
+        "en": "생일 축하해요! = Happy birthday!",
+        "zh": "생일 축하해요!＝生日快乐！",
+        "uz": "생일 축하해요! — tugʻilgan kuningiz bilan!",
+        "tg": "생일 축하해요! — зодрӯз муборак!"
+      }
+    },
+    {
+      "ko": "수업",
+      "rom": "sueop",
+      "trad": "授業",
+      "simp": "授业",
+      "pinyin": "shòuyè",
+      "meaning": {
+        "ru": "урок, занятие",
+        "en": "class, lesson",
+        "zh": "课",
+        "uz": "dars, mashgʻulot",
+        "tg": "дарс, машғулот"
+      },
+      "warning": {
+        "ru": "в кит. 授业 — книжное «обучать»; «урок» — 课",
+        "en": "In Chinese 授业 is literary “to teach”; a class is 课",
+        "zh": "中文“授业”是书面语“传授学业”，上课的“课”才是 수업",
+        "uz": "xitoychada kitobiy «oʻqitmoq»; dars — 课",
+        "tg": "дар чинӣ китобӣ «таълим додан»; дарс — 课"
+      }
+    },
+    {
+      "ko": "전화번호",
+      "rom": "jeonhwabeonho",
+      "trad": "電話番號",
+      "simp": "电话番号",
+      "pinyin": "diànhuà fānhào",
+      "meaning": {
+        "ru": "номер телефона",
+        "en": "phone number",
+        "zh": "电话号码",
+        "uz": "telefon raqami",
+        "tg": "рақами телефон"
+      },
+      "warning": {
+        "ru": "«номер» по-кор. 番號 (번호), а не 号码",
+        "en": "Korean uses 番號 (번호) for “number”, not 号码",
+        "zh": "韩语的“号码”是 番號（번호）",
+        "uz": "koreyscha «raqam» — 番號",
+        "tg": "«рақам» ба кореягӣ — 番號"
+      }
+    },
+    {
+      "ko": "몇",
+      "rom": "myeot",
+      "meaning": {
+        "ru": "сколько; который",
+        "en": "how many; what (number)",
+        "zh": "几",
+        "uz": "nechta; nechanchi",
+        "tg": "чанд; чандум"
+      },
+      "note": {
+        "ru": "몇 시예요? — который час? 몇 살이에요? — сколько лет?",
+        "en": "몇 시예요? = What time is it? 몇 살이에요? = How old are you?",
+        "zh": "몇 시예요?＝几点？몇 살이에요?＝几岁？",
+        "uz": "몇 시예요? — soat necha?",
+        "tg": "몇 시예요? — соат чанд?"
+      }
+    },
+    {
+      "ko": "살",
+      "rom": "sal",
+      "meaning": {
+        "ru": "год (о возрасте)",
+        "en": "years old",
+        "zh": "岁",
+        "uz": "yosh",
+        "tg": "сола"
+      },
+      "note": {
+        "ru": "только с исконными числами: 스무 살",
+        "en": "only with native numbers: 스무 살",
+        "zh": "只和固有词数字连用：스무 살",
+        "uz": "faqat koreyscha sonlar bilan",
+        "tg": "танҳо бо рақамҳои аслӣ"
+      }
+    },
+    {
+      "ko": "원",
+      "rom": "won",
+      "trad": "圓",
+      "simp": "圆",
+      "pinyin": "yuán",
+      "meaning": {
+        "ru": "вона (₩)",
+        "en": "won (₩)",
+        "zh": "韩元",
+        "uz": "von (₩)",
+        "tg": "вон (₩)"
+      },
+      "note": {
+        "ru": "пишется только хангылем; исторически 圓 — тот же иероглиф, что 元 и 円",
+        "en": "written only in Hangul; historically 圓, like 元 and 円",
+        "zh": "只用韩文写；历史上就是“圓”，与“元、円”同源",
+        "uz": "faqat hangulda yoziladi",
+        "tg": "танҳо бо хангул навишта мешавад"
+      }
+    },
+    {
+      "ko": "개",
+      "rom": "gae",
+      "trad": "個",
+      "simp": "个",
+      "pinyin": "gè",
+      "meaning": {
+        "ru": "штука (счётное слово)",
+        "en": "piece (counter)",
+        "zh": "个（量词）",
+        "uz": "dona (hisob soʻzi)",
+        "tg": "дона (калимаи шумор)"
+      },
+      "note": {
+        "ru": "하나 → 한 개",
+        "en": "하나 → 한 개",
+        "zh": "하나 → 한 개",
+        "uz": "하나 → 한 개",
+        "tg": "하나 → 한 개"
+      }
+    },
+    {
+      "ko": "명",
+      "rom": "myeong",
+      "trad": "名",
+      "simp": "名",
+      "pinyin": "míng",
+      "meaning": {
+        "ru": "человек (счётное слово)",
+        "en": "person (counter)",
+        "zh": "名、个（人）",
+        "uz": "kishi (hisob soʻzi)",
+        "tg": "нафар"
+      },
+      "note": {
+        "ru": "두 명 — два человека",
+        "en": "두 명 = two people",
+        "zh": "두 명＝两个人",
+        "uz": "두 명 — ikki kishi",
+        "tg": "두 명 — ду нафар"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. Сино-корейские числа: 일, 이, 삼…",
+          "en": "1. Sino-Korean numbers: 일, 이, 삼…",
+          "zh": "1. 汉字词数字：일、이、삼……",
+          "uz": "1. Xitoy-koreys sonlari: 일, 이, 삼…",
+          "tg": "1. Рақамҳои чинӣ-кореягӣ: 일, 이, 삼…"
+        },
+        "body": {
+          "ru": "일 1, 이 2, 삼 3, 사 4, 오 5, 육 6, 칠 7, 팔 8, 구 9, 십 10, 백 100, 천 1000, 만 10 000. Ими называют минуты, деньги, номера телефонов и даты: 삼십 분, 오천 원. Составные числа складываются как кубики: 십일 11, 이십 20, 삼백 300. 10 000 — просто 만, без 일. Ноль в номерах телефона — 공.",
+          "en": "일 1, 이 2, 삼 3, 사 4, 오 5, 육 6, 칠 7, 팔 8, 구 9, 십 10, 백 100, 천 1000, 만 10,000. They are used for minutes, money, phone numbers and dates: 삼십 분, 오천 원. Bigger numbers are built like blocks: 십일 11, 이십 20, 삼백 300. 10,000 is just 만, without 일. Zero in phone numbers is 공.",
+          "zh": "일1、이2、삼3、사4、오5、육6、칠7、팔8、구9、십10、백100、천1000、만10000。用于分钟、钱、电话号码和日期：삼십 분、오천 원。组合方法：십일11、이십20、삼백300。一万直接说 만，不加 일。电话号码里的“0”读 공。",
+          "uz": "일 1, 이 2, 삼 3 … 십 10, 백 100, 천 1000, 만 10 000. Daqiqa, pul, telefon raqami va sanalar uchun: 삼십 분, 오천 원.",
+          "tg": "일 1, 이 2, 삼 3 … 십 10, 백 100, 천 1000, 만 10 000. Барои дақиқа, пул, рақами телефон ва сана: 삼십 분, 오천 원."
+        },
+        "via": {
+          "ru": "Вы их уже знаете: 一二三 → 일 이 삼. Счёт строится так же, как в китайском, и крупные числа так же делятся по четыре знака: 一万 → 만, 十万 → 십만. А ноль 공 — это 空.",
+          "en": "You already know them: 一二三 → 일 이 삼. Counting works as in Chinese, and big numbers are grouped by four digits too: 一万 → 만, 十万 → 십만. Zero 공 is 空.",
+          "zh": "你已经会了：一二三 → 일 이 삼。组合方式和中文一样，大数也按四位分节：一万 → 만，十万 → 십만。零读 공，就是“空”。",
+          "uz": "Siz ularni bilasiz: 一二三 → 일 이 삼. 一万 → 만. Nol 공 — bu 空.",
+          "tg": "Шумо онҳоро медонед: 一二三 → 일 이 삼. 一万 → 만. Сифр 공 — ин 空."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. Исконные числа: 하나, 둘, 셋…",
+          "en": "2. Native Korean numbers: 하나, 둘, 셋…",
+          "zh": "2. 固有词数字：하나、둘、셋……",
+          "uz": "2. Koreyscha sonlar: 하나, 둘, 셋…",
+          "tg": "2. Рақамҳои аслии кореягӣ: 하나, 둘, 셋…"
+        },
+        "body": {
+          "ru": "하나 1, 둘 2, 셋 3, 넷 4, 다섯 5, 여섯 6, 일곱 7, 여덟 8, 아홉 9, 열 10, 스물 20. Ими считают предметы и людей, называют часы и возраст. Перед счётным словом 1–4 и 20 укорачиваются: 한 개, 두 명, 세 시, 네 살, 스무 살. Предмет ставится первым: 학생 두 명 — два студента.",
+          "en": "하나 1, 둘 2, 셋 3, 넷 4, 다섯 5, 여섯 6, 일곱 7, 여덟 8, 아홉 9, 열 10, 스물 20. They count things and people, and give hours and age. Before a counter, 1–4 and 20 get shorter: 한 개, 두 명, 세 시, 네 살, 스무 살. The noun comes first: 학생 두 명 = two students.",
+          "zh": "하나1、둘2、셋3、넷4、다섯5、여섯6、일곱7、여덟8、아홉9、열10、스물20。用来数东西和人、说钟点和年龄。在量词前，1–4 和 20 要变短：한 개、두 명、세 시、네 살、스무 살。名词放在前面：학생 두 명＝两个学生。",
+          "uz": "하나 1, 둘 2, 셋 3, 넷 4, 다섯 5 … 열 10, 스물 20. Narsalar, odamlar, soat va yosh uchun. Hisob soʻzidan oldin: 한 개, 두 명, 세 시, 네 살, 스무 살.",
+          "tg": "하나 1, 둘 2, 셋 3, 넷 4, 다섯 5 … 열 10, 스물 20. Барои чизҳо, одамон, соат ва син. Пеш аз калимаи шумор: 한 개, 두 명, 세 시, 네 살, 스무 살."
+        },
+        "via": {
+          "ru": "Похоже на 二 и 两: перед счётным словом китайцы говорят 两个, а не 二个. Корейцы в таких местах переключаются на исконные числа: 两个人 → 두 명.",
+          "en": "It’s like 二 vs 两: before a measure word Chinese says 两个, not 二个. Korean switches to native numbers in such places: 两个人 → 두 명.",
+          "zh": "就像“二”和“两”：量词前要说“两个”，不说“二个”。韩语在这种地方换用固有词数字：两个人 → 두 명。",
+          "uz": "二 va 两 ga oʻxshaydi: 两个人 → 두 명.",
+          "tg": "Ба 二 ва 两 монанд аст: 两个人 → 두 명."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. Время и 에 — «когда»",
+          "en": "3. Time and 에 — “when”",
+          "zh": "3. 时间和 에 ——“什么时候”",
+          "uz": "3. Vaqt va 에 — «qachon»",
+          "tg": "3. Вақт ва 에 — «кай»"
+        },
+        "body": {
+          "ru": "Часы — исконными числами, минуты — сино-корейскими: 두 시 십오 분 (2:15), 세 시 반 (3:30). Который час? — 몇 시예요? Когда что-то происходит, после времени ставим 에: 세 시에 수업이 있어요 — в три часа занятие. После 오늘, 내일, 어제, 지금 частица 에 не нужна.",
+          "en": "Hours use native numbers, minutes use Sino-Korean ones: 두 시 십오 분 (2:15), 세 시 반 (3:30). “What time is it?” is 몇 시예요? To say when something happens, add 에 after the time: 세 시에 수업이 있어요 = There’s a class at three. No 에 after 오늘, 내일, 어제, 지금.",
+          "zh": "钟点用固有词数字，分钟用汉字词数字：두 시 십오 분（2:15），세 시 반（3:30）。问“几点了？”说 몇 시예요?。表示“在某个时间”要在时间后加 에：세 시에 수업이 있어요＝三点有课。오늘、내일、어제、지금 后面不加 에。",
+          "uz": "Soat — koreyscha, daqiqa — xitoy-koreys sonlari: 두 시 십오 분. Qachon? — vaqtdan keyin 에: 세 시에. 오늘, 내일, 지금 dan keyin 에 kerak emas.",
+          "tg": "Соат — аслӣ, дақиқа — чинӣ-кореягӣ: 두 시 십오 분. Кай? — пас аз вақт 에: 세 시에. Пас аз 오늘, 내일, 지금 에 лозим нест."
+        },
+        "via": {
+          "ru": "В китайском время просто ставят в начало: 三点有课. В корейском к нему добавляют 에, а глагол уходит в конец: 세 시에 수업이 있어요.",
+          "en": "Chinese just puts the time first: 三点有课. Korean adds 에 to it and moves the verb to the end: 세 시에 수업이 있어요.",
+          "zh": "中文直接把时间放在前面：三点有课。韩语要加 에，动词放到最后：세 시에 수업이 있어요。",
+          "uz": "Xitoycha: 三点有课 → 세 시에 수업이 있어요.",
+          "tg": "Ба чинӣ: 三点有课 → 세 시에 수업이 있어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "일 이 삼 사 오",
+          "examples": "삼십 분 · 오십 원",
+          "label": {
+            "ru": "1–5",
+            "en": "1–5",
+            "zh": "1–5",
+            "uz": "1–5",
+            "tg": "1–5"
+          }
+        },
+        {
+          "form": "육 칠 팔 구 십",
+          "examples": "십일 (11) · 이십 (20)",
+          "label": {
+            "ru": "6–10",
+            "en": "6–10",
+            "zh": "6–10",
+            "uz": "6–10",
+            "tg": "6–10"
+          }
+        },
+        {
+          "form": "백 · 천 · 만",
+          "examples": "오천 원 · 삼만 원",
+          "label": {
+            "ru": "100 · 1000 · 10 000",
+            "en": "100 · 1,000 · 10,000",
+            "zh": "百 · 千 · 万",
+            "uz": "100 · 1000 · 10 000",
+            "tg": "100 · 1000 · 10 000"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "하나 → 한",
+          "examples": "한 개 · 한 시",
+          "label": {
+            "ru": "1",
+            "en": "1",
+            "zh": "1",
+            "uz": "1",
+            "tg": "1"
+          }
+        },
+        {
+          "form": "둘 → 두",
+          "examples": "두 명 · 두 시",
+          "label": {
+            "ru": "2",
+            "en": "2",
+            "zh": "2",
+            "uz": "2",
+            "tg": "2"
+          }
+        },
+        {
+          "form": "셋 → 세 · 넷 → 네",
+          "examples": "세 살 · 네 시",
+          "label": {
+            "ru": "3 · 4",
+            "en": "3 · 4",
+            "zh": "3 · 4",
+            "uz": "3 · 4",
+            "tg": "3 · 4"
+          }
+        },
+        {
+          "form": "스물 → 스무",
+          "examples": "스무 살 · 스물한 살",
+          "label": {
+            "ru": "20",
+            "en": "20",
+            "zh": "20",
+            "uz": "20",
+            "tg": "20"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "○ 시 ○ 분",
+          "examples": "두 시 십오 분 · 열 시 반",
+          "label": {
+            "ru": "часы — исконные, минуты — сино",
+            "en": "hours native, minutes Sino",
+            "zh": "钟点用固有词，分钟用汉字词",
+            "uz": "soat — koreyscha, daqiqa — xitoycha",
+            "tg": "соат — аслӣ, дақиқа — чинӣ"
+          }
+        },
+        {
+          "form": "время + 에",
+          "examples": "세 시에 · 오후에",
+          "label": {
+            "ru": "когда?",
+            "en": "when?",
+            "zh": "什么时候？",
+            "uz": "qachon?",
+            "tg": "кай?"
+          }
+        },
+        {
+          "form": "без 에",
+          "examples": "오늘 · 내일 · 지금",
+          "label": {
+            "ru": "эти слова — без 에",
+            "en": "these take no 에",
+            "zh": "这些词不加 에",
+            "uz": "bularga 에 kerak emas",
+            "tg": "инҳо бе 에"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "三点<mark>三十</mark>分",
+        "ko": "세 시 <mark>삼십</mark> 분",
+        "order": "三点 · 三十分 → 세 시 · 삼십 분"
+      },
+      "CMP2": {
+        "zh": "<mark>两个</mark>学生",
+        "ko": "학생 <mark>두 명</mark>",
+        "order": "两 · 个 · 学生 → 학생 · 두 · 명"
+      },
+      "CMP3": {
+        "zh": "<mark>三点</mark>有课。",
+        "ko": "<mark>세 시에</mark> 수업이 있어요.",
+        "order": "三点 · 有 · 课 → 세 시에 · 수업이 · 있어요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "지금 몇 시예요?",
+        "hanja": "<em>只今</em> 몇 <em>時</em>예요?",
+        "rom": "Jigeum myeot siyeyo?",
+        "tr": {
+          "ru": "Сколько сейчас времени?",
+          "en": "What time is it now?",
+          "zh": "现在几点？",
+          "uz": "Hozir soat necha?",
+          "tg": "Ҳозир соат чанд аст?"
+        }
+      },
+      {
+        "ko": "지금 세 시 반이에요.",
+        "hanja": "<em>只今</em> 세 <em>時</em> <em>半</em>이에요.",
+        "rom": "Jigeum se si banieyo.",
+        "tr": {
+          "ru": "Сейчас половина четвёртого.",
+          "en": "It’s half past three.",
+          "zh": "现在三点半。",
+          "uz": "Hozir soat uch yarim.",
+          "tg": "Ҳозир соат сеюним."
+        }
+      },
+      {
+        "ko": "수업은 오전 열 시에 있어요.",
+        "hanja": "<em>授業</em>은 <em>午前</em> 열 <em>時</em>에 있어요.",
+        "rom": "Sueobeun ojeon yeol sie isseoyo.",
+        "tr": {
+          "ru": "Занятие в 10 утра.",
+          "en": "The class is at 10 a.m.",
+          "zh": "上午十点有课。",
+          "uz": "Dars ertalab soat 10 da.",
+          "tg": "Дарс соати 10-и пагоҳӣ."
+        }
+      },
+      {
+        "ko": "저는 스물두 살이에요.",
+        "rom": "Jeoneun seumuldu sarieyo.",
+        "tr": {
+          "ru": "Мне 22 года.",
+          "en": "I’m 22 years old.",
+          "zh": "我二十二岁。",
+          "uz": "Men 22 yoshdaman.",
+          "tg": "Ман 22-сола ҳастам."
+        }
+      },
+      {
+        "ko": "학생이 다섯 명 있어요.",
+        "hanja": "<em>學生</em>이 다섯 <em>名</em> 있어요.",
+        "rom": "Haksaengi daseot myeong isseoyo.",
+        "tr": {
+          "ru": "Здесь пять студентов.",
+          "en": "There are five students.",
+          "zh": "有五个学生。",
+          "uz": "Beshta talaba bor.",
+          "tg": "Панҷ донишҷӯ ҳаст."
+        }
+      },
+      {
+        "ko": "이건 만 원이에요.",
+        "hanja": "이건 <em>萬</em> <em>圓</em>이에요.",
+        "rom": "Igeon man wonieyo.",
+        "tr": {
+          "ru": "Это стоит 10 000 вон.",
+          "en": "This is 10,000 won.",
+          "zh": "这个一万韩元。",
+          "uz": "Bu 10 000 von.",
+          "tg": "Ин 10 000 вон аст."
+        },
+        "note": {
+          "ru": "10 000 — 만, а не 일만",
+          "en": "10,000 is 만, not 일만",
+          "zh": "一万说 만，不说 일만",
+          "uz": "10 000 — 만",
+          "tg": "10 000 — 만"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "지금 __ 시예요. (3:00)",
+        "options": [
+          "세",
+          "삼"
+        ],
+        "answer": "세",
+        "why": {
+          "ru": "часы — исконные числа: 셋 → 세",
+          "en": "hours use native numbers: 셋 → 세",
+          "zh": "钟点用固有词：셋 → 세",
+          "uz": "soat — koreyscha: 셋 → 세",
+          "tg": "соат — аслӣ: 셋 → 세"
+        }
+      },
+      {
+        "question": "두 시 __ 분이에요. (2:30)",
+        "options": [
+          "삼십",
+          "서른"
+        ],
+        "answer": "삼십",
+        "why": {
+          "ru": "минуты — сино-корейские",
+          "en": "minutes are Sino-Korean",
+          "zh": "分钟用汉字词数字",
+          "uz": "daqiqa — xitoy-koreyscha",
+          "tg": "дақиқа — чинӣ-кореягӣ"
+        }
+      },
+      {
+        "question": "학생이 __ 명 있어요. (2)",
+        "options": [
+          "두",
+          "이",
+          "둘"
+        ],
+        "answer": "두",
+        "why": {
+          "ru": "людей считают исконными: 둘 → 두",
+          "en": "people are counted with native numbers: 둘 → 두",
+          "zh": "数人用固有词：둘 → 두",
+          "uz": "odamlar koreyscha sanaladi: 둘 → 두",
+          "tg": "одамон бо рақамҳои аслӣ: 둘 → 두"
+        }
+      },
+      {
+        "question": "저는 스물__ 살이에요. (21)",
+        "options": [
+          "한",
+          "일",
+          "하나"
+        ],
+        "answer": "한",
+        "why": {
+          "ru": "возраст — исконные: 스물한 살",
+          "en": "age uses native numbers: 스물한 살",
+          "zh": "年龄用固有词：스물한 살",
+          "uz": "yosh — koreyscha: 스물한 살",
+          "tg": "син — аслӣ: 스물한 살"
+        }
+      },
+      {
+        "question": "이건 오천 __이에요. (₩5000)",
+        "options": [
+          "원",
+          "개",
+          "명"
+        ],
+        "answer": "원",
+        "why": {
+          "ru": "деньги — 원",
+          "en": "money is counted in 원",
+          "zh": "钱用 원",
+          "uz": "pul — 원",
+          "tg": "пул — 원"
+        }
+      },
+      {
+        "question": "수업은 오후 두 시__ 있어요.",
+        "options": [
+          "에",
+          "는",
+          "가"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "когда происходит → время + 에",
+          "en": "when it happens → time + 에",
+          "zh": "表示时间点 → 加 에",
+          "uz": "qachon → vaqt + 에",
+          "tg": "кай → вақт + 에"
+        }
+      },
+      {
+        "question": "__ 수업이 있어요?",
+        "options": [
+          "내일",
+          "내일에"
+        ],
+        "answer": "내일",
+        "why": {
+          "ru": "после 내일, 오늘, 어제 частица 에 не нужна",
+          "en": "내일, 오늘, 어제 take no 에",
+          "zh": "내일、오늘、어제 后面不加 에",
+          "uz": "내일 dan keyin 에 kerak emas",
+          "tg": "пас аз 내일 에 лозим нест"
+        },
+        "hint": {
+          "ru": "завтра",
+          "en": "tomorrow",
+          "zh": "明天",
+          "uz": "ertaga",
+          "tg": "фардо"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "오늘은 제 생일이에요!",
+      "hanja": "오늘은 제 <em>生日</em>이에요!",
+      "rom": "Oneureun je saengirieyo!",
+      "tr": {
+        "ru": "Сегодня мой день рождения!",
+        "en": "Today is my birthday!",
+        "zh": "今天是我的生日！",
+        "uz": "Bugun mening tugʻilgan kunim!",
+        "tg": "Имрӯз зодрӯзи ман аст!"
+      }
+    },
+    {
+      "ko": "저는 이제 스물두 살이에요.",
+      "rom": "Jeoneun ije seumuldu sarieyo.",
+      "tr": {
+        "ru": "Теперь мне двадцать два.",
+        "en": "Now I’m twenty-two.",
+        "zh": "我现在二十二岁了。",
+        "uz": "Endi men 22 yoshdaman.",
+        "tg": "Акнун ман 22-сола ҳастам."
+      },
+      "note": {
+        "ru": "이제 — «теперь»",
+        "en": "이제 = “now, from now on”",
+        "zh": "이제＝“现在、从此”",
+        "uz": "이제 — «endi»",
+        "tg": "이제 — «акнун»"
+      }
+    },
+    {
+      "ko": "지금은 오전 아홉 시 반이에요.",
+      "hanja": "<em>只今</em>은 <em>午前</em> 아홉 <em>時</em> <em>半</em>이에요.",
+      "rom": "Jigeumeun ojeon ahop si banieyo.",
+      "tr": {
+        "ru": "Сейчас половина десятого утра.",
+        "en": "It’s 9:30 in the morning.",
+        "zh": "现在是上午九点半。",
+        "uz": "Hozir ertalab soat 9:30.",
+        "tg": "Ҳозир соати 9:30-и пагоҳӣ."
+      }
+    },
+    {
+      "ko": "오늘 수업은 열 시에 있어요.",
+      "hanja": "오늘 <em>授業</em>은 열 <em>時</em>에 있어요.",
+      "rom": "Oneul sueobeun yeol sie isseoyo.",
+      "tr": {
+        "ru": "Сегодня занятие в десять.",
+        "en": "Today’s class is at ten.",
+        "zh": "今天的课在十点。",
+        "uz": "Bugungi dars soat oʻnda.",
+        "tg": "Дарси имрӯз соати даҳ аст."
+      }
+    },
+    {
+      "ko": "수업은 두 시간이에요.",
+      "hanja": "<em>授業</em>은 두 <em>時間</em>이에요.",
+      "rom": "Sueobeun du siganieyo.",
+      "tr": {
+        "ru": "Занятие длится два часа.",
+        "en": "The class is two hours long.",
+        "zh": "课上两个小时。",
+        "uz": "Dars ikki soat davom etadi.",
+        "tg": "Дарс ду соат давом мекунад."
+      }
+    },
+    {
+      "ko": "저녁 일곱 시에 생일 파티가 있어요.",
+      "hanja": "저녁 일곱 <em>時</em>에 <em>生日</em> 파티가 있어요.",
+      "rom": "Jeonyeok ilgop sie saengil patiga isseoyo.",
+      "tr": {
+        "ru": "В семь вечера будет вечеринка.",
+        "en": "There’s a birthday party at 7 p.m.",
+        "zh": "晚上七点有生日派对。",
+        "uz": "Kechqurun soat yettida bazm bor.",
+        "tg": "Соати ҳафти бегоҳ зиёфат аст."
+      },
+      "note": {
+        "ru": "저녁 — вечер; 파티 — вечеринка (party)",
+        "en": "저녁 = evening; 파티 = party",
+        "zh": "저녁＝晚上；파티＝派对",
+        "uz": "저녁 — kechqurun; 파티 — bazm",
+        "tg": "저녁 — бегоҳ; 파티 — зиёфат"
+      }
+    },
+    {
+      "ko": "친구 여섯 명이 와요.",
+      "hanja": "<em>親舊</em> 여섯 <em>名</em>이 와요.",
+      "rom": "Chingu yeoseot myeongi wayo.",
+      "tr": {
+        "ru": "Придут шесть друзей.",
+        "en": "Six friends are coming.",
+        "zh": "有六个朋友要来。",
+        "uz": "Olti doʻstim keladi.",
+        "tg": "Шаш дӯстам меоянд."
+      },
+      "note": {
+        "ru": "와요 — «приходят»; глаголы подробно — в уроках 4–5",
+        "en": "와요 = “come”; verbs are covered in lessons 4–5",
+        "zh": "와요＝“来”；动词在第4–5课详细讲",
+        "uz": "와요 — «keladi»",
+        "tg": "와요 — «меояд»"
+      }
+    },
+    {
+      "ko": "케이크는 삼만 원이에요.",
+      "hanja": "케이크는 <em>三萬</em> <em>圓</em>이에요.",
+      "rom": "Keikeuneun samman wonieyo.",
+      "tr": {
+        "ru": "Торт стоит 30 000 вон.",
+        "en": "The cake costs 30,000 won.",
+        "zh": "蛋糕三万韩元。",
+        "uz": "Tort 30 000 von.",
+        "tg": "Торт 30 000 вон."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 지금 몇 시예요?",
+        "hanja": "리웨이 <em>氏</em>, <em>只今</em> 몇 <em>時</em>예요?",
+        "rom": "Riwei ssi, jigeum myeot siyeyo?",
+        "tr": {
+          "ru": "Ли Вэй, который час?",
+          "en": "Li Wei, what time is it?",
+          "zh": "李伟，现在几点？",
+          "uz": "Li Vey, soat necha?",
+          "tg": "Ли Вей, соат чанд?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "열 시 오 분이에요.",
+        "hanja": "열 <em>時</em> <em>五</em> <em>分</em>이에요.",
+        "rom": "Yeol si o bunieyo.",
+        "tr": {
+          "ru": "Десять ноль пять.",
+          "en": "It’s five past ten.",
+          "zh": "十点零五分。",
+          "uz": "Oʻn besh daqiqa oʻtdi.",
+          "tg": "Даҳу панҷ дақиқа."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "수업이 몇 시에 있어요?",
+        "hanja": "<em>授業</em>이 몇 <em>時</em>에 있어요?",
+        "rom": "Sueobi myeot sie isseoyo?",
+        "tr": {
+          "ru": "Во сколько у вас занятие?",
+          "en": "What time is your class?",
+          "zh": "你几点有课？",
+          "uz": "Darsingiz soat nechada?",
+          "tg": "Дарсатон соати чанд аст?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "열한 시에 있어요. 그런데 민준 씨, 오늘 저녁에 시간 있어요?",
+        "hanja": "열한 <em>時</em>에 있어요. 그런데 민준 <em>氏</em>, 오늘 저녁에 <em>時間</em> 있어요?",
+        "rom": "Yeolhan sie isseoyo. Geureonde Minjun ssi, oneul jeonyeoge sigan isseoyo?",
+        "tr": {
+          "ru": "В одиннадцать. Кстати, Минджун, вы сегодня вечером свободны?",
+          "en": "At eleven. By the way, Minjun, are you free this evening?",
+          "zh": "十一点。对了，民俊，你今天晚上有空吗？",
+          "uz": "Soat oʻn birda. Aytgancha, bugun kechqurun boʻshmisiz?",
+          "tg": "Соати ёздаҳ. Воқеан, имшаб озодед?"
+        },
+        "note": {
+          "ru": "시간 있어요? — «есть время?» = «свободны?»; 그런데 — «кстати»",
+          "en": "시간 있어요? = “Do you have time?” = “Are you free?”; 그런데 = “by the way”",
+          "zh": "시간 있어요?＝有空吗？그런데＝对了、不过",
+          "uz": "시간 있어요? — boʻshmisiz?",
+          "tg": "시간 있어요? — вақт доред?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 있어요. 왜요?",
+        "rom": "Ne, isseoyo. Waeyo?",
+        "tr": {
+          "ru": "Да, свободен. А что?",
+          "en": "Yes, I am. Why?",
+          "zh": "有啊。怎么了？",
+          "uz": "Ha, boʻshman. Nima edi?",
+          "tg": "Ҳа, озодам. Чӣ гап?"
+        },
+        "note": {
+          "ru": "왜요? — «почему? а что?»",
+          "en": "왜요? = Why?",
+          "zh": "왜요?＝为什么？怎么了？",
+          "uz": "왜요? — nega?",
+          "tg": "왜요? — чаро?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "오늘이 제 생일이에요. 저녁 일곱 시에 파티가 있어요.",
+        "hanja": "오늘이 제 <em>生日</em>이에요. 저녁 일곱 <em>時</em>에 파티가 있어요.",
+        "rom": "Oneuri je saengirieyo. Jeonyeok ilgop sie patiga isseoyo.",
+        "tr": {
+          "ru": "Сегодня мой день рождения. В семь вечера вечеринка.",
+          "en": "Today is my birthday. There’s a party at seven tonight.",
+          "zh": "今天是我的生日。晚上七点有派对。",
+          "uz": "Bugun tugʻilgan kunim. Soat yettida bazm.",
+          "tg": "Имрӯз зодрӯзи ман. Соати ҳафт зиёфат."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 생일 축하해요! 리웨이 씨는 몇 살이에요?",
+        "hanja": "와, <em>生日</em> <em>祝賀</em>해요! 리웨이 <em>氏</em>는 몇 살이에요?",
+        "rom": "Wa, saengil chukahaeyo! Riwei ssineun myeot sarieyo?",
+        "tr": {
+          "ru": "Ух ты, с днём рождения! Сколько вам лет?",
+          "en": "Wow, happy birthday! How old are you?",
+          "zh": "哇，生日快乐！你几岁了？",
+          "uz": "Voy, tugʻilgan kuningiz bilan! Necha yoshdasiz?",
+          "tg": "Во, зодрӯз муборак! Чандсолаед?"
+        },
+        "note": {
+          "ru": "축하해요 — «поздравляю» (祝贺)",
+          "en": "축하해요 = “congratulations” (祝贺)",
+          "zh": "축하해요＝祝贺你",
+          "uz": "축하해요 — tabriklayman",
+          "tg": "축하해요 — табрик"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "스물두 살이에요. 민준 씨는요?",
+        "rom": "Seumuldu sarieyo. Minjun ssineunyo?",
+        "tr": {
+          "ru": "Двадцать два. А вам?",
+          "en": "Twenty-two. And you?",
+          "zh": "二十二岁。你呢？",
+          "uz": "Yigirma ikki. Sizchi?",
+          "tg": "Бисту ду. Шумо чӣ?"
+        },
+        "note": {
+          "ru": "○○는요? — «а вы?»",
+          "en": "○○는요? = “And you?”",
+          "zh": "○○는요?＝……呢？",
+          "uz": "○○는요? — sizchi?",
+          "tg": "○○는요? — шумо чӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저는 스물여덟 살이에요.",
+        "rom": "Jeoneun seumuryeodeol sarieyo.",
+        "tr": {
+          "ru": "Мне двадцать восемь.",
+          "en": "I’m twenty-eight.",
+          "zh": "我二十八岁。",
+          "uz": "Men yigirma sakkiz yoshdaman.",
+          "tg": "Ман бисту ҳашт солаам."
+        },
+        "note": {
+          "ru": "스물여덟 читается [스물려덜]",
+          "en": "스물여덟 is pronounced [스물려덜]",
+          "zh": "스물여덟 读作 [스물려덜]",
+          "uz": "[스물려덜] deb oʻqiladi",
+          "tg": "[스물려덜] хонда мешавад"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨 전화번호가 뭐예요?",
+        "hanja": "리웨이 <em>氏</em> <em>電話番號</em>가 뭐예요?",
+        "rom": "Riwei ssi jeonhwabeonhoga mwoyeyo?",
+        "tr": {
+          "ru": "Какой у вас номер телефона?",
+          "en": "What’s your phone number?",
+          "zh": "你的电话号码是多少？",
+          "uz": "Telefon raqamingiz qanday?",
+          "tg": "Рақами телефонатон чанд аст?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "공일공, 일이삼사, 오육칠팔이에요.",
+        "hanja": "<em>空一空</em>, <em>一二三四</em>, <em>五六七八</em>이에요.",
+        "rom": "Gong-il-gong, il-i-sam-sa, o-yuk-chil-parieyo.",
+        "tr": {
+          "ru": "010-1234-5678.",
+          "en": "010-1234-5678.",
+          "zh": "010-1234-5678。",
+          "uz": "010-1234-5678.",
+          "tg": "010-1234-5678."
+        },
+        "note": {
+          "ru": "ноль — 공 (空); цифры номера называют по одной",
+          "en": "zero is 공 (空); digits are read one by one",
+          "zh": "零读 공（空）；号码一位一位地读",
+          "uz": "nol — 공; raqamlar birma-bir aytiladi",
+          "tg": "сифр — 공; рақамҳо як-як гуфта мешаванд"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "고마워요. 그럼 이따 봐요!",
+        "rom": "Gomawoyo. Geureom itta bwayo!",
+        "tr": {
+          "ru": "Спасибо. Тогда до вечера!",
+          "en": "Thanks. See you later then!",
+          "zh": "谢谢。那待会儿见！",
+          "uz": "Rahmat. Unda keyinroq koʻrishamiz!",
+          "tg": "Ташаккур. Пас баъдтар мебинем!"
+        },
+        "note": {
+          "ru": "이따 봐요 — «увидимся позже»",
+          "en": "이따 봐요 = “see you later”",
+          "zh": "이따 봐요＝待会儿见",
+          "uz": "이따 봐요 — keyinroq koʻrishamiz",
+          "tg": "이따 봐요 — баъдтар мебинем"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "만 나이 · 띠",
+    "fact": {
+      "ru": "Раньше в Корее возраст считали по-особому: при рождении уже 1 год, и +1 каждый Новый год. С июня 2023 года в законах и документах используют обычный возраст — 만 나이. А знаки года (띠) у корейцев те же, что у китайцев: 쥐띠 — год Крысы, 용띠 — год Дракона.",
+      "en": "Korea used to count age in a special way: you were 1 at birth and gained a year every New Year. Since June 2023 laws and documents use ordinary age, 만 나이. The zodiac signs (띠) are the same as in China: 쥐띠 is the Rat, 용띠 the Dragon.",
+      "zh": "韩国过去有特别的年龄算法：出生就算1岁，每到新年加一岁。2023年6月起，法律和公文统一使用周岁（만 나이）。生肖（띠）和中国一样：쥐띠 属鼠，용띠 属龙。",
+      "uz": "Ilgari Koreyada yosh boshqacha hisoblangan. 2023-yil iyunidan hujjatlarda oddiy yosh — 만 나이 ishlatiladi. Muchal (띠) xitoycha bilan bir xil.",
+      "tg": "Пештар дар Корея синро дигар хел ҳисоб мекарданд. Аз июни соли 2023 дар ҳуҷҷатҳо сини оддӣ — 만 나이 истифода мешавад. Солшумории ҳайвонӣ (띠) мисли чинӣ аст."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свой день: 지금 ○ 시예요. ○ 시에 수업이 있어요. 저는 ○○ 살이에요. Добавьте номер телефона цифрами по-корейски.",
+      "en": "Describe your day: 지금 ○ 시예요. ○ 시에 수업이 있어요. 저는 ○○ 살이에요. Add a phone number read in Korean.",
+      "zh": "描述你的一天：지금 ○ 시예요. ○ 시에 수업이 있어요. 저는 ○○ 살이에요. 再用韩语读一个电话号码。",
+      "uz": "Kuningizni tasvirlang: 지금 ○ 시예요. ○ 시에 수업이 있어요. 저는 ○○ 살이에요.",
+      "tg": "Рӯзи худро тасвир кунед: 지금 ○ 시예요. ○ 시에 수업이 있어요. 저는 ○○ 살이에요."
+    },
+    "summary": [
+      {
+        "ru": "Сино-корейские числа: 일, 이, 삼… 십, 백, 천, 만",
+        "en": "Sino-Korean numbers: 일, 이, 삼… 십, 백, 천, 만",
+        "zh": "汉字词数字：일、이、삼……십、백、천、만",
+        "uz": "Xitoy-koreys sonlari: 일, 이, 삼… 만",
+        "tg": "Рақамҳои чинӣ-кореягӣ: 일, 이, 삼… 만"
+      },
+      {
+        "ru": "Исконные числа: 하나, 둘, 셋… и 한/두/세/네/스무 перед счётным словом",
+        "en": "Native numbers: 하나, 둘, 셋… and 한/두/세/네/스무 before counters",
+        "zh": "固有词数字：하나、둘、셋……量词前用 한/두/세/네/스무",
+        "uz": "Koreyscha sonlar: 하나, 둘, 셋… va 한/두/세/네/스무",
+        "tg": "Рақамҳои аслӣ: 하나, 둘, 셋… ва 한/두/세/네/스무"
+      },
+      {
+        "ru": "Время: 세 시 반, 두 시 십오 분; 몇 시예요?",
+        "en": "Time: 세 시 반, 두 시 십오 분; 몇 시예요?",
+        "zh": "时间：세 시 반、두 시 십오 분；몇 시예요?",
+        "uz": "Vaqt: 세 시 반, 두 시 십오 분",
+        "tg": "Вақт: 세 시 반, 두 시 십오 분"
+      },
+      {
+        "ru": "Когда: 세 시에, 오후에; возраст и цена: 스물두 살, 오천 원",
+        "en": "When: 세 시에, 오후에; age and price: 스물두 살, 오천 원",
+        "zh": "什么时候：세 시에、오후에；年龄和价钱：스물두 살、오천 원",
+        "uz": "Qachon: 세 시에; yosh va narx: 스물두 살, 오천 원",
+        "tg": "Кай: 세 시에; син ва нарх: 스물두 살, 오천 원"
+      }
+    ]
+  }
+}

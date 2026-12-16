@@ -1,0 +1,1549 @@
+{
+  "id": "lesson-04",
+  "slug": "lesson-4",
+  "number": 4,
+  "status": "ready",
+  "hz": "都市",
+  "title": {
+    "ru": "Урок 4. Город и места",
+    "en": "Lesson 4. Around town",
+    "zh": "第4课 · 城市与地点",
+    "uz": "4-dars. Shahar va joylar",
+    "tg": "Дарси 4. Шаҳр ва ҷойҳо"
+  },
+  "subtitle": {
+    "ru": "Спросить, где что находится, и сказать, куда идёте. 22 слова, 3 грамматические темы, текст и диалог.",
+    "en": "Ask where things are and say where you’re going. 22 words, 3 grammar points, a text and a dialogue.",
+    "zh": "问路、说明位置、说去哪儿。22个单词、3个语法、课文和对话。",
+    "uz": "Qayerda nima borligini soʻrash va qayerga borayotganingizni aytish. 22 soʻz, 3 grammatik mavzu.",
+    "tg": "Пурсидан, ки чӣ дар куҷост, ва гуфтан, ки ба куҷо меравед. 22 калима, 3 мавзӯи грамматикӣ."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 3 и звуки",
+      "en": "Review of lesson 3 and sounds",
+      "zh": "复习第3课 · 发音规律",
+      "uz": "3-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 3 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: 에 있어요, 에 가요, 에서",
+      "en": "Grammar: 에 있어요, 에 가요, 에서",
+      "zh": "语法：에 있어요、에 가요、에서",
+      "uz": "Grammatika: 에 있어요, 에 가요, 에서",
+      "tg": "Грамматика: 에 있어요, 에 가요, 에서"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 3: время, возраст и счёт. Потом новые правила звуков: l-, -ian и hu-.",
+      "en": "Recall lesson 3: time, age and counting. Then new sound rules: l-, -ian and hu-.",
+      "zh": "复习第3课：时间、年龄和计数。再学新规律：l、-ian、hu。",
+      "uz": "3-darsni eslang: vaqt, yosh va sanash. Keyin yangi tovush qoidalari.",
+      "tg": "Дарси 3-ро ёд кунед: вақт, син ва шумориш. Баъд қоидаҳои нав."
+    },
+    "words": {
+      "ru": "22 слова о городе. Тут много «ложных друзей»: 食堂, 化粧室, 便宜店 значат по-корейски не то, что по-китайски.",
+      "en": "22 words about the city, with many false friends: 食堂, 化粧室, 便宜店 mean something else in Korean.",
+      "zh": "22个城市词汇，“假朋友”很多：食堂、化粧室、便宜店 在韩语里意思不一样。",
+      "uz": "Shahar haqida 22 soʻz. «Soxta doʻstlar» koʻp.",
+      "tg": "22 калима дар бораи шаҳр. «Дӯстони бардурӯғ» бисёранд."
+    },
+    "gram": {
+      "ru": "Одна частица 에 и её напарник 에서 — и вы уже ориентируетесь в городе.",
+      "en": "One particle, 에, and its partner 에서, and you can already find your way around town.",
+      "zh": "一个 에 加上它的搭档 에서，你就能在城市里认路了。",
+      "uz": "Bitta 에 va uning sherigi 에서 — shaharda yoʻl topasiz.",
+      "tg": "Як 에 ва ҳамроҳаш 에서 — шумо дар шаҳр роҳ меёбед."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о своём районе. Попробуйте нарисовать план по тексту.",
+      "en": "Li Wei describes his neighborhood. Try sketching a map from the text.",
+      "zh": "李伟介绍自己住的地方。试着根据课文画一张小地图。",
+      "uz": "Li Vey oʻz mahallasi haqida gapiradi. Matn boʻyicha xarita chizing.",
+      "tg": "Ли Вей дар бораи маҳаллааш нақл мекунад. Аз рӯи матн харита кашед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй случайно встречает Минджуна у станции и спрашивает дорогу. Послушайте, затем сыграйте роль.",
+      "en": "Li Wei bumps into Minjun near the station and asks for directions. Listen, then play a role.",
+      "zh": "李伟在车站附近碰到民俊，向他问路。先听，再选一个角色。",
+      "uz": "Li Vey bekat yonida Minjunni uchratib, yoʻl soʻraydi.",
+      "tg": "Ли Вей назди истгоҳ Минҷунро вохӯрда, роҳ мепурсад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days makes the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Сейчас три часа.»",
+        "en": "“It’s three o’clock now.”",
+        "zh": "“现在三点。”",
+        "uz": "«Hozir soat uch.»",
+        "tg": "«Ҳозир соат се.»"
+      },
+      "options": [
+        "지금 세 시예요.",
+        "지금 삼 시예요.",
+        "지금 셋 시예요."
+      ],
+      "answer": "지금 세 시예요.",
+      "why": {
+        "ru": "часы — исконные числа: 셋 → 세",
+        "en": "hours use native numbers: 셋 → 세",
+        "zh": "钟点用固有词：셋 → 세",
+        "uz": "soat — koreyscha: 세",
+        "tg": "соат — аслӣ: 세"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "4:30",
+        "en": "4:30",
+        "zh": "4:30",
+        "uz": "4:30",
+        "tg": "4:30"
+      },
+      "options": [
+        "네 시 반",
+        "사 시 반",
+        "네 시 삼십 시"
+      ],
+      "answer": "네 시 반",
+      "why": {
+        "ru": "часы исконные; 반 — половина",
+        "en": "native hours; 반 = half",
+        "zh": "钟点用固有词；반＝半",
+        "uz": "soat koreyscha; 반 — yarim",
+        "tg": "соат аслӣ; 반 — ним"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Мне 20 лет.»",
+        "en": "“I’m 20.”",
+        "zh": "“我二十岁。”",
+        "uz": "«Men 20 yoshdaman.»",
+        "tg": "«Ман 20-солаам.»"
+      },
+      "options": [
+        "저는 스무 살이에요.",
+        "저는 스물 살이에요.",
+        "저는 이십 살이에요."
+      ],
+      "answer": "저는 스무 살이에요.",
+      "why": {
+        "ru": "스물 перед 살 → 스무",
+        "en": "스물 before 살 → 스무",
+        "zh": "스물 在 살 前 → 스무",
+        "uz": "스물 → 스무",
+        "tg": "스물 → 스무"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Два человека»",
+        "en": "“Two people”",
+        "zh": "“两个人”",
+        "uz": "«Ikki kishi»",
+        "tg": "«Ду нафар»"
+      },
+      "options": [
+        "두 명",
+        "이 명",
+        "둘 명"
+      ],
+      "answer": "두 명"
+    },
+    {
+      "prompt": {
+        "ru": "«Занятие в 10 часов.»",
+        "en": "“The class is at 10.”",
+        "zh": "“十点有课。”",
+        "uz": "«Dars soat 10 da.»",
+        "tg": "«Дарс соати 10.»"
+      },
+      "options": [
+        "수업은 열 시에 있어요.",
+        "수업은 십 시에 있어요.",
+        "수업은 열 시에서 있어요."
+      ],
+      "answer": "수업은 열 시에 있어요."
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "l- → ㄹ; в начале слова ㄴ / ㅇ",
+      "examples": [
+        {
+          "hanja": "路",
+          "pinyin": "lù",
+          "hangul": "로"
+        },
+        {
+          "hanja": "李",
+          "pinyin": "lǐ",
+          "hangul": "이"
+        }
+      ]
+    },
+    {
+      "rule": "-ian → -yeon (ㅕ)",
+      "examples": [
+        {
+          "hanja": "便",
+          "pinyin": "biàn",
+          "hangul": "편"
+        },
+        {
+          "hanja": "面",
+          "pinyin": "miàn",
+          "hangul": "면"
+        }
+      ]
+    },
+    {
+      "rule": "hu- → 화 / 회",
+      "examples": [
+        {
+          "hanja": "化",
+          "pinyin": "huà",
+          "hangul": "화"
+        },
+        {
+          "hanja": "會",
+          "pinyin": "huì",
+          "hangul": "회"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "都",
+      "pinyin": "dū",
+      "answer": "도",
+      "options": [
+        "두",
+        "도",
+        "토"
+      ]
+    },
+    {
+      "hanja": "鐵",
+      "pinyin": "tiě",
+      "answer": "철",
+      "options": [
+        "텔",
+        "철",
+        "체"
+      ]
+    },
+    {
+      "hanja": "銀",
+      "pinyin": "yín",
+      "answer": "은",
+      "options": [
+        "인",
+        "은",
+        "연"
+      ]
+    },
+    {
+      "hanja": "地",
+      "pinyin": "dì",
+      "answer": "지",
+      "options": [
+        "디",
+        "지",
+        "치"
+      ]
+    },
+    {
+      "hanja": "園",
+      "pinyin": "yuán",
+      "answer": "원",
+      "options": [
+        "완",
+        "원",
+        "연"
+      ]
+    },
+    {
+      "hanja": "場",
+      "pinyin": "chǎng",
+      "answer": "장",
+      "options": [
+        "창",
+        "장",
+        "상"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "도시",
+      "rom": "dosi",
+      "trad": "都市",
+      "simp": "都市",
+      "pinyin": "dūshì",
+      "meaning": {
+        "ru": "город",
+        "en": "city",
+        "zh": "城市",
+        "uz": "shahar",
+        "tg": "шаҳр"
+      }
+    },
+    {
+      "ko": "학교",
+      "rom": "hakgyo",
+      "trad": "學校",
+      "simp": "学校",
+      "pinyin": "xuéxiào",
+      "meaning": {
+        "ru": "школа; университет (разг.)",
+        "en": "school; university (colloq.)",
+        "zh": "学校",
+        "uz": "maktab; oliygoh",
+        "tg": "мактаб; донишгоҳ"
+      },
+      "note": {
+        "ru": "читается [학꾜]",
+        "en": "pronounced [학꾜]",
+        "zh": "读作 [학꾜]",
+        "uz": "[학꾜] deb oʻqiladi",
+        "tg": "[학꾜] хонда мешавад"
+      }
+    },
+    {
+      "ko": "회사",
+      "rom": "hoesa",
+      "trad": "會社",
+      "simp": "会社",
+      "pinyin": "huìshè",
+      "meaning": {
+        "ru": "компания, фирма",
+        "en": "company",
+        "zh": "公司",
+        "uz": "kompaniya, firma",
+        "tg": "ширкат"
+      },
+      "warning": {
+        "ru": "в кит. «компания» — 公司; 会社 — слово корейско-японское",
+        "en": "In Chinese a company is 公司; 会社 is a Korean/Japanese word",
+        "zh": "中文说“公司”；“会社”是韩语、日语的说法",
+        "uz": "xitoychada 公司",
+        "tg": "дар чинӣ 公司"
+      }
+    },
+    {
+      "ko": "은행",
+      "rom": "eunhaeng",
+      "trad": "銀行",
+      "simp": "银行",
+      "pinyin": "yínháng",
+      "meaning": {
+        "ru": "банк",
+        "en": "bank",
+        "zh": "银行",
+        "uz": "bank",
+        "tg": "бонк"
+      }
+    },
+    {
+      "ko": "병원",
+      "rom": "byeongwon",
+      "trad": "病院",
+      "simp": "病院",
+      "pinyin": "bìngyuàn",
+      "meaning": {
+        "ru": "больница",
+        "en": "hospital",
+        "zh": "医院",
+        "uz": "kasalxona",
+        "tg": "беморхона"
+      },
+      "warning": {
+        "ru": "в кит. «больница» — 医院",
+        "en": "Chinese says 医院",
+        "zh": "中文说“医院”",
+        "uz": "xitoychada 医院",
+        "tg": "дар чинӣ 医院"
+      }
+    },
+    {
+      "ko": "식당",
+      "rom": "sikdang",
+      "trad": "食堂",
+      "simp": "食堂",
+      "pinyin": "shítáng",
+      "meaning": {
+        "ru": "ресторан, кафе; столовая",
+        "en": "restaurant, eatery",
+        "zh": "餐馆；食堂",
+        "uz": "oshxona, restoran",
+        "tg": "ошхона, тарабхона"
+      },
+      "warning": {
+        "ru": "в кит. 食堂 — только столовая; в кор. любое заведение, где едят",
+        "en": "In Chinese 食堂 is a canteen; in Korean any place to eat",
+        "zh": "中文“食堂”只指单位食堂；韩语泛指饭馆",
+        "uz": "xitoychada faqat oshxona",
+        "tg": "дар чинӣ танҳо ошхона"
+      },
+      "note": {
+        "ru": "читается [식땅]",
+        "en": "pronounced [식땅]",
+        "zh": "读作 [식땅]",
+        "uz": "[식땅]",
+        "tg": "[식땅]"
+      }
+    },
+    {
+      "ko": "도서관",
+      "rom": "doseogwan",
+      "trad": "圖書館",
+      "simp": "图书馆",
+      "pinyin": "túshūguǎn",
+      "meaning": {
+        "ru": "библиотека",
+        "en": "library",
+        "zh": "图书馆",
+        "uz": "kutubxona",
+        "tg": "китобхона"
+      }
+    },
+    {
+      "ko": "지하철",
+      "rom": "jihacheol",
+      "trad": "地下鐵",
+      "simp": "地下铁",
+      "pinyin": "dìxiàtiě",
+      "meaning": {
+        "ru": "метро",
+        "en": "subway",
+        "zh": "地铁",
+        "uz": "metro",
+        "tg": "метро"
+      },
+      "warning": {
+        "ru": "в кит. говорят коротко 地铁",
+        "en": "Chinese shortens it to 地铁",
+        "zh": "中文简称“地铁”",
+        "uz": "xitoychada 地铁",
+        "tg": "дар чинӣ 地铁"
+      }
+    },
+    {
+      "ko": "역",
+      "rom": "yeok",
+      "trad": "驛",
+      "simp": "驿",
+      "pinyin": "yì",
+      "meaning": {
+        "ru": "станция, вокзал",
+        "en": "station",
+        "zh": "站",
+        "uz": "bekat, vokzal",
+        "tg": "истгоҳ"
+      },
+      "warning": {
+        "ru": "в кит. «станция» — 站; 驿 — старинная почтовая станция",
+        "en": "In Chinese a station is 站; 驿 is an old post station",
+        "zh": "中文说“站”；“驿”是古代驿站",
+        "uz": "xitoychada 站",
+        "tg": "дар чинӣ 站"
+      },
+      "note": {
+        "ru": "서울역 — Сеульский вокзал",
+        "en": "서울역 = Seoul Station",
+        "zh": "서울역＝首尔站",
+        "uz": "서울역 — Seul vokzali",
+        "tg": "서울역 — вокзали Сеул"
+      }
+    },
+    {
+      "ko": "공원",
+      "rom": "gongwon",
+      "trad": "公園",
+      "simp": "公园",
+      "pinyin": "gōngyuán",
+      "meaning": {
+        "ru": "парк",
+        "en": "park",
+        "zh": "公园",
+        "uz": "bogʻ",
+        "tg": "боғ"
+      }
+    },
+    {
+      "ko": "편의점",
+      "rom": "pyeonuijeom",
+      "trad": "便宜店",
+      "simp": "便宜店",
+      "pinyin": "biànyí diàn",
+      "meaning": {
+        "ru": "круглосуточный магазин у дома",
+        "en": "convenience store",
+        "zh": "便利店",
+        "uz": "doʻkoncha (24/7)",
+        "tg": "дӯкони шабонарӯзӣ"
+      },
+      "warning": {
+        "ru": "便宜 здесь «удобный» (biànyí), а не «дешёвый» (piányi)!",
+        "en": "便宜 here means “convenient” (biànyí), not “cheap” (piányi)!",
+        "zh": "这里的“便宜”是“方便”（biànyí），不是“便宜”（piányi）！",
+        "uz": "便宜 bu yerda «qulay», «arzon» emas!",
+        "tg": "便宜 дар ин ҷо «қулай», на «арзон»!"
+      }
+    },
+    {
+      "ko": "화장실",
+      "rom": "hwajangsil",
+      "trad": "化粧室",
+      "simp": "化妆室",
+      "pinyin": "huàzhuāngshì",
+      "meaning": {
+        "ru": "туалет",
+        "en": "restroom",
+        "zh": "洗手间",
+        "uz": "hojatxona",
+        "tg": "ҳоҷатхона"
+      },
+      "warning": {
+        "ru": "в кит. 化妆室 — гримёрка; «туалет» — 卫生间, 洗手间",
+        "en": "In Chinese 化妆室 is a dressing room; a toilet is 卫生间 / 洗手间",
+        "zh": "中文“化妆室”是化妆间；厕所说“卫生间、洗手间”",
+        "uz": "xitoychada 化妆室 — grimxona",
+        "tg": "дар чинӣ 化妆室 — ороишхона"
+      }
+    },
+    {
+      "ko": "근처",
+      "rom": "geuncheo",
+      "trad": "近處",
+      "simp": "近处",
+      "pinyin": "jìnchù",
+      "meaning": {
+        "ru": "окрестности, поблизости",
+        "en": "nearby, vicinity",
+        "zh": "附近",
+        "uz": "atrof, yaqin",
+        "tg": "наздикӣ, атроф"
+      },
+      "note": {
+        "ru": "역 근처 — рядом со станцией",
+        "en": "역 근처 = near the station",
+        "zh": "역 근처＝车站附近",
+        "uz": "역 근처 — bekat yaqinida",
+        "tg": "역 근처 — назди истгоҳ"
+      }
+    },
+    {
+      "ko": "공부",
+      "rom": "gongbu",
+      "trad": "工夫",
+      "simp": "工夫",
+      "pinyin": "gōngfu",
+      "meaning": {
+        "ru": "учёба",
+        "en": "study, studying",
+        "zh": "学习",
+        "uz": "oʻqish",
+        "tg": "таҳсил"
+      },
+      "warning": {
+        "ru": "в кит. 工夫 — «время, усилие» (功夫 — кунг-фу); в кор. «учёба». 공부해요 — учусь",
+        "en": "In Chinese 工夫 is “time, effort”; in Korean “study”. 공부해요 = I study",
+        "zh": "中文“工夫”指时间、精力；韩语是“学习”。공부해요＝学习",
+        "uz": "xitoychada «vaqt, mehnat»; koreyschada «oʻqish»",
+        "tg": "дар чинӣ «вақт, меҳнат»; дар кореягӣ «таҳсил»"
+      }
+    },
+    {
+      "ko": "집",
+      "rom": "jip",
+      "meaning": {
+        "ru": "дом",
+        "en": "home, house",
+        "zh": "家",
+        "uz": "uy",
+        "tg": "хона"
+      }
+    },
+    {
+      "ko": "여기",
+      "rom": "yeogi",
+      "meaning": {
+        "ru": "здесь",
+        "en": "here",
+        "zh": "这里",
+        "uz": "bu yerda",
+        "tg": "ин ҷо"
+      }
+    },
+    {
+      "ko": "저기",
+      "rom": "jeogi",
+      "meaning": {
+        "ru": "вон там",
+        "en": "over there",
+        "zh": "那里",
+        "uz": "ana u yerda",
+        "tg": "он ҷо"
+      },
+      "note": {
+        "ru": "거기 — там (рядом с собеседником)",
+        "en": "거기 = there (near the listener)",
+        "zh": "거기＝那儿（离听话人近）",
+        "uz": "거기 — u yerda",
+        "tg": "거기 — он ҷо"
+      }
+    },
+    {
+      "ko": "어디",
+      "rom": "eodi",
+      "meaning": {
+        "ru": "где; куда",
+        "en": "where",
+        "zh": "哪里",
+        "uz": "qayerda; qayerga",
+        "tg": "куҷо"
+      }
+    },
+    {
+      "ko": "앞",
+      "rom": "ap",
+      "meaning": {
+        "ru": "перед, впереди",
+        "en": "front",
+        "zh": "前面",
+        "uz": "old",
+        "tg": "пеш"
+      }
+    },
+    {
+      "ko": "뒤",
+      "rom": "dwi",
+      "meaning": {
+        "ru": "за, позади",
+        "en": "back, behind",
+        "zh": "后面",
+        "uz": "orqa",
+        "tg": "қафо"
+      }
+    },
+    {
+      "ko": "옆",
+      "rom": "yeop",
+      "meaning": {
+        "ru": "рядом, сбоку",
+        "en": "next to, beside",
+        "zh": "旁边",
+        "uz": "yon",
+        "tg": "паҳлӯ"
+      }
+    },
+    {
+      "ko": "안",
+      "rom": "an",
+      "meaning": {
+        "ru": "внутри",
+        "en": "inside",
+        "zh": "里面",
+        "uz": "ichi",
+        "tg": "дарун"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. N이/가 N에 있어요 — «находится»",
+          "en": "1. N이/가 N에 있어요 — “is located”",
+          "zh": "1. N이/가 N에 있어요 ——“在”",
+          "uz": "1. N이/가 N에 있어요 — «joylashgan»",
+          "tg": "1. N이/가 N에 있어요 — «ҷойгир аст»"
+        },
+        "body": {
+          "ru": "있어요 из урока 2 значит ещё и «находиться». Место отмечаем частицей 에: 은행이 역 앞에 있어요 — банк перед станцией. «Где?» — 어디에 있어요? Нет на месте — 없어요: 여기에 편의점이 없어요.",
+          "en": "있어요 from lesson 2 also means “to be located”. Mark the place with 에: 은행이 역 앞에 있어요 = The bank is in front of the station. “Where is it?” is 어디에 있어요? Not there: 없어요.",
+          "zh": "第2课的 있어요 还表示“在”。地点后加 에：은행이 역 앞에 있어요＝银行在车站前面。问“在哪儿？”说 어디에 있어요?。不在：없어요。",
+          "uz": "2-darsdagi 있어요 «joylashgan» degani ham. Joy 에 bilan: 은행이 역 앞에 있어요. «Qayerda?» — 어디에 있어요?",
+          "tg": "있어요 аз дарси 2 маънои «ҷойгир будан»-ро ҳам дорад. Ҷой бо 에: 은행이 역 앞에 있어요. «Куҷо?» — 어디에 있어요?"
+        },
+        "via": {
+          "ru": "Это 在: 银行在哪儿？ → 은행은 어디에 있어요? Только 在 превращается в 에, встаёт после места, а глагол уходит в конец.",
+          "en": "This is 在: 银行在哪儿？ → 은행은 어디에 있어요? 在 becomes 에 after the place, and the verb goes to the end.",
+          "zh": "就是“在”：银行在哪儿？ → 은행은 어디에 있어요? 只是“在”变成 에 放在地点后面，动词放句末。",
+          "uz": "Bu 在: 银行在哪儿？ → 은행은 어디에 있어요?",
+          "tg": "Ин 在: 银行在哪儿？ → 은행은 어디에 있어요?"
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. 앞 · 뒤 · 옆 · 안 + 에 — «перед, за, рядом, в»",
+          "en": "2. 앞 · 뒤 · 옆 · 안 + 에 — “in front, behind, next to, inside”",
+          "zh": "2. 앞 · 뒤 · 옆 · 안 + 에 ——“前、后、旁边、里”",
+          "uz": "2. 앞 · 뒤 · 옆 · 안 + 에",
+          "tg": "2. 앞 · 뒤 · 옆 · 안 + 에"
+        },
+        "body": {
+          "ru": "Слово места ставим после предмета: 학교 앞에 — перед школой, 집 뒤에 — за домом, 역 옆에 — рядом со станцией, 공원 안에 — в парке. Ещё пригодятся 위 (на, над) и 아래 (под).",
+          "en": "The position word goes after the object: 학교 앞에 = in front of the school, 집 뒤에 = behind the house, 역 옆에 = next to the station, 공원 안에 = in the park. Also useful: 위 (on, above) and 아래 (under).",
+          "zh": "方位词放在名词后面：학교 앞에＝学校前面，집 뒤에＝房子后面，역 옆에＝车站旁边，공원 안에＝公园里。还有 위（上面）和 아래（下面）。",
+          "uz": "Joy soʻzi narsadan keyin: 학교 앞에, 집 뒤에, 역 옆에, 공원 안에. Yana 위 (ustida) va 아래 (ostida).",
+          "tg": "Калимаи ҷой пас аз чиз: 학교 앞에, 집 뒤에, 역 옆에, 공원 안에. Боз 위 (болои) ва 아래 (зери)."
+        },
+        "via": {
+          "ru": "Как 前面, 后面, 旁边, 里面 — и порядок тот же: 学校前面 → 학교 앞에.",
+          "en": "Just like 前面, 后面, 旁边, 里面, in the same order: 学校前面 → 학교 앞에.",
+          "zh": "和“前面、后面、旁边、里面”一样，语序也相同：学校前面 → 학교 앞에。",
+          "uz": "前面, 后面, 旁边, 里面 kabi: 学校前面 → 학교 앞에.",
+          "tg": "Мисли 前面, 后面, 旁边, 里面: 学校前面 → 학교 앞에."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. 에 가요 и 에서 — «куда» и «где делаем»",
+          "en": "3. 에 가요 and 에서 — “where to” and “where something happens”",
+          "zh": "3. 에 가요 和 에서 ——“去哪儿”和“在哪儿做”",
+          "uz": "3. 에 가요 va 에서",
+          "tg": "3. 에 가요 ва 에서"
+        },
+        "body": {
+          "ru": "Куда идём — 에: 학교에 가요 (иду в школу), 집에 와요 (прихожу домой). Где что-то делаем — 에서: 도서관에서 공부해요 (занимаюсь в библиотеке), 회사에서 일해요 (работаю в компании). Коротко: 있어요, 가요, 와요 → 에; любое другое действие → 에서.",
+          "en": "Where you go: 에. 학교에 가요 = I go to school, 집에 와요 = I come home. Where you do something: 에서. 도서관에서 공부해요 = I study at the library, 회사에서 일해요 = I work at a company. In short: 있어요, 가요, 와요 → 에; any other action → 에서.",
+          "zh": "去哪儿用 에：학교에 가요＝去学校，집에 와요＝回家。在哪儿做事用 에서：도서관에서 공부해요＝在图书馆学习，회사에서 일해요＝在公司工作。简单记：있어요、가요、와요 → 에；其他动作 → 에서。",
+          "uz": "Qayerga — 에: 학교에 가요. Qayerda nima qilamiz — 에서: 도서관에서 공부해요. 있어요, 가요, 와요 → 에; boshqa harakatlar → 에서.",
+          "tg": "Ба куҷо — 에: 학교에 가요. Дар куҷо коре мекунем — 에서: 도서관에서 공부해요. 있어요, 가요, 와요 → 에; дигар амалҳо → 에서."
+        },
+        "via": {
+          "ru": "에서 — это 在 перед действием: 我在图书馆学习 → 저는 도서관에서 공부해요. А 去学校 → 학교에 가요: 去 становится 가요 и уходит в конец.",
+          "en": "에서 is 在 before an action: 我在图书馆学习 → 저는 도서관에서 공부해요. And 去学校 → 학교에 가요: 去 becomes 가요 at the end.",
+          "zh": "에서 就是动作前的“在”：我在图书馆学习 → 저는 도서관에서 공부해요。去学校 → 학교에 가요：“去”变成 가요，放到最后。",
+          "uz": "에서 — harakat oldidagi 在: 我在图书馆学习 → 도서관에서 공부해요.",
+          "tg": "에서 — 在 пеш аз амал: 我在图书馆学习 → 도서관에서 공부해요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "어디에 있어요?",
+          "examples": "화장실이 어디에 있어요?",
+          "label": {
+            "ru": "где?",
+            "en": "where?",
+            "zh": "在哪儿？",
+            "uz": "qayerda?",
+            "tg": "куҷо?"
+          }
+        },
+        {
+          "form": "N에 있어요",
+          "examples": "은행이 저기에 있어요",
+          "label": {
+            "ru": "находится",
+            "en": "is there",
+            "zh": "在……",
+            "uz": "bor, joylashgan",
+            "tg": "ҳаст"
+          }
+        },
+        {
+          "form": "N에 없어요",
+          "examples": "여기에 편의점이 없어요",
+          "label": {
+            "ru": "нет (на месте)",
+            "en": "isn’t there",
+            "zh": "不在、没有",
+            "uz": "yoʻq",
+            "tg": "нест"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "앞에",
+          "examples": "학교 앞에",
+          "label": {
+            "ru": "перед",
+            "en": "in front of",
+            "zh": "前面",
+            "uz": "oldida",
+            "tg": "пеши"
+          }
+        },
+        {
+          "form": "뒤에",
+          "examples": "집 뒤에",
+          "label": {
+            "ru": "за, позади",
+            "en": "behind",
+            "zh": "后面",
+            "uz": "orqasida",
+            "tg": "қафои"
+          }
+        },
+        {
+          "form": "옆에",
+          "examples": "역 옆에",
+          "label": {
+            "ru": "рядом",
+            "en": "next to",
+            "zh": "旁边",
+            "uz": "yonida",
+            "tg": "паҳлӯи"
+          }
+        },
+        {
+          "form": "안에",
+          "examples": "공원 안에",
+          "label": {
+            "ru": "внутри",
+            "en": "inside",
+            "zh": "里面",
+            "uz": "ichida",
+            "tg": "дохили"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "에 가요 / 와요",
+          "examples": "학교에 가요 · 집에 와요",
+          "label": {
+            "ru": "куда",
+            "en": "where to",
+            "zh": "去/来哪儿",
+            "uz": "qayerga",
+            "tg": "ба куҷо"
+          }
+        },
+        {
+          "form": "에서 + действие",
+          "examples": "도서관에서 공부해요",
+          "label": {
+            "ru": "где делаем",
+            "en": "where it happens",
+            "zh": "在哪儿做",
+            "uz": "qayerda qilamiz",
+            "tg": "дар куҷо мекунем"
+          }
+        },
+        {
+          "form": "에 있어요",
+          "examples": "도서관이 학교 안에 있어요",
+          "label": {
+            "ru": "где находится",
+            "en": "where it is",
+            "zh": "在哪儿",
+            "uz": "qayerda joylashgan",
+            "tg": "дар куҷо ҷойгир"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "银行<mark>在</mark>哪儿？",
+        "ko": "은행은 어디<mark>에 있어요</mark>?",
+        "order": "银行 · 在 · 哪儿 → 은행은 · 어디 · 에 있어요"
+      },
+      "CMP2": {
+        "zh": "银行在学校<mark>旁边</mark>。",
+        "ko": "은행은 학교 <mark>옆</mark>에 있어요.",
+        "order": "银行 · 在 · 学校旁边 → 은행은 · 학교 옆에 · 있어요"
+      },
+      "CMP3": {
+        "zh": "我<mark>在</mark>图书馆学习。",
+        "ko": "저는 도서관<mark>에서</mark> 공부해요.",
+        "order": "我 · 在图书馆 · 学习 → 저는 · 도서관에서 · 공부해요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "화장실이 어디에 있어요?",
+        "hanja": "<em>化粧室</em>이 어디에 있어요?",
+        "rom": "Hwajangsiri eodie isseoyo?",
+        "tr": {
+          "ru": "Где туалет?",
+          "en": "Where is the restroom?",
+          "zh": "洗手间在哪儿？",
+          "uz": "Hojatxona qayerda?",
+          "tg": "Ҳоҷатхона куҷост?"
+        }
+      },
+      {
+        "ko": "은행은 역 앞에 있어요.",
+        "hanja": "<em>銀行</em>은 <em>驛</em> 앞에 있어요.",
+        "rom": "Eunhaengeun yeok ape isseoyo.",
+        "tr": {
+          "ru": "Банк — перед станцией.",
+          "en": "The bank is in front of the station.",
+          "zh": "银行在车站前面。",
+          "uz": "Bank bekat oldida.",
+          "tg": "Бонк пеши истгоҳ аст."
+        }
+      },
+      {
+        "ko": "집 근처에 공원이 없어요.",
+        "hanja": "집 <em>近處</em>에 <em>公園</em>이 없어요.",
+        "rom": "Jip geuncheoe gongwoni eopseoyo.",
+        "tr": {
+          "ru": "Рядом с домом нет парка.",
+          "en": "There’s no park near my home.",
+          "zh": "家附近没有公园。",
+          "uz": "Uy yaqinida bogʻ yoʻq.",
+          "tg": "Назди хона боғ нест."
+        }
+      },
+      {
+        "ko": "민준 씨는 회사에 가요.",
+        "hanja": "민준 <em>氏</em>는 <em>會社</em>에 가요.",
+        "rom": "Minjun ssineun hoesae gayo.",
+        "tr": {
+          "ru": "Минджун идёт на работу (в компанию).",
+          "en": "Minjun is going to the office.",
+          "zh": "民俊去公司。",
+          "uz": "Minjun ishga ketyapti.",
+          "tg": "Минҷун ба ширкат меравад."
+        }
+      },
+      {
+        "ko": "리웨이 씨는 도서관에서 공부해요.",
+        "hanja": "리웨이 <em>氏</em>는 <em>圖書館</em>에서 <em>工夫</em>해요.",
+        "rom": "Riwei ssineun doseogwaneseo gongbuhaeyo.",
+        "tr": {
+          "ru": "Ли Вэй занимается в библиотеке.",
+          "en": "Li Wei studies at the library.",
+          "zh": "李伟在图书馆学习。",
+          "uz": "Li Vey kutubxonada oʻqiydi.",
+          "tg": "Ли Вей дар китобхона таҳсил мекунад."
+        }
+      },
+      {
+        "ko": "어머니는 병원에서 일해요.",
+        "hanja": "어머니는 <em>病院</em>에서 일해요.",
+        "rom": "Eomeonineun byeongwoneseo ilhaeyo.",
+        "tr": {
+          "ru": "Мама работает в больнице.",
+          "en": "My mother works at a hospital.",
+          "zh": "妈妈在医院工作。",
+          "uz": "Onam kasalxonada ishlaydi.",
+          "tg": "Модарам дар беморхона кор мекунад."
+        },
+        "note": {
+          "ru": "일해요 — работаю (일 — работа)",
+          "en": "일해요 = work (일 = work)",
+          "zh": "일해요＝工作",
+          "uz": "일해요 — ishlayman",
+          "tg": "일해요 — кор мекунам"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "화장실은 어디__ 있어요?",
+        "options": [
+          "에",
+          "에서"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "있어요 → 에",
+          "en": "있어요 → 에",
+          "zh": "있어요 → 에",
+          "uz": "있어요 → 에",
+          "tg": "있어요 → 에"
+        }
+      },
+      {
+        "question": "저는 도서관__ 공부해요.",
+        "options": [
+          "에",
+          "에서"
+        ],
+        "answer": "에서",
+        "why": {
+          "ru": "действие (учусь) → 에서",
+          "en": "an action (studying) → 에서",
+          "zh": "动作（学习）→ 에서",
+          "uz": "harakat → 에서",
+          "tg": "амал → 에서"
+        }
+      },
+      {
+        "question": "민준 씨는 회사__ 가요.",
+        "options": [
+          "에",
+          "에서"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "куда идём → 에",
+          "en": "going somewhere → 에",
+          "zh": "去哪儿 → 에",
+          "uz": "qayerga → 에",
+          "tg": "ба куҷо → 에"
+        }
+      },
+      {
+        "question": "편의점은 은행 __에 있어요.",
+        "options": [
+          "옆",
+          "앞",
+          "안"
+        ],
+        "answer": "옆",
+        "why": {
+          "ru": "옆 — рядом",
+          "en": "옆 = next to",
+          "zh": "옆＝旁边",
+          "uz": "옆 — yonida",
+          "tg": "옆 — паҳлӯ"
+        },
+        "hint": {
+          "ru": "рядом",
+          "en": "next to",
+          "zh": "旁边",
+          "uz": "yonida",
+          "tg": "паҳлӯи"
+        }
+      },
+      {
+        "question": "은행__ 학교 앞에 있어요.",
+        "options": [
+          "은",
+          "는"
+        ],
+        "answer": "은",
+        "why": {
+          "ru": "행 — согласная ㅇ → 은",
+          "en": "행 ends in ㅇ → 은",
+          "zh": "행 有收音 → 은",
+          "uz": "행 — undosh → 은",
+          "tg": "행 — ҳамсадо → 은"
+        }
+      },
+      {
+        "question": "민준 씨는 회사__ 일해요.",
+        "options": [
+          "에",
+          "에서"
+        ],
+        "answer": "에서",
+        "why": {
+          "ru": "действие (работаю) → 에서",
+          "en": "an action (working) → 에서",
+          "zh": "动作（工作）→ 에서",
+          "uz": "harakat → 에서",
+          "tg": "амал → 에서"
+        }
+      },
+      {
+        "question": "지하철역이 __에 있어요?",
+        "options": [
+          "어디",
+          "여기",
+          "누구"
+        ],
+        "answer": "어디",
+        "why": {
+          "ru": "어디 — где",
+          "en": "어디 = where",
+          "zh": "어디＝哪里",
+          "uz": "어디 — qayerda",
+          "tg": "어디 — куҷо"
+        },
+        "hint": {
+          "ru": "где?",
+          "en": "where?",
+          "zh": "哪儿？",
+          "uz": "qayerda?",
+          "tg": "куҷо?"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "제 집은 신촌에 있어요.",
+      "hanja": "제 집은 <em>新村</em>에 있어요.",
+      "rom": "Je jibeun Sinchone isseoyo.",
+      "tr": {
+        "ru": "Мой дом — в Синчхоне.",
+        "en": "My home is in Sinchon.",
+        "zh": "我家在新村。",
+        "uz": "Mening uyim Sinchonda.",
+        "tg": "Хонаи ман дар Синчон аст."
+      },
+      "note": {
+        "ru": "신촌 (新村) — студенческий район Сеула",
+        "en": "신촌 (新村) is a student area of Seoul",
+        "zh": "新村是首尔的大学生聚集区",
+        "uz": "신촌 — Seuldagi talabalar tumani",
+        "tg": "신촌 — ноҳияи донишҷӯёни Сеул"
+      }
+    },
+    {
+      "ko": "집 앞에 편의점이 있어요.",
+      "hanja": "집 앞에 <em>便宜店</em>이 있어요.",
+      "rom": "Jip ape pyeonuijeomi isseoyo.",
+      "tr": {
+        "ru": "Перед домом — круглосуточный магазин.",
+        "en": "There’s a convenience store in front of my home.",
+        "zh": "家门口有便利店。",
+        "uz": "Uy oldida doʻkoncha bor.",
+        "tg": "Пеши хона дӯкон ҳаст."
+      }
+    },
+    {
+      "ko": "편의점 옆에 은행이 있어요.",
+      "hanja": "<em>便宜店</em> 옆에 <em>銀行</em>이 있어요.",
+      "rom": "Pyeonuijeom yeope eunhaengi isseoyo.",
+      "tr": {
+        "ru": "Рядом с магазином — банк.",
+        "en": "Next to the store there’s a bank.",
+        "zh": "便利店旁边有银行。",
+        "uz": "Doʻkon yonida bank bor.",
+        "tg": "Паҳлӯи дӯкон бонк ҳаст."
+      }
+    },
+    {
+      "ko": "지하철역은 공원 뒤에 있어요.",
+      "hanja": "<em>地下鐵驛</em>은 <em>公園</em> 뒤에 있어요.",
+      "rom": "Jihacheollyeogeun gongwon dwie isseoyo.",
+      "tr": {
+        "ru": "Станция метро — за парком.",
+        "en": "The subway station is behind the park.",
+        "zh": "地铁站在公园后面。",
+        "uz": "Metro bekati bogʻ orqasida.",
+        "tg": "Истгоҳи метро паси боғ аст."
+      },
+      "note": {
+        "ru": "지하철역 читается [지하철력]",
+        "en": "지하철역 is pronounced [지하철력]",
+        "zh": "지하철역 读作 [지하철력]",
+        "uz": "[지하철력] deb oʻqiladi",
+        "tg": "[지하철력] хонда мешавад"
+      }
+    },
+    {
+      "ko": "저는 매일 지하철로 학교에 가요.",
+      "hanja": "저는 <em>每日</em> <em>地下鐵</em>로 <em>學校</em>에 가요.",
+      "rom": "Jeoneun maeil jihacheollo hakgyoe gayo.",
+      "tr": {
+        "ru": "Каждый день я езжу в университет на метро.",
+        "en": "Every day I take the subway to university.",
+        "zh": "我每天坐地铁去学校。",
+        "uz": "Har kuni metroda oʻqishga boraman.",
+        "tg": "Ҳар рӯз бо метро ба донишгоҳ меравам."
+      },
+      "note": {
+        "ru": "로 — «на чём»: 지하철로 — на метро",
+        "en": "로 = “by”: 지하철로 = by subway",
+        "zh": "로＝“坐、乘”：지하철로＝坐地铁",
+        "uz": "로 — «bilan»: metroda",
+        "tg": "로 — «бо»: бо метро"
+      }
+    },
+    {
+      "ko": "학교 안에 도서관하고 식당이 있어요.",
+      "hanja": "<em>學校</em> 안에 <em>圖書館</em>하고 <em>食堂</em>이 있어요.",
+      "rom": "Hakgyo ane doseogwanhago sikdangi isseoyo.",
+      "tr": {
+        "ru": "В университете есть библиотека и столовая.",
+        "en": "There’s a library and a cafeteria at the university.",
+        "zh": "学校里有图书馆和食堂。",
+        "uz": "Oliygohda kutubxona va oshxona bor.",
+        "tg": "Дар донишгоҳ китобхона ва ошхона ҳаст."
+      }
+    },
+    {
+      "ko": "저는 도서관에서 공부해요.",
+      "hanja": "저는 <em>圖書館</em>에서 <em>工夫</em>해요.",
+      "rom": "Jeoneun doseogwaneseo gongbuhaeyo.",
+      "tr": {
+        "ru": "Я занимаюсь в библиотеке.",
+        "en": "I study at the library.",
+        "zh": "我在图书馆学习。",
+        "uz": "Men kutubxonada oʻqiyman.",
+        "tg": "Ман дар китобхона таҳсил мекунам."
+      }
+    },
+    {
+      "ko": "그런데 학교 근처에 병원이 없어요.",
+      "hanja": "그런데 <em>學校</em> <em>近處</em>에 <em>病院</em>이 없어요.",
+      "rom": "Geureonde hakgyo geuncheoe byeongwoni eopseoyo.",
+      "tr": {
+        "ru": "Но рядом с университетом нет больницы.",
+        "en": "But there’s no hospital near the university.",
+        "zh": "不过学校附近没有医院。",
+        "uz": "Lekin oliygoh yaqinida kasalxona yoʻq.",
+        "tg": "Аммо назди донишгоҳ беморхона нест."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨! 여기에서 뭐 해요?",
+        "hanja": "민준 <em>氏</em>! 여기에서 뭐 해요?",
+        "rom": "Minjun ssi! Yeogieseo mwo haeyo?",
+        "tr": {
+          "ru": "Минджун! Что вы здесь делаете?",
+          "en": "Minjun! What are you doing here?",
+          "zh": "民俊！你在这儿干什么？",
+          "uz": "Minjun! Bu yerda nima qilyapsiz?",
+          "tg": "Минҷун! Дар ин ҷо чӣ кор мекунед?"
+        },
+        "note": {
+          "ru": "뭐 해요? — «что делаете?»",
+          "en": "뭐 해요? = What are you doing?",
+          "zh": "뭐 해요?＝干什么？",
+          "uz": "뭐 해요? — nima qilyapsiz?",
+          "tg": "뭐 해요? — чӣ кор мекунед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 리웨이 씨! 회사에 가요. 우리 회사가 이 근처에 있어요.",
+        "hanja": "아, 리웨이 <em>氏</em>! <em>會社</em>에 가요. 우리 <em>會社</em>가 이 <em>近處</em>에 있어요.",
+        "rom": "A, Riwei ssi! Hoesae gayo. Uri hoesaga i geuncheoe isseoyo.",
+        "tr": {
+          "ru": "А, Ли Вэй! Иду на работу. Наша компания тут рядом.",
+          "en": "Oh, Li Wei! I’m going to work. Our company is near here.",
+          "zh": "啊，李伟！我去公司。我们公司就在这附近。",
+          "uz": "Li Vey! Ishga ketyapman. Kompaniyamiz shu yaqinda.",
+          "tg": "Ли Вей! Ба кор меравам. Ширкати мо ҳамин наздикист."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그래요? 저는 도서관에 가요.",
+        "hanja": "그래요? 저는 <em>圖書館</em>에 가요.",
+        "rom": "Geuraeyo? Jeoneun doseogwane gayo.",
+        "tr": {
+          "ru": "Правда? А я иду в библиотеку.",
+          "en": "Really? I’m going to the library.",
+          "zh": "是吗？我去图书馆。",
+          "uz": "Shunaqami? Men kutubxonaga ketyapman.",
+          "tg": "Ростӣ? Ман ба китобхона меравам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "도서관에서 공부해요?",
+        "hanja": "<em>圖書館</em>에서 <em>工夫</em>해요?",
+        "rom": "Doseogwaneseo gongbuhaeyo?",
+        "tr": {
+          "ru": "Будете заниматься в библиотеке?",
+          "en": "Are you going to study there?",
+          "zh": "在图书馆学习吗？",
+          "uz": "Kutubxonada oʻqiysizmi?",
+          "tg": "Дар китобхона дарс мехонед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 내일 시험이 있어요.",
+        "hanja": "네, <em>來日</em> <em>試驗</em>이 있어요.",
+        "rom": "Ne, naeil siheomi isseoyo.",
+        "tr": {
+          "ru": "Да, завтра экзамен.",
+          "en": "Yes, I have an exam tomorrow.",
+          "zh": "对，明天有考试。",
+          "uz": "Ha, ertaga imtihon bor.",
+          "tg": "Ҳа, фардо имтиҳон дорам."
+        },
+        "note": {
+          "ru": "시험 (試驗) — экзамен; в кит. 试验 — эксперимент",
+          "en": "시험 (試驗) = exam; Chinese 试验 is an experiment",
+          "zh": "시험（試驗）＝考试；中文“试验”是实验",
+          "uz": "시험 — imtihon",
+          "tg": "시험 — имтиҳон"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그런데 실례지만, 이 근처에 화장실이 있어요?",
+        "hanja": "그런데 <em>失禮</em>지만, 이 <em>近處</em>에 <em>化粧室</em>이 있어요?",
+        "rom": "Geureonde sillyejiman, i geuncheoe hwajangsiri isseoyo?",
+        "tr": {
+          "ru": "Извините, а здесь поблизости есть туалет?",
+          "en": "Excuse me, is there a restroom near here?",
+          "zh": "对了，不好意思，这附近有洗手间吗？",
+          "uz": "Kechirasiz, shu yaqinda hojatxona bormi?",
+          "tg": "Бубахшед, ҳамин наздикӣ ҳоҷатхона ҳаст?"
+        },
+        "note": {
+          "ru": "실례지만 (失禮) — «извините, но…»",
+          "en": "실례지만 (失禮) = “excuse me, but…”",
+          "zh": "실례지만（失禮）＝不好意思、打扰一下",
+          "uz": "실례지만 — kechirasiz",
+          "tg": "실례지만 — бубахшед"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 지하철역 안에 있어요.",
+        "hanja": "네, <em>地下鐵驛</em> 안에 있어요.",
+        "rom": "Ne, jihacheollyeok ane isseoyo.",
+        "tr": {
+          "ru": "Да, внутри станции метро.",
+          "en": "Yes, inside the subway station.",
+          "zh": "有，在地铁站里面。",
+          "uz": "Ha, metro bekati ichida.",
+          "tg": "Ҳа, дохили истгоҳи метро."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "지하철역은 어디에 있어요?",
+        "hanja": "<em>地下鐵驛</em>은 어디에 있어요?",
+        "rom": "Jihacheollyeogeun eodie isseoyo?",
+        "tr": {
+          "ru": "А где станция метро?",
+          "en": "And where is the subway station?",
+          "zh": "地铁站在哪儿？",
+          "uz": "Metro bekati qayerda?",
+          "tg": "Истгоҳи метро куҷост?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저기 은행 보여요? 역은 은행 뒤에 있어요.",
+        "hanja": "저기 <em>銀行</em> 보여요? <em>驛</em>은 <em>銀行</em> 뒤에 있어요.",
+        "rom": "Jeogi eunhaeng boyeoyo? Yeogeun eunhaeng dwie isseoyo.",
+        "tr": {
+          "ru": "Видите вон там банк? Станция за банком.",
+          "en": "See the bank over there? The station is behind it.",
+          "zh": "看见那边的银行了吗？车站在银行后面。",
+          "uz": "Ana u bankni koʻryapsizmi? Bekat bank orqasida.",
+          "tg": "Он бонкро мебинед? Истгоҳ паси бонк аст."
+        },
+        "note": {
+          "ru": "보여요? — «видно?»",
+          "en": "보여요? = “Can you see it?”",
+          "zh": "보여요?＝看得见吗？",
+          "uz": "보여요? — koʻrinyaptimi?",
+          "tg": "보여요? — мебинед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 감사합니다!",
+        "hanja": "아, <em>感謝</em>합니다!",
+        "rom": "A, gamsahamnida!",
+        "tr": {
+          "ru": "Ой, спасибо!",
+          "en": "Oh, thank you!",
+          "zh": "啊，谢谢！",
+          "uz": "Rahmat!",
+          "tg": "Ташаккур!"
+        },
+        "note": {
+          "ru": "감사합니다 (感謝) — вежливое «спасибо»",
+          "en": "감사합니다 (感謝) = polite “thank you”",
+          "zh": "감사합니다（感謝）＝谢谢（郑重）",
+          "uz": "감사합니다 — rahmat (rasmiy)",
+          "tg": "감사합니다 — ташаккур (расмӣ)"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 우리 회사 근처에 식당이 많아요. 다음에 같이 점심 먹어요!",
+        "hanja": "아, 우리 <em>會社</em> <em>近處</em>에 <em>食堂</em>이 많아요. 다음에 같이 <em>點心</em> 먹어요!",
+        "rom": "A, uri hoesa geuncheoe sikdangi manayo. Daeume gachi jeomsim meogeoyo!",
+        "tr": {
+          "ru": "Кстати, возле нашей компании много ресторанов. Давайте как-нибудь вместе пообедаем!",
+          "en": "Oh, there are lots of restaurants near our office. Let’s have lunch together sometime!",
+          "zh": "对了，我们公司附近饭馆很多。下次一起吃午饭吧！",
+          "uz": "Aytgancha, kompaniyamiz yonida restoranlar koʻp. Keyin birga tushlik qilaylik!",
+          "tg": "Воқеан, назди ширкати мо тарабхонаҳо бисёранд. Як вақт якҷоя хӯроки нисфирӯзӣ хӯрем!"
+        },
+        "note": {
+          "ru": "많아요 — много; 점심 (點心) — обед, а не закуски; 먹어요 — едим (урок 5)",
+          "en": "많아요 = many; 점심 (點心) = lunch, not dim sum; 먹어요 = eat (lesson 5)",
+          "zh": "많아요＝很多；점심（點心）是午饭，不是点心；먹어요＝吃（第5课）",
+          "uz": "많아요 — koʻp; 점심 — tushlik",
+          "tg": "많아요 — бисёр; 점심 — хӯроки нисфирӯзӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 그럼 다음에 봐요.",
+        "rom": "Joayo! Geureom daeume bwayo.",
+        "tr": {
+          "ru": "Отлично! Тогда до встречи.",
+          "en": "Sounds good! See you next time.",
+          "zh": "好啊！那下次见。",
+          "uz": "Yaxshi! Unda keyin koʻrishamiz.",
+          "tg": "Хуб! Пас то дидор."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "明洞 · 명동 · 東大門 · 동대문",
+    "fact": {
+      "ru": "Многие названия в Сеуле — из иероглифов: 明洞 (명동) — «светлый квартал», 東大門 (동대문) — «Восточные большие ворота». Попробуйте сами прочитать по правилам звуков: 南大門, 新村, 江南.",
+      "en": "Many Seoul place names come from characters: 明洞 (명동) is “bright neighborhood”, 東大門 (동대문) “Great East Gate”. Try reading these with the sound rules: 南大門, 新村, 江南.",
+      "zh": "首尔很多地名来自汉字：明洞（명동），东大门（동대문）。用发音规律试着读读：南大門、新村、江南。",
+      "uz": "Seuldagi koʻp nomlar ierogliflardan: 明洞 (명동), 東大門 (동대문). Oʻzingiz oʻqib koʻring: 南大門, 新村, 江南.",
+      "tg": "Бисёр номҳои Сеул аз иероглифҳоянд: 明洞 (명동), 東大門 (동대문). Худатон хонед: 南大門, 新村, 江南."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свой район: 제 집은 ○○에 있어요. 집 앞에 ○○이/가 있어요. 저는 ○○에서 ○○해요.",
+      "en": "Describe your neighborhood: 제 집은 ○○에 있어요. 집 앞에 ○○이/가 있어요. 저는 ○○에서 ○○해요.",
+      "zh": "描述你住的地方：제 집은 ○○에 있어요. 집 앞에 ○○이/가 있어요. 저는 ○○에서 ○○해요.",
+      "uz": "Mahallangizni tasvirlang: 제 집은 ○○에 있어요. 집 앞에 ○○이/가 있어요.",
+      "tg": "Маҳаллаи худро тасвир кунед: 제 집은 ○○에 있어요. 집 앞에 ○○이/가 있어요."
+    },
+    "summary": [
+      {
+        "ru": "Спрашивать, где что: ○○이/가 어디에 있어요?",
+        "en": "Ask where things are: ○○이/가 어디에 있어요?",
+        "zh": "问在哪儿：○○이/가 어디에 있어요?",
+        "uz": "Qayerda: ○○이/가 어디에 있어요?",
+        "tg": "Куҷо: ○○이/가 어디에 있어요?"
+      },
+      {
+        "ru": "Объяснять, где: 앞, 뒤, 옆, 안 + 에",
+        "en": "Explain where: 앞, 뒤, 옆, 안 + 에",
+        "zh": "说明位置：앞、뒤、옆、안 + 에",
+        "uz": "Joyni tushuntirish: 앞, 뒤, 옆, 안 + 에",
+        "tg": "Ҷойро фаҳмондан: 앞, 뒤, 옆, 안 + 에"
+      },
+      {
+        "ru": "Говорить, куда идёте: ○○에 가요",
+        "en": "Say where you’re going: ○○에 가요",
+        "zh": "说去哪儿：○○에 가요",
+        "uz": "Qayerga: ○○에 가요",
+        "tg": "Ба куҷо: ○○에 가요"
+      },
+      {
+        "ru": "Говорить, где что делаете: ○○에서 공부해요 / 일해요",
+        "en": "Say where you do things: ○○에서 공부해요 / 일해요",
+        "zh": "说在哪儿做什么：○○에서 공부해요 / 일해요",
+        "uz": "Qayerda: ○○에서 공부해요",
+        "tg": "Дар куҷо: ○○에서 공부해요"
+      }
+    ]
+  }
+}

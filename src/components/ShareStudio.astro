@@ -8,7 +8,9 @@ interface Props { lang: Lang; lesson: Lesson; path: string }
 const { lang, lesson, path } = Astro.props;
 const t = useT(lang);
 // слова для открытки: сначала слова с иероглифами, не больше шести
-const words = lesson.words.filter((w: any) => w.trad).slice(0, 6).map((w: any) => ({ ko: w.ko, rom: w.rom, hz: w.trad, mean: String(loc(w.meaning, lang)).split(/[;,，；]/)[0].trim() }));
+// в обычном курсе слов с иероглифами нет — берём любые
+const pool = lesson.words.some((w: any) => w.trad) ? lesson.words.filter((w: any) => w.trad) : lesson.words;
+const words = pool.slice(0, 6).map((w: any) => ({ ko: w.ko, rom: w.rom, hz: w.trad || '', mean: String(loc(w.meaning, lang)).split(/[;,，；]/)[0].trim() }));
 const data = {
   words, lessonId: lesson.id, nWords: lesson.words.length,
   title: String(loc(lesson.title, lang)),

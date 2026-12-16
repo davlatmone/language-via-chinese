@@ -1,0 +1,1505 @@
+{
+  "id": "lesson-02",
+  "slug": "lesson-2",
+  "number": 2,
+  "status": "ready",
+  "hz": "家族",
+  "title": {
+    "ru": "Урок 2. Семья",
+    "en": "Lesson 2. Family",
+    "zh": "第2课 · 家人",
+    "uz": "2-dars. Oila",
+    "tg": "Дарси 2. Оила"
+  },
+  "subtitle": {
+    "ru": "Рассказать о семье, сказать «мой» и «у меня есть». 20 слов, 4 грамматические темы, текст и диалог.",
+    "en": "Talk about your family, say “my” and “I have”. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "介绍家人，会说“我的”和“我有”。20个单词、4个语法、课文和对话。",
+    "uz": "Oila haqida gapirish, «mening» va «menda bor» deyish. 20 soʻz, 4 grammatik mavzu, matn va dialog.",
+    "tg": "Дар бораи оила гуфтан, «аз ман» ва «ман дорам». 20 калима, 4 мавзӯи грамматикӣ, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 1 и звуки",
+      "en": "Review of lesson 1 and sounds",
+      "zh": "复习第1课 · 发音规律",
+      "uz": "1-darsni takrorlash va tovushlar",
+      "tg": "Такрори дарси 1 ва садоҳо"
+    },
+    "gram": {
+      "ru": "Грамматика: 의, 하고 / 와·과, 있어요 / 없어요",
+      "en": "Grammar: 의, 하고 / 와·과, 있어요 / 없어요",
+      "zh": "语法：의、하고 / 와·과、있어요 / 없어요",
+      "uz": "Grammatika: 의, 하고 / 와·과, 있어요 / 없어요",
+      "tg": "Грамматика: 의, 하고 / 와·과, 있어요 / 없어요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Сначала вспомним урок 1: выберите правильную фразу. Потом три новых правила: как китайские j-, q-, x- и f- звучат по-корейски.",
+      "en": "First recall lesson 1: pick the correct sentence. Then three new rules: how Chinese j-, q-, x- and f- sound in Korean.",
+      "zh": "先复习第1课：选出正确的句子。再学三条新规律：汉语的 j、q、x、f 在韩语里怎么读。",
+      "uz": "Avval 1-darsni eslang: toʻgʻri gapni tanlang. Keyin uchta yangi tovush qoidasi.",
+      "tg": "Аввал дарси 1-ро ёд кунед: ҷумлаи дурустро интихоб кунед. Баъд се қоидаи нави садоҳо."
+    },
+    "words": {
+      "ru": "20 слов о семье. Обратите внимание: старших братьев и сестёр называют по-разному — смотря кто говорит.",
+      "en": "20 family words. Note that older siblings are called differently depending on who speaks.",
+      "zh": "20个家庭词汇。注意：称呼哥哥姐姐要看说话人是男是女。",
+      "uz": "Oila haqida 20 soʻz. Katta aka-opalar gapiruvchiga qarab ataladi.",
+      "tg": "20 калима дар бораи оила. Бародару хоҳари калонро вобаста ба гӯянда мегӯянд."
+    },
+    "gram": {
+      "ru": "Четыре инструмента, чтобы говорить о семье: «мой», «и», «есть / нет» и кто кого как называет.",
+      "en": "Four tools for talking about family: “my”, “and”, “have / don’t have”, and who calls whom what.",
+      "zh": "谈论家人的四个工具：“我的”“和”“有 / 没有”，以及谁怎么称呼谁。",
+      "uz": "Oila haqida gapirish uchun toʻrt vosita.",
+      "tg": "Чор воситаи сӯҳбат дар бораи оила."
+    },
+    "text": {
+      "ru": "Минджун показывает семейное фото. Слушайте каждую фразу, потом читайте вслух.",
+      "en": "Minjun shows a family photo. Listen to each line, then read it aloud.",
+      "zh": "民俊在给大家看全家福。逐句听，再大声朗读。",
+      "uz": "Minjun oilaviy suratni koʻrsatadi. Tinglang va ovoz chiqarib oʻqing.",
+      "tg": "Минҷун акси оилавиро нишон медиҳад. Гӯш кунед ва баланд хонед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй замечает у Минджуна семейное фото. Послушайте, затем сыграйте одну из ролей.",
+      "en": "Li Wei notices Minjun’s family photo. Listen, then play one of the roles.",
+      "zh": "李伟看到了民俊的全家福。先听，再选一个角色练习。",
+      "uz": "Li Vey Minjunning oilaviy suratini koʻradi. Tinglang, soʻng rol oʻynang.",
+      "tg": "Ли Вей акси оилавии Минҷунро мебинад. Гӯш кунед, баъд нақш бозӣ кунед."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days makes the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlang.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кунед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я — студент.»",
+        "en": "“I am a student.”",
+        "zh": "“我是学生。”",
+        "uz": "«Men talabaman.»",
+        "tg": "«Ман донишҷӯ ҳастам.»"
+      },
+      "options": [
+        "저는 학생이에요.",
+        "저는 학생예요.",
+        "저는 학생은이에요."
+      ],
+      "answer": "저는 학생이에요.",
+      "why": {
+        "ru": "생 — согласная → 이에요",
+        "en": "생 ends in a consonant → 이에요",
+        "zh": "생 有收音 → 이에요",
+        "uz": "생 — undosh → 이에요",
+        "tg": "생 — ҳамсадо → 이에요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Учитель — кореец.»",
+        "en": "“The teacher is Korean.”",
+        "zh": "“老师是韩国人。”",
+        "uz": "«Oʻqituvchi — koreys.»",
+        "tg": "«Муаллим кореягӣ аст.»"
+      },
+      "options": [
+        "선생님은 한국 사람이에요.",
+        "선생님는 한국 사람이에요.",
+        "선생님은 한국 사람예요."
+      ],
+      "answer": "선생님은 한국 사람이에요.",
+      "why": {
+        "ru": "님 — согласная → 은; 람 — согласная → 이에요",
+        "en": "님 → 은; 람 → 이에요",
+        "zh": "님 → 은；람 → 이에요",
+        "uz": "님 → 은; 람 → 이에요",
+        "tg": "님 → 은; 람 → 이에요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я не врач.»",
+        "en": "“I am not a doctor.”",
+        "zh": "“我不是医生。”",
+        "uz": "«Men shifokor emasman.»",
+        "tg": "«Ман духтур нестам.»"
+      },
+      "options": [
+        "저는 의사가 아니에요.",
+        "저는 의사이 아니에요.",
+        "저는 의사가 아니요."
+      ],
+      "answer": "저는 의사가 아니에요.",
+      "why": {
+        "ru": "사 — гласная → 가 아니에요",
+        "en": "사 ends in a vowel → 가 아니에요",
+        "zh": "사 无收音 → 가 아니에요",
+        "uz": "사 — unli → 가 아니에요",
+        "tg": "사 — садонок → 가 아니에요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Ли Вэй — китаец.»",
+        "en": "“Li Wei is Chinese.”",
+        "zh": "“李伟是中国人。”",
+        "uz": "«Li Vey — xitoylik.»",
+        "tg": "«Ли Вей чинӣ аст.»"
+      },
+      "options": [
+        "리웨이 씨는 중국 사람이에요.",
+        "리웨이 씨는 중국 사람예요.",
+        "리웨이 씨가 중국 사람은이에요."
+      ],
+      "answer": "리웨이 씨는 중국 사람이에요."
+    },
+    {
+      "prompt": {
+        "ru": "«Рад(а) встрече.»",
+        "en": "“Nice to meet you.”",
+        "zh": "“很高兴认识你。”",
+        "uz": "«Tanishganimdan xursandman.»",
+        "tg": "«Аз шиносоӣ шодам.»"
+      },
+      "options": [
+        "만나서 반가워요.",
+        "안녕하세요.",
+        "아니요."
+      ],
+      "answer": "만나서 반가워요."
+    }
+  ],
+  "soundRules": [
+    {
+      "rule": "j-, q- (из g-, k-) → ㄱ",
+      "examples": [
+        {
+          "hanja": "家",
+          "pinyin": "jiā",
+          "hangul": "가"
+        },
+        {
+          "hanja": "舊",
+          "pinyin": "jiù",
+          "hangul": "구"
+        }
+      ]
+    },
+    {
+      "rule": "x- (из h-) → ㅎ",
+      "examples": [
+        {
+          "hanja": "兄",
+          "pinyin": "xiōng",
+          "hangul": "형"
+        },
+        {
+          "hanja": "下",
+          "pinyin": "xià",
+          "hangul": "하"
+        }
+      ]
+    },
+    {
+      "rule": "f- → ㅂ",
+      "examples": [
+        {
+          "hanja": "父",
+          "pinyin": "fù",
+          "hangul": "부"
+        },
+        {
+          "hanja": "夫",
+          "pinyin": "fū",
+          "hangul": "부"
+        }
+      ]
+    }
+  ],
+  "soundQuiz": [
+    {
+      "hanja": "家",
+      "pinyin": "jiā",
+      "answer": "가",
+      "options": [
+        "자",
+        "가",
+        "하"
+      ]
+    },
+    {
+      "hanja": "父",
+      "pinyin": "fù",
+      "answer": "부",
+      "options": [
+        "후",
+        "부",
+        "푸"
+      ]
+    },
+    {
+      "hanja": "兄",
+      "pinyin": "xiōng",
+      "answer": "형",
+      "options": [
+        "경",
+        "형",
+        "송"
+      ]
+    },
+    {
+      "hanja": "族",
+      "pinyin": "zú",
+      "answer": "족",
+      "options": [
+        "주",
+        "족",
+        "촉"
+      ]
+    },
+    {
+      "hanja": "婚",
+      "pinyin": "hūn",
+      "answer": "혼",
+      "options": [
+        "훈",
+        "혼",
+        "곤"
+      ]
+    },
+    {
+      "hanja": "江",
+      "pinyin": "jiāng",
+      "answer": "강",
+      "options": [
+        "장",
+        "강",
+        "향"
+      ]
+    }
+  ],
+  "words": [
+    {
+      "ko": "가족",
+      "rom": "gajok",
+      "trad": "家族",
+      "simp": "家族",
+      "pinyin": "jiāzú",
+      "meaning": {
+        "ru": "семья",
+        "en": "family",
+        "zh": "家人；家庭",
+        "uz": "oila",
+        "tg": "оила"
+      },
+      "warning": {
+        "ru": "в кит. 家族 — «род, клан»; обычная семья — 家庭, 家人",
+        "en": "In Chinese 家族 means “clan”; an ordinary family is 家庭 / 家人",
+        "zh": "中文“家族”指宗族；韩语 가족 就是一般的“家人”",
+        "uz": "xitoychada 家族 — «urugʻ»; oddiy oila — 家庭",
+        "tg": "дар чинӣ 家族 — «авлод»; оилаи оддӣ — 家庭"
+      }
+    },
+    {
+      "ko": "부모님",
+      "rom": "bumonim",
+      "trad": "父母",
+      "simp": "父母",
+      "pinyin": "fùmǔ",
+      "meaning": {
+        "ru": "родители (вежливо)",
+        "en": "parents (polite)",
+        "zh": "父母（敬语）",
+        "uz": "ota-ona (hurmat)",
+        "tg": "падару модар (эҳтиромона)"
+      },
+      "note": {
+        "ru": "부모 + 님 — вежливый суффикс, как в 선생님",
+        "en": "부모 + polite 님, as in 선생님",
+        "zh": "부모 + 敬语后缀 님，同 선생님",
+        "uz": "부모 + hurmat qoʻshimchasi 님",
+        "tg": "부모 + пасванди эҳтиромии 님"
+      },
+      "suffix": "님"
+    },
+    {
+      "ko": "아버지",
+      "rom": "abeoji",
+      "meaning": {
+        "ru": "отец",
+        "en": "father",
+        "zh": "父亲",
+        "uz": "ota",
+        "tg": "падар"
+      },
+      "note": {
+        "ru": "по-домашнему 아빠 — папа",
+        "en": "informal: 아빠 (dad)",
+        "zh": "口语：아빠（爸爸）",
+        "uz": "uyda: 아빠 — dada",
+        "tg": "дар хона: 아빠 — падарҷон"
+      }
+    },
+    {
+      "ko": "어머니",
+      "rom": "eomeoni",
+      "meaning": {
+        "ru": "мать",
+        "en": "mother",
+        "zh": "母亲",
+        "uz": "ona",
+        "tg": "модар"
+      },
+      "note": {
+        "ru": "по-домашнему 엄마 — мама",
+        "en": "informal: 엄마 (mom)",
+        "zh": "口语：엄마（妈妈）",
+        "uz": "uyda: 엄마 — oyi",
+        "tg": "дар хона: 엄마 — модарҷон"
+      }
+    },
+    {
+      "ko": "형제",
+      "rom": "hyeongje",
+      "trad": "兄弟",
+      "simp": "兄弟",
+      "pinyin": "xiōngdì",
+      "meaning": {
+        "ru": "братья и сёстры",
+        "en": "siblings",
+        "zh": "兄弟姐妹",
+        "uz": "aka-uka, opa-singil",
+        "tg": "бародару хоҳар"
+      },
+      "note": {
+        "ru": "형제가 있어요? — у вас есть братья или сёстры?",
+        "en": "형제가 있어요? = Do you have siblings?",
+        "zh": "형제가 있어요? ＝你有兄弟姐妹吗？",
+        "uz": "형제가 있어요? — aka-ukangiz bormi?",
+        "tg": "형제가 있어요? — бародару хоҳар доред?"
+      }
+    },
+    {
+      "ko": "형",
+      "rom": "hyeong",
+      "trad": "兄",
+      "simp": "兄",
+      "pinyin": "xiōng",
+      "meaning": {
+        "ru": "старший брат (говорит мужчина)",
+        "en": "older brother (said by a man)",
+        "zh": "哥哥（男性说）",
+        "uz": "aka (erkak aytadi)",
+        "tg": "бародари калон (мард мегӯяд)"
+      }
+    },
+    {
+      "ko": "오빠",
+      "rom": "oppa",
+      "meaning": {
+        "ru": "старший брат (говорит женщина)",
+        "en": "older brother (said by a woman)",
+        "zh": "哥哥（女性说）",
+        "uz": "aka (ayol aytadi)",
+        "tg": "бародари калон (зан мегӯяд)"
+      }
+    },
+    {
+      "ko": "누나",
+      "rom": "nuna",
+      "meaning": {
+        "ru": "старшая сестра (говорит мужчина)",
+        "en": "older sister (said by a man)",
+        "zh": "姐姐（男性说）",
+        "uz": "opa (erkak aytadi)",
+        "tg": "хоҳари калон (мард мегӯяд)"
+      }
+    },
+    {
+      "ko": "언니",
+      "rom": "eonni",
+      "meaning": {
+        "ru": "старшая сестра (говорит женщина)",
+        "en": "older sister (said by a woman)",
+        "zh": "姐姐（女性说）",
+        "uz": "opa (ayol aytadi)",
+        "tg": "хоҳари калон (зан мегӯяд)"
+      }
+    },
+    {
+      "ko": "동생",
+      "rom": "dongsaeng",
+      "trad": "同生",
+      "simp": "同生",
+      "pinyin": "tóngshēng",
+      "meaning": {
+        "ru": "младший брат или сестра",
+        "en": "younger sibling",
+        "zh": "弟弟或妹妹",
+        "uz": "uka yoki singil",
+        "tg": "бародар ё хоҳари хурд"
+      },
+      "warning": {
+        "ru": "в кит. такого слова нет: «младший брат» — 弟弟, «сестра» — 妹妹",
+        "en": "Not a Chinese word: Chinese says 弟弟 / 妹妹",
+        "zh": "中文没有这个词，说“弟弟、妹妹”",
+        "uz": "xitoychada bunday soʻz yoʻq: 弟弟 / 妹妹",
+        "tg": "дар чинӣ чунин калима нест: 弟弟 / 妹妹"
+      }
+    },
+    {
+      "ko": "여동생",
+      "rom": "yeodongsaeng",
+      "trad": "女同生",
+      "simp": "女同生",
+      "pinyin": "nǚ tóngshēng",
+      "meaning": {
+        "ru": "младшая сестра",
+        "en": "younger sister",
+        "zh": "妹妹",
+        "uz": "singil",
+        "tg": "хоҳари хурд"
+      },
+      "note": {
+        "ru": "младший брат — 남동생 (男同生)",
+        "en": "younger brother: 남동생 (男同生)",
+        "zh": "弟弟：남동생（男同生）",
+        "uz": "uka — 남동생",
+        "tg": "бародари хурд — 남동생"
+      }
+    },
+    {
+      "ko": "남편",
+      "rom": "nampyeon",
+      "trad": "男便",
+      "simp": "男便",
+      "pinyin": "nánbiàn",
+      "meaning": {
+        "ru": "муж",
+        "en": "husband",
+        "zh": "丈夫",
+        "uz": "er",
+        "tg": "шавҳар"
+      },
+      "warning": {
+        "ru": "корейское слово из иероглифов; по-китайски «муж» — 丈夫, 老公",
+        "en": "A Korean-made word; Chinese says 丈夫 / 老公",
+        "zh": "韩国自造的汉字词，中文说“丈夫、老公”",
+        "uz": "koreyscha soʻz; xitoycha 丈夫",
+        "tg": "калимаи кореягӣ; ба чинӣ 丈夫"
+      }
+    },
+    {
+      "ko": "아내",
+      "rom": "anae",
+      "meaning": {
+        "ru": "жена",
+        "en": "wife",
+        "zh": "妻子",
+        "uz": "xotin",
+        "tg": "зан, ҳамсар"
+      }
+    },
+    {
+      "ko": "아들",
+      "rom": "adeul",
+      "meaning": {
+        "ru": "сын",
+        "en": "son",
+        "zh": "儿子",
+        "uz": "oʻgʻil",
+        "tg": "писар"
+      }
+    },
+    {
+      "ko": "딸",
+      "rom": "ttal",
+      "meaning": {
+        "ru": "дочь",
+        "en": "daughter",
+        "zh": "女儿",
+        "uz": "qiz",
+        "tg": "духтар"
+      }
+    },
+    {
+      "ko": "여자",
+      "rom": "yeoja",
+      "trad": "女子",
+      "simp": "女子",
+      "pinyin": "nǚzǐ",
+      "meaning": {
+        "ru": "женщина, девушка",
+        "en": "woman, girl",
+        "zh": "女人；女的",
+        "uz": "ayol, qiz",
+        "tg": "зан, духтар"
+      },
+      "warning": {
+        "ru": "в кит. 女子 звучит книжно (女子学校); в кор. это обычное слово. 여자 친구 — девушка (подруга)",
+        "en": "In Chinese 女子 is formal; in Korean it is everyday. 여자 친구 = girlfriend",
+        "zh": "中文“女子”偏书面；韩语是日常词。여자 친구＝女朋友",
+        "uz": "xitoychada kitobiy; 여자 친구 — sevgili qiz",
+        "tg": "дар чинӣ китобӣ; 여자 친구 — дӯстдухтар"
+      }
+    },
+    {
+      "ko": "친구",
+      "rom": "chingu",
+      "trad": "親舊",
+      "simp": "亲旧",
+      "pinyin": "qīnjiù",
+      "meaning": {
+        "ru": "друг, подруга",
+        "en": "friend",
+        "zh": "朋友",
+        "uz": "doʻst",
+        "tg": "дӯст"
+      },
+      "warning": {
+        "ru": "в кит. 亲旧 почти не используют; «друг» — 朋友",
+        "en": "亲旧 is not used in modern Chinese; “friend” is 朋友",
+        "zh": "现代中文不用“亲旧”，说“朋友”",
+        "uz": "zamonaviy xitoychada 朋友",
+        "tg": "дар чинии имрӯза 朋友"
+      }
+    },
+    {
+      "ko": "사진",
+      "rom": "sajin",
+      "trad": "寫眞",
+      "simp": "写真",
+      "pinyin": "xiězhēn",
+      "meaning": {
+        "ru": "фотография",
+        "en": "photo",
+        "zh": "照片",
+        "uz": "surat",
+        "tg": "сурат, акс"
+      },
+      "warning": {
+        "ru": "в кит. 写真 — постановочная фотосессия; в кор. любое фото",
+        "en": "In Chinese 写真 is a posed photo shoot; in Korean any photo",
+        "zh": "中文“写真”指写真集；韩语泛指照片",
+        "uz": "xitoychada 写真 — fotosessiya; koreyschada har qanday surat",
+        "tg": "дар чинӣ 写真 — аксбардории махсус; дар кореягӣ ҳар акс"
+      }
+    },
+    {
+      "ko": "우리",
+      "rom": "uri",
+      "meaning": {
+        "ru": "мы; наш",
+        "en": "we; our",
+        "zh": "我们；我们的",
+        "uz": "biz; bizning",
+        "tg": "мо; аз мо"
+      },
+      "note": {
+        "ru": "우리 가족 — «наша семья»: корейцы говорят «наш» там, где мы скажем «моя»",
+        "en": "우리 가족 = “our family”: Koreans say “our” where English says “my”",
+        "zh": "우리 가족＝“我们家”，韩国人常用“我们的”代替“我的”",
+        "uz": "우리 가족 — «bizning oila»",
+        "tg": "우리 가족 — «оилаи мо»"
+      }
+    },
+    {
+      "ko": "누구",
+      "rom": "nugu",
+      "meaning": {
+        "ru": "кто",
+        "en": "who",
+        "zh": "谁",
+        "uz": "kim",
+        "tg": "кӣ"
+      },
+      "note": {
+        "ru": "누구예요? — кто это?",
+        "en": "누구예요? = Who is it?",
+        "zh": "누구예요?＝是谁？",
+        "uz": "누구예요? — bu kim?",
+        "tg": "누구예요? — ин кист?"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 의 — «чей» и слово «мой»",
+          "en": "1. 의 — “whose” and the word “my”",
+          "zh": "1. 의 —— “的”和“我的”",
+          "uz": "1. 의 — «kimning» va «mening»",
+          "tg": "1. 의 — «аз кӣ» ва «аз ман»"
+        },
+        "body": {
+          "ru": "Частица 의 стоит после владельца: 민준 씨의 사진 — фото Минджуна. В речи её часто опускают: 민준 씨 사진. Произносят обычно [에]. «Мой» — 저의, коротко 제: 제 이름, 제 가족. «Наш» — 우리.",
+          "en": "의 goes after the owner: 민준 씨의 사진 = Minjun’s photo. In speech it is often dropped: 민준 씨 사진, and usually pronounced [에]. “My” is 저의, shortened to 제: 제 이름, 제 가족. “Our” is 우리.",
+          "zh": "의 放在“所有者”后面：민준 씨의 사진＝民俊的照片。口语里常省略：민준 씨 사진，读音多为[에]。“我的”是 저의，缩写为 제：제 이름、제 가족。“我们的”是 우리。",
+          "uz": "의 egadan keyin keladi: 민준 씨의 사진 — Minjunning surati. «Mening» — 저의, qisqasi 제: 제 이름. «Bizning» — 우리.",
+          "tg": "의 пас аз соҳиб меояд: 민준 씨의 사진 — акси Минҷун. «Аз ман» — 저의, кӯтоҳ 제: 제 이름. «Аз мо» — 우리."
+        },
+        "via": {
+          "ru": "Это китайское 的, и порядок тот же: сначала владелец, потом вещь. 我的照片 → 제 사진.",
+          "en": "This is Chinese 的, in the same order: owner first. 我的照片 → 제 사진.",
+          "zh": "就是中文的“的”，语序也一样：我的照片 → 제 사진。",
+          "uz": "Bu xitoycha 的: 我的照片 → 제 사진.",
+          "tg": "Ин 的-и чинӣ аст: 我的照片 → 제 사진."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": [
+          "CMP1"
+        ]
+      },
+      {
+        "title": {
+          "ru": "2. 하고, 와 / 과 — «и» (和)",
+          "en": "2. 하고, 와 / 과 — “and” (和)",
+          "zh": "2. 하고、와 / 과 —— “和”",
+          "uz": "2. 하고, 와 / 과 — «va» (和)",
+          "tg": "2. 하고, 와 / 과 — «ва» (和)"
+        },
+        "body": {
+          "ru": "Соединяют существительные: 아버지하고 어머니 — отец и мать. 하고 — разговорное и подходит после любого слова. 와 / 과 — нейтральнее, чаще на письме: после гласной 와, после согласной 과.",
+          "en": "They join nouns: 아버지하고 어머니 = father and mother. 하고 is conversational and works after any word. 와 / 과 is more neutral and common in writing: 와 after a vowel, 과 after a consonant.",
+          "zh": "用来连接名词：아버지하고 어머니＝爸爸和妈妈。하고 偏口语，接在任何词后都行。와 / 과 更中性，多用于书面：无收音用 와，有收音用 과。",
+          "uz": "Otlarni bogʻlaydi: 아버지하고 어머니 — ota va ona. 하고 — soʻzlashuv uslubi. 와 unlidan keyin, 과 undoshdan keyin.",
+          "tg": "Исмҳоро мепайвандад: 아버지하고 어머니 — падар ва модар. 하고 — гуфтугӯӣ. 와 пас аз садонок, 과 пас аз ҳамсадо."
+        },
+        "via": {
+          "ru": "Это 和 / 跟: 爸爸和妈妈 → 아버지하고 어머니. Как и 和, они не соединяют глаголы.",
+          "en": "Like 和 / 跟: 爸爸和妈妈 → 아버지하고 어머니. As with 和, they never join verbs.",
+          "zh": "相当于“和 / 跟”：爸爸和妈妈 → 아버지하고 어머니。和“和”一样，不能连接动词。",
+          "uz": "Bu 和: 爸爸和妈妈 → 아버지하고 어머니.",
+          "tg": "Ин 和 аст: 爸爸和妈妈 → 아버지하고 어머니."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": [
+          "CMP2"
+        ]
+      },
+      {
+        "title": {
+          "ru": "3. 이 / 가 있어요 · 없어요 — «есть / нет»",
+          "en": "3. 이 / 가 있어요 · 없어요 — “have / don’t have”",
+          "zh": "3. 이 / 가 있어요 · 없어요 —— “有 / 没有”",
+          "uz": "3. 이 / 가 있어요 · 없어요 — «bor / yoʻq»",
+          "tg": "3. 이 / 가 있어요 · 없어요 — «ҳаст / нест»"
+        },
+        "body": {
+          "ru": "있어요 — есть, 없어요 — нет. То, что есть или чего нет, отмечаем частицей 이 (после согласной) или 가 (после гласной): 누나가 있어요 — у меня есть старшая сестра. Вопрос — та же фраза с вопросительной интонацией.",
+          "en": "있어요 = there is / I have, 없어요 = there isn’t / I don’t have. Mark the thing with 이 after a consonant or 가 after a vowel: 누나가 있어요 = I have an older sister. A question is the same sentence with rising intonation.",
+          "zh": "있어요＝有，없어요＝没有。“有/没有”的东西后面加 이（有收音）或 가（无收音）：누나가 있어요＝我有姐姐。疑问句只要语调上扬。",
+          "uz": "있어요 — bor, 없어요 — yoʻq. Narsa 이 (undoshdan keyin) yoki 가 (unlidan keyin) bilan belgilanadi: 누나가 있어요.",
+          "tg": "있어요 — ҳаст, 없어요 — нест. Чиз бо 이 (пас аз ҳамсадо) ё 가 (пас аз садонок) ишора мешавад: 누나가 있어요."
+        },
+        "via": {
+          "ru": "Это 有 / 没有, только глагол уходит в конец: 我有姐姐 → 저는 누나가 있어요.",
+          "en": "These are 有 / 没有 with the verb at the end: 我有姐姐 → 저는 누나가 있어요.",
+          "zh": "就是“有 / 没有”，只是动词放在句末：我有姐姐 → 저는 누나가 있어요。",
+          "uz": "Bu 有 / 没有: 我有姐姐 → 저는 누나가 있어요.",
+          "tg": "Ин 有 / 没有: 我有姐姐 → 저는 누나가 있어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": [
+          "CMP3"
+        ]
+      },
+      {
+        "title": {
+          "ru": "4. Кто говорит: 형 / 오빠, 누나 / 언니",
+          "en": "4. Who is speaking: 형 / 오빠, 누나 / 언니",
+          "zh": "4. 谁在说：형 / 오빠，누나 / 언니",
+          "uz": "4. Kim gapiryapti: 형 / 오빠, 누나 / 언니",
+          "tg": "4. Кӣ мегӯяд: 형 / 오빠, 누나 / 언니"
+        },
+        "body": {
+          "ru": "Старших братьев и сестёр называют по-разному в зависимости от того, кто говорит. Мужчина: 형 — брат, 누나 — сестра. Женщина: 오빠 — брат, 언니 — сестра. Младших все называют одинаково: 동생, 남동생, 여동생.",
+          "en": "Older siblings are named differently depending on who speaks. A man says 형 (brother) and 누나 (sister); a woman says 오빠 (brother) and 언니 (sister). Younger siblings are the same for everyone: 동생, 남동생, 여동생.",
+          "zh": "称呼哥哥、姐姐要看说话人的性别。男性：형（哥哥）、누나（姐姐）。女性：오빠（哥哥）、언니（姐姐）。弟弟妹妹大家都一样：동생、남동생、여동생。",
+          "uz": "Katta aka-opalar gapiruvchiga qarab ataladi. Erkak: 형, 누나. Ayol: 오빠, 언니. Kichiklar — hamma uchun 동생.",
+          "tg": "Бародару хоҳари калонро вобаста ба гӯянда мегӯянд. Мард: 형, 누나. Зан: 오빠, 언니. Хурдҳо — барои ҳама 동생."
+        },
+        "via": {
+          "ru": "В китайском 哥哥 и 姐姐 не зависят от того, кто говорит, а в корейском зависят.",
+          "en": "Chinese 哥哥 and 姐姐 don’t depend on the speaker; Korean ones do.",
+          "zh": "中文的“哥哥、姐姐”不分说话人，韩语要分。",
+          "uz": "Xitoychada 哥哥, 姐姐 gapiruvchiga bogʻliq emas.",
+          "tg": "Дар чинӣ 哥哥, 姐姐 ба гӯянда вобаста нестанд."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "의",
+          "examples": "민준 씨의 사진 · 선생님의 이름",
+          "label": {
+            "ru": "после владельца",
+            "en": "after the owner",
+            "zh": "接在所有者后",
+            "uz": "egadan keyin",
+            "tg": "пас аз соҳиб"
+          }
+        },
+        {
+          "form": "제",
+          "examples": "제 이름 · 제 가족",
+          "label": {
+            "ru": "저의 → 제 (мой)",
+            "en": "저의 → 제 (my)",
+            "zh": "저의 → 제（我的）",
+            "uz": "저의 → 제 (mening)",
+            "tg": "저의 → 제 (аз ман)"
+          }
+        },
+        {
+          "form": "우리",
+          "examples": "우리 가족 · 우리 어머니",
+          "label": {
+            "ru": "наш (часто вместо «мой»)",
+            "en": "our (often for “my”)",
+            "zh": "我们的（常代替“我的”）",
+            "uz": "bizning",
+            "tg": "аз мо"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "하고",
+          "examples": "형하고 누나 · 사진하고 이름",
+          "label": {
+            "ru": "после любого слова (разг.)",
+            "en": "after any word (spoken)",
+            "zh": "任何词后（口语）",
+            "uz": "har qanday soʻzdan keyin",
+            "tg": "пас аз ҳар калима"
+          }
+        },
+        {
+          "form": "과",
+          "examples": "형과 누나 · 선생님과 학생",
+          "after": "consonant"
+        },
+        {
+          "form": "와",
+          "examples": "누나와 형 · 의사와 간호사",
+          "after": "vowel"
+        }
+      ],
+      "R3": [
+        {
+          "form": "이 있어요 / 없어요",
+          "examples": "형이 있어요 · 사진이 없어요",
+          "after": "consonant"
+        },
+        {
+          "form": "가 있어요 / 없어요",
+          "examples": "누나가 있어요 · 친구가 없어요",
+          "after": "vowel"
+        }
+      ],
+      "R4": [
+        {
+          "form": "형 · 누나",
+          "examples": "민준: 우리 형, 우리 누나",
+          "label": {
+            "ru": "говорит мужчина",
+            "en": "a man speaks",
+            "zh": "男性说",
+            "uz": "erkak gapiradi",
+            "tg": "мард мегӯяд"
+          }
+        },
+        {
+          "form": "오빠 · 언니",
+          "examples": "수아: 우리 오빠, 우리 언니",
+          "label": {
+            "ru": "говорит женщина",
+            "en": "a woman speaks",
+            "zh": "女性说",
+            "uz": "ayol gapiradi",
+            "tg": "зан мегӯяд"
+          }
+        },
+        {
+          "form": "동생",
+          "examples": "남동생 · 여동생",
+          "label": {
+            "ru": "младшие — для всех",
+            "en": "younger — for everyone",
+            "zh": "弟弟妹妹——都一样",
+            "uz": "kichiklar — hamma uchun",
+            "tg": "хурдҳо — барои ҳама"
+          }
+        }
+      ]
+    },
+    "compare": {
+      "CMP1": {
+        "zh": "这是<mark>我的</mark>照片。",
+        "ko": "이건 <mark>제</mark> 사진이에요.",
+        "order": "这 · 是 · 我的 · 照片 → 이건 · 제 · 사진 · 이에요"
+      },
+      "CMP2": {
+        "zh": "爸爸<mark>和</mark>妈妈",
+        "ko": "아버지<mark>하고</mark> 어머니",
+        "order": "爸爸 · 和 · 妈妈 → 아버지 · 하고 · 어머니"
+      },
+      "CMP3": {
+        "zh": "我<mark>有</mark>姐姐。",
+        "ko": "저는 누나가 <mark>있어요</mark>.",
+        "order": "我 · 有 · 姐姐 → 저는 · 누나가 · 있어요"
+      }
+    },
+    "examples": [
+      {
+        "ko": "제 이름은 김민준이에요.",
+        "hanja": "제 이름은 <em>金</em>민준이에요.",
+        "rom": "Je ireumeun Gim Minjunieyo.",
+        "tr": {
+          "ru": "Меня зовут Ким Минджун.",
+          "en": "My name is Kim Minjun.",
+          "zh": "我叫金民俊。",
+          "uz": "Mening ismim Kim Minjun.",
+          "tg": "Номи ман Ким Минҷун аст."
+        }
+      },
+      {
+        "ko": "이건 리웨이 씨의 사진이에요.",
+        "hanja": "이건 리웨이 <em>氏</em>의 <em>寫眞</em>이에요.",
+        "rom": "Igeon Riwei ssiui sajinieyo.",
+        "tr": {
+          "ru": "Это фотография Ли Вэя.",
+          "en": "This is Li Wei’s photo.",
+          "zh": "这是李伟的照片。",
+          "uz": "Bu Li Veyning surati.",
+          "tg": "Ин акси Ли Вей аст."
+        }
+      },
+      {
+        "ko": "아버지하고 어머니는 회사원이에요.",
+        "hanja": "아버지하고 어머니는 <em>會社員</em>이에요.",
+        "rom": "Abeojihago eomeonineun hoesawonieyo.",
+        "tr": {
+          "ru": "Отец и мать — офисные служащие.",
+          "en": "My father and mother are office workers.",
+          "zh": "爸爸和妈妈是公司职员。",
+          "uz": "Otam va onam ofis xodimlari.",
+          "tg": "Падару модарам кормандони ширкатанд."
+        }
+      },
+      {
+        "ko": "저는 누나가 있어요.",
+        "rom": "Jeoneun nunaga isseoyo.",
+        "tr": {
+          "ru": "У меня есть старшая сестра.",
+          "en": "I have an older sister.",
+          "zh": "我有姐姐。",
+          "uz": "Mening opam bor.",
+          "tg": "Ман хоҳари калон дорам."
+        }
+      },
+      {
+        "ko": "민준 씨는 형제가 있어요?",
+        "hanja": "민준 <em>氏</em>는 <em>兄弟</em>가 있어요?",
+        "rom": "Minjun ssineun hyeongjega isseoyo?",
+        "tr": {
+          "ru": "Минджун, у вас есть братья или сёстры?",
+          "en": "Minjun, do you have siblings?",
+          "zh": "民俊，你有兄弟姐妹吗？",
+          "uz": "Minjun, aka-ukangiz bormi?",
+          "tg": "Минҷун, бародару хоҳар доред?"
+        }
+      },
+      {
+        "ko": "저는 남동생이 없어요.",
+        "hanja": "저는 <em>男同生</em>이 없어요.",
+        "rom": "Jeoneun namdongsaengi eopseoyo.",
+        "tr": {
+          "ru": "У меня нет младшего брата.",
+          "en": "I don’t have a younger brother.",
+          "zh": "我没有弟弟。",
+          "uz": "Mening ukam yoʻq.",
+          "tg": "Ман бародари хурд надорам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "아버지__ 어머니",
+        "options": [
+          "와",
+          "과"
+        ],
+        "answer": "와",
+        "why": {
+          "ru": "지 — гласная → 와",
+          "en": "지 ends in a vowel → 와",
+          "zh": "지 无收音 → 와",
+          "uz": "지 — unli → 와",
+          "tg": "지 — садонок → 와"
+        }
+      },
+      {
+        "question": "선생님__ 학생",
+        "options": [
+          "와",
+          "과"
+        ],
+        "answer": "과",
+        "why": {
+          "ru": "님 — согласная ㅁ → 과",
+          "en": "님 ends in ㅁ → 과",
+          "zh": "님 有收音 → 과",
+          "uz": "님 — undosh → 과",
+          "tg": "님 — ҳамсадо → 과"
+        }
+      },
+      {
+        "question": "저는 누나__ 있어요.",
+        "options": [
+          "이",
+          "가"
+        ],
+        "answer": "가",
+        "why": {
+          "ru": "나 — гласная → 가",
+          "en": "나 ends in a vowel → 가",
+          "zh": "나 无收音 → 가",
+          "uz": "나 — unli → 가",
+          "tg": "나 — садонок → 가"
+        }
+      },
+      {
+        "question": "리웨이 씨는 형__ 없어요.",
+        "options": [
+          "이",
+          "가"
+        ],
+        "answer": "이",
+        "why": {
+          "ru": "형 — согласная ㅇ → 이",
+          "en": "형 ends in ㅇ → 이",
+          "zh": "형 有收音 → 이",
+          "uz": "형 — undosh → 이",
+          "tg": "형 — ҳамсадо → 이"
+        }
+      },
+      {
+        "question": "__ 이름은 리웨이예요.",
+        "options": [
+          "제",
+          "저"
+        ],
+        "answer": "제",
+        "why": {
+          "ru": "«мой»: 저의 → 제",
+          "en": "“my”: 저의 → 제",
+          "zh": "“我的”：저의 → 제",
+          "uz": "«mening»: 저의 → 제",
+          "tg": "«аз ман»: 저의 → 제"
+        }
+      },
+      {
+        "question": "(민준) 우리 __는 회사원이에요.",
+        "options": [
+          "누나",
+          "언니"
+        ],
+        "answer": "누나",
+        "why": {
+          "ru": "Минджун — мужчина → 누나",
+          "en": "Minjun is a man → 누나",
+          "zh": "民俊是男性 → 누나",
+          "uz": "Minjun — erkak → 누나",
+          "tg": "Минҷун — мард → 누나"
+        }
+      },
+      {
+        "question": "(수아) 우리 __는 기자예요.",
+        "options": [
+          "형",
+          "오빠"
+        ],
+        "answer": "오빠",
+        "why": {
+          "ru": "Суа — женщина → 오빠",
+          "en": "Sua is a woman → 오빠",
+          "zh": "秀雅是女性 → 오빠",
+          "uz": "Suа — ayol → 오빠",
+          "tg": "Суа — зан → 오빠"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "이건 우리 가족 사진이에요.",
+      "hanja": "이건 우리 <em>家族</em> <em>寫眞</em>이에요.",
+      "rom": "Igeon uri gajok sajinieyo.",
+      "tr": {
+        "ru": "Это фото моей семьи.",
+        "en": "This is a photo of my family.",
+        "zh": "这是我们家的照片。",
+        "uz": "Bu oilamizning surati.",
+        "tg": "Ин акси оилаи мо."
+      },
+      "note": {
+        "ru": "이건 = 이것은 «это»",
+        "en": "이건 = 이것은 “this”",
+        "zh": "이건＝이것은“这个”",
+        "uz": "이건 = «bu»",
+        "tg": "이건 = «ин»"
+      }
+    },
+    {
+      "ko": "이분은 제 아버지예요.",
+      "rom": "Ibuneun je abeojiyeyo.",
+      "tr": {
+        "ru": "Это мой отец.",
+        "en": "This is my father.",
+        "zh": "这位是我爸爸。",
+        "uz": "Bu kishi mening otam.",
+        "tg": "Ин кас падари ман."
+      },
+      "note": {
+        "ru": "이분 — «этот человек», вежливо о старших",
+        "en": "이분 = “this person”, polite",
+        "zh": "이분＝“这位”（尊敬）",
+        "uz": "이분 — «bu kishi» (hurmat)",
+        "tg": "이분 — «ин кас» (эҳтиром)"
+      }
+    },
+    {
+      "ko": "아버지는 의사예요.",
+      "hanja": "아버지는 <em>醫師</em>예요.",
+      "rom": "Abeojineun uisayeyo.",
+      "tr": {
+        "ru": "Отец — врач.",
+        "en": "My father is a doctor.",
+        "zh": "爸爸是医生。",
+        "uz": "Otam — shifokor.",
+        "tg": "Падарам духтур аст."
+      }
+    },
+    {
+      "ko": "이분은 제 어머니예요. 어머니는 선생님이에요.",
+      "hanja": "이분은 제 어머니예요. 어머니는 <em>先生</em>님이에요.",
+      "rom": "Ibuneun je eomeoniyeyo. Eomeonineun seonsaengnimieyo.",
+      "tr": {
+        "ru": "Это моя мама. Мама — учительница.",
+        "en": "This is my mother. She is a teacher.",
+        "zh": "这位是我妈妈。妈妈是老师。",
+        "uz": "Bu onam. Onam — oʻqituvchi.",
+        "tg": "Ин модарам. Модарам муаллим аст."
+      }
+    },
+    {
+      "ko": "그리고 이 사람은 제 여동생이에요.",
+      "hanja": "그리고 이 사람은 제 <em>女同生</em>이에요.",
+      "rom": "Geurigo i sarameun je yeodongsaengieyo.",
+      "tr": {
+        "ru": "А это моя младшая сестра.",
+        "en": "And this is my younger sister.",
+        "zh": "还有，这是我妹妹。",
+        "uz": "Bu esa mening singlim.",
+        "tg": "Ин бошад, хоҳари хурдиам."
+      },
+      "note": {
+        "ru": "그리고 — «и, а ещё» в начале фразы",
+        "en": "그리고 = “and also” at the start",
+        "zh": "그리고＝“还有、而且”",
+        "uz": "그리고 — «va yana»",
+        "tg": "그리고 — «ва боз»"
+      }
+    },
+    {
+      "ko": "여동생은 대학생이에요.",
+      "hanja": "<em>女同生</em>은 <em>大學生</em>이에요.",
+      "rom": "Yeodongsaengeun daehaksaengieyo.",
+      "tr": {
+        "ru": "Сестра — студентка.",
+        "en": "My sister is a university student.",
+        "zh": "妹妹是大学生。",
+        "uz": "Singlim — talaba.",
+        "tg": "Хоҳарам донишҷӯ аст."
+      }
+    },
+    {
+      "ko": "여동생 이름은 김수아예요.",
+      "hanja": "<em>女同生</em> 이름은 <em>金</em>수아예요.",
+      "rom": "Yeodongsaeng ireumeun Gim Suayeyo.",
+      "tr": {
+        "ru": "Сестру зовут Ким Суа.",
+        "en": "Her name is Kim Sua.",
+        "zh": "妹妹叫金秀雅。",
+        "uz": "Singlimning ismi Kim Sua.",
+        "tg": "Номи хоҳарам Ким Суа."
+      }
+    },
+    {
+      "ko": "저는 형하고 누나가 없어요.",
+      "hanja": "저는 <em>兄</em>하고 누나가 없어요.",
+      "rom": "Jeoneun hyeonghago nunaga eopseoyo.",
+      "tr": {
+        "ru": "У меня нет ни старшего брата, ни старшей сестры.",
+        "en": "I have no older brother or sister.",
+        "zh": "我没有哥哥和姐姐。",
+        "uz": "Mening akam ham, opam ham yoʻq.",
+        "tg": "Ман на бародари калон дорам, на хоҳари калон."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 이건 뭐예요?",
+        "hanja": "민준 <em>氏</em>, 이건 뭐예요?",
+        "rom": "Minjun ssi, igeon mwoyeyo?",
+        "tr": {
+          "ru": "Минджун, что это?",
+          "en": "Minjun, what is this?",
+          "zh": "民俊，这是什么？",
+          "uz": "Minjun, bu nima?",
+          "tg": "Минҷун, ин чист?"
+        },
+        "note": {
+          "ru": "뭐예요? — «что это?»",
+          "en": "뭐예요? = What is it?",
+          "zh": "뭐예요?＝是什么？",
+          "uz": "뭐예요? — nima?",
+          "tg": "뭐예요? — чист?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "우리 가족 사진이에요.",
+        "hanja": "우리 <em>家族</em> <em>寫眞</em>이에요.",
+        "rom": "Uri gajok sajinieyo.",
+        "tr": {
+          "ru": "Это фото моей семьи.",
+          "en": "It’s a photo of my family.",
+          "zh": "是我们家的照片。",
+          "uz": "Oilamiz surati.",
+          "tg": "Акси оилаи мо."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와! 이분은 누구예요?",
+        "rom": "Wa! Ibuneun nuguyeyo?",
+        "tr": {
+          "ru": "Ух ты! А это кто?",
+          "en": "Wow! Who is this?",
+          "zh": "哇！这位是谁？",
+          "uz": "Voy! Bu kishi kim?",
+          "tg": "Во! Ин кас кист?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "제 아버지예요. 그리고 이분은 제 어머니예요.",
+        "rom": "Je abeojiyeyo. Geurigo ibuneun je eomeoniyeyo.",
+        "tr": {
+          "ru": "Это мой отец. А это моя мама.",
+          "en": "My father. And this is my mother.",
+          "zh": "是我爸爸。这位是我妈妈。",
+          "uz": "Otam. Bu esa onam.",
+          "tg": "Падарам. Ин бошад, модарам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "이 사람은 누구예요? 여자 친구예요?",
+        "hanja": "이 사람은 누구예요? <em>女子</em> <em>親舊</em>예요?",
+        "rom": "I sarameun nuguyeyo? Yeoja chinguyeyo?",
+        "tr": {
+          "ru": "А это кто? Ваша девушка?",
+          "en": "Who is this? Your girlfriend?",
+          "zh": "这个人是谁？是女朋友吗？",
+          "uz": "Bu kim? Sevgili qizingizmi?",
+          "tg": "Ин кист? Дӯстдухтаратон?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 여자 친구가 아니에요. 제 여동생이에요!",
+        "hanja": "아니요, <em>女子</em> <em>親舊</em>가 아니에요. 제 <em>女同生</em>이에요!",
+        "rom": "Aniyo, yeoja chinguga anieyo. Je yeodongsaengieyo!",
+        "tr": {
+          "ru": "Нет, это не девушка. Это моя младшая сестра!",
+          "en": "No, she’s not my girlfriend. She’s my younger sister!",
+          "zh": "不是，不是女朋友。是我妹妹！",
+          "uz": "Yoʻq, sevgilim emas. Singlim!",
+          "tg": "Не, дӯстдухтар не. Хоҳари хурдиам!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그래요? 민준 씨는 형이 있어요?",
+        "hanja": "아, 그래요? 민준 <em>氏</em>는 <em>兄</em>이 있어요?",
+        "rom": "A, geuraeyo? Minjun ssineun hyeongi isseoyo?",
+        "tr": {
+          "ru": "А, вот как? У вас есть старший брат?",
+          "en": "Oh, really? Do you have an older brother?",
+          "zh": "啊，是吗？民俊有哥哥吗？",
+          "uz": "Shunaqami? Akangiz bormi?",
+          "tg": "Ҳа, ҳамин тавр? Бародари калон доред?"
+        },
+        "note": {
+          "ru": "그래요? — «правда? вот как?»",
+          "en": "그래요? = Really?",
+          "zh": "그래요?＝是吗？",
+          "uz": "그래요? — shunaqami?",
+          "tg": "그래요? — ростӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 형은 없어요. 리웨이 씨는 형제가 있어요?",
+        "hanja": "아니요, <em>兄</em>은 없어요. 리웨이 <em>氏</em>는 <em>兄弟</em>가 있어요?",
+        "rom": "Aniyo, hyeongeun eopseoyo. Riwei ssineun hyeongjega isseoyo?",
+        "tr": {
+          "ru": "Нет, старшего брата нет. А у вас есть братья или сёстры?",
+          "en": "No, I don’t. Do you have siblings, Li Wei?",
+          "zh": "没有，没有哥哥。李伟有兄弟姐妹吗？",
+          "uz": "Yoʻq, akam yoʻq. Sizning aka-ukangiz bormi?",
+          "tg": "Не, бародари калон надорам. Шумо бародару хоҳар доред?"
+        },
+        "note": {
+          "ru": "형은 없어요: 은 подчёркивает — «брата-то нет»",
+          "en": "형은 없어요: 은 adds contrast, “a brother, no”",
+          "zh": "형은 없어요：은 表示对比“哥哥倒是没有”",
+          "uz": "은 — qarama-qarshilik",
+          "tg": "은 — муқоиса"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 누나가 있어요. 누나는 회사원이에요.",
+        "hanja": "네, 누나가 있어요. 누나는 <em>會社員</em>이에요.",
+        "rom": "Ne, nunaga isseoyo. Nunaneun hoesawonieyo.",
+        "tr": {
+          "ru": "Да, есть старшая сестра. Она офисный служащий.",
+          "en": "Yes, I have an older sister. She’s an office worker.",
+          "zh": "有，我有姐姐。姐姐是公司职员。",
+          "uz": "Ha, opam bor. U ofis xodimi.",
+          "tg": "Ҳа, хоҳари калон дорам. Ӯ корманди ширкат аст."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨 가족 사진도 있어요?",
+        "hanja": "리웨이 <em>氏</em> <em>家族</em> <em>寫眞</em>도 있어요?",
+        "rom": "Riwei ssi gajok sajindo isseoyo?",
+        "tr": {
+          "ru": "А фото вашей семьи тоже есть?",
+          "en": "Do you have a family photo too?",
+          "zh": "你也有家人的照片吗？",
+          "uz": "Oilangiz surati ham bormi?",
+          "tg": "Акси оилаатон ҳам ҳаст?"
+        },
+        "note": {
+          "ru": "도 — «тоже» (也)",
+          "en": "도 = “too” (也)",
+          "zh": "도＝“也”",
+          "uz": "도 — «ham»",
+          "tg": "도 — «ҳам»"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 여기 있어요! 우리 아버지하고 어머니, 그리고 누나예요.",
+        "rom": "Ne, yeogi isseoyo! Uri abeojihago eomeoni, geurigo nunayeyo.",
+        "tr": {
+          "ru": "Да, вот! Это мои папа и мама, и ещё старшая сестра.",
+          "en": "Yes, here it is! My father and mother, and my older sister.",
+          "zh": "有，在这儿！这是我爸爸妈妈，还有姐姐。",
+          "uz": "Ha, mana! Otam, onam va opam.",
+          "tg": "Ҳа, ана! Падару модарам ва хоҳари калонам."
+        },
+        "note": {
+          "ru": "여기 있어요 — «вот, пожалуйста»",
+          "en": "여기 있어요 = “here you are”",
+          "zh": "여기 있어요＝“在这儿、给你”",
+          "uz": "여기 있어요 — «mana»",
+          "tg": "여기 있어요 — «ана»"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 사진이 정말 좋아요!",
+        "hanja": "와, <em>寫眞</em>이 정말 좋아요!",
+        "rom": "Wa, sajini jeongmal joayo!",
+        "tr": {
+          "ru": "Какая хорошая фотография!",
+          "en": "Wow, what a nice photo!",
+          "zh": "哇，照片真好！",
+          "uz": "Voy, surat juda yaxshi!",
+          "tg": "Во, акс хеле хуб!"
+        },
+        "note": {
+          "ru": "정말 — «правда, очень» (真的)",
+          "en": "정말 = “really” (真的)",
+          "zh": "정말＝“真的”",
+          "uz": "정말 — «rostdan»",
+          "tg": "정말 — «воқеан»"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "언니 · 오빠 · 이모",
+    "fact": {
+      "ru": "Корейцы зовут «сестрой» и «братом» не только родных: подругу постарше — 언니 или 누나, знакомого парня постарше — 오빠 или 형. А хозяйку маленького кафе часто называют 이모 — «тётя».",
+      "en": "Koreans call people “sister” and “brother” even when they aren’t related: an older friend is 언니 / 누나 or 오빠 / 형. The owner of a small restaurant is often called 이모, “auntie”.",
+      "zh": "韩国人不只叫亲人“哥哥姐姐”：年长的朋友也叫 언니、누나、오빠、형。小饭馆的老板娘常被叫作 이모（阿姨）。",
+      "uz": "Koreyslar qarindosh boʻlmaganlarni ham «opa», «aka» deb chaqiradi. Kichik kafe egasini koʻpincha 이모 — «xola» deyishadi.",
+      "tg": "Кореягиҳо ғайри хешовандонро ҳам «хоҳар», «бародар» мегӯянд. Соҳиби қаҳвахонаи хурдро 이모 — «хола» мегӯянд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свою семью в 3–5 предложениях: 우리 가족은…, 제 ○○는 ○○이에요/예요, ○○이/가 있어요/없어요.",
+      "en": "Describe your family in 3–5 sentences: 우리 가족은…, 제 ○○는 ○○이에요/예요, ○○이/가 있어요/없어요.",
+      "zh": "用3到5句话介绍你的家人：우리 가족은…，제 ○○는 ○○이에요/예요，○○이/가 있어요/없어요。",
+      "uz": "Oilangizni 3–5 gapda tasvirlang: 제 ○○는 ○○이에요/예요, ○○이/가 있어요/없어요.",
+      "tg": "Оилаи худро дар 3–5 ҷумла тасвир кунед: 제 ○○는 ○○이에요/예요, ○○이/가 있어요/없어요."
+    },
+    "summary": [
+      {
+        "ru": "Называть членов семьи: 아버지, 어머니, 형/오빠, 누나/언니, 동생",
+        "en": "Name family members: 아버지, 어머니, 형/오빠, 누나/언니, 동생",
+        "zh": "称呼家人：아버지、어머니、형/오빠、누나/언니、동생",
+        "uz": "Oila aʼzolarini atash: 아버지, 어머니, 형/오빠, 누나/언니, 동생",
+        "tg": "Номи аъзои оила: 아버지, 어머니, 형/오빠, 누나/언니, 동생"
+      },
+      {
+        "ru": "Говорить «мой», «наш», «чей»: 제, 우리, 의",
+        "en": "Say “my”, “our”, “whose”: 제, 우리, 의",
+        "zh": "说“我的、我们的、……的”：제、우리、의",
+        "uz": "«Mening», «bizning»: 제, 우리, 의",
+        "tg": "«Аз ман», «аз мо»: 제, 우리, 의"
+      },
+      {
+        "ru": "Соединять слова: 하고, 와/과",
+        "en": "Join words: 하고, 와/과",
+        "zh": "连接名词：하고、와/과",
+        "uz": "Soʻzlarni bogʻlash: 하고, 와/과",
+        "tg": "Пайвасти калимаҳо: 하고, 와/과"
+      },
+      {
+        "ru": "Говорить «есть / нет»: 이/가 있어요 / 없어요",
+        "en": "Say “have / don’t have”: 이/가 있어요 / 없어요",
+        "zh": "说“有 / 没有”：이/가 있어요 / 없어요",
+        "uz": "«Bor / yoʻq»: 이/가 있어요 / 없어요",
+        "tg": "«Ҳаст / нест»: 이/가 있어요 / 없어요"
+      }
+    ]
+  }
+}

@@ -9,14 +9,21 @@ import { hzOf } from '../lib/hz';
 import en from '../i18n/en.json';
 
 interface Props { lang: Lang; lesson: Lesson; mode: 'via' | 'learn' }
-const { lang, lesson, mode } = Astro.props;
+const { lang, mode } = Astro.props;
+const via = mode === 'via';
+// обычный курс: без иероглифов и пиньиня; разминку по звукам 漢字 убираем, если в уроке нет повторения прошлой темы
+const lesson: Lesson = via ? Astro.props.lesson : {
+  ...Astro.props.lesson,
+  blocks: Astro.props.lesson.blocks.filter((b) => b.id !== 'warm' || (Astro.props.lesson as any).review),
+  words: Astro.props.lesson.words.map(({ trad, simp, pinyin, warning, suffix, ...w }: any) => w),
+};
 // база адресов курса: /{lang}/via-chinese/korean/ или /{lang}/learn/korean/
 const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
 const canonicalPath = `via-chinese/korean/${lesson.slug}`;
 const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
-const bTitle = (id: string) => (lesson.blockTitles?.[id] ? A(lesson.blockTitles[id]) : t('b_' + id));
+const bTitle = (id: string) => (!via && id === 'warm' ? String(t('b_warm_learn')).replace('{n}', String(lesson.number - 1)) : lesson.blockTitles?.[id] ? A(lesson.blockTitles[id]) : t('b_' + id));
 const short = (id: string) => String(bTitle(id)).split(':')[0];
 const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 const g = lesson.grammar;
@@ -28,8 +35,9 @@ const pageTitle = A(lesson.title);
 // данные для интерактивных упражнений (клиентский скрипт)
 const payload = {
   lang, locale: langInfo(lang).locale, ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
-  lesson, title: pageTitle,
+  lesson, title: pageTitle, learn: !via,
 };
+const rv: any[] = (lesson as any).review || [];
 ---
 <Base lang={lang} title={pageTitle} description={A(lesson.subtitle)} path={`${base}/${lesson.slug}`} canonical={canonicalPath} nav="course">
   <script type="application/json" id="lesson-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
@@ -52,25 +60,26 @@ const payload = {
       </div>
       <div class="toggles">
         <span style="align-self:center;color:var(--mute);font-size:15px">{t('s_show')}</span>
-        {[['py', 's_py', true], ['rom', 's_rom', true], ['tr', 's_tr', true], ['hz', 's_hz', false]].map(([k, lab, on]) => (
+        {(via ? [['py', 's_py', true], ['rom', 's_rom', true], ['tr', 's_tr', true], ['hz', 's_hz', false]] : [['rom', 's_rom', true], ['tr', 's_tr', true]]).map(([k, lab, on]) => (
           <label class="tg"><input type="checkbox" data-act="opt" data-o={k} checked={on as boolean} />{t(lab as string)}</label>
         ))}
-        <span class="seg">{['both', 'tc', 'sc'].map((s) => <button data-act="script" data-s={s} class={s === 'both' ? 'on' : undefined}>{t('s_' + s)}</button>)}</span>
+        {via && <span class="seg">{['both', 'tc', 'sc'].map((s) => <button data-act="script" data-s={s} class={s === 'both' ? 'on' : undefined}>{t('s_' + s)}</button>)}</span>}
         <label class="tg"><input type="checkbox" data-act="opt" data-o="slow" />{t('s_slow')}</label>
       </div>
     </div></nav>
 
     {/* ---------- 1. разминка ---------- */}
-    <section class="blk" id="b-warm"><div class="wrap">
+    {B.warm && <section class="blk" id="b-warm"><div class="wrap">
       <header><h2>{bTitle('warm')}</h2><span class="mins">{B.warm.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="warm">{t('mark')}</button></header>
       <p class="lead">{A(lesson.blockIntro.warm)}</p>
-      <div class="rules">
+      {rv.length > 0 && <div class="panel"><h3>{String(t('rev_t')).replace('{n}', String(lesson.number - 1))}</h3><p class="sub">{t('rev_p')}</p><div id="revq"></div></div>}
+      {via && <><div class="rules">
         {lesson.soundRules.map((s) => (
           <div class="rule"><b>{s.rule}</b><div class="ex">{s.examples.map((e) => <div><big>{e.hanja}</big> <big>{e.hangul}</big><br /><span class="py">{e.pinyin}</span></div>)}</div></div>
         ))}
       </div>
-      <div class="panel"><h3>{t('snd_t')}</h3><p class="sub">{t('snd_p')}</p><div id="sndq"></div></div>
-    </div></section>
+      <div class="panel"><h3>{t('snd_t')}</h3><p class="sub">{t('snd_p')}</p><div id="sndq"></div></div></>}
+    </div></section>}
     <Ad lang={lang} />
 
     {/* ---------- 2. слова ---------- */}
@@ -83,7 +92,7 @@ const payload = {
             <div class="wt" data-k={w.ko}>
               <span class="k" lang="ko">{w.ko}</span>
               <button class="say" data-act="say" data-t={w.ko} aria-label={w.ko} set:html={SPK} />
-              <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : <span class="nat">{t('native')}</span>}</span><span></span>
+              <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : w.loan ? <span class="nat">{t('loan')}</span> : via ? <span class="nat">{t('native')}</span> : null}</span><span></span>
               <span class="s"><span class="rom">{w.rom}</span>{w.pinyin && <> · <span class="py">{w.pinyin}</span></>}</span>
               <span class="s mean-l" style="color:var(--ink)">{A(w.meaning)}</span>
               {w.warning && <span class="w warn">⚠ {A(w.warning)}</span>}
@@ -95,7 +104,7 @@ const payload = {
       <div class="panel"><h3>{t('cards_t')}</h3><div id="deck"></div></div>
       <div class="grid2">
         <div class="panel"><h3>{t('q_t')}</h3><div id="quiz"></div></div>
-        <div class="panel"><h3>{t('p_t')}</h3><p class="sub">{t('p_p')}</p><div id="pairs"></div></div>
+        <div class="panel"><h3>{t(via ? 'p_t' : 'p_t_l')}</h3><p class="sub">{t(via ? 'p_p' : 'p_p_l')}</p><div id="pairs"></div></div>
       </div>
     </div></section>
     <Ad lang={lang} />
@@ -110,14 +119,15 @@ const payload = {
             <>
               <h3>{A(s.title)}</h3>
               <p set:html={A(s.body)} />
-              {s.compare.map((k: string) => {
+              {via && s.via && <p class="via-n" set:html={'✨ ' + A(s.via)} />}
+              {via && s.compare.map((k: string) => {
                 const c = g.compare[k];
                 return (
                   <div class="cmp"><span>中文</span><span class="z" set:html={c.zh} /><span>한국어</span><span class="k" set:html={c.ko} /><span></span><span style="color:var(--mute);font-size:15px">{c.order}</span></div>
                 );
               })}
               {s.rules.map((k: string) => (
-                <div class="gcards">{g.rules[k].map((r: any) => <div class="gc"><small>{r.after === 'consonant' ? t('after_c') : t('after_v')}</small><div class="f">{r.form}</div><div class="e">{r.examples}</div></div>)}</div>
+                <div class="gcards">{g.rules[k].map((r: any) => <div class="gc"><small>{r.label ? A(r.label) : r.after === 'consonant' ? t('after_c') : t('after_v')}</small><div class="f">{r.form}</div><div class="e">{r.examples}</div></div>)}</div>
               ))}
             </>
           ))}
@@ -127,7 +137,7 @@ const payload = {
           <div class="sents">{g.examples.map((x: any, i: number) => (
             <div class="sn" data-k={x.ko} data-i={i}>
               <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
-              <div><div class="kl" lang="ko">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div></div>
+              <div><div class="kl" lang="ko">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div></div>
             </div>
           ))}</div>
         </div>
@@ -144,7 +154,7 @@ const payload = {
       <div class="sents" id="txt">{lesson.text.map((x: any, i: number) => (
         <div class="sn" data-k={x.ko} data-i={i}>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
-          <div><div class="kl" lang="ko">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <div><div class="kl" lang="ko">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
         </div>
       ))}</div>
     </div></section>
@@ -183,7 +193,7 @@ const payload = {
       <div class="sents" id="dlgl">{lesson.dialogue.lines.map((x: any, i: number) => (
         <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
           <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
-          <div><div class="kl" lang="ko" data-act="reveal">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <div><div class="kl" lang="ko" data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
         </div>
       ))}</div>

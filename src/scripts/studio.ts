@@ -69,7 +69,7 @@ export function drawCard(cv: HTMLCanvasElement, d: Data, w: W, style: string, st
   c.fillStyle = S.ink; c.font = `600 76px ${TC}`; const hzW = c.measureText(w.hz).width;
   c.fillText(w.hz, 84, cy + 30 + 90);
   c.fillStyle = S.sub; c.font = `600 44px ${UI}`;
-  c.fillText(`${w.rom} · ${w.mean}`, 84 + hzW + 30, cy + 30 + 84);
+  c.fillText(`${w.rom} · ${w.mean}`, 84 + (hzW ? hzW + 30 : 0), cy + 30 + 84);
   void ws;
 
   // плашки со статистикой

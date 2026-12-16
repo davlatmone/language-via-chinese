@@ -1,0 +1,1319 @@
+{
+  "id": "lesson-06",
+  "slug": "lesson-6",
+  "number": 6,
+  "status": "ready",
+  "kind": "review",
+  "hz": "復習",
+  "title": {
+    "ru": "Урок 6. Выжимка блока 1",
+    "en": "Lesson 6. Unit 1 review",
+    "zh": "第6课 · 第一单元总复习",
+    "uz": "6-dars. 1-blok xulosasi",
+    "tg": "Дарси 6. Хулосаи блоки 1"
+  },
+  "subtitle": {
+    "ru": "Всё главное из уроков 1–5 на одной странице: слова, грамматика, текст, диалог и итоговый тест на 20 вопросов.",
+    "en": "Everything from lessons 1–5 on one page: words, grammar, a text, a dialogue and a 20-question final test.",
+    "zh": "第1–5课的重点都在这一页：单词、语法、课文、对话和20道综合测试题。",
+    "uz": "1–5-darslarning asosiylari bir sahifada: soʻzlar, grammatika, matn, dialog va 20 savollik test.",
+    "tg": "Асосҳои дарсҳои 1–5 дар як саҳифа: калимаҳо, грамматика, матн, муколама ва тести 20-саволӣ."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Пять уроков — один маршрут. Вот что вы уже умеете; нажмите на урок, чтобы вернуться к нему.",
+      "en": "Five lessons, one route. Here’s what you can already do; tap a lesson to go back to it.",
+      "zh": "五课一条路线。这是你已经掌握的内容，点击课程可以回去复习。",
+      "uz": "Besh dars — bitta yoʻl. Mana nimalarni bilasiz.",
+      "tg": "Панҷ дарс — як роҳ. Ана чиҳоро медонед."
+    },
+    "words": {
+      "ru": "Все слова блока. Сначала вспомните сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Recall each one first, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己回忆，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval eslang, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал ёд кунед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Вся грамматика блока в одной таблице. Закройте рукой пример и попробуйте придумать свой.",
+      "en": "All the unit’s grammar in one table. Cover the example and try to make up your own.",
+      "zh": "本单元语法一表看完。遮住例句，试着自己造一个。",
+      "uz": "Blok grammatikasi bitta jadvalda.",
+      "tg": "Грамматикаи блок дар як ҷадвал."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о себе — здесь слова из всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Li Wei talks about his life, using words from all five lessons. Read it aloud from start to finish.",
+      "zh": "李伟介绍自己的生活，用到了五课的单词。从头到尾大声读一遍。",
+      "uz": "Li Vey oʻzi haqida gapiradi — besh darsning soʻzlari bilan.",
+      "tg": "Ли Вей дар бораи худ нақл мекунад — бо калимаҳои ҳар панҷ дарс."
+    },
+    "dlg": {
+      "ru": "Сквозной диалог: Минджун и Ли Вэй договариваются о встрече и ужине. Сыграйте обе роли по очереди.",
+      "en": "A through-dialogue: Minjun and Li Wei arrange to meet for dinner. Play both roles in turn.",
+      "zh": "综合对话：民俊和李伟约好见面吃晚饭。两个角色轮流练。",
+      "uz": "Minjun va Li Vey kechki ovqatga kelishadi. Ikkala rolni oʻynang.",
+      "tg": "Минҷун ва Ли Вей барои шом вомехӯранд. Ҳарду нақшро бозӣ кунед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам. В конце — разбор ошибок со ссылками на уроки.",
+      "en": "20 questions covering all the lessons. At the end you get a review of your mistakes with links to the lessons.",
+      "zh": "20道题覆盖全部课程。最后会有错题分析和对应课程的链接。",
+      "uz": "Barcha darslar boʻyicha 20 savol. Oxirida xatolar tahlili.",
+      "tg": "20 савол аз ҳамаи дарсҳо. Дар охир таҳлили хатоҳо."
+    },
+    "self": {
+      "ru": "Пять минут честной самопроверки: скажите вслух фразу-образец и отметьте, что получается.",
+      "en": "Five minutes of honest self-check: say the sample phrase aloud and tick what you can do.",
+      "zh": "五分钟自我检查：大声说出示例句，勾选你能做到的。",
+      "uz": "Besh daqiqa oʻzini tekshirish: namunani ovoz chiqarib ayting.",
+      "tg": "Панҷ дақиқа худсанҷӣ: намунаро баланд гӯед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Таблица грамматики",
+      "en": "Grammar table",
+      "zh": "语法总表",
+      "uz": "Grammatika jadvali",
+      "tg": "Ҷадвали грамматика"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "은 / 는",
+      "meaning": {
+        "ru": "тема: «что касается…»",
+        "en": "topic: “as for…”",
+        "zh": "话题",
+        "uz": "mavzu",
+        "tg": "мавзӯъ"
+      },
+      "example": "저는 학생이에요.",
+      "zh": "我呢…",
+      "lesson": 1
+    },
+    {
+      "pattern": "이에요 / 예요",
+      "meaning": {
+        "ru": "быть",
+        "en": "to be",
+        "zh": "是",
+        "uz": "boʻlmoq",
+        "tg": "будан"
+      },
+      "example": "의사예요.",
+      "zh": "是",
+      "lesson": 1
+    },
+    {
+      "pattern": "이 / 가 아니에요",
+      "meaning": {
+        "ru": "не быть",
+        "en": "not to be",
+        "zh": "不是",
+        "uz": "emas",
+        "tg": "набудан"
+      },
+      "example": "학생이 아니에요.",
+      "zh": "不是",
+      "lesson": 1
+    },
+    {
+      "pattern": "의 · 제 · 우리",
+      "meaning": {
+        "ru": "чей; мой; наш",
+        "en": "whose; my; our",
+        "zh": "的；我的；我们的",
+        "uz": "kimning; mening; bizning",
+        "tg": "аз кӣ; аз ман; аз мо"
+      },
+      "example": "제 가족 · 민준 씨의 사진",
+      "zh": "的",
+      "lesson": 2
+    },
+    {
+      "pattern": "하고 · 와 / 과",
+      "meaning": {
+        "ru": "и (между словами)",
+        "en": "and (between nouns)",
+        "zh": "和",
+        "uz": "va",
+        "tg": "ва"
+      },
+      "example": "아버지하고 어머니",
+      "zh": "和",
+      "lesson": 2
+    },
+    {
+      "pattern": "이 / 가 있어요 · 없어요",
+      "meaning": {
+        "ru": "есть / нет",
+        "en": "have / don’t have",
+        "zh": "有 / 没有",
+        "uz": "bor / yoʻq",
+        "tg": "ҳаст / нест"
+      },
+      "example": "누나가 있어요.",
+      "zh": "有",
+      "lesson": 2
+    },
+    {
+      "pattern": "일 이 삼 · 하나 둘 셋",
+      "meaning": {
+        "ru": "две системы чисел",
+        "en": "two number systems",
+        "zh": "两套数字",
+        "uz": "ikki xil son",
+        "tg": "ду низоми рақам"
+      },
+      "example": "세 시 삼십 분 · 두 명",
+      "zh": "一二三 / 两个",
+      "lesson": 3
+    },
+    {
+      "pattern": "시간 + 에",
+      "meaning": {
+        "ru": "когда",
+        "en": "when",
+        "zh": "在……（时间）",
+        "uz": "qachon",
+        "tg": "кай"
+      },
+      "example": "세 시에 수업이 있어요.",
+      "zh": "三点…",
+      "lesson": 3
+    },
+    {
+      "pattern": "N에 있어요",
+      "meaning": {
+        "ru": "где находится",
+        "en": "where something is",
+        "zh": "在",
+        "uz": "qayerda",
+        "tg": "дар куҷо"
+      },
+      "example": "은행이 역 앞에 있어요.",
+      "zh": "在",
+      "lesson": 4
+    },
+    {
+      "pattern": "에 가요 · 에서",
+      "meaning": {
+        "ru": "куда идём · где делаем",
+        "en": "where to · where it happens",
+        "zh": "去 · 在（做）",
+        "uz": "qayerga · qayerda",
+        "tg": "ба куҷо · дар куҷо"
+      },
+      "example": "도서관에서 공부해요.",
+      "zh": "去 / 在",
+      "lesson": 4
+    },
+    {
+      "pattern": "을 / 를",
+      "meaning": {
+        "ru": "что (дополнение)",
+        "en": "what (object)",
+        "zh": "宾语",
+        "uz": "nimani",
+        "tg": "чиро"
+      },
+      "example": "커피를 마셔요.",
+      "zh": "喝咖啡",
+      "lesson": 5
+    },
+    {
+      "pattern": "-아요 / -어요 / 해요",
+      "meaning": {
+        "ru": "вежливое настоящее",
+        "en": "polite present",
+        "zh": "礼貌现在时",
+        "uz": "hozirgi zamon",
+        "tg": "замони ҳозира"
+      },
+      "example": "가요 · 먹어요 · 해요",
+      "zh": "—",
+      "lesson": 5
+    },
+    {
+      "pattern": "-고 싶어요",
+      "meaning": {
+        "ru": "хочу",
+        "en": "want to",
+        "zh": "想",
+        "uz": "xohlayman",
+        "tg": "мехоҳам"
+      },
+      "example": "먹고 싶어요.",
+      "zh": "想",
+      "lesson": 5
+    },
+    {
+      "pattern": "N 주세요",
+      "meaning": {
+        "ru": "дайте, пожалуйста",
+        "en": "please give me",
+        "zh": "请给我",
+        "uz": "bering",
+        "tg": "диҳед"
+      },
+      "example": "물 주세요.",
+      "zh": "请给我",
+      "lesson": 5
+    }
+  ],
+  "text": [
+    {
+      "ko": "안녕하세요! 저는 리웨이예요. 중국 사람이에요.",
+      "hanja": "<em>安寧</em>하세요! 저는 리웨이예요. <em>中國</em> 사람이에요.",
+      "rom": "Annyeonghaseyo! Jeoneun Riweiyeyo. Jungguk saramieyo.",
+      "tr": {
+        "ru": "Здравствуйте! Я Ли Вэй. Я из Китая.",
+        "en": "Hello! I’m Li Wei. I’m Chinese.",
+        "zh": "大家好！我是李伟，是中国人。",
+        "uz": "Salom! Men Li Veyman. Xitoylikman.",
+        "tg": "Салом! Ман Ли Вей. Чинӣ ҳастам."
+      }
+    },
+    {
+      "ko": "저는 대학생이에요. 스물두 살이에요.",
+      "hanja": "저는 <em>大學生</em>이에요. 스물두 살이에요.",
+      "rom": "Jeoneun daehaksaengieyo. Seumuldu sarieyo.",
+      "tr": {
+        "ru": "Я студент. Мне двадцать два.",
+        "en": "I’m a university student. I’m twenty-two.",
+        "zh": "我是大学生，二十二岁。",
+        "uz": "Men talabaman. 22 yoshdaman.",
+        "tg": "Ман донишҷӯ. 22-солаам."
+      }
+    },
+    {
+      "ko": "우리 가족은 아버지, 어머니, 누나, 그리고 저예요.",
+      "hanja": "우리 <em>家族</em>은 아버지, 어머니, 누나, 그리고 저예요.",
+      "rom": "Uri gajogeun abeoji, eomeoni, nuna, geurigo jeoyeyo.",
+      "tr": {
+        "ru": "Моя семья — это папа, мама, старшая сестра и я.",
+        "en": "My family is my father, my mother, my older sister and me.",
+        "zh": "我家有爸爸、妈妈、姐姐和我。",
+        "uz": "Oilamiz — otam, onam, opam va men.",
+        "tg": "Оилаи мо — падар, модар, хоҳари калон ва ман."
+      }
+    },
+    {
+      "ko": "제 집은 신촌에 있어요. 집 근처에 지하철역하고 편의점이 있어요.",
+      "hanja": "제 집은 <em>新村</em>에 있어요. 집 <em>近處</em>에 <em>地下鐵驛</em>하고 <em>便宜店</em>이 있어요.",
+      "rom": "Je jibeun Sinchone isseoyo. Jip geuncheoe jihacheollyeokhago pyeonuijeomi isseoyo.",
+      "tr": {
+        "ru": "Я живу в Синчхоне. Рядом с домом — метро и круглосуточный магазин.",
+        "en": "My home is in Sinchon. There’s a subway station and a convenience store nearby.",
+        "zh": "我家在新村。家附近有地铁站和便利店。",
+        "uz": "Uyim Sinchonda. Yaqinida metro va doʻkoncha bor.",
+        "tg": "Хонаам дар Синчон. Наздикаш метро ва дӯкон ҳаст."
+      }
+    },
+    {
+      "ko": "저는 매일 오전 아홉 시에 학교에 가요.",
+      "hanja": "저는 <em>每日</em> <em>午前</em> 아홉 <em>時</em>에 <em>學校</em>에 가요.",
+      "rom": "Jeoneun maeil ojeon ahop sie hakgyoe gayo.",
+      "tr": {
+        "ru": "Каждый день в девять утра я иду в университет.",
+        "en": "Every day at 9 a.m. I go to university.",
+        "zh": "我每天上午九点去学校。",
+        "uz": "Har kuni ertalab soat 9 da oʻqishga boraman.",
+        "tg": "Ҳар рӯз соати 9-и пагоҳ ба донишгоҳ меравам."
+      }
+    },
+    {
+      "ko": "수업 후에 도서관에서 공부해요.",
+      "hanja": "<em>授業</em> <em>後</em>에 <em>圖書館</em>에서 <em>工夫</em>해요.",
+      "rom": "Sueop hue doseogwaneseo gongbuhaeyo.",
+      "tr": {
+        "ru": "После занятий занимаюсь в библиотеке.",
+        "en": "After class I study at the library.",
+        "zh": "下课后在图书馆学习。",
+        "uz": "Darsdan keyin kutubxonada oʻqiyman.",
+        "tg": "Пас аз дарс дар китобхона таҳсил мекунам."
+      }
+    },
+    {
+      "ko": "제 한국 친구는 김민준 씨예요. 민준 씨는 회사원이에요.",
+      "hanja": "제 <em>韓國</em> <em>親舊</em>는 <em>金</em>민준 <em>氏</em>예요. 민준 <em>氏</em>는 <em>會社員</em>이에요.",
+      "rom": "Je Hanguk chinguneun Gim Minjun ssiyeyo. Minjun ssineun hoesawonieyo.",
+      "tr": {
+        "ru": "Мой корейский друг — Ким Минджун. Он офисный служащий.",
+        "en": "My Korean friend is Kim Minjun. He’s an office worker.",
+        "zh": "我的韩国朋友是金民俊。民俊是公司职员。",
+        "uz": "Koreyalik doʻstim — Kim Minjun. U ofis xodimi.",
+        "tg": "Дӯсти кореягии ман — Ким Минҷун. Ӯ корманди ширкат аст."
+      }
+    },
+    {
+      "ko": "오늘 우리는 같이 점심을 먹어요.",
+      "hanja": "오늘 우리는 같이 <em>點心</em>을 먹어요.",
+      "rom": "Oneul urineun gachi jeomsimeul meogeoyo.",
+      "tr": {
+        "ru": "Сегодня мы вместе обедаем.",
+        "en": "Today we’re having lunch together.",
+        "zh": "今天我们一起吃午饭。",
+        "uz": "Bugun biz birga tushlik qilamiz.",
+        "tg": "Имрӯз мо якҷоя хӯроки нисфирӯзӣ мехӯрем."
+      }
+    },
+    {
+      "ko": "민준 씨는 냉면을 좋아해요. 저는 비빔밥을 먹고 싶어요.",
+      "hanja": "민준 <em>氏</em>는 <em>冷麵</em>을 좋아해요. 저는 비빔밥을 먹고 싶어요.",
+      "rom": "Minjun ssineun naengmyeoneul joahaeyo. Jeoneun bibimbabeul meokgo sipeoyo.",
+      "tr": {
+        "ru": "Минджун любит холодную лапшу, а я хочу пибимпап.",
+        "en": "Minjun likes cold noodles. I want bibimbap.",
+        "zh": "民俊喜欢冷面，我想吃拌饭。",
+        "uz": "Minjun sovuq lagʻmonni yoqtiradi. Men bibimbap xohlayman.",
+        "tg": "Минҷун угрои хунукро дӯст медорад. Ман бибимбап мехоҳам."
+      }
+    },
+    {
+      "ko": "한국 생활은 정말 재미있어요!",
+      "hanja": "<em>韓國</em> <em>生活</em>은 정말 재미있어요!",
+      "rom": "Hanguk saenghwareun jeongmal jaemiisseoyo!",
+      "tr": {
+        "ru": "Жить в Корее очень интересно!",
+        "en": "Life in Korea is really fun!",
+        "zh": "在韩国的生活真有意思！",
+        "uz": "Koreyadagi hayot juda qiziq!",
+        "tg": "Зиндагӣ дар Корея хеле ҷолиб аст!"
+      },
+      "note": {
+        "ru": "생활 (生活) — жизнь, быт; 재미있어요 — интересно",
+        "en": "생활 (生活) = life; 재미있어요 = fun, interesting",
+        "zh": "생활（生活）；재미있어요＝有意思",
+        "uz": "생활 — hayot; 재미있어요 — qiziq",
+        "tg": "생활 — зиндагӣ; 재미있어요 — ҷолиб"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 안녕하세요!",
+        "hanja": "민준 <em>氏</em>, <em>安寧</em>하세요!",
+        "rom": "Minjun ssi, annyeonghaseyo!",
+        "tr": {
+          "ru": "Минджун, здравствуйте!",
+          "en": "Hi, Minjun!",
+          "zh": "民俊，你好！",
+          "uz": "Minjun, salom!",
+          "tg": "Минҷун, салом!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 반가워요! 지금 어디에 있어요?",
+        "hanja": "리웨이 <em>氏</em>, 반가워요! <em>只今</em> 어디에 있어요?",
+        "rom": "Riwei ssi, bangawoyo! Jigeum eodie isseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, рад вас слышать! Вы сейчас где?",
+          "en": "Li Wei, good to hear from you! Where are you now?",
+          "zh": "李伟，你好！你现在在哪儿？",
+          "uz": "Li Vey, xursandman! Hozir qayerdasiz?",
+          "tg": "Ли Вей, шодам! Ҳозир куҷоед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "학교 도서관에 있어요. 민준 씨는요?",
+        "hanja": "<em>學校</em> <em>圖書館</em>에 있어요. 민준 <em>氏</em>는요?",
+        "rom": "Hakgyo doseogwane isseoyo. Minjun ssineunyo?",
+        "tr": {
+          "ru": "В университетской библиотеке. А вы?",
+          "en": "At the university library. And you?",
+          "zh": "在学校图书馆。你呢？",
+          "uz": "Oliygoh kutubxonasidaman. Sizchi?",
+          "tg": "Дар китобхонаи донишгоҳ. Шумо чӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저는 회사에 있어요. 오늘 저녁에 시간 있어요?",
+        "hanja": "저는 <em>會社</em>에 있어요. 오늘 저녁에 <em>時間</em> 있어요?",
+        "rom": "Jeoneun hoesae isseoyo. Oneul jeonyeoge sigan isseoyo?",
+        "tr": {
+          "ru": "Я на работе. Вы сегодня вечером свободны?",
+          "en": "I’m at the office. Are you free this evening?",
+          "zh": "我在公司。今天晚上有空吗？",
+          "uz": "Men ishdaman. Bugun kechqurun boʻshmisiz?",
+          "tg": "Ман дар корам. Имшаб озодед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 여섯 시 반에 수업이 끝나요.",
+        "hanja": "네, 여섯 <em>時</em> <em>半</em>에 <em>授業</em>이 끝나요.",
+        "rom": "Ne, yeoseot si bane sueobi kkeunnayo.",
+        "tr": {
+          "ru": "Да, в половине седьмого занятия заканчиваются.",
+          "en": "Yes, my class ends at 6:30.",
+          "zh": "有，六点半下课。",
+          "uz": "Ha, darsim 6:30 da tugaydi.",
+          "tg": "Ҳа, дарсам соати 6:30 тамом мешавад."
+        },
+        "note": {
+          "ru": "끝나요 — заканчивается",
+          "en": "끝나요 = ends",
+          "zh": "끝나요＝结束",
+          "uz": "끝나요 — tugaydi",
+          "tg": "끝나요 — тамом мешавад"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 일곱 시에 강남역 앞에서 만나요!",
+        "hanja": "그럼 일곱 <em>時</em>에 <em>江南驛</em> 앞에서 만나요!",
+        "rom": "Geureom ilgop sie Gangnamyeok apeseo mannayo!",
+        "tr": {
+          "ru": "Тогда встретимся в семь у станции Каннам!",
+          "en": "Then let’s meet at seven in front of Gangnam Station!",
+          "zh": "那七点在江南站前面见吧！",
+          "uz": "Unda soat yettida Gangnam bekati oldida uchrashamiz!",
+          "tg": "Пас соати ҳафт назди истгоҳи Каннам вомехӯрем!"
+        },
+        "note": {
+          "ru": "앞에서 만나요: встреча — действие, поэтому 에서",
+          "en": "앞에서 만나요: meeting is an action, so 에서",
+          "zh": "앞에서 만나요：见面是动作，所以用 에서",
+          "uz": "uchrashuv — harakat → 에서",
+          "tg": "вохӯрӣ — амал → 에서"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 뭐 먹고 싶어요?",
+        "rom": "Joayo! Mwo meokgo sipeoyo?",
+        "tr": {
+          "ru": "Отлично! Что хотите поесть?",
+          "en": "Great! What do you feel like eating?",
+          "zh": "好啊！你想吃什么？",
+          "uz": "Yaxshi! Nima yegingiz keladi?",
+          "tg": "Хуб! Чӣ хӯрдан мехоҳед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "불고기 어때요? 제 여동생이 그 식당을 정말 좋아해요.",
+        "hanja": "불고기 어때요? 제 <em>女同生</em>이 그 <em>食堂</em>을 정말 좋아해요.",
+        "rom": "Bulgogi eottaeyo? Je yeodongsaengi geu sikdangeul jeongmal joahaeyo.",
+        "tr": {
+          "ru": "Как насчёт пулькоги? Моя младшая сестра очень любит этот ресторан.",
+          "en": "How about bulgogi? My younger sister loves that restaurant.",
+          "zh": "烤肉怎么样？我妹妹特别喜欢那家店。",
+          "uz": "Bulgogi qalay? Singlim u restoranni juda yaxshi koʻradi.",
+          "tg": "Пулгоги чӣ? Хоҳари хурдиам он тарабхонаро хеле дӯст медорад."
+        },
+        "note": {
+          "ru": "어때요? — «как насчёт?»; 불고기 — жареное маринованное мясо",
+          "en": "어때요? = “How about…?”; 불고기 = marinated grilled beef",
+          "zh": "어때요?＝怎么样？불고기＝韩式烤肉",
+          "uz": "어때요? — qalay?",
+          "tg": "어때요? — чӣ хел?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 저도 불고기를 좋아해요! 그 식당은 어디에 있어요?",
+        "hanja": "와, 저도 불고기를 좋아해요! 그 <em>食堂</em>은 어디에 있어요?",
+        "rom": "Wa, jeodo bulgogireul joahaeyo! Geu sikdangeun eodie isseoyo?",
+        "tr": {
+          "ru": "О, я тоже люблю пулькоги! А где этот ресторан?",
+          "en": "Oh, I like bulgogi too! Where is the restaurant?",
+          "zh": "哇，我也喜欢烤肉！那家店在哪儿？",
+          "uz": "Voy, men ham bulgogini yaxshi koʻraman! U restoran qayerda?",
+          "tg": "Во, ман ҳам пулгогиро дӯст медорам! Он тарабхона куҷост?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "강남역 근처에 있어요. 은행 옆에 있어요.",
+        "hanja": "<em>江南驛</em> <em>近處</em>에 있어요. <em>銀行</em> 옆에 있어요.",
+        "rom": "Gangnamyeok geuncheoe isseoyo. Eunhaeng yeope isseoyo.",
+        "tr": {
+          "ru": "Рядом со станцией Каннам, возле банка.",
+          "en": "Near Gangnam Station, next to a bank.",
+          "zh": "在江南站附近，银行旁边。",
+          "uz": "Gangnam bekati yaqinida, bank yonida.",
+          "tg": "Назди истгоҳи Каннам, паҳлӯи бонк."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알겠어요. 그럼 일곱 시에 봐요!",
+        "hanja": "알겠어요. 그럼 일곱 <em>時</em>에 봐요!",
+        "rom": "Algesseoyo. Geureom ilgop sie bwayo!",
+        "tr": {
+          "ru": "Понятно. Тогда до семи!",
+          "en": "Got it. See you at seven!",
+          "zh": "知道了。那七点见！",
+          "uz": "Tushundim. Unda soat yettida koʻrishamiz!",
+          "tg": "Фаҳмидам. Пас соати ҳафт мебинем!"
+        },
+        "note": {
+          "ru": "알겠어요 — «понятно, хорошо»",
+          "en": "알겠어요 = “Got it”",
+          "zh": "알겠어요＝知道了",
+          "uz": "알겠어요 — tushundim",
+          "tg": "알겠어요 — фаҳмидам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 이따 봐요!",
+        "rom": "Ne, itta bwayo!",
+        "tr": {
+          "ru": "Да, до встречи!",
+          "en": "Yes, see you later!",
+          "zh": "好，待会儿见！",
+          "uz": "Ha, keyin koʻrishamiz!",
+          "tg": "Ҳа, то дидор!"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "«Я — журналист.»",
+        "en": "“I’m a journalist.”",
+        "zh": "“我是记者。”",
+        "uz": "«Men jurnalistman.»",
+        "tg": "«Ман рӯзноманигорам.»"
+      },
+      "options": [
+        "저는 기자예요.",
+        "저는 기자이에요.",
+        "저는 기자는이에요."
+      ],
+      "why": {
+        "ru": "자 — гласная → 예요",
+        "en": "자 ends in a vowel → 예요",
+        "zh": "자 无收音 → 예요",
+        "uz": "자 — unli → 예요",
+        "tg": "자 — садонок → 예요"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "학생",
+      "options": [
+        {
+          "ru": "студент",
+          "en": "student",
+          "zh": "学生",
+          "uz": "talaba",
+          "tg": "донишҷӯ"
+        },
+        {
+          "ru": "учитель",
+          "en": "teacher",
+          "zh": "老师",
+          "uz": "oʻqituvchi",
+          "tg": "муаллим"
+        },
+        {
+          "ru": "врач",
+          "en": "doctor",
+          "zh": "医生",
+          "uz": "shifokor",
+          "tg": "духтур"
+        }
+      ],
+      "why": {
+        "ru": "학생 = 學生",
+        "en": "학생 = 學生",
+        "zh": "학생＝學生",
+        "uz": "학생 = talaba",
+        "tg": "학생 = донишҷӯ"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "«Я не врач.»",
+        "en": "“I’m not a doctor.”",
+        "zh": "“我不是医生。”",
+        "uz": "«Men shifokor emasman.»",
+        "tg": "«Ман духтур нестам.»"
+      },
+      "options": [
+        "저는 의사가 아니에요.",
+        "저는 의사이 아니에요.",
+        "저는 의사를 아니에요."
+      ],
+      "why": {
+        "ru": "사 — гласная → 가 아니에요",
+        "en": "사 ends in a vowel → 가 아니에요",
+        "zh": "사 无收音 → 가 아니에요",
+        "uz": "사 → 가 아니에요",
+        "tg": "사 → 가 아니에요"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "Мужчина говорит о старшей сестре:",
+        "en": "A man talks about his older sister:",
+        "zh": "男性说“姐姐”：",
+        "uz": "Erkak opasi haqida:",
+        "tg": "Мард дар бораи хоҳари калон:"
+      },
+      "options": [
+        "누나",
+        "언니",
+        "여동생"
+      ],
+      "why": {
+        "ru": "мужчина — 누나, женщина — 언니",
+        "en": "a man says 누나, a woman says 언니",
+        "zh": "男性说 누나，女性说 언니",
+        "uz": "erkak — 누나, ayol — 언니",
+        "tg": "мард — 누나, зан — 언니"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "«моё имя»",
+        "en": "“my name”",
+        "zh": "“我的名字”",
+        "uz": "«mening ismim»",
+        "tg": "«номи ман»"
+      },
+      "options": [
+        "제 이름",
+        "저 이름",
+        "저의는 이름"
+      ],
+      "why": {
+        "ru": "저의 → 제",
+        "en": "저의 → 제",
+        "zh": "저의 → 제",
+        "uz": "저의 → 제",
+        "tg": "저의 → 제"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "«отец и мать» (с 와/과)",
+        "en": "“father and mother” (with 와/과)",
+        "zh": "“爸爸和妈妈”（用 와/과）",
+        "uz": "«ota va ona» (와/과)",
+        "tg": "«падар ва модар» (와/과)"
+      },
+      "options": [
+        "아버지와 어머니",
+        "아버지과 어머니",
+        "아버지를 어머니"
+      ],
+      "why": {
+        "ru": "지 — гласная → 와",
+        "en": "지 ends in a vowel → 와",
+        "zh": "지 无收音 → 와",
+        "uz": "지 → 와",
+        "tg": "지 → 와"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "사진",
+      "options": [
+        {
+          "ru": "фотография",
+          "en": "photo",
+          "zh": "照片",
+          "uz": "surat",
+          "tg": "акс"
+        },
+        {
+          "ru": "письмо",
+          "en": "letter",
+          "zh": "信",
+          "uz": "xat",
+          "tg": "мактуб"
+        },
+        {
+          "ru": "картина",
+          "en": "painting",
+          "zh": "画",
+          "uz": "rasm",
+          "tg": "расм"
+        }
+      ],
+      "why": {
+        "ru": "사진 (寫眞) — любое фото",
+        "en": "사진 (寫眞) = any photo",
+        "zh": "사진（寫眞）＝照片",
+        "uz": "사진 — surat",
+        "tg": "사진 — акс"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "«У меня есть младший брат.»",
+        "en": "“I have a younger brother.”",
+        "zh": "“我有弟弟。”",
+        "uz": "«Ukam bor.»",
+        "tg": "«Бародари хурд дорам.»"
+      },
+      "options": [
+        "저는 남동생이 있어요.",
+        "저는 남동생가 있어요.",
+        "저는 남동생이 이에요."
+      ],
+      "why": {
+        "ru": "생 — согласная → 이; «есть» — 있어요",
+        "en": "생 → 이; “have” is 있어요",
+        "zh": "생 有收音 → 이；“有”＝있어요",
+        "uz": "생 → 이; bor — 있어요",
+        "tg": "생 → 이; ҳаст — 있어요"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "3:30",
+        "en": "3:30",
+        "zh": "3:30",
+        "uz": "3:30",
+        "tg": "3:30"
+      },
+      "options": [
+        "세 시 삼십 분",
+        "삼 시 삼십 분",
+        "세 시 서른 분"
+      ],
+      "why": {
+        "ru": "часы — исконные, минуты — сино-корейские",
+        "en": "hours native, minutes Sino-Korean",
+        "zh": "钟点用固有词，分钟用汉字词",
+        "uz": "soat koreyscha, daqiqa xitoycha",
+        "tg": "соат аслӣ, дақиқа чинӣ"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«Мне 25 лет.»",
+        "en": "“I’m 25.”",
+        "zh": "“我二十五岁。”",
+        "uz": "«Men 25 yoshdaman.»",
+        "tg": "«Ман 25-солаам.»"
+      },
+      "options": [
+        "스물다섯 살이에요.",
+        "이십오 살이에요.",
+        "스물다섯 세이에요."
+      ],
+      "why": {
+        "ru": "возраст с 살 — исконные числа",
+        "en": "age with 살 uses native numbers",
+        "zh": "살 前用固有词数字",
+        "uz": "살 bilan koreyscha sonlar",
+        "tg": "бо 살 рақамҳои аслӣ"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "₩50 000",
+        "en": "₩50,000",
+        "zh": "五万韩元",
+        "uz": "₩50 000",
+        "tg": "₩50 000"
+      },
+      "options": [
+        "오만 원",
+        "오십천 원",
+        "다섯만 원"
+      ],
+      "why": {
+        "ru": "50 000 = 5 × 만 → 오만",
+        "en": "50,000 = 5 × 만 → 오만",
+        "zh": "五万 → 오만",
+        "uz": "5 × 만 → 오만",
+        "tg": "5 × 만 → 오만"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«три человека»",
+        "en": "“three people”",
+        "zh": "“三个人”",
+        "uz": "«uch kishi»",
+        "tg": "«се нафар»"
+      },
+      "options": [
+        "세 명",
+        "삼 명",
+        "셋 명"
+      ],
+      "why": {
+        "ru": "людей считают исконными: 셋 → 세",
+        "en": "people take native numbers: 셋 → 세",
+        "zh": "数人用固有词：셋 → 세",
+        "uz": "셋 → 세",
+        "tg": "셋 → 세"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«Завтра есть занятие.»",
+        "en": "“There’s a class tomorrow.”",
+        "zh": "“明天有课。”",
+        "uz": "«Ertaga dars bor.»",
+        "tg": "«Фардо дарс ҳаст.»"
+      },
+      "options": [
+        "내일 수업이 있어요.",
+        "내일에 수업이 있어요.",
+        "내일 수업을 있어요."
+      ],
+      "why": {
+        "ru": "после 내일 частица 에 не нужна",
+        "en": "내일 takes no 에",
+        "zh": "내일 后不加 에",
+        "uz": "내일 dan keyin 에 yoʻq",
+        "tg": "пас аз 내일 에 нест"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«Где банк?»",
+        "en": "“Where is the bank?”",
+        "zh": "“银行在哪儿？”",
+        "uz": "«Bank qayerda?»",
+        "tg": "«Бонк куҷост?»"
+      },
+      "options": [
+        "은행이 어디에 있어요?",
+        "은행이 어디에서 있어요?",
+        "은행이 어디가 있어요?"
+      ],
+      "why": {
+        "ru": "있어요 → 에",
+        "en": "있어요 → 에",
+        "zh": "있어요 → 에",
+        "uz": "있어요 → 에",
+        "tg": "있어요 → 에"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«Я работаю в компании.»",
+        "en": "“I work at a company.”",
+        "zh": "“我在公司工作。”",
+        "uz": "«Men kompaniyada ishlayman.»",
+        "tg": "«Ман дар ширкат кор мекунам.»"
+      },
+      "options": [
+        "저는 회사에서 일해요.",
+        "저는 회사에 일해요.",
+        "저는 회사를 일해요."
+      ],
+      "why": {
+        "ru": "действие → 에서",
+        "en": "an action → 에서",
+        "zh": "动作 → 에서",
+        "uz": "harakat → 에서",
+        "tg": "амал → 에서"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "화장실",
+      "options": [
+        {
+          "ru": "туалет",
+          "en": "restroom",
+          "zh": "洗手间",
+          "uz": "hojatxona",
+          "tg": "ҳоҷатхона"
+        },
+        {
+          "ru": "гримёрка",
+          "en": "dressing room",
+          "zh": "化妆间",
+          "uz": "grimxona",
+          "tg": "ороишхона"
+        },
+        {
+          "ru": "магазин косметики",
+          "en": "cosmetics shop",
+          "zh": "化妆品店",
+          "uz": "kosmetika doʻkoni",
+          "tg": "мағозаи косметика"
+        }
+      ],
+      "why": {
+        "ru": "화장실 (化粧室) — туалет, ложный друг",
+        "en": "화장실 (化粧室) = restroom, a false friend",
+        "zh": "화장실（化粧室）＝洗手间，假朋友",
+        "uz": "화장실 — hojatxona",
+        "tg": "화장실 — ҳоҷатхона"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«Магазин — перед станцией.»",
+        "en": "“The store is in front of the station.”",
+        "zh": "“便利店在车站前面。”",
+        "uz": "«Doʻkon bekat oldida.»",
+        "tg": "«Дӯкон пеши истгоҳ.»"
+      },
+      "options": [
+        "편의점은 역 앞에 있어요.",
+        "편의점은 역 뒤에 있어요.",
+        "편의점은 역 안에 있어요."
+      ],
+      "why": {
+        "ru": "앞 — перед, 뒤 — за, 안 — внутри",
+        "en": "앞 = in front, 뒤 = behind, 안 = inside",
+        "zh": "앞＝前，뒤＝后，안＝里",
+        "uz": "앞 — old, 뒤 — orqa, 안 — ichi",
+        "tg": "앞 — пеш, 뒤 — қафо, 안 — дарун"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«Я пью чай.»",
+        "en": "“I drink tea.”",
+        "zh": "“我喝茶。”",
+        "uz": "«Men choy ichaman.»",
+        "tg": "«Ман чой менӯшам.»"
+      },
+      "options": [
+        "저는 차를 마셔요.",
+        "저는 차을 마셔요.",
+        "저는 차가 마셔요."
+      ],
+      "why": {
+        "ru": "차 — гласная → 를",
+        "en": "차 ends in a vowel → 를",
+        "zh": "차 无收音 → 를",
+        "uz": "차 → 를",
+        "tg": "차 → 를"
+      },
+      "lesson": 5
+    },
+    {
+      "prompt": {
+        "ru": "«Хочу холодную лапшу.»",
+        "en": "“I want cold noodles.”",
+        "zh": "“我想吃冷面。”",
+        "uz": "«Sovuq lagʻmon yemoqchiman.»",
+        "tg": "«Угрои хунук мехоҳам.»"
+      },
+      "options": [
+        "냉면을 먹고 싶어요.",
+        "냉면을 먹어요 싶어요.",
+        "냉면을 먹고 주세요."
+      ],
+      "why": {
+        "ru": "основа + 고 싶어요",
+        "en": "stem + 고 싶어요",
+        "zh": "词干 + 고 싶어요",
+        "uz": "asos + 고 싶어요",
+        "tg": "асос + 고 싶어요"
+      },
+      "lesson": 5
+    },
+    {
+      "prompt": {
+        "ru": "Что такое корейские 만두?",
+        "en": "What are Korean 만두?",
+        "zh": "韩国的 만두 是什么？",
+        "uz": "Koreyscha 만두 nima?",
+        "tg": "만두-и кореягӣ чист?"
+      },
+      "ko": "만두",
+      "options": [
+        {
+          "ru": "пельмени с начинкой",
+          "en": "dumplings with filling",
+          "zh": "有馅的饺子",
+          "uz": "ichli manti",
+          "tg": "мантуи бо мағз"
+        },
+        {
+          "ru": "паровая булочка без начинки",
+          "en": "plain steamed bun",
+          "zh": "没有馅的馒头",
+          "uz": "ichsiz non",
+          "tg": "нони бемағз"
+        },
+        {
+          "ru": "лапша",
+          "en": "noodles",
+          "zh": "面条",
+          "uz": "lagʻmon",
+          "tg": "угро"
+        }
+      ],
+      "why": {
+        "ru": "в кит. 馒头 — булочка без начинки, а 만두 — пельмени",
+        "en": "Chinese 馒头 is a plain bun; Korean 만두 are dumplings",
+        "zh": "中文“馒头”没有馅，韩语 만두 是饺子",
+        "uz": "만두 — manti",
+        "tg": "만두 — манту"
+      },
+      "lesson": 5
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Представиться и назвать страну и профессию",
+        "en": "Introduce myself, my country and my job",
+        "zh": "介绍自己的国籍和职业",
+        "uz": "Oʻzimni, mamlakatim va kasbimni tanishtira olaman",
+        "tg": "Худро, кишвар ва касбамро муаррифӣ карда метавонам"
+      },
+      "say": "저는 ○○예요. ○○ 사람이에요. ○○이에요.",
+      "lesson": 1
+    },
+    {
+      "can": {
+        "ru": "Рассказать о семье из 3–4 человек",
+        "en": "Talk about a family of 3–4 people",
+        "zh": "介绍三四口人的家庭",
+        "uz": "3–4 kishilik oila haqida gapira olaman",
+        "tg": "Дар бораи оилаи 3–4 нафара гуфта метавонам"
+      },
+      "say": "우리 가족은 아버지, 어머니, ○○, 그리고 저예요.",
+      "lesson": 2
+    },
+    {
+      "can": {
+        "ru": "Сказать, что у меня есть и чего нет",
+        "en": "Say what I have and don’t have",
+        "zh": "说自己有什么、没有什么",
+        "uz": "Menda nima bor va yoʻqligini ayta olaman",
+        "tg": "Гуфта метавонам, ки чӣ дорам ва чӣ надорам"
+      },
+      "say": "저는 ○○이/가 있어요. ○○은/는 없어요.",
+      "lesson": 2
+    },
+    {
+      "can": {
+        "ru": "Назвать время и свой возраст",
+        "en": "Tell the time and my age",
+        "zh": "说时间和年龄",
+        "uz": "Vaqt va yoshimni ayta olaman",
+        "tg": "Вақт ва синну соламро гуфта метавонам"
+      },
+      "say": "지금 ○ 시 ○ 분이에요. 저는 ○○ 살이에요.",
+      "lesson": 3
+    },
+    {
+      "can": {
+        "ru": "Посчитать людей, вещи и деньги",
+        "en": "Count people, things and money",
+        "zh": "数人、东西和钱",
+        "uz": "Odam, narsa va pulni sanay olaman",
+        "tg": "Одам, чиз ва пулро шумурда метавонам"
+      },
+      "say": "학생 두 명 · 만두 하나 · 오천 원",
+      "lesson": 3
+    },
+    {
+      "can": {
+        "ru": "Спросить, где что находится, и понять ответ",
+        "en": "Ask where something is and understand the answer",
+        "zh": "问路并听懂回答",
+        "uz": "Qayerdaligini soʻrab, javobni tushuna olaman",
+        "tg": "Пурсида, ҷавобро фаҳмида метавонам"
+      },
+      "say": "화장실이 어디에 있어요? — 역 옆에 있어요.",
+      "lesson": 4
+    },
+    {
+      "can": {
+        "ru": "Сказать, куда иду и где что делаю",
+        "en": "Say where I’m going and where I do things",
+        "zh": "说去哪儿、在哪儿做什么",
+        "uz": "Qayerga borishimni va qayerda nima qilishimni ayta olaman",
+        "tg": "Гуфта метавонам, ки ба куҷо меравам ва дар куҷо чӣ мекунам"
+      },
+      "say": "학교에 가요. 도서관에서 공부해요.",
+      "lesson": 4
+    },
+    {
+      "can": {
+        "ru": "Заказать еду и сказать, что люблю и чего хочу",
+        "en": "Order food and say what I like and want",
+        "zh": "点菜，说喜欢什么、想吃什么",
+        "uz": "Ovqat buyurtma qilib, nimani yoqtirishimni ayta olaman",
+        "tg": "Хӯрок фармоиш дода, гуфта метавонам, ки чиро дӯст медорам"
+      },
+      "say": "저는 ○○을/를 좋아해요. ○○ 하나 주세요!",
+      "lesson": 5
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "復習 · 복습",
+    "fact": {
+      "ru": "Само слово «повторение» тоже из иероглифов: 復習 — 복습. А «предварительная подготовка» — 豫習 — 예습. Корейские школьники слышат оба слова каждый день.",
+      "en": "The word “review” itself comes from characters: 復習 is 복습, and “preparing ahead”, 豫習, is 예습. Korean students hear both every day.",
+      "zh": "“复习”本身也是汉字词：復習 → 복습；“预习”豫習 → 예습。韩国学生天天都听到这两个词。",
+      "uz": "«Takrorlash» soʻzi ham ierogliflardan: 復習 — 복습.",
+      "tg": "Калимаи «такрор» ҳам аз иероглифҳост: 復習 — 복습."
+    }
+  }
+}

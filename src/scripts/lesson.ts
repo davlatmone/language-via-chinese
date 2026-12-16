@@ -15,7 +15,9 @@ export function initLesson() {
   const t = (k: string): string => U[k] ?? k;
   const A = (o: any): string => (o ? (o[L] ?? o.en ?? o.ru ?? '') : '');
   const W: any[] = LES.words;
-  const SINO = W.filter((w) => w.trad);
+  const LEARN: boolean = !!D.learn; // обычный курс: без иероглифов
+  const SINO = LEARN ? W : W.filter((w) => w.trad);
+  const badge = (w: any, st = '') => (w.loan ? `<span class="nat"${st}>${t('loan')}</span>` : LEARN ? '' : `<span class="nat"${st}>${t('native')}</span>`);
   const BLOCKS: any[] = LES.blocks;
   const bTitle = (id: string) => (LES.blockTitles?.[id] ? A(LES.blockTitles[id]) : t('b_' + id));
 
@@ -94,17 +96,17 @@ export function initLesson() {
   };
   const drawDeck = () => {
     const e = $('#deck'); if (!e) return;
-    const bar = `<div class="deckbar"><span class="seg"><button data-act="dmode" data-m="hz" class="${deck.mode === 'hz' ? 'on' : ''}">${t('f_m1')}</button><button data-act="dmode" data-m="ko" class="${deck.mode === 'ko' ? 'on' : ''}">${t('f_m2')}</button></span>
+    const bar = `<div class="deckbar"><span class="seg"><button data-act="dmode" data-m="hz" class="${deck.mode === 'hz' ? 'on' : ''}">${t(LEARN ? 'f_m1_l' : 'f_m1')}</button><button data-act="dmode" data-m="ko" class="${deck.mode === 'ko' ? 'on' : ''}">${t('f_m2')}</button></span>
     <span class="seg"><button data-act="donly" data-v="0" class="${!deck.only ? 'on' : ''}">${t('f_all')}</button><button data-act="donly" data-v="1" class="${deck.only ? 'on' : ''}">${t('f_unk')} (${W.length - W.filter((w) => known.has(w.ko)).length})</button></span>
     <button class="chip" data-act="dshuf">${t('f_shuf')}</button></div>`;
     if (deck.pos >= deck.order.length) { e.innerHTML = bar + `<div style="text-align:center;padding:30px"><p style="font-size:22px;font-weight:700">${t('f_end')}${deck.kn} / ${deck.order.length}</p><button class="btn b" data-act="dagain">${t('f_again')}</button></div>`; return; }
     const w = W[deck.order[deck.pos]];
     const front = deck.mode === 'hz' && w.trad ? `<div class="hz">${hzOf(w)}</div><div class="py">${w.pinyin}</div><div class="hint">${t('guess_ko')}</div>`
-      : deck.mode === 'hz' ? `<div class="q">${esc(A(w.meaning))}</div><span class="nat" style="background:rgba(255,255,255,.18);color:#fff">${t('native')}</span>`
+      : deck.mode === 'hz' ? `<div class="q">${esc(A(w.meaning))}</div>${badge(w, ' style="background:rgba(255,255,255,.18);color:#fff"')}`
       : `<div class="koq" lang="ko">${w.ko}</div><div class="hint">${t('f_tap')}</div>`;
     e.innerHTML = bar + `<div class="card3d"><div class="fc${deck.flip ? ' fl' : ''}" data-act="flip" role="button" tabindex="0" aria-label="${t('f_tap')}">
     <div class="face front">${front}</div>
-    <div class="face back"><div class="kob" lang="ko">${w.ko}</div><div class="rom">${w.rom}</div>${w.trad ? `<div style="font-size:30px">${hzOf(w)} <span class="py">${w.pinyin}</span></div>` : `<span class="nat">${t('native')}</span>`}
+    <div class="face back"><div class="kob" lang="ko">${w.ko}</div><div class="rom">${w.rom}</div>${w.trad ? `<div style="font-size:30px">${hzOf(w)} <span class="py">${w.pinyin}</span></div>` : badge(w)}
     <div class="mean">${esc(A(w.meaning))}</div>${w.warning ? `<div class="warn">⚠ ${esc(A(w.warning))}</div>` : ''}</div></div></div>
     <div class="fbtns"><button class="btn no" data-act="dno">${t('f_dont')}</button><button class="say" data-act="say" data-t="${w.ko}" aria-label="${w.ko}">${SPK}</button><button class="btn yes" data-act="dyes">${t('f_know')}</button></div>
     <div class="count">${deck.pos + 1} / ${deck.order.length} · ${t('f_tap')}</div>`;
@@ -138,7 +140,7 @@ export function initLesson() {
   const drawPairs = () => {
     const e = $('#pairs'); if (!e) return;
     if (pairs.ok.size === pairs.items.length) { e.innerHTML = `<p style="font-size:22px;font-weight:700;color:var(--ok)">${t('p_done')}</p><button class="btn b" data-act="pagain">${t('again')}</button>`; return; }
-    e.innerHTML = `<div class="pairs"><div>${pairs.items.map((w, i) => `<button class="pb tc${pairs.ok.has(w.ko) ? ' done' : ''}${pairs.sel === i ? ' sel' : ''}" data-act="pl" data-i="${i}"${pairs.ok.has(w.ko) ? ' disabled' : ''}>${hzOf(w)}</button>`).join('')}</div>
+    e.innerHTML = `<div class="pairs"><div>${pairs.items.map((w, i) => `<button class="pb ${LEARN ? 'pm' : 'tc'}${pairs.ok.has(w.ko) ? ' done' : ''}${pairs.sel === i ? ' sel' : ''}" data-act="pl" data-i="${i}"${pairs.ok.has(w.ko) ? ' disabled' : ''}>${LEARN ? esc(A(w.meaning)) : hzOf(w)}</button>`).join('')}</div>
     <div>${pairs.right.map((w, i) => `<button class="pb ko${pairs.ok.has(w.ko) ? ' done' : ''}" data-act="pr" data-i="${i}"${pairs.ok.has(w.ko) ? ' disabled' : ''}>${w.ko}</button>`).join('')}</div></div>`;
   };
 
@@ -172,10 +174,23 @@ export function initLesson() {
     const e = $('#fill'); if (!e) return;
     e.innerHTML = `<div class="sents">${FILL.map((f, i) => {
       const a = fill.ans[i]; const [p1, p2] = f.question.split('__');
-      return `<div class="sn" style="grid-template-columns:minmax(0,1fr)"><div class="kl" lang="ko">${p1}<span style="color:${a ? (a === f.answer ? 'var(--ok)' : 'var(--bad)') : 'var(--mute)'}">${a ? f.answer : '＿＿'}</span>${p2}</div>
+      return `<div class="sn" style="grid-template-columns:minmax(0,1fr)">${f.hint ? `<small class="fhint">${esc(A(f.hint))}</small>` : ''}<div class="kl" lang="ko">${p1}<span style="color:${a ? (a === f.answer ? 'var(--ok)' : 'var(--bad)') : 'var(--mute)'}">${a ? f.answer : '＿＿'}</span>${p2}</div>
       <div class="chips" style="margin:4px 0">${f.options.map((o: string) => `<button class="sy" style="padding:0 14px" data-act="fans" data-i="${i}" data-v="${o}"${a ? ' disabled' : ''}>${o}</button>`).join('')}</div>
       ${a ? `<div class="fb ${a === f.answer ? 'ok' : 'bad'}" style="margin:0">${a === f.answer ? t('right') : t('wrong') + f.answer} · ${esc(A(f.why))}</div>` : ''}</div>`;
     }).join('')}</div><div class="btns"><button class="btn o" data-act="fagain">${t('again')}</button></div>`;
+  };
+
+  /* ---------- повторение прошлого урока (разминка) ---------- */
+  const RV: any[] = LES.review || [];
+  const rvq = { order: RV.map((q) => shuf(q.options as string[])), ans: {} as Record<number, string> };
+  const drawRev = () => {
+    const e = $('#revq'); if (!e) return;
+    e.innerHTML = `<div class="sents">${RV.map((q, i) => {
+      const a = rvq.ans[i];
+      return `<div class="sn rvq" style="grid-template-columns:minmax(0,1fr)"><b class="rvp">${esc(A(q.prompt))}</b>
+      <div class="opts">${rvq.order[i].map((o: string) => `<button class="opt ko${a ? (o === q.answer ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="rvans" data-i="${i}" data-v="${esc(o)}"${a ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+      ${a ? `<div class="fb ${a === q.answer ? 'ok' : 'bad'}" style="margin:0">${a === q.answer ? t('right') : t('wrong') + esc(q.answer)}${q.why ? ' · ' + esc(A(q.why)) : ''}</div>` : ''}</div>`;
+    }).join('')}</div><div class="btns"><button class="btn o" data-act="rvagain">${t('again')}</button></div>`;
   };
 
   /* ---------- sound quiz ---------- */
@@ -290,6 +305,8 @@ export function initLesson() {
       case 'bagain': newBuild(); drawBuild(); break;
       case 'fans': if (fill.ans[+d.i!] === undefined) rec('gram', d.v === FILL[+d.i!].answer); fill.ans[+d.i!] = d.v!; drawFill(); if (d.v === FILL[+d.i!].answer) say(FILL[+d.i!].question.replace('__', d.v)); break;
       case 'fagain': fill.ans = {}; drawFill(); break;
+      case 'rvans': { const i = +d.i!; if (rvq.ans[i] !== undefined) break; rvq.ans[i] = d.v!; rec('gram', d.v === RV[i].answer); drawRev(); say(RV[i].answer); break; }
+      case 'rvagain': rvq.ans = {}; rvq.order = RV.map((q) => shuf(q.options as string[])); drawRev(); break;
       case 'sans': if (snd.ans[+d.i!] === undefined) rec('snd', d.v === SQ[+d.i!].answer); snd.ans[+d.i!] = d.v!; drawSnd(); say(SQ[+d.i!].answer); break;
       case 'playtxt': rec('read', true); playList('#txt .sn'); break;
       case 'playdlg': playList('#dlgl .sn', (e) => (e.dataset.s === 'M' ? 0.85 : 1.2)); break;
@@ -318,7 +335,7 @@ export function initLesson() {
   tm.left = activeBlocks()[0].minutes * 60;
   setLesClass(); syncOptUI(); drawList(); refreshDone(); setStartLabel();
   newDeck(false); newPairs(); newBuild();
-  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawSnd(); drawSched(); drawTimer();
+  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawRev(); drawSnd(); drawSched(); drawTimer();
   const n = $<HTMLTextAreaElement>('#notes');
   if (n) { n.value = LS.get('notes', ''); n.addEventListener('input', () => LS.set('notes', n.value)); }
 

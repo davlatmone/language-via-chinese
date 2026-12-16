@@ -1,0 +1,205 @@
+---
+// Урок-выжимка блока: карта, все слова с активным вспоминанием, таблица грамматики,
+// мини-текст, сквозной диалог, итоговый тест с разбором ошибок, самопроверка и лист для печати.
+import Base from '../layouts/Base.astro';
+import Ad from '../components/Ad.astro';
+import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { koreanCourse, totalMinutes, type Review } from '../lib/data';
+import { scene, avatar } from '../lib/art';
+import en from '../i18n/en.json';
+
+interface Props { lang: Lang; review: Review; mode: 'via' | 'learn' }
+const { lang, review: r, mode } = Astro.props;
+const via = mode === 'via';
+const base = (via ? 'via-chinese' : 'learn') + '/korean';
+const canonicalPath = `via-chinese/korean/${r.slug}`;
+const t = useT(lang);
+const A = (o: any) => loc(o, lang);
+const B = Object.fromEntries(r.blocks.map((b) => [b.id, b]));
+const bTitle = (id: string) => (r.blockTitles?.[id] ? A(r.blockTitles[id]) : t('b_' + id));
+const fill = (s: string, o: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(o[k] ?? ''));
+const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const sp = r.dialogue.speakers;
+const pageTitle = A(r.title);
+const lessonUrl = (n: number) => { const l = r.lessons.find((x) => x.number === n); return l ? href(lang, `${base}/${l.slug}`) : href(lang, base); };
+// слова для клиента: в обычном курсе без иероглифов
+const words = r.words.map((w: any) => ({ ko: w.ko, rom: w.rom, l: w.l, mean: A(w.meaning), ...(via && w.trad ? { trad: w.trad, simp: w.simp, pinyin: w.pinyin } : {}) }));
+const topics = koreanCourse.topics as any[];
+const payload = {
+  lang, locale: langInfo(lang).locale, learn: !via, id: r.id, title: pageTitle,
+  ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
+  blocks: r.blocks, words, lessons: r.lessons.map((l) => ({ n: l.number, url: lessonUrl(l.number) })),
+  test: r.test.map((q) => ({ prompt: A(q.prompt), ko: q.ko, options: q.options.map((o) => (typeof o === 'string' ? o : A(o))), why: A(q.why), lesson: q.lesson })),
+  self: r.selfcheck.length,
+};
+---
+<Base lang={lang} title={pageTitle} description={A(r.subtitle)} path={`${base}/${r.slug}`} canonical={canonicalPath} nav="course">
+  <script type="application/json" id="review-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
+  <div id="lesson" class="hide-hz rv-page">
+    <section class="lhead rvh"><div class="wrap">
+      <div>
+        <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, base)}>{t('nav_course')}</a></p>
+        <span class={'mode-pill m-' + mode}>{via ? '✨ ' + t('via_t') : t('mode_learn')}</span>
+        <h1>{pageTitle}</h1>
+        <p>{A(r.subtitle)}</p>
+        <div class="btns">
+          <button class="btn y" data-act="goto" data-b="map">{t('tm_start')} · {totalMinutes(r)} {t('min')}</button>
+          <a class="btn g" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print_b')}</a>
+        </div>
+      </div>
+      <div set:html={scene(300, `${sp.M.ko} · ${sp.W.ko}`)} />
+    </div></section>
+
+    {!via && <div class="wrap"><p class="learn-note">{t('learn_note')} <a href={href(lang, canonicalPath)}>{t('learn_note_a')} →</a></p></div>}
+    <nav class="bnav" aria-label={t('menu')}><div class="wrap">
+      <div class="row scroll" id="chips">
+        {r.blocks.map((b) => <button class="chip" data-act="goto" data-b={b.id}>{bTitle(b.id)}</button>)}
+      </div>
+      <div class="toggles">
+        <span style="align-self:center;color:var(--mute);font-size:15px">{t('s_show')}</span>
+        {(via ? [['py', 's_py', true], ['rom', 's_rom', true], ['tr', 's_tr', true], ['hz', 's_hz', false]] : [['rom', 's_rom', true], ['tr', 's_tr', true]]).map(([k, lab, on]) => (
+          <label class="tg"><input type="checkbox" data-act="opt" data-o={k} checked={on as boolean} />{t(lab as string)}</label>
+        ))}
+      </div>
+    </div></nav>
+
+    {/* ---------- карта блока ---------- */}
+    <section class="blk" id="b-map"><div class="wrap">
+      <header><h2>{bTitle('map')}</h2><span class="mins">{B.map.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="map">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.map)}</p>
+      <ol class="rv-map">
+        {r.lessons.map((l) => {
+          const tp = topics.find((x) => x.lesson === l.slug);
+          return (
+            <li><a href={lessonUrl(l.number)}>
+              <span class="rm-n">{l.number}</span>
+              <span class="rm-b"><b>{tp ? A(tp.title) : A(l.title)}</b> <span class="rm-ko" lang="ko">{tp?.ko}</span>
+                <ul>{l.wrap.summary.map((s) => <li>{A(s)}</li>)}</ul>
+                <small>{l.words.length} {t('words_n')}</small>
+              </span>
+            </a></li>
+          );
+        })}
+      </ol>
+    </div></section>
+
+    {/* ---------- все слова: активное вспоминание ---------- */}
+    <section class="blk" id="b-words"><div class="wrap">
+      <header><h2>{bTitle('words')}</h2><span class="mins">{B.words.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="words">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.words)}</p>
+      <div class="panel">
+        <div class="deckbar" id="rcf">
+          <span class="seg">
+            <button data-act="rcl" data-l="0" class="on">{t('x6_all')} · {r.words.length}</button>
+            {r.lessons.map((l) => <button data-act="rcl" data-l={l.number}>{l.number}</button>)}
+          </span>
+        </div>
+        <div id="rcl"></div>
+      </div>
+      <details class="panel rv-list">
+        <summary><b>{t('list_t')}</b> · {r.words.length} {t('words_n')}</summary>
+        <table class="rv-tbl rv-w">
+          <tbody>
+            {r.words.map((w: any) => (
+              <tr><td lang="ko" class="k">{w.ko}</td>{via && <td class="hzc">{w.trad || ''}</td>}<td class="rom">{w.rom}</td><td class="tl">{A(w.meaning)}</td><td class="ln">{w.l}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </details>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- таблица грамматики ---------- */}
+    <section class="blk" id="b-gram"><div class="wrap">
+      <header><h2>{bTitle('gram')}</h2><span class="mins">{B.gram.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="gram">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.gram)}</p>
+      <div class="rv-scroll">
+        <table class="rv-tbl rv-g">
+          <thead><tr><th>{t('x6_tbl_pat')}</th><th>{t('x6_tbl_mean')}</th><th>{t('x6_tbl_ex')}</th>{via && <th>{t('x6_tbl_zh')}</th>}<th>{t('x6_tbl_l')}</th></tr></thead>
+          <tbody>
+            {r.grammarTable.map((g) => (
+              <tr><td lang="ko" class="k">{g.pattern}</td><td>{A(g.meaning)}</td><td lang="ko" class="ex">{g.example}</td>{via && <td class="zh">{g.zh}</td>}<td><a href={lessonUrl(g.lesson)}>{g.lesson}</a></td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div></section>
+
+    {/* ---------- мини-текст ---------- */}
+    <section class="blk" id="b-text"><div class="wrap">
+      <header><h2>{bTitle('text')}</h2><span class="mins">{B.text.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="text">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.text)}</p>
+      <div class="btns" style="margin:0 0 14px"><button class="btn b" data-act="playtxt">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button></div>
+      <div class="sents" id="txt">{r.text.map((x: any) => (
+        <div class="sn" data-k={x.ko}>
+          <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
+          <div><div class="kl" lang="ko">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+        </div>
+      ))}</div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- сквозной диалог ---------- */}
+    <section class="blk dlg" id="b-dlg"><div class="wrap">
+      <header><h2>{bTitle('dlg')}</h2><span class="mins">{B.dlg.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="dlg">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.dlg)}</p>
+      <div class="deckbar">
+        <button class="btn b" data-act="playdlg">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button>
+        <span style="margin-left:8px;color:var(--mute)">{t('role_t')}</span>
+        <span class="seg" id="roles">{['', ...Object.keys(sp)].map((k) => <button data-act="role" data-r={k} class={k === '' ? 'on' : undefined}>{k ? t('role_me') + A(sp[k].name) : t('role_all')}</button>)}</span>
+      </div>
+      <p class="sub" id="roleh" hidden style="color:var(--mute)">{t('role_h')}</p>
+      <div class="sents" id="dlgl">{r.dialogue.lines.map((x: any) => (
+        <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker}>
+          <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
+          <div><div class="kl" lang="ko" data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
+        </div>
+      ))}</div>
+    </div></section>
+
+    {/* ---------- отдых ---------- */}
+    <section class="blk" id="b-rest"><div class="wrap">
+      <header><h2>{t('b_rest')}</h2><span class="mins">{B.rest.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="rest">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.rest)}</p>
+      <div class="rest">
+        <div><div class="clk" id="restclk">{String(B.rest.minutes).padStart(2, '0')}:00</div><div class="btns"><button class="btn" data-act="rest">{t('rest_go')}</button></div></div>
+        <div class="fact"><p style="margin:0 0 6px;font-weight:700">{A(r.rest.title)}</p><b>{r.rest.headline}</b><p style="margin:8px 0 0">{A(r.rest.fact)}</p></div>
+      </div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- итоговый тест ---------- */}
+    <section class="blk" id="b-test"><div class="wrap">
+      <header><h2>{bTitle('test')}</h2><span class="mins">{B.test.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="test">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.test)}</p>
+      <div class="panel" id="test"></div>
+    </div></section>
+
+    {/* ---------- самопроверка ---------- */}
+    <section class="blk" id="b-self"><div class="wrap">
+      <header><h2>{bTitle('self')}</h2><span class="mins">{B.self.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="self">{t('mark')}</button></header>
+      <p class="lead">{A(r.blockIntro.self)}</p>
+      <div class="panel">
+        <div class="deckbar"><button class="btn b" data-act="selfgo" id="selfbtn">⏱ {t('x6_self_go')}</button><span class="clk sm" id="selfclk">05:00</span><b id="selfres" class="rv-sres"></b></div>
+        <ul class="rv-self">
+          {r.selfcheck.map((c, i) => (
+            <li><label><input type="checkbox" data-act="selfck" data-i={i} /><span><b>{A(c.can)}</b><span class="say-l" lang="ko">{c.say}</span></span></label><a href={lessonUrl(c.lesson)} class="ln">{c.lesson}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="panel rv-end">
+        <a class="btn b" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print')}</a>
+        <button class="btn y" data-act="finish">🎉 {t('x6_finish')}</button>
+      </div>
+      <nav class="lnav">
+        <a class="btn o" href={href(lang, base)}>← {t('to_course')}</a>
+      </nav>
+    </div></section>
+  </div>
+  <div id="toast" role="status" slot="after"></div>
+</Base>
+<script>
+  import { initReview } from '../scripts/review';
+  initReview();
+</script>

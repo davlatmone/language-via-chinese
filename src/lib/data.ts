@@ -20,4 +20,28 @@ const mods = import.meta.glob<{ default: Lesson }>('../data/korean/lessons/*.jso
 export const koreanLessons: Lesson[] = Object.values(mods).map((m) => m.default).sort((a, b) => a.number - b.number);
 export const koreanCourse = course;
 export const lessonBySlug = (slug: string) => koreanLessons.find((l) => l.slug === slug);
-export const totalMinutes = (l: Lesson, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
+
+/* Урок-выжимка (повторение блока): свои блоки, слова собираются из уроков блока */
+export type Review = {
+  id: string; slug: string; number: number; status: string; kind: 'review'; hz: string;
+  title: Localized; subtitle: Localized; blocks: Block[];
+  blockTitles: Record<string, Localized>; blockIntro: Record<string, Localized>;
+  grammarTable: { pattern: string; meaning: Localized; example: string; zh: string; lesson: number }[];
+  text: any[]; dialogue: Lesson['dialogue'];
+  test: { prompt: Localized; ko?: string; options: (string | Localized)[]; why: Localized; lesson: number }[];
+  selfcheck: { can: Localized; say: string; lesson: number }[];
+  rest: Lesson['rest'];
+  words: any[]; lessons: Lesson[];
+};
+const rmods = import.meta.glob<{ default: Omit<Review, 'words' | 'lessons'> }>('../data/korean/reviews/*.json', { eager: true });
+export const koreanReviews: Review[] = Object.values(rmods).map((m) => {
+  const r = m.default;
+  // блок = уроки с номерами меньше номера выжимки, после предыдущей выжимки
+  const prev = Object.values(rmods).map((x) => x.default.number).filter((n) => n < r.number).sort((a, b) => b - a)[0] || 0;
+  const lessons = koreanLessons.filter((l) => l.number > prev && l.number < r.number && l.status === 'ready');
+  return { ...r, lessons, words: lessons.flatMap((l) => l.words.map((w: any) => ({ ...w, l: l.number }))) } as Review;
+}).sort((a, b) => a.number - b.number);
+export const reviewBySlug = (slug: string) => koreanReviews.find((r) => r.slug === slug);
+/** Урок или выжимка по адресу — для карточек курса и прогресса */
+export const courseItem = (slug: string): Lesson | Review | undefined => lessonBySlug(slug) || reviewBySlug(slug);
+export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
