@@ -8,7 +8,7 @@ updated: 2026-12-16
 ## Nimani saqlaymiz
 
 - **Natijalar va yozuvlar** faqat brauzeringizda (`localStorage`) saqlanadi. Biz ularni olmaymiz.
-- **Akkaunt yoʻq.** Ism, telefon yoki pochta soʻralmaydi.
+- **Akkaunt ixtiyoriy.** Kirsangiz (Supabase orqali), pochta manzilingiz, natijalaringiz va roziligingiz bilan toʻldirilgan profil saqlanadi. Har bir yozuvni faqat uning egasi koʻradi. «Akkaunt» sahifasida profilni tozalash yoki akkauntni barcha maʼlumotlar bilan oʻchirish mumkin.
 
 ## Reklama
 

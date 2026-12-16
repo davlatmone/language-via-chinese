@@ -8,7 +8,19 @@ updated: 2026-12-16
 ## What we store
 
 - **Progress and notes** (finished blocks, known words, your lesson notes, chosen language and theme) are stored only in your browser’s `localStorage`. We never receive them. To delete them, clear this site’s data in your browser settings.
-- **No accounts.** We do not ask for your name, phone or email to study.
+- **An account is optional.** You can study without signing in.
+
+## If you sign in
+
+Sign-in runs on Supabase (email link or Google). We then store:
+
+- **your email** and technical sign-in data (sign-up and last sign-in dates) so you can sign in;
+- **progress**: finished lesson blocks, known words, your wrap-up notes, lesson completion dates and study days, so your progress is the same on every device;
+- **a profile, only if you fill it in and give consent**: name, country, native language, interface language. Every field can stay empty.
+
+Data is kept in a Supabase database; each row is readable only by its account owner (Row Level Security). We do not sell data or share it with advertisers.
+
+**How to delete it.** On the Account page you can clear your profile or delete the whole account, which also deletes your profile, progress and study days. If you lost access to your email, write to us via Contact.
 
 ## Speech
 

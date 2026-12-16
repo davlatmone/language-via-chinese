@@ -11,7 +11,8 @@ export const studyDays = (): string[] => read<string[]>('lvc_days', []);
 export const markToday = (): boolean => {
   const days = studyDays(); const today = ymd(new Date());
   if (days.includes(today)) return false;
-  write('lvc_days', [...days, today].slice(-120));
+  write('lvc_days', [...days, today].slice(-400));
+  window.dispatchEvent(new CustomEvent('lvc:progress'));
   return true;
 };
 
