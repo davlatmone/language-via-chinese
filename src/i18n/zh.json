@@ -142,5 +142,15 @@
   "contact_email": "电子邮件",
   "contact_tg": "Telegram",
   "lesson_next": "下一课",
-  "to_course": "全部主题"
+  "to_course": "全部主题",
+  "my_t": "你的进度",
+  "streak": "连续学习",
+  "streak_d": "天",
+  "known_w": "个已认识的单词",
+  "l_done": "第1课已完成",
+  "my_empty": "从第一次学习开始计算连续天数。打开课程，至少完成一个环节。",
+  "my_go": "继续学习",
+  "streak_toast": "🔥 连续学习：",
+  "week": "最近7天",
+  "hero_badge": "每周更新一课"
 }

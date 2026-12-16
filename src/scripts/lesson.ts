@@ -1,6 +1,7 @@
 /* Интерактив урока: карточки, тесты, пары, набор хангылем, грамматика, озвучка, таймер, прогресс.
    Данные приходят из <script id="lesson-data"> (урок в JSON + строки интерфейса). */
 import { hzOf } from '../lib/hz';
+import { markToday, streak } from './progress';
 
 export function initLesson() {
   const dataEl = document.getElementById('lesson-data');
@@ -254,6 +255,7 @@ export function initLesson() {
   });
   document.addEventListener('click', (ev) => {
     const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!el) return; const a = el.dataset.act, d = el.dataset;
+    if (a !== 'goto' && a !== 'say' && markToday()) setTimeout(() => toast(t('streak_toast') + streak() + ' ' + t('streak_d')), 400);
     switch (a) {
       case 'say': say(d.t || ''); break;
       case 'goto': goto(d.b!); break;

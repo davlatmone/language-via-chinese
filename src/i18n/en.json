@@ -142,5 +142,15 @@
   "contact_email": "Email",
   "contact_tg": "Telegram",
   "lesson_next": "Next lesson",
-  "to_course": "All topics"
+  "to_course": "All topics",
+  "my_t": "Your progress",
+  "streak": "Streak",
+  "streak_d": "days in a row",
+  "known_w": "words known",
+  "l_done": "of lesson 1 done",
+  "my_empty": "Your streak starts with the first session. Open the lesson and finish at least one block.",
+  "my_go": "Continue the lesson",
+  "streak_toast": "🔥 Streak: ",
+  "week": "Last 7 days",
+  "hero_badge": "A new lesson every week"
 }
