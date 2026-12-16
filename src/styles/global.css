@@ -1001,7 +1001,7 @@ section.band{padding:var(--sec) 0}
 .sline{display:flex;align-items:center;gap:10px;padding:8px 0 10px}
 .stxt{flex:1;min-width:0}
 .snum{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand2)}
-.sopt{margin-left:8px;padding:1px 8px;border-radius:var(--r-pill);background:var(--yel);color:#141a2b;letter-spacing:0;text-transform:none}
+.sopt{white-space:nowrap;display:inline-block;margin-left:8px;padding:1px 8px;border-radius:var(--r-pill);background:var(--yel);color:#141a2b;letter-spacing:0;text-transform:none}
 #sTitle{font:800 20px/1.25 "Noto Sans",system-ui,sans-serif;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sclock{flex:none;min-height:40px;padding:0 12px;border-radius:var(--r-ctl);border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px/1 "Noto Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .sclock.on{background:var(--brand);border-color:var(--brand);color:#fff}
@@ -1042,3 +1042,90 @@ section.band{padding:var(--sec) 0}
 }
 @media(max-width:420px){.sclock span{display:none}.sclock{width:40px;padding:0}}
 @media(max-width:820px){.lh-note{font-size:14px}}
+
+/* =========================================================================
+   Движение (2026-12): все анимации сайта в одном месте.
+   Только transform и opacity (кроме мягких теней и цвета), мягкие кривые без отскоков.
+   При «уменьшить движение» в системе всё движение отключается (см. конец блока).
+   ========================================================================= */
+:root{
+  --ease-out:cubic-bezier(.2,.8,.2,1);     /* появление */
+  --ease-io:cubic-bezier(.65,0,.35,1);     /* переходы и перевороты */
+  --d-1:200ms;  /* нажатия, наведение */
+  --d-2:320ms;  /* меню, карточки */
+  --d-3:480ms;  /* шаги урока, появление блоков */
+  --lift:translateY(-3px);
+}
+@keyframes m-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes m-fade{from{opacity:0}to{opacity:1}}
+@keyframes m-step{from{opacity:0;transform:translateX(calc(var(--dir,1) * 32px))}to{opacity:1;transform:none}}
+@keyframes m-pop{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes m-card{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes m-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes m-glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--brand) 45%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+@keyframes m-check{0%{opacity:0;transform:scale(.6)}60%{opacity:1}100%{opacity:1;transform:scale(1)}}
+
+/* 1. шаги урока: новый шаг въезжает по направлению «Назад/Далее», полоска шагов заполняется плавно */
+.lsteps{overflow-x:clip}
+.lsteps .lstep.enter{animation:m-step var(--d-3) var(--ease-out) both}
+.sseg i{width:100%!important;transform:scaleX(0);transform-origin:left center;transition:transform var(--d-3) var(--ease-out)}
+.sseg.dn i{transform:scaleX(1)}
+.sseg{transition:background-color var(--d-2) var(--ease-out),outline-color var(--d-2)}
+.sseg.cur{animation:m-glow 900ms var(--ease-out) 1}
+#sTitle,#sNum{animation:m-fade var(--d-2) var(--ease-out)}
+.snav .btn{transition:transform var(--d-1) var(--ease-out),box-shadow var(--d-1) var(--ease-out),background-color var(--d-2),color var(--d-2)}
+
+/* 2. карточки слов: мягкий 3D-переворот и плавная смена карточки */
+.fc{transition:transform 600ms var(--ease-io)}
+.card3d{animation:m-card var(--d-2) var(--ease-out) both}
+.fi{transition:transform 600ms var(--ease-io)}
+
+/* 3. кнопки и карточки: мягкое нажатие, подъём при наведении */
+.btn,.hb,.cb,.sh,.tb,.st-main,.st-o,.shm-btn,.ibtn,.chip,.opt,.pb{transition:transform var(--d-1) var(--ease-out),box-shadow var(--d-1) var(--ease-out),filter var(--d-1),background-color var(--d-2),color var(--d-2),border-color var(--d-2)}
+.btn:hover,.hb:hover,.cb:hover{transform:translateY(-1px)}
+.btn:active,.hb:active,.cb:active,.sh:active,.tb:active,.st-main:active,.st-o:active,.shm-btn:active,.ibtn:active,.chip:active,.opt:active,.pb:active,.say:active{transform:scale(.97);transition-duration:90ms}
+.btn:disabled:hover,.btn:disabled:active{transform:none}
+.ls,.mat,.pr,.tcard,.course,.langs .lang,.rv-map>li>a,.panel.hov{transition:transform var(--d-2) var(--ease-out),box-shadow var(--d-2) var(--ease-out)}
+a.ls:hover,.mat:hover,.pr:hover,a.tcard:hover,a.course:hover,.langs a.lang:hover,.rv-map>li>a:hover{transform:var(--lift);box-shadow:0 14px 30px rgba(20,26,43,.14)}
+a.ls:active,a.tcard:active,a.course:active,.rv-map>li>a:active{transform:translateY(-1px) scale(.99);transition-duration:90ms}
+.tglyph,.langs .lang .lg,.ul-mark{transition:transform 600ms var(--ease-out)}
+.opt.ok,.pb.done{animation:m-check var(--d-2) var(--ease-out)}
+
+/* 4. появление при прокрутке, по очереди (класс rv ставит scripts/motion.ts только блокам ниже экрана) */
+.rv{opacity:0;transform:translateY(18px)}
+.rv.rv-in{opacity:1;transform:none;transition:opacity 560ms var(--ease-out),transform 560ms var(--ease-out);transition-delay:calc(var(--i,0) * 60ms)}
+
+/* 5. переходы между страницами (View Transitions, где поддерживается) и меню */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:220ms var(--ease-io) both m-vt-out}
+::view-transition-new(root){animation:360ms var(--ease-out) both m-vt-in}
+@keyframes m-vt-out{to{opacity:0}}
+@keyframes m-vt-in{from{opacity:0;transform:translateY(8px)}}
+.vmenu[open] .vpanel,.ldd[open] .ldd-list,.sdd[open] ul,.shm[open] .shm-pop{animation:m-pop var(--d-2) var(--ease-out) both;transform-origin:top right}
+.shm[open] .shm-pop,.sdd[open] ul{transform-origin:top left}
+.vmenu summary,.ldd summary,.sdd summary{transition:background-color var(--d-1),border-color var(--d-1),transform var(--d-1) var(--ease-out)}
+.ldd summary .chev,.sdd .chev{transition:transform var(--d-2) var(--ease-io)}
+#toast{transition:opacity var(--d-2) var(--ease-out),transform var(--d-2) var(--ease-out);transform:translate(-50%,10px)}
+#toast.on{transform:translate(-50%,0)}
+.sw,.sw::after{transition:background-color var(--d-2) var(--ease-out),transform var(--d-2) var(--ease-io)}
+
+/* 6. тема (плавная смена — через View Transition в scripts/motion.ts), круг прогресса и полосы */
+@property --p{syntax:"<number>";inherits:true;initial-value:0}
+.pg-ring,.ring{transition:--p 1.1s var(--ease-io)}
+.wbar i,.wbar3 i{transition:width .9s var(--ease-io)}
+html.theme-vt::view-transition-old(root){animation:420ms var(--ease-io) both m-vt-out}
+html.theme-vt::view-transition-new(root){animation:420ms var(--ease-io) both m-fade}
+
+/* 7. главная: иероглифы мягко парят, сцена появляется */
+.ft{animation:m-float 6s ease-in-out infinite;animation-delay:var(--d)}
+.hero-txt>*{animation:m-in 600ms var(--ease-out) both}
+.hero-txt>*:nth-child(2){animation-delay:60ms}.hero-txt>*:nth-child(3){animation-delay:120ms}.hero-txt>*:nth-child(4){animation-delay:180ms}.hero-txt>*:nth-child(5){animation-delay:240ms}
+.stage{animation:m-fade 700ms var(--ease-out) 120ms both}
+
+/* уменьшить движение: без анимаций и сдвигов, только мгновенная смена состояния */
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:1ms!important;transition-delay:0s!important;scroll-behavior:auto!important}
+  .ft{animation:none!important}
+  .rv{opacity:1;transform:none}
+  @view-transition{navigation:none}
+}

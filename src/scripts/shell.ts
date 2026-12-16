@@ -62,9 +62,19 @@ export function initShell() {
     drawClock();
   });
 
-  const draw = () => {
+  let shown = '';
+  const draw = (dir = 0) => {
     const A = active(); const s = A[cur];
-    $$('#steps > .lstep').forEach((sec) => { sec.hidden = sec.dataset.step !== s.id; });
+    $$('#steps > .lstep').forEach((sec) => {
+      const on = sec.dataset.step === s.id;
+      sec.hidden = !on;
+      // плавная смена шага: новый шаг въезжает с той стороны, куда идём (Далее → справа, Назад → слева)
+      if (on && shown && shown !== s.id) {
+        sec.style.setProperty('--dir', String(dir || 1));
+        sec.classList.remove('enter'); void sec.offsetWidth; sec.classList.add('enter');
+      }
+    });
+    shown = s.id;
     $$('.sseg').forEach((b) => {
       const id = b.dataset.go!; const on = A.some((x) => x.id === id);
       b.hidden = !on; b.classList.toggle('dn', !!done[id]); b.classList.toggle('cur', id === s.id);
@@ -87,7 +97,7 @@ export function initShell() {
   };
   const markDone = (id: string) => { if (!done[id]) { done[id] = true; set('done', done); } $$('.sseg').forEach((b) => b.classList.toggle('dn', !!done[b.dataset.go!])); };
   const go = (i: number, scroll = true) => {
-    const A = active(); cur = Math.max(0, Math.min(i, A.length - 1)); draw();
+    const A = active(); const was = cur; cur = Math.max(0, Math.min(i, A.length - 1)); draw(Math.sign(cur - was));
     if (scroll) { const bar = $('.sbar'); const y = (bar?.getBoundingClientRect().top || 0) + scrollY - (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--top-h')) || 0); if (scrollY > y) scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
   };
   const forward = () => {

@@ -1,4 +1,5 @@
 /* Страница «Мой прогресс»: сводка, совет «что улучшить», слова по интервалам, список уроков, повторение. */
+import { countUp } from './motion';
 import { streak, studyDays } from './progress';
 import { getLog, getSrs, getTime, wordState, dueWords, skillStats, logAttempt, type Skill } from './stats';
 
@@ -44,11 +45,12 @@ export function initProgressPage() {
     const fin = states.filter((s) => s.finished).length;
     const part = states.reduce((a, s) => a + (s.finished ? 1 : s.n / s.total), 0);
     const pct = Math.round((100 * part) / M);
-    document.querySelector<HTMLElement>('.pg-ring')!.style.setProperty('--p', String(pct));
-    $('pct').textContent = pct + '%';
+    const ring = document.querySelector<HTMLElement>('.pg-ring')!;
+    requestAnimationFrame(() => ring.style.setProperty('--p', String(pct)));
+    countUp($('pct'), pct, (n) => n + '%', 1100);
     $('done').textContent = fill(t('pg_done'), { n: fin, m: M });
     $('left').textContent = fill(t('pg_left'), { k: M - fin });
-    $('streak').textContent = String(streak());
+    countUp($('streak'), streak());
     $('time').textContent = fmtTime(getTime());
     const next = states.find((s) => !s.finished) || states[states.length - 1];
     const cont = $<HTMLAnchorElement>('cont');
