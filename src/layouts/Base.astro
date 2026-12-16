@@ -59,7 +59,7 @@ const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
       <a href={href(lang, 'materials')} class={nav === 'materials' ? 'on' : undefined} aria-current={nav === 'materials' ? 'page' : undefined}>{t('nav_materials')}</a>
     </nav>
     <details class="ldd" id="langDd">
-      <summary aria-label={t('lang_label')}><img src={`/flags/${info.flag}.svg`} width="22" height="16" alt="" /><b>{langLabel(lang)}</b><svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+      <summary class="btn sec" aria-label={t('lang_label')}><img src={`/flags/${info.flag}.svg`} width="22" height="16" alt="" /><b>{langLabel(lang)}</b><svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
       <ul class="ldd-list">
         {LANGS.map((l) => (
           <li><a href={href(l.code, path)} data-l={l.code} lang={l.html} class={l.code === lang ? 'on' : undefined} aria-current={l.code === lang ? 'true' : undefined}>

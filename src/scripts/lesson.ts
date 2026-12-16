@@ -89,7 +89,7 @@ export function initLesson() {
     const bar = `<div class="deckbar"><span class="seg"><button data-act="dmode" data-m="hz" class="${deck.mode === 'hz' ? 'on' : ''}">${t(LEARN ? 'f_m1_l' : 'f_m1')}</button><button data-act="dmode" data-m="ko" class="${deck.mode === 'ko' ? 'on' : ''}">${t('f_m2')}</button></span>
     <span class="seg"><button data-act="donly" data-v="0" class="${!deck.only ? 'on' : ''}">${t('f_all')}</button><button data-act="donly" data-v="1" class="${deck.only ? 'on' : ''}">${t('f_unk')} (${W.length - W.filter((w) => known.has(w.ko)).length})</button></span>
     <button class="chip" data-act="dshuf">${t('f_shuf')}</button></div>`;
-    if (deck.pos >= deck.order.length) { e.innerHTML = bar + `<div style="text-align:center;padding:30px"><p style="font-size:22px;font-weight:700">${t('f_end')}${deck.kn} / ${deck.order.length}</p><button class="btn b" data-act="dagain">${t('f_again')}</button></div>`; return; }
+    if (deck.pos >= deck.order.length) { e.innerHTML = bar + `<div style="text-align:center;padding:30px"><p style="font-size:22px;font-weight:700">${t('f_end')}${deck.kn} / ${deck.order.length}</p><button class="btn" data-act="dagain">${t('f_again')}</button></div>`; return; }
     const w = W[deck.order[deck.pos]];
     const front = deck.mode === 'hz' && w.trad ? `<div class="hz">${hzOf(w)}</div><div class="py">${w.pinyin}</div><div class="hint">${t('guess_ko')}</div>`
       : deck.mode === 'hz' ? `<div class="q">${esc(A(w.meaning))}</div>${badge(w, ' style="background:rgba(255,255,255,.18);color:#fff"')}`
@@ -98,7 +98,7 @@ export function initLesson() {
     <div class="face front">${front}</div>
     <div class="face back"><div class="kob" lang="ko">${w.ko}</div><div class="rom">${w.rom}</div>${w.trad ? `<div style="font-size:30px">${hzOf(w)} <span class="py">${w.pinyin}</span></div>` : badge(w)}
     <div class="mean">${esc(A(w.meaning))}</div>${w.warning ? `<div class="warn">⚠ ${esc(A(w.warning))}</div>` : ''}</div></div></div>
-    <div class="fbtns"><button class="btn no" data-act="dno">${t('f_dont')}</button><button class="say" data-act="say" data-t="${w.ko}" aria-label="${w.ko}">${SPK}</button><button class="btn yes" data-act="dyes">${t('f_know')}</button></div>
+    <div class="fbtns"><button class="btn sec bad" data-act="dno">${t('f_dont')}</button><button class="say" data-act="say" data-t="${w.ko}" aria-label="${w.ko}">${SPK}</button><button class="btn ok" data-act="dyes">${t('f_know')}</button></div>
     <div class="count">${deck.pos + 1} / ${deck.order.length} · ${t('f_tap')}</div>`;
   };
 
@@ -112,7 +112,7 @@ export function initLesson() {
   const drawQuiz = (id: string) => {
     const e = $('#' + id); if (!e) return; const Q = quizzes[id];
     const dots = `<div class="dots">${Q.qs.map((_, i) => `<i class="${Q.res[i] === true ? 'ok' : Q.res[i] === false ? 'bad' : ''}${i === Q.i ? ' cur' : ''}"></i>`).join('')}</div>`;
-    if (Q.i >= Q.qs.length) { const sc = Q.res.filter(Boolean).length; e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${sc} / ${Q.qs.length}</p>${dots}<div class="btns"><button class="btn b" data-act="qagain" data-q="${id}">${t('again')}</button></div>`; return; }
+    if (Q.i >= Q.qs.length) { const sc = Q.res.filter(Boolean).length; e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${sc} / ${Q.qs.length}</p>${dots}<div class="btns"><button class="btn" data-act="qagain" data-q="${id}">${t('again')}</button></div>`; return; }
     const q = Q.qs[Q.i], w = q.w, ans = Q.res[Q.i];
     let head: string, lab: (o: any) => string;
     if (q.type === 'hz') { head = `${t('q_hz')}<big>${hzOf(w)}</big><span class="py">${w.pinyin}</span>`; lab = (o) => o.ko; }
@@ -121,7 +121,7 @@ export function initLesson() {
     const isKo = q.type !== 'mean';
     e.innerHTML = `<div class="qq">${head}</div><div class="opts">${q.opts.map((o, j) => `<button class="opt${isKo ? ' ko' : ''}${ans !== undefined ? (o === w ? ' ok' : q.pick === j ? ' bad' : '') : ''}" data-act="qans" data-q="${id}" data-j="${j}"${ans !== undefined ? ' disabled' : ''}>${lab(o)}</button>`).join('')}</div>
     <div class="fb ${ans === true ? 'ok' : ans === false ? 'bad' : ''}">${ans === true ? t('right') : ans === false ? t('wrong') + (isKo ? w.ko : esc(A(w.meaning))) + ' · ' + w.ko : ''}</div>
-    <div class="qnav">${dots}${ans !== undefined ? `<button class="btn b" data-act="qnext" data-q="${id}">${t('next')}</button>` : ''}</div>`;
+    <div class="qnav">${dots}${ans !== undefined ? `<button class="btn" data-act="qnext" data-q="${id}">${t('next')}</button>` : ''}</div>`;
   };
 
   /* ---------- pairs 漢字 ↔ 한글 ---------- */
@@ -129,7 +129,7 @@ export function initLesson() {
   const newPairs = () => { pairs.items = shuf(SINO).slice(0, 6); pairs.right = shuf(pairs.items); pairs.sel = null; pairs.ok = new Set(); };
   const drawPairs = () => {
     const e = $('#pairs'); if (!e) return;
-    if (pairs.ok.size === pairs.items.length) { e.innerHTML = `<p style="font-size:22px;font-weight:700;color:var(--ok)">${t('p_done')}</p><button class="btn b" data-act="pagain">${t('again')}</button>`; return; }
+    if (pairs.ok.size === pairs.items.length) { e.innerHTML = `<p style="font-size:22px;font-weight:700;color:var(--ok)">${t('p_done')}</p><button class="btn" data-act="pagain">${t('again')}</button>`; return; }
     e.innerHTML = `<div class="pairs"><div>${pairs.items.map((w, i) => `<button class="pb ${LEARN ? 'pm' : 'tc'}${pairs.ok.has(w.ko) ? ' done' : ''}${pairs.sel === i ? ' sel' : ''}" data-act="pl" data-i="${i}"${pairs.ok.has(w.ko) ? ' disabled' : ''}>${LEARN ? esc(A(w.meaning)) : hzOf(w)}</button>`).join('')}</div>
     <div>${pairs.right.map((w, i) => `<button class="pb ko${pairs.ok.has(w.ko) ? ' done' : ''}" data-act="pr" data-i="${i}"${pairs.ok.has(w.ko) ? ' disabled' : ''}>${w.ko}</button>`).join('')}</div></div>`;
   };
@@ -141,12 +141,12 @@ export function initLesson() {
   const newBuild = () => { build.items = shuf(W.filter((w) => w.ko.length <= 3)).slice(0, 6); build.i = 0; build.score = 0; prepBuild(); };
   const drawBuild = () => {
     const e = $('#build'); if (!e) return;
-    if (build.i >= build.items.length) { e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${build.score} / ${build.items.length}</p><button class="btn b" data-act="bagain">${t('again')}</button>`; return; }
+    if (build.i >= build.items.length) { e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${build.score} / ${build.items.length}</p><button class="btn" data-act="bagain">${t('again')}</button>`; return; }
     const w = build.items[build.i];
     e.innerHTML = `<div class="qq">${w.trad ? `<big>${hzOf(w)}</big><span class="py">${w.pinyin}</span> · ` : ''}<b>${esc(A(w.meaning))}</b></div>
     <input class="inp" id="binp" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${t('b_t')}" value="">
     <div class="chips">${build.chips.map((c, i) => `<button class="sy" data-act="sy" data-i="${i}"${build.used.includes(i) ? ' disabled' : ''}>${c}</button>`).join('')}</div>
-    <div class="btns" style="margin-top:4px"><button class="btn b" data-act="bchk">${t('chk')}</button><button class="btn o" data-act="bclr">${t('clr')}</button><button class="btn o" data-act="bskip">${t('skip')}</button></div>
+    <div class="btns" style="margin-top:4px"><button class="btn" data-act="bchk">${t('chk')}</button><button class="btn sec" data-act="bclr">${t('clr')}</button><button class="btn sec" data-act="bskip">${t('skip')}</button></div>
     <div class="fb" id="bfb"></div><div class="dots" style="margin-top:8px">${build.items.map((_, i) => `<i class="${i < build.i ? 'ok' : ''}${i === build.i ? ' cur' : ''}"></i>`).join('')}</div>`;
   };
   const checkBuild = () => {
@@ -167,7 +167,7 @@ export function initLesson() {
       return `<div class="sn" style="grid-template-columns:minmax(0,1fr)">${f.hint ? `<small class="fhint">${esc(A(f.hint))}</small>` : ''}<div class="kl" lang="ko">${p1}<span style="color:${a ? (a === f.answer ? 'var(--ok)' : 'var(--bad)') : 'var(--mute)'}">${a ? f.answer : '＿＿'}</span>${p2}</div>
       <div class="chips" style="margin:4px 0">${f.options.map((o: string) => `<button class="sy" style="padding:0 14px" data-act="fans" data-i="${i}" data-v="${o}"${a ? ' disabled' : ''}>${o}</button>`).join('')}</div>
       ${a ? `<div class="fb ${a === f.answer ? 'ok' : 'bad'}" style="margin:0">${a === f.answer ? t('right') : t('wrong') + f.answer} · ${esc(A(f.why))}</div>` : ''}</div>`;
-    }).join('')}</div><div class="btns"><button class="btn o" data-act="fagain">${t('again')}</button></div>`;
+    }).join('')}</div><div class="btns"><button class="btn sec" data-act="fagain">${t('again')}</button></div>`;
   };
 
   /* ---------- повторение прошлого урока (разминка) ---------- */
@@ -180,7 +180,7 @@ export function initLesson() {
       return `<div class="sn rvq" style="grid-template-columns:minmax(0,1fr)"><b class="rvp">${esc(A(q.prompt))}</b>
       <div class="opts">${rvq.order[i].map((o: string) => `<button class="opt ko${a ? (o === q.answer ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="rvans" data-i="${i}" data-v="${esc(o)}"${a ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>
       ${a ? `<div class="fb ${a === q.answer ? 'ok' : 'bad'}" style="margin:0">${a === q.answer ? t('right') : t('wrong') + esc(q.answer)}${q.why ? ' · ' + esc(A(q.why)) : ''}</div>` : ''}</div>`;
-    }).join('')}</div><div class="btns"><button class="btn o" data-act="rvagain">${t('again')}</button></div>`;
+    }).join('')}</div><div class="btns"><button class="btn sec" data-act="rvagain">${t('again')}</button></div>`;
   };
 
   /* ---------- sound quiz ---------- */

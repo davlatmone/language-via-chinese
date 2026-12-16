@@ -24,14 +24,14 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
 
         <section id="signedOut" class="panel" hidden>
           <p class="sub">{t('acc_local')}</p>
-          <button class="btn gbtn" id="googleBtn" type="button">
+          <button class="btn sec gbtn" id="googleBtn" type="button">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
             {t('acc_google')}
           </button>
           <p class="or"><span>{t('acc_or')}</span></p>
           <form id="emailForm" class="eform">
             <label for="email">{t('acc_email')}</label>
-            <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn a" type="submit">{t('acc_send')}</button></div>
+            <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn" type="submit">{t('acc_send')}</button></div>
           </form>
           <p class="fb" id="outMsg" role="status"></p>
         </section>
@@ -40,8 +40,8 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
           <div class="panel">
             <p style="margin:0 0 10px">{t('acc_signed')} <b id="whoEmail"></b></p>
             <div class="btns" style="margin-top:0">
-              <button class="btn a" id="syncBtn" type="button">{t('acc_sync')}</button>
-              <button class="btn o" id="outBtn" type="button">{t('acc_out')}</button>
+              <button class="btn" id="syncBtn" type="button">{t('acc_sync')}</button>
+              <button class="btn sec" id="outBtn" type="button">{t('acc_out')}</button>
             </div>
             <p class="fb" id="syncMsg" role="status"></p>
           </div>
@@ -57,14 +57,14 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
             </div>
             <datalist id="natives">{natives.map((n) => <option value={n} />)}</datalist>
             <label class="consent"><input type="checkbox" name="consent" /> <span>{t('prof_consent')} <a href={href(lang, 'privacy')} aria-label={t('nav_privacy')}>↗</a></span></label>
-            <div class="btns"><button class="btn a" type="submit">{t('prof_save')}</button><button class="btn o" type="button" id="profClear">{t('prof_clear')}</button></div>
+            <div class="btns"><button class="btn" type="submit">{t('prof_save')}</button><button class="btn sec" type="button" id="profClear">{t('prof_clear')}</button></div>
             <p class="fb" id="profMsg" role="status"></p>
           </form>
 
           <div class="panel danger">
             <h3>{t('del_t')}</h3>
             <p class="sub">{t('del_p')}</p>
-            <button class="btn no" id="delBtn" type="button">{t('del_btn')}</button>
+            <button class="btn sec bad" id="delBtn" type="button">{t('del_btn')}</button>
             <p class="fb" id="delMsg" role="status"></p>
           </div>
         </section>

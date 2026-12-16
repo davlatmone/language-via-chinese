@@ -56,7 +56,7 @@ const payload = {
           );
         })}
       </ol>
-      <p class="rv-print"><a class="btn o" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print')}</a></p>
+      <p class="rv-print"><a class="btn sec" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print')}</a></p>
     </Step>
 
     {/* ---------- все слова: активное вспоминание ---------- */}
@@ -100,7 +100,7 @@ const payload = {
 
     {/* ---------- мини-текст ---------- */}
     <Step id="text" intro={A(r.blockIntro.text)}>
-      <div class="btns" style="margin:0 0 14px"><button class="btn b" data-act="playtxt">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button></div>
+      <div class="btns" style="margin:0 0 14px"><button class="btn" data-act="playtxt">{t('play')}</button><button class="btn sec" data-act="stop">{t('stop')}</button></div>
       <div class="sents" id="txt">{r.text.map((x: any) => (
         <div class="sn" data-k={x.ko}>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
@@ -112,7 +112,7 @@ const payload = {
     {/* ---------- сквозной диалог ---------- */}
     <Step id="dlg" class="dlg" intro={A(r.blockIntro.dlg)}>
       <div class="deckbar">
-        <button class="btn b" data-act="playdlg">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button>
+        <button class="btn" data-act="playdlg">{t('play')}</button><button class="btn sec" data-act="stop">{t('stop')}</button>
         <span style="margin-left:8px;color:var(--mute)">{t('role_t')}</span>
         <span class="seg" id="roles">{['', ...Object.keys(sp)].map((k) => <button data-act="role" data-r={k} class={k === '' ? 'on' : undefined}>{k ? t('role_me') + A(sp[k].name) : t('role_all')}</button>)}</span>
       </div>
@@ -142,7 +142,7 @@ const payload = {
     {/* ---------- самопроверка ---------- */}
     <Step id="self" intro={A(r.blockIntro.self)}>
       <div class="panel">
-        <div class="deckbar"><button class="btn b" data-act="selfgo" id="selfbtn">⏱ {t('x6_self_go')}</button><span class="clk sm" id="selfclk">05:00</span><b id="selfres" class="rv-sres"></b></div>
+        <div class="deckbar"><button class="btn" data-act="selfgo" id="selfbtn">⏱ {t('x6_self_go')}</button><span class="clk sm" id="selfclk">05:00</span><b id="selfres" class="rv-sres"></b></div>
         <ul class="rv-self">
           {r.selfcheck.map((c, i) => (
             <li><label><input type="checkbox" data-act="selfck" data-i={i} /><span><b>{A(c.can)}</b><span class="say-l" lang="ko">{ph(c.say, lang)}</span>{c.ex && <span class="say-ex"><span lang="ko">{c.ex}</span></span>}</span></label><a href={lessonUrl(c.lesson)} class="ln">{c.lesson}</a></li>
@@ -150,7 +150,7 @@ const payload = {
         </ul>
       </div>
       <div class="panel rv-end">
-        <a class="btn b" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print')}</a>
+        <a class="btn" href={href(lang, `${base}/${r.slug}/print`)}>🖨 {t('x6_print')}</a>
       </div>
     </Step>
 </LessonShell>

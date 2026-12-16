@@ -37,11 +37,11 @@ const STYLES = [['coral', t('st_s_coral')], ['ocean', t('st_s_ocean')], ['berry'
       <div class="st-seg"><button type="button" class="on" data-f="post">{t('st_post')}</button><button type="button" data-f="story">{t('st_story')}</button></div>
     </div>
     <div class="st-acts">
-      <button type="button" class="st-main" data-a="send" data-dl={t('st_dl')}><span>{t('st_send')}</span> <Fragment set:html={ICON.send} /></button>
+      <button type="button" class="btn" data-a="send" data-dl={t('st_dl')}><span>{t('st_send')}</span> <Fragment set:html={ICON.send} /></button>
       <div class="st-sec">
-        <a class="st-o" data-a="tg" target="_blank" rel="noopener" href="https://t.me/share/url"><Fragment set:html={ICON.tg} />Telegram</a>
-        <a class="st-o" data-a="wa" target="_blank" rel="noopener" href="https://wa.me/"><Fragment set:html={ICON.wa} />WhatsApp</a>
-        <button type="button" class="st-o" data-a="dl"><Fragment set:html={ICON.dl} />{t('st_dl_ig')}</button>
+        <a class="btn sec" data-a="tg" target="_blank" rel="noopener" href="https://t.me/share/url"><Fragment set:html={ICON.tg} />Telegram</a>
+        <a class="btn sec" data-a="wa" target="_blank" rel="noopener" href="https://wa.me/"><Fragment set:html={ICON.wa} />WhatsApp</a>
+        <button type="button" class="btn sec" data-a="dl"><Fragment set:html={ICON.dl} />{t('st_dl_ig')}</button>
       </div>
       <span class="st-msg" role="status" aria-live="polite"></span>
     </div>

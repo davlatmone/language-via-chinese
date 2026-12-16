@@ -27,10 +27,10 @@ const rest = n - shown.length;
   <PageHead tone="course" title={title} sub={stats} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('c_ko') }]}>
     <span slot="meta" class={'mode-pill m-' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
       <div class="cbtns">
-        {first && <a class="cb main" href={href(lang, base + '/' + first.slug)}>{t('cta')} →</a>}
+        {first && <a class="btn" href={href(lang, base + '/' + first.slug)}>{t('cta')} →</a>}
         {mode === 'via'
-          ? <a class="cb line" href={href(lang, 'learn/korean')}>{t('mode_learn')}</a>
-          : <a class="cb line" href={href(lang, 'via-chinese/korean')}>✨ {t('via_t')}</a>}
+          ? <a class="btn sec" href={href(lang, 'learn/korean')}>{t('mode_learn')}</a>
+          : <a class="btn sec" href={href(lang, 'via-chinese/korean')}>✨ {t('via_t')}</a>}
       </div>
     <Fragment slot="aside">
     <div class="cmap" aria-label={t('map_t')}>

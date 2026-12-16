@@ -33,7 +33,7 @@ const data = {
       <div class="pg-av" aria-hidden="true"><Fragment set:html={avatar('M')} /><Fragment set:html={avatar('W')} /></div>
       <h2>{t('empty_t')}</h2>
       <p>{t('empty_p')}</p>
-      <a class="hb main" href={href(lang, `${BASE}/${koreanLessons[0].slug}`)}>{t('cta')} →</a>
+      <a class="btn" href={href(lang, `${BASE}/${koreanLessons[0].slug}`)}>{t('cta')} →</a>
     </section>
 
     <div class="pg-grid" id="pgMain" hidden>
@@ -46,14 +46,14 @@ const data = {
             <span><i aria-hidden="true">🔥</i><b data-k="streak">0</b> {t('streak_d')}</span>
             <span><i aria-hidden="true">⏱</i><b data-k="time">0</b> {t('pg_time')}</span>
           </div>
-          <a class="hb main" data-k="cont" href="#"></a>
+          <a class="btn" data-k="cont" href="#"></a>
         </div>
       </section>
 
       <section class="pc pc-tip" data-k="tipbox">
         <span class="pc-l">💡 {t('tip_t')}</span>
         <p class="tip-txt" data-k="tip"></p>
-        <a class="hb line" data-k="tipbtn" href="#"></a>
+        <a class="btn sec" data-k="tipbtn" href="#"></a>
       </section>
 
       <section class="pc pc-words">
@@ -64,7 +64,7 @@ const data = {
           <div class="wc-forget"><b data-k="forget">0</b><span>{t('w_forget')}</span></div>
         </div>
         <div class="wbar3" aria-hidden="true"><i class="g" data-k="bg"></i><i class="l" data-k="bl"></i><i class="f" data-k="bf"></i></div>
-        <button type="button" class="hb main rv-open" data-k="rv">{t('rv_btn')}</button>
+        <button type="button" class="btn rv-open" data-k="rv">{t('rv_btn')}</button>
         <small class="pg-mute" data-k="rvnote"></small>
       </section>
 

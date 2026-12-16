@@ -74,7 +74,7 @@ export function initReview() {
     const e = $('#rcl'); if (!e) return;
     if (rc.i >= rc.order.length) {
       e.innerHTML = `<div class="rc-end"><p class="rc-big">${esc(fill(t('x6_done'), { a: rc.ok, b: rc.order.length }))}</p>
-      <div class="btns">${rc.bad.length ? `<button class="btn b" data-act="rcbad">${esc(fill(t('x6_only_bad'), { n: rc.bad.length }))}</button>` : ''}<button class="btn o" data-act="rcagain">${t('x6_again')}</button></div></div>`;
+      <div class="btns">${rc.bad.length ? `<button class="btn" data-act="rcbad">${esc(fill(t('x6_only_bad'), { n: rc.bad.length }))}</button>` : ''}<button class="btn sec" data-act="rcagain">${t('x6_again')}</button></div></div>`;
       return;
     }
     const w = W[rc.order[rc.i]];
@@ -84,8 +84,8 @@ export function initReview() {
       <div class="rc-q">${esc(w.mean)}</div>${hz}
       <div class="rc-hint">${t('x6_q_ko')}</div>
       ${rc.open ? `<div class="rc-a"><span lang="ko">${esc(w.ko)}</span><button class="say" data-act="say" data-t="${esc(w.ko)}" aria-label="${esc(w.ko)}">🔊</button></div><div class="rom rc-r">${esc(w.rom)}</div>
-      <div class="fbtns"><button class="btn no" data-act="rcno">${t('x6_forgot')}</button><button class="btn yes" data-act="rcyes">${t('x6_knew')}</button></div>`
-      : `<div class="fbtns"><button class="btn b" data-act="rcopen">${t('x6_show')}</button></div>`}
+      <div class="fbtns"><button class="btn sec bad" data-act="rcno">${t('x6_forgot')}</button><button class="btn ok" data-act="rcyes">${t('x6_knew')}</button></div>`
+      : `<div class="fbtns"><button class="btn" data-act="rcopen">${t('x6_show')}</button></div>`}
     </div>`;
   };
 
@@ -107,7 +107,7 @@ export function initReview() {
       ${wrong.length ? `<ol class="ts-err">${wrong.map((qi) => { const q = TQ[qi]; return `<li><b>${esc(q.prompt)}</b>${q.ko ? ` <span lang="ko" class="ko">${esc(q.ko)}</span>` : ''}
         <div><span class="bad">✗ ${t('x6_your')}: ${esc(ts.ans[qi])}</span> · <span class="ok">✓ ${t('x6_right')}: ${esc(q.options[0])}</span></div>
         <small>${esc(q.why)} · <a href="${lessonUrl(q.lesson)}">${esc(fill(t('x6_to_lesson'), { n: q.lesson }))} →</a></small></li>`; }).join('')}</ol>` : `<p class="fb ok">${t('x6_err_none')}</p>`}
-      <div class="btns">${wrong.length ? `<button class="btn b" data-act="tbad">${t('x6_retry_bad')}</button>` : ''}<button class="btn o" data-act="tagain">${t('x6_retry')}</button></div>`;
+      <div class="btns">${wrong.length ? `<button class="btn" data-act="tbad">${t('x6_retry_bad')}</button>` : ''}<button class="btn sec" data-act="tagain">${t('x6_retry')}</button></div>`;
       return;
     }
     const qi = ts.ids[ts.i]; const q = TQ[qi]; const a = ts.ans[qi]; const right = q.options[0];
@@ -116,7 +116,7 @@ export function initReview() {
     <div class="qq"><b>${esc(q.prompt)}</b>${q.ko ? `<big class="ko">${esc(q.ko)}</big>` : ''}</div>
     <div class="opts">${ts.order[qi].map((o) => `<button class="opt${isKo ? ' ko ts-ko' : ''}${a !== undefined ? (o === right ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="tans" data-v="${esc(o)}"${a !== undefined ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>
     <div class="fb ${a === undefined ? '' : a === right ? 'ok' : 'bad'}">${a === undefined ? '' : (a === right ? t('right') : t('wrong') + esc(right)) + ' · ' + esc(q.why)}</div>
-    <div class="qnav">${dots}${a !== undefined ? `<button class="btn b" data-act="tnext">${t('next')}</button>` : ''}</div>`;
+    <div class="qnav">${dots}${a !== undefined ? `<button class="btn" data-act="tnext">${t('next')}</button>` : ''}</div>`;
   };
 
   /* ---------- самопроверка ---------- */
