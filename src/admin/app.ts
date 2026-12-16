@@ -5,7 +5,9 @@
 import { me, token, GitHubError, REPO, type GhUser } from './github';
 import { loginWithPopup, logout } from './auth';
 import { summary, LANGS, LANG_LABEL, type Summary, type LessonInfo } from './data';
-import { esc, ago, plural, ask, toast, canLeave, isDirty } from './ui';
+import { esc, ago, plural, ask, askText, toast, canLeave, isDirty } from './ui';
+import { openEditor, createLesson } from './editor';
+import { newLesson } from './schema';
 
 /* ---------- иконки ---------- */
 const P = (d: string) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -30,8 +32,8 @@ const LOGO = (s = 36) => `<svg class="am-mark" width="${s}" height="${s}" viewBo
 interface Section { id: string; title: string; stage?: string }
 const SECTIONS: Section[] = [
   { id: 'home', title: 'Главная' },
-  { id: 'lessons', title: 'Уроки', stage: 'Редактор уроков по шагам с предпросмотром — следующий этап.' },
-  { id: 'reviews', title: 'Выжимки', stage: 'Редактор выжимок появится вместе с редактором уроков.' },
+  { id: 'lessons', title: 'Уроки' },
+  { id: 'reviews', title: 'Выжимки' },
   { id: 'pages', title: 'Страницы', stage: 'Редактор страниц появится на этапе «Переводы и страницы».' },
   { id: 'files', title: 'Файлы', stage: 'Загрузка PDF, картинок и аудио — на этапе «Файлы».' },
   { id: 'translations', title: 'Переводы', stage: 'Таблица «фраза · RU · EN · UZ · TJ · 中» — на этапе «Переводы и страницы».' },
@@ -275,17 +277,30 @@ const VIEWS: Record<string, View> = {
   },
 
   lessons(el, arg) {
-    if (arg) return lessonStub(el, arg, 'lessons');
+    if (arg) return editor(el, arg, 'lessons');
     withData(el, 'Уроки', (s) => {
-      el.innerHTML = `${head('Уроки', 'Корейский', '<button class="btn" type="button" disabled title="Появится на следующем этапе">+ Новый урок</button>')}
-        <section class="am-card">${lessonRows(s.lessons)}</section>${soon(SECTIONS[1].stage!)}`;
+      el.innerHTML = `${head('Уроки', 'Корейский', '<button class="btn" type="button" data-new>+ Новый урок</button>')}
+        <section class="am-card">${lessonRows(s.lessons)}</section>`;
       bindRows(el);
+      el.querySelector('[data-new]')!.addEventListener('click', async () => {
+        const number = Math.max(0, ...s.lessons.map((l) => l.number), ...s.reviews.map((l) => l.number)) + 1;
+        const name = await askText({ title: `Новый урок ${number}`, text: 'Урок появится как черновик: ученики его не увидят, пока вы не включите «Виден на сайте» и не опубликуете.', label: 'Тема урока', placeholder: 'Например: Погода', ok: 'Создать' });
+        if (!name) return;
+        try {
+          const lesson = newLesson(number, name);
+          if (s.lessons.some((l) => l.id === lesson.id)) throw new Error(`Урок ${lesson.id} уже есть`);
+          await createLesson(number, lesson);
+          toast('Урок создан как черновик', 'ok');
+          await summary(true);
+          location.hash = `#/lessons/${lesson.id}`;
+        } catch (e) { toast(e instanceof Error ? e.message : String(e), 'bad'); }
+      });
     });
   },
   reviews(el, arg) {
-    if (arg) return lessonStub(el, arg, 'reviews');
+    if (arg) return editor(el, arg, 'reviews');
     withData(el, 'Выжимки', (s) => {
-      el.innerHTML = `${head('Выжимки', 'Повторение блоков')}<section class="am-card">${lessonRows(s.reviews, false)}</section>${soon(SECTIONS[2].stage!)}`;
+      el.innerHTML = `${head('Выжимки', 'Повторение блоков')}<section class="am-card">${lessonRows(s.reviews, false)}</section>`;
       bindRows(el);
     });
   },
@@ -328,13 +343,14 @@ const VIEWS: Record<string, View> = {
   },
 };
 
-function lessonStub(el: HTMLElement, id: string, sec: 'lessons' | 'reviews') {
+function editor(el: HTMLElement, id: string, sec: 'lessons' | 'reviews') {
   const title = sec === 'lessons' ? 'Уроки' : 'Выжимки';
-  withData(el, '…', (s) => {
+  withData(el, '…', async (s) => {
     const l = (sec === 'lessons' ? s.lessons : s.reviews).find((x) => x.id === id);
     if (!l) { el.innerHTML = `${head('Не найдено', `<a href="#/${sec}">${title}</a>`)}<p>Такого урока нет. <a href="#/${sec}">Вернуться к списку</a></p>`; return; }
-    el.innerHTML = `${head(l.title, `<a href="#/${sec}">${title}</a> › Урок ${l.number}`, `${statusPill(l)}${draftPill(l)}<a class="btn sec sm" href="${esc(lessonUrl(l))}" target="_blank" rel="noopener">Просмотр на сайте ${ICON.ext}</a>`)}
-      ${soon(SECTIONS[sec === 'lessons' ? 1 : 2].stage!)}`;
+    try {
+      await openEditor({ el, path: l.path, kind: l.kind, back: `#/${sec}`, backTitle: title });
+    } catch (e) { failed(el, e, () => route()); }
   }, `<a href="#/${sec}">${title}</a>`);
 }
 

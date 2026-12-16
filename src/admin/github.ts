@@ -114,3 +114,92 @@ export function draftBranch(path: string): string {
 }
 
 function encodePath(p: string) { return p.split('/').map(encodeURIComponent).join('/'); }
+
+/* ---------- запись: коммит одного или нескольких файлов ---------- */
+export class ConflictError extends Error {
+  constructor(public path: string) { super(`Файл ${path} изменился на GitHub после того, как вы его открыли.`); }
+}
+
+/** sha последнего коммита ветки или null, если ветки нет */
+export async function branchHead(branch: string): Promise<string | null> {
+  try {
+    const r = await gh<{ object: { sha: string } }>(`/repos/${REPO}/git/ref/heads/${encodePath(branch)}`);
+    return r.object.sha;
+  } catch (e) {
+    if (e instanceof GitHubError && e.status === 404) return null;
+    throw e;
+  }
+}
+export async function createBranch(branch: string, fromSha: string) {
+  await gh(`/repos/${REPO}/git/refs`, { method: 'POST', body: JSON.stringify({ ref: `refs/heads/${branch}`, sha: fromSha }) });
+}
+export async function deleteBranch(branch: string) {
+  try { await gh(`/repos/${REPO}/git/refs/heads/${encodePath(branch)}`, { method: 'DELETE' }); } catch (e) {
+    if (!(e instanceof GitHubError && (e.status === 404 || e.status === 422))) throw e;
+  }
+}
+/** sha файла в ветке (null — файла нет) */
+export async function fileSha(path: string, ref: string): Promise<string | null> {
+  try {
+    const f = await gh<{ sha: string }>(`/repos/${REPO}/contents/${encodePath(path)}?ref=${encodeURIComponent(ref)}`);
+    return f.sha;
+  } catch (e) {
+    if (e instanceof GitHubError && e.status === 404) return null;
+    throw e;
+  }
+}
+
+export interface FileChange {
+  path: string;
+  /** новый текст файла; null — удалить файл */
+  text: string | null;
+  /** sha, который файл имел, когда его открыли (null — файла не было). Если на GitHub другой — ConflictError. */
+  expect?: string | null;
+}
+/**
+ * Записывает файлы одним коммитом в ветку. Перед записью сверяет, что файлы на GitHub
+ * не изменились с момента открытия (поле expect), иначе ничего не пишет и бросает ConflictError.
+ */
+export async function commitFiles(branch: string, changes: FileChange[], message: string): Promise<string> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const head = await branchHead(branch);
+    if (!head) throw new GitHubError(`Ветка ${branch} не найдена`, 404);
+    for (const c of changes) {
+      if (c.expect === undefined) continue;
+      const now = await fileSha(c.path, head);
+      if (now !== c.expect) throw new ConflictError(c.path);
+    }
+    const commit = await gh<{ tree: { sha: string } }>(`/repos/${REPO}/git/commits/${head}`);
+    const tree = await gh<{ sha: string }>(`/repos/${REPO}/git/trees`, {
+      method: 'POST',
+      body: JSON.stringify({
+        base_tree: commit.tree.sha,
+        tree: changes.map((c) => (c.text === null
+          ? { path: c.path, mode: '100644', type: 'blob', sha: null }
+          : { path: c.path, mode: '100644', type: 'blob', content: c.text })),
+      }),
+    });
+    const created = await gh<{ sha: string }>(`/repos/${REPO}/git/commits`, {
+      method: 'POST', body: JSON.stringify({ message, tree: tree.sha, parents: [head] }),
+    });
+    try {
+      await gh(`/repos/${REPO}/git/refs/heads/${encodePath(branch)}`, { method: 'PATCH', body: JSON.stringify({ sha: created.sha, force: false }) });
+      return created.sha;
+    } catch (e) {
+      // ветку успели сдвинуть между чтением и записью — проверяем всё ещё раз
+      if (e instanceof GitHubError && e.status === 422 && attempt === 0) continue;
+      throw e;
+    }
+  }
+  throw new GitHubError('Не удалось сохранить: ветка всё время меняется. Попробуйте ещё раз.', 409);
+}
+
+/** sha файла так, как его считает git (blob), — без запроса к GitHub, который может отдать устаревший ответ */
+export async function blobSha(text: string): Promise<string> {
+  const body = new TextEncoder().encode(text);
+  const head = new TextEncoder().encode(`blob ${body.length}\0`);
+  const all = new Uint8Array(head.length + body.length);
+  all.set(head); all.set(body, head.length);
+  const h = await crypto.subtle.digest('SHA-1', all);
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
