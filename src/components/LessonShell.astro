@@ -52,9 +52,9 @@ const shell = { id: lessonId, steps, courseUrl, nextUrl: nextUrl || '' };
           <small class="snum"><span id="sNum" data-tpl={t('st_step')}>{String(t('st_step')).replace('{n}', '1').replace('{m}', String(steps.length))}</span> · <span id="sMin">{steps[0]?.minutes}</span> {t('min')}<span id="sOpt" class="sopt" hidden>{t('st_opt')}</span></small>
           <h2 id="sTitle">{steps[0]?.title}</h2>
         </div>
-        <button type="button" class="sclock" id="sClock" aria-label={t('tm_start')}>▶ <span>{String(steps[0]?.minutes ?? 0).padStart(2, '0')}:00</span></button>
+        <button type="button" class="btn sec sclock" id="sClock" aria-label={t('tm_start')}>▶ <span>{String(steps[0]?.minutes ?? 0).padStart(2, '0')}:00</span></button>
         <details class="vmenu">
-          <summary aria-label={t('st_view')}><span>Aa</span>{via && <span class="vz"> · 文</span>}</summary>
+          <summary class="btn sec" aria-label={t('st_view')}><span>Aa</span>{via && <span class="vz"> · 文</span>}</summary>
           <div class="vpanel">
             <b>{t('st_view')}</b>
             {view.filter((k) => k !== 'script').map((k) => (
@@ -75,8 +75,8 @@ const shell = { id: lessonId, steps, courseUrl, nextUrl: nextUrl || '' };
     <div class="wrap"><Ad lang={lang} /></div>
 
     <nav class="snav" aria-label={t('menu')}><div class="wrap">
-      <button type="button" class="btn o" id="sPrev">← {t('st_prev')}</button>
-      <button type="button" class="btn b" id="sNext" data-next={t('st_next')} data-fin={t('st_finish')} data-after={nextUrl ? t('lesson_next') : t('to_course')}>{t('st_next')} →</button>
+      <button type="button" class="btn sec" id="sPrev">← {t('st_prev')}</button>
+      <button type="button" class="btn" id="sNext" data-next={t('st_next')} data-fin={t('st_finish')} data-after={nextUrl ? t('lesson_next') : t('to_course')}>{t('st_next')} →</button>
     </div></nav>
   </div>
   <div id="toast" role="status" slot="after"></div>

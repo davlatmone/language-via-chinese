@@ -92,7 +92,7 @@ export function initProgressPage() {
       }).join('');
       return `<details class="ls-row"${tp.id === next.tp.id ? ' open' : ''}><summary><span class="ls-n${s.finished ? ' fin' : ''}">${s.finished ? '✓' : tp.n}</span><span class="ls-ko" lang="ko">${esc(tp.ko)}</span><span class="ls-tt">${esc(tp.title)}</span>
         <span class="ls-acc ${acc == null ? '' : acc >= 80 ? 'hi' : acc >= 60 ? 'mid' : 'lo'}">${acc == null ? esc(t('acc_none')) : acc + '% · ' + esc(t('acc'))}</span></summary>
-        <div class="ls-body"><div class="ls-bar"><i style="width:${(100 * s.n) / s.total}%"></i></div><small>${esc(fill(t('blocks_n'), { a: s.n, b: s.total }))}</small><div class="ls-sk">${rows}</div><a class="hb line" href="${tp.url}">${esc(fill(t('pg_continue'), { n: tp.n }))} →</a></div></details>`;
+        <div class="ls-body"><div class="ls-bar"><i style="width:${(100 * s.n) / s.total}%"></i></div><small>${esc(fill(t('blocks_n'), { a: s.n, b: s.total }))}</small><div class="ls-sk">${rows}</div><a class="btn sec" href="${tp.url}">${esc(fill(t('pg_continue'), { n: tp.n }))} →</a></div></details>`;
     }).join('');
   }
 
@@ -104,13 +104,13 @@ export function initProgressPage() {
     $('rvpos').textContent = R.i < R.list.length ? `${R.i + 1} / ${R.list.length}` : '';
     if (R.i >= R.list.length) {
       card.innerHTML = `<div class="rv-fin">🎉<b>${esc(fill(t('rv_done'), { n: R.n }))}</b></div>`;
-      acts.innerHTML = `<button type="button" class="hb main" data-rv="close">${esc(t('rv_close'))}</button>`; return;
+      acts.innerHTML = `<button type="button" class="btn" data-rv="close">${esc(t('rv_close'))}</button>`; return;
     }
     const ko = R.list[R.i]; const w = D.words[ko];
     card.innerHTML = `<b class="rv-ko" lang="ko">${esc(ko)}</b>${R.shown ? `<span class="rv-hz">${esc(w.hz)}</span><span class="rv-rom">${esc(w.rom)}</span><span class="rv-mean">${esc(w.mean)}</span>` : ''}`;
     acts.innerHTML = R.shown
-      ? `<button type="button" class="hb line no" data-rv="no">${esc(t('rv_no'))}</button><button type="button" class="hb main" data-rv="yes">${esc(t('rv_yes'))}</button>`
-      : `<button type="button" class="hb main" data-rv="show">${esc(t('rv_show'))}</button>`;
+      ? `<button type="button" class="btn sec bad" data-rv="no">${esc(t('rv_no'))}</button><button type="button" class="btn" data-rv="yes">${esc(t('rv_yes'))}</button>`
+      : `<button type="button" class="btn" data-rv="show">${esc(t('rv_show'))}</button>`;
   };
   $('rv').addEventListener('click', () => {
     R.list = dueWords().filter((w) => D.words[w]).slice(0, 20); R.i = 0; R.shown = false; R.n = 0;

@@ -39,13 +39,13 @@ const principles = [
         <h1>{heroH.map((part, i) => (i % 2 ? <em>{part}</em> : part))}</h1>
         <p>{t('s_hero_p')}</p>
         <div class="hbtns">
-          <a class="hb main" href="#learn">{t('cta_learn')} →</a>
-          <a class="hb line" href={href(lang, VIA)}>✨ {t('via_t')}</a>
+          <a class="btn" href="#learn">{t('cta_learn')} →</a>
+          <a class="btn sec" href={href(lang, VIA)}>✨ {t('via_t')}</a>
         </div>
         <div class="slang">
           <span>{t('site_lang')}</span>
           <details class="sdd">
-            <summary><img src={`/flags/${cur.flag}.svg`} width="20" height="15" alt="" /><b>{cur.name}</b><svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+            <summary class="btn sec sm"><img src={`/flags/${cur.flag}.svg`} width="20" height="15" alt="" /><b>{cur.name}</b><svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
             <ul>
               {LANGS.map((l) => (
                 <li><a href={href(l.code)} data-l={l.code} lang={l.html} class={l.code === lang ? 'on' : undefined} aria-current={l.code === lang ? 'true' : undefined}><img src={`/flags/${l.flag}.svg`} width="20" height="15" alt="" /><span>{l.name}</span></a></li>
@@ -72,20 +72,20 @@ const principles = [
           <span class={'tglyph' + (tg.latin ? ' latin' : '')} aria-hidden="true">{tg.glyph}</span>
           <span class="tnative" lang={tg.id === 'korean' ? 'ko' : tg.id === 'vietnamese' ? 'vi' : tg.id === 'japanese' ? 'ja' : 'zh'}>{tg.native}</span>
           <h3>{t(tg.key)}</h3>
-          {tg.status === 'ready' ? (
-            <>
-              <span class="tmeta">{t('c_ko_p')}</span>
-              <div class="tbtns">
-                <a class="tb hi" href={href(lang, VIA)}>✨ {t('via_t')}</a>
-                <a class="tb" href={href(lang, LEARN)}>{t('mode_learn')}</a>
-              </div>
-            </>
-          ) : (
-            <>
-              <span class="tmeta">⏳ {t('soon')}</span>
-              {tg.via && <span class="tvia">✨ {t('via_t')}</span>}
-            </>
-          )}
+          {tg.status === 'ready' && <span class="tmeta">{t('c_ko_p')}</span>}
+          <div class="tcta">
+            {tg.status === 'ready' ? (
+              <>
+                <a class="btn" href={href(lang, LEARN)}>{t('course_start')} →</a>
+                {tg.via && <a class="btn txt sm" href={href(lang, VIA)}>{t('via_fast')} ✨</a>}
+              </>
+            ) : (
+              <>
+                <span class="btn" aria-disabled="true">{t('course_soon')}</span>
+                {tg.via && <span class="tnote">✨ {t('via_t')}</span>}
+              </>
+            )}
+          </div>
         </article>
       ))}
     </div>
@@ -98,7 +98,7 @@ const principles = [
         <h2>{t('via_h')}</h2>
         <p>{t('via_p')}</p>
         <div class="btns">
-          <a class="btn y" href={href(lang, VIA)}>{t('via_cta')} →</a>
+          <a class="btn" href={href(lang, VIA)}>{t('via_cta')} →</a>
         </div>
         <small class="via-soon">{t('via_soon')}</small>
       </div>
@@ -134,7 +134,7 @@ const principles = [
       </div>
     </div>
     <p class="my-empty" data-my="empty">{t('my_empty')}</p>
-    <div class="btns"><a class="btn a" href={href(lang, VIA + '/' + l1.slug)}>{t('my_go')} →</a><a class="btn o" href={href(lang, 'progress')}>{t('pg_all')} →</a></div>
+    <div class="btns"><a class="btn" href={href(lang, VIA + '/' + l1.slug)}>{t('my_go')} →</a><a class="btn sec" href={href(lang, 'progress')}>{t('pg_all')} →</a></div>
   </div></section>
 
   <Ad lang={lang} slot="" />
@@ -151,7 +151,7 @@ const principles = [
         </div>
       ))}
     </div>
-    <div class="btns"><a class="btn a" href={href(lang, 'method')}>{t('method_more')} →</a></div>
+    <div class="btns"><a class="btn" href={href(lang, 'method')}>{t('method_more')} →</a></div>
   </div></section>
 
   <section class="band"><div class="wrap share-row">

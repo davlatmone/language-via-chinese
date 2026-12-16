@@ -23,6 +23,9 @@ x-strings: &strings
   - { name: draft, label: draft, widget: string, hint: "RU: ", required: false }
   - { name: prog_t, label: prog_t, widget: string, hint: "RU: Программа курса", required: false }
   - { name: soon, label: soon, widget: string, hint: "RU: скоро", required: false }
+  - { name: course_start, label: course_start, widget: string, hint: "RU: Начать курс", required: false }
+  - { name: via_fast, label: via_fast, widget: string, hint: "RU: Знаете китайский? Учить быстрее", required: false }
+  - { name: course_soon, label: course_soon, widget: string, hint: "RU: Скоро", required: false }
   - { name: open, label: open, widget: string, hint: "RU: Открыть урок", required: false }
   - { name: progress, label: progress, widget: string, hint: "RU: Пройдено", required: false }
   - { name: blocks, label: blocks, widget: string, hint: "RU: блоков", required: false }

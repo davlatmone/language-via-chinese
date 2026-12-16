@@ -8,7 +8,7 @@ const { lang, text, hash = '', onColor = false } = Astro.props;
 const t = useT(lang);
 ---
 <details class={'shm' + (onColor ? ' on-color' : '')} data-text={text} data-hash={hash} data-copied={t('share_copied')}>
-  <summary class="shm-btn"><Fragment set:html={ICON.share} /><span>{t('share_t')}</span></summary>
+  <summary class="btn sec sm"><Fragment set:html={ICON.share} /><span>{t('share_t')}</span></summary>
   <div class="shm-pop">
     <button type="button" data-net="native" hidden><Fragment set:html={ICON.send} />{t('st_send')}</button>
     <a data-net="tg" href="https://t.me/share/url" target="_blank" rel="noopener"><Fragment set:html={ICON.tg} />Telegram</a>

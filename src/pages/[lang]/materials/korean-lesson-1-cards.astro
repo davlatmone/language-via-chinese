@@ -16,7 +16,7 @@ const lesson = lessonBySlug('lesson-1')!;
       <p class="crumbs" style="color:var(--mute)"><a href={href(lang, 'materials')} style="color:var(--accent2)">← {t('m_t')}</a></p>
       <h1>{t('cards_print_t')}</h1>
       <p style="color:var(--mute);max-width:44em">{t('cards_print_p')}</p>
-      <button class="btn a" type="button" onclick="window.print()">{t('m_print')}</button>
+      <button class="btn" type="button" onclick="window.print()">{t('m_print')}</button>
       <Share lang={lang} text={t('cards_print_t') + ' · ' + t('site')} />
     </div>
     <div class="pcards">
