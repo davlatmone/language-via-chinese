@@ -26,7 +26,6 @@ const paid = items.filter((m) => m.type === 'paid');
           <div class="btns">
             {m.file ? <a class="btn a" href={m.file} download>{t('m_dl')}</a> : <a class="btn a" href={href(lang, m.page)}>{t('m_open')}</a>}
           </div>
-          <Share lang={lang} text={loc(m.title, lang) + ' · ' + t('site')} hash={m.id} label={false} />
         </article>
       ))}
     </div>
@@ -48,7 +47,6 @@ const paid = items.filter((m) => m.type === 'paid');
               ? <a class="btn y" href={m.payUrl} target="_blank" rel="noopener">{t('m_buy')}</a>
               : <span class="btn o" aria-disabled="true">{t('m_soon')}</span>}
           </div>
-          <Share lang={lang} text={loc(m.title, lang) + ' · ' + t('site')} hash={m.id} label={false} />
         </article>
       ))}
     </div>

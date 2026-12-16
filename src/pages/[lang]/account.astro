@@ -1,6 +1,8 @@
 ---
 // Аккаунт: вход (ссылка на почту или Google), синхронизация, необязательный профиль, удаление аккаунта.
 import Base from '../../layouts/Base.astro';
+import ShareStudio from '../../components/ShareStudio.astro';
+import { koreanLessons } from '../../lib/data';
 import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
 
 export const getStaticPaths = langPaths;
@@ -68,6 +70,9 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
       </>
     )}
   </div>
+  <section class="band"><div class="wrap">
+    <ShareStudio lang={lang} lesson={koreanLessons[0]} path={`via-chinese/korean/${koreanLessons[0].slug}`} />
+  </div></section>
 </Base>
 {authOn && (
   <script>

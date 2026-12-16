@@ -242,5 +242,31 @@
   "kicker": "一种方法 · 所有语言",
   "hero_h": "说*世界*的语言",
   "cta_learn": "开始学习",
-  "site_lang": "网站语言："
+  "site_lang": "网站语言：",
+  "learn_title": "零基础学韩语",
+  "level_line": "从韩文字母到 A2",
+  "l_forms": {
+    "other": "课"
+  },
+  "more_n": "……还有 {n} 课",
+  "learn_note_s": "普通课程正在制作中：目前这里是“借中文”模式的第 1 课。",
+  "map_t": "课程地图",
+  "st_t": "课程卡片",
+  "st_p": "生成一张本课成果图片，发给朋友或发到动态。",
+  "st_word": "单词",
+  "st_style": "风格",
+  "st_format": "尺寸",
+  "st_post": "帖子 4:5",
+  "st_story": "快拍 9:16",
+  "st_send": "发送",
+  "st_dl_ig": "下载图片（用于 Instagram）",
+  "st_words": "个新词",
+  "st_learn": "我在 UniLing 学韩语",
+  "st_saved": "图片已保存",
+  "st_s_coral": "珊瑚",
+  "st_s_ocean": "海洋",
+  "st_s_berry": "莓果",
+  "st_s_night": "夜晚",
+  "sh_copy_link": "复制链接",
+  "st_dl": "下载图片"
 }
