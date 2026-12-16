@@ -376,3 +376,38 @@ select.am-input{appearance:auto}
 .am-grid-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
 .am-grid-tools .btn:disabled{opacity:.35}
 .am-grid-wrap+.am-hint,.am-grid-wrap .am-hint{display:block;margin-top:8px;line-height:1.5}
+
+/* ===== переводы ===== */
+.am-search{width:min(300px,100%)}
+.am-tr-filters{margin-bottom:12px}
+.am-trg{max-height:none;overflow:visible}
+.am-trg table{width:100%;min-width:900px;table-layout:fixed}
+.am-tr{overflow-x:auto}
+.am-trg th{top:0}
+.am-trg td{cursor:text;vertical-align:top;height:auto}
+.am-trg td.k{padding:9px 10px;font-size:12px;color:var(--mute);word-break:break-all;background:var(--soft)}
+.am-trg td.k small{color:var(--mute)}
+.am-trg textarea{display:block;width:100%;min-height:38px;border:0;outline:none;resize:none;background:transparent;padding:8px 10px;font:14px/1.45 "Noto Sans","Noto Sans KR",sans-serif;color:var(--ink);overflow:hidden}
+.am-trg textarea.zhf{font-family:var(--sc),"Noto Sans",sans-serif}
+.am-trg td:focus-within{box-shadow:inset 0 0 0 2px var(--am-brand);background:var(--card)}
+.am-trg td.empty{background:color-mix(in srgb,var(--bad) 6%,transparent)}
+.am-trg td.empty textarea::placeholder{color:var(--bad);font-style:italic;opacity:1}
+.am-trg td.ch{background:color-mix(in srgb,#2f62d8 8%,transparent)}
+.am-more{margin-top:12px}
+
+/* ===== страницы ===== */
+.am-plain-a{display:flex;align-items:center;gap:12px;flex:1;color:var(--ink);text-decoration:none}
+.am-plain-a:hover b{text-decoration:underline}
+.am-plain-a svg{width:20px;height:20px;color:var(--mute)}
+.am-ed-page{grid-template-columns:minmax(0,1fr) minmax(300px,440px)}
+.am-mdbar{display:flex;gap:4px;flex-wrap:wrap;padding:4px;border:1.5px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0;background:var(--soft)}
+.am-mdbar button{border:0;background:none;border-radius:8px;padding:4px 10px;font:600 14px "Noto Sans",sans-serif;color:var(--ink)}
+.am-mdbar button:hover{background:var(--card)}
+.am-mdbar+textarea.am-mdta{border-radius:0 0 12px 12px;font:15px/1.6 "Noto Sans","Noto Sans KR",sans-serif;min-height:320px}
+.am-md{font-size:15px;line-height:1.6}
+.am-md h2,.am-md h3{font-family:"Noto Sans",sans-serif;margin:16px 0 6px}
+.am-md .am-md-h{font:800 22px var(--hd);margin:0 0 6px}
+.am-md-d{color:var(--mute);font-size:14px;margin:0 0 12px}
+.am-md ul{padding-left:20px}
+.am-md a{color:var(--blue2)}
+@media (max-width:1100px){.am-ed-page{grid-template-columns:minmax(0,1fr)}}

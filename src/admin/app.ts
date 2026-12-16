@@ -8,6 +8,8 @@ import { summary, LANGS, LANG_LABEL, type Summary, type LessonInfo } from './dat
 import { esc, ago, plural, ask, askText, toast, canLeave, isDirty } from './ui';
 import { openEditor, createLesson } from './editor';
 import { newLesson } from './schema';
+import { openTranslations } from './translations';
+import { openPage, PAGE_NAMES } from './pages';
 
 /* ---------- иконки ---------- */
 const P = (d: string) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -34,9 +36,9 @@ const SECTIONS: Section[] = [
   { id: 'home', title: 'Главная' },
   { id: 'lessons', title: 'Уроки' },
   { id: 'reviews', title: 'Выжимки' },
-  { id: 'pages', title: 'Страницы', stage: 'Редактор страниц появится на этапе «Переводы и страницы».' },
+  { id: 'pages', title: 'Страницы' },
   { id: 'files', title: 'Файлы', stage: 'Загрузка PDF, картинок и аудио — на этапе «Файлы».' },
-  { id: 'translations', title: 'Переводы', stage: 'Таблица «фраза · RU · EN · UZ · TJ · 中» — на этапе «Переводы и страницы».' },
+  { id: 'translations', title: 'Переводы' },
   { id: 'settings', title: 'Настройки' },
 ];
 const MOBILE_NAV = ['home', 'lessons', 'translations', 'files'];
@@ -304,12 +306,16 @@ const VIEWS: Record<string, View> = {
       bindRows(el);
     });
   },
-  pages(el) {
-    const names: Record<string, string> = { about: 'О проекте', contacts: 'Контакты', privacy: 'Конфиденциальность' };
+  pages(el, arg) {
+    if (arg) {
+      loading(el, PAGE_NAMES[arg] || arg, '<a href="#/pages">Страницы</a>');
+      openPage(el, arg, head).catch((e) => failed(el, e, () => route()));
+      return;
+    }
     withData(el, 'Страницы', (s) => {
       el.innerHTML = `${head('Страницы', 'Тексты сайта')}<section class="am-card"><ul class="am-plain">
-        ${s.pages.map((p) => `<li>${ICON.pages}<b>${esc(names[p] || p)}</b><a class="btn txt sm" href="/ru/${esc(p)}/" target="_blank" rel="noopener">на сайте ${ICON.ext}</a></li>`).join('')}
-      </ul></section>${soon(SECTIONS[3].stage!)}`;
+        ${s.pages.map((p) => `<li><a class="am-plain-a" href="#/pages/${esc(p)}">${ICON.pages}<b>${esc(PAGE_NAMES[p] || p)}</b></a><a class="btn txt sm" href="/ru/${esc(p)}/" target="_blank" rel="noopener">на сайте ${ICON.ext}</a></li>`).join('')}
+      </ul></section>`;
     });
   },
   files(el) {
@@ -320,11 +326,8 @@ const VIEWS: Record<string, View> = {
     });
   },
   translations(el) {
-    withData(el, 'Переводы', (s) => {
-      el.innerHTML = `${head('Переводы', 'Все надписи сайта')}
-        <div class="am-stats am-stats-5">${LANGS.map((l) => `<div class="am-card am-stat"><b class="${s.strings.byLang[l] ? 'bad' : 'ok'}">${s.strings.total - s.strings.byLang[l]}</b><span>${LANG_LABEL[l]}: из ${s.strings.total}${s.strings.byLang[l] ? `, не хватает ${s.strings.byLang[l]}` : ''}</span></div>`).join('')}</div>
-        ${soon(SECTIONS[5].stage!)}`;
-    });
+    loading(el, 'Переводы', 'Все надписи сайта');
+    openTranslations(el, head).catch((e) => failed(el, e, () => route()));
   },
   settings(el) {
     el.innerHTML = `${head('Настройки')}
