@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers (static assets). Сборка: npm run build, деплой: npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "language-via-chinese",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

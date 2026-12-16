@@ -1,0 +1,82 @@
+{
+  "id": "korean",
+  "slug": "korean",
+  "color": "#d8402f",
+  "hz": "韓國語",
+  "ko": "한국어",
+  "title": {
+    "ru": "Корейский через китайский",
+    "en": "Korean through Chinese",
+    "zh": "通过中文学韩语",
+    "uz": "Xitoy tili orqali koreys tili",
+    "tg": "Кореягӣ тавассути чинӣ"
+  },
+  "topics": [
+    {
+      "number": 1,
+      "lesson": "lesson-1",
+      "hz": "安寧",
+      "status": "ready"
+    },
+    {
+      "number": 2,
+      "hz": "家族",
+      "status": "soon",
+      "title": {
+        "ru": "Семья",
+        "en": "Family",
+        "zh": "家庭",
+        "uz": "Oila",
+        "tg": "Оила"
+      }
+    },
+    {
+      "number": 3,
+      "hz": "數字",
+      "status": "soon",
+      "title": {
+        "ru": "Числа и время",
+        "en": "Numbers and time",
+        "zh": "数字与时间",
+        "uz": "Sonlar va vaqt",
+        "tg": "Рақамҳо ва вақт"
+      }
+    },
+    {
+      "number": 4,
+      "hz": "都市",
+      "status": "soon",
+      "title": {
+        "ru": "Город и места",
+        "en": "Around town",
+        "zh": "城市与地点",
+        "uz": "Shahar",
+        "tg": "Шаҳр"
+      }
+    },
+    {
+      "number": 5,
+      "hz": "飮食",
+      "status": "soon",
+      "title": {
+        "ru": "Еда и кафе",
+        "en": "Food and cafés",
+        "zh": "饮食",
+        "uz": "Ovqat",
+        "tg": "Хӯрок"
+      }
+    },
+    {
+      "number": 6,
+      "hz": "學校",
+      "status": "soon",
+      "title": {
+        "ru": "Учёба и работа",
+        "en": "Study and work",
+        "zh": "学习与工作",
+        "uz": "Oʻqish va ish",
+        "tg": "Таҳсил ва кор"
+      }
+    }
+  ]
+}

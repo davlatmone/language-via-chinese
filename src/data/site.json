@@ -1,0 +1,10 @@
+{
+  "name": "Language via Chinese",
+  "logo": "한漢",
+  "email": "hello@example.com",
+  "telegram": "",
+  "adsense": {
+    "enabled": false,
+    "client": "ca-pub-XXXXXXXXXXXXXXXX"
+  }
+}

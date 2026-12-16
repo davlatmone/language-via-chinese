@@ -1,0 +1,75 @@
+---
+import Base from '../../layouts/Base.astro';
+import Ad from '../../components/Ad.astro';
+import { LANGS, useT, loc, href, langPaths, type Lang } from '../../lib/i18n';
+import { koreanLessons, koreanCourse, totalMinutes } from '../../lib/data';
+import { scene } from '../../lib/art';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const l1 = koreanLessons[0];
+const mx = Math.max(...l1.blocks.map((b) => b.minutes));
+const blockName = (id: string) => String(id === 'gram' ? loc(l1.blockTitles?.gram, lang) || t('b_gram') : t('b_' + id)).split(':')[0];
+const courses = [
+  { id: 'korean', name: t('c_ko'), big: '한국어', cc: '#d8402f', url: href(lang, 'korean'), meta: t('c_ko_p') },
+  { id: 'ja', name: t('c_ja'), big: '日本語', cc: '#d6336c', soon: true },
+  { id: 'vi', name: t('c_vi'), big: 'Tiếng Việt', cc: '#0a8f6a', soon: true, latin: true },
+  { id: 'yue', name: t('c_yue'), big: '廣東話', cc: '#6a3fd0', soon: true },
+];
+---
+<Base lang={lang} title={t('site')} description={t('s_hero_p')} nav="home">
+  <section class="hero"><div class="wrap">
+    <div>
+      <h1>{t('s_hero_t')}</h1>
+      <p>{t('s_hero_p')}</p>
+      <div class="btns">
+        <a class="btn y" href={href(lang, 'korean/' + l1.slug)}>{t('cta')}</a>
+        <a class="btn g" href={href(lang, 'korean')}>{t('s_cta')}</a>
+      </div>
+      <div class="big-tiles"><div><span class="tc">學生</span><b>학생</b></div><div><span class="tc">中國</span><b>중국</b></div><div><span class="tc">先生</span><b>선생 ⚠</b></div></div>
+    </div>
+    <div set:html={scene(420)} />
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>{t('courses_t')}</h2>
+    <div class="courses">
+      {courses.map((c) => c.soon ? (
+        <div class={'course soon'} style={`--cc:${c.cc}`}><span class={c.latin ? 'big' : 'big tc'} style={c.latin ? 'font:800 32px/1.1 var(--hd)' : ''}>{c.big}</span><b>{c.name}</b><span class="meta">{t('soon')}</span></div>
+      ) : (
+        <a class="course" href={c.url} style={`--cc:${c.cc}`}><span class="big">{c.big}</span><b>{c.name}</b><span>{loc(koreanCourse.title, lang)}</span><span class="meta">{c.meta}</span></a>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="band alt"><div class="wrap">
+    <h2>{t('lang_t')}</h2>
+    <p class="lead" style="color:var(--mute);margin:0">{t('lang_p')}</p>
+    <div class="langs">
+      {LANGS.map((l) => <a class={'lang' + (l.code === lang ? ' on' : '')} href={href(l.code)} data-l={l.code} style={`--lc:${l.color}`}><b>{l.name}</b><small>{l.desc}</small></a>)}
+    </div>
+  </div></section>
+
+  <Ad lang={lang} slot="" />
+
+  <section class="band" id="method"><div class="wrap">
+    <h2>{t('method_t')}</h2>
+    <p style="color:var(--mute);max-width:46em">{t('method_p')}</p>
+    <div class="steps">
+      {l1.blocks.map((b) => (
+        <div class={'step' + (b.optional ? ' s-opt' : '') + (b.id === 'rest' ? ' s-rest' : '')}>
+          <span>{blockName(b.id)}</span><div class="bar" style={`width:${(b.minutes / mx) * 100}%`}></div><em>{b.minutes} {t('min')}</em>
+        </div>
+      ))}
+    </div>
+    <p style="margin-top:14px;font-weight:700">{totalMinutes(l1, false)} {t('min')} + {totalMinutes(l1) - totalMinutes(l1, false)} {t('min')} ({blockName('gram')})</p>
+  </div></section>
+
+  <section class="band alt"><div class="wrap">
+    <h2>{t('why_t')}</h2>
+    <div class="why">
+      <div><b>學生 학생</b>{t('why1')}</div><div><b>國 → 국</b>{t('why2')}</div><div><b>先生 ⚠</b>{t('why3')}</div>
+    </div>
+  </div></section>
+</Base>

@@ -1,0 +1,29 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
+import { lessonBySlug } from '../../../lib/data';
+import { hzOf } from '../../../lib/hz';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const lesson = lessonBySlug('lesson-1')!;
+---
+<Base lang={lang} title={t('cards_print_t')} description={t('cards_print_p')} path="materials/korean-lesson-1-cards" nav="materials">
+  <div class="wrap" style="padding-top:30px;padding-bottom:40px">
+    <div class="noprint">
+      <p class="crumbs" style="color:var(--mute)"><a href={href(lang, 'materials')} style="color:var(--accent2)">← {t('m_t')}</a></p>
+      <h1>{t('cards_print_t')}</h1>
+      <p style="color:var(--mute);max-width:44em">{t('cards_print_p')}</p>
+      <button class="btn a" type="button" onclick="window.print()">{t('m_print')}</button>
+    </div>
+    <div class="pcards">
+      {lesson.words.map((w: any) => (
+        <div class="pcard">
+          <div>{w.trad ? <span class="h" set:html={hzOf(w)} /> : <span class="h" style="font-size:22px">{loc(w.meaning, lang)}</span>}{w.pinyin && <small>{w.pinyin}</small>}</div>
+          <div><span class="k" lang="ko">{w.ko}</span><small>{w.rom}</small><span>{loc(w.meaning, lang)}</span></div>
+        </div>
+      ))}
+    </div>
+  </div>
+</Base>

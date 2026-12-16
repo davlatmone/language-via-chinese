@@ -1,0 +1,59 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Ad from '../../../components/Ad.astro';
+import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
+import { koreanCourse, lessonBySlug, totalMinutes } from '../../../lib/data';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const title = loc(koreanCourse.title, lang);
+const topics = koreanCourse.topics.map((tp: any) => {
+  const lesson = tp.lesson ? lessonBySlug(tp.lesson) : undefined;
+  return { ...tp, lesson, name: lesson ? loc(lesson.title, lang) : `${t('lesson_n')} ${tp.number}. ${loc(tp.title, lang)}` };
+});
+---
+<Base lang={lang} title={title} description={t('course_p')} path="korean" nav="course">
+  <section class="lhead"><div class="wrap">
+    <div>
+      <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_course')}</p>
+      <h1>{title}</h1>
+      <p>{t('course_p')}</p>
+    </div>
+    <div style="font:900 clamp(64px,14vw,120px)/1 var(--ko);text-align:center">한국어<div style="font:600 .4em var(--tc);opacity:.85">韓國語</div></div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>{t('topics_t')}</h2>
+    <div class="lessons">
+      {topics.map((tp: any) => tp.lesson && tp.status === 'ready' ? (
+        <a class="ls main" href={href(lang, 'korean/' + tp.lesson.slug)}>
+          <span class="hz">{tp.hz}</span>
+          <b style="font-size:20px">{tp.name}</b>
+          <span>{loc(tp.lesson.subtitle, lang)}</span>
+          <span class="meta" data-progress={tp.lesson.id}>{totalMinutes(tp.lesson, false)}–{totalMinutes(tp.lesson)} {t('min')} · {tp.lesson.words.length} {t('words_n')}</span>
+          <span class="pbar"><i data-progress-bar={tp.lesson.id} style="width:0%"></i></span>
+        </a>
+      ) : (
+        <div class="ls">
+          <span class="hz" style="color:var(--mute)">{tp.hz}</span>
+          <b>{tp.name}</b>
+          <span class="meta">{t('soon')}</span>
+        </div>
+      ))}
+    </div>
+  </div></section>
+  <Ad lang={lang} slot="" />
+</Base>
+<script>
+  // прогресс урока из localStorage (ключи lvc_<lesson>_done)
+  document.querySelectorAll<HTMLElement>('[data-progress-bar]').forEach((el) => {
+    try {
+      const id = el.dataset.progressBar!;
+      const done = JSON.parse(localStorage.getItem(`lvc_${id}_done`) || '{}');
+      const total = JSON.parse(localStorage.getItem(`lvc_${id}_blocks`) || '8');
+      const n = Object.values(done).filter(Boolean).length;
+      el.style.width = Math.min(100, Math.round((100 * n) / total)) + '%';
+    } catch (e) {}
+  });
+</script>
