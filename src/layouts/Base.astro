@@ -104,7 +104,7 @@ const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
   </div></footer>
   <slot name="after" />
   <script>
-    import { initReveal, switchTheme } from '../scripts/motion';
+    import { initReveal, initDropdowns, switchTheme } from '../scripts/motion';
     const dd = document.getElementById('langDd') as HTMLDetailsElement | null;
     // любые ссылки смены языка (меню, «Я говорю на…»): запоминаем выбор
     document.querySelectorAll<HTMLAnchorElement>('a[data-l]').forEach((a) => a.addEventListener('click', (e) => {
@@ -132,6 +132,7 @@ const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
       try { localStorage.setItem('lvc_theme', nx); } catch (e) {}
     }));
     initReveal();
+    initDropdowns();
   </script>
 </body>
 </html>

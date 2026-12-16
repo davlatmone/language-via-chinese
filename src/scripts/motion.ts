@@ -60,3 +60,40 @@ export function countUp(el: Element | null, to: number, fmt: (n: number) => stri
   };
   requestAnimationFrame(tick);
 }
+
+/**
+ * Выпадающие меню на <details> (язык сайта, язык в шапке, «Aa · 文», «Поделиться»):
+ * открываются туда, где хватает места (вниз или вверх), закрываются по клику снаружи и по Esc.
+ */
+const DROPS: [string, string][] = [['.sdd', 'ul'], ['.ldd', '.ldd-list'], ['.vmenu', '.vpanel'], ['.shm', '.shm-pop']];
+export function initDropdowns() {
+  const all: HTMLDetailsElement[] = [];
+  DROPS.forEach(([box, panel]) => document.querySelectorAll<HTMLDetailsElement>(`details${box}`).forEach((d) => {
+    all.push(d);
+    d.addEventListener('toggle', () => {
+      if (!d.open) return;
+      all.forEach((o) => { if (o !== d && o.open) o.open = false; }); // одно меню за раз
+      const p = d.querySelector<HTMLElement>(panel);
+      if (!p) return;
+      d.classList.remove('up');
+      p.style.maxHeight = '';
+      const s = d.querySelector('summary')!.getBoundingClientRect();
+      const bar = document.querySelector<HTMLElement>('.bbar');
+      const bottom = innerHeight - (bar && getComputedStyle(bar).display !== 'none' ? bar.offsetHeight : 0) - 8;
+      const top = (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--top-h')) || 0) + 8;
+      const need = p.scrollHeight + 8;
+      const below = bottom - s.bottom - 6;
+      const above = s.top - 6 - top;
+      // вниз, если помещается; иначе туда, где больше места (с прокруткой внутри, если не помещается нигде)
+      const up = need > below && above > below;
+      d.classList.toggle('up', up);
+      const room = up ? above : below;
+      if (need > room) p.style.maxHeight = Math.max(160, room) + 'px';
+    });
+  }));
+  document.addEventListener('click', (e) => all.forEach((d) => { if (d.open && !d.contains(e.target as Node)) d.open = false; }));
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    all.forEach((d) => { if (d.open) { d.open = false; d.querySelector('summary')?.focus(); } });
+  });
+}
