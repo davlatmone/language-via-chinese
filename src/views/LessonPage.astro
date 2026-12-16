@@ -37,7 +37,7 @@ const payload = {
     <section class="lhead"><div class="wrap">
       <div>
         <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, base)}>{t('nav_course')}</a></p>
-        <span class={'mode-pill ' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
+        <span class={'mode-pill m-' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
         <h1>{pageTitle}</h1>
         <p>{A(lesson.subtitle)}</p>
         <Share lang={lang} text={t('share_lesson') + pageTitle} onColor label={false} />

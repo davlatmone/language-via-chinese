@@ -242,5 +242,14 @@
   "kicker": "One approach · Every language",
   "hero_h": "Speak the languages of the *world*",
   "cta_learn": "Start learning",
-  "site_lang": "Site language:"
+  "site_lang": "Site language:",
+  "learn_title": "Korean from scratch",
+  "level_line": "from Hangul to A2",
+  "l_forms": {
+    "one": "lesson",
+    "other": "lessons"
+  },
+  "more_n": "… {n} more",
+  "learn_note_s": "The regular course is in progress: for now this is Lesson 1 from the “via Chinese” mode.",
+  "map_t": "Lesson map"
 }

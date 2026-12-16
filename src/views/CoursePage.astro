@@ -2,33 +2,59 @@
 import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
 import Share from '../components/Share.astro';
-import { useT, loc, href, type Lang } from '../lib/i18n';
+import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { koreanCourse, lessonBySlug, totalMinutes } from '../lib/data';
 
 interface Props { lang: Lang; mode: 'via' | 'learn' }
 const { lang, mode } = Astro.props;
 const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
 const t = useT(lang);
-const title = loc(koreanCourse.title, lang);
+// заголовок по режиму: через китайский — название курса, обычный — «с нуля»
+const title = mode === 'via' ? loc(koreanCourse.title, lang) : t('learn_title');
 const topics = koreanCourse.topics.map((tp: any) => {
   const lesson = tp.lesson ? lessonBySlug(tp.lesson) : undefined;
   return { ...tp, lesson, name: lesson ? loc(lesson.title, lang) : `${t('lesson_n')} ${tp.number}. ${loc(tp.title, lang)}` };
 });
+const n = koreanCourse.topics.length;
+const forms = t('l_forms') as Record<string, string>;
+const word = forms[new Intl.PluralRules(langInfo(lang).locale).select(n)] || forms.other;
+const stats = `${n} ${word} · 60 ${t('min')} · ${t('level_line')}`;
+const first = topics.find((x: any) => x.lesson && x.status === 'ready')?.lesson;
+const shown = koreanCourse.topics.slice(0, 3);
+const rest = n - shown.length;
 ---
 <Base lang={lang} title={title} description={t('course_p')} path={base} canonical="via-chinese/korean" nav="course">
-  <section class="lhead"><div class="wrap">
-    <div>
-      <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › {t('nav_course')}</p>
-      <span class={'mode-pill ' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
+  <section class="chead"><div class="wrap chead-grid">
+    <div class="chead-txt">
+      <nav class="crumbs" aria-label={t('menu')}><a href={href(lang)}>{t('home')}</a><span aria-hidden="true">›</span><span>{t('c_ko')}</span></nav>
+      <span class={'mode-pill m-' + mode}>{mode === 'via' ? '✨ ' + t('via_t') : t('mode_learn')}</span>
       <h1>{title}</h1>
-      <p>{t('course_p')}</p>
-      <Share lang={lang} text={t('share_site') + title} onColor />
+      <p class="cstats">{stats}</p>
+      <div class="cbtns">
+        {first && <a class="cb main" href={href(lang, base + '/' + first.slug)}>{t('cta')} →</a>}
+        {mode === 'via'
+          ? <a class="cb line" href={href(lang, 'learn/korean')}>{t('mode_learn')}</a>
+          : <a class="cb line" href={href(lang, 'via-chinese/korean')}>✨ {t('via_t')}</a>}
+      </div>
+      <Share lang={lang} text={t('share_site') + title} onColor label={false} />
     </div>
-    <div style="font:900 clamp(64px,14vw,120px)/1 var(--ko);text-align:center">한국어<div style="font:600 .4em var(--tc);opacity:.85">韓國語</div></div>
+    <div class="cmap" aria-label={t('map_t')}>
+      <b class="cmap-t">{t('map_t')}</b>
+      <ol>
+        {shown.map((tp: any, i: number) => (
+          <li class={i === 0 ? 'on' : undefined} style={`--o:${1 - i * 0.22}`}>
+            <span class="cm-n">{tp.number}</span>
+            <span class="cm-ko" lang="ko">{tp.ko}</span>
+            <span class="cm-tr">{loc(tp.title, lang)}</span>
+          </li>
+        ))}
+        {rest > 0 && <li class="more" style="--o:.4">{String(t('more_n')).replace('{n}', String(rest))}</li>}
+      </ol>
+    </div>
   </div></section>
 
   <section class="band"><div class="wrap">
-    {mode === 'learn' && <p class="learn-note">{t('learn_note')} <a href={href(lang, 'via-chinese/korean')}>{t('learn_note_a')} →</a></p>}
+    {mode === 'learn' && <p class="learn-note one">ℹ️ {t('learn_note_s')}</p>}
     <h2>{t('topics_t')}</h2>
     <div class="lessons">
       {topics.map((tp: any) => tp.lesson && tp.status === 'ready' ? (

@@ -242,5 +242,13 @@
   "kicker": "Bitta yondashuv · Barcha tillar",
   "hero_h": "*Dunyo* tillarida gapiring",
   "cta_learn": "Oʻrganishni boshlash",
-  "site_lang": "Sayt tili:"
+  "site_lang": "Sayt tili:",
+  "learn_title": "Koreys tili noldan",
+  "level_line": "hangyuldan A2 gacha",
+  "l_forms": {
+    "other": "dars"
+  },
+  "more_n": "… yana {n}",
+  "learn_note_s": "Oddiy kurs tayyorlanmoqda: hozircha bu yerda «xitoy tili orqali» rejimidagi 1-dars.",
+  "map_t": "Darslar xaritasi"
 }

@@ -242,5 +242,13 @@
   "kicker": "一种方法 · 所有语言",
   "hero_h": "说*世界*的语言",
   "cta_learn": "开始学习",
-  "site_lang": "网站语言："
+  "site_lang": "网站语言：",
+  "learn_title": "零基础学韩语",
+  "level_line": "从韩文字母到 A2",
+  "l_forms": {
+    "other": "课"
+  },
+  "more_n": "……还有 {n} 课",
+  "learn_note_s": "普通课程正在制作中：目前这里是“借中文”模式的第 1 课。",
+  "map_t": "课程地图"
 }
