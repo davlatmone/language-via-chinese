@@ -193,5 +193,13 @@
   "del_p": "账户、个人资料和全部进度将被永久删除，无法恢复。",
   "del_btn": "删除账户和数据",
   "del_confirm": "再点一次确认删除",
-  "del_done": "账户和数据已删除。"
+  "del_done": "账户和数据已删除。",
+  "nav_course_s": "课程",
+  "nav_dict": "词典",
+  "nav_progress": "进度",
+  "dict_t": "词典",
+  "dict_p": "课程中的全部单词：韩文、汉字、拼音和释义。输入任意语言的词即可搜索。",
+  "dict_search": "搜索：학생、學生、xuésheng、学生…",
+  "dict_none": "没有找到",
+  "dict_lesson": "第"
 }
