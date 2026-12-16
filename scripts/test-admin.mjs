@@ -45,6 +45,7 @@ const blobSha = (s) => { const b = Buffer.from(s); return crypto.createHash('sha
 const repo = {
   commits: new Map([['c0', { layer: new Map(), message: 'Начальное состояние', parent: null, date: new Date(Date.now() - 86_400_000).toISOString() }]]),
   trees: new Map(),
+  blobs: new Map(), // загруженные двоичные файлы: sha → Buffer
   refs: new Map([['main', 'c0']]),
   n: 0,
   writes: 0, // сколько коммитов записала админка
@@ -126,10 +127,16 @@ async function github(route) {
     const c = repo.commits.get(sha);
     return c ? json({ sha, tree: { sha: 'tree-' + sha }, committer: { date: c.date }, message: c.message }) : json({ message: 'Not Found' }, 404);
   }
+  if (rest === 'git/blobs' && method === 'POST') {
+    const buf = Buffer.from(body.content, body.encoding === 'base64' ? 'base64' : 'utf8');
+    const sha = blobSha(buf);
+    repo.blobs.set(sha, buf);
+    return json({ sha }, 201);
+  }
   if (rest === 'git/trees' && method === 'POST') {
     const base = repo.commits.get(body.base_tree.replace('tree-', ''));
     const layer = new Map(base.layer);
-    for (const e of body.tree) layer.set(e.path, e.sha === null ? null : e.content);
+    for (const e of body.tree) layer.set(e.path, e.sha === null ? null : e.sha ? repo.blobs.get(e.sha) : e.content);
     const id = 't' + ++repo.n;
     repo.trees.set(id, layer);
     return json({ sha: id }, 201);
@@ -151,7 +158,10 @@ async function github(route) {
     if (fs.existsSync(fp) && fs.statSync(fp).isDirectory()) for (const n of fs.readdirSync(fp)) names.set(n, fs.statSync(path.join(fp, n)).isDirectory() ? 'dir' : 'file');
     for (const [k, v] of layer) if (k.startsWith(fp + '/') && !k.slice(fp.length + 1).includes('/')) { if (v === null) names.delete(k.slice(fp.length + 1)); else names.set(k.slice(fp.length + 1), 'file'); }
     if (!names.size) return json({ message: 'Not Found' }, 404);
-    return json([...names].map(([n, type]) => ({ name: n, path: `${fp}/${n}`, sha: 'd', size: 1, type })));
+    return json([...names].map(([n, type]) => {
+      const t = type === 'file' ? readAt(ref, `${fp}/${n}`) : undefined;
+      return { name: n, path: `${fp}/${n}`, sha: t === undefined ? 'd' : blobSha(t), size: t === undefined ? 1 : Buffer.byteLength(t), type };
+    }));
   }
   return json({ message: 'Not Found: ' + rest }, 404);
 }
@@ -530,6 +540,97 @@ try {
   await page.click('dialog.am-dialog button[value=yes]');
   await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
   ok(readAt('main', P('en')) === den && readAt('main', P('ru')) === dru, 'страница: опубликовано');
+
+  /* файлы и материалы */
+  const UP = 'public/uploads/kartochki-uroka-2.pdf', MAT = 'src/data/materials.json';
+  const pdf = Buffer.from('%PDF-1.4\n\x00\xff binary\n', 'latin1');
+  const mat0 = readAt('main', MAT);
+  await page.goto('about:blank');
+  await page.goto(SITE + '/admin/#/files');
+  await page.waitForSelector('.am-mats .am-item', { timeout: 10000 });
+  ok((await note()).includes('Всё сохранено'), 'файлы: открытие материалов ничего не меняет');
+  for (const l of ['en', 'zh', 'uz', 'tg', 'ru']) await page.click(`.am-mats [data-lang=${l}]`);
+  ok((await note()).includes('Всё сохранено'), 'файлы: переключение языков ничего не меняет');
+  await page.setInputFiles('[data-up]', { name: 'Карточки урока 2.PDF', mimeType: 'application/pdf', buffer: pdf });
+  await page.waitForSelector('.am-flist li:has-text("kartochki-uroka-2.pdf")', { timeout: 8000 });
+  const up = readAt('main', UP);
+  ok(Buffer.isBuffer(up) && up.equals(pdf), 'файлы: загрузка в main байт в байт, имя латиницей');
+  await page.evaluate(() => scrollTo(0, 0));
+  await page.waitForTimeout(3700);
+  await shot(page, '13-files');
+  let w0 = repo.writes;
+  await page.setInputFiles('[data-up]', { name: 'big.pdf', mimeType: 'application/pdf', buffer: Buffer.alloc(26 * 1024 * 1024) });
+  await page.waitForSelector('.am-toast.bad:has-text("25 МБ")', { timeout: 8000 });
+  ok(repo.writes === w0, 'файлы: больше 25 МБ не загружается');
+  await page.setInputFiles('[data-up]', { name: 'kartochki-uroka-2.pdf', mimeType: 'application/pdf', buffer: Buffer.from('%PDF-2') });
+  await page.waitForSelector('dialog.am-dialog[open]');
+  ok((await page.textContent('dialog.am-dialog')).includes('Заменить'), 'файлы: то же имя — спрашивает «Заменить?»');
+  await page.click('dialog.am-dialog button[value=no]');
+  await page.waitForTimeout(300);
+  ok(readAt('main', UP).equals(pdf), 'файлы: отказ от замены ничего не меняет');
+  // новый материал с этим файлом
+  await page.click('.am-mats .am-add');
+  const last = '.am-mats .am-item >> nth=-1';
+  const fld = (label) => `${last} >> .am-f:has(label:has-text("${label}")) >> input`;
+  await page.fill(fld('Название'), 'Карточки урока 2');
+  await page.fill(fld('Файл для скачивания'), '/uploads/kartochki-uroka-2.pdf');
+  await page.fill(fld('Формат'), 'PDF · A4');
+  await page.click('[data-save]');
+  await page.waitForSelector('.am-toast.bad:has-text("короткое имя")');
+  ok(!repo.refs.has('admin/materials'), 'материалы: без короткого имени не сохраняется');
+  await page.fill(fld('Короткое имя'), 'korean-lesson-2-cards');
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  const m1 = JSON.parse(readAt('admin/materials', MAT)), m0 = JSON.parse(mat0);
+  ok(readAt('main', MAT) === mat0 && JSON.stringify(m1.items.slice(0, -1)) === JSON.stringify(m0.items), 'материалы: черновик в ветке, старые материалы не тронуты');
+  ok(JSON.stringify(m1.items.at(-1)) === JSON.stringify({ id: 'korean-lesson-2-cards', type: 'free', course: 'korean', format: 'PDF · A4', file: '/uploads/kartochki-uroka-2.pdf', title: { ru: 'Карточки урока 2', en: '', zh: '', uz: '', tg: '' }, description: { ru: '', en: '', zh: '', uz: '', tg: '' } }), 'материалы: новый материал записан, поля по порядку');
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  ok(readAt('main', MAT) === JSON.stringify(m1, null, 2) + '\n', 'материалы: опубликовано');
+  await shot(page, '13b-materials');
+  await page.click('.am-flist li:has-text("kartochki-uroka-2.pdf") [data-del]');
+  await page.waitForSelector('dialog.am-dialog[open]');
+  ok((await page.textContent('dialog.am-dialog')).includes('Карточки урока 2'), 'файлы: удаление предупреждает, что файл указан в материале');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => !document.querySelector('.am-flist')?.textContent.includes('kartochki-uroka-2.pdf'), null, { timeout: 8000 });
+  ok(readAt('main', UP) === undefined, 'файлы: удалён из main');
+
+  /* настройки сайта */
+  const S = 'src/data/site.json', s0 = readAt('main', S);
+  await page.goto('about:blank');
+  await page.goto(SITE + '/admin/#/settings');
+  await page.waitForSelector('.am-set .am-fields input', { timeout: 10000 });
+  ok((await note()).includes('Всё сохранено'), 'настройки: открытие ничего не меняет');
+  const sf = (label) => `.am-set .am-f:has(label:has-text("${label}")) input`;
+  await page.fill(sf('Почта для связи'), 'плохая');
+  await page.click('[data-pub]');
+  await page.waitForSelector('.am-toast.bad:has-text("Почта")');
+  await page.fill(sf('Почта для связи'), 'hi@uniling.app');
+  await shot(page, '14-settings');
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  ok(readAt('main', S) === s0.replace('hello@example.com', 'hi@uniling.app'), 'настройки: изменена только почта');
+
+  /* темы курса */
+  const C = 'src/data/korean/course.json', c0 = readAt('main', C);
+  await page.goto('about:blank');
+  await page.goto(SITE + '/admin/#/lessons');
+  await page.click('a[href="#/lessons/course"]');
+  await page.waitForSelector('.am-set .am-item', { timeout: 10000 });
+  for (const l of ['en', 'zh', 'uz', 'tg', 'ru']) await page.click(`.am-set [data-lang=${l}]`);
+  ok((await note()).includes('Всё сохранено'), 'темы курса: открытие и языки ничего не меняют');
+  await page.click('.am-set .am-item >> nth=1 >> summary');
+  await page.fill('.am-set .am-item >> nth=1 >> .am-f-loc input', 'Моя семья');
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  const cd = JSON.parse(readAt('admin/korean-course', C));
+  ok(cd.topics[1].title.ru === 'Моя семья' && readAt('admin/korean-course', C) === c0.replace('"ru": "Семья"', '"ru": "Моя семья"') && readAt('main', C) === c0, 'темы курса: черновик, изменено только название темы');
+  await page.click('[data-dropdraft]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-banner]')?.hidden !== false);
+
   ok(errs2.length === 0, 'редактор: нет ошибок JavaScript' + (errs2.length ? ': ' + errs2.join('; ') : ''));
   await ctx.close();
 

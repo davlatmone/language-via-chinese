@@ -153,6 +153,8 @@ export interface FileChange {
   path: string;
   /** новый текст файла; null — удалить файл */
   text: string | null;
+  /** вместо text: содержимое двоичного файла (PDF, картинка, аудио) в base64 */
+  b64?: string;
   /** sha, который файл имел, когда его открыли (null — файла не было). Если на GitHub другой — ConflictError. */
   expect?: string | null;
 }
@@ -170,11 +172,18 @@ export async function commitFiles(branch: string, changes: FileChange[], message
       if (now !== c.expect) throw new ConflictError(c.path);
     }
     const commit = await gh<{ tree: { sha: string } }>(`/repos/${REPO}/git/commits/${head}`);
+    const blobs: Record<string, string> = {};
+    for (const c of changes) {
+      if (c.b64 === undefined) continue;
+      blobs[c.path] = (await gh<{ sha: string }>(`/repos/${REPO}/git/blobs`, { method: 'POST', body: JSON.stringify({ content: c.b64, encoding: 'base64' }) })).sha;
+    }
     const tree = await gh<{ sha: string }>(`/repos/${REPO}/git/trees`, {
       method: 'POST',
       body: JSON.stringify({
         base_tree: commit.tree.sha,
-        tree: changes.map((c) => (c.text === null
+        tree: changes.map((c) => (blobs[c.path]
+          ? { path: c.path, mode: '100644', type: 'blob', sha: blobs[c.path] }
+          : c.text === null
           ? { path: c.path, mode: '100644', type: 'blob', sha: null }
           : { path: c.path, mode: '100644', type: 'blob', content: c.text })),
       }),
@@ -195,8 +204,8 @@ export async function commitFiles(branch: string, changes: FileChange[], message
 }
 
 /** sha файла так, как его считает git (blob), — без запроса к GitHub, который может отдать устаревший ответ */
-export async function blobSha(text: string): Promise<string> {
-  const body = new TextEncoder().encode(text);
+export async function blobSha(text: string | Uint8Array): Promise<string> {
+  const body = typeof text === 'string' ? new TextEncoder().encode(text) : text;
   const head = new TextEncoder().encode(`blob ${body.length}\0`);
   const all = new Uint8Array(head.length + body.length);
   all.set(head); all.set(body, head.length);

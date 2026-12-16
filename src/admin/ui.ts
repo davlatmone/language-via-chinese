@@ -37,6 +37,7 @@ export function ask(opts: { title: string; text?: string; ok: string; cancel?: s
 
 /* ---------- уведомление внизу экрана ---------- */
 export function toast(text: string, kind: 'ok' | 'bad' | '' = '') {
+  document.querySelectorAll('.am-toast').forEach((o) => o.remove()); // одно уведомление за раз
   const t = document.createElement('div');
   t.className = `am-toast ${kind}`;
   t.setAttribute('role', 'status');

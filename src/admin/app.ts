@@ -10,6 +10,7 @@ import { openEditor, createLesson } from './editor';
 import { newLesson } from './schema';
 import { openTranslations } from './translations';
 import { openPage, PAGE_NAMES } from './pages';
+import { openFiles, openSiteSettings, openCourse } from './files';
 
 /* ---------- иконки ---------- */
 const P = (d: string) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -31,13 +32,13 @@ const GH_MARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="current
 const LOGO = (s = 36) => `<svg class="am-mark" width="${s}" height="${s}" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="amg${s}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3cc9b8"/><stop offset="1" stop-color="#1e9c8e"/></linearGradient></defs><path d="M14 6h36a10 10 0 0 1 10 10v24a10 10 0 0 1-10 10H30l-12 9v-9h-4A10 10 0 0 1 4 40V16A10 10 0 0 1 14 6z" fill="url(#amg${s})"/><path d="M14 10h20" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/><text x="32" y="39" text-anchor="middle" font-family="'Noto Serif TC','PMingLiU',serif" font-weight="600" font-size="28" fill="#fff">語</text></svg>`;
 
 /* ---------- разделы ---------- */
-interface Section { id: string; title: string; stage?: string }
+interface Section { id: string; title: string }
 const SECTIONS: Section[] = [
   { id: 'home', title: 'Главная' },
   { id: 'lessons', title: 'Уроки' },
   { id: 'reviews', title: 'Выжимки' },
   { id: 'pages', title: 'Страницы' },
-  { id: 'files', title: 'Файлы', stage: 'Загрузка PDF, картинок и аудио — на этапе «Файлы».' },
+  { id: 'files', title: 'Файлы' },
   { id: 'translations', title: 'Переводы' },
   { id: 'settings', title: 'Настройки' },
 ];
@@ -241,11 +242,6 @@ function bindRows(el: HTMLElement) {
   });
 }
 
-function soon(stage: string) {
-  return `<div class="am-card am-soon"><span class="am-soon-ic">🛠</span><div><b>Скоро</b><p>${esc(stage)}</p>
-    <p class="am-small">А пока эти данные можно поправить в старой админке: <a href="/admin/decap/" target="_blank" rel="noopener">открыть запасную админку ↗</a></p></div></div>`;
-}
-
 const VIEWS: Record<string, View> = {
   home(el) {
     const hi = user?.name ? user.name.split(' ')[0] : user?.login;
@@ -279,9 +275,14 @@ const VIEWS: Record<string, View> = {
   },
 
   lessons(el, arg) {
+    if (arg === 'course') {
+      el.innerHTML = `${head('Темы курса', '<a href="#/lessons">Уроки</a>')}<div class="am-skel" data-slot><i></i><i></i></div>`;
+      openCourse(el, () => route()).catch((e) => failed(el, e, () => route()));
+      return;
+    }
     if (arg) return editor(el, arg, 'lessons');
     withData(el, 'Уроки', (s) => {
-      el.innerHTML = `${head('Уроки', 'Корейский', '<button class="btn" type="button" data-new>+ Новый урок</button>')}
+      el.innerHTML = `${head('Уроки', 'Корейский', '<a class="btn sec" href="#/lessons/course">Темы курса</a><button class="btn" type="button" data-new>+ Новый урок</button>')}
         <section class="am-card">${lessonRows(s.lessons)}</section>`;
       bindRows(el);
       el.querySelector('[data-new]')!.addEventListener('click', async () => {
@@ -319,11 +320,8 @@ const VIEWS: Record<string, View> = {
     });
   },
   files(el) {
-    withData(el, 'Файлы', (s) => {
-      el.innerHTML = `${head('Файлы', 'PDF, картинки и аудио')}
-        <div class="am-stats am-stats-2"><div class="am-card am-stat"><b>${s.files.materials}</b><span>материалов на странице «Материалы»</span></div>
-        <div class="am-card am-stat"><b>${s.files.uploads}</b><span>загруженных файлов</span></div></div>${soon(SECTIONS[4].stage!)}`;
-    });
+    loading(el, 'Файлы', 'PDF, картинки и аудио');
+    openFiles(el, head).catch((e) => failed(el, e, () => route()));
   },
   translations(el) {
     loading(el, 'Переводы', 'Все надписи сайта');
@@ -336,13 +334,9 @@ const VIEWS: Record<string, View> = {
         <p>Вы вошли как <b>${esc(user?.login)}</b> через GitHub. Правки сохраняются в репозиторий <a href="https://github.com/${REPO}" target="_blank" rel="noopener">${REPO} ${ICON.ext}</a> от вашего имени.</p>
         <div class="am-row"><button class="btn sec" type="button" data-logout2>${ICON.out}Выйти</button></div>
       </section>
-      <section class="am-card am-set">
-        <h2>Запасная админка</h2>
-        <p>Пока новая админка собирается по этапам, старая (Decap) работает по отдельному адресу. Её уберём после этапа «Файлы».</p>
-        <div class="am-row"><a class="btn sec" href="/admin/decap/" target="_blank" rel="noopener">Открыть запасную админку ${ICON.ext}</a></div>
-      </section>
-      ${soon('Название сайта, почта для связи и список материалов — на этапе «Файлы».')}`;
+      <div class="am-skel" data-siteset><i></i><i></i></div>`;
     el.querySelector('[data-logout2]')!.addEventListener('click', () => (app().querySelector('[data-logout]') as HTMLButtonElement).click());
+    openSiteSettings(el, () => route()).catch((e) => failed(el, e, () => route()));
   },
 };
 
