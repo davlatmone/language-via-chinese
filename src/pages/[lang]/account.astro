@@ -1,0 +1,146 @@
+---
+// Аккаунт: вход (ссылка на почту или Google), синхронизация, необязательный профиль, удаление аккаунта.
+import Base from '../../layouts/Base.astro';
+import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const authOn = Boolean(import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY);
+const natives = ['Русский', 'English', '中文', 'Oʻzbekcha', 'Тоҷикӣ', '한국어', 'Қазақша', 'Кыргызча', 'Türkmençe', 'Українська'];
+const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_err', 'prof_saved', 'prof_need', 'prof_cleared', 'del_confirm', 'del_done', 'del_btn'].map((k) => [k, t(k)]));
+---
+<Base lang={lang} title={t('acc_t')} path="account" nav="account" noindex>
+  <section class="page-head"><div class="wrap"><h1 style="margin:0 0 8px">{t('acc_t')}</h1><p>{t('acc_p')}</p></div></section>
+  <div class="wrap acc-wrap" id="acc" data-lang={lang} data-msgs={JSON.stringify(msgs)}>
+    {!authOn ? (
+      <div class="panel"><p style="margin:0">{t('acc_off')}</p></div>
+    ) : (
+      <>
+        <div id="accLoading" class="panel" aria-busy="true">…</div>
+
+        <section id="signedOut" class="panel" hidden>
+          <p class="sub">{t('acc_local')}</p>
+          <button class="btn gbtn" id="googleBtn" type="button">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
+            {t('acc_google')}
+          </button>
+          <p class="or"><span>{t('acc_or')}</span></p>
+          <form id="emailForm" class="eform">
+            <label for="email">{t('acc_email')}</label>
+            <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn a" type="submit">{t('acc_send')}</button></div>
+          </form>
+          <p class="fb" id="outMsg" role="status"></p>
+        </section>
+
+        <section id="signedIn" hidden>
+          <div class="panel">
+            <p style="margin:0 0 10px">{t('acc_signed')} <b id="whoEmail"></b></p>
+            <div class="btns" style="margin-top:0">
+              <button class="btn a" id="syncBtn" type="button">{t('acc_sync')}</button>
+              <button class="btn o" id="outBtn" type="button">{t('acc_out')}</button>
+            </div>
+            <p class="fb" id="syncMsg" role="status"></p>
+          </div>
+
+          <form class="panel" id="profForm">
+            <h3>{t('prof_t')}</h3>
+            <p class="sub">{t('prof_p')}</p>
+            <div class="pgrid">
+              <label>{t('prof_name')}<input class="tin" name="display_name" maxlength="80" autocomplete="nickname" /></label>
+              <label>{t('prof_country')}<input class="tin" name="country" maxlength="80" autocomplete="country-name" /></label>
+              <label>{t('prof_native')}<input class="tin" name="native_language" maxlength="40" list="natives" /></label>
+              <label>{t('prof_ui')}<select class="tin" name="ui_language"><option value="">{t('prof_none')}</option>{LANGS.map((l) => <option value={l.code}>{l.name}</option>)}</select></label>
+            </div>
+            <datalist id="natives">{natives.map((n) => <option value={n} />)}</datalist>
+            <label class="consent"><input type="checkbox" name="consent" /> <span>{t('prof_consent')} <a href={href(lang, 'privacy')} aria-label={t('nav_privacy')}>↗</a></span></label>
+            <div class="btns"><button class="btn a" type="submit">{t('prof_save')}</button><button class="btn o" type="button" id="profClear">{t('prof_clear')}</button></div>
+            <p class="fb" id="profMsg" role="status"></p>
+          </form>
+
+          <div class="panel danger">
+            <h3>{t('del_t')}</h3>
+            <p class="sub">{t('del_p')}</p>
+            <button class="btn no" id="delBtn" type="button">{t('del_btn')}</button>
+            <p class="fb" id="delMsg" role="status"></p>
+          </div>
+        </section>
+      </>
+    )}
+  </div>
+</Base>
+{authOn && (
+  <script>
+    import { supabase } from '../../lib/supabase';
+    import { syncAll } from '../../scripts/sync';
+
+    const root = document.getElementById('acc')!;
+    const M = JSON.parse(root.dataset.msgs || '{}');
+    const lang = root.dataset.lang!;
+    const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+    const msg = (id: string, text: string, ok = true) => { const e = $(id); e.textContent = text; e.className = 'fb ' + (ok ? 'ok' : 'bad'); };
+    const sb = supabase()!;
+    const back = location.origin + location.pathname;
+    const FIELDS = ['display_name', 'country', 'native_language', 'ui_language'];
+
+    const show = async () => {
+      const { data: { session } } = await sb.auth.getSession();
+      $('accLoading').hidden = true;
+      $('signedOut').hidden = !!session; $('signedIn').hidden = !session;
+      if (!session) return;
+      $('whoEmail').textContent = session.user.email || '';
+      const { data } = await sb.from('profiles').select('*').eq('id', session.user.id).maybeSingle();
+      const f = $<HTMLFormElement>('profForm');
+      FIELDS.forEach((k) => { (f.elements.namedItem(k) as HTMLInputElement).value = (data as any)?.[k] || ''; });
+      (f.elements.namedItem('consent') as HTMLInputElement).checked = !!data?.consent_profile;
+    };
+
+    $('googleBtn')?.addEventListener('click', async () => {
+      const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: back } });
+      if (error) msg('outMsg', M.acc_err + error.message, false);
+    });
+    $('emailForm')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = $<HTMLInputElement>('email').value.trim();
+      const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: back, shouldCreateUser: true } });
+      msg('outMsg', error ? M.acc_err + error.message : M.acc_sent.replace('{email}', email), !error);
+    });
+    $('syncBtn')?.addEventListener('click', async () => {
+      msg('syncMsg', M.acc_syncing);
+      try { await syncAll(); msg('syncMsg', M.acc_synced); } catch (er: any) { msg('syncMsg', M.acc_err + (er?.message || er), false); }
+    });
+    $('outBtn')?.addEventListener('click', async () => { await sb.auth.signOut(); show(); });
+
+    $('profForm')?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = e.target as HTMLFormElement;
+      if (!(f.elements.namedItem('consent') as HTMLInputElement).checked) { msg('profMsg', M.prof_need, false); return; }
+      const { data: { user } } = await sb.auth.getUser(); if (!user) return;
+      const row: Record<string, any> = { id: user.id, consent_profile: true, consent_at: new Date().toISOString(), updated_at: new Date().toISOString() };
+      FIELDS.forEach((k) => { row[k] = (f.elements.namedItem(k) as HTMLInputElement).value.trim() || null; });
+      const { error } = await sb.from('profiles').upsert(row);
+      msg('profMsg', error ? M.acc_err + error.message : M.prof_saved, !error);
+    });
+    $('profClear')?.addEventListener('click', async () => {
+      const { data: { user } } = await sb.auth.getUser(); if (!user) return;
+      const { error } = await sb.from('profiles').delete().eq('id', user.id);
+      if (!error) { const f = $<HTMLFormElement>('profForm'); f.reset(); }
+      msg('profMsg', error ? M.acc_err + error.message : M.prof_cleared, !error);
+    });
+
+    let armed = false;
+    $('delBtn')?.addEventListener('click', async () => {
+      const b = $('delBtn');
+      if (!armed) { armed = true; b.textContent = M.del_confirm; setTimeout(() => { armed = false; b.textContent = M.del_btn; }, 6000); return; }
+      const { error } = await sb.rpc('delete_my_account');
+      if (error) { msg('delMsg', M.acc_err + error.message, false); return; }
+      await sb.auth.signOut();
+      Object.keys(localStorage).filter((k) => k.startsWith('lvc_') && k !== 'lvc_theme' && k !== 'lvc_lang').forEach((k) => localStorage.removeItem(k));
+      msg('delMsg', M.del_done);
+      setTimeout(() => { location.href = '/' + lang + '/'; }, 1500);
+    });
+
+    sb.auth.onAuthStateChange(() => show());
+    show();
+  </script>
+)}

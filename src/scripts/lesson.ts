@@ -21,7 +21,7 @@ export function initLesson() {
   const P = `lvc_${LES.id}_`;
   const LS = {
     get(k: string, d: any, global = false) { try { const v = localStorage.getItem((global ? 'lvc_' : P) + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-    set(k: string, v: any, global = false) { try { localStorage.setItem((global ? 'lvc_' : P) + k, JSON.stringify(v)); } catch (e) {} },
+    set(k: string, v: any, global = false) { try { localStorage.setItem((global ? 'lvc_' : P) + k, JSON.stringify(v)); } catch (e) {} if (!global && k !== 'blocks') window.dispatchEvent(new CustomEvent('lvc:progress')); },
   };
   const opt = Object.assign({ py: true, rom: true, tr: true, hz: false, script: 'both', slow: false }, LS.get('opt', {}, true));
   const saveOpt = () => LS.set('opt', opt, true);
@@ -314,4 +314,12 @@ export function initLesson() {
   drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawSnd(); drawSched(); drawTimer();
   const n = $<HTMLTextAreaElement>('#notes');
   if (n) { n.value = LS.get('notes', ''); n.addEventListener('input', () => LS.set('notes', n.value)); }
+
+  /* после синхронизации с аккаунтом подтягиваем объединённый прогресс */
+  window.addEventListener('lvc:synced', () => {
+    Object.assign(done, LS.get('done', {}));
+    LS.get('known', []).forEach((k: string) => known.add(k));
+    if (n && !n.value) n.value = LS.get('notes', '');
+    refreshDone(); drawList(); drawDeck(); drawSched();
+  });
 }

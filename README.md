@@ -75,6 +75,38 @@ npm run deploy
 В настройках проекта Cloudflare: **Custom domains → Add**. После этого задайте переменную сборки
 `SITE_URL=https://ваш-домен` — появятся canonical и hreflang с полными адресами.
 
+## Аккаунты и синхронизация прогресса (Supabase)
+
+Без входа прогресс хранится в браузере. После входа (ссылка на почту или Google) он объединяется с облачным
+и одинаков на всех устройствах. Профиль (имя, страна, родной язык, язык интерфейса) необязателен и сохраняется
+только с согласием. На странице `/<язык>/account/` можно очистить профиль или удалить аккаунт со всеми данными.
+Пока переменные Supabase не заданы, кнопка «Войти» не показывается, а сайт работает как раньше.
+
+### Настройка по шагам
+
+1. **Создайте проект** на [supabase.com](https://supabase.com) → New project. Регион выберите ближе к ученикам (например, Frankfurt).
+2. **Создайте таблицы.** SQL Editor → New query → вставьте весь файл
+   `supabase/migrations/20261216000000_init.sql` → Run. Он создаёт таблицы `profiles`, `lesson_progress`,
+   `study_days`, включает Row Level Security (каждый видит только свои строки) и функцию удаления аккаунта.
+3. **Адреса сайта.** Authentication → URL Configuration:
+   - Site URL: `https://ваш-домен`
+   - Redirect URLs: `https://ваш-домен/*/account/` (и `http://localhost:4321/*/account/` для разработки)
+4. **Вход по почте** включён по умолчанию (Authentication → Sign In / Providers → Email). Встроенная почта
+   Supabase отправляет мало писем в час; для запуска подключите свой SMTP (Authentication → Emails → SMTP Settings).
+5. **Вход через Google.** В [Google Cloud Console](https://console.cloud.google.com/apis/credentials) создайте
+   OAuth Client ID (тип Web application), в Authorized redirect URIs добавьте адрес, который Supabase показывает
+   в Authentication → Sign In / Providers → Google (`https://<проект>.supabase.co/auth/v1/callback`).
+   Client ID и Client Secret вставьте туда же в Supabase и включите провайдер.
+6. **Ключи.** Project Settings → API Keys: скопируйте Project URL и **publishable** ключ (`sb_publishable_…`;
+   в старых проектах — `anon` public). **Secret / service_role ключ никуда не вставляйте**: сайту он не нужен.
+7. **Переменные в Cloudflare.** Workers & Pages → проект → Settings → Build → Variables and secrets
+   (переменные сборки, не переменные воркера):
+   - `PUBLIC_SUPABASE_URL` = `https://<проект>.supabase.co`
+   - `PUBLIC_SUPABASE_ANON_KEY` = publishable ключ
+   
+   Затем Deployments → Retry build. Ключи попадают в код страницы при сборке; это нормально, данные защищают правила RLS.
+8. **Локально:** создайте файл `.env` (он в `.gitignore`) с этими же двумя строками и запустите `npm run dev`.
+
 ## Реклама (AdSense)
 
 Сейчас на страницах стоят заглушки. После одобрения сайта в AdSense:
@@ -101,4 +133,4 @@ npm run deploy
 - Уроки 2–6 (в программе отмечены «скоро»).
 - Карта сайта (sitemap) после выбора домена.
 - Проверка узбекских и таджикских переводов носителями.
-- Политика конфиденциальности — черновик, перед запуском рекламы и продаж её стоит показать юристу.
+- Политика конфиденциальности — черновик (раздел про аккаунты добавлен), перед запуском рекламы и продаж её стоит показать юристу.

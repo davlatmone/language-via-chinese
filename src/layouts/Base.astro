@@ -9,12 +9,13 @@ interface Props {
   description?: string;
   /** путь без языка, например 'korean/lesson-1' — для переключателя языка и hreflang */
   path?: string;
-  nav?: 'home' | 'course' | 'materials' | 'about' | 'contacts' | 'privacy';
+  nav?: 'home' | 'course' | 'materials' | 'about' | 'contacts' | 'privacy' | 'account';
   noindex?: boolean;
 }
 const { lang, title, description, path = '', nav, noindex } = Astro.props;
 const t = useT(lang);
 const info = langInfo(lang);
+const authOn = Boolean(import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY);
 const fullTitle = title === t('site') ? title : `${title} · ${t('site')}`;
 const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
 const links = [
@@ -62,6 +63,7 @@ const links = [
     <button class="ibtn" id="themeBtn" type="button" aria-label={t('theme')} title={t('theme')}><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.2A8.5 8.5 0 1 1 10.8 3a6.6 6.6 0 0 0 10.2 10.2z" fill="currentColor"/></svg></button>
     <nav class="nav" aria-label={t('menu')}>
       {links.map(([id, url, label]) => <a href={url} class={nav === id ? 'on' : undefined} aria-current={nav === id ? 'page' : undefined}>{label}</a>)}
+      {authOn && <a href={href(lang, 'account')} id="accLink" class={'acc' + (nav === 'account' ? ' on' : '')} data-in={t('acc_me')} data-out={t('nav_account')}>{t('nav_account')}</a>}
     </nav>
   </div></header>
   <div id="draftBar">{info.draft && <div class="draft">{t('draft')}</div>}</div>
@@ -86,6 +88,15 @@ const links = [
       location.href = sel.value + location.hash;
     });
     try { localStorage.setItem('lvc_lang', document.documentElement.dataset.lang || ''); } catch (e) {}
+    if (import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY) {
+      import('../scripts/sync').then(({ initSync }) => initSync());
+      import('../lib/supabase').then(async ({ supabase }) => {
+        const sb = supabase(); const a = document.getElementById('accLink'); if (!sb || !a) return;
+        const set = (on: boolean) => { a.textContent = on ? '● ' + (a.dataset.in || '') : (a.dataset.out || ''); a.classList.toggle('in', on); };
+        const { data } = await sb.auth.getSession(); set(!!data.session);
+        sb.auth.onAuthStateChange((_e, s) => set(!!s));
+      });
+    }
     document.getElementById('themeBtn')?.addEventListener('click', () => {
       const root = document.documentElement;
       const cur = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');

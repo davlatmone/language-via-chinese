@@ -114,4 +114,5 @@ const floating = [
 <script>
   import { renderMyProgress } from '../../scripts/progress';
   renderMyProgress();
+  window.addEventListener('lvc:synced', renderMyProgress);
 </script>
