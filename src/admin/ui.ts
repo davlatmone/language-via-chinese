@@ -69,3 +69,19 @@ export async function canLeave(): Promise<boolean> {
   if (ok) setDirty(null);
   return ok;
 }
+
+/** Окно с полем ввода. Возвращает текст или null, если нажали «Отмена». */
+export function askText(opts: { title: string; text?: string; label: string; value?: string; ok: string; placeholder?: string }): Promise<string | null> {
+  return new Promise((resolve) => {
+    const d = document.createElement('dialog');
+    d.className = 'am-dialog';
+    d.innerHTML = `<form method="dialog"><h3>${esc(opts.title)}</h3>${opts.text ? `<p>${esc(opts.text)}</p>` : ''}
+      <label class="am-f"><span class="am-lbl">${esc(opts.label)}</span><input class="am-input" name="v" value="${esc(opts.value || '')}" placeholder="${esc(opts.placeholder || '')}" required></label>
+      <div class="am-dialog-btns"><button class="btn sec" value="no" formnovalidate>Отмена</button><button class="btn" value="yes">${esc(opts.ok)}</button></div></form>`;
+    document.body.append(d);
+    const inp = d.querySelector('input')!;
+    d.addEventListener('close', () => { resolve(d.returnValue === 'yes' && inp.value.trim() ? inp.value.trim() : null); d.remove(); });
+    d.showModal();
+    inp.focus();
+  });
+}

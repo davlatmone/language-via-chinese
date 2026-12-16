@@ -37,37 +37,123 @@ async function workerPage(login) {
   } finally { globalThis.fetch = real; }
 }
 
-/* ---------- подмена GitHub API файлами репозитория ---------- */
+/* ---------- подмена GitHub: репозиторий в памяти поверх файлов с диска ---------- */
+// Коммит хранит «слой» правок: путь → текст (или null — файл удалён). Файлов вне слоя берутся с диска.
+import crypto from 'node:crypto';
 const b64 = (s) => Buffer.from(s).toString('base64');
-const sha = (s) => 'sha' + Buffer.from(s).length;
-function github(route) {
-  const u = new URL(route.request().url());
+const blobSha = (s) => { const b = Buffer.from(s); return crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${b.length}\0`), b])).digest('hex'); }; // как в git
+const repo = {
+  commits: new Map([['c0', { layer: new Map(), message: 'Начальное состояние', parent: null, date: new Date(Date.now() - 86_400_000).toISOString() }]]),
+  trees: new Map(),
+  refs: new Map([['main', 'c0']]),
+  n: 0,
+  writes: 0, // сколько коммитов записала админка
+};
+function layerOf(ref) {
+  const c = repo.commits.get(repo.refs.get(ref) || ref);
+  return c ? c.layer : null;
+}
+function readAt(ref, p) {
+  const layer = layerOf(ref);
+  if (!layer) return undefined;
+  if (layer.has(p)) return layer.get(p) ?? undefined;
+  return fs.existsSync(p) && fs.statSync(p).isFile() ? fs.readFileSync(p, 'utf8') : undefined;
+}
+/** записать коммит прямо в ветку (как будто правка пришла не из админки) */
+function commitDirect(branch, changes, message) {
+  const parent = repo.refs.get(branch);
+  const layer = new Map(repo.commits.get(parent).layer);
+  for (const [p, t] of Object.entries(changes)) layer.set(p, t);
+  const sha = 'c' + ++repo.n;
+  repo.commits.set(sha, { layer, message, parent, date: new Date().toISOString() });
+  repo.refs.set(branch, sha);
+}
+// черновик урока 3 уже есть: правка подзаголовка
+{
+  const p = 'src/data/korean/lessons/lesson-03.json';
+  const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+  d.subtitle.ru = 'ЧЕРНОВИК: ' + d.subtitle.ru;
+  repo.refs.set('admin/korean-lessons-lesson-03', 'c0');
+  commitDirect('admin/korean-lessons-lesson-03', { [p]: JSON.stringify(d, null, 2) + '\n' }, 'черновик урока 3');
+}
+
+async function github(route) {
+  const req = route.request();
+  const u = new URL(req.url());
   const p = decodeURIComponent(u.pathname);
-  const json = (body, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(body) });
+  const method = req.method();
+  const body = req.postData() ? JSON.parse(req.postData()) : null;
+  const json = (b, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(b) });
   if (p === '/user') return json({ login: 'davlatmone', name: 'Davlat', avatar_url: '' });
   const m = /^\/repos\/davlatmone\/language-via-chinese\/(.*)$/.exec(p);
   if (!m) return json({ message: 'Not Found' }, 404);
   const rest = m[1];
+
   if (rest === 'commits') {
-    const now = Date.now();
-    return json(['Админка: изменён урок «lesson-05»', 'Главная: блок «Почему это работает»', 'Переводы: узбекский'].map((msg, i) => ({
-      sha: 'c' + i, html_url: 'https://github.com/x', commit: { message: msg, author: { name: 'd', date: new Date(now - (i + 1) * 3_600_000 * (i * 10 + 1)).toISOString() } },
-    })));
-  }
-  if (rest === 'branches') return json([{ name: 'main', commit: { sha: 'x' } }, { name: 'admin/korean-lessons-lesson-03', commit: { sha: 'y' } }]);
-  if (rest.startsWith('contents/')) {
-    const fp = rest.slice('contents/'.length);
-    if (!fs.existsSync(fp)) return json({ message: 'Not Found' }, 404);
-    if (fs.statSync(fp).isDirectory()) {
-      return json(fs.readdirSync(fp).map((n) => {
-        const full = path.join(fp, n), dir = fs.statSync(full).isDirectory();
-        return { name: n, path: full, sha: 'd', size: dir ? 0 : fs.statSync(full).size, type: dir ? 'dir' : 'file' };
-      }));
+    const out = [];
+    for (let c = repo.refs.get('main'); c && out.length < 8; c = repo.commits.get(c).parent) {
+      const x = repo.commits.get(c);
+      out.push({ sha: c, html_url: 'https://github.com/x', commit: { message: x.message, author: { name: 'd', date: x.date } } });
     }
-    const text = fs.readFileSync(fp, 'utf8');
-    return json({ path: fp, sha: sha(text), content: b64(text), encoding: 'base64' });
+    return json(out);
   }
-  return json({ message: 'Not Found' }, 404);
+  if (rest.startsWith('branches')) return json([...repo.refs].map(([name, sha]) => ({ name, commit: { sha } })));
+  if (rest.startsWith('git/ref/heads/')) {
+    const b = rest.slice('git/ref/heads/'.length);
+    return repo.refs.has(b) ? json({ object: { sha: repo.refs.get(b) } }) : json({ message: 'Not Found' }, 404);
+  }
+  if (rest === 'git/refs' && method === 'POST') {
+    const b = body.ref.replace('refs/heads/', '');
+    if (repo.refs.has(b)) return json({ message: 'Reference already exists' }, 422);
+    repo.refs.set(b, body.sha);
+    return json({ ref: body.ref, object: { sha: body.sha } }, 201);
+  }
+  if (rest.startsWith('git/refs/heads/')) {
+    const b = rest.slice('git/refs/heads/'.length);
+    if (!repo.refs.has(b)) return json({ message: 'Reference does not exist' }, 422);
+    if (method === 'DELETE') { repo.refs.delete(b); return route.fulfill({ status: 204 }); }
+    if (method === 'PATCH') {
+      // как GitHub: без force можно только «вперёд»
+      let ok = false;
+      for (let c = body.sha; c; c = repo.commits.get(c)?.parent) if (c === repo.refs.get(b)) { ok = true; break; }
+      if (!ok && !body.force) return json({ message: 'Update is not a fast forward' }, 422);
+      repo.refs.set(b, body.sha); repo.writes++;
+      return json({ object: { sha: body.sha } });
+    }
+  }
+  if (rest.startsWith('git/commits/') && method === 'GET') {
+    const sha = rest.slice('git/commits/'.length);
+    const c = repo.commits.get(sha);
+    return c ? json({ sha, tree: { sha: 'tree-' + sha }, committer: { date: c.date }, message: c.message }) : json({ message: 'Not Found' }, 404);
+  }
+  if (rest === 'git/trees' && method === 'POST') {
+    const base = repo.commits.get(body.base_tree.replace('tree-', ''));
+    const layer = new Map(base.layer);
+    for (const e of body.tree) layer.set(e.path, e.sha === null ? null : e.content);
+    const id = 't' + ++repo.n;
+    repo.trees.set(id, layer);
+    return json({ sha: id }, 201);
+  }
+  if (rest === 'git/commits' && method === 'POST') {
+    const sha = 'c' + ++repo.n;
+    repo.commits.set(sha, { layer: repo.trees.get(body.tree), message: body.message, parent: body.parents[0], date: new Date().toISOString() });
+    return json({ sha }, 201);
+  }
+  if (rest.startsWith('contents/')) {
+    const fp = rest.slice('contents/'.length).replace(/\/$/, '');
+    const ref = u.searchParams.get('ref') || 'main';
+    const layer = layerOf(ref);
+    if (!layer) return json({ message: 'No commit found for the ref' }, 404);
+    const text = readAt(ref, fp);
+    if (text !== undefined) return json({ path: fp, sha: blobSha(text), content: b64(text), encoding: 'base64' });
+    // папка: файлы с диска и из слоя
+    const names = new Map();
+    if (fs.existsSync(fp) && fs.statSync(fp).isDirectory()) for (const n of fs.readdirSync(fp)) names.set(n, fs.statSync(path.join(fp, n)).isDirectory() ? 'dir' : 'file');
+    for (const [k, v] of layer) if (k.startsWith(fp + '/') && !k.slice(fp.length + 1).includes('/')) { if (v === null) names.delete(k.slice(fp.length + 1)); else names.set(k.slice(fp.length + 1), 'file'); }
+    if (!names.size) return json({ message: 'Not Found' }, 404);
+    return json([...names].map(([n, type]) => ({ name: n, path: `${fp}/${n}`, sha: 'd', size: 1, type })));
+  }
+  return json({ message: 'Not Found: ' + rest }, 404);
 }
 
 /* ---------- сервер ---------- */
@@ -154,7 +240,7 @@ try {
   /* телефон */
   ctx = await newCtx({ viewport: { width: 390, height: 844 }, deviceScaleFactor: SHOTS ? 3 : 1, isMobile: true, hasTouch: true });
   page = await ctx.newPage();
-  await page.addInitScript(() => { localStorage.setItem('uniling_admin_token', 'gho_TEST'); localStorage.setItem('lvc_theme', 'light'); });
+  await page.addInitScript(() => { try { localStorage.setItem('uniling_admin_token', 'gho_TEST'); localStorage.setItem('lvc_theme', 'light'); } catch { /* about:blank */ } });
   await page.goto(SITE + '/admin/');
   await page.waitForSelector('.am-stats');
   ok(await page.isVisible('.am-tabbar') && !(await page.isVisible('.am-side')), 'телефон: нижнее меню вместо бокового');
@@ -169,6 +255,169 @@ try {
   await page.click('.am-sheet a[href="#/settings"]');
   await page.waitForFunction(() => document.querySelector('.am-head h1')?.textContent === 'Настройки');
   ok(await page.isHidden('.am-sheet'), 'телефон: меню «Ещё» ведёт в раздел и закрывается');
+  await ctx.close();
+
+  /* ===== редактор урока ===== */
+  const L1 = 'src/data/korean/lessons/lesson-01.json';
+  const orig1 = fs.readFileSync(L1, 'utf8');
+  ctx = await newCtx();
+  page = await ctx.newPage();
+  const errs2 = [];
+  page.on('pageerror', (e) => errs2.push(e.message));
+  await page.addInitScript(() => { try { localStorage.setItem('uniling_admin_token', 'gho_TEST'); localStorage.setItem('lvc_theme', 'light'); } catch { /* about:blank */ } });
+  const note = () => page.textContent('[data-note]');
+  const openLesson = async (sec, id) => {
+    await page.goto('about:blank');
+    await page.goto(`${SITE}/admin/#/${sec}/${id}`);
+    await page.waitForSelector('.am-steps button', { timeout: 10000 });
+  };
+  const allSteps = async () => {
+    const n = await page.$$eval('.am-steps button', (b) => b.length);
+    for (let i = 0; i < n; i++) {
+      await page.click(`.am-steps button >> nth=${i}`);
+      for (const l of ['en', 'zh']) await page.click(`[data-lang=${l}]`);
+      await page.click('[data-lang=ru]');
+      // раскрыть все свёрнутые элементы, чтобы отрисовались все поля
+      await page.$$eval('details', (ds) => ds.forEach((d) => { d.open = true; }));
+    }
+  };
+
+  // открыть все уроки и выжимку, пройти все шаги и языки: ничего не должно «поменяться» само
+  for (const [sec, id] of [['lessons', 'lesson-01'], ['lessons', 'lesson-02'], ['lessons', 'lesson-04'], ['lessons', 'lesson-05'], ['reviews', 'lesson-06']]) {
+    await openLesson(sec, id);
+    await allSteps();
+    ok((await note()).includes('Всё сохранено') && await page.isDisabled('[data-save]'), `${id}: просмотр всех шагов и языков ничего не меняет`);
+  }
+  const writes0 = repo.writes;
+
+  // правка строки текста
+  await openLesson('lessons', 'lesson-01');
+  await page.waitForTimeout(400);
+  await shot(page, '6-editor-main');
+  await page.click('.am-steps button:has-text("Текст")');
+  const tr0 = '.am-f-list .am-item >> nth=0 >> .am-f-loc input';
+  const was = await page.inputValue(tr0);
+  await page.fill(tr0, 'Здравствуйте, друзья!');
+  await page.waitForTimeout(250);
+  ok((await page.textContent('.am-prev-b')).includes('Здравствуйте, друзья!'), 'предпросмотр обновляется сразу');
+  ok((await note()).includes('несохранённые'), 'полоса снизу: есть несохранённые правки');
+  await shot(page, '7-editor-text');
+
+  // уход с несохранёнными правками
+  await page.click('.am-nav a[href="#/translations"]');
+  await page.waitForSelector('dialog.am-dialog[open]');
+  ok((await page.textContent('dialog.am-dialog')).includes('Уйти без сохранения'), 'уход с правками спрашивает подтверждение');
+  await page.click('dialog.am-dialog button[value=no]');
+  await page.waitForTimeout(200);
+  ok(page.url().includes('lesson-01') && (await page.inputValue(tr0)) === 'Здравствуйте, друзья!', '«Остаться» — правки на месте');
+
+  // черновик
+  await page.click('[data-save]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('Черновик сохранён'), null, { timeout: 8000 });
+  const draftText = readAt('admin/korean-lessons-lesson-01', L1);
+  ok(repo.refs.has('admin/korean-lessons-lesson-01') && draftText.includes('Здравствуйте, друзья!'), 'черновик записан в отдельную ветку');
+  ok(readAt('main', L1) === orig1, 'сайт (main) при этом не изменился');
+  ok(draftText === orig1.replace(`"ru": "${was}"`, '"ru": "Здравствуйте, друзья!"'), 'в черновике изменена только эта строка, остальное байт в байт');
+  const w1 = repo.writes;
+  await page.keyboard.press('Control+s');
+  await page.waitForTimeout(500);
+  ok(repo.writes === w1, 'сохранение без правок ничего не отправляет');
+
+  // перезагрузка: открывается черновик
+  await openLesson('lessons', 'lesson-01');
+  ok(await page.isVisible('[data-banner]:not([hidden])'), 'после перезагрузки открыт черновик и видна плашка');
+  await page.click('.am-steps button:has-text("Текст")');
+  ok((await page.inputValue(tr0)) === 'Здравствуйте, друзья!', 'правка из черновика на месте');
+
+  // публикация
+  await page.click('[data-pub]');
+  await page.waitForSelector('dialog.am-dialog[open]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  ok(readAt('main', L1) === draftText, 'опубликовано в main');
+  ok(!repo.refs.has('admin/korean-lessons-lesson-01'), 'ветка черновика удалена после публикации');
+  ok(readAt('main', 'src/data/korean/course.json') === fs.readFileSync('src/data/korean/course.json', 'utf8'), 'карточка в курсе не тронута, если менять нечего');
+  ok(await page.isDisabled('[data-pub]'), 'повторно опубликовать нечего');
+  // вторая публикация подряд в той же вкладке: без ложного «файл изменился»
+  await page.click('.am-steps button:has-text("Текст")');
+  await page.fill(tr0, 'Здравствуйте!');
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  ok(readAt('main', L1) === orig1.replace(`"ru": "${was}"`, '"ru": "Здравствуйте!"'), 'вторая публикация подряд проходит');
+
+  // отмена правок и списки
+  await page.click('.am-steps button:has-text("Текст")');
+  const n0 = await page.$$eval('.am-f-list > .am-items > .am-item', (x) => x.length);
+  await page.click('.am-f-list > .am-add');
+  ok((await page.$$eval('.am-f-list > .am-items > .am-item', (x) => x.length)) === n0 + 1, 'добавление строки');
+  await page.click('[data-undo]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForTimeout(200);
+  ok((await page.$$eval('.am-f-list > .am-items > .am-item', (x) => x.length)) === n0 && (await note()).includes('Всё сохранено'), '«Отменить» возвращает сохранённую версию');
+
+  // конфликт: файл поменяли на GitHub, пока он был открыт
+  const L2 = 'src/data/korean/lessons/lesson-02.json';
+  await openLesson('lessons', 'lesson-02');
+  await page.fill('.am-f-loc input >> nth=0', 'Урок 2. Семья (правка)');
+  commitDirect('main', { [L2]: readAt('main', L2).replace('"number": 2', '"number": 2 ') }, 'правка в другом месте');
+  const external = readAt('main', L2);
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('dialog.am-dialog[open]')?.textContent.includes('изменился'), null, { timeout: 8000 });
+  ok(readAt('main', L2) === external, 'конфликт: чужая правка не затёрта, ничего не записано');
+  await page.click('dialog.am-dialog button[value=no]');
+  ok((await page.inputValue('.am-f-loc input >> nth=0')) === 'Урок 2. Семья (правка)', 'конфликт: ваши правки остались на экране');
+  await page.click('[data-undo]');
+  await page.click('dialog.am-dialog button[value=yes]');
+
+  // черновик, который уже был (урок 3)
+  await openLesson('lessons', 'lesson-03');
+  ok((await page.inputValue('.am-f-locTxt textarea >> nth=0')).startsWith('ЧЕРНОВИК: '), 'существующий черновик открывается вместо версии с сайта');
+  await page.click('[data-dropdraft]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-banner]')?.hidden);
+  ok(!repo.refs.has('admin/korean-lessons-lesson-03') && !(await page.inputValue('.am-f-locTxt textarea >> nth=0')).startsWith('ЧЕРНОВИК'), '«Удалить черновик» возвращает версию с сайта');
+
+  // английский перевод
+  await page.click('[data-lang=en]');
+  ok((await page.inputValue('.am-f-loc input >> nth=0')).length > 0 && (await page.textContent('.am-f-loc .am-lang')) === 'EN', 'вкладка EN показывает английский текст');
+
+  // новый урок
+  await page.goto(SITE + '/admin/#/lessons');
+  await page.waitForSelector('[data-new]');
+  await page.click('[data-new]');
+  await page.fill('dialog.am-dialog input', 'Погода');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForSelector('.am-steps button', { timeout: 10000 });
+  const L7 = 'src/data/korean/lessons/lesson-07.json';
+  const new7 = readAt('main', L7) && JSON.parse(readAt('main', L7));
+  ok(new7 && new7.status === 'draft' && new7.title.ru === 'Урок 7. Погода' && page.url().includes('lesson-07'), 'новый урок 7 создан черновиком и открыт');
+  await page.fill('.am-f-loc input >> nth=0', 'Урок 7. Погода и времена года');
+  await page.check('[data-status]', { force: true });
+  await page.click('[data-pub]');
+  await page.click('dialog.am-dialog button[value=yes]');
+  await page.waitForFunction(() => document.querySelector('[data-note]')?.textContent.includes('На сайте эта же версия'), null, { timeout: 8000 });
+  const course = JSON.parse(readAt('main', 'src/data/korean/course.json'));
+  const t7 = course.topics.find((t) => t.number === 7);
+  ok(JSON.parse(readAt('main', L7)).status === 'ready' && t7 && t7.lesson === 'lesson-7' && t7.status === 'ready', 'публикация урока 7 включает его карточку в программе курса');
+  ok(errs2.length === 0, 'редактор: нет ошибок JavaScript' + (errs2.length ? ': ' + errs2.join('; ') : ''));
+  await ctx.close();
+
+  // телефон: редактор
+  ctx = await newCtx({ viewport: { width: 390, height: 844 }, deviceScaleFactor: SHOTS ? 3 : 1, isMobile: true, hasTouch: true });
+  page = await ctx.newPage();
+  await page.addInitScript(() => { try { localStorage.setItem('uniling_admin_token', 'gho_TEST'); localStorage.setItem('lvc_theme', 'light'); } catch { /* about:blank */ } });
+  await openLesson('lessons', 'lesson-01');
+  await page.click('.am-steps button:has-text("Текст")');
+  await page.fill('.am-f-list .am-item >> nth=1 >> .am-f-loc input', 'Меня зовут Ли Вэй!');
+  ok(!(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth + 1)), 'телефон: редактор без горизонтальной прокрутки');
+  await page.waitForTimeout(300);
+  await shot(page, '8-mobile-editor');
+  await page.click('[data-prevbtn]');
+  await page.waitForTimeout(400);
+  ok(await page.isVisible('.am-prev-b'), 'телефон: предпросмотр открывается кнопкой');
+  await shot(page, '9-mobile-preview');
   await ctx.close();
 } catch (e) {
   console.error(e); fails++;
