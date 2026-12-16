@@ -1,0 +1,97 @@
+---
+// Выжимка блока на одном листе A4: все слова, таблица грамматики и ключевые фразы. Печать или «Сохранить как PDF».
+import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { type Review } from '../lib/data';
+
+interface Props { lang: Lang; review: Review; mode: 'via' | 'learn' }
+const { lang, review: r, mode } = Astro.props;
+const via = mode === 'via';
+const base = (via ? 'via-chinese' : 'learn') + '/korean';
+const t = useT(lang);
+const A = (o: any) => loc(o, lang);
+const info = langInfo(lang);
+const title = `${A(r.title)} · ${t('site')}`;
+---
+<!doctype html>
+<html lang={info.html}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{title}</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4; margin: 9mm; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 8.2pt/1.24 "Noto Sans", system-ui, sans-serif; color: #14212b; background: #eef3f2; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 12px auto; padding: 9mm; background: #fff; box-shadow: 0 4px 30px rgba(0, 0, 0, .12); }
+    .ko { font-family: "Noto Sans KR", sans-serif; }
+    .tc { font-family: "Noto Serif TC", serif; color: #6a7a85; }
+    header { display: flex; align-items: baseline; gap: 10px; border-bottom: 2px solid #2bb3a3; padding-bottom: 3mm; margin-bottom: 3mm; }
+    header h1 { font-size: 15pt; margin: 0; }
+    header .brand { margin-left: auto; font-weight: 700; color: #2bb3a3; }
+    h2 { font-size: 9pt; margin: 2.4mm 0 1.2mm; color: #1d7f74; text-transform: uppercase; letter-spacing: .04em; }
+    .words { columns: 4; column-gap: 4mm; }
+    .w { break-inside: avoid; display: flex; gap: 4px; align-items: baseline; padding: .2mm 0; border-bottom: 1px dotted #d5dfdd; }
+    .w .k { font-weight: 700; font-size: 9.6pt; }
+    .w .m { color: #3f4d57; flex: 1; text-align: right; }
+    .w .n { color: #9aa7ae; font-size: 7pt; }
+    .lh { break-inside: avoid; font-weight: 700; color: #1d7f74; margin-top: 1mm; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: .4mm 1.5mm; border-bottom: 1px solid #e3eae8; vertical-align: top; }
+    th { font-size: 7.6pt; color: #6a7a85; font-weight: 700; }
+    td.k { font-weight: 700; white-space: nowrap; }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 6mm; }
+    .ph { display: flex; gap: 6px; }
+    .ph b { color: #1d7f74; }
+    footer { margin-top: 3mm; color: #9aa7ae; font-size: 7pt; display: flex; justify-content: space-between; }
+    .bar { position: sticky; top: 0; display: flex; gap: 10px; align-items: center; justify-content: center; padding: 10px; background: #14212b; color: #fff; font: 15px system-ui, sans-serif; }
+    .bar a, .bar button { color: #fff; background: #2bb3a3; border: 0; border-radius: 10px; padding: 9px 16px; font: 700 15px system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+    .bar a { background: transparent; border: 1px solid rgba(255, 255, 255, .4); }
+    .bar small { opacity: .75; }
+    @media print {
+      body { background: #fff; }
+      .bar { display: none; }
+      .sheet { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+    }
+    @media screen and (max-width: 820px) { .sheet { width: auto; margin: 0; } .words { columns: 2; } .cols { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <a href={href(lang, `${base}/${r.slug}`)}>← {t('x6_back')}</a>
+    <button type="button" onclick="window.print()">🖨 {t('x6_print_b')}</button>
+    <small>{t('x6_print_h')}</small>
+  </div>
+  <main class="sheet">
+    <header><h1>{A(r.title)}</h1><span>{t('lesson_n')} {r.lessons[0]?.number}–{r.lessons[r.lessons.length - 1]?.number} · {r.words.length} {t('words_n')}</span><span class="brand">UniLing</span></header>
+
+    <h2>{A(r.blockTitles.gram)}</h2>
+    <table>
+      <thead><tr><th>{t('x6_tbl_pat')}</th><th>{t('x6_tbl_mean')}</th><th>{t('x6_tbl_ex')}</th>{via && <th>中文</th>}<th>#</th></tr></thead>
+      <tbody>{r.grammarTable.map((g) => <tr><td class="k ko">{g.pattern}</td><td>{A(g.meaning)}</td><td class="ko">{g.example}</td>{via && <td>{g.zh}</td>}<td>{g.lesson}</td></tr>)}</tbody>
+    </table>
+
+    <h2>{A(r.blockTitles.words)}</h2>
+    <div class="words">
+      {r.lessons.map((l) => (
+        <>
+          <div class="lh">{l.number}. {A(l.title).replace(/^[^.]*\.\s*/, '').replace(/^第\d+课\s*·\s*/, '')}</div>
+          {l.words.map((w: any) => (
+            <div class="w"><span class="k ko">{w.ko}</span>{via && w.trad && <span class="tc">{w.trad}</span>}<span class="m">{A(w.meaning)}</span></div>
+          ))}
+        </>
+      ))}
+    </div>
+
+    <h2>{A(r.blockTitles.self)}</h2>
+    <div class="cols">
+      {r.selfcheck.map((c) => <div class="ph"><b>{c.lesson}</b><span class="ko">{c.say}</span></div>)}
+    </div>
+    <footer><span>{t('site')} · {t('slogan')}</span><span>{t('w_sched')}: +1 · +3 · +7 · +14 · +30</span></footer>
+  </main>
+</body>
+</html>

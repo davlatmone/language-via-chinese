@@ -928,3 +928,52 @@ dialog.rv::backdrop{background:rgba(15,20,40,.45);backdrop-filter:blur(3px)}
  .ls-row.locked{grid-template-columns:34px auto 1fr auto}
 }
 .pg-empty[hidden],.pg-grid[hidden]{display:none}
+
+/* ---------- уроки 2–5: повторение прошлого урока, подсказки, режим без китайского ---------- */
+.via-n{background:color-mix(in srgb,var(--brand) 10%,var(--card));border-left:4px solid var(--brand);border-radius:0 12px 12px 0;padding:10px 14px;margin:8px 0 12px}
+.fhint{color:var(--mute);font-size:14px}
+.rvq .rvp{font-size:18px}
+.rvq .opt.ko,.opt.ts-ko{font-size:19px;text-align:left}
+.pb.pm{font-size:16px;line-height:1.25;padding:6px 8px}
+
+/* ---------- урок-выжимка ---------- */
+.rvh{background:linear-gradient(135deg,#1d7f74,#2bb3a3 55%,#5fd0c2)}
+.rvh p{color:#e6fbf7}
+.rv-map{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.rv-map>li>a{display:flex;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;height:100%}
+.rv-map>li>a:hover{border-color:var(--brand)}
+.rm-n{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:#fff;font-weight:800}
+.rm-ko{font-family:var(--ko);color:var(--mute)}
+.rm-b ul{margin:6px 0;padding-left:1.1em;font-size:14px;color:var(--mute)}
+.rm-b small{color:var(--brand2);font-weight:700}
+.rc-card{text-align:center;padding:18px 10px;border-radius:18px;background:var(--soft)}
+.rc-l{display:block;color:var(--mute);font-size:14px;margin-bottom:6px}
+.rc-q{font-size:28px;font-weight:800;line-height:1.2}
+.rc-hz{font-size:30px;margin-top:6px}
+.rc-hint{color:var(--mute);margin:8px 0 4px}
+.rc-a{display:flex;gap:10px;align-items:center;justify-content:center;font:700 44px var(--ko);margin-top:6px}
+.rc-r{color:var(--mute)}
+.rc-big{font-size:24px;font-weight:800;margin:0 0 10px}
+.rv-list summary{cursor:pointer;font-size:17px}
+.rv-scroll{overflow-x:auto}
+.rv-tbl{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.rv-tbl th,.rv-tbl td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.rv-tbl th{color:var(--mute);font-size:14px}
+.rv-tbl .k{font:700 18px var(--ko);white-space:nowrap}
+.rv-tbl .ex{font-family:var(--ko)}
+.rv-tbl .hzc{font-family:var(--tc);color:var(--mute)}
+.rv-tbl .ln{color:var(--mute);font-size:14px;text-align:right}
+.rv-g{min-width:560px;background:var(--card);border-radius:14px}
+.ts-res p{margin:0 0 8px}
+.ts-err{padding-left:1.3em;display:grid;gap:10px}
+.ts-err .bad{color:var(--bad)}.ts-err .ok{color:var(--ok)}
+.ts-err small{color:var(--mute)}
+.rv-self{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.rv-self li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.rv-self label{display:flex;gap:10px;flex:1;cursor:pointer}
+.rv-self input{width:22px;height:22px;accent-color:var(--brand);flex:none;margin-top:2px}
+.rv-self .say-l{display:block;font-family:var(--ko);color:var(--mute)}
+.rv-self .ln{color:var(--mute);text-decoration:none;font-weight:700}
+.clk.sm{font-size:26px;margin-left:6px}
+.rv-sres{margin-left:auto;color:var(--brand2)}
+.rv-end{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}

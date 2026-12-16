@@ -2,7 +2,7 @@
 // «Мой прогресс»: всё считается в браузере из localStorage (и облака, если вход настроен).
 import Base from '../../layouts/Base.astro';
 import { useT, ui, loc, href, langPaths, type Lang } from '../../lib/i18n';
-import { koreanLessons, koreanCourse } from '../../lib/data';
+import { koreanLessons, koreanCourse, courseItem } from '../../lib/data';
 import { avatar } from '../../lib/art';
 
 export const getStaticPaths = langPaths;
@@ -14,7 +14,7 @@ const data = {
   lang,
   ui: Object.fromEntries(keys.map((k) => [k, t(k)])),
   course: koreanCourse.topics.map((tp: any) => {
-    const l = tp.lesson ? koreanLessons.find((x) => x.slug === tp.lesson) : undefined;
+    const l = tp.lesson ? courseItem(tp.lesson) : undefined;
     return {
       n: tp.number, ko: tp.ko, title: loc(tp.title, lang), ready: !!(l && tp.status === 'ready'),
       ...(l ? { id: l.id, url: href(lang, `${BASE}/${l.slug}`), blocks: l.blocks.length, hasGram: l.blocks.some((b) => b.id === 'gram') } : {}),

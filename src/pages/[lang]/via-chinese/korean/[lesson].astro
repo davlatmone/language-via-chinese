@@ -1,13 +1,16 @@
 ---
 import LessonPage from '../../../../views/LessonPage.astro';
+import ReviewPage from '../../../../views/ReviewPage.astro';
 import { LANG_CODES, type Lang } from '../../../../lib/i18n';
-import { koreanLessons, type Lesson } from '../../../../lib/data';
+import { koreanLessons, koreanReviews, type Lesson, type Review } from '../../../../lib/data';
 
 export function getStaticPaths() {
-  return LANG_CODES.flatMap((lang) =>
-    koreanLessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
-  );
+  return LANG_CODES.flatMap((lang) => [
+    ...koreanLessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
+    ...koreanReviews.filter((r) => r.status === 'ready').map((review) => ({ params: { lang, lesson: review.slug }, props: { review } })),
+  ]);
 }
-const { lesson } = Astro.props as { lesson: Lesson };
+const { lesson, review } = Astro.props as { lesson?: Lesson; review?: Review };
+const lang = Astro.params.lang as Lang;
 ---
-<LessonPage lang={Astro.params.lang as Lang} lesson={lesson} mode="via" />
+{review ? <ReviewPage lang={lang} review={review} mode="via" /> : <LessonPage lang={lang} lesson={lesson!} mode="via" />}

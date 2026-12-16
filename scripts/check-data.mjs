@@ -12,6 +12,24 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
   L.words.forEach((w, i) => { need(w.ko && w.rom, `${f} words[${i}]: нет ko/rom`); loc(w.meaning, `${f} words[${i}] ${w.ko}`); });
   (L.text || []).forEach((x, i) => loc(x.tr, `${f} text[${i}]`));
   (L.dialogue?.lines || []).forEach((x, i) => { need(L.dialogue.speakers[x.speaker], `${f} dialogue[${i}]: неизвестный герой ${x.speaker}`); loc(x.tr, `${f} dialogue[${i}]`); });
+  (L.review || []).forEach((x, i) => { loc(x.prompt, `${f} review[${i}]`); need(x.options.includes(x.answer), `${f} review[${i}]: ответа нет среди вариантов`); });
+  (L.grammar?.exercise || []).forEach((x, i) => { need(x.options.includes(x.answer) && x.question.includes('__'), `${f} exercise[${i}]: ответ/пропуск`); loc(x.why, `${f} exercise[${i}] why`); });
+  (L.grammar?.sections || []).forEach((s, i) => { loc(s.title, `${f} grammar[${i}] title`); loc(s.body, `${f} grammar[${i}] body`); (s.rules || []).forEach((k) => need(L.grammar.rules[k], `${f} grammar[${i}]: нет правила ${k}`)); (s.compare || []).forEach((k) => need(L.grammar.compare[k], `${f} grammar[${i}]: нет сравнения ${k}`)); });
+  (L.soundQuiz || []).forEach((x, i) => need(x.options.includes(x.answer), `${f} soundQuiz[${i}]: ответа нет среди вариантов`));
   console.log(`${f}: ${L.words.length} слов, ${(L.text || []).length} фраз текста, ${(L.dialogue?.lines || []).length} реплик`);
+}
+// выжимки блоков
+const rdir = 'src/data/korean/reviews';
+for (const f of fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsWith('.json')) : []) {
+  const R = JSON.parse(fs.readFileSync(`${rdir}/${f}`, 'utf8'));
+  for (const k of ['id', 'slug', 'number', 'title', 'blocks', 'grammarTable', 'text', 'dialogue', 'test', 'selfcheck']) need(R[k] !== undefined, `${f}: нет поля ${k}`);
+  loc(R.title, `${f} title`);
+  R.blocks.forEach((b) => { loc(R.blockIntro?.[b.id], `${f} blockIntro.${b.id}`); });
+  R.grammarTable.forEach((g, i) => loc(g.meaning, `${f} grammarTable[${i}]`));
+  R.text.forEach((x, i) => loc(x.tr, `${f} text[${i}]`));
+  R.dialogue.lines.forEach((x, i) => { need(R.dialogue.speakers[x.speaker], `${f} dialogue[${i}]: герой`); loc(x.tr, `${f} dialogue[${i}]`); });
+  R.test.forEach((q, i) => { loc(q.prompt, `${f} test[${i}]`); loc(q.why, `${f} test[${i}] why`); need(q.options.length >= 2 && new Set(q.options.map((o) => JSON.stringify(o))).size === q.options.length, `${f} test[${i}]: варианты`); });
+  R.selfcheck.forEach((c, i) => loc(c.can, `${f} selfcheck[${i}]`));
+  console.log(`${f}: тест ${R.test.length} вопросов, текст ${R.text.length}, диалог ${R.dialogue.lines.length}`);
 }
 if (errors) { console.error(`Ошибок: ${errors}`); process.exit(1); } else console.log('✓ Данные в порядке');

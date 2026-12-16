@@ -29,7 +29,7 @@
     {
       "number": 2,
       "hz": "家族",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Семья",
         "en": "Family",
@@ -37,12 +37,13 @@
         "uz": "Oila",
         "tg": "Оила"
       },
-      "ko": "가족"
+      "ko": "가족",
+      "lesson": "lesson-2"
     },
     {
       "number": 3,
       "hz": "數字",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Числа и время",
         "en": "Numbers and time",
@@ -50,12 +51,13 @@
         "uz": "Sonlar va vaqt",
         "tg": "Рақамҳо ва вақт"
       },
-      "ko": "숫자"
+      "ko": "숫자",
+      "lesson": "lesson-3"
     },
     {
       "number": 4,
       "hz": "都市",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Город и места",
         "en": "Around town",
@@ -63,12 +65,13 @@
         "uz": "Shahar",
         "tg": "Шаҳр"
       },
-      "ko": "도시"
+      "ko": "도시",
+      "lesson": "lesson-4"
     },
     {
       "number": 5,
-      "hz": "飮食",
-      "status": "soon",
+      "hz": "飲食",
+      "status": "ready",
       "title": {
         "ru": "Еда и кафе",
         "en": "Food and cafés",
@@ -76,20 +79,23 @@
         "uz": "Ovqat",
         "tg": "Хӯрок"
       },
-      "ko": "음식"
+      "ko": "음식",
+      "lesson": "lesson-5"
     },
     {
       "number": 6,
-      "hz": "學校",
-      "status": "soon",
+      "hz": "復習",
+      "status": "ready",
       "title": {
-        "ru": "Учёба и работа",
-        "en": "Study and work",
-        "zh": "学习与工作",
-        "uz": "Oʻqish va ish",
-        "tg": "Таҳсил ва кор"
+        "ru": "Выжимка блока 1",
+        "en": "Unit 1 review",
+        "zh": "第一单元总复习",
+        "uz": "1-blok xulosasi",
+        "tg": "Хулосаи блоки 1"
       },
-      "ko": "공부와 일"
+      "ko": "복습",
+      "lesson": "lesson-6",
+      "kind": "review"
     }
   ]
 }

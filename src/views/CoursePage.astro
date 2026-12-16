@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
-import { koreanCourse, lessonBySlug, totalMinutes } from '../lib/data';
+import { koreanCourse, courseItem, totalMinutes } from '../lib/data';
 
 interface Props { lang: Lang; mode: 'via' | 'learn' }
 const { lang, mode } = Astro.props;
@@ -11,7 +11,7 @@ const t = useT(lang);
 // заголовок по режиму: через китайский — название курса, обычный — «с нуля»
 const title = mode === 'via' ? loc(koreanCourse.title, lang) : t('learn_title');
 const topics = koreanCourse.topics.map((tp: any) => {
-  const lesson = tp.lesson ? lessonBySlug(tp.lesson) : undefined;
+  const lesson = tp.lesson ? courseItem(tp.lesson) : undefined;
   return { ...tp, lesson, name: lesson ? loc(lesson.title, lang) : `${t('lesson_n')} ${tp.number}. ${loc(tp.title, lang)}` };
 });
 const n = koreanCourse.topics.length;
@@ -60,7 +60,7 @@ const rest = n - shown.length;
           <span class="hz">{tp.hz}</span>
           <b style="font-size:20px">{tp.name}</b>
           <span>{loc(tp.lesson.subtitle, lang)}</span>
-          <span class="meta" data-progress={tp.lesson.id}>{totalMinutes(tp.lesson, false)}–{totalMinutes(tp.lesson)} {t('min')} · {tp.lesson.words.length} {t('words_n')}</span>
+          <span class="meta" data-progress={tp.lesson.id}>{totalMinutes(tp.lesson, false) === totalMinutes(tp.lesson) ? '' : totalMinutes(tp.lesson, false) + '–'}{totalMinutes(tp.lesson)} {t('min')} · {tp.lesson.words.length} {t('words_n')}</span>
           <span class="pbar"><i data-progress-bar={tp.lesson.id} style="width:0%"></i></span>
         </a>
       ) : (

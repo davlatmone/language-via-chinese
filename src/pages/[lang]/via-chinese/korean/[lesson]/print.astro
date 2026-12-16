@@ -1,0 +1,11 @@
+---
+import PrintSheet from '../../../../../views/PrintSheet.astro';
+import { LANG_CODES, type Lang } from '../../../../../lib/i18n';
+import { koreanReviews, type Review } from '../../../../../lib/data';
+
+export function getStaticPaths() {
+  return LANG_CODES.flatMap((lang) => koreanReviews.filter((r) => r.status === 'ready').map((review) => ({ params: { lang, lesson: review.slug }, props: { review } })));
+}
+const { review } = Astro.props as { review: Review };
+---
+<PrintSheet lang={Astro.params.lang as Lang} review={review} mode="via" />
