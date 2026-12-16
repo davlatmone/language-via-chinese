@@ -1,6 +1,6 @@
 # Админка Decap CMS. ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ: правьте scripts/cms-config.mjs и запускайте npm run cms:config.
 # Схема полей совпадает с JSON-файлами сайта, поэтому сохранение без правок ничего не меняет (проверка: npm run test:cms).
-# Вход через GitHub идёт через /api/auth (worker/index.js), адрес сайта подставляет admin/index.html.
+# Вход через GitHub идёт через /api/auth (worker/index.js), адрес сайта подставляет admin/decap/index.html.
 
 # Поля строк интерфейса (одинаковые для всех языков)
 x-strings: &strings

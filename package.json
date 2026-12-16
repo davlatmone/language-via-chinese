@@ -14,7 +14,8 @@
     "fmt:data": "node scripts/fmt-data.mjs",
     "cms:config": "node scripts/cms-config.mjs",
     "test:auth": "node scripts/test-auth.mjs",
-    "test:cms": "node scripts/test-cms.mjs"
+    "test:cms": "node scripts/test-cms.mjs",
+    "test:admin": "node scripts/test-admin.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.1",
