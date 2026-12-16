@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
-import Share from '../components/Share.astro';
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { koreanCourse, lessonBySlug, totalMinutes } from '../lib/data';
 
@@ -36,7 +35,6 @@ const rest = n - shown.length;
           ? <a class="cb line" href={href(lang, 'learn/korean')}>{t('mode_learn')}</a>
           : <a class="cb line" href={href(lang, 'via-chinese/korean')}>✨ {t('via_t')}</a>}
       </div>
-      <Share lang={lang} text={t('share_site') + title} onColor label={false} />
     </div>
     <div class="cmap" aria-label={t('map_t')}>
       <b class="cmap-t">{t('map_t')}</b>
