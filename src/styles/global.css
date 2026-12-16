@@ -1118,3 +1118,62 @@ html.theme-vt::view-transition-new(root){animation:420ms var(--ease-io) both m-f
 .tcard.soon .tcta .btn{--b-bg:rgba(255,255,255,.28);--b-fg:#fff;opacity:1;filter:none}
 .tcta .tnote{font-size:13px;opacity:.9}
 @media(max-width:520px){.tcard:not(.soon) .tcta .btn:not(.txt){width:100%}}
+
+/* =========================================================================
+   «Почему это работает» на главной (вариант Б): 5 цветных карточек,
+   в каждой — мини-интерфейс из настоящего урока, заголовок и одна фраза
+   ========================================================================= */
+.why5{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.wy{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px 18px 20px;border-radius:var(--r-card);color:#fff;
+ background:linear-gradient(150deg,var(--c1),var(--c2));box-shadow:0 10px 24px color-mix(in srgb,var(--c2) 28%,transparent);overflow:hidden;
+ transition:transform var(--d-2) var(--ease-out),box-shadow var(--d-2) var(--ease-out)}
+.wy::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);pointer-events:none}
+.wy:hover{transform:var(--lift);box-shadow:0 16px 32px color-mix(in srgb,var(--c2) 38%,transparent)}
+:root[data-theme=dark] .wy{background:linear-gradient(150deg,color-mix(in srgb,var(--c1) 82%,#10132a),color-mix(in srgb,var(--c2) 78%,#10132a));box-shadow:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .wy{background:linear-gradient(150deg,color-mix(in srgb,var(--c1) 82%,#10132a),color-mix(in srgb,var(--c2) 78%,#10132a));box-shadow:none}}
+.wy h3{font:800 18px/1.2 "Noto Sans",system-ui,sans-serif;letter-spacing:-.01em;margin:4px 0 0;text-wrap:balance;hyphens:manual}
+.wy p{margin:0;font:400 15px/1.45 "Noto Sans",system-ui,sans-serif;color:rgba(255,255,255,.92);text-wrap:pretty}
+.wy-art{height:118px;margin:0 -4px 6px;border-radius:14px;background:rgba(255,255,255,.14);display:grid;place-items:center;padding:10px}
+/* 1. даты повторений */
+.wy-days{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.wy-days span{padding:5px 10px;border-radius:999px;font:700 13px/1.2 "Noto Sans",system-ui,sans-serif;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);white-space:nowrap}
+.wy-days span.on{background:#fff;color:var(--c2);border-color:#fff;transform:scale(1.08);box-shadow:0 4px 10px rgba(0,0,0,.15)}
+/* 2. карточки слов */
+.wy-cards{display:flex;gap:10px}
+.wy-cards span{display:grid;place-items:center;width:58px;height:74px;border-radius:12px;background:#fff;color:#141a2b;font-size:34px;box-shadow:0 6px 14px rgba(0,0,0,.16)}
+.wy-cards span:first-child{transform:rotate(-6deg)}
+.wy-cards .q{transform:rotate(5deg);background:rgba(255,255,255,.22);color:#fff;border:2px dashed rgba(255,255,255,.7);box-shadow:none;font:800 32px "Noto Sans",system-ui,sans-serif}
+/* 3. диалог героев */
+.wy-chat{display:grid;gap:6px;width:100%}
+.wy-msg{display:flex;align-items:center;gap:6px}
+.wy-msg.r{justify-content:flex-end}
+.wy-msg>span{flex:none;width:34px;height:34px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #fff}
+.wy-msg .av{width:100%;height:100%;display:block}
+.wy-msg b{padding:6px 10px;border-radius:14px 14px 14px 4px;background:#fff;color:#141a2b;font:700 14px/1.2 var(--ko);white-space:nowrap}
+.wy-msg.r b{border-radius:14px 14px 4px 14px;background:color-mix(in srgb,#fff 25%,var(--c2));color:#fff}
+/* 4. блоки урока */
+.wy-blocks{display:grid;gap:8px;width:100%;text-align:center}
+.wy-bar{display:flex;gap:4px}
+.wy-bar i{height:12px;border-radius:999px;background:rgba(255,255,255,.28)}
+.wy-bar i.dn{background:#fff}
+.wy-bar i.cur{background:linear-gradient(90deg,#fff 55%,rgba(255,255,255,.4) 55%)}
+.wy-blocks small{font:700 13px/1.2 "Noto Sans",system-ui,sans-serif;opacity:.95}
+/* 5. мост 中 → 한 */
+.wy-bridge{display:flex;align-items:center;gap:10px}
+.wy-bridge span{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:#fff;color:#141a2b;font-size:30px;font-weight:700;box-shadow:0 6px 14px rgba(0,0,0,.16)}
+.wy-bridge span.ko{color:var(--c2)}
+.wy-bridge i{font-style:normal;font-weight:800;font-size:22px}
+@supports (animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){.wy{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
+}
+@media(prefers-reduced-motion:reduce){.wy,.wy:hover{transition:none;transform:none}}
+@media(max-width:1099px){
+ .why5{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .wy{grid-column:span 2}
+ .wy:nth-child(4),.wy:nth-child(5){grid-column:span 3}
+}
+@media(max-width:639px){
+ .why5{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:16px -20px 0;padding:4px 20px 14px;scrollbar-width:none}
+ .why5::-webkit-scrollbar{display:none}
+ .wy{flex:0 0 76%;scroll-snap-align:start;scroll-margin-left:20px}
+}

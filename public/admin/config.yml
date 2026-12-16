@@ -359,6 +359,12 @@ x-strings: &strings
     hint: "RU: 60 минут: разминка, слова, текст, повторение, отдых, диалог, закреплен…"
     required: false
   - { name: m5_t, label: m5_t, widget: string, hint: "RU: Родной язык как опора", required: false }
+  - { name: why1_s, label: why1_s, widget: string, hint: "RU: Слово вернётся ровно тогда, когда начнёт забываться.", required: false }
+  - { name: why2_s, label: why2_s, widget: string, hint: "RU: Сначала вспомните сами, потом проверьте себя.", required: false }
+  - { name: why3_s, label: why3_s, widget: string, hint: "RU: Новые слова сразу звучат в диалоге героев.", required: false }
+  - { name: why4_s, label: why4_s, widget: string, hint: "RU: Короткие блоки по 5–15 минут без перегруза.", required: false }
+  - { name: why5_s, label: why5_s, widget: string, hint: "RU: Объяснения на вашем языке, а китайский ускоряет.", required: false }
+  - { name: day_s, label: day_s, widget: string, hint: "RU: д", required: false }
   - name: m5_p
     label: m5_p
     widget: text
