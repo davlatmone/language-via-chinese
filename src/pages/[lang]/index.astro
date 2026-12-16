@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Ad from '../../components/Ad.astro';
 import Share from '../../components/Share.astro';
-import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
+import { LANGS, useT, href, langPaths, langInfo, type Lang } from '../../lib/i18n';
 import { koreanLessons } from '../../lib/data';
 import { TARGETS, VIA_EXAMPLES } from '../../lib/targets';
 import { scene } from '../../lib/art';
@@ -13,6 +13,9 @@ const t = useT(lang);
 const l1 = koreanLessons[0];
 const VIA = 'via-chinese/korean';
 const LEARN = 'learn/korean';
+const cur = langInfo(lang);
+// заголовок: слово между * выделяется акцентным цветом
+const heroH = String(t('hero_h')).split('*');
 // плавающие плитки: одно и то же слово из 漢字 в разных языках
 const floating = [
   { h: '學生', k: '학생', c: 'ko', x: 0, y: 6, r: -7 },
@@ -30,26 +33,25 @@ const principles = [
 ---
 <Base lang={lang} title={t('site')} description={t('s_hero_p')} nav="home">
   <section class="hero3">
-    <div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="orb o3" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-txt">
-        <span class="badge">{t('slogan')}</span>
-        <h1>{t('s_hero_t')}</h1>
+        <span class="kicker">{t('kicker')}</span>
+        <h1>{heroH.map((part, i) => (i % 2 ? <em>{part}</em> : part))}</h1>
         <p>{t('s_hero_p')}</p>
-        <div class="speak" role="group" aria-labelledby="speakT">
-          <b id="speakT">{t('speak_t')}</b>
-          <div class="speak-row">
-            {LANGS.map((l) => (
-              <a href={href(l.code)} data-l={l.code} lang={l.html} class={'sp-chip' + (l.code === lang ? ' on' : '')} aria-current={l.code === lang ? 'true' : undefined} style={`--lc:${l.color}`}>
-                <img src={`/flags/${l.flag}.svg`} width="22" height="16" alt="" /><span>{l.name}</span>
-              </a>
-            ))}
-          </div>
-          <small>{t('speak_p')}</small>
+        <div class="hbtns">
+          <a class="hb main" href="#learn">{t('cta_learn')} →</a>
+          <a class="hb line" href={href(lang, VIA)}>✨ {t('via_t')}</a>
         </div>
-        <div class="btns">
-          <a class="btn y big" href="#learn">{t('learn_t')} ↓</a>
-          <a class="btn g" href={href(lang, VIA + '/' + l1.slug)}>✨ {t('via_cta')}</a>
+        <div class="slang">
+          <span>{t('site_lang')}</span>
+          <details class="sdd">
+            <summary><img src={`/flags/${cur.flag}.svg`} width="20" height="15" alt="" /><b>{cur.name}</b><svg class="chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></summary>
+            <ul>
+              {LANGS.map((l) => (
+                <li><a href={href(l.code)} data-l={l.code} lang={l.html} class={l.code === lang ? 'on' : undefined} aria-current={l.code === lang ? 'true' : undefined}><img src={`/flags/${l.flag}.svg`} width="20" height="15" alt="" /><span>{l.name}</span></a></li>
+              ))}
+            </ul>
+          </details>
         </div>
       </div>
       <div class="stage">
@@ -162,5 +164,9 @@ const principles = [
   renderMyProgress();
   window.addEventListener('lvc:synced', renderMyProgress);
   // карточки-перевёртыши: нажатие переворачивает (наведение — в CSS)
+  // выпадающий выбор языка на первом экране закрывается по клику снаружи и Esc
+  const sdd = document.querySelector<HTMLDetailsElement>('.sdd');
+  document.addEventListener('click', (e) => { if (sdd?.open && !sdd.contains(e.target as Node)) sdd.open = false; });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && sdd?.open) sdd.open = false; });
   document.querySelectorAll<HTMLButtonElement>('.flip').forEach((b) => b.addEventListener('click', () => b.classList.toggle('on')));
 </script>
