@@ -302,7 +302,7 @@
       "lesson": 9
     },
     {
-      "pattern": "{num} 분 · 시간 걸려요",
+      "pattern": "N분 · N시간 걸려요",
       "meaning": {
         "ru": "занимает (время)",
         "en": "it takes (time)",
