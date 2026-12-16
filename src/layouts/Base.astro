@@ -70,11 +70,9 @@ const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
       </ul>
     </details>
     <button class="ibtn theme-top" id="themeBtn" type="button" data-theme-toggle aria-label={t('theme')} title={t('theme')}><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.2A8.5 8.5 0 1 1 10.8 3a6.6 6.6 0 0 0 10.2 10.2z" fill="currentColor"/></svg></button>
-    {authOn && (
-      <a href={href(lang, 'account')} id="accLink" class={'ibtn prof' + (nav === 'account' ? ' on' : '')} aria-label={t('nav_account')} title={t('nav_account')} data-in={t('acc_me')} data-out={t('nav_account')}>
-        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </a>
-    )}
+    <a href={href(lang, 'account')} id="accLink" hidden={!authOn} class={'ibtn prof' + (nav === 'account' ? ' on' : '')} aria-label={t('nav_account')} title={t('nav_account')} data-in={t('acc_me')} data-out={t('nav_account')}>
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 20.5c1.4-3.6 4.4-5.5 8-5.5s6.6 1.9 8 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
   </div></header>
   <nav class="bbar" aria-label={t('menu')}>
     {[
@@ -115,10 +113,12 @@ const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
     document.addEventListener('click', (e) => { if (dd?.open && !dd.contains(e.target as Node)) dd.open = false; });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && dd?.open) { dd.open = false; dd.querySelector('summary')?.focus(); } });
     try { localStorage.setItem('lvc_lang', document.documentElement.dataset.lang || ''); } catch (e) {}
-    if (import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY) {
-      import('../scripts/sync').then(({ initSync }) => initSync());
+    // Вход: ключи из сборки или из переменных воркера (/api/config); без них значок входа скрыт.
+    {
       import('../lib/supabase').then(async ({ supabase }) => {
-        const sb = supabase(); const a = document.getElementById('accLink'); if (!sb || !a) return;
+        const sb = await supabase(); const a = document.getElementById('accLink'); if (!sb || !a) return;
+        a.hidden = false;
+        import('../scripts/sync').then(({ initSync }) => initSync());
         const set = (on: boolean) => { const l = on ? a.dataset.in || '' : a.dataset.out || ''; a.setAttribute('aria-label', l); a.title = l; a.classList.toggle('in', on); };
         const { data } = await sb.auth.getSession(); set(!!data.session);
         sb.auth.onAuthStateChange((_e, s) => set(!!s));

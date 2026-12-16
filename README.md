@@ -129,7 +129,12 @@ npm run deploy
    Client ID и Client Secret вставьте туда же в Supabase и включите провайдер.
 6. **Ключи.** Project Settings → API Keys: скопируйте Project URL и **publishable** ключ (`sb_publishable_…`;
    в старых проектах — `anon` public). **Secret / service_role ключ никуда не вставляйте**: сайту он не нужен.
-7. **Переменные в Cloudflare.** Workers & Pages → проект → Settings → Build → Variables and secrets
+7. **Переменные в Cloudflare.** Подходит любой из двух разделов:
+   - **Settings → Variables and Secrets** (переменные воркера): работают сразу после сохранения, без пересборки —
+     сайт берёт их через `/api/config`;
+   - или Settings → Build → Variables and secrets (переменные сборки), тогда нужна пересборка.
+
+   Подробнее про второй вариант: Workers & Pages → проект → Settings → Build → Variables and secrets
    (переменные **сборки**, тип Text; в Settings → Variables and Secrets воркера они не работают, потому что
    ключи нужны при `npm run build`, а не во время работы воркера). Если сайт выкладывается командой
    `npm run deploy` со своего компьютера, вместо этого положите их в файл `.env`:
