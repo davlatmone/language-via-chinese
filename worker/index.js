@@ -8,6 +8,11 @@
  *   GITHUB_CLIENT_ID      — Client ID из GitHub OAuth App (тип Secret)
  *   GITHUB_CLIENT_SECRET  — Client secret из GitHub OAuth App (тип Secret)
  *   ALLOWED_GITHUB_USERS  — кому можно входить, логины через запятую (задано в wrangler.jsonc)
+ *
+ * /api/config   — публичные настройки входа учеников (Supabase), если их нет в сборке сайта:
+ *   PUBLIC_SUPABASE_URL       — https://<проект>.supabase.co (тип Text)
+ *   PUBLIC_SUPABASE_ANON_KEY  — publishable / anon ключ (тип Text или Secret; он всё равно публичный)
+ *   PUBLIC_AUTH_METHODS       — способы входа через запятую: password, email, google (по умолчанию password)
  * Секретов в коде нет.
  */
 
@@ -17,12 +22,23 @@ const SCOPES = new Set(['repo', 'public_repo']);
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === '/api/config' || url.pathname === '/api/config/') return config(env);
     if (url.pathname === '/api/auth' || url.pathname === '/api/auth/') return auth(request, env, url);
     if (url.pathname === '/api/callback' || url.pathname === '/api/callback/') return callback(request, env, url);
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);
   },
 };
+
+// Только публичные значения: адрес проекта и publishable-ключ (их и так видит браузер). Service role сюда не попадает.
+function config(env) {
+  const url = (env.PUBLIC_SUPABASE_URL || '').trim();
+  const key = (env.PUBLIC_SUPABASE_ANON_KEY || '').trim();
+  const body = url && key ? { url, key, methods: (env.PUBLIC_AUTH_METHODS || 'password').trim() } : {};
+  return new Response(JSON.stringify(body), {
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' },
+  });
+}
 
 function auth(request, env, url) {
   if (!env.GITHUB_CLIENT_ID || !env.GITHUB_CLIENT_SECRET) {

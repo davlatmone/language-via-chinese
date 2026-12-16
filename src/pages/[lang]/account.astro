@@ -9,9 +9,9 @@ import { LANGS, useT, href, langPaths, type Lang } from '../../lib/i18n';
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
-const authOn = Boolean(import.meta.env.PUBLIC_SUPABASE_URL && import.meta.env.PUBLIC_SUPABASE_ANON_KEY);
 // Способы входа задаются переменной сборки PUBLIC_AUTH_METHODS через запятую: password, email, google.
 // По умолчанию только password (логин и пароль). Пример для запуска: PUBLIC_AUTH_METHODS=password,email,google
+// Если ключей нет при сборке, страница берёт их и список способов у воркера (/api/config).
 const methods = new Set((import.meta.env.PUBLIC_AUTH_METHODS || 'password').split(',').map((m: string) => m.trim()));
 const natives = ['Русский', 'English', '中文', 'Oʻzbekcha', 'Тоҷикӣ', '한국어', 'Қазақша', 'Кыргызча', 'Türkmençe', 'Українська'];
 const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_err', 'acc_bad', 'prof_saved', 'prof_need', 'prof_cleared', 'del_confirm', 'del_done', 'del_btn'].map((k) => [k, t(k)]));
@@ -19,15 +19,13 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
 <Base lang={lang} title={t('acc_t')} path="account" nav="account" noindex>
   <PageHead tone="page" title={t('acc_t')} sub={t('acc_p')} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('acc_t') }]} />
   <div class="wrap acc-wrap" id="acc" data-lang={lang} data-msgs={JSON.stringify(msgs)}>
-    {!authOn ? (
-      <div class="panel"><p style="margin:0">{t('acc_off')}</p></div>
-    ) : (
-      <>
-        <div id="accLoading" class="panel" aria-busy="true">…</div>
+    <div id="accOff" class="panel" hidden><p style="margin:0">{t('acc_off')}</p></div>
+    <div id="accLoading" class="panel" aria-busy="true">…</div>
 
         <section id="signedOut" class="panel" hidden>
           <p class="sub">{t('acc_local')}</p>
-          {methods.has('password') && (
+          <div class="am" data-m="password" hidden={!methods.has('password')}>
+            <p class="or"><span>{t('acc_or')}</span></p>
             <form id="passForm" class="eform pform">
               <label for="login">{t('acc_login')}</label>
               <input class="tin" id="login" name="login" required autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="user1" />
@@ -35,21 +33,21 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
               <input class="tin" id="pass" name="pass" type="password" required minlength="6" autocomplete="current-password" />
               <button class="btn" type="submit">{t('acc_signin')}</button>
             </form>
-          )}
-          {methods.has('password') && (methods.has('google') || methods.has('email')) && <p class="or"><span>{t('acc_or')}</span></p>}
-          {methods.has('google') && (
+          </div>
+          <div class="am" data-m="google" hidden={!methods.has('google')}>
+            <p class="or"><span>{t('acc_or')}</span></p>
             <button class="btn sec gbtn" id="googleBtn" type="button">
-              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
-              {t('acc_google')}
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.6z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23.5z"/><path fill="#FBBC05" d="M5.6 14.2a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4z"/><path fill="#EA4335" d="M12 5c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.8l3.8 3C6.5 7 9 5 12 5z"/></svg>
+            {t('acc_google')}
             </button>
-          )}
-          {methods.has('google') && methods.has('email') && <p class="or"><span>{t('acc_or')}</span></p>}
-          {methods.has('email') && (
+          </div>
+          <div class="am" data-m="email" hidden={!methods.has('email')}>
+            <p class="or"><span>{t('acc_or')}</span></p>
             <form id="emailForm" class="eform">
               <label for="email">{t('acc_email')}</label>
               <div class="erow"><input class="tin" id="email" type="email" required autocomplete="email" placeholder="name@example.com" /><button class="btn" type="submit">{t('acc_send')}</button></div>
             </form>
-          )}
+          </div>
           <p class="fb" id="outMsg" role="status"></p>
         </section>
 
@@ -85,16 +83,13 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
             <p class="fb" id="delMsg" role="status"></p>
           </div>
         </section>
-      </>
-    )}
   </div>
   <section class="band"><div class="wrap">
     <ShareStudio lang={lang} lesson={firstViaLesson} path={`via-chinese/korean/${firstViaLesson.slug}`} />
   </div></section>
 </Base>
-{authOn && (
-  <script>
-    import { supabase } from '../../lib/supabase';
+<script>
+    import { supabase, authConfig } from '../../lib/supabase';
     import { syncAll } from '../../scripts/sync';
 
     const root = document.getElementById('acc')!;
@@ -102,7 +97,17 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
     const lang = root.dataset.lang!;
     const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
     const msg = (id: string, text: string, ok = true) => { const e = $(id); e.textContent = text; e.className = 'fb ' + (ok ? 'ok' : 'bad'); };
-    const sb = supabase()!;
+    const cfg = await authConfig();
+    const sbx = cfg ? await supabase() : null;
+    if (!cfg || !sbx) { $('accLoading').hidden = true; $('accOff').hidden = false; await new Promise(() => {}); }
+    // показать только включённые способы входа; «или» — только между ними
+    const sb = sbx!;
+    let first = true;
+    document.querySelectorAll<HTMLElement>('.am').forEach((el) => {
+      el.hidden = !cfg!.methods.includes(el.dataset.m || '');
+      const or = el.querySelector<HTMLElement>('.or'); if (or) or.hidden = el.hidden || first;
+      if (!el.hidden) first = false;
+    });
     const back = location.origin + location.pathname;
     const FIELDS = ['display_name', 'country', 'native_language', 'ui_language'];
 
@@ -178,4 +183,3 @@ const msgs = Object.fromEntries(['acc_sent', 'acc_syncing', 'acc_synced', 'acc_e
     sb.auth.onAuthStateChange(() => show());
     show();
   </script>
-)}

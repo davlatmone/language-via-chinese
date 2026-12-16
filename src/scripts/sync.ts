@@ -30,7 +30,7 @@ let busy: Promise<void> | null = null;
 export const syncAll = (): Promise<void> => {
   if (busy) return busy;
   busy = (async () => {
-    const sb = supabase(); if (!sb) return;
+    const sb = await supabase(); if (!sb) return;
     const { data: { session } } = await sb.auth.getSession(); if (!session) return;
     const uid = session.user.id;
     const [{ data: rows, error: e1 }, { data: days, error: e2 }, st] = await Promise.all([
@@ -75,7 +75,7 @@ export const queuePush = () => { clearTimeout(timer); timer = setTimeout(() => {
 
 /** Подключается на всех страницах: при входе — синхронизация, при изменении прогресса — отправка. */
 export const initSync = async () => {
-  const sb = supabase(); if (!sb) return;
+  const sb = await supabase(); if (!sb) return;
   window.addEventListener('lvc:progress', queuePush);
   const { data: { session } } = await sb.auth.getSession();
   if (session) syncAll().catch(() => {});
