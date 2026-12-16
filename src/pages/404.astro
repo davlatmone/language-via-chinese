@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { useT, href, LANGS } from '../lib/i18n';
+const lang = 'ru';
+const t = useT(lang);
+---
+<Base lang={lang} title={t('nf_t')} noindex>
+  <section class="nf"><div class="wrap">
+    <div class="big">없어요</div>
+    <h1>{t('nf_t')}</h1>
+    <p>{t('nf_p')}</p>
+    <div class="btns" style="justify-content:center">{LANGS.map((l) => <a class="btn o" href={href(l.code)}>{l.name}</a>)}</div>
+  </div></section>
+</Base>

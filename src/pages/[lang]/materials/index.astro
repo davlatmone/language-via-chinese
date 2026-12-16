@@ -1,0 +1,53 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Ad from '../../../components/Ad.astro';
+import { useT, loc, href, langPaths, type Lang } from '../../../lib/i18n';
+import materials from '../../../data/materials.json';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const items = materials.items as any[];
+const free = items.filter((m) => m.type === 'free');
+const paid = items.filter((m) => m.type === 'paid');
+---
+<Base lang={lang} title={t('m_t')} description={t('m_p')} path="materials" nav="materials">
+  <section class="page-head"><div class="wrap"><h1>{t('m_t')}</h1><p>{t('m_p')}</p></div></section>
+  <section class="band"><div class="wrap">
+    <h2>{t('m_free')}</h2>
+    <div class="mats">
+      {free.map((m) => (
+        <article class="mat">
+          <span class="tag">{t('m_free')}</span>
+          <h3>{loc(m.title, lang)}</h3>
+          <span class="fmt">{m.format}</span>
+          <p>{loc(m.description, lang)}</p>
+          <div class="btns">
+            {m.file ? <a class="btn a" href={m.file} download>{t('m_dl')}</a> : <a class="btn a" href={href(lang, m.page)}>{t('m_open')}</a>}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div></section>
+  <Ad lang={lang} />
+  <section class="band alt"><div class="wrap">
+    <h2>{t('m_paid')}</h2>
+    <p style="color:var(--mute);margin:0">{t('m_pay_note')}</p>
+    <div class="mats">
+      {paid.map((m) => (
+        <article class="mat paid">
+          <span class="tag">{t('m_paid')}</span>
+          <h3>{loc(m.title, lang)}</h3>
+          <span class="fmt">{m.format}</span>
+          <p>{loc(m.description, lang)}</p>
+          {m.price && <span class="price">{m.price}</span>}
+          <div class="btns">
+            {m.payUrl
+              ? <a class="btn y" href={m.payUrl} target="_blank" rel="noopener">{t('m_buy')}</a>
+              : <span class="btn o" aria-disabled="true">{t('m_soon')}</span>}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div></section>
+</Base>

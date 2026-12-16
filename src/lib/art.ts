@@ -1,0 +1,53 @@
+/** Иллюстрации: постоянные герои 김민준 (M) и 리웨이 (W). Векторные SVG-строки. */
+type Who = 'M' | 'W';
+const PERS: Record<Who, { shirt: string; hair: string; hc: string; glasses?: boolean; extra: string }> = {
+  M: {
+    shirt: '#1d4ea0',
+    hair: 'M-38 -2 Q-42 -48 0 -47 Q40 -48 38 -4 Q32 -28 8 -28 Q-12 -24 -30 -16 Z',
+    hc: '#1c1c22',
+    extra: '<path d="M-15 50 L0 66 L15 50Z" fill="#fff"/><path d="M-5 62 L5 62 L8 96 L0 106 L-8 96Z" fill="#d8402f"/>',
+  },
+  W: {
+    shirt: '#d8402f',
+    hair: 'M-39 6 Q-47 -50 2 -48 Q46 -47 39 6 Q37 -14 28 -22 Q12 -10 -12 -20 Q-28 -14 -39 6Z',
+    hc: '#2d2420',
+    glasses: true,
+    extra: '<path d="M-24 52 Q0 70 24 52" stroke="#a82d21" stroke-width="5" fill="none"/><path d="M-8 60 v28 M8 60 v28" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+  },
+};
+
+export const person = (id: Who) => {
+  const p = PERS[id];
+  return `<path d="M-62 130 Q-62 54 0 52 Q62 54 62 130Z" fill="${p.shirt}"/>${p.extra}
+<rect x="-11" y="28" width="22" height="28" rx="8" fill="#e2b08c"/><ellipse cx="-36" cy="4" rx="7" ry="10" fill="#f1c6a2"/><ellipse cx="36" cy="4" rx="7" ry="10" fill="#f1c6a2"/>
+<ellipse cx="0" cy="0" rx="36" ry="41" fill="#f1c6a2"/><path d="${p.hair}" fill="${p.hc}"/>
+<circle cx="-13" cy="5" r="3.8" fill="#1c1c22"/><circle cx="13" cy="5" r="3.8" fill="#1c1c22"/>
+<path d="M-20 -7 h12 M8 -7 h12" stroke="${p.hc}" stroke-width="3" stroke-linecap="round"/>
+<circle cx="-22" cy="17" r="6" fill="#f08f7f" opacity=".45"/><circle cx="22" cy="17" r="6" fill="#f08f7f" opacity=".45"/>
+<path d="M-9 19 Q0 27 9 19" stroke="#8a3b2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+${p.glasses ? '<g fill="none" stroke="#1c1c22" stroke-width="2.5"><circle cx="-13" cy="5" r="10"/><circle cx="13" cy="5" r="10"/><path d="M-3 5h6"/></g>' : ''}`;
+};
+
+export const avatar = (id: Who) =>
+  `<svg class="av" viewBox="-60 -62 120 120" aria-hidden="true"><rect x="-60" y="-62" width="120" height="120" fill="${id === 'M' ? '#dfe8fb' : '#fde3df'}"/>${person(id)}</svg>`;
+
+const bubble = (x: number, y: number, w: number, txt: string, tail: number, fill: string, col: string) =>
+  `<g transform="translate(${x} ${y})"><rect width="${w}" height="54" rx="18" fill="${fill}"/><path d="M${tail} 52 l14 0 l-10 16z" fill="${fill}"/><text x="${w / 2}" y="36" text-anchor="middle" font-family="Noto Sans KR,sans-serif" font-weight="700" font-size="24" fill="${col}">${txt}</text></g>`;
+
+const tile = (x: number, y: number, h: string, k: string, r: number) =>
+  `<g transform="translate(${x} ${y}) rotate(${r})"><rect width="92" height="52" rx="12" fill="#fff" stroke="#e3e6ee"/><text x="22" y="36" text-anchor="middle" font-family="Noto Serif TC,serif" font-size="26" fill="#141a2b">${h}</text><text x="48" y="34" font-size="14" fill="#9aa4bb">→</text><text x="74" y="36" text-anchor="middle" font-family="Noto Sans KR,sans-serif" font-weight="700" font-size="24" fill="#1d4ea0">${k}</text></g>`;
+
+/** Сцена знакомства: Минджун и Ли Вэй. h — высота (300 или 420). */
+export const scene = (h: number, label = 'Minjun and Li Wei') => `<svg class="scene" viewBox="0 0 560 ${h}" role="img" aria-label="${label}">
+<defs><clipPath id="cp${h}"><rect width="560" height="${h}" rx="22"/></clipPath></defs><g clip-path="url(#cp${h})">
+<rect width="560" height="${h}" fill="#f4f1ea"/>
+<circle cx="452" cy="96" r="70" fill="#f5b82e"/>
+<path d="M0 ${h - 150} Q90 ${h - 230} 180 ${h - 170} T360 ${h - 190} T560 ${h - 160} V${h} H0Z" fill="#c9d8f2"/>
+<path d="M0 ${h - 110} Q120 ${h - 170} 250 ${h - 120} T560 ${h - 130} V${h} H0Z" fill="#9db7e6"/>
+<g fill="none" stroke="#d8402f" stroke-width="3" opacity=".25"><path d="M30 40 q20 -20 40 0 t40 0"/><path d="M30 60 q20 -20 40 0 t40 0"/></g>
+${h >= 400 ? tile(36, 96, '國', '국', -6) + tile(214, 40, '學', '학', 4) + tile(236, 180, '人', '인', -3) : ''}
+<g transform="translate(160 ${h - 130}) scale(1.55)">${person('M')}</g>
+<g transform="translate(400 ${h - 128}) scale(1.55)">${person('W')}</g>
+${bubble(40, Math.max(16, h - 330), 190, '안녕하세요!', 120, '#1d4ea0', '#fff')}
+${bubble(290, Math.max(36, h - 310), 230, '만나서 반가워요', 120, '#ffffff', '#d8402f')}
+</g></svg>`;

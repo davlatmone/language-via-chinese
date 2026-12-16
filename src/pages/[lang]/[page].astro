@@ -1,0 +1,33 @@
+---
+// Текстовые страницы из Markdown: src/content/pages/<язык>/<страница>.md
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+import { useT, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  const mods = import.meta.glob<any>('../../content/pages/*/*.md', { eager: true });
+  return Object.entries(mods).map(([file, mod]) => {
+    const [, lang, page] = file.match(/pages\/(\w+)\/([\w-]+)\.md$/)!;
+    return { params: { lang, page }, props: { mod } };
+  });
+}
+const lang = Astro.params.lang as Lang;
+const page = Astro.params.page as string;
+const { mod } = Astro.props;
+const { Content, frontmatter } = mod;
+const t = useT(lang);
+const nav = (['about', 'privacy', 'contacts'].includes(page) ? page : undefined) as any;
+---
+<Base lang={lang} title={frontmatter.title} description={frontmatter.description} path={page} nav={nav}>
+  <section class="page-head"><div class="wrap"><h1 style="margin:0">{frontmatter.title}</h1></div></section>
+  <div class="wrap"><article class="prose">
+    <Content />
+    {page === 'contacts' && (
+      <div class="panel">
+        <p style="margin:0"><b>{t('contact_email')}:</b> <a href={`mailto:${site.email}`}>{site.email}</a></p>
+        {site.telegram && <p style="margin:8px 0 0"><b>{t('contact_tg')}:</b> <a href={`https://t.me/${site.telegram.replace(/^@/, '')}`}>{site.telegram}</a></p>}
+      </div>
+    )}
+    {frontmatter.updated && <p style="color:var(--mute);font-size:14px;margin-top:30px">{String(frontmatter.updated instanceof Date ? frontmatter.updated.toISOString().slice(0, 10) : frontmatter.updated)}</p>}
+  </article></div>
+</Base>

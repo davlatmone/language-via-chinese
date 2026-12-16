@@ -1,0 +1,90 @@
+{
+  "items": [
+    {
+      "id": "korean-lesson-1-anki",
+      "type": "free",
+      "course": "korean",
+      "format": "CSV · Anki",
+      "file": "/files/korean-lesson-1-anki.csv",
+      "title": {
+        "ru": "Слова урока 1 для Anki",
+        "en": "Lesson 1 words for Anki",
+        "zh": "第1课单词（Anki 导入）",
+        "uz": "1-dars soʻzlari Anki uchun",
+        "tg": "Калимаҳои дарси 1 барои Anki"
+      },
+      "description": {
+        "ru": "19 слов: хангыль, латиница, иероглифы (繁/简), пиньинь и перевод. Импорт в Anki: Файл → Импорт, разделитель — точка с запятой.",
+        "en": "19 words: Hangul, romanization, characters (繁/简), pinyin and meaning. Import into Anki via File → Import, separator: semicolon.",
+        "zh": "19个单词：韩文、罗马字、汉字（繁/简）、拼音和释义。在 Anki 中选择“文件 → 导入”，分隔符为分号。",
+        "uz": "19 soʻz: hangul, lotincha, iyerogliflar, pinyin va tarjima. Anki: File → Import.",
+        "tg": "19 калима: хангул, лотинӣ, иероглифҳо, пинйин ва тарҷума. Anki: File → Import."
+      }
+    },
+    {
+      "id": "korean-lesson-1-cards",
+      "type": "free",
+      "course": "korean",
+      "format": "PDF · A4",
+      "page": "materials/korean-lesson-1-cards/",
+      "title": {
+        "ru": "Карточки урока 1 для печати",
+        "en": "Printable lesson 1 cards",
+        "zh": "第1课单词卡（打印版）",
+        "uz": "1-dars kartochkalari (chop etish)",
+        "tg": "Кортҳои дарси 1 барои чоп"
+      },
+      "description": {
+        "ru": "Откройте страницу и сохраните как PDF через «Печать». Спереди иероглифы, сзади хангыль и перевод.",
+        "en": "Open the page and save it as PDF with Print. Characters on the front, Hangul and meaning on the back.",
+        "zh": "打开页面，用“打印”另存为 PDF。正面汉字，背面韩文和释义。",
+        "uz": "Sahifani oching va «Chop etish» orqali PDF sifatida saqlang.",
+        "tg": "Саҳифаро кушоед ва тавассути «Чоп» ҳамчун PDF нигоҳ доред."
+      }
+    },
+    {
+      "id": "korean-workbook-1-6",
+      "type": "paid",
+      "course": "korean",
+      "format": "PDF",
+      "price": "5 USD",
+      "payUrl": "",
+      "title": {
+        "ru": "Рабочая тетрадь: уроки 1–6",
+        "en": "Workbook: lessons 1–6",
+        "zh": "练习册：第1–6课",
+        "uz": "Ish daftari: 1–6-darslar",
+        "tg": "Дафтари корӣ: дарсҳои 1–6"
+      },
+      "description": {
+        "ru": "Упражнения, прописи хангыля, ключи к тестам и словарь 한자어 по темам курса.",
+        "en": "Exercises, Hangul writing practice, answer keys and a 한자어 glossary for the course topics.",
+        "zh": "练习题、韩文书写练习、答案和按主题整理的汉字词表。",
+        "uz": "Mashqlar, hangul yozuvi, javoblar va 한자어 lugʻati.",
+        "tg": "Машқҳо, навиштани хангул, ҷавобҳо ва луғати 한자어."
+      }
+    },
+    {
+      "id": "korean-hanja-500",
+      "type": "paid",
+      "course": "korean",
+      "format": "PDF + Anki",
+      "price": "3 USD",
+      "payUrl": "",
+      "title": {
+        "ru": "500 корейских слов из китайского",
+        "en": "500 Korean words from Chinese",
+        "zh": "500个韩语汉字词",
+        "uz": "Xitoy tilidan kelgan 500 koreys soʻzi",
+        "tg": "500 калимаи кореягӣ аз чинӣ"
+      },
+      "description": {
+        "ru": "Словарь 한자어 с правилами чтения, ложными друзьями ⚠ и колодой Anki.",
+        "en": "A 한자어 glossary with reading rules, false friends ⚠ and an Anki deck.",
+        "zh": "汉字词词表，附读音规律、⚠“假朋友”和 Anki 卡组。",
+        "uz": "Oʻqish qoidalari va Anki kartochkalari bilan 한자어 lugʻati.",
+        "tg": "Луғати 한자어 бо қоидаҳои хониш ва кортҳои Anki."
+      }
+    }
+  ]
+}

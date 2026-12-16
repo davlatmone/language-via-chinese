@@ -1,0 +1,66 @@
+# Decap CMS — заготовка. Данные сайта лежат в файлах репозитория, админка правит их через GitHub.
+backend:
+  name: github
+  repo: davlatmone/language-via-chinese
+  branch: main
+  # base_url: https://<ваш-oauth-прокси>   # нужен для входа через GitHub, см. README
+publish_mode: editorial_workflow
+media_folder: public/files
+public_folder: /files
+locale: ru
+
+i18n:
+  structure: multiple_folders
+  locales: [ru, en, zh, uz, tg]
+  default_locale: ru
+
+collections:
+  - name: pages
+    label: Страницы
+    folder: src/content/pages
+    create: false
+    i18n: true
+    fields:
+      - { name: title, label: Заголовок, widget: string, i18n: true }
+      - { name: description, label: Описание, widget: string, i18n: true }
+      - { name: updated, label: Обновлено, widget: datetime, required: false, i18n: duplicate }
+      - { name: body, label: Текст, widget: markdown, i18n: true }
+
+  - name: settings
+    label: Настройки
+    files:
+      - name: site
+        label: Сайт
+        file: src/data/site.json
+        fields:
+          - { name: name, label: Название, widget: string }
+          - { name: logo, label: Логотип (текст), widget: string }
+          - { name: email, label: Почта для связи, widget: string }
+          - { name: telegram, label: Telegram, widget: string, required: false }
+          - name: adsense
+            label: AdSense
+            widget: object
+            fields:
+              - { name: enabled, label: Включить, widget: boolean }
+              - { name: client, label: ID клиента (ca-pub-…), widget: string }
+      - name: materials
+        label: Материалы
+        file: src/data/materials.json
+        fields:
+          - name: items
+            label: Материалы
+            widget: list
+            fields:
+              - { name: id, label: ID, widget: string }
+              - { name: type, label: Тип, widget: select, options: [free, paid] }
+              - { name: course, label: Курс, widget: string }
+              - { name: format, label: Формат, widget: string }
+              - { name: file, label: Файл (для бесплатных), widget: file, required: false }
+              - { name: price, label: Цена, widget: string, required: false }
+              - { name: payUrl, label: Платёжная ссылка, widget: string, required: false }
+              - &l10n { name: title, label: Название, widget: object, fields: [{ name: ru, widget: string }, { name: en, widget: string }, { name: zh, widget: string }, { name: uz, widget: string, required: false }, { name: tg, widget: string, required: false }] }
+              - { <<: *l10n, name: description, label: Описание }
+
+  # Уроки (src/data/korean/lessons/*.json) пока правятся в файлах напрямую: в схеме урока много вложенных
+  # блоков (грамматика, диалог, упражнения), и неполная схема в Decap может стереть поля при сохранении.
+  # Полную коллекцию для уроков добавим следующим шагом.

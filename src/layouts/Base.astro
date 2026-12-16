@@ -1,0 +1,98 @@
+---
+import '../styles/global.css';
+import { LANGS, langInfo, useT, href, type Lang } from '../lib/i18n';
+import site from '../data/site.json';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  /** путь без языка, например 'korean/lesson-1' — для переключателя языка и hreflang */
+  path?: string;
+  nav?: 'home' | 'course' | 'materials' | 'about' | 'contacts' | 'privacy';
+  noindex?: boolean;
+}
+const { lang, title, description, path = '', nav, noindex } = Astro.props;
+const t = useT(lang);
+const info = langInfo(lang);
+const fullTitle = title === t('site') ? title : `${title} · ${t('site')}`;
+const abs = (p: string) => (Astro.site ? new URL(p, Astro.site).href : p);
+const links = [
+  ['home', href(lang), t('home')],
+  ['course', href(lang, 'korean'), t('nav_course')],
+  ['materials', href(lang, 'materials'), t('nav_materials')],
+  ['about', href(lang, 'about'), t('nav_about')],
+  ['contacts', href(lang, 'contacts'), t('nav_contacts')],
+];
+---
+<!doctype html>
+<html lang={info.html} data-lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{fullTitle}</title>
+  {description && <meta name="description" content={description} />}
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta name="theme-color" content={info.color} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {Astro.site && <link rel="canonical" href={abs(href(lang, path))} />}
+  {LANGS.map((l) => <link rel="alternate" hreflang={l.html} href={abs(href(l.code, path))} />)}
+  <link rel="alternate" hreflang="x-default" href={abs('/')} />
+  <meta property="og:title" content={fullTitle} />
+  {description && <meta property="og:description" content={description} />}
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+KR:wght@400;700;900&family=Noto+Serif+SC:wght@600&family=Noto+Serif+TC:wght@600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet" />
+  <script is:inline>
+    try { var th = localStorage.getItem('lvc_theme'); if (th) document.documentElement.dataset.theme = th; } catch (e) {}
+  </script>
+  {site.adsense.enabled && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsense.client}`} crossorigin="anonymous"></script>}
+  <slot name="head" />
+</head>
+<body>
+  <a class="skip" href="#main">{t('skip')}</a>
+  <header class="top"><div class="wrap">
+    <a class="logo" href={href(lang)}><i>{site.logo}</i><span>{t('site')}</span></a>
+    <label class="lsel"><span class="dot" aria-hidden="true"></span>
+      <select class="sel" id="langSel" aria-label={t('lang_label')}>
+        {LANGS.map((l) => <option value={href(l.code, path)} data-l={l.code} selected={l.code === lang}>{l.name}</option>)}
+      </select>
+    </label>
+    <button class="ibtn" id="themeBtn" type="button" aria-label={t('theme')} title={t('theme')}><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13.2A8.5 8.5 0 1 1 10.8 3a6.6 6.6 0 0 0 10.2 10.2z" fill="currentColor"/></svg></button>
+    <nav class="nav" aria-label={t('menu')}>
+      {links.map(([id, url, label]) => <a href={url} class={nav === id ? 'on' : undefined} aria-current={nav === id ? 'page' : undefined}>{label}</a>)}
+    </nav>
+  </div></header>
+  <div id="draftBar">{info.draft && <div class="draft">{t('draft')}</div>}</div>
+  <main id="main"><slot /></main>
+  <footer><div class="wrap">
+    <p style="margin:0 0 6px"><b>{site.logo} · {t('site')}</b></p>
+    <p style="margin:0">{t('foot')}</p>
+    <ul class="fnav">
+      <li><a href={href(lang, 'about')}>{t('nav_about')}</a></li>
+      <li><a href={href(lang, 'materials')}>{t('nav_materials')}</a></li>
+      <li><a href={href(lang, 'privacy')}>{t('nav_privacy')}</a></li>
+      <li><a href={href(lang, 'contacts')}>{t('nav_contacts')}</a></li>
+    </ul>
+    <p style="margin:14px 0 0;opacity:.7">© {new Date().getFullYear()} {site.name}</p>
+  </div></footer>
+  <slot name="after" />
+  <script>
+    const sel = document.getElementById('langSel') as HTMLSelectElement | null;
+    sel?.addEventListener('change', () => {
+      const opt = sel.selectedOptions[0];
+      try { localStorage.setItem('lvc_lang', opt.dataset.l || ''); } catch (e) {}
+      location.href = sel.value + location.hash;
+    });
+    try { localStorage.setItem('lvc_lang', document.documentElement.dataset.lang || ''); } catch (e) {}
+    document.getElementById('themeBtn')?.addEventListener('click', () => {
+      const root = document.documentElement;
+      const cur = root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      const nx = cur === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = nx;
+      try { localStorage.setItem('lvc_theme', nx); } catch (e) {}
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+# Language via Chinese
+
+Учебный сайт «языки через китайский». Первый курс: **корейский для тех, кто знает китайский**.
+Статический сайт на [Astro](https://astro.build), хостинг на Cloudflare (Workers static assets или Pages).
+
+## Команды
+
+| Команда | Что делает |
+|---|---|
+| `npm install` | установить зависимости (нужен Node.js 22.12+) |
+| `npm run dev` | локальный сервер разработки, http://localhost:4321 |
+| `npm run build` | сборка в папку `dist/` |
+| `npm run preview` | посмотреть собранный сайт |
+| `npm run check:data` | проверить JSON уроков (поля и переводы ru/en/zh) |
+| `npm run cf:dev` | собрать и запустить локально через Wrangler, как на Cloudflare |
+| `npm run deploy` | собрать и выложить на Cloudflare (`wrangler deploy`) |
+
+## Структура
+
+```
+src/
+  data/
+    site.json                 название, почта, Telegram, настройки AdSense
+    materials.json            бесплатные и платные материалы
+    korean/course.json        список тем курса (готовые и «скоро»)
+    korean/lessons/*.json     уроки: слова, грамматика, текст, диалог, упражнения
+  content/pages/<язык>/*.md   О проекте, Политика конфиденциальности, Контакты
+  i18n/<язык>.json            строки интерфейса (ru, en, zh полные; uz, tg черновые)
+  pages/                      маршруты: /, /<язык>/, /<язык>/korean/, /<язык>/korean/lesson-1/ …
+  scripts/lesson.ts           интерактив урока: карточки, тесты, пары, таймер, озвучка, прогресс
+  lib/art.ts                  SVG-иллюстрации героев 김민준 и 리웨이
+public/admin/                 заготовка админки Decap CMS
+wrangler.jsonc                настройки Cloudflare Workers
+```
+
+### Языки
+
+Адреса `/ru/`, `/en/`, `/zh/`, `/uz/`, `/tg/`. Корень `/` отправляет на язык браузера (или на язык,
+выбранный раньше). У каждого языка свой цвет (`src/lib/i18n.ts` и `src/styles/global.css`).
+Для uz и tg показывается плашка «черновой перевод»: убрать её можно, сняв `draft: true` в `src/lib/i18n.ts`.
+
+### Как добавить урок
+
+1. Скопируйте `src/data/korean/lessons/lesson-01.json` в `lesson-02.json`, поменяйте `id`, `slug`, `number` и содержимое.
+2. В `src/data/korean/course.json` у темы 2 поставьте `"status": "ready"` и `"lesson": "lesson-2"`.
+3. `npm run check:data && npm run build`.
+
+Переводы хранятся объектами `{ "ru": …, "en": …, "zh": …, "uz": …, "tg": … }`; если перевода нет, показывается английский.
+Прогресс ученика хранится в `localStorage` браузера (ключи `lvc_*`).
+
+## Деплой на Cloudflare
+
+### Вариант 1. Workers (static assets), рекомендуется
+
+```bash
+npx wrangler login
+npm run deploy
+```
+
+В панели Cloudflare можно подключить репозиторий: **Workers & Pages → Create → Import a repository**,
+команда сборки `npm run build`, команда деплоя `npx wrangler deploy`. Настройки в `wrangler.jsonc`:
+файлы из `./dist`, своя страница 404.
+
+### Вариант 2. Cloudflare Pages
+
+**Workers & Pages → Create → Pages → Connect to Git**, затем:
+
+- Framework preset: Astro
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Переменная окружения `NODE_VERSION` = `22`
+
+### Свой домен
+
+В настройках проекта Cloudflare: **Custom domains → Add**. После этого задайте переменную сборки
+`SITE_URL=https://ваш-домен` — появятся canonical и hreflang с полными адресами.
+
+## Реклама (AdSense)
+
+Сейчас на страницах стоят заглушки. После одобрения сайта в AdSense:
+1. В `src/data/site.json` поставьте `adsense.enabled: true` и свой `client` (`ca-pub-…`).
+2. В `src/components/Ad.astro` и местах вызова `<Ad slot="…">` укажите id рекламных блоков.
+3. Добавьте `public/ads.txt` со строкой из кабинета AdSense.
+4. Для посетителей из ЕС и Великобритании нужен баннер согласия (в AdSense есть готовый).
+
+## Платные материалы
+
+Магазина нет: у платного материала в `src/data/materials.json` есть поле `payUrl` — ссылка на платёжную
+страницу внешнего сервиса (Visa, Mastercard, Google Pay, Apple Pay). Пока `payUrl` пустой, кнопка показывает «Скоро в продаже».
+Цены и названия платных материалов сейчас примерные. Перед подключением проверьте, может ли выбранный сервис
+выплачивать деньги в вашу страну.
+
+## Админка (Decap CMS)
+
+Заготовка лежит в `public/admin/` (страница `/admin/`). Она правит страницы, настройки сайта и материалы через GitHub.
+Чтобы вход заработал, нужен OAuth-прокси для GitHub (например, отдельный Cloudflare Worker) и его адрес в
+`backend.base_url` файла `public/admin/config.yml`. Уроки пока правятся прямо в JSON-файлах.
+
+## Что ещё не сделано
+
+- Уроки 2–6 (в программе отмечены «скоро»).
+- Карта сайта (sitemap) после выбора домена.
+- Проверка узбекских и таджикских переводов носителями.
+- Политика конфиденциальности — черновик, перед запуском рекламы и продаж её стоит показать юристу.

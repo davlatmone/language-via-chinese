@@ -1,0 +1,215 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Ad from '../../../components/Ad.astro';
+import { LANG_CODES, useT, ui, loc, href, langInfo, type Lang } from '../../../lib/i18n';
+import { koreanLessons, koreanCourse, totalMinutes, type Lesson } from '../../../lib/data';
+import { scene, avatar } from '../../../lib/art';
+import { hzOf } from '../../../lib/hz';
+import en from '../../../i18n/en.json';
+
+export function getStaticPaths() {
+  return LANG_CODES.flatMap((lang) =>
+    koreanLessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
+  );
+}
+const lang = Astro.params.lang as Lang;
+const { lesson } = Astro.props as { lesson: Lesson };
+const t = useT(lang);
+const A = (o: any) => loc(o, lang);
+const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
+const bTitle = (id: string) => (lesson.blockTitles?.[id] ? A(lesson.blockTitles[id]) : t('b_' + id));
+const short = (id: string) => String(bTitle(id)).split(':')[0];
+const SPK = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const g = lesson.grammar;
+const sp = lesson.dialogue.speakers;
+const ready = koreanCourse.topics.filter((x: any) => x.status === 'ready' && x.lesson);
+const idx = ready.findIndex((x: any) => x.lesson === lesson.slug);
+const next = ready[idx + 1] as any;
+const pageTitle = A(lesson.title);
+// данные для интерактивных упражнений (клиентский скрипт)
+const payload = {
+  lang, locale: langInfo(lang).locale, ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
+  lesson, title: pageTitle,
+};
+---
+<Base lang={lang} title={pageTitle} description={A(lesson.subtitle)} path={`korean/${lesson.slug}`} nav="course">
+  <script type="application/json" id="lesson-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
+  <div id="lesson" class="hide-hz">
+    <section class="lhead"><div class="wrap">
+      <div>
+        <p class="crumbs"><a href={href(lang)}>{t('home')}</a> › <a href={href(lang, 'korean')}>{t('nav_course')}</a></p>
+        <h1>{pageTitle}</h1>
+        <p>{A(lesson.subtitle)}</p>
+        <div class="btns"><button class="btn y" data-act="tplay" id="startBtn">{t('tm_start')} · {totalMinutes(lesson)} {t('min')}</button></div>
+      </div>
+      <div set:html={scene(300, `${sp.M.ko} · ${sp.W.ko}`)} />
+    </div></section>
+
+    <nav class="bnav" aria-label={t('menu')}><div class="wrap">
+      <div class="row scroll" id="chips">
+        {lesson.blocks.map((b) => <button class="chip" data-act="goto" data-b={b.id}>{short(b.id)}</button>)}
+      </div>
+      <div class="toggles">
+        <span style="align-self:center;color:var(--mute);font-size:15px">{t('s_show')}</span>
+        {[['py', 's_py', true], ['rom', 's_rom', true], ['tr', 's_tr', true], ['hz', 's_hz', false]].map(([k, lab, on]) => (
+          <label class="tg"><input type="checkbox" data-act="opt" data-o={k} checked={on as boolean} />{t(lab as string)}</label>
+        ))}
+        <span class="seg">{['both', 'tc', 'sc'].map((s) => <button data-act="script" data-s={s} class={s === 'both' ? 'on' : undefined}>{t('s_' + s)}</button>)}</span>
+        <label class="tg"><input type="checkbox" data-act="opt" data-o="slow" />{t('s_slow')}</label>
+      </div>
+    </div></nav>
+
+    {/* ---------- 1. разминка ---------- */}
+    <section class="blk" id="b-warm"><div class="wrap">
+      <header><h2>{bTitle('warm')}</h2><span class="mins">{B.warm.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="warm">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.warm)}</p>
+      <div class="rules">
+        {lesson.soundRules.map((s) => (
+          <div class="rule"><b>{s.rule}</b><div class="ex">{s.examples.map((e) => <div><big>{e.hanja}</big> <big>{e.hangul}</big><br /><span class="py">{e.pinyin}</span></div>)}</div></div>
+        ))}
+      </div>
+      <div class="panel"><h3>{t('snd_t')}</h3><p class="sub">{t('snd_p')}</p><div id="sndq"></div></div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- 2. слова ---------- */}
+    <section class="blk" id="b-words"><div class="wrap">
+      <header><h2>{bTitle('words')}</h2><span class="mins">{B.words.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="words">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.words)}</p>
+      <div class="panel"><h3>{t('list_t')}</h3>
+        <div class="wlist" id="wlist">
+          {lesson.words.map((w: any) => (
+            <div class="wt" data-k={w.ko}>
+              <span class="k" lang="ko">{w.ko}</span>
+              <button class="say" data-act="say" data-t={w.ko} aria-label={w.ko} set:html={SPK} />
+              <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : <span class="nat">{t('native')}</span>}</span><span></span>
+              <span class="s"><span class="rom">{w.rom}</span>{w.pinyin && <> · <span class="py">{w.pinyin}</span></>}</span>
+              <span class="s mean-l" style="color:var(--ink)">{A(w.meaning)}</span>
+              {w.warning && <span class="w warn">⚠ {A(w.warning)}</span>}
+              {w.note && <span class="s">{A(w.note)}</span>}
+            </div>
+          ))}
+        </div>
+      </div>
+      <div class="panel"><h3>{t('cards_t')}</h3><div id="deck"></div></div>
+      <div class="grid2">
+        <div class="panel"><h3>{t('q_t')}</h3><div id="quiz"></div></div>
+        <div class="panel"><h3>{t('p_t')}</h3><p class="sub">{t('p_p')}</p><div id="pairs"></div></div>
+      </div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- 3. грамматика ---------- */}
+    {B.gram && (
+      <section class="blk" id="b-gram"><div class="wrap">
+        <header><h2>{bTitle('gram')}</h2><span class="mins opt">{B.gram.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="gram">{t('mark')}</button></header>
+        <p class="lead">{A(lesson.blockIntro.gram)}</p>
+        <div class="gtxt">
+          {g.sections.map((s: any) => (
+            <>
+              <h3>{A(s.title)}</h3>
+              <p set:html={A(s.body)} />
+              {s.compare.map((k: string) => {
+                const c = g.compare[k];
+                return (
+                  <div class="cmp"><span>中文</span><span class="z" set:html={c.zh} /><span>한국어</span><span class="k" set:html={c.ko} /><span></span><span style="color:var(--mute);font-size:15px">{c.order}</span></div>
+                );
+              })}
+              {s.rules.map((k: string) => (
+                <div class="gcards">{g.rules[k].map((r: any) => <div class="gc"><small>{r.after === 'consonant' ? t('after_c') : t('after_v')}</small><div class="f">{r.form}</div><div class="e">{r.examples}</div></div>)}</div>
+              ))}
+            </>
+          ))}
+          <p style="color:var(--mute)">{t('bat')}</p>
+        </div>
+        <div class="panel"><h3>{t('ex')}</h3>
+          <div class="sents">{g.examples.map((x: any, i: number) => (
+            <div class="sn" data-k={x.ko} data-i={i}>
+              <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
+              <div><div class="kl" lang="ko">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div></div>
+            </div>
+          ))}</div>
+        </div>
+        <div class="panel"><h3>{t('g_t')}</h3><div id="fill"></div></div>
+      </div></section>
+    )}
+    <Ad lang={lang} />
+
+    {/* ---------- 4. текст ---------- */}
+    <section class="blk" id="b-text"><div class="wrap">
+      <header><h2>{bTitle('text')}</h2><span class="mins">{B.text.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="text">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.text)}</p>
+      <div class="btns" style="margin:0 0 14px"><button class="btn b" data-act="playtxt">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button></div>
+      <div class="sents" id="txt">{lesson.text.map((x: any, i: number) => (
+        <div class="sn" data-k={x.ko} data-i={i}>
+          <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
+          <div><div class="kl" lang="ko">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+        </div>
+      ))}</div>
+    </div></section>
+
+    {/* ---------- 5. повторение ---------- */}
+    <section class="blk" id="b-rep"><div class="wrap">
+      <header><h2>{bTitle('rep')}</h2><span class="mins">{B.rep.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="rep">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.rep)}</p>
+      <div class="grid2">
+        <div class="panel"><h3>{t('b_t')}</h3><p class="sub">{t('b_p')}</p><div id="build"></div></div>
+        <div class="panel"><h3>{t('q_t')}</h3><div id="quiz2"></div></div>
+      </div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- 6. отдых ---------- */}
+    <section class="blk" id="b-rest"><div class="wrap">
+      <header><h2>{bTitle('rest')}</h2><span class="mins">{B.rest.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="rest">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.rest)}</p>
+      <div class="rest">
+        <div><div class="clk" id="restclk">{String(B.rest.minutes).padStart(2, '0')}:00</div><div class="btns"><button class="btn" data-act="rest">{t('rest_go')}</button></div></div>
+        <div class="fact"><p style="margin:0 0 6px;font-weight:700">{A(lesson.rest.title)}</p><b>{lesson.rest.headline}</b><p style="margin:8px 0 0">{A(lesson.rest.fact)}</p></div>
+      </div>
+    </div></section>
+
+    {/* ---------- 7. диалог ---------- */}
+    <section class="blk dlg" id="b-dlg"><div class="wrap">
+      <header><h2>{bTitle('dlg')}</h2><span class="mins">{B.dlg.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="dlg">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.dlg)}</p>
+      <div class="deckbar">
+        <button class="btn b" data-act="playdlg">{t('play')}</button><button class="btn o" data-act="stop">{t('stop')}</button>
+        <span style="margin-left:8px;color:var(--mute)">{t('role_t')}</span>
+        <span class="seg" id="roles">{['', ...Object.keys(sp)].map((r) => <button data-act="role" data-r={r} class={r === '' ? 'on' : undefined}>{r ? t('role_me') + A(sp[r].name) : t('role_all')}</button>)}</span>
+      </div>
+      <p class="sub" id="roleh" hidden style="color:var(--mute)">{t('role_h')}</p>
+      <div class="sents" id="dlgl">{lesson.dialogue.lines.map((x: any, i: number) => (
+        <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
+          <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
+          <div><div class="kl" lang="ko" data-act="reveal">{x.ko}</div>{x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
+        </div>
+      ))}</div>
+    </div></section>
+    <Ad lang={lang} />
+
+    {/* ---------- 8. закрепление ---------- */}
+    <section class="blk" id="b-wrap"><div class="wrap">
+      <header><h2>{bTitle('wrap')}</h2><span class="mins">{B.wrap.minutes} {t('min')}</span><button class="markd" data-act="done" data-b="wrap">{t('mark')}</button></header>
+      <p class="lead">{A(lesson.blockIntro.wrap)}</p>
+      <div class="grid2">
+        <div class="panel"><h3>{t('w_sum')}</h3><ul style="font-size:18px;padding-left:1.2em;margin:0">{lesson.wrap.summary.map((s) => <li>{A(s)}</li>)}</ul></div>
+        <div class="panel"><p style="margin-top:0">{A(lesson.wrap.prompt)}</p>
+          <textarea id="notes" class="ko" placeholder={t('w_ph')}></textarea>
+          <div class="btns"><button class="btn b" data-act="finish">{t('w_save')}</button></div><div id="sched"></div>
+        </div>
+      </div>
+      <nav class="lnav">
+        <a class="btn o" href={href(lang, 'korean')}>← {t('to_course')}</a>
+        {next && <a class="btn a" href={href(lang, 'korean/' + next.lesson)}>{t('lesson_next')} →</a>}
+      </nav>
+    </div></section>
+  </div>
+  <div id="tbar" hidden slot="after"></div>
+  <div id="toast" role="status" slot="after"></div>
+</Base>
+<script>
+  import { initLesson } from '../../../scripts/lesson';
+  initLesson();
+</script>
