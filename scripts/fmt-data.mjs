@@ -1,4 +1,4 @@
-// Приводит JSON-файлы сайта к формату админки Decap CMS (отступ 2 пробела, перевод строки в конце),
+// Приводит JSON-файлы сайта к формату админки (отступ 2 пробела, перевод строки в конце),
 // чтобы правки из админки и из редактора давали чистый diff. Запуск: npm run fmt:data
 import fs from 'node:fs';
 const dirs = ['src/data/korean/lessons', 'src/data/korean/reviews', 'src/i18n'];
