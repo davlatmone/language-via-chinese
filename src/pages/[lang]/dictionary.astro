@@ -1,0 +1,50 @@
+---
+// Словарь: все слова всех готовых уроков с поиском.
+import Base from '../../layouts/Base.astro';
+import { useT, loc, href, langPaths, LANG_CODES, type Lang } from '../../lib/i18n';
+import { koreanLessons } from '../../lib/data';
+import { hzOf } from '../../lib/hz';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const t = useT(lang);
+const plain = (s = '') => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const words = koreanLessons.filter((l) => l.status === 'ready').flatMap((l) =>
+  l.words.map((w: any) => ({
+    w, lesson: l,
+    key: plain([w.ko, w.rom, w.trad, w.simp, w.pinyin, ...LANG_CODES.map((c) => w.meaning?.[c] || '')].filter(Boolean).join(' ')),
+  })),
+);
+---
+<Base lang={lang} title={t('dict_t')} description={t('dict_p')} path="dictionary" nav="dict">
+  <section class="page-head"><div class="wrap"><h1 style="margin:0 0 8px">{t('dict_t')}</h1><p>{t('dict_p')}</p></div></section>
+  <div class="wrap dict">
+    <input class="tin dsearch" id="dq" type="search" placeholder={t('dict_search')} aria-label={t('dict_search')} autocomplete="off" />
+    <p class="dcount" id="dcount">{words.length}</p>
+    <div class="wlist" id="dlist">
+      {words.map(({ w, lesson, key }) => (
+        <div class="wt" data-key={key}>
+          <span class="k" lang="ko">{w.ko}</span>
+          <a class="dl" href={href(lang, 'korean/' + lesson.slug)}>{t('dict_lesson')} {lesson.number}</a>
+          <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : <span class="nat">{t('native')}</span>}</span><span></span>
+          <span class="s"><span class="rom">{w.rom}</span>{w.pinyin && <> · <span class="py">{w.pinyin}</span></>}</span>
+          <span class="s" style="color:var(--ink)">{loc(w.meaning, lang)}</span>
+          {w.warning && <span class="w warn">⚠ {loc(w.warning, lang)}</span>}
+        </div>
+      ))}
+    </div>
+    <p class="dnone" id="dnone" hidden>{t('dict_none')}</p>
+  </div>
+</Base>
+<script>
+  const q = document.getElementById('dq') as HTMLInputElement;
+  const items = Array.from(document.querySelectorAll<HTMLElement>('#dlist .wt'));
+  const count = document.getElementById('dcount')!;
+  const none = document.getElementById('dnone')!;
+  const plain = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  q.addEventListener('input', () => {
+    const v = plain(q.value); let n = 0;
+    items.forEach((el) => { const ok = !v || (el.dataset.key || '').includes(v); el.hidden = !ok; if (ok) n++; });
+    count.textContent = String(n); none.hidden = n > 0;
+  });
+</script>

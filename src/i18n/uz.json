@@ -193,5 +193,13 @@
   "del_p": "Akkaunt, profil va barcha natijalar butunlay oʻchiriladi.",
   "del_btn": "Akkaunt va maʼlumotlarni oʻchirish",
   "del_confirm": "Tasdiqlash uchun yana bosing",
-  "del_done": "Akkaunt oʻchirildi."
+  "del_done": "Akkaunt oʻchirildi.",
+  "nav_course_s": "Kurs",
+  "nav_dict": "Lugʻat",
+  "nav_progress": "Natijalar",
+  "dict_t": "Lugʻat",
+  "dict_p": "Kursdagi barcha soʻzlar: hangul, iyerogliflar, pinyin va tarjima.",
+  "dict_search": "Qidirish: 학생, 學生, talaba…",
+  "dict_none": "Hech narsa topilmadi",
+  "dict_lesson": "Dars"
 }

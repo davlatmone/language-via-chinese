@@ -193,5 +193,13 @@
   "del_p": "Your account, profile and all progress will be deleted permanently.",
   "del_btn": "Delete account and data",
   "del_confirm": "Click again to confirm",
-  "del_done": "Account and data deleted."
+  "del_done": "Account and data deleted.",
+  "nav_course_s": "Course",
+  "nav_dict": "Dictionary",
+  "nav_progress": "Progress",
+  "dict_t": "Dictionary",
+  "dict_p": "All course words: Hangul, characters, pinyin and meaning. Start typing a word in any language.",
+  "dict_search": "Search: 학생, 學生, xuésheng, student…",
+  "dict_none": "Nothing found",
+  "dict_lesson": "Lesson"
 }
