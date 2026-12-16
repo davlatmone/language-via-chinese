@@ -99,10 +99,12 @@ npm run deploy
 
 1. **Создайте проект** на [supabase.com](https://supabase.com) → New project. Регион выберите ближе к ученикам (например, Frankfurt).
 2. **Создайте таблицы.** SQL Editor → New query → вставьте весь файл
-   `supabase/migrations/20261216000000_init.sql` → Run. Он создаёт таблицы `profiles`, `lesson_progress`,
-   `study_days`, включает Row Level Security (каждый видит только свои строки) и функцию удаления аккаунта.
+   `supabase/migrations/20261216000000_init.sql` → Run, затем так же `20261216120000_learner_stats.sql`.
+   Они создают таблицы `profiles`, `lesson_progress`, `study_days`, `learner_stats`, включают Row Level Security
+   (каждый видит только свои строки), функцию удаления аккаунта и выдают права роли `authenticated`
+   (новые проекты Supabase с 2026 года не открывают таблицы для сайта автоматически).
 3. **Адреса сайта.** Authentication → URL Configuration:
-   - Site URL: `https://ваш-домен`
+   - Site URL: `https://ваш-домен` (сейчас `https://language-via-chinese.davlat-mone.workers.dev`)
    - Redirect URLs: `https://ваш-домен/*/account/` (и `http://localhost:4321/*/account/` для разработки)
 4. **Вход по почте** включён по умолчанию (Authentication → Sign In / Providers → Email). Встроенная почта
    Supabase отправляет мало писем в час; для запуска подключите свой SMTP (Authentication → Emails → SMTP Settings).
@@ -113,7 +115,9 @@ npm run deploy
 6. **Ключи.** Project Settings → API Keys: скопируйте Project URL и **publishable** ключ (`sb_publishable_…`;
    в старых проектах — `anon` public). **Secret / service_role ключ никуда не вставляйте**: сайту он не нужен.
 7. **Переменные в Cloudflare.** Workers & Pages → проект → Settings → Build → Variables and secrets
-   (переменные сборки, не переменные воркера):
+   (переменные **сборки**, тип Text; в Settings → Variables and Secrets воркера они не работают, потому что
+   ключи нужны при `npm run build`, а не во время работы воркера). Если сайт выкладывается командой
+   `npm run deploy` со своего компьютера, вместо этого положите их в файл `.env`:
    - `PUBLIC_SUPABASE_URL` = `https://<проект>.supabase.co`
    - `PUBLIC_SUPABASE_ANON_KEY` = publishable ключ
    

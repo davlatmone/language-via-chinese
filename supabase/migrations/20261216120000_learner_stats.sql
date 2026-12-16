@@ -20,3 +20,6 @@ create policy "own stats" on public.learner_stats
   with check ((select auth.uid()) = user_id);
 
 revoke all on public.learner_stats from anon;
+
+-- права для вошедших учеников (новые проекты Supabase не дают их автоматически)
+grant select, insert, update, delete on public.learner_stats to authenticated;

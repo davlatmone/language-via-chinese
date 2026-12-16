@@ -59,6 +59,11 @@ create policy "own days" on public.study_days
 -- анонимные посетители не имеют доступа ни к одной таблице
 revoke all on public.profiles, public.lesson_progress, public.study_days from anon;
 
+-- Новые проекты Supabase (с 2026 года) не открывают таблицы для сайта автоматически:
+-- без этих прав вход работает, но прогресс и профиль не сохраняются (ошибка permission denied).
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.profiles, public.lesson_progress, public.study_days to authenticated;
+
 -- ---------- удаление аккаунта самим пользователем ----------
 -- Удаляет запись в auth.users; профиль, прогресс и дни удаляются каскадно.
 create or replace function public.delete_my_account()
