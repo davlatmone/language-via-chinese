@@ -28,8 +28,24 @@ for (const f of fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsW
   R.grammarTable.forEach((g, i) => loc(g.meaning, `${f} grammarTable[${i}]`));
   R.text.forEach((x, i) => loc(x.tr, `${f} text[${i}]`));
   R.dialogue.lines.forEach((x, i) => { need(R.dialogue.speakers[x.speaker], `${f} dialogue[${i}]: герой`); loc(x.tr, `${f} dialogue[${i}]`); });
-  R.test.forEach((q, i) => { loc(q.prompt, `${f} test[${i}]`); loc(q.why, `${f} test[${i}] why`); need(q.options.length >= 2 && new Set(q.options.map((o) => JSON.stringify(o))).size === q.options.length, `${f} test[${i}]: варианты`); });
+  R.test.forEach((q, i) => { loc(q.prompt, `${f} test[${i}]`); loc(q.why, `${f} test[${i}] why`); const o = q.optionsL || q.options || []; need(!(q.optionsL && q.options), `${f} test[${i}]: и options, и optionsL`); need(o.length >= 2 && new Set(o.map((x) => JSON.stringify(x))).size === o.length, `${f} test[${i}]: варианты`); (q.optionsL || []).forEach((x, j) => loc(x, `${f} test[${i}] optionsL[${j}]`)); });
   R.selfcheck.forEach((c, i) => loc(c.can, `${f} selfcheck[${i}]`));
   console.log(`${f}: тест ${R.test.length} вопросов, текст ${R.text.length}, диалог ${R.dialogue.lines.length}`);
+}
+// формат файлов: ровно как сохраняет админка (JSON, отступ 2 пробела, перевод строки в конце)
+const managed = [
+  ...fs.readdirSync(dir).filter((x) => x.endsWith('.json')).map((x) => `${dir}/${x}`),
+  ...(fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsWith('.json')).map((x) => `${rdir}/${x}`) : []),
+  'src/data/korean/course.json', 'src/data/materials.json', 'src/data/site.json',
+  ...fs.readdirSync('src/i18n').filter((x) => x.endsWith('.json')).map((x) => `src/i18n/${x}`),
+];
+for (const p of managed) {
+  const s = fs.readFileSync(p, 'utf8');
+  need(s === JSON.stringify(JSON.parse(s), null, 2) + '\n', `${p}: формат не как у админки (npm run fmt:data)`);
+}
+// статус уроков: ready (опубликован) или draft (черновик)
+for (const p of managed.filter((x) => x.includes('/lessons/') || x.includes('/reviews/'))) {
+  const st = JSON.parse(fs.readFileSync(p, 'utf8')).status;
+  need(st === 'ready' || st === 'draft', `${p}: status должен быть ready или draft`);
 }
 if (errors) { console.error(`Ошибок: ${errors}`); process.exit(1); } else console.log('✓ Данные в порядке');

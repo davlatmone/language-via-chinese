@@ -1,6 +1,7 @@
 ---
 title: About
-description: "UniLing — learn languages in your own language: Korean now, with Chinese, Japanese and Vietnamese coming."
+description: "UniLing — learn languages in your own language: Korean now, with
+  Chinese, Japanese and Vietnamese coming."
 ---
 **UniLing** is a study site that explains languages in a language you understand: Russian, English, Chinese, Uzbek or Tajik. Its special feature is the “via Chinese” mode: more than half of Korean vocabulary is of Chinese origin (한자어), so if you can read 學生, you can almost hear 학생.
 

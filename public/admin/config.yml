@@ -1,66 +1,2234 @@
-# Decap CMS — заготовка. Данные сайта лежат в файлах репозитория, админка правит их через GitHub.
+# Админка Decap CMS. ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ: правьте scripts/cms-config.mjs и запускайте npm run cms:config.
+# Схема полей совпадает с JSON-файлами сайта, поэтому сохранение без правок ничего не меняет (проверка: npm run test:cms).
+# Вход через GitHub идёт через /api/auth (worker/index.js), адрес сайта подставляет admin/index.html.
+
+# Поля строк интерфейса (одинаковые для всех языков)
+x-strings: &strings
+  - { name: brand, label: brand, widget: string, hint: "RU: UniLing", required: false }
+  - { name: home, label: home, widget: string, hint: "RU: Главная", required: false }
+  - { name: hero_t, label: hero_t, widget: string, hint: "RU: Корейский для тех, кто уже знает китайский", required: false }
+  - name: hero_p
+    label: hero_p
+    widget: text
+    hint: "RU: Больше половины корейских слов пришли из китайского. Вы уже знаете их …"
+    required: false
+  - { name: cta, label: cta, widget: string, hint: "RU: Начать урок 1", required: false }
+  - { name: cta2, label: cta2, widget: string, hint: "RU: Как устроен урок", required: false }
+  - { name: lang_t, label: lang_t, widget: string, hint: "RU: Язык интерфейса", required: false }
+  - name: lang_p
+    label: lang_p
+    widget: text
+    hint: "RU: Объяснения и переводы — на выбранном языке. Иероглифы, пиньинь и хангы…"
+    required: false
+  - { name: draft, label: draft, widget: string, hint: "RU: ", required: false }
+  - { name: prog_t, label: prog_t, widget: string, hint: "RU: Программа курса", required: false }
+  - { name: soon, label: soon, widget: string, hint: "RU: скоро", required: false }
+  - { name: open, label: open, widget: string, hint: "RU: Открыть урок", required: false }
+  - { name: progress, label: progress, widget: string, hint: "RU: Пройдено", required: false }
+  - { name: blocks, label: blocks, widget: string, hint: "RU: блоков", required: false }
+  - { name: method_t, label: method_t, widget: string, hint: "RU: Как устроен урок", required: false }
+  - name: method_p
+    label: method_p
+    widget: text
+    hint: "RU: 60 минут по одной схеме. Если в уроке есть грамматика, добавляется 30 …"
+    required: false
+  - { name: min, label: min, widget: string, hint: "RU: мин", required: false }
+  - { name: why_t, label: why_t, widget: string, hint: "RU: Почему через китайский", required: false }
+  - { name: why1, label: why1, widget: string, hint: "RU: Вы узнаёте слова: 學生 — 학생, 大學 — 대학, 中國 — 중국.", required: false }
+  - name: why2
+    label: why2
+    widget: text
+    hint: "RU: Чтения меняются по правилам: -ng остаётся, а «входящий тон» -k даёт ㄱ."
+    required: false
+  - name: why3
+    label: why3
+    widget: text
+    hint: "RU: Ложные друзья помечены ⚠: 先生 по-корейски — «учитель», а не «господин»."
+    required: false
+  - name: foot
+    label: foot
+    widget: text
+    hint: "RU: Пилотная версия. Без входа прогресс и заметки хранятся только в этом б…"
+    required: false
+  - { name: b_warm, label: b_warm, widget: string, hint: "RU: Разминка: звуки 漢字 → 한글", required: false }
+  - { name: b_words, label: b_words, widget: string, hint: "RU: Новые слова", required: false }
+  - { name: b_text, label: b_text, widget: string, hint: "RU: Текст", required: false }
+  - { name: b_rep, label: b_rep, widget: string, hint: "RU: Повторение", required: false }
+  - { name: b_rest, label: b_rest, widget: string, hint: "RU: Отдых", required: false }
+  - { name: b_dlg, label: b_dlg, widget: string, hint: "RU: Диалог", required: false }
+  - { name: b_wrap, label: b_wrap, widget: string, hint: "RU: Закрепление", required: false }
+  - { name: s_show, label: s_show, widget: string, hint: "RU: Показывать:", required: false }
+  - { name: s_py, label: s_py, widget: string, hint: "RU: Пиньинь", required: false }
+  - { name: s_rom, label: s_rom, widget: string, hint: "RU: Латиница", required: false }
+  - { name: s_tr, label: s_tr, widget: string, hint: "RU: Перевод", required: false }
+  - { name: s_hz, label: s_hz, widget: string, hint: "RU: 漢字 в тексте", required: false }
+  - { name: s_both, label: s_both, widget: string, hint: "RU: 繁+简", required: false }
+  - { name: s_tc, label: s_tc, widget: string, hint: "RU: 繁", required: false }
+  - { name: s_sc, label: s_sc, widget: string, hint: "RU: 简", required: false }
+  - { name: s_slow, label: s_slow, widget: string, hint: "RU: Медленная речь", required: false }
+  - { name: mark, label: mark, widget: string, hint: "RU: Отметить пройденным", required: false }
+  - { name: marked, label: marked, widget: string, hint: "RU: Пройдено", required: false }
+  - { name: f_m1, label: f_m1, widget: string, hint: "RU: 漢字 → 한글", required: false }
+  - { name: f_m2, label: f_m2, widget: string, hint: "RU: 한글 → смысл", required: false }
+  - { name: f_tap, label: f_tap, widget: string, hint: "RU: Нажмите на карточку, чтобы перевернуть", required: false }
+  - { name: f_know, label: f_know, widget: string, hint: "RU: Знаю", required: false }
+  - { name: f_dont, label: f_dont, widget: string, hint: "RU: Не знаю", required: false }
+  - { name: f_shuf, label: f_shuf, widget: string, hint: "RU: Перемешать", required: false }
+  - { name: f_unk, label: f_unk, widget: string, hint: "RU: Только незнакомые", required: false }
+  - { name: f_all, label: f_all, widget: string, hint: "RU: Все слова", required: false }
+  - { name: f_end, label: f_end, widget: string, hint: "RU: Колода пройдена! Знаю: ", required: false }
+  - { name: f_again, label: f_again, widget: string, hint: "RU: Пройти ещё раз", required: false }
+  - { name: native, label: native, widget: string, hint: "RU: исконно корейское", required: false }
+  - { name: list_t, label: list_t, widget: string, hint: "RU: Все слова урока", required: false }
+  - { name: cards_t, label: cards_t, widget: string, hint: "RU: Карточки", required: false }
+  - { name: guess_ko, label: guess_ko, widget: string, hint: "RU: Как это читается по-корейски?", required: false }
+  - { name: q_t, label: q_t, widget: string, hint: "RU: Тест: выбор ответа", required: false }
+  - { name: q_hz, label: q_hz, widget: string, hint: "RU: Как это по-корейски?", required: false }
+  - { name: q_mean, label: q_mean, widget: string, hint: "RU: Что значит это слово?", required: false }
+  - { name: q_ko, label: q_ko, widget: string, hint: "RU: Выберите корейское слово", required: false }
+  - { name: right, label: right, widget: string, hint: "RU: Верно!", required: false }
+  - { name: wrong, label: wrong, widget: string, hint: "RU: Неверно. Правильно: ", required: false }
+  - { name: next, label: next, widget: string, hint: "RU: Дальше", required: false }
+  - { name: res, label: res, widget: string, hint: "RU: Результат: ", required: false }
+  - { name: again, label: again, widget: string, hint: "RU: Заново", required: false }
+  - { name: p_t, label: p_t, widget: string, hint: "RU: Подбор пар: 漢字 ↔ 한글", required: false }
+  - { name: p_p, label: p_p, widget: string, hint: "RU: Нажмите иероглиф, затем его корейское чтение.", required: false }
+  - { name: p_done, label: p_done, widget: string, hint: "RU: Все пары найдены!", required: false }
+  - { name: b_t, label: b_t, widget: string, hint: "RU: Напишите хангылем", required: false }
+  - { name: b_p, label: b_p, widget: text, hint: "RU: Наберите слово на корейской раскладке или соберите его из слогов.", required: false }
+  - { name: chk, label: chk, widget: string, hint: "RU: Проверить", required: false }
+  - { name: clr, label: clr, widget: string, hint: "RU: Стереть", required: false }
+  - { name: skip, label: skip, widget: string, hint: "RU: Перейти к содержимому", required: false }
+  - { name: g_t, label: g_t, widget: string, hint: "RU: Упражнение: выберите правильную форму", required: false }
+  - { name: snd_t, label: snd_t, widget: string, hint: "RU: Угадайте корейское чтение", required: false }
+  - { name: snd_p, label: snd_p, widget: string, hint: "RU: Примените правила выше к новым иероглифам.", required: false }
+  - { name: play, label: play, widget: string, hint: "RU: Слушать всё", required: false }
+  - { name: stop, label: stop, widget: string, hint: "RU: Стоп", required: false }
+  - { name: role_t, label: role_t, widget: string, hint: "RU: Роль:", required: false }
+  - { name: role_all, label: role_all, widget: string, hint: "RU: Без ролей", required: false }
+  - { name: role_me, label: role_me, widget: string, hint: "RU: Я — ", required: false }
+  - { name: role_h, label: role_h, widget: string, hint: "RU: Нажмите на скрытую фразу, чтобы проверить себя.", required: false }
+  - { name: rest_go, label: rest_go, widget: string, hint: "RU: Начать перерыв", required: false }
+  - { name: w_ph, label: w_ph, widget: string, hint: "RU: 저는 …", required: false }
+  - { name: w_save, label: w_save, widget: string, hint: "RU: Сохранить и завершить урок", required: false }
+  - { name: w_saved, label: w_saved, widget: string, hint: "RU: Урок завершён. Записи сохранены в этом браузере.", required: false }
+  - { name: w_sched, label: w_sched, widget: string, hint: "RU: Когда повторить", required: false }
+  - { name: day, label: day, widget: string, hint: "RU: дн.", required: false }
+  - { name: w_sum, label: w_sum, widget: string, hint: "RU: Что вы теперь умеете", required: false }
+  - { name: tm_start, label: tm_start, widget: string, hint: "RU: Старт", required: false }
+  - { name: tm_pause, label: tm_pause, widget: string, hint: "RU: Пауза", required: false }
+  - { name: tm_next, label: tm_next, widget: string, hint: "RU: Дальше", required: false }
+  - { name: tm_gram, label: tm_gram, widget: string, hint: "RU: + грамматика", required: false }
+  - { name: tm_end, label: tm_end, widget: string, hint: "RU: Урок окончен!", required: false }
+  - { name: tm_l, label: tm_l, widget: string, hint: "RU: Урок 1", required: false }
+  - { name: ad, label: ad, widget: string, hint: "RU: Реклама", required: false }
+  - name: noVoice
+    label: noVoice
+    widget: text
+    hint: "RU: В браузере не найден корейский голос. Добавьте «한국어» в настройках речи…"
+    required: false
+  - { name: theme, label: theme, widget: string, hint: "RU: Тема", required: false }
+  - { name: after_c, label: after_c, widget: string, hint: "RU: после согласного", required: false }
+  - { name: after_v, label: after_v, widget: string, hint: "RU: после гласного", required: false }
+  - { name: note, label: note, widget: string, hint: "RU: Произношение", required: false }
+  - { name: ex, label: ex, widget: string, hint: "RU: Примеры", required: false }
+  - { name: zh_cmp, label: zh_cmp, widget: string, hint: "RU: Сравните с китайским", required: false }
+  - { name: bat, label: bat, widget: string, hint: "RU: 받침 — согласная внизу слога: в 생 есть ㅇ, в 사 нет.", required: false }
+  - { name: site, label: site, widget: string, hint: "RU: UniLing", required: false }
+  - { name: site_short, label: site_short, widget: string, hint: "RU: UniLing", required: false }
+  - { name: nav_course, label: nav_course, widget: string, hint: "RU: Курс корейского", required: false }
+  - { name: nav_materials, label: nav_materials, widget: string, hint: "RU: Материалы", required: false }
+  - { name: nav_about, label: nav_about, widget: string, hint: "RU: О проекте", required: false }
+  - { name: nav_contacts, label: nav_contacts, widget: string, hint: "RU: Контакты", required: false }
+  - { name: nav_privacy, label: nav_privacy, widget: string, hint: "RU: Конфиденциальность", required: false }
+  - { name: menu, label: menu, widget: string, hint: "RU: Меню", required: false }
+  - { name: lang_label, label: lang_label, widget: string, hint: "RU: Язык", required: false }
+  - { name: s_hero_t, label: s_hero_t, widget: string, hint: "RU: Говори на языках мира", required: false }
+  - name: s_hero_p
+    label: s_hero_p
+    widget: text
+    hint: "RU: Объяснения на понятном вам языке. Корейский уже открыт, китайский, япо…"
+    required: false
+  - { name: s_cta, label: s_cta, widget: string, hint: "RU: Открыть курс корейского", required: false }
+  - { name: courses_t, label: courses_t, widget: string, hint: "RU: Курсы", required: false }
+  - { name: c_ko, label: c_ko, widget: string, hint: "RU: Корейский", required: false }
+  - { name: c_ko_p, label: c_ko_p, widget: string, hint: "RU: Готов блок 1: уроки 1–5 и выжимка.", required: false }
+  - { name: c_ja, label: c_ja, widget: string, hint: "RU: Японский", required: false }
+  - { name: c_vi, label: c_vi, widget: string, hint: "RU: Вьетнамский", required: false }
+  - { name: c_yue, label: c_yue, widget: string, hint: "RU: Кантонский", required: false }
+  - name: course_p
+    label: course_p
+    widget: text
+    hint: "RU: Каждая тема — урок на 60 минут (90 с грамматикой): разминка, слова, те…"
+    required: false
+  - { name: topics_t, label: topics_t, widget: string, hint: "RU: Темы курса", required: false }
+  - { name: lesson_n, label: lesson_n, widget: string, hint: "RU: Урок", required: false }
+  - { name: minutes_total, label: minutes_total, widget: string, hint: "RU: Длительность", required: false }
+  - { name: words_n, label: words_n, widget: string, hint: "RU: слов", required: false }
+  - { name: m_t, label: m_t, widget: string, hint: "RU: Материалы", required: false }
+  - name: m_p
+    label: m_p
+    widget: text
+    hint: "RU: Бесплатные файлы для печати и повторения и платные пособия. Оплата про…"
+    required: false
+  - { name: m_free, label: m_free, widget: string, hint: "RU: Бесплатно", required: false }
+  - { name: m_paid, label: m_paid, widget: string, hint: "RU: Платно", required: false }
+  - { name: m_dl, label: m_dl, widget: string, hint: "RU: Скачать", required: false }
+  - { name: m_open, label: m_open, widget: string, hint: "RU: Открыть", required: false }
+  - { name: m_buy, label: m_buy, widget: string, hint: "RU: Купить", required: false }
+  - { name: m_soon, label: m_soon, widget: string, hint: "RU: Скоро в продаже", required: false }
+  - name: m_pay_note
+    label: m_pay_note
+    widget: text
+    hint: "RU: Принимаются Visa, Mastercard, Google Pay и Apple Pay через платёжный с…"
+    required: false
+  - { name: m_print, label: m_print, widget: string, hint: "RU: Распечатать", required: false }
+  - { name: cards_print_t, label: cards_print_t, widget: string, hint: "RU: Карточки урока 1 для печати", required: false }
+  - name: cards_print_p
+    label: cards_print_p
+    widget: text
+    hint: "RU: Распечатайте на плотной бумаге, разрежьте по линиям и сложите пополам:…"
+    required: false
+  - { name: nf_t, label: nf_t, widget: string, hint: "RU: Страница не найдена", required: false }
+  - { name: nf_p, label: nf_p, widget: string, hint: "RU: Такой страницы нет. Вернитесь на главную или выберите урок.", required: false }
+  - { name: back_home, label: back_home, widget: string, hint: "RU: На главную", required: false }
+  - { name: contact_email, label: contact_email, widget: string, hint: "RU: Электронная почта", required: false }
+  - { name: contact_tg, label: contact_tg, widget: string, hint: "RU: Telegram", required: false }
+  - { name: lesson_next, label: lesson_next, widget: string, hint: "RU: Следующий урок", required: false }
+  - { name: to_course, label: to_course, widget: string, hint: "RU: Ко всем темам", required: false }
+  - { name: my_t, label: my_t, widget: string, hint: "RU: Ваш прогресс", required: false }
+  - { name: streak, label: streak, widget: string, hint: "RU: Серия", required: false }
+  - { name: streak_d, label: streak_d, widget: string, hint: "RU: дн. подряд", required: false }
+  - { name: known_w, label: known_w, widget: string, hint: "RU: знакомых слов", required: false }
+  - { name: l_done, label: l_done, widget: string, hint: "RU: урока 1 пройдено", required: false }
+  - name: my_empty
+    label: my_empty
+    widget: text
+    hint: "RU: Серия начнётся с первого занятия. Откройте урок и пройдите хотя бы оди…"
+    required: false
+  - { name: my_go, label: my_go, widget: string, hint: "RU: Продолжить урок", required: false }
+  - { name: streak_toast, label: streak_toast, widget: string, hint: "RU: 🔥 Серия: ", required: false }
+  - { name: week, label: week, widget: string, hint: "RU: Последние 7 дней", required: false }
+  - { name: hero_badge, label: hero_badge, widget: string, hint: "RU: Один подход. Все языки.", required: false }
+  - { name: share_t, label: share_t, widget: string, hint: "RU: Поделиться", required: false }
+  - { name: share_copy, label: share_copy, widget: string, hint: "RU: Ссылка", required: false }
+  - { name: share_copied, label: share_copied, widget: string, hint: "RU: Ссылка скопирована", required: false }
+  - name: share_ig
+    label: share_ig
+    widget: text
+    hint: "RU: Ссылка скопирована. Вставьте её в сторис, пост или сообщение в Instagr…"
+    required: false
+  - { name: share_lesson, label: share_lesson, widget: string, hint: "RU: Учу корейский на UniLing: ", required: false }
+  - { name: share_site, label: share_site, widget: string, hint: "RU: UniLing — учите языки на своём языке: ", required: false }
+  - { name: nav_account, label: nav_account, widget: string, hint: "RU: Войти", required: false }
+  - { name: acc_me, label: acc_me, widget: string, hint: "RU: Аккаунт", required: false }
+  - { name: acc_t, label: acc_t, widget: string, hint: "RU: Аккаунт", required: false }
+  - name: acc_p
+    label: acc_p
+    widget: text
+    hint: "RU: Войдите, чтобы прогресс, знакомые слова и серия дней сохранялись в обл…"
+    required: false
+  - name: acc_local
+    label: acc_local
+    widget: text
+    hint: "RU: Без входа прогресс хранится только в этом браузере. После входа он объ…"
+    required: false
+  - { name: acc_email, label: acc_email, widget: string, hint: "RU: Электронная почта", required: false }
+  - { name: acc_send, label: acc_send, widget: string, hint: "RU: Получить ссылку для входа", required: false }
+  - name: acc_sent
+    label: acc_sent
+    widget: text
+    hint: "RU: Ссылка отправлена на {email}. Откройте письмо и перейдите по ссылке."
+    required: false
+  - { name: acc_google, label: acc_google, widget: string, hint: "RU: Войти через Google", required: false }
+  - { name: acc_or, label: acc_or, widget: string, hint: "RU: или", required: false }
+  - { name: acc_signed, label: acc_signed, widget: string, hint: "RU: Вы вошли как", required: false }
+  - { name: acc_sync, label: acc_sync, widget: string, hint: "RU: Синхронизировать", required: false }
+  - { name: acc_syncing, label: acc_syncing, widget: string, hint: "RU: Синхронизация…", required: false }
+  - { name: acc_synced, label: acc_synced, widget: string, hint: "RU: Прогресс синхронизирован", required: false }
+  - { name: acc_out, label: acc_out, widget: string, hint: "RU: Выйти", required: false }
+  - name: acc_off
+    label: acc_off
+    widget: text
+    hint: "RU: Вход пока не настроен на этом сайте. Прогресс сохраняется в браузере."
+    required: false
+  - { name: acc_err, label: acc_err, widget: string, hint: "RU: Ошибка: ", required: false }
+  - { name: prof_t, label: prof_t, widget: string, hint: "RU: Профиль (необязательно)", required: false }
+  - name: prof_p
+    label: prof_p
+    widget: text
+    hint: "RU: Эти данные помогают нам делать уроки лучше. Любое поле можно оставить …"
+    required: false
+  - { name: prof_name, label: prof_name, widget: string, hint: "RU: Имя", required: false }
+  - { name: prof_country, label: prof_country, widget: string, hint: "RU: Страна", required: false }
+  - { name: prof_native, label: prof_native, widget: string, hint: "RU: Родной язык", required: false }
+  - { name: prof_ui, label: prof_ui, widget: string, hint: "RU: Язык интерфейса", required: false }
+  - { name: prof_none, label: prof_none, widget: string, hint: "RU: Не указан", required: false }
+  - name: prof_consent
+    label: prof_consent
+    widget: text
+    hint: "RU: Я согласен(на), чтобы эти данные хранились в моём профиле согласно Пол…"
+    required: false
+  - { name: prof_save, label: prof_save, widget: string, hint: "RU: Сохранить профиль", required: false }
+  - { name: prof_saved, label: prof_saved, widget: string, hint: "RU: Профиль сохранён", required: false }
+  - { name: prof_need, label: prof_need, widget: string, hint: "RU: Отметьте согласие, чтобы сохранить профиль.", required: false }
+  - { name: prof_clear, label: prof_clear, widget: string, hint: "RU: Очистить профиль", required: false }
+  - { name: prof_cleared, label: prof_cleared, widget: string, hint: "RU: Профиль очищен", required: false }
+  - { name: del_t, label: del_t, widget: string, hint: "RU: Удаление аккаунта", required: false }
+  - name: del_p
+    label: del_p
+    widget: text
+    hint: "RU: Аккаунт, профиль и весь прогресс будут удалены без возможности восстан…"
+    required: false
+  - { name: del_btn, label: del_btn, widget: string, hint: "RU: Удалить аккаунт и данные", required: false }
+  - { name: del_confirm, label: del_confirm, widget: string, hint: "RU: Нажмите ещё раз для подтверждения", required: false }
+  - { name: del_done, label: del_done, widget: string, hint: "RU: Аккаунт и данные удалены.", required: false }
+  - { name: nav_course_s, label: nav_course_s, widget: string, hint: "RU: Курс", required: false }
+  - { name: nav_dict, label: nav_dict, widget: string, hint: "RU: Словарь", required: false }
+  - { name: nav_progress, label: nav_progress, widget: string, hint: "RU: Прогресс", required: false }
+  - { name: dict_t, label: dict_t, widget: string, hint: "RU: Словарь", required: false }
+  - name: dict_p
+    label: dict_p
+    widget: text
+    hint: "RU: Все слова курса: хангыль, иероглифы, пиньинь и перевод. Начните вводит…"
+    required: false
+  - { name: dict_search, label: dict_search, widget: string, hint: "RU: Поиск: 학생, 學生, xuésheng, студент…", required: false }
+  - { name: dict_none, label: dict_none, widget: string, hint: "RU: Ничего не найдено", required: false }
+  - { name: dict_lesson, label: dict_lesson, widget: string, hint: "RU: Урок", required: false }
+  - { name: slogan, label: slogan, widget: string, hint: "RU: Один подход. Все языки.", required: false }
+  - { name: learn_t, label: learn_t, widget: string, hint: "RU: Что хотите выучить?", required: false }
+  - name: learn_p
+    label: learn_p
+    widget: text
+    hint: "RU: Каждый курс построен по одной схеме. Выберите обычный курс или режим «…"
+    required: false
+  - { name: c_zh, label: c_zh, widget: string, hint: "RU: Китайский", required: false }
+  - { name: mode_learn, label: mode_learn, widget: string, hint: "RU: Обычный курс", required: false }
+  - { name: via_t, label: via_t, widget: string, hint: "RU: Через китайский", required: false }
+  - { name: open_course, label: open_course, widget: string, hint: "RU: Начать", required: false }
+  - { name: via_badge, label: via_badge, widget: string, hint: "RU: Особенность UniLing", required: false }
+  - { name: via_h, label: via_h, widget: string, hint: "RU: Знаете китайский? Половина слов у вас уже есть", required: false }
+  - name: via_p
+    label: via_p
+    widget: text
+    hint: "RU: Корейский, японский и вьетнамский веками брали слова из китайского. В …"
+    required: false
+  - { name: via_word, label: via_word, widget: string, hint: "RU: студент", required: false }
+  - { name: via_cta, label: via_cta, widget: string, hint: "RU: Корейский через китайский", required: false }
+  - { name: via_soon, label: via_soon, widget: string, hint: "RU: Японский и вьетнамский через китайский скоро", required: false }
+  - name: learn_note
+    label: learn_note
+    widget: text
+    hint: "RU: Обычный курс: те же уроки без иероглифов и пиньиня, все объяснения на …"
+    required: false
+  - { name: learn_note_a, label: learn_note_a, widget: string, hint: "RU: Открыть режим «через китайский»", required: false }
+  - { name: nav_method, label: nav_method, widget: string, hint: "RU: Методика", required: false }
+  - { name: method_short_t, label: method_short_t, widget: string, hint: "RU: Почему это работает", required: false }
+  - { name: method_more, label: method_more, widget: string, hint: "RU: Подробнее о методике", required: false }
+  - { name: mp_t, label: mp_t, widget: string, hint: "RU: Методика UniLing", required: false }
+  - name: mp_p
+    label: mp_p
+    widget: text
+    hint: "RU: Пять принципов, на которых построен каждый урок. Вам не нужно планиров…"
+    required: false
+  - { name: m1_t, label: m1_t, widget: string, hint: "RU: Интервальные повторения", required: false }
+  - name: m1_p
+    label: m1_p
+    widget: text
+    hint: "RU: Слово возвращается через 1, 3, 7, 14 и 30 дней, как раз когда начинает…"
+    required: false
+  - { name: m2_t, label: m2_t, widget: string, hint: "RU: Активное вспоминание", required: false }
+  - name: m2_p
+    label: m2_p
+    widget: text
+    hint: "RU: Сначала вспомните сами, потом проверьте: карточки, тесты, подбор пар, …"
+    required: false
+  - { name: m3_t, label: m3_t, widget: string, hint: "RU: Понятный контекст", required: false }
+  - name: m3_p
+    label: m3_p
+    widget: text
+    hint: "RU: Новые слова сразу встречаются в коротком тексте и диалоге с постоянным…"
+    required: false
+  - { name: m4_t, label: m4_t, widget: string, hint: "RU: Урок по блокам", required: false }
+  - name: m4_p
+    label: m4_p
+    widget: text
+    hint: "RU: 60 минут: разминка, слова, текст, повторение, отдых, диалог, закреплен…"
+    required: false
+  - { name: m5_t, label: m5_t, widget: string, hint: "RU: Родной язык как опора", required: false }
+  - name: m5_p
+    label: m5_p
+    widget: text
+    hint: "RU: Все объяснения на вашем языке. А если вы знаете китайский, режим «чере…"
+    required: false
+  - { name: path_t, label: path_t, widget: string, hint: "RU: Путь одного урока", required: false }
+  - name: path_p
+    label: path_p
+    widget: text
+    hint: "RU: Таймер ведёт от блока к блоку, а отмеченные блоки сохраняются в прогре…"
+    required: false
+  - { name: sr_t, label: sr_t, widget: string, hint: "RU: Когда повторять", required: false }
+  - name: sr_p
+    label: sr_p
+    widget: text
+    hint: "RU: После урока сайт сам покажет даты повторений. Каждый раз нужно меньше …"
+    required: false
+  - { name: sr_today, label: sr_today, widget: string, hint: "RU: урок", required: false }
+  - { name: method_cta, label: method_cta, widget: string, hint: "RU: Попробовать на уроке 1", required: false }
+  - { name: fin_toast, label: fin_toast, widget: string, hint: "RU: 🎉 Урок пройден! Так держать.", required: false }
+  - { name: kicker, label: kicker, widget: string, hint: "RU: Один подход · Все языки", required: false }
+  - { name: hero_h, label: hero_h, widget: string, hint: "RU: Говори на языках *мира*", required: false }
+  - { name: cta_learn, label: cta_learn, widget: string, hint: "RU: Начать учить", required: false }
+  - { name: site_lang, label: site_lang, widget: string, hint: "RU: Язык сайта:", required: false }
+  - { name: learn_title, label: learn_title, widget: string, hint: "RU: Корейский язык с нуля", required: false }
+  - { name: level_line, label: level_line, widget: string, hint: "RU: от хангыля до A2", required: false }
+  - name: l_forms
+    label: l_forms — формы слова «урок» для чисел
+    widget: object
+    collapsed: false
+    fields:
+      - { name: zero, label: zero, widget: string, required: false }
+      - { name: one, label: one, widget: string, required: false }
+      - { name: two, label: two, widget: string, required: false }
+      - { name: few, label: few, widget: string, required: false }
+      - { name: many, label: many, widget: string, required: false }
+      - { name: other, label: other, widget: string, required: false }
+    required: false
+  - { name: more_n, label: more_n, widget: string, hint: "RU: … ещё {n}", required: false }
+  - { name: learn_note_s, label: learn_note_s, widget: string, hint: "RU: Обычный курс: те же уроки без опоры на китайский.", required: false }
+  - { name: map_t, label: map_t, widget: string, hint: "RU: Карта уроков", required: false }
+  - { name: st_t, label: st_t, widget: string, hint: "RU: Открытка урока", required: false }
+  - { name: st_p, label: st_p, widget: text, hint: "RU: Соберите картинку с итогом урока и отправьте друзьям или в сторис.", required: false }
+  - { name: st_word, label: st_word, widget: string, hint: "RU: Слово", required: false }
+  - { name: st_style, label: st_style, widget: string, hint: "RU: Стиль", required: false }
+  - { name: st_format, label: st_format, widget: string, hint: "RU: Формат", required: false }
+  - { name: st_post, label: st_post, widget: string, hint: "RU: Пост 4:5", required: false }
+  - { name: st_story, label: st_story, widget: string, hint: "RU: Сторис 9:16", required: false }
+  - { name: st_send, label: st_send, widget: string, hint: "RU: Отправить", required: false }
+  - { name: st_dl_ig, label: st_dl_ig, widget: string, hint: "RU: Скачать картинку (для Instagram)", required: false }
+  - { name: st_words, label: st_words, widget: string, hint: "RU: новых слов", required: false }
+  - { name: st_learn, label: st_learn, widget: string, hint: "RU: Учу корейский на UniLing", required: false }
+  - { name: st_saved, label: st_saved, widget: string, hint: "RU: Картинка сохранена", required: false }
+  - { name: st_s_coral, label: st_s_coral, widget: string, hint: "RU: Коралл", required: false }
+  - { name: st_s_ocean, label: st_s_ocean, widget: string, hint: "RU: Океан", required: false }
+  - { name: st_s_berry, label: st_s_berry, widget: string, hint: "RU: Ягода", required: false }
+  - { name: st_s_night, label: st_s_night, widget: string, hint: "RU: Ночь", required: false }
+  - { name: sh_copy_link, label: sh_copy_link, widget: string, hint: "RU: Копировать ссылку", required: false }
+  - { name: st_dl, label: st_dl, widget: string, hint: "RU: Скачать картинку", required: false }
+  - { name: pg_t, label: pg_t, widget: string, hint: "RU: Мой прогресс", required: false }
+  - name: pg_p
+    label: pg_p
+    widget: text
+    hint: "RU: Всё, что вы прошли, в одном месте. Без входа данные хранятся только в …"
+    required: false
+  - { name: pg_done, label: pg_done, widget: string, hint: "RU: Пройдено уроков: {n} из {m}", required: false }
+  - { name: pg_left, label: pg_left, widget: string, hint: "RU: Осталось: {k}", required: false }
+  - { name: pg_time, label: pg_time, widget: string, hint: "RU: время занятий", required: false }
+  - { name: pg_continue, label: pg_continue, widget: string, hint: "RU: Продолжить урок {n}", required: false }
+  - { name: pg_course, label: pg_course, widget: string, hint: "RU: курса пройдено", required: false }
+  - { name: t_h, label: t_h, widget: string, hint: "RU: ч", required: false }
+  - { name: tip_t, label: tip_t, widget: string, hint: "RU: Что улучшить", required: false }
+  - name: tip_low
+    label: tip_low
+    widget: text
+    hint: "RU: {skill}: точность {p}%. Повторите этот блок в уроке {n}, а потом снова…"
+    required: false
+  - name: tip_new
+    label: tip_new
+    widget: text
+    hint: "RU: «{skill}» вы ещё не пробовали. Начните с этого блока в уроке {n}."
+    required: false
+  - { name: tip_ok, label: tip_ok, widget: string, hint: "RU: Отличная точность во всех навыках. Можно смело идти дальше.", required: false }
+  - { name: tip_go, label: tip_go, widget: string, hint: "RU: Открыть блок", required: false }
+  - { name: tip_next, label: tip_next, widget: string, hint: "RU: К уроку", required: false }
+  - { name: sk_words, label: sk_words, widget: string, hint: "RU: Слова", required: false }
+  - { name: sk_gram, label: sk_gram, widget: string, hint: "RU: Грамматика", required: false }
+  - { name: sk_read, label: sk_read, widget: string, hint: "RU: Чтение", required: false }
+  - { name: sk_dlg, label: sk_dlg, widget: string, hint: "RU: Диалоги", required: false }
+  - { name: sk_snd, label: sk_snd, widget: string, hint: "RU: Звуки", required: false }
+  - { name: words_t, label: words_t, widget: string, hint: "RU: Слова", required: false }
+  - { name: w_good, label: w_good, widget: string, hint: "RU: знаю хорошо", required: false }
+  - { name: w_learn, label: w_learn, widget: string, hint: "RU: учу", required: false }
+  - { name: w_forget, label: w_forget, widget: string, hint: "RU: часто забываю", required: false }
+  - { name: rv_btn, label: rv_btn, widget: string, hint: "RU: Повторить · 5 минут", required: false }
+  - { name: rv_today, label: rv_today, widget: string, hint: "RU: на сегодня: {n}", required: false }
+  - { name: rv_none, label: rv_none, widget: string, hint: "RU: На сегодня всё повторено ✓", required: false }
+  - { name: rv_nowords, label: rv_nowords, widget: string, hint: "RU: Слова появятся здесь после первых упражнений.", required: false }
+  - { name: lessons_t, label: lessons_t, widget: string, hint: "RU: Уроки", required: false }
+  - { name: acc, label: acc, widget: string, hint: "RU: точность", required: false }
+  - { name: acc_none, label: acc_none, widget: string, hint: "RU: ещё нет ответов", required: false }
+  - { name: blocks_n, label: blocks_n, widget: string, hint: "RU: блоков: {a} из {b}", required: false }
+  - { name: locked, label: locked, widget: string, hint: "RU: Скоро откроется", required: false }
+  - { name: rv_title, label: rv_title, widget: string, hint: "RU: Повторение", required: false }
+  - { name: rv_show, label: rv_show, widget: string, hint: "RU: Показать ответ", required: false }
+  - { name: rv_yes, label: rv_yes, widget: string, hint: "RU: Помню", required: false }
+  - { name: rv_no, label: rv_no, widget: string, hint: "RU: Не помню", required: false }
+  - { name: rv_done, label: rv_done, widget: string, hint: "RU: Готово! Повторено слов: {n}", required: false }
+  - { name: rv_close, label: rv_close, widget: string, hint: "RU: Закрыть", required: false }
+  - { name: empty_t, label: empty_t, widget: string, hint: "RU: Здесь появится ваш прогресс", required: false }
+  - name: empty_p
+    label: empty_p
+    widget: text
+    hint: "RU: Пройдите хотя бы один блок урока: мы посчитаем точность, серию дней и …"
+    required: false
+  - { name: pg_all, label: pg_all, widget: string, hint: "RU: Весь прогресс", required: false }
+  - { name: rev_t, label: rev_t, widget: string, hint: "RU: Вспомните урок {n}", required: false }
+  - { name: rev_p, label: rev_p, widget: string, hint: "RU: Выберите правильную фразу.", required: false }
+  - { name: b_warm_learn, label: b_warm_learn, widget: string, hint: "RU: Повторение урока {n}", required: false }
+  - { name: loan, label: loan, widget: string, hint: "RU: заимствование", required: false }
+  - { name: f_m1_l, label: f_m1_l, widget: string, hint: "RU: Перевод → 한글", required: false }
+  - { name: p_t_l, label: p_t_l, widget: string, hint: "RU: Подбор пар: перевод ↔ 한글", required: false }
+  - { name: p_p_l, label: p_p_l, widget: string, hint: "RU: Нажмите перевод, затем корейское слово.", required: false }
+  - { name: x6_lesson, label: x6_lesson, widget: string, hint: "RU: Урок {n}", required: false }
+  - { name: x6_show, label: x6_show, widget: string, hint: "RU: Показать ответ", required: false }
+  - { name: x6_knew, label: x6_knew, widget: string, hint: "RU: Вспомнил(а)", required: false }
+  - { name: x6_forgot, label: x6_forgot, widget: string, hint: "RU: Не вспомнил(а)", required: false }
+  - { name: x6_all, label: x6_all, widget: string, hint: "RU: Все", required: false }
+  - { name: x6_q_ko, label: x6_q_ko, widget: string, hint: "RU: Как это по-корейски?", required: false }
+  - { name: x6_done, label: x6_done, widget: string, hint: "RU: Готово: вспомнили {a} из {b}", required: false }
+  - { name: x6_again, label: x6_again, widget: string, hint: "RU: Ещё раз", required: false }
+  - { name: x6_only_bad, label: x6_only_bad, widget: string, hint: "RU: Только забытые ({n})", required: false }
+  - { name: x6_tbl_pat, label: x6_tbl_pat, widget: string, hint: "RU: Конструкция", required: false }
+  - { name: x6_tbl_mean, label: x6_tbl_mean, widget: string, hint: "RU: Значение", required: false }
+  - { name: x6_tbl_ex, label: x6_tbl_ex, widget: string, hint: "RU: Пример", required: false }
+  - { name: x6_tbl_zh, label: x6_tbl_zh, widget: string, hint: "RU: По-китайски", required: false }
+  - { name: x6_tbl_l, label: x6_tbl_l, widget: string, hint: "RU: Урок", required: false }
+  - { name: x6_q, label: x6_q, widget: string, hint: "RU: Вопрос {i} из {n}", required: false }
+  - { name: x6_res, label: x6_res, widget: string, hint: "RU: Результат: {a} из {b}", required: false }
+  - { name: x6_err_t, label: x6_err_t, widget: string, hint: "RU: Разбор ошибок", required: false }
+  - { name: x6_err_none, label: x6_err_none, widget: string, hint: "RU: Ни одной ошибки — отлично!", required: false }
+  - { name: x6_your, label: x6_your, widget: string, hint: "RU: Ваш ответ", required: false }
+  - { name: x6_right, label: x6_right, widget: string, hint: "RU: Правильно", required: false }
+  - { name: x6_retry_bad, label: x6_retry_bad, widget: string, hint: "RU: Повторить только ошибки", required: false }
+  - { name: x6_retry, label: x6_retry, widget: string, hint: "RU: Пройти заново", required: false }
+  - { name: x6_to_lesson, label: x6_to_lesson, widget: string, hint: "RU: к уроку {n}", required: false }
+  - { name: x6_g_hi, label: x6_g_hi, widget: string, hint: "RU: Блок 1 пройден! Можно идти дальше.", required: false }
+  - { name: x6_g_mid, label: x6_g_mid, widget: string, hint: "RU: Хорошо! Повторите уроки, где были ошибки.", required: false }
+  - { name: x6_g_lo, label: x6_g_lo, widget: string, hint: "RU: Стоит вернуться к урокам с ошибками и пройти тест ещё раз.", required: false }
+  - { name: x6_self_go, label: x6_self_go, widget: string, hint: "RU: Засечь 5 минут", required: false }
+  - { name: x6_self_res, label: x6_self_res, widget: string, hint: "RU: Получается: {a} из {b}", required: false }
+  - { name: x6_print, label: x6_print, widget: string, hint: "RU: Распечатать выжимку на одном листе", required: false }
+  - { name: x6_print_b, label: x6_print_b, widget: string, hint: "RU: Печать или PDF", required: false }
+  - name: x6_print_h
+    label: x6_print_h
+    widget: string
+    hint: "RU: В окне печати выберите «Сохранить как PDF», если нужен файл."
+    required: false
+  - { name: x6_back, label: x6_back, widget: string, hint: "RU: Назад к уроку", required: false }
+  - { name: x6_finish, label: x6_finish, widget: string, hint: "RU: Блок пройден", required: false }
+  - { name: st_step, label: st_step, widget: string, hint: "RU: Шаг {n} из {m}", required: false }
+  - { name: st_opt, label: st_opt, widget: string, hint: "RU: по желанию", required: false }
+  - { name: st_view, label: st_view, widget: string, hint: "RU: Вид", required: false }
+  - { name: st_gram, label: st_gram, widget: string, hint: "RU: Грамматика в уроке (+30 мин)", required: false }
+  - { name: st_prev, label: st_prev, widget: string, hint: "RU: Назад", required: false }
+  - { name: st_next, label: st_next, widget: string, hint: "RU: Далее", required: false }
+  - { name: st_finish, label: st_finish, widget: string, hint: "RU: Завершить", required: false }
+
 backend:
   name: github
   repo: davlatmone/language-via-chinese
   branch: main
-  # base_url: https://<ваш-oauth-прокси>   # нужен для входа через GitHub, см. README
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Админка: создано {{collection}} «{{slug}}»"
+    update: "Админка: изменено {{collection}} «{{slug}}»"
+    delete: "Админка: удалено {{collection}} «{{slug}}»"
+    uploadMedia: "Админка: загружен файл {{path}}"
+    deleteMedia: "Админка: удалён файл {{path}}"
 publish_mode: editorial_workflow
-media_folder: public/files
-public_folder: /files
+media_folder: public/uploads
+public_folder: /uploads
 locale: ru
-
-i18n:
-  structure: multiple_folders
-  locales: [ru, en, zh, uz, tg]
-  default_locale: ru
-
+site_url: /
+i18n: { structure: multiple_folders, locales: [ru, en, zh, uz, tg], default_locale: ru }
 collections:
+  - name: lessons
+    label: Уроки корейского
+    label_singular: урок
+    folder: src/data/korean/lessons
+    extension: json
+    format: json
+    create: true
+    delete: false
+    identifier_field: id
+    slug: "{{fields.id}}"
+    summary: "{{fields.number}}. {{fields.title.ru}} ({{fields.status}})"
+    sortable_fields: [number]
+    editor: { preview: false }
+    description: "Уроки курса. Новый урок появится на сайте, когда статус «Опубликован» и тема добавлена в «Курс → Темы»."
+    fields:
+      - { name: id, label: ID (lesson-07), widget: string, pattern: ["^lesson-\\d{2}$", "Формат: lesson-07"] }
+      - { name: slug, label: Адрес (lesson-7), widget: string, pattern: ["^lesson-\\d+$", "Формат: lesson-7"] }
+      - { name: number, label: Номер урока, widget: number, value_type: int }
+      - name: status
+        label: Статус
+        widget: select
+        required: true
+        default: draft
+        hint: "Черновик не показывается на сайте. Чтобы урок появился, выберите «Опубликован»."
+        options:
+          - { label: Опубликован, value: ready }
+          - { label: Черновик, value: draft }
+      - { name: hz, label: Иероглифы темы (для карточки), widget: string, required: false }
+      - name: title
+        label: Название
+        widget: object
+        collapsed: false
+        fields:
+          - { name: ru, label: Русский, widget: string, required: false }
+          - { name: en, label: English, widget: string, required: false }
+          - { name: zh, label: 中文, widget: string, required: false }
+          - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+          - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+        required: false
+      - name: subtitle
+        label: Описание
+        widget: object
+        collapsed: false
+        fields:
+          - { name: ru, label: Русский, widget: text, required: false }
+          - { name: en, label: English, widget: text, required: false }
+          - { name: zh, label: 中文, widget: text, required: false }
+          - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+          - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+        required: false
+      - name: blocks
+        label: Блоки урока (порядок и минуты)
+        widget: list
+        collapsed: true
+        fields:
+          - name: id
+            label: Блок
+            widget: select
+            options:
+              - { label: Разминка (warm), value: warm }
+              - { label: Слова (words), value: words }
+              - { label: Грамматика (gram), value: gram }
+              - { label: Текст (text), value: text }
+              - { label: Повторение (rep), value: rep }
+              - { label: Отдых (rest), value: rest }
+              - { label: Диалог (dlg), value: dlg }
+              - { label: Закрепление (wrap), value: wrap }
+              - { label: Карта блока (map), value: map }
+              - { label: Итоговый тест (test), value: test }
+              - { label: Самопроверка (self), value: self }
+          - { name: minutes, label: Минуты, widget: number, value_type: int, required: false }
+          - { name: optional, label: Необязательный (грамматика +30 мин), widget: boolean, required: false }
+        summary: "{{fields.id}} · {{fields.minutes}} мин"
+        required: false
+      - name: blockTitles
+        label: Свои названия блоков (если нужно)
+        widget: object
+        collapsed: true
+        fields:
+          - name: warm
+            label: Разминка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: words
+            label: Слова
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: gram
+            label: Грамматика
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: text
+            label: Текст
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: rep
+            label: Повторение
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: rest
+            label: Отдых
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: dlg
+            label: Диалог
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: wrap
+            label: Закрепление
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: map
+            label: Карта блока
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: test
+            label: Итоговый тест
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: self
+            label: Самопроверка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+        required: false
+      - name: blockIntro
+        label: Вступления к блокам
+        widget: object
+        collapsed: true
+        fields:
+          - name: warm
+            label: Разминка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: words
+            label: Слова
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: gram
+            label: Грамматика
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: text
+            label: Текст
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: rep
+            label: Повторение
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: rest
+            label: Отдых
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: dlg
+            label: Диалог
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: wrap
+            label: Закрепление
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: map
+            label: Карта блока
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: test
+            label: Итоговый тест
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: self
+            label: Самопроверка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        required: false
+      - name: review
+        label: "Разминка: повторение прошлой темы"
+        widget: list
+        collapsed: true
+        fields:
+          - name: prompt
+            label: Вопрос
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: options
+            label: Варианты
+            widget: list
+            field: { name: item, label: Значение, widget: string }
+            required: false
+          - { name: answer, label: Правильный ответ (точно как в вариантах), widget: string, required: false }
+          - name: why
+            label: Пояснение
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        summary: "{{fields.answer}}"
+        required: false
+      - name: soundRules
+        label: Звуковые правила 漢字 → 한글
+        widget: list
+        collapsed: true
+        fields:
+          - { name: rule, label: Правило, widget: string, required: false }
+          - name: examples
+            label: Примеры
+            widget: list
+            collapsed: true
+            fields:
+              - { name: hanja, label: 漢字, widget: string, required: false }
+              - { name: pinyin, label: Пиньинь, widget: string, required: false }
+              - { name: hangul, label: 한글, widget: string, required: false }
+            summary: "{{fields.hanja}} → {{fields.hangul}}"
+            required: false
+        summary: "{{fields.rule}}"
+        required: false
+      - name: soundQuiz
+        label: Тест по звукам
+        widget: list
+        collapsed: true
+        fields:
+          - { name: hanja, label: 漢字, widget: string, required: false }
+          - { name: pinyin, label: Пиньинь, widget: string, required: false }
+          - { name: answer, label: Ответ, widget: string, required: false }
+          - name: options
+            label: Варианты
+            widget: list
+            field: { name: item, label: Значение, widget: string }
+            required: false
+        summary: "{{fields.hanja}} → {{fields.answer}}"
+        required: false
+      - name: words
+        label: Слова
+        widget: list
+        collapsed: true
+        fields:
+          - { name: ko, label: Хангыль, widget: string, required: false }
+          - { name: rom, label: Латиница, widget: string, required: false }
+          - { name: trad, label: Иероглифы 繁, widget: string, required: false }
+          - { name: simp, label: Иероглифы 简, widget: string, required: false }
+          - { name: pinyin, label: Пиньинь, widget: string, required: false }
+          - name: meaning
+            label: Перевод
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: warning
+            label: ⚠ Ложный друг (чем отличается)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: note
+            label: Заметка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - { name: loan, label: Заимствование (не из иероглифов), widget: boolean, required: false }
+          - { name: suffix, label: Окончание (хвост слова), widget: string, required: false }
+        summary: "{{fields.ko}} · {{fields.meaning.ru}}"
+        required: false
+      - name: grammar
+        label: Грамматика
+        widget: object
+        collapsed: true
+        fields:
+          - name: sections
+            label: Разделы
+            widget: list
+            collapsed: true
+            fields:
+              - name: title
+                label: Заголовок
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: string, required: false }
+                  - { name: en, label: English, widget: string, required: false }
+                  - { name: zh, label: 中文, widget: string, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                required: false
+              - name: body
+                label: Объяснение
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: via
+                label: Параллель с китайским (только в режиме «через китайский»)
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: rules
+                label: "Карточки правил (R1, R2…)"
+                widget: list
+                field: { name: item, label: Значение, widget: string }
+                required: false
+              - name: compare
+                label: Сравнения с китайским (CMP1…)
+                widget: list
+                field: { name: item, label: Значение, widget: string }
+                required: false
+            summary: "{{fields.title.ru}}"
+            required: false
+          - name: rules
+            label: Карточки правил
+            widget: object
+            collapsed: true
+            fields:
+              - name: R1
+                label: R1
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+              - name: R2
+                label: R2
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+              - name: R3
+                label: R3
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+              - name: R4
+                label: R4
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+              - name: R5
+                label: R5
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+              - name: R6
+                label: R6
+                widget: list
+                collapsed: true
+                fields:
+                  - name: after
+                    label: После
+                    widget: select
+                    required: false
+                    options:
+                      - { label: после согласной, value: consonant }
+                      - { label: после гласной, value: vowel }
+                  - name: label
+                    label: Подпись (вместо «после…»)
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                  - { name: form, label: "Форма (пометки: {place}, {food}, {name}, {num}…)", widget: string, required: false }
+                  - { name: examples, label: Примеры, widget: string, required: false }
+                summary: "{{fields.form}}"
+                required: false
+            required: false
+          - name: compare
+            label: Сравнения с китайским
+            widget: object
+            collapsed: true
+            fields:
+              - name: CMP1
+                label: CMP1
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+              - name: CMP2
+                label: CMP2
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+              - name: CMP3
+                label: CMP3
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+              - name: CMP4
+                label: CMP4
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+              - name: CMP5
+                label: CMP5
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+              - name: CMP6
+                label: CMP6
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Корейский, widget: string, required: false }
+                  - { name: zh, label: Китайский, widget: string, required: false }
+                  - { name: order, label: Порядок слов, widget: string, required: false }
+                required: false
+            required: false
+          - name: examples
+            label: Примеры
+            widget: list
+            collapsed: true
+            fields:
+              - { name: ko, label: Хангыль, widget: string, required: false }
+              - { name: rom, label: Латиница, widget: string, required: false }
+              - { name: hanja, label: С иероглифами (漢字), widget: string, required: false }
+              - name: tr
+                label: Перевод
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: note
+                label: Заметка
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+            summary: "{{fields.ko}}"
+            required: false
+          - name: exercise
+            label: Упражнение (вставьте слово)
+            widget: list
+            collapsed: true
+            fields:
+              - { name: question, label: Предложение с пропуском __, widget: string, required: false }
+              - name: options
+                label: Варианты
+                widget: list
+                field: { name: item, label: Значение, widget: string }
+                required: false
+              - { name: answer, label: Правильный ответ, widget: string, required: false }
+              - name: why
+                label: Пояснение
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: hint
+                label: Подсказка
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ru, label: Русский, widget: string, required: false }
+                  - { name: en, label: English, widget: string, required: false }
+                  - { name: zh, label: 中文, widget: string, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                required: false
+            summary: "{{fields.question}}"
+            required: false
+        required: false
+      - name: text
+        label: Текст
+        widget: list
+        collapsed: true
+        fields:
+          - { name: ko, label: Хангыль, widget: string, required: false }
+          - { name: rom, label: Латиница, widget: string, required: false }
+          - { name: hanja, label: С иероглифами (漢字), widget: string, required: false }
+          - name: tr
+            label: Перевод
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: note
+            label: Заметка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        summary: "{{fields.ko}}"
+        required: false
+      - name: dialogue
+        label: Диалог
+        widget: object
+        collapsed: true
+        fields:
+          - name: speakers
+            label: Герои
+            widget: object
+            collapsed: true
+            fields:
+              - name: M
+                label: Герой M
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Имя по-корейски, widget: string, required: false }
+                  - name: name
+                    label: Имя
+                    widget: object
+                    collapsed: false
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                required: false
+              - name: W
+                label: Герой W
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Имя по-корейски, widget: string, required: false }
+                  - name: name
+                    label: Имя
+                    widget: object
+                    collapsed: false
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                required: false
+            required: false
+          - name: lines
+            label: Реплики
+            widget: list
+            collapsed: true
+            fields:
+              - { name: speaker, label: Кто говорит, widget: select, options: [M, W] }
+              - { name: ko, label: Хангыль, widget: string, required: false }
+              - { name: rom, label: Латиница, widget: string, required: false }
+              - { name: hanja, label: С иероглифами (漢字), widget: string, required: false }
+              - name: tr
+                label: Перевод
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: note
+                label: Заметка
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+            summary: "{{fields.speaker}}: {{fields.ko}}"
+            required: false
+        required: false
+      - name: rest
+        label: Отдых
+        widget: object
+        collapsed: true
+        fields:
+          - name: title
+            label: Заголовок
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - { name: headline, label: Крупная строка, widget: string, required: false }
+          - name: fact
+            label: Интересный факт
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        required: false
+      - name: wrap
+        label: Закрепление
+        widget: object
+        collapsed: true
+        fields:
+          - name: prompt
+            label: Задание
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: summary
+            label: Что вы теперь умеете
+            widget: list
+            collapsed: true
+            field:
+              name: item
+              label: Пункт
+              widget: object
+              collapsed: false
+              fields:
+                - { name: ru, label: Русский, widget: string, required: false }
+                - { name: en, label: English, widget: string, required: false }
+                - { name: zh, label: 中文, widget: string, required: false }
+                - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+              required: false
+            required: false
+        required: false
+  - name: reviews
+    label: Выжимки блоков
+    label_singular: выжимка
+    folder: src/data/korean/reviews
+    extension: json
+    format: json
+    create: true
+    delete: false
+    identifier_field: id
+    slug: "{{fields.id}}"
+    summary: "{{fields.number}}. {{fields.title.ru}} ({{fields.status}})"
+    editor: { preview: false }
+    fields:
+      - { name: id, label: ID (lesson-06), widget: string }
+      - { name: slug, label: Адрес (lesson-6), widget: string }
+      - { name: number, label: Номер, widget: number, value_type: int, hint: В выжимку попадают уроки с меньшими номерами после прошлой выжимки }
+      - name: status
+        label: Статус
+        widget: select
+        required: true
+        default: draft
+        hint: "Черновик не показывается на сайте. Чтобы урок появился, выберите «Опубликован»."
+        options:
+          - { label: Опубликован, value: ready }
+          - { label: Черновик, value: draft }
+      - { name: kind, label: Тип, widget: hidden, default: review }
+      - { name: hz, label: Иероглифы темы, widget: string, required: false }
+      - name: title
+        label: Название
+        widget: object
+        collapsed: false
+        fields:
+          - { name: ru, label: Русский, widget: string, required: false }
+          - { name: en, label: English, widget: string, required: false }
+          - { name: zh, label: 中文, widget: string, required: false }
+          - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+          - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+        required: false
+      - name: subtitle
+        label: Описание
+        widget: object
+        collapsed: false
+        fields:
+          - { name: ru, label: Русский, widget: text, required: false }
+          - { name: en, label: English, widget: text, required: false }
+          - { name: zh, label: 中文, widget: text, required: false }
+          - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+          - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+        required: false
+      - name: blocks
+        label: Блоки урока (порядок и минуты)
+        widget: list
+        collapsed: true
+        fields:
+          - name: id
+            label: Блок
+            widget: select
+            options:
+              - { label: Разминка (warm), value: warm }
+              - { label: Слова (words), value: words }
+              - { label: Грамматика (gram), value: gram }
+              - { label: Текст (text), value: text }
+              - { label: Повторение (rep), value: rep }
+              - { label: Отдых (rest), value: rest }
+              - { label: Диалог (dlg), value: dlg }
+              - { label: Закрепление (wrap), value: wrap }
+              - { label: Карта блока (map), value: map }
+              - { label: Итоговый тест (test), value: test }
+              - { label: Самопроверка (self), value: self }
+          - { name: minutes, label: Минуты, widget: number, value_type: int, required: false }
+          - { name: optional, label: Необязательный (грамматика +30 мин), widget: boolean, required: false }
+        summary: "{{fields.id}} · {{fields.minutes}} мин"
+        required: false
+      - name: blockIntro
+        label: Вступления к блокам
+        widget: object
+        collapsed: true
+        fields:
+          - name: warm
+            label: Разминка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: words
+            label: Слова
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: gram
+            label: Грамматика
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: text
+            label: Текст
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: rep
+            label: Повторение
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: rest
+            label: Отдых
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: dlg
+            label: Диалог
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: wrap
+            label: Закрепление
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: map
+            label: Карта блока
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: test
+            label: Итоговый тест
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: self
+            label: Самопроверка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        required: false
+      - name: blockTitles
+        label: Названия блоков
+        widget: object
+        collapsed: true
+        fields:
+          - name: warm
+            label: Разминка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: words
+            label: Слова
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: gram
+            label: Грамматика
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: text
+            label: Текст
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: rep
+            label: Повторение
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: rest
+            label: Отдых
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: dlg
+            label: Диалог
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: wrap
+            label: Закрепление
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: map
+            label: Карта блока
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: test
+            label: Итоговый тест
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: self
+            label: Самопроверка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+        required: false
+      - name: grammarTable
+        label: Таблица грамматики
+        widget: list
+        collapsed: true
+        fields:
+          - { name: pattern, label: Конструкция, widget: string, required: false }
+          - name: meaning
+            label: Значение
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - { name: example, label: Пример, widget: string, required: false }
+          - { name: zh, label: Китайская параллель, widget: string, required: false }
+          - { name: lesson, label: Урок, widget: number, value_type: int, required: false }
+        summary: "{{fields.pattern}}"
+        required: false
+      - name: text
+        label: Мини-текст
+        widget: list
+        collapsed: true
+        fields:
+          - { name: ko, label: Хангыль, widget: string, required: false }
+          - { name: rom, label: Латиница, widget: string, required: false }
+          - { name: hanja, label: С иероглифами (漢字), widget: string, required: false }
+          - name: tr
+            label: Перевод
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - name: note
+            label: Заметка
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        summary: "{{fields.ko}}"
+        required: false
+      - name: dialogue
+        label: Диалог
+        widget: object
+        collapsed: true
+        fields:
+          - name: speakers
+            label: Герои
+            widget: object
+            collapsed: true
+            fields:
+              - name: M
+                label: Герой M
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Имя по-корейски, widget: string, required: false }
+                  - name: name
+                    label: Имя
+                    widget: object
+                    collapsed: false
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                required: false
+              - name: W
+                label: Герой W
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ko, label: Имя по-корейски, widget: string, required: false }
+                  - name: name
+                    label: Имя
+                    widget: object
+                    collapsed: false
+                    fields:
+                      - { name: ru, label: Русский, widget: string, required: false }
+                      - { name: en, label: English, widget: string, required: false }
+                      - { name: zh, label: 中文, widget: string, required: false }
+                      - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                      - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                    required: false
+                required: false
+            required: false
+          - name: lines
+            label: Реплики
+            widget: list
+            collapsed: true
+            fields:
+              - { name: speaker, label: Кто говорит, widget: select, options: [M, W] }
+              - { name: ko, label: Хангыль, widget: string, required: false }
+              - { name: rom, label: Латиница, widget: string, required: false }
+              - { name: hanja, label: С иероглифами (漢字), widget: string, required: false }
+              - name: tr
+                label: Перевод
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+              - name: note
+                label: Заметка
+                widget: object
+                collapsed: true
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+            summary: "{{fields.speaker}}: {{fields.ko}}"
+            required: false
+        required: false
+      - name: test
+        label: Итоговый тест
+        widget: list
+        collapsed: true
+        fields:
+          - name: prompt
+            label: Вопрос
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - { name: ko, label: Корейское слово или фраза в вопросе, widget: string, required: false }
+          - name: options
+            label: Варианты по-корейски (первый — правильный)
+            widget: list
+            field: { name: item, label: Значение, widget: string }
+            required: false
+          - name: optionsL
+            label: Или варианты переводом (первый — правильный)
+            widget: list
+            collapsed: true
+            field:
+              name: item
+              label: Вариант
+              widget: object
+              collapsed: false
+              fields:
+                - { name: ru, label: Русский, widget: string, required: false }
+                - { name: en, label: English, widget: string, required: false }
+                - { name: zh, label: 中文, widget: string, required: false }
+                - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+              required: false
+            required: false
+          - name: why
+            label: Пояснение
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+          - { name: lesson, label: Из урока, widget: number, value_type: int, required: false }
+        summary: "{{fields.lesson}} · {{fields.prompt.ru}}"
+        required: false
+      - name: selfcheck
+        label: Самопроверка «Я могу…»
+        widget: list
+        collapsed: true
+        fields:
+          - name: can
+            label: Я могу…
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - { name: say, label: "Шаблон (пометки {name}, {place}…)", widget: string, required: false }
+          - { name: ex, label: Пример, widget: string, required: false }
+          - { name: lesson, label: Урок, widget: number, value_type: int, required: false }
+        summary: "{{fields.say}}"
+        required: false
+      - name: rest
+        label: Отдых
+        widget: object
+        collapsed: true
+        fields:
+          - name: title
+            label: Заголовок
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - { name: headline, label: Крупная строка, widget: string, required: false }
+          - name: fact
+            label: Интересный факт
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: text, required: false }
+              - { name: en, label: English, widget: text, required: false }
+              - { name: zh, label: 中文, widget: text, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+            required: false
+        required: false
+  - name: course
+    label: Курс
+    editor: { preview: false }
+    files:
+      - name: korean
+        label: "Корейский: темы курса"
+        file: src/data/korean/course.json
+        format: json
+        fields:
+          - { name: id, label: ID, widget: string }
+          - { name: slug, label: Адрес, widget: string }
+          - { name: color, label: Цвет, widget: string, required: false }
+          - { name: hz, label: Иероглифы, widget: string, required: false }
+          - { name: ko, label: По-корейски, widget: string, required: false }
+          - name: title
+            label: Название курса
+            widget: object
+            collapsed: false
+            fields:
+              - { name: ru, label: Русский, widget: string, required: false }
+              - { name: en, label: English, widget: string, required: false }
+              - { name: zh, label: 中文, widget: string, required: false }
+              - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+              - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+            required: false
+          - name: topics
+            label: Темы
+            widget: list
+            collapsed: true
+            fields:
+              - { name: number, label: Номер, widget: number, value_type: int, required: false }
+              - { name: hz, label: Иероглифы, widget: string, required: false }
+              - { name: ko, label: По-корейски, widget: string, required: false }
+              - name: title
+                label: Название
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: string, required: false }
+                  - { name: en, label: English, widget: string, required: false }
+                  - { name: zh, label: 中文, widget: string, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                required: false
+              - { name: lesson, label: Адрес урока (lesson-7), widget: string, required: false }
+              - name: kind
+                label: Тип
+                widget: select
+                required: false
+                options:
+                  - { label: Выжимка, value: review }
+              - name: status
+                label: Статус
+                widget: select
+                required: false
+                options:
+                  - { label: Готово, value: ready }
+                  - { label: Скоро, value: soon }
+            summary: "{{fields.number}}. {{fields.title.ru}} · {{fields.status}}"
+            required: false
   - name: pages
     label: Страницы
+    label_singular: страница
     folder: src/content/pages
+    extension: md
+    format: frontmatter
     create: false
+    delete: false
     i18n: true
+    identifier_field: title
+    editor: { preview: false }
     fields:
       - { name: title, label: Заголовок, widget: string, i18n: true }
-      - { name: description, label: Описание, widget: string, i18n: true }
-      - { name: updated, label: Обновлено, widget: datetime, required: false, i18n: duplicate }
+      - { name: description, label: Описание для поиска, widget: string, required: false, i18n: true }
       - { name: body, label: Текст, widget: markdown, i18n: true }
-
+  - name: strings
+    label: Строки интерфейса
+    editor: { preview: false }
+    description: "Все надписи сайта. Имя поля — ключ строки, подсказка — русский текст."
+    files:
+      - { name: ru, label: Русский (ru), file: src/i18n/ru.json, format: json, fields: *strings }
+      - { name: en, label: English (en), file: src/i18n/en.json, format: json, fields: *strings }
+      - { name: zh, label: 中文 (zh), file: src/i18n/zh.json, format: json, fields: *strings }
+      - { name: uz, label: Oʻzbekcha (uz), file: src/i18n/uz.json, format: json, fields: *strings }
+      - { name: tg, label: Тоҷикӣ (tg), file: src/i18n/tg.json, format: json, fields: *strings }
   - name: settings
     label: Настройки
+    editor: { preview: false }
     files:
-      - name: site
-        label: Сайт
-        file: src/data/site.json
-        fields:
-          - { name: name, label: Название, widget: string }
-          - { name: logo, label: Логотип (текст), widget: string }
-          - { name: email, label: Почта для связи, widget: string }
-          - { name: telegram, label: Telegram, widget: string, required: false }
-          - name: adsense
-            label: AdSense
-            widget: object
-            fields:
-              - { name: enabled, label: Включить, widget: boolean }
-              - { name: client, label: ID клиента (ca-pub-…), widget: string }
       - name: materials
         label: Материалы
         file: src/data/materials.json
+        format: json
         fields:
           - name: items
             label: Материалы
             widget: list
+            collapsed: true
             fields:
-              - { name: id, label: ID, widget: string }
-              - { name: type, label: Тип, widget: select, options: [free, paid] }
-              - { name: course, label: Курс, widget: string }
-              - { name: format, label: Формат, widget: string }
-              - { name: file, label: Файл (для бесплатных), widget: file, required: false }
-              - { name: price, label: Цена, widget: string, required: false }
-              - { name: payUrl, label: Платёжная ссылка, widget: string, required: false }
-              - &l10n { name: title, label: Название, widget: object, fields: [{ name: ru, widget: string }, { name: en, widget: string }, { name: zh, widget: string }, { name: uz, widget: string, required: false }, { name: tg, widget: string, required: false }] }
-              - { <<: *l10n, name: description, label: Описание }
-
-  # Уроки (src/data/korean/lessons/*.json) пока правятся в файлах напрямую: в схеме урока много вложенных
-  # блоков (грамматика, диалог, упражнения), и неполная схема в Decap может стереть поля при сохранении.
-  # Полную коллекцию для уроков добавим следующим шагом.
+              - { name: id, label: "ID (латиницей, без пробелов)", widget: string }
+              - name: type
+                label: Тип
+                widget: select
+                options:
+                  - { label: Бесплатно, value: free }
+                  - { label: Платно, value: paid }
+              - { name: course, label: Курс (korean), widget: string, required: false }
+              - { name: format, label: Формат (PDF · A4), widget: string, required: false }
+              - { name: file, label: "Файл (PDF, CSV…)", widget: file, required: false, hint: Загрузите файл или оставьте пустым }
+              - { name: page, label: Или страница сайта (materials/…/), widget: string, required: false }
+              - { name: price, label: "Цена (например 4,99 $)", widget: string, required: false }
+              - { name: payUrl, label: "Платёжная ссылка (Stripe, Lemon Squeezy…)", widget: string, required: false }
+              - name: title
+                label: Название
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: string, required: false }
+                  - { name: en, label: English, widget: string, required: false }
+                  - { name: zh, label: 中文, widget: string, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: string, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: string, required: false }
+                required: false
+              - name: description
+                label: Описание
+                widget: object
+                collapsed: false
+                fields:
+                  - { name: ru, label: Русский, widget: text, required: false }
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: uz, label: Oʻzbekcha, widget: text, required: false }
+                  - { name: tg, label: Тоҷикӣ, widget: text, required: false }
+                required: false
+            summary: "{{fields.title.ru}} · {{fields.type}}"
+            required: false
+      - name: site
+        label: Сайт и контакты
+        file: src/data/site.json
+        format: json
+        fields:
+          - { name: name, label: Название сайта, widget: string }
+          - { name: email, label: Почта для связи, widget: string }
+          - { name: telegram, label: Telegram (@имя), widget: string, required: false }
+          - { name: instagram, label: Instagram (@имя), widget: string, required: false }
+          - { name: whatsapp, label: WhatsApp (номер с +), widget: string, required: false }
+          - name: adsense
+            label: Реклама AdSense
+            widget: object
+            collapsed: false
+            fields:
+              - { name: enabled, label: Включить, widget: boolean, required: false }
+              - { name: client, label: ID клиента (ca-pub-…), widget: string, required: false }
+            required: false

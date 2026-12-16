@@ -27,6 +27,8 @@ const nav = (['about', 'privacy', 'contacts'].includes(page) ? page : undefined)
       <div class="panel">
         <p style="margin:0"><b>{t('contact_email')}:</b> <a href={`mailto:${site.email}`}>{site.email}</a></p>
         {site.telegram && <p style="margin:8px 0 0"><b>{t('contact_tg')}:</b> <a href={`https://t.me/${site.telegram.replace(/^@/, '')}`}>{site.telegram}</a></p>}
+        {(site as any).instagram && <p style="margin:8px 0 0"><b>Instagram:</b> <a href={`https://instagram.com/${(site as any).instagram.replace(/^@/, '')}`} rel="noopener">{(site as any).instagram}</a></p>}
+        {(site as any).whatsapp && <p style="margin:8px 0 0"><b>WhatsApp:</b> <a href={`https://wa.me/${(site as any).whatsapp.replace(/[^\d]/g, '')}`} rel="noopener">{(site as any).whatsapp}</a></p>}
       </div>
     )}
     {frontmatter.updated && <p style="color:var(--mute);font-size:14px;margin-top:30px">{String(frontmatter.updated instanceof Date ? frontmatter.updated.toISOString().slice(0, 10) : frontmatter.updated)}</p>}
