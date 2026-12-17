@@ -93,11 +93,11 @@
       "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
     },
     "gram": {
-      "ru": "Возьмите лист бумаги или поднесите ладонь ко рту: так проще всего почувствовать разницу между тремя видами согласных.",
-      "en": "Hold a sheet of paper or your palm in front of your mouth: it’s the easiest way to feel the difference between the three kinds of consonants.",
-      "zh": "拿一张纸或把手掌放在嘴前：这是感受三类辅音区别最简单的办法。",
-      "uz": "Ogʻzingiz oldiga qogʻoz yoki kaftingizni tuting: farqni his qilasiz.",
-      "tg": "Варақ ё кафи дастро назди даҳон гиред: фарқро ҳис мекунед."
+      "ru": "Главная часть урока. Смотрим буквы по две-три: звук, подсказка и образ, ▶ — послушать. После каждой группы два коротких вопроса только по этим буквам. В конце отметьте, что уже знаете.",
+      "en": "The core of the lesson. Letters come two or three at a time: sound, hint and a picture to remember, ▶ to listen. After each group, two short questions on just those letters. At the end, mark what you already know.",
+      "zh": "本课的核心。字母两三个一组：读音、提示和记忆图像，点 ▶ 听发音。每组后面有两道小题，只考这几个字母。最后标出你已经会了的。",
+      "uz": "Darsning asosiy qismi. Harflar ikki-uchtadan: tovush, maslahat va eslab qolish uchun obraz, ▶ — tinglash. Har guruhdan keyin faqat shu harflar boʻyicha ikkita qisqa savol. Oxirida nimani bilishingizni belgilang.",
+      "tg": "Қисми асосии дарс. Ҳарфҳо дутоӣ-сетоӣ: садо, маслиҳат ва образ барои ёдгирӣ, ▶ — гӯш кардан. Пас аз ҳар гурӯҳ ду саволи кӯтоҳ танҳо аз рӯи ҳамин ҳарфҳо. Дар охир қайд кунед, ки чиро аллакай медонед."
     },
     "text": {
       "ru": "Цены и вкусы. Следите за парами 사다 / 싸다, 자다 / 짜다.",
@@ -450,6 +450,688 @@
         "uz": "uxlamoq",
         "tg": "хобидан"
       }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "У корейской согласной бывает три вида: слабый (знакомая ㄱ), с выдохом (ㅋ: лишняя чёрточка = лишний воздух) и напряжённый (ㄲ: двойная буква = твёрдо, без воздуха). Поднесите ладонь ко рту: на ㅋ почувствуете струю воздуха.",
+        "en": "A Korean consonant comes in three kinds: lax (the familiar ㄱ), aspirated (ㅋ: an extra stroke = extra air) and tense (ㄲ: a double letter = hard, no air). Hold your palm to your mouth: on ㅋ you will feel a puff.",
+        "zh": "韩语辅音有三种：松音（学过的 ㄱ）、送气音（ㅋ：多一笔＝多一股气）和紧音（ㄲ：双写＝发音硬，没有气）。把手掌放在嘴前，说 ㅋ 时能感到气流。",
+        "uz": "Koreys undoshining uch turi bor: boʻsh (tanish ㄱ), nafasli (ㅋ: qoʻshimcha chiziq = qoʻshimcha havo) va taranglangan (ㄲ: qoʻsh harf = qattiq, havosiz). Kaftingizni ogʻzingizga tuting: ㅋ da havo oqimini sezasiz.",
+        "tg": "Ҳамсадои кореягӣ се намуд дорад: суст (ㄱ-и шинос), бо нафас (ㅋ: хатчаи иловагӣ = ҳавои иловагӣ) ва шиддатнок (ㄲ: ҳарфи дукарата = сахт, бе ҳаво). Кафро ба даҳон наздик кунед: дар ㅋ ҷараёни ҳаворо ҳис мекунед."
+      },
+      "items": [
+        {
+          "ch": "ㄱ",
+          "rom": "g",
+          "say": "가",
+          "hint": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          },
+          "img": {
+            "ru": "Знакомая ㄱ: мягко, с лёгким выдохом.",
+            "en": "The familiar ㄱ: soft, with a light puff.",
+            "zh": "学过的 ㄱ：轻轻的，气流很弱。",
+            "uz": "Tanish ㄱ: yumshoq, yengil nafas bilan.",
+            "tg": "ㄱ-и шинос: мулоим, бо нафаси сабук."
+          },
+          "ex": "고기",
+          "exRom": "gogi",
+          "exTr": {
+            "ru": "мясо",
+            "en": "meat",
+            "zh": "肉",
+            "uz": "goʻsht",
+            "tg": "гӯшт"
+          }
+        },
+        {
+          "ch": "ㅋ",
+          "rom": "k",
+          "say": "카",
+          "hint": {
+            "ru": "с выдохом: «кх», бумага колышется",
+            "en": "aspirated: a strong puff, “кh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          },
+          "img": {
+            "ru": "ㄱ с лишней чёрточкой: лишний воздух, «кх».",
+            "en": "ㄱ with an extra stroke: extra air, a strong puff.",
+            "zh": "ㄱ 多一笔：多出一股气，送气很强。",
+            "uz": "Qoʻshimcha chiziqli ㄱ: ortiqcha havo, kuchli nafas.",
+            "tg": "ㄱ бо хатчаи иловагӣ: ҳавои зиёд, нафаси қавӣ."
+          },
+          "ex": "커피",
+          "exRom": "keopi",
+          "exTr": {
+            "ru": "кофе",
+            "en": "coffee",
+            "zh": "咖啡",
+            "uz": "qahva",
+            "tg": "қаҳва"
+          }
+        },
+        {
+          "ch": "ㄲ",
+          "rom": "kk",
+          "say": "까",
+          "hint": {
+            "ru": "напряжённый: твёрдое «к» без воздуха",
+            "en": "tense: a hard “к” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          },
+          "img": {
+            "ru": "Две ㄱ рядом: звук сжат и твёрд, воздуха нет — «кк».",
+            "en": "Two ㄱ side by side: tight and hard, no air.",
+            "zh": "两个 ㄱ 并排：发音紧而硬，没有气流。",
+            "uz": "Ikkita ㄱ yonma-yon: tovush siqiq va qattiq, havo yoʻq.",
+            "tg": "Ду ㄱ паҳлӯи ҳам: садо фишурда ва сахт, бе ҳаво."
+          },
+          "ex": "아까",
+          "exRom": "akka",
+          "exTr": {
+            "ru": "только что",
+            "en": "a moment ago",
+            "zh": "刚才",
+            "uz": "hozirgina",
+            "tg": "ҳозир, чанде пеш"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Где сильный выдох? Поднесите ладонь ко рту и скажите все три.",
+            "en": "Which one has a strong puff of air? Hold your palm to your mouth and say all three.",
+            "zh": "哪个送气最强？把手掌放在嘴前，三个都说一遍。",
+            "uz": "Qaysi birida kuchli nafas bor? Kaftingizni ogʻzingizga tutib, uchalasini ayting.",
+            "tg": "Дар кадомаш нафаси қавӣ ҳаст? Кафро ба даҳон наздик карда, ҳар серо гӯед."
+          },
+          "options": [
+            "ㄱ",
+            "ㅋ",
+            "ㄲ"
+          ],
+          "answer": "ㅋ",
+          "why": {
+            "ru": "ㅋ — ㄱ с лишней чёрточкой, лишний воздух: 커피.",
+            "en": "ㅋ is ㄱ plus a stroke, plus air: 커피.",
+            "zh": "ㅋ 是 ㄱ 多一笔，多一股气：커피。",
+            "uz": "ㅋ — chiziqli ㄱ, ortiqcha havo: 커피.",
+            "tg": "ㅋ — ㄱ бо хатча, ҳавои иловагӣ: 커피."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Послушайте ▶ и выберите слог.",
+            "en": "Listen ▶ and pick the syllable.",
+            "zh": "听 ▶，选出听到的音节。",
+            "uz": "Tinglang ▶ va boʻgʻinni tanlang.",
+            "tg": "Гӯш кунед ▶ ва ҳиҷоро интихоб кунед."
+          },
+          "say": "까",
+          "options": [
+            "가",
+            "카",
+            "까"
+          ],
+          "answer": "까",
+          "why": {
+            "ru": "까: твёрдо и без воздуха, буква двойная.",
+            "en": "까: hard and airless, a double letter.",
+            "zh": "까：硬，没有气流，是双写字母。",
+            "uz": "까: qattiq va havosiz, qoʻsh harf.",
+            "tg": "까: сахт ва бе ҳаво, ҳарфи дукарата."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Тройка ㄷ ㅌ ㄸ: слабая (уже знакомая), с выдохом и напряжённая.",
+        "en": "The trio ㄷ ㅌ ㄸ: lax (already known), aspirated and tense.",
+        "zh": "ㄷ ㅌ ㄸ 三兄弟：松音（学过）、送气音和紧音。",
+        "uz": "ㄷ ㅌ ㄸ uchligi: boʻsh (tanish), nafasli va taranglangan.",
+        "tg": "Сегонаи ㄷ ㅌ ㄸ: суст (шинос), бо нафас ва шиддатнок."
+      },
+      "items": [
+        {
+          "ch": "ㄷ",
+          "rom": "d",
+          "say": "다",
+          "hint": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          },
+          "img": {
+            "ru": "Знакомая ㄷ: мягко, с лёгким выдохом.",
+            "en": "The familiar ㄷ: soft, with a light puff.",
+            "zh": "学过的 ㄷ：轻轻的，气流很弱。",
+            "uz": "Tanish ㄷ: yumshoq, yengil nafas bilan.",
+            "tg": "ㄷ-и шинос: мулоим, бо нафаси сабук."
+          },
+          "ex": "다리",
+          "exRom": "dari",
+          "exTr": {
+            "ru": "нога; мост",
+            "en": "leg; bridge",
+            "zh": "腿；桥",
+            "uz": "oyoq; koʻprik",
+            "tg": "пой; пул"
+          }
+        },
+        {
+          "ch": "ㅌ",
+          "rom": "t",
+          "say": "타",
+          "hint": {
+            "ru": "с выдохом: «тх», бумага колышется",
+            "en": "aspirated: a strong puff, “тh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          },
+          "img": {
+            "ru": "ㄷ с лишней чёрточкой: лишний воздух, «тх».",
+            "en": "ㄷ with an extra stroke: extra air, a strong puff.",
+            "zh": "ㄷ 多一笔：多出一股气，送气很强。",
+            "uz": "Qoʻshimcha chiziqli ㄷ: ortiqcha havo, kuchli nafas.",
+            "tg": "ㄷ бо хатчаи иловагӣ: ҳавои зиёд, нафаси қавӣ."
+          },
+          "ex": "토마토",
+          "exRom": "tomato",
+          "exTr": {
+            "ru": "помидор",
+            "en": "tomato",
+            "zh": "西红柿",
+            "uz": "pomidor",
+            "tg": "помидор"
+          }
+        },
+        {
+          "ch": "ㄸ",
+          "rom": "tt",
+          "say": "따",
+          "hint": {
+            "ru": "напряжённый: твёрдое «т» без воздуха",
+            "en": "tense: a hard “т” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          },
+          "img": {
+            "ru": "Две ㄷ рядом: звук сжат и твёрд, воздуха нет — «тт».",
+            "en": "Two ㄷ side by side: tight and hard, no air.",
+            "zh": "两个 ㄷ 并排：发音紧而硬，没有气流。",
+            "uz": "Ikkita ㄷ yonma-yon: tovush siqiq va qattiq, havo yoʻq.",
+            "tg": "Ду ㄷ паҳлӯи ҳам: садо фишурда ва сахт, бе ҳаво."
+          },
+          "ex": "딸",
+          "exRom": "ttal",
+          "exTr": {
+            "ru": "дочь",
+            "en": "daughter",
+            "zh": "女儿",
+            "uz": "qiz (farzand)",
+            "tg": "духтар (фарзанд)"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Какое слово значит «дочь»?",
+            "en": "Which word means “daughter”?",
+            "zh": "哪个词是“女儿”？",
+            "uz": "Qaysi soʻz «qiz (farzand)» degani?",
+            "tg": "Кадом калима «духтар (фарзанд)» аст?"
+          },
+          "options": [
+            "딸",
+            "달",
+            "탈"
+          ],
+          "answer": "딸",
+          "why": {
+            "ru": "딸 — с твёрдой ㄸ. 달 — «луна», 탈 — «маска».",
+            "en": "딸 has a tense ㄸ. 달 is “moon”, 탈 is “mask”.",
+            "zh": "딸 是紧音 ㄸ。달 是“月亮”，탈 是“面具”。",
+            "uz": "딸 — qattiq ㄸ bilan. 달 — «oy», 탈 — «niqob».",
+            "tg": "딸 — бо ㄸ-и сахт. 달 — «моҳ», 탈 — «ниқоб»."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Послушайте ▶ и выберите слог.",
+            "en": "Listen ▶ and pick the syllable.",
+            "zh": "听 ▶，选出听到的音节。",
+            "uz": "Tinglang ▶ va boʻgʻinni tanlang.",
+            "tg": "Гӯш кунед ▶ ва ҳиҷоро интихоб кунед."
+          },
+          "say": "타",
+          "options": [
+            "다",
+            "타",
+            "따"
+          ],
+          "answer": "타",
+          "why": {
+            "ru": "타: сильный выдох, ㅌ.",
+            "en": "타: a strong puff, ㅌ.",
+            "zh": "타：送气很强，是 ㅌ。",
+            "uz": "타: kuchli nafas, ㅌ.",
+            "tg": "타: нафаси қавӣ, ㅌ."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Тройка ㅂ ㅍ ㅃ: слабая (уже знакомая), с выдохом и напряжённая.",
+        "en": "The trio ㅂ ㅍ ㅃ: lax (already known), aspirated and tense.",
+        "zh": "ㅂ ㅍ ㅃ 三兄弟：松音（学过）、送气音和紧音。",
+        "uz": "ㅂ ㅍ ㅃ uchligi: boʻsh (tanish), nafasli va taranglangan.",
+        "tg": "Сегонаи ㅂ ㅍ ㅃ: суст (шинос), бо нафас ва шиддатнок."
+      },
+      "items": [
+        {
+          "ch": "ㅂ",
+          "rom": "b",
+          "say": "바",
+          "hint": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          },
+          "img": {
+            "ru": "Знакомая ㅂ: мягко, с лёгким выдохом.",
+            "en": "The familiar ㅂ: soft, with a light puff.",
+            "zh": "学过的 ㅂ：轻轻的，气流很弱。",
+            "uz": "Tanish ㅂ: yumshoq, yengil nafas bilan.",
+            "tg": "ㅂ-и шинос: мулоим, бо нафаси сабук."
+          },
+          "ex": "바지",
+          "exRom": "baji",
+          "exTr": {
+            "ru": "брюки",
+            "en": "trousers",
+            "zh": "裤子",
+            "uz": "shim",
+            "tg": "шим"
+          }
+        },
+        {
+          "ch": "ㅍ",
+          "rom": "p",
+          "say": "파",
+          "hint": {
+            "ru": "с выдохом: «пх», бумага колышется",
+            "en": "aspirated: a strong puff, “пh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          },
+          "img": {
+            "ru": "Новая форма: «столик» из двух перекладин. Губы раскрываются с сильным выдохом, «пх».",
+            "en": "A new shape, like a little table. Lips pop open with a strong puff.",
+            "zh": "新形状，像一张小桌子。嘴唇张开，送气很强。",
+            "uz": "Yangi shakl, kichik stolchaga oʻxshaydi. Lablar kuchli nafas bilan ochiladi.",
+            "tg": "Шакли нав, мисли мизчаи хурд. Лабҳо бо нафаси қавӣ кушода мешаванд."
+          },
+          "ex": "피자",
+          "exRom": "pija",
+          "exTr": {
+            "ru": "пицца",
+            "en": "pizza",
+            "zh": "比萨",
+            "uz": "pitsa",
+            "tg": "питса"
+          }
+        },
+        {
+          "ch": "ㅃ",
+          "rom": "pp",
+          "say": "빠",
+          "hint": {
+            "ru": "напряжённый: твёрдое «п» без воздуха",
+            "en": "tense: a hard “п” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          },
+          "img": {
+            "ru": "Две ㅂ рядом: звук сжат и твёрд, воздуха нет — «пп».",
+            "en": "Two ㅂ side by side: tight and hard, no air.",
+            "zh": "两个 ㅂ 并排：发音紧而硬，没有气流。",
+            "uz": "Ikkita ㅂ yonma-yon: tovush siqiq va qattiq, havo yoʻq.",
+            "tg": "Ду ㅂ паҳлӯи ҳам: садо фишурда ва сахт, бе ҳаво."
+          },
+          "ex": "빵",
+          "exRom": "ppang",
+          "exTr": {
+            "ru": "хлеб",
+            "en": "bread",
+            "zh": "面包",
+            "uz": "non",
+            "tg": "нон"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Где сильный выдох? Поднесите ладонь ко рту и скажите все три.",
+            "en": "Which one has a strong puff of air? Hold your palm to your mouth and say all three.",
+            "zh": "哪个送气最强？把手掌放在嘴前，三个都说一遍。",
+            "uz": "Qaysi birida kuchli nafas bor? Kaftingizni ogʻzingizga tutib, uchalasini ayting.",
+            "tg": "Дар кадомаш нафаси қавӣ ҳаст? Кафро ба даҳон наздик карда, ҳар серо гӯед."
+          },
+          "options": [
+            "ㅂ",
+            "ㅍ",
+            "ㅃ"
+          ],
+          "answer": "ㅍ",
+          "why": {
+            "ru": "ㅍ — с выдохом: 피자.",
+            "en": "ㅍ is aspirated: 피자.",
+            "zh": "ㅍ 是送气音：피자。",
+            "uz": "ㅍ — nafasli: 피자.",
+            "tg": "ㅍ — бо нафас: 피자."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Послушайте ▶ и выберите слог.",
+            "en": "Listen ▶ and pick the syllable.",
+            "zh": "听 ▶，选出听到的音节。",
+            "uz": "Tinglang ▶ va boʻgʻinni tanlang.",
+            "tg": "Гӯш кунед ▶ ва ҳиҷоро интихоб кунед."
+          },
+          "say": "빠",
+          "options": [
+            "바",
+            "파",
+            "빠"
+          ],
+          "answer": "빠",
+          "why": {
+            "ru": "빠: твёрдо, без воздуха, как в 아빠.",
+            "en": "빠: hard, no air, as in 아빠.",
+            "zh": "빠：硬，没有气流，像 아빠。",
+            "uz": "빠: qattiq, havosiz, 아빠 dagidek.",
+            "tg": "빠: сахт, бе ҳаво, мисли 아빠."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Тройка ㅈ ㅊ ㅉ: слабая (уже знакомая), с выдохом и напряжённая.",
+        "en": "The trio ㅈ ㅊ ㅉ: lax (already known), aspirated and tense.",
+        "zh": "ㅈ ㅊ ㅉ 三兄弟：松音（学过）、送气音和紧音。",
+        "uz": "ㅈ ㅊ ㅉ uchligi: boʻsh (tanish), nafasli va taranglangan.",
+        "tg": "Сегонаи ㅈ ㅊ ㅉ: суст (шинос), бо нафас ва шиддатнок."
+      },
+      "items": [
+        {
+          "ch": "ㅈ",
+          "rom": "j",
+          "say": "자",
+          "hint": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          },
+          "img": {
+            "ru": "Знакомая ㅈ: мягко, с лёгким выдохом.",
+            "en": "The familiar ㅈ: soft, with a light puff.",
+            "zh": "学过的 ㅈ：轻轻的，气流很弱。",
+            "uz": "Tanish ㅈ: yumshoq, yengil nafas bilan.",
+            "tg": "ㅈ-и шинос: мулоим, бо нафаси сабук."
+          },
+          "ex": "지도",
+          "exRom": "jido",
+          "exTr": {
+            "ru": "карта",
+            "en": "map",
+            "zh": "地图",
+            "uz": "xarita",
+            "tg": "харита"
+          }
+        },
+        {
+          "ch": "ㅊ",
+          "rom": "ch",
+          "say": "차",
+          "hint": {
+            "ru": "с выдохом: «чх», бумага колышется",
+            "en": "aspirated: a strong puff, “чh”",
+            "zh": "送气音：气流强，纸会抖",
+            "uz": "nafasli: kuchli havo",
+            "tg": "нафасдор: ҳавои қавӣ"
+          },
+          "img": {
+            "ru": "ㅈ с лишней чёрточкой: лишний воздух, «чх».",
+            "en": "ㅈ with an extra stroke: extra air, a strong puff.",
+            "zh": "ㅈ 多一笔：多出一股气，送气很强。",
+            "uz": "Qoʻshimcha chiziqli ㅈ: ortiqcha havo, kuchli nafas.",
+            "tg": "ㅈ бо хатчаи иловагӣ: ҳавои зиёд, нафаси қавӣ."
+          },
+          "ex": "차",
+          "exRom": "cha",
+          "exTr": {
+            "ru": "чай; машина",
+            "en": "tea; car",
+            "zh": "茶；车",
+            "uz": "choy; mashina",
+            "tg": "чой; мошин"
+          }
+        },
+        {
+          "ch": "ㅉ",
+          "rom": "jj",
+          "say": "짜",
+          "hint": {
+            "ru": "напряжённый: твёрдое «ч» без воздуха",
+            "en": "tense: a hard “ч” with no air",
+            "zh": "紧音：绷紧，不送气",
+            "uz": "tarang: havosiz",
+            "tg": "шиддатнок: бе ҳаво"
+          },
+          "img": {
+            "ru": "Две ㅈ рядом: звук сжат и твёрд, воздуха нет — «чч».",
+            "en": "Two ㅈ side by side: tight and hard, no air.",
+            "zh": "两个 ㅈ 并排：发音紧而硬，没有气流。",
+            "uz": "Ikkita ㅈ yonma-yon: tovush siqiq va qattiq, havo yoʻq.",
+            "tg": "Ду ㅈ паҳлӯи ҳам: садо фишурда ва сахт, бе ҳаво."
+          },
+          "ex": "짜다",
+          "exRom": "jjada",
+          "exTr": {
+            "ru": "солёный",
+            "en": "salty",
+            "zh": "咸",
+            "uz": "shoʻr",
+            "tg": "шӯр"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Какое слово значит «солёный»?",
+            "en": "Which word means “salty”?",
+            "zh": "哪个词是“咸”？",
+            "uz": "Qaysi soʻz «shoʻr» degani?",
+            "tg": "Кадом калима «шӯр» аст?"
+          },
+          "options": [
+            "짜다",
+            "자다",
+            "차다"
+          ],
+          "answer": "짜다",
+          "why": {
+            "ru": "짜다 «солёный» — с ㅉ. 자다 — «спать».",
+            "en": "짜다 “salty” has ㅉ. 자다 is “to sleep”.",
+            "zh": "짜다“咸”是紧音 ㅉ。자다 是“睡觉”。",
+            "uz": "짜다 «shoʻr» — ㅉ bilan. 자다 — «uxlamoq».",
+            "tg": "짜다 «шӯр» — бо ㅉ. 자다 — «хобидан»."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Послушайте ▶ и выберите слог.",
+            "en": "Listen ▶ and pick the syllable.",
+            "zh": "听 ▶，选出听到的音节。",
+            "uz": "Tinglang ▶ va boʻgʻinni tanlang.",
+            "tg": "Гӯш кунед ▶ ва ҳиҷоро интихоб кунед."
+          },
+          "say": "차",
+          "options": [
+            "자",
+            "차",
+            "짜"
+          ],
+          "answer": "차",
+          "why": {
+            "ru": "차 «чай; машина»: сильный выдох, ㅊ.",
+            "en": "차 “tea; car”: a strong puff, ㅊ.",
+            "zh": "차“茶；车”：送气很强，是 ㅊ。",
+            "uz": "차 «choy; mashina»: kuchli nafas, ㅊ.",
+            "tg": "차 «чой; мошин»: нафаси қавӣ, ㅊ."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "У ㅅ буквы с выдохом нет, только пара: слабая ㅅ и напряжённая ㅆ.",
+        "en": "ㅅ has no aspirated partner, only a pair: lax ㅅ and tense ㅆ.",
+        "zh": "ㅅ 没有送气音，只有一对：松音 ㅅ 和紧音 ㅆ。",
+        "uz": "ㅅ ning nafasli jufti yoʻq, faqat ikkita: boʻsh ㅅ va taranglangan ㅆ.",
+        "tg": "ㅅ ҷуфти бо нафас надорад, танҳо ду: ㅅ-и суст ва ㅆ-и шиддатнок."
+      },
+      "items": [
+        {
+          "ch": "ㅅ",
+          "rom": "s",
+          "say": "사",
+          "hint": {
+            "ru": "слабый: мягко, лёгкий выдох",
+            "en": "lax: soft, a light puff",
+            "zh": "松音：轻，带一点气",
+            "uz": "yumshoq",
+            "tg": "нарм"
+          },
+          "img": {
+            "ru": "Знакомая ㅅ: мягко, с лёгким выдохом.",
+            "en": "The familiar ㅅ: soft, with a light puff.",
+            "zh": "学过的 ㅅ：轻轻的，气流很弱。",
+            "uz": "Tanish ㅅ: yumshoq, yengil nafas bilan.",
+            "tg": "ㅅ-и шинос: мулоим, бо нафаси сабук."
+          },
+          "ex": "사다",
+          "exRom": "sada",
+          "exTr": {
+            "ru": "покупать",
+            "en": "to buy",
+            "zh": "买",
+            "uz": "sotib olmoq",
+            "tg": "харидан"
+          }
+        },
+        {
+          "ch": "ㅆ",
+          "rom": "ss",
+          "say": "싸",
+          "hint": {
+            "ru": "напряжённый: твёрдое «сс»; перед ㅣ — «щ»",
+            "en": "tense: a hard “ss”; “sh” before ㅣ",
+            "zh": "紧音：用力的 ss，在 ㅣ 前读 sh",
+            "uz": "tarang «ss»",
+            "tg": "«сс»-и шиддатнок"
+          },
+          "img": {
+            "ru": "Две ㅅ рядом: звук сжат и твёрд, воздуха нет — «сс».",
+            "en": "Two ㅅ side by side: tight and hard, no air.",
+            "zh": "两个 ㅅ 并排：发音紧而硬，没有气流。",
+            "uz": "Ikkita ㅅ yonma-yon: tovush siqiq va qattiq, havo yoʻq.",
+            "tg": "Ду ㅅ паҳлӯи ҳам: садо фишурда ва сахт, бе ҳаво."
+          },
+          "ex": "싸다",
+          "exRom": "ssada",
+          "exTr": {
+            "ru": "дешёвый",
+            "en": "cheap",
+            "zh": "便宜",
+            "uz": "arzon",
+            "tg": "арзон"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Какое слово значит «дешёвый»?",
+            "en": "Which word means “cheap”?",
+            "zh": "哪个词是“便宜”？",
+            "uz": "Qaysi soʻz «arzon» degani?",
+            "tg": "Кадом калима «арзон» аст?"
+          },
+          "options": [
+            "싸다",
+            "사다"
+          ],
+          "answer": "싸다",
+          "why": {
+            "ru": "싸다 «дешёвый» — с ㅆ, 사다 «покупать» — с ㅅ.",
+            "en": "싸다 “cheap” has ㅆ, 사다 “to buy” has ㅅ.",
+            "zh": "싸다“便宜”是 ㅆ，사다“买”是 ㅅ。",
+            "uz": "싸다 «arzon» — ㅆ, 사다 «sotib olmoq» — ㅅ.",
+            "tg": "싸다 «арзон» — ㅆ, 사다 «харидан» — ㅅ."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Послушайте ▶ и выберите слог.",
+            "en": "Listen ▶ and pick the syllable.",
+            "zh": "听 ▶，选出听到的音节。",
+            "uz": "Tinglang ▶ va boʻgʻinni tanlang.",
+            "tg": "Гӯш кунед ▶ ва ҳиҷоро интихоб кунед."
+          },
+          "say": "쌀",
+          "options": [
+            "살",
+            "쌀"
+          ],
+          "answer": "쌀",
+          "why": {
+            "ru": "쌀 «рис» — твёрдое ㅆ.",
+            "en": "쌀 “rice” has a hard ㅆ.",
+            "zh": "쌀“米”是紧音 ㅆ。",
+            "uz": "쌀 «guruch» — qattiq ㅆ.",
+            "tg": "쌀 «биринҷ» — ㅆ-и сахт."
+          }
+        }
+      ]
     }
   ],
   "grammar": {

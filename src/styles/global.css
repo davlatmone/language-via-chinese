@@ -1181,3 +1181,52 @@ html.theme-vt::view-transition-new(root){animation:420ms var(--ease-io) both m-f
  .why5::-webkit-scrollbar{display:none}
  .wy{flex:0 0 76%;scroll-snap-align:start;scroll-margin-left:20px}
 }
+
+/* =========================================================================
+   Блок 0 «Хангыль и звуки»: тренажёр букв (сначала показ, потом вопросы, в конце «знаю / ещё нет»)
+   Цвета сайта: коралловая буква на кремовой карточке, бирюзовые кнопки и отметки.
+   ========================================================================= */
+.abc-panel{padding:18px 20px 22px}
+.abc-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 12px;margin:0 -2px 4px;border-bottom:1px solid var(--line)}
+.abc-nav::-webkit-scrollbar{display:none}
+.abc-nav .chip.on{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-fg)}
+.abc-step{margin:12px 0 2px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand2)}
+.abc-note{margin:0 0 14px;max-width:46em;color:var(--mute)}
+.abc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.abc-card{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.abc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.abc-ch{font:700 clamp(64px,9vw,84px)/1 var(--ko);color:light-dark(#e2553f,#ff8a7a)}
+.abc-ch.w{font-size:clamp(30px,4.4vw,40px);line-height:1.15;padding-top:6px}
+.abc-rom{font:700 20px/1.2 "Noto Sans",system-ui,sans-serif;color:var(--brand2)}
+.abc-hint{margin:0;font-weight:600}
+.abc-img{margin:0;font-size:15px;color:var(--mute);padding-left:12px;border-left:3px solid color-mix(in srgb,var(--coral) 55%,transparent)}
+.abc-ex{margin-top:auto;padding-top:8px;font-size:15px;color:var(--mute)}
+.abc-ex .ko{font-size:22px;font-weight:700;color:var(--ink)}
+.abc-h{margin:22px 0 10px}
+.abc-qh{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.abc-qh .say{width:40px;height:40px}
+.abc-go{justify-content:flex-end}
+.abc-fc .front{background:linear-gradient(135deg,var(--coral),light-dark(#e2553f,#c9372a))}
+.abc-big{font:700 clamp(96px,22vw,140px)/1 var(--ko)}
+.abc-big.w{font-size:clamp(44px,10vw,64px)}
+.abc-fc .fc{height:290px}
+.abc-end{text-align:center;padding:16px 0 4px}
+.abc-end .btns{justify-content:center}
+.abc-score{font:800 26px var(--hd);margin:0 0 6px}
+.abc-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.abc-chips .chip{font-size:20px}.abc-chips .rom{font-size:14px;font-family:"Noto Sans",sans-serif}
+.abc-more{margin-top:18px}
+.abc-more>summary{list-style:none;width:max-content;max-width:100%}
+.abc-more[open]>summary{margin-bottom:6px}
+/* плавно: карточки букв выезжают по очереди, смена части — как шаг урока */
+.abc-in{animation:m-in var(--d-3) var(--ease-out) both}
+.abc-in .abc-card{animation:m-card var(--d-3) var(--ease-out) both;animation-delay:calc(var(--i,0) * 90ms)}
+@media(prefers-reduced-motion:reduce){.abc-in,.abc-in .abc-card{animation:none}}
+@media(max-width:639px){
+ .abc-panel{padding:14px 14px 18px}
+ .abc-go{justify-content:stretch}.abc-go .btn{flex:1}
+ .abc-card{padding:14px 16px}
+}
+.abc-q .opt{text-align:center}
+.abc-q .opt.ko{font-size:34px;line-height:1.1}
+.abc-fc .back{border-color:color-mix(in srgb,var(--coral) 70%,transparent)}.abc-fc .kob{color:light-dark(#e2553f,#ff8a7a)}

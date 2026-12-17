@@ -369,5 +369,21 @@
   "st_gram": "Grammatika bilan (+30 daq)",
   "st_prev": "Orqaga",
   "st_next": "Keyingi",
-  "st_finish": "Yakunlash"
+  "st_finish": "Yakunlash",
+  "abc_more": "Batafsil: qanday tuzilgan",
+  "abc_q1": "Qaysi harf «{r}» deb oʻqiladi?",
+  "abc_q2": "{c} qanday oʻqiladi?",
+  "abc_listen": "Tinglash",
+  "abc_kn_tab": "Bilaman / hali yoʻq",
+  "abc_part": "{m} tadan {n}-qism",
+  "abc_check": "Oʻzingizni tekshiring",
+  "abc_kt": "Nimani eslab qoldingiz?",
+  "abc_kp": "Kartaga qarang, tovushni eslang va aylantiring. Halol belgilang: bilaman yoki hali yoʻq.",
+  "abc_tap": "Tekshirish uchun bosing",
+  "abc_no": "Hali yoʻq",
+  "abc_yes": "Bilaman",
+  "abc_res": "{n} tadan {k} tasini bilaman",
+  "abc_rest": "Hali yoʻq: kartasiga qaytish uchun bosing.",
+  "abc_all": "Hammasini eslab qoldingiz! Soʻzlarga oʻtamiz.",
+  "abc_rep": "«Hali yoʻq»ni takrorlash"
 }

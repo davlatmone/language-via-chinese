@@ -93,11 +93,11 @@
       "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
     },
     "gram": {
-      "ru": "Шесть согласных, которые меняются в зависимости от места в слове, и новые гласные. Для каждого звука — как его произнести.",
-      "en": "Six consonants that change with their position in a word, plus new vowels. For each sound: how to say it.",
-      "zh": "六个随位置变化的辅音，以及新的元音。每个音都说明怎么发。",
-      "uz": "Soʻzdagi oʻrniga qarab oʻzgaradigan oltita undosh va yangi unlilar.",
-      "tg": "Шаш ҳамсадое, ки вобаста ба ҷой иваз мешаванд, ва садонокҳои нав."
+      "ru": "Главная часть урока. Смотрим буквы по две-три: звук, подсказка и образ, ▶ — послушать. После каждой группы два коротких вопроса только по этим буквам. В конце отметьте, что уже знаете.",
+      "en": "The core of the lesson. Letters come two or three at a time: sound, hint and a picture to remember, ▶ to listen. After each group, two short questions on just those letters. At the end, mark what you already know.",
+      "zh": "本课的核心。字母两三个一组：读音、提示和记忆图像，点 ▶ 听发音。每组后面有两道小题，只考这几个字母。最后标出你已经会了的。",
+      "uz": "Darsning asosiy qismi. Harflar ikki-uchtadan: tovush, maslahat va eslab qolish uchun obraz, ▶ — tinglash. Har guruhdan keyin faqat shu harflar boʻyicha ikkita qisqa savol. Oxirida nimani bilishingizni belgilang.",
+      "tg": "Қисми асосии дарс. Ҳарфҳо дутоӣ-сетоӣ: садо, маслиҳат ва образ барои ёдгирӣ, ▶ — гӯш кардан. Пас аз ҳар гурӯҳ ду саволи кӯтоҳ танҳо аз рӯи ҳамин ҳарфҳо. Дар охир қайд кунед, ки чиро аллакай медонед."
     },
     "text": {
       "ru": "Слова и короткие фразы. Следите, как ㄱ ㄷ ㅂ ㅈ звучат в начале слова и между гласными.",
@@ -432,6 +432,427 @@
         "uz": "xarita",
         "tg": "харита"
       }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Три согласные, которые меняются по месту: в начале слова они глуше (к, т, п), между гласными — звонче (г, д, б).",
+        "en": "Three consonants that change with position: at the start of a word they are crisper (k, t, p), between vowels they are voiced (g, d, b).",
+        "zh": "这三个辅音随位置变化：在词首较清（k、t、p），在两个元音之间变浊（g、d、b）。",
+        "uz": "Joyiga qarab oʻzgaradigan uchta undosh: soʻz boshida jarangsizroq (k, t, p), unlilar orasida jarangli (g, d, b).",
+        "tg": "Се ҳамсадо, ки аз ҷой вобаста иваз мешаванд: дар аввали калима карроранд (к, т, п), байни садонокҳо — овоздор (г, д, б)."
+      },
+      "items": [
+        {
+          "ch": "ㄱ",
+          "rom": "k / g",
+          "say": "가",
+          "hint": {
+            "ru": "между «к» и «г»; внутри слова — «г»",
+            "en": "between k and g; g inside a word",
+            "zh": "介于 k 和 g 之间，词中读 g",
+            "uz": "«k» va «g» oraligʻida",
+            "tg": "байни «к» ва «г»"
+          },
+          "img": {
+            "ru": "Крючок — корень языка поднимается к нёбу.",
+            "en": "A hook: the back of the tongue rises to the palate.",
+            "zh": "像个钩子：舌根抬向上腭。",
+            "uz": "Ilmoq: til ildizi tanglayga koʻtariladi.",
+            "tg": "Қалмоқ: решаи забон ба ком мебарояд."
+          },
+          "ex": "고기",
+          "exRom": "gogi",
+          "exTr": {
+            "ru": "мясо",
+            "en": "meat",
+            "zh": "肉",
+            "uz": "goʻsht",
+            "tg": "гӯшт"
+          }
+        },
+        {
+          "ch": "ㄷ",
+          "rom": "t / d",
+          "say": "다",
+          "hint": {
+            "ru": "между «т» и «д»; внутри — «д»",
+            "en": "between t and d; d inside a word",
+            "zh": "介于 t 和 d 之间，词中读 d",
+            "uz": "«t» va «d» oraligʻida",
+            "tg": "байни «т» ва «д»"
+          },
+          "img": {
+            "ru": "Это ㄴ с крышей: язык у зубов, но с толчком.",
+            "en": "ㄴ with a lid on top: tongue at the teeth, with a push.",
+            "zh": "像加了盖子的 ㄴ：舌尖抵住齿后，再弹开。",
+            "uz": "Tomli ㄴ: til tishlar yonida, lekin turtki bilan.",
+            "tg": "ㄴ бо бом: забон назди дандонҳо, вале бо зарба."
+          },
+          "ex": "바다",
+          "exRom": "bada",
+          "exTr": {
+            "ru": "море",
+            "en": "sea",
+            "zh": "大海",
+            "uz": "dengiz",
+            "tg": "баҳр"
+          }
+        },
+        {
+          "ch": "ㅂ",
+          "rom": "p / b",
+          "say": "바",
+          "hint": {
+            "ru": "между «п» и «б»; внутри — «б»",
+            "en": "between p and b; b inside a word",
+            "zh": "介于 p 和 b 之间，词中读 b",
+            "uz": "«p» va «b» oraligʻida",
+            "tg": "байни «п» ва «б»"
+          },
+          "img": {
+            "ru": "Ведёрко с ручками: губы смыкаются, как у ㅁ, и раскрываются.",
+            "en": "A little bucket: lips close as for ㅁ, then pop open.",
+            "zh": "像个小桶：嘴唇像 ㅁ 一样闭上再张开。",
+            "uz": "Chelakcha: lablar ㅁ dagidek yumilib, ochiladi.",
+            "tg": "Сатилча: лабҳо мисли ㅁ пӯшида, баъд кушода мешаванд."
+          },
+          "ex": "가방",
+          "exRom": "gabang",
+          "exTr": {
+            "ru": "сумка",
+            "en": "bag",
+            "zh": "包",
+            "uz": "sumka",
+            "tg": "халта"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ещё три согласные. ㅅ похожа на зуб, ㅈ — тот же зуб с крышкой, ㅎ — кружок в шляпке.",
+        "en": "Three more consonants. ㅅ looks like a tooth, ㅈ is that tooth with a lid, ㅎ is a circle wearing a hat.",
+        "zh": "再学三个辅音。ㅅ 像一颗牙，ㅈ 是加了盖子的牙，ㅎ 是戴帽子的圆圈。",
+        "uz": "Yana uchta undosh. ㅅ tishga oʻxshaydi, ㅈ — qopqoqli tish, ㅎ — shlyapali doira.",
+        "tg": "Боз се ҳамсадо. ㅅ ба дандон монанд аст, ㅈ — дандон бо сарпӯш, ㅎ — доира бо кулоҳ."
+      },
+      "items": [
+        {
+          "ch": "ㅅ",
+          "rom": "s",
+          "say": "사",
+          "hint": {
+            "ru": "«с»; перед ㅣ — мягкое «щ»",
+            "en": "“s”; before ㅣ it’s close to “sh”",
+            "zh": "s；在 ㅣ 前接近 sh",
+            "uz": "«s»; ㅣ oldida «sh»",
+            "tg": "«с»; пеш аз ㅣ «ш»"
+          },
+          "img": {
+            "ru": "Острый зуб: воздух свистит между зубами.",
+            "en": "A sharp tooth: air hisses between the teeth.",
+            "zh": "一颗尖牙：气流从牙缝里嘶嘶地出来。",
+            "uz": "Oʻtkir tish: havo tishlar orasidan hushtak chaladi.",
+            "tg": "Дандони тез: ҳаво аз байни дандонҳо ҳуштак мекашад."
+          },
+          "ex": "사람",
+          "exRom": "saram",
+          "exTr": {
+            "ru": "человек",
+            "en": "person",
+            "zh": "人",
+            "uz": "odam",
+            "tg": "одам"
+          }
+        },
+        {
+          "ch": "ㅈ",
+          "rom": "ch / j",
+          "say": "자",
+          "hint": {
+            "ru": "мягкое «ч»; внутри — «дж»",
+            "en": "a soft ch; j inside a word",
+            "zh": "轻的 ch，词中读 j",
+            "uz": "yumshoq «ch»; ichida «j»",
+            "tg": "«ч»-и нарм; дар дарун «ҷ»"
+          },
+          "img": {
+            "ru": "Зуб ㅅ с крышкой сверху: свист превращается в мягкое «ч».",
+            "en": "The ㅅ tooth with a lid: the hiss turns into a soft “ch”.",
+            "zh": "ㅅ 加上盖子：嘶嘶声变成软软的 ch 音。",
+            "uz": "Ustida qopqogʻi bor ㅅ: hushtak yumshoq «ch» ga aylanadi.",
+            "tg": "ㅅ бо сарпӯш: ҳуштак ба «ч»-и мулоим табдил меёбад."
+          },
+          "ex": "저",
+          "exRom": "jeo",
+          "exTr": {
+            "ru": "я (вежливо)",
+            "en": "I (polite)",
+            "zh": "我（谦称）",
+            "uz": "men (hurmat bilan)",
+            "tg": "ман (боэҳтиром)"
+          }
+        },
+        {
+          "ch": "ㅎ",
+          "rom": "h",
+          "say": "하",
+          "hint": {
+            "ru": "лёгкий выдох, как англ. h",
+            "en": "a soft breath, like h in “hat”",
+            "zh": "从喉咙轻轻呼气",
+            "uz": "yengil «h»",
+            "tg": "«ҳ»-и сабук"
+          },
+          "img": {
+            "ru": "Кружок-горло в шляпке: лёгкий выдох из горла.",
+            "en": "A throat-circle with a hat: a soft breath from the throat.",
+            "zh": "戴帽子的圆圈（喉咙）：从喉咙轻轻呼气。",
+            "uz": "Shlyapali doira-tomoq: tomoqdan yengil nafas.",
+            "tg": "Доира-гулӯ бо кулоҳ: нафаси сабук аз гулӯ."
+          },
+          "ex": "하나",
+          "exRom": "hana",
+          "exTr": {
+            "ru": "один",
+            "en": "one",
+            "zh": "一",
+            "uz": "bir",
+            "tg": "як"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Знакомые гласные с двумя чёрточками. Вторая чёрточка добавляет «й»: ㅏ → ㅑ, как «а» → «я».",
+        "en": "Familiar vowels with two dashes. The second dash adds a “y”: ㅏ → ㅑ, “a” → “ya”.",
+        "zh": "熟悉的元音多了一横：多出的一横表示加上 y 音。ㅏ → ㅑ。",
+        "uz": "Tanish unlilar ikki chiziqcha bilan. Ikkinchi chiziqcha «y» qoʻshadi: ㅏ → ㅑ, «a» → «ya».",
+        "tg": "Садонокҳои шинос бо ду хатча. Хатчаи дуюм «й» илова мекунад: ㅏ → ㅑ, «а» → «я»."
+      },
+      "items": [
+        {
+          "ch": "ㅑ",
+          "rom": "ya",
+          "say": "야",
+          "hint": {
+            "ru": "как «я»",
+            "en": "like “ya” in “yard”",
+            "zh": "y + ㅏ",
+            "uz": "«ya» kabi",
+            "tg": "мисли «я»"
+          },
+          "img": {
+            "ru": "ㅏ с двумя чёрточками: «а» + «й» впереди = «я».",
+            "en": "ㅏ with two dashes: “a” with a “y” in front = “ya”.",
+            "zh": "ㅏ 多一横：前面加 y。",
+            "uz": "Ikki chiziqchali ㅏ: oldida «y» = «ya».",
+            "tg": "ㅏ бо ду хатча: «й» дар пеш = «я»."
+          },
+          "ex": "야구",
+          "exRom": "yagu",
+          "exTr": {
+            "ru": "бейсбол",
+            "en": "baseball",
+            "zh": "棒球",
+            "uz": "beysbol",
+            "tg": "бейсбол"
+          }
+        },
+        {
+          "ch": "ㅕ",
+          "rom": "yeo",
+          "say": "여",
+          "hint": {
+            "ru": "«йо», губы не округлять",
+            "en": "“yuh”, lips unrounded",
+            "zh": "y + ㅓ，嘴唇不圆",
+            "uz": "«yo», lablar yumaloq emas",
+            "tg": "«йо», лабҳо мудаввар не"
+          },
+          "img": {
+            "ru": "ㅓ с двумя чёрточками: «йо», губы не круглые.",
+            "en": "ㅓ with two dashes: “y” + ㅓ, lips unrounded.",
+            "zh": "ㅓ 多一横：前面加 y，嘴唇不圆。",
+            "uz": "Ikki chiziqchali ㅓ: «yo», lablar yumaloq emas.",
+            "tg": "ㅓ бо ду хатча: «йо», лабҳо мудаввар не."
+          },
+          "ex": "여기",
+          "exRom": "yeogi",
+          "exTr": {
+            "ru": "здесь",
+            "en": "here",
+            "zh": "这里",
+            "uz": "bu yerda",
+            "tg": "ин ҷо"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "То же для ㅗ и ㅜ: две палочки — значит впереди «й».",
+        "en": "Same for ㅗ and ㅜ: two sticks mean a “y” in front.",
+        "zh": "ㅗ 和 ㅜ 也一样：两竖表示前面加 y。",
+        "uz": "ㅗ va ㅜ uchun ham shunday: ikki tayoqcha — oldida «y».",
+        "tg": "Барои ㅗ ва ㅜ ҳам ҳамин тавр: ду чӯбча — дар пеш «й»."
+      },
+      "items": [
+        {
+          "ch": "ㅛ",
+          "rom": "yo",
+          "say": "요",
+          "hint": {
+            "ru": "«йо», губы трубочкой",
+            "en": "“yo” with rounded lips",
+            "zh": "y + ㅗ，嘴唇收圆",
+            "uz": "«yo», lablar yumaloq",
+            "tg": "«йо», лабҳо мудаввар"
+          },
+          "img": {
+            "ru": "ㅗ с двумя палочками вверх: «йо», губы трубочкой.",
+            "en": "ㅗ with two sticks up: “yo”, lips rounded.",
+            "zh": "ㅗ 有两竖朝上：前面加 y，嘴唇撅圆。",
+            "uz": "Ikki tayoqchasi yuqoriga ㅗ: «yo», lablar naycha.",
+            "tg": "ㅗ бо ду чӯбча ба боло: «йо», лабҳо қубурвор."
+          },
+          "ex": "요리",
+          "exRom": "yori",
+          "exTr": {
+            "ru": "кулинария, блюдо",
+            "en": "cooking, dish",
+            "zh": "料理，做菜",
+            "uz": "taom, pazandalik",
+            "tg": "пухтупаз, таом"
+          }
+        },
+        {
+          "ch": "ㅠ",
+          "rom": "yu",
+          "say": "유",
+          "hint": {
+            "ru": "как «ю»",
+            "en": "like “you”",
+            "zh": "y + ㅜ",
+            "uz": "«yu» kabi",
+            "tg": "мисли «ю»"
+          },
+          "img": {
+            "ru": "ㅜ с двумя палочками вниз: «ю».",
+            "en": "ㅜ with two sticks down: “yu”.",
+            "zh": "ㅜ 有两竖朝下：前面加 y。",
+            "uz": "Ikki tayoqchasi pastga ㅜ: «yu».",
+            "tg": "ㅜ бо ду чӯбча ба поён: «ю»."
+          },
+          "ex": "우유",
+          "exRom": "uyu",
+          "exTr": {
+            "ru": "молоко",
+            "en": "milk",
+            "zh": "牛奶",
+            "uz": "sut",
+            "tg": "шир"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Две буквы для «э». Сегодня на слух их почти не различают, поэтому слова с ними запоминаем по написанию.",
+        "en": "Two letters for “e”. Today they sound almost the same, so learn words with them by spelling.",
+        "zh": "两个读 e 的字母。现在听起来几乎一样，所以含有它们的词要记住写法。",
+        "uz": "«E» uchun ikki harf. Bugun ular deyarli bir xil eshitiladi, shuning uchun soʻzlarni yozilishi boʻyicha eslab qolamiz.",
+        "tg": "Ду ҳарф барои «э». Имрӯз онҳо қариб якхела шунида мешаванд, барои ҳамин калимаҳоро аз рӯи навишт дар ёд мегирем."
+      },
+      "items": [
+        {
+          "ch": "ㅐ",
+          "rom": "ae",
+          "say": "애",
+          "hint": {
+            "ru": "«э», как в «это»",
+            "en": "“e” as in “bed”",
+            "zh": "读 e",
+            "uz": "«e»",
+            "tg": "«э»"
+          },
+          "img": {
+            "ru": "ㅏ и ㅣ слились в одну букву: получилось «э».",
+            "en": "ㅏ and ㅣ merged into one letter: the result is “e”.",
+            "zh": "ㅏ 和 ㅣ 合成一个字母，读 e。",
+            "uz": "ㅏ va ㅣ bitta harfga qoʻshildi: «e» chiqdi.",
+            "tg": "ㅏ ва ㅣ ба як ҳарф пайваст шуданд: «э» шуд."
+          },
+          "ex": "개",
+          "exRom": "gae",
+          "exTr": {
+            "ru": "собака",
+            "en": "dog",
+            "zh": "狗",
+            "uz": "it",
+            "tg": "саг"
+          }
+        },
+        {
+          "ch": "ㅔ",
+          "rom": "e",
+          "say": "에",
+          "hint": {
+            "ru": "тоже «э»: различаем по написанию",
+            "en": "also “e”: only the spelling differs",
+            "zh": "也读 e，只是写法不同",
+            "uz": "ham «e»",
+            "tg": "ҳам «э»"
+          },
+          "img": {
+            "ru": "ㅓ и ㅣ слились: тоже «э».",
+            "en": "ㅓ and ㅣ merged: also “e”.",
+            "zh": "ㅓ 和 ㅣ 合成：也读 e。",
+            "uz": "ㅓ va ㅣ qoʻshildi: bu ham «e».",
+            "tg": "ㅓ ва ㅣ пайваст шуданд: ин ҳам «э»."
+          },
+          "ex": "네",
+          "exRom": "ne",
+          "exTr": {
+            "ru": "да",
+            "en": "yes",
+            "zh": "是，对",
+            "uz": "ha",
+            "tg": "ҳа"
+          }
+        },
+        {
+          "ch": "ㅖ",
+          "rom": "ye",
+          "say": "예",
+          "hint": {
+            "ru": "«е» (йэ); после согласной часто просто «э»",
+            "en": "“ye”; after a consonant often just “e”",
+            "zh": "读 ye，在辅音后常读 e",
+            "uz": "«ye»",
+            "tg": "«е»"
+          },
+          "img": {
+            "ru": "ㅔ с лишней чёрточкой: впереди «й», «йэ».",
+            "en": "ㅔ with an extra dash: a “y” in front, “ye”.",
+            "zh": "ㅔ 多一横：前面加 y。",
+            "uz": "Qoʻshimcha chiziqchali ㅔ: oldida «y», «ye».",
+            "tg": "ㅔ бо хатчаи иловагӣ: дар пеш «й», «йэ»."
+          },
+          "ex": "시계",
+          "exRom": "sigye",
+          "exTr": {
+            "ru": "часы",
+            "en": "clock, watch",
+            "zh": "钟表",
+            "uz": "soat",
+            "tg": "соат"
+          }
+        }
+      ]
     }
   ],
   "grammar": {
