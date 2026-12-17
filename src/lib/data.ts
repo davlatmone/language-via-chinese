@@ -23,7 +23,7 @@ export const koreanLessons: Lesson[] = Object.values(mods).map((m) => m.default)
 export const koreanCourse = course;
 export const lessonBySlug = (slug: string) => koreanLessons.find((l) => l.slug === slug);
 
-/* Урок-выжимка (повторение блока): свои блоки, слова собираются из уроков блока */
+/* Урок «Повторение и тест» блока: свои блоки, слова собираются из уроков блока */
 export type Review = {
   id: string; slug: string; number: number; status: string; kind: 'review'; hz: string; track?: 'learn';
   tableCols?: { pat?: Localized; mean?: Localized; ex?: Localized };
@@ -39,13 +39,13 @@ export type Review = {
 const rmods = import.meta.glob<{ default: Omit<Review, 'words' | 'lessons'> }>('../data/korean/reviews/*.json', { eager: true });
 export const koreanReviews: Review[] = Object.values(rmods).filter((m) => published(m.default)).map((m) => {
   const r = m.default;
-  // блок = уроки с номерами меньше номера выжимки, после предыдущей выжимки
+  // блок = уроки с номерами меньше номера этого урока, после предыдущего «Повторения и теста»
   const prev = Object.values(rmods).map((x) => x.default.number).filter((n) => n < r.number).sort((a, b) => b - a)[0] || 0;
   const lessons = koreanLessons.filter((l) => l.number > prev && l.number < r.number && l.status === 'ready');
   return { ...r, lessons, words: lessons.flatMap((l) => l.words.map((w: any) => ({ ...w, l: l.number }))) } as Review;
 }).sort((a, b) => a.number - b.number);
 export const reviewBySlug = (slug: string) => koreanReviews.find((r) => r.slug === slug);
-/** Урок или выжимка по адресу — для карточек курса и прогресса */
+/** Урок или «Повторение и тест» по адресу — для карточек курса и прогресса */
 export const courseItem = (slug: string): Lesson | Review | undefined => lessonBySlug(slug) || reviewBySlug(slug);
 export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
 

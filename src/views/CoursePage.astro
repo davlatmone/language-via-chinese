@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Ad from '../components/Ad.astro';
 import PageHead from '../components/PageHead.astro';
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
-import { koreanCourse, courseItem, totalMinutes, topicsFor } from '../lib/data';
+import { koreanCourse, courseItem, totalMinutes, topicsFor, stripNum } from '../lib/data';
 
 interface Props { lang: Lang; mode: 'via' | 'learn' }
 const { lang, mode } = Astro.props;
@@ -21,6 +21,22 @@ const n = list.length;
 const forms = t('l_forms') as Record<string, string>;
 const word = forms[new Intl.PluralRules(langInfo(lang).locale).select(n)] || forms.other;
 const stats = `${n} ${word} · 60 ${t('min')} · ${t('level_line')}`;
+// блоки курса: 0 — уроки 0.1–0.6, дальше по 6 (5 уроков + «Повторение и тест»)
+const blockOf = (n: number) => (n < 1 ? 0 : Math.ceil(n / 6));
+const fill = (s: string, o: Record<string, string | number>) => Object.entries(o).reduce((a, [k, v]) => a.replaceAll(`{${k}}`, String(v)), String(s));
+// в обычном курсе на карточке хангыль, иероглифы только в режиме «через китайский»
+const glyph = (tp: any) => (mode === 'via' || tp.track === 'learn' ? tp.hz : tp.ko);
+const meta = (l: any) => `${totalMinutes(l, false) === totalMinutes(l) ? '' : totalMinutes(l, false) + '–'}${totalMinutes(l)} ${t('min')} · ${l.words.length} ${t('words_n')}`;
+const groups = ((koreanCourse as any).blocks || [])
+  .map((b: any) => {
+    const items = topics.filter((tp: any) => blockOf(tp.number) === b.number);
+    const main = items.filter((tp: any) => tp.kind !== 'review');
+    const review = items.find((tp: any) => tp.kind === 'review');
+    const range = main.length ? (main.length > 1 ? `${main[0].number}–${main[main.length - 1].number}` : `${main[0].number}`) : '';
+    return { ...b, name: loc(b.title, lang), items, main, review, range };
+  })
+  .filter((g: any) => g.items.length);
+const firstOpen = groups[0]?.number;
 const first = topics.find((x: any) => x.lesson && x.status === 'ready')?.lesson;
 const shown = list.slice(0, 3);
 const rest = n - shown.length;
@@ -54,35 +70,97 @@ const rest = n - shown.length;
   <section class="band"><div class="wrap">
     {mode === 'learn' && <p class="learn-note one">ℹ️ {t('learn_note_s')}</p>}
     <h2>{t('topics_t')}</h2>
-    <div class="lessons">
-      {topics.map((tp: any) => tp.lesson && tp.status === 'ready' ? (
-        <a class="ls main" href={href(lang, base + '/' + tp.lesson.slug)}>
-          <span class="hz">{tp.hz}</span>
-          <b style="font-size:20px">{tp.name}</b>
-          <span>{loc(tp.lesson.subtitle, lang)}</span>
-          <span class="meta" data-progress={tp.lesson.id}>{totalMinutes(tp.lesson, false) === totalMinutes(tp.lesson) ? '' : totalMinutes(tp.lesson, false) + '–'}{totalMinutes(tp.lesson)} {t('min')} · {tp.lesson.words.length} {t('words_n')}</span>
-          <span class="pbar"><i data-progress-bar={tp.lesson.id} style="width:0%"></i></span>
-        </a>
-      ) : (
-        <div class="ls">
-          <span class="hz" style="color:var(--mute)">{tp.hz}</span>
-          <b>{tp.name}</b>
-          <span class="meta">{t('soon')}</span>
-        </div>
+    <div class="cblocks" data-cblocks>
+      {groups.map((g: any) => (
+        <details class="cb" style={`--c1:${g.color}`} open={g.number === firstOpen} data-cb={g.number}>
+          <summary>
+            <span class="cb-ring" style="--p:0"><b data-n={g.number}>{g.number}</b></span>
+            <span class="cb-hd">
+              <i>{fill(t('cb_block'), { n: g.number })}{g.range && <> · {fill(t('cb_range'), { r: g.range })}</>}</i>
+              <b>{g.name}</b>
+              <span class="cb-kos" lang="ko">{g.main.map((tp: any) => tp.ko).join(' · ')}</span>
+            </span>
+            <span class="cb-st"><em class="cb-tag" data-done-t={t('cb_done')} data-now-t={t('cb_now')}></em><small data-count={t('cb_count')} data-total={g.items.length}>{fill(t('cb_count'), { a: 0, b: g.items.length })}</small></span>
+            <svg class="cb-chev" width="18" height="18" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="cb-body">
+            <div class="cb-grid">
+              {g.main.map((tp: any) => tp.lesson && tp.status === 'ready' ? (
+                <a class="lc" href={href(lang, base + '/' + tp.lesson.slug)} data-lc={tp.lesson.id}>
+                  <span class="lc-top"><span class="lc-n">{tp.number}</span><span class="lc-g" lang="ko">{glyph(tp)}</span><em class="lc-tag"></em></span>
+                  <b>{stripNum(tp.name)}</b>
+                  <span class="lc-sub">{loc(tp.lesson.subtitle, lang)}</span>
+                  <span class="lc-meta">{meta(tp.lesson)}</span>
+                  <span class="lc-bar"><i data-progress-bar={tp.lesson.id} style="width:0%"></i></span>
+                </a>
+              ) : (
+                <div class="lc soon">
+                  <span class="lc-top"><span class="lc-n">{tp.number}</span><span class="lc-g" lang="ko">{glyph(tp)}</span></span>
+                  <b>{stripNum(tp.name)}</b>
+                  <span class="lc-meta">{t('soon')}</span>
+                </div>
+              ))}
+            </div>
+            {g.review && (g.review.lesson && g.review.status === 'ready' ? (
+              <a class="cb-gold" href={href(lang, base + '/' + g.review.lesson.slug)} data-lc={g.review.lesson.id}>
+                <span class="cb-star" aria-hidden="true">★</span>
+                <span class="cb-gt"><b>{g.review.name}</b><small>{loc(g.review.lesson.subtitle, lang)}</small></span>
+                <span class="cb-gm">{totalMinutes(g.review.lesson)} {t('min')} · {fill(t('cb_test'), { n: g.review.lesson.test?.length || 20 })}</span>
+                <span class="btn sm">{t('m_open')} →</span>
+                <span class="lc-bar" hidden><i data-progress-bar={g.review.lesson.id} style="width:0%"></i></span>
+              </a>
+            ) : (
+              <div class="cb-gold soon"><span class="cb-star" aria-hidden="true">★</span><span class="cb-gt"><b>{g.review.name}</b><small>{t('soon')}</small></span></div>
+            ))}
+          </div>
+        </details>
       ))}
     </div>
   </div></section>
   <Ad lang={lang} slot="" />
 </Base>
 <script>
-  // прогресс урока из localStorage (ключи lvc_<lesson>_done)
-  document.querySelectorAll<HTMLElement>('[data-progress-bar]').forEach((el) => {
+  // прогресс уроков из localStorage (ключи lvc_<lesson>_done / _blocks) → полоски, кружки, состояние блоков
+  const pct = (id: string) => {
     try {
-      const id = el.dataset.progressBar!;
       const done = JSON.parse(localStorage.getItem(`lvc_${id}_done`) || '{}');
       const total = JSON.parse(localStorage.getItem(`lvc_${id}_blocks`) || '8');
       const n = Object.values(done).filter(Boolean).length;
-      el.style.width = Math.min(100, Math.round((100 * n) / total)) + '%';
-    } catch (e) {}
+      return Math.min(100, Math.round((100 * n) / total));
+    } catch (e) { return 0; }
+  };
+  const blocks = [...document.querySelectorAll<HTMLDetailsElement>('[data-cb]')];
+  let last = -1;
+  blocks.forEach((cb, i) => {
+    const items = [...cb.querySelectorAll<HTMLElement>('[data-lc]')];
+    const ps = items.map((el) => {
+      const p = pct(el.dataset.lc!);
+      const bar = el.querySelector<HTMLElement>('[data-progress-bar]');
+      if (bar) bar.style.width = p + '%';
+      el.classList.toggle('done', p === 100);
+      el.classList.toggle('cur', p > 0 && p < 100);
+      const tag = el.querySelector<HTMLElement>('.lc-tag');
+      if (tag) tag.textContent = p > 0 && p < 100 ? `▶ ${p}%` : '';
+      return p;
+    });
+    const total = cb.querySelectorAll('.lc, .cb-gold').length;
+    const doneN = ps.filter((p) => p === 100).length;
+    const avg = total ? Math.round(ps.reduce((a, b) => a + b, 0) / total) : 0;
+    cb.querySelector<HTMLElement>('.cb-ring')!.style.setProperty('--p', String(avg));
+    const cnt = cb.querySelector<HTMLElement>('[data-count]')!;
+    cnt.textContent = cnt.dataset.count!.replace('{a}', String(doneN)).replace('{b}', String(total));
+    const full = total > 0 && doneN === total;
+    cb.classList.toggle('done', full);
+    if (avg > 0 || doneN > 0) last = i;
+    const tag = cb.querySelector<HTMLElement>('.cb-tag')!;
+    tag.textContent = full ? '✓ ' + tag.dataset.doneT : '';
   });
+  // текущий блок: последний начатый, а если он пройден — следующий за ним; без прогресса — первый
+  const current = last < 0 ? blocks[0] : blocks[last].classList.contains('done') ? blocks[last + 1] || blocks[last] : blocks[last];
+  if (current) {
+    blocks.forEach((b) => (b.open = b === current));
+    current.classList.add('now');
+    const tag = current.querySelector<HTMLElement>('.cb-tag')!;
+    if (!tag.textContent) tag.textContent = tag.dataset.nowT!;
+  }
 </script>

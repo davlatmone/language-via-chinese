@@ -118,7 +118,7 @@
   "s_cta": "Koreys tili kursini ochish",
   "courses_t": "Kurslar",
   "c_ko": "Koreys tili",
-  "c_ko_p": "1- va 2-bloklar tayyor: 1–11-darslar va ikki xulosa.",
+  "c_ko_p": "1- va 2-bloklar tayyor: 1–11-darslar va ikki «Takrorlash va test» darsi.",
   "c_ja": "Yapon tili",
   "c_vi": "Vyetnam tili",
   "c_yue": "Kanton tili",
@@ -358,7 +358,7 @@
   "x6_g_lo": "Xato qilgan darslarga qaytib, testni qayta topshiring.",
   "x6_self_go": "5 daqiqa",
   "x6_self_res": "Uddalayman: {a} / {b}",
-  "x6_print": "Bir varaqli xulosani chop etish",
+  "x6_print": "Blok takrorini bir varaqda chop etish",
   "x6_print_b": "Chop etish yoki PDF",
   "x6_print_h": "Fayl kerak boʻlsa, «PDF sifatida saqlash»ni tanlang.",
   "x6_back": "Darsga qaytish",
@@ -385,5 +385,11 @@
   "abc_res": "{n} tadan {k} tasini bilaman",
   "abc_rest": "Hali yoʻq: kartasiga qaytish uchun bosing.",
   "abc_all": "Hammasini eslab qoldingiz! Soʻzlarga oʻtamiz.",
-  "abc_rep": "«Hali yoʻq»ni takrorlash"
+  "abc_rep": "«Hali yoʻq»ni takrorlash",
+  "cb_block": "{n}-blok",
+  "cb_range": "{r}-darslar",
+  "cb_done": "Tugallandi",
+  "cb_now": "Siz shu yerdasiz",
+  "cb_count": "{a}/{b}",
+  "cb_test": "testda savollar: {n}"
 }

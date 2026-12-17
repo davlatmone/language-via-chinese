@@ -1,5 +1,5 @@
 /**
- * Редактор урока или выжимки: шаги слева, поля в середине, живой предпросмотр справа.
+ * Редактор урока или «Повторения и теста»: шаги слева, поля в середине, живой предпросмотр справа.
  *
  * Сохранение (решение владельца):
  *  - «Сохранить черновик» — коммит в отдельную ветку admin/…; сайт не меняется;
@@ -47,7 +47,7 @@ export async function openEditor(o: EditorOpts) {
   // ---------- разметка ----------
   el.innerHTML = `
     <header class="am-head">
-      <div><div class="am-crumb"><a href="${o.back}">${esc(o.backTitle)}</a> › ${kind === 'review' ? 'Выжимка' : 'Урок'} <span data-num></span></div><h1 data-title></h1></div>
+      <div><div class="am-crumb"><a href="${o.back}">${esc(o.backTitle)}</a> › ${kind === 'review' ? 'Повторение и тест' : 'Урок'} <span data-num></span></div><h1 data-title></h1></div>
       <span class="am-sp"></span>
       <label class="am-switch am-pubsw" title="Черновик урока не виден на сайте"><input type="checkbox" data-status><i></i><span>Виден на сайте</span></label>
       <a class="btn sec sm" data-site target="_blank" rel="noopener">На сайте ↗</a>
@@ -252,7 +252,7 @@ export async function openEditor(o: EditorOpts) {
     await openEditor(o);
   }
 
-  function title() { return `${kind === 'review' ? 'выжимка' : 'урок'} ${data.number} «${String(data.title?.ru || data.id).replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '')}»`; }
+  function title() { return `${kind === 'review' ? 'повторение и тест' : 'урок'} ${data.number} «${String(data.title?.ru || data.id).replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '')}»`; }
   function check(): string {
     if (!data.title?.ru?.trim()) return 'Заполните название урока (RU)';
     if (!validNumber(data.number)) return 'Номер урока: целое число от 1 или урок блока 0 вида 0.1–0.9';

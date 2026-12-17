@@ -24,7 +24,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
   (L.soundQuiz || []).forEach((x, i) => need(x.options.includes(x.answer), `${f} soundQuiz[${i}]: ответа нет среди вариантов`));
   console.log(`${f}: ${L.words.length} слов, ${(L.text || []).length} фраз текста, ${(L.dialogue?.lines || []).length} реплик`);
 }
-// выжимки блоков
+// «Повторение и тест» блоков
 const rdir = 'src/data/korean/reviews';
 for (const f of fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsWith('.json')) : []) {
   const R = JSON.parse(fs.readFileSync(`${rdir}/${f}`, 'utf8'));

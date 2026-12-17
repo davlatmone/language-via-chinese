@@ -26,7 +26,7 @@ export function renderPreview(d: any, stepId: string, lang: string, kind: 'lesso
   switch (stepId) {
     case 'main': {
       const total = blocks.reduce((s, x) => s + (+x.minutes || 0), 0);
-      return `<div class="pv-card pv-hero"><span class="pv-hz zhf">${esc(d.hz)}</span><small>${kind === 'review' ? 'Выжимка' : 'Урок'} ${esc(d.number)}</small>
+      return `<div class="pv-card pv-hero"><span class="pv-hz zhf">${esc(d.hz)}</span><small>${kind === 'review' ? 'Повторение и тест' : 'Урок'} ${esc(d.number)}</small>
         <h3>${L(d.title)}</h3><p>${L(d.subtitle)}</p><span class="pv-pill">⏱ ${total} мин</span>
         ${d.status === 'draft' ? '<span class="pv-pill dr">Черновик: на сайте не виден</span>' : ''}</div>
         <ol class="pv-steps">${blocks.map((x) => `<li><span>${esc(loc(d.blockTitles?.[x.id], lang) || BLOCK_NAMES[x.id] || x.id)}</span><small>${x.minutes} мин${x.optional ? ' · по желанию' : ''}</small></li>`).join('')}</ol>`;

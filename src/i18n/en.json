@@ -118,7 +118,7 @@
   "s_cta": "Open the Korean course",
   "courses_t": "Courses",
   "c_ko": "Korean",
-  "c_ko_p": "Units 1 and 2 are ready: lessons 1–11 and two reviews.",
+  "c_ko_p": "Units 1 and 2 are ready: lessons 1–11 and two “Review and test” lessons.",
   "c_ja": "Japanese",
   "c_vi": "Vietnamese",
   "c_yue": "Cantonese",
@@ -386,5 +386,11 @@
   "abc_res": "I know {k} of {n}",
   "abc_rest": "Not yet: tap one to go back to its card.",
   "abc_all": "You remember everything! On to the words.",
-  "abc_rep": "Review “not yet”"
+  "abc_rep": "Review “not yet”",
+  "cb_block": "Block {n}",
+  "cb_range": "lessons {r}",
+  "cb_done": "Done",
+  "cb_now": "You are here",
+  "cb_count": "{a} of {b}",
+  "cb_test": "test questions: {n}"
 }

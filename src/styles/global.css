@@ -847,7 +847,7 @@ dialog.rv::backdrop{background:rgba(15,20,40,.45);backdrop-filter:blur(3px)}
 .rvq .opt.ko,.opt.ts-ko{font-size:19px;text-align:left}
 .pb.pm{font-size:16px;line-height:1.25;padding:6px 8px}
 
-/* ---------- урок-выжимка ---------- */
+/* ---------- урок «Повторение и тест» ---------- */
 .rv-map{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .rv-map>li>a{display:flex;gap:12px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;height:100%}
 .rv-map>li>a:hover{border-color:var(--brand)}
@@ -1230,3 +1230,73 @@ html.theme-vt::view-transition-new(root){animation:420ms var(--ease-io) both m-f
 .abc-q .opt{text-align:center}
 .abc-q .opt.ko{font-size:34px;line-height:1.1}
 .abc-fc .back{border-color:color-mix(in srgb,var(--coral) 70%,transparent)}.abc-fc .kob{color:light-dark(#e2553f,#ff8a7a)}
+
+/* ---------- Темы курса: сворачиваемые блоки (вариант В) ----------
+   .cb — блок курса (details), --c1 цвет блока из course.json; внутри карточки уроков .lc и золотая строка «Повторение и тест» .cb-gold */
+.cblocks{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.cb{border-radius:22px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:box-shadow var(--d-2,.25s),border-color var(--d-2,.25s)}
+.cb[open]{box-shadow:0 16px 36px color-mix(in srgb,var(--c1) 16%,transparent);border-color:color-mix(in srgb,var(--c1) 40%,var(--line))}
+.cb>summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:16px;padding:16px 20px;cursor:pointer;position:relative;border-radius:22px}
+.cb>summary::-webkit-details-marker{display:none}
+.cb>summary::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--c1),color-mix(in srgb,var(--c1) 70%,#000))}
+.cb>summary:focus-visible{outline:3px solid color-mix(in srgb,var(--c1) 55%,transparent);outline-offset:-3px}
+.cb[open]>summary{background:linear-gradient(100deg,color-mix(in srgb,var(--c1) 12%,transparent),transparent 70%);border-radius:22px 22px 0 0}
+.cb>summary:hover .cb-chev{color:var(--c1)}
+.cb-ring{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c1) calc(var(--p)*1%),color-mix(in srgb,var(--c1) 15%,transparent) 0);transition:--p .6s}
+.cb-ring b{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--card);font:800 17px var(--hd);color:var(--c1)}
+.cb.done .cb-ring b{background:var(--c1);color:#fff;font-size:0}
+.cb.done .cb-ring b::after{content:"✓";font-size:18px}
+.cb-hd{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cb-hd i{font-style:normal;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--c1)}
+.cb-hd b{font:600 20px/1.2 var(--hd)}
+.cb-kos{font:700 14px var(--ko);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cb-st{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.cb-tag{font-style:normal;font-size:13px;font-weight:800;padding:5px 10px;border-radius:99px;background:color-mix(in srgb,var(--c1) 14%,transparent);color:var(--c1);white-space:nowrap}
+.cb-tag:empty{display:none}
+.cb-st small{font-size:14px;color:var(--mute);font-weight:600;white-space:nowrap}
+.cb-chev{color:var(--mute);transition:transform var(--d-2,.25s) var(--ease-out,ease),color .2s}
+.cb[open] .cb-chev{transform:rotate(180deg)}
+.cb-body{padding:6px 20px 20px}
+.cb[open] .cb-body{animation:cb-in .35s var(--ease-out,ease) both}
+@keyframes cb-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.cb-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media(max-width:1100px){.cb-grid{grid-template-columns:repeat(3,1fr)}}
+/* карточка урока: светлая, номер в кружке, полоса цвета блока слева */
+.lc{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px 16px 14px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;overflow:hidden;transition:transform var(--d-2,.25s) var(--ease-out,ease),box-shadow var(--d-2,.25s) var(--ease-out,ease)}
+.lc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c1)}
+a.lc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,26,43,.12)}
+a.lc:active{transform:translateY(-1px) scale(.99)}
+.lc-top{display:flex;align-items:center;gap:10px;margin-bottom:2px}
+.lc-n{display:grid;place-items:center;flex:none;min-width:40px;height:40px;padding:0 6px;border-radius:99px;border:2.5px solid var(--c1);color:var(--c1);font:800 15px var(--hd)}
+.lc.done .lc-n{background:var(--c1);color:#fff}
+.lc-g{font:800 21px/1.1 var(--ko);color:var(--c1);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lc-tag{margin-left:auto;font:800 12px/1 'Noto Sans',sans-serif;font-style:normal;padding:6px 9px;border-radius:99px;background:color-mix(in srgb,var(--c1) 14%,transparent);color:var(--c1);white-space:nowrap}
+.lc-tag:empty{display:none}
+.lc b{font:800 16px/1.25 var(--hd)}
+.lc-sub{color:var(--mute);font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lc-meta{margin-top:auto;padding-top:4px;font-size:14px;color:var(--mute)}
+.lc-bar{height:6px;border-radius:9px;background:color-mix(in srgb,var(--c1) 14%,transparent);overflow:hidden}
+.lc-bar i{display:block;height:100%;background:var(--c1);border-radius:9px;transition:width .6s var(--ease-out,ease)}
+.lc.cur{box-shadow:0 0 0 3px color-mix(in srgb,var(--c1) 45%,transparent),0 12px 26px color-mix(in srgb,var(--c1) 20%,transparent)}
+.lc.soon{opacity:.6}
+/* «Повторение и тест»: золотая строка */
+.cb-gold{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:16px;margin-top:14px;padding:14px 18px;border-radius:18px;text-decoration:none;color:light-dark(#3d2600,#ffe7a3);background:light-dark(linear-gradient(100deg,#ffe08a,#ffc94d),linear-gradient(100deg,#4a3a10,#3a2d0c));box-shadow:0 8px 20px rgba(240,165,0,.25);transition:transform var(--d-2,.25s) var(--ease-out,ease),box-shadow var(--d-2,.25s)}
+a.cb-gold:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(240,165,0,.32)}
+.cb-gold.soon{opacity:.6;box-shadow:none}
+.cb-star{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:light-dark(#3d2600,#ffc93c);color:light-dark(#ffd45c,#3d2600);font-size:20px}
+.cb-gold.done .cb-star{font-size:0}.cb-gold.done .cb-star::after{content:"✓";font-size:20px}
+.cb-gt{min-width:0}
+.cb-gt b{display:block;font:800 17px/1.25 var(--hd)}
+.cb-gt small{font-size:14px;opacity:.85;margin-top:2px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.cb-gm{font-size:14px;font-weight:700;white-space:nowrap}
+.cb-gold .btn{--b-bg:light-dark(#3d2600,#ffc93c);--b-fg:light-dark(#ffd45c,#3d2600)}
+@media(max-width:640px){
+  .cb>summary{grid-template-columns:auto 1fr auto;gap:12px;padding:14px 14px 14px 18px}
+  .cb-st{display:none}
+  .cb-ring{width:44px;height:44px}.cb-ring b{width:34px;height:34px;font-size:15px}
+  .cb-hd b{font-size:17px}
+  .cb-body{padding:4px 12px 14px}
+  .cb-grid{grid-template-columns:1fr}
+  .cb-gold{grid-template-columns:auto 1fr;padding:12px 14px}.cb-gm{display:none}.cb-gold .btn{grid-column:1/-1;width:100%}
+}
+@media(prefers-reduced-motion:reduce){.cb[open] .cb-body{animation:none}.lc,.cb-gold,.cb-chev{transition:none}}

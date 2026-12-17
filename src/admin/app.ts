@@ -36,7 +36,7 @@ interface Section { id: string; title: string }
 const SECTIONS: Section[] = [
   { id: 'home', title: 'Главная' },
   { id: 'lessons', title: 'Уроки' },
-  { id: 'reviews', title: 'Выжимки' },
+  { id: 'reviews', title: 'Повторение и тест' },
   { id: 'pages', title: 'Страницы' },
   { id: 'files', title: 'Файлы' },
   { id: 'translations', title: 'Переводы' },
@@ -302,8 +302,8 @@ const VIEWS: Record<string, View> = {
   },
   reviews(el, arg) {
     if (arg) return editor(el, arg, 'reviews');
-    withData(el, 'Выжимки', (s) => {
-      el.innerHTML = `${head('Выжимки', 'Повторение блоков')}<section class="am-card">${lessonRows(s.reviews, false)}</section>`;
+    withData(el, 'Повторение и тест', (s) => {
+      el.innerHTML = `${head('Повторение и тест', 'Урок в конце каждого блока: слова, грамматика и тест')}<section class="am-card">${lessonRows(s.reviews, false)}</section>`;
       bindRows(el);
     });
   },
@@ -341,7 +341,7 @@ const VIEWS: Record<string, View> = {
 };
 
 function editor(el: HTMLElement, id: string, sec: 'lessons' | 'reviews') {
-  const title = sec === 'lessons' ? 'Уроки' : 'Выжимки';
+  const title = sec === 'lessons' ? 'Уроки' : 'Повторение и тест';
   withData(el, '…', async (s) => {
     const l = (sec === 'lessons' ? s.lessons : s.reviews).find((x) => x.id === id);
     if (!l) { el.innerHTML = `${head('Не найдено', `<a href="#/${sec}">${title}</a>`)}<p>Такого урока нет. <a href="#/${sec}">Вернуться к списку</a></p>`; return; }
