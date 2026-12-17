@@ -549,7 +549,7 @@
     {
       "number": 31,
       "hz": "계획",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Планируем поездку",
         "en": "Planning a trip",
@@ -564,7 +564,7 @@
     {
       "number": 32,
       "hz": "경험",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Опыт: я уже пробовал",
         "en": "Experiences",
@@ -579,7 +579,7 @@
     {
       "number": 33,
       "hz": "호텔",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Гостиница и бронирование",
         "en": "Hotels and booking",
@@ -594,7 +594,7 @@
     {
       "number": 34,
       "hz": "길",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Как пройти?",
         "en": "Asking for directions",
@@ -609,7 +609,7 @@
     {
       "number": 35,
       "hz": "후기",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Впечатления о поездке",
         "en": "Sharing travel impressions",
@@ -624,7 +624,7 @@
     {
       "number": 36,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Выжимка блока 6",
         "en": "Unit 6 review",
