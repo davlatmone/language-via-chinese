@@ -1,6 +1,10 @@
-/** Иллюстрации: постоянные герои 김민준 (M) и 리웨이 (W). Векторные SVG-строки. */
-type Who = 'M' | 'W';
-const PERS: Record<Who, { shirt: string; hair: string; hc: string; glasses?: boolean; extra: string }> = {
+/**
+ * Иллюстрации: постоянные герои. Корейский курс — 김민준 (M) и 리웨이 (W),
+ * японский — 山田 蓮 / Рэн (R, повар, своя раменная в Осаке) и エミリー / Эмили (E, студентка из Канады).
+ * Векторные SVG-строки.
+ */
+type Who = 'M' | 'W' | 'R' | 'E';
+const PERS: Record<Who, { shirt: string; hair: string; hc: string; glasses?: boolean; extra: string; skin?: string; neck?: string; back?: string; face?: string; top?: string; brow?: string; mouth?: string }> = {
   M: {
     shirt: '#1d4ea0',
     hair: 'M-38 -2 Q-42 -48 0 -47 Q40 -48 38 -4 Q32 -28 8 -28 Q-12 -24 -30 -16 Z',
@@ -14,22 +18,47 @@ const PERS: Record<Who, { shirt: string; hair: string; hc: string; glasses?: boo
     glasses: true,
     extra: '<path d="M-24 52 Q0 70 24 52" stroke="#a82d21" stroke-width="5" fill="none"/><path d="M-8 60 v28 M8 60 v28" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
   },
+  // Рэн: белый поварской китель, синяя повязка тэнугуи
+  R: {
+    shirt: '#ffffff',
+    hair: 'M-37 -6 Q-40 -46 0 -46 Q40 -46 37 -6 Q30 -24 0 -24 Q-30 -24 -37 -6Z',
+    hc: '#1c1c22',
+    top: '<path d="M-39 -20 Q0 -34 39 -20 L39 -8 Q0 -22 -39 -8Z" fill="#1d3f7a"/><path d="M30 -16 l16 -6 l-4 12z" fill="#1d3f7a"/>',
+    extra: '<path d="M-62 130 Q-62 54 0 52 Q62 54 62 130Z" fill="none" stroke="#d9dde6" stroke-width="2"/><path d="M-14 52 L6 130" stroke="#d9dde6" stroke-width="3"/><circle cx="16" cy="78" r="3.5" fill="#1d3f7a"/><circle cx="16" cy="98" r="3.5" fill="#1d3f7a"/><circle cx="30" cy="78" r="3.5" fill="#1d3f7a"/><circle cx="30" cy="98" r="3.5" fill="#1d3f7a"/>',
+    mouth: 'M-8 20 Q0 25 8 20',
+  },
+  // Эмили: рыжий хвост, зелёная толстовка, веснушки
+  E: {
+    shirt: '#2f9e6e',
+    hair: 'M-38 4 Q-44 -50 0 -48 Q42 -48 38 2 Q34 -22 14 -30 Q-8 -18 -30 -22 Q-36 -10 -38 4Z',
+    hc: '#c8642e',
+    skin: '#f6d0b1',
+    neck: '#e9bb98',
+    back: '<path d="M30 -30 Q62 -20 52 30 Q48 50 40 58 Q46 20 30 -6Z" fill="#c8642e"/>',
+    face: '<g fill="#c8642e" opacity=".55"><circle cx="-20" cy="12" r="1.6"/><circle cx="-15" cy="15" r="1.6"/><circle cx="-24" cy="16" r="1.6"/><circle cx="20" cy="12" r="1.6"/><circle cx="15" cy="15" r="1.6"/><circle cx="24" cy="16" r="1.6"/></g>',
+    extra: '<path d="M-30 54 Q0 76 30 54" stroke="#257d57" stroke-width="7" fill="none"/><path d="M-6 64 v30 M6 64 v30" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+    brow: '#a54d20',
+    mouth: 'M-10 18 Q0 29 10 18',
+  },
 };
+/** Фон аватара по герою */
+const AVBG: Record<Who, string> = { M: '#dfe8fb', W: '#fde3df', R: '#dff3ef', E: '#fde3ee' };
 
 export const person = (id: Who) => {
   const p = PERS[id];
+  const skin = p.skin || '#f1c6a2';
   return `<path d="M-62 130 Q-62 54 0 52 Q62 54 62 130Z" fill="${p.shirt}"/>${p.extra}
-<rect x="-11" y="28" width="22" height="28" rx="8" fill="#e2b08c"/><ellipse cx="-36" cy="4" rx="7" ry="10" fill="#f1c6a2"/><ellipse cx="36" cy="4" rx="7" ry="10" fill="#f1c6a2"/>
-<ellipse cx="0" cy="0" rx="36" ry="41" fill="#f1c6a2"/><path d="${p.hair}" fill="${p.hc}"/>
+<rect x="-11" y="28" width="22" height="28" rx="8" fill="${p.neck || '#e2b08c'}"/>${p.back || ''}<ellipse cx="-36" cy="4" rx="7" ry="10" fill="${skin}"/><ellipse cx="36" cy="4" rx="7" ry="10" fill="${skin}"/>
+<ellipse cx="0" cy="0" rx="36" ry="41" fill="${skin}"/>${p.face || ''}<path d="${p.hair}" fill="${p.hc}"/>${p.top || ''}
 <circle cx="-13" cy="5" r="3.8" fill="#1c1c22"/><circle cx="13" cy="5" r="3.8" fill="#1c1c22"/>
-<path d="M-20 -7 h12 M8 -7 h12" stroke="${p.hc}" stroke-width="3" stroke-linecap="round"/>
+<path d="M-20 -7 h12 M8 -7 h12" stroke="${p.brow || p.hc}" stroke-width="3" stroke-linecap="round"/>
 <circle cx="-22" cy="17" r="6" fill="#f08f7f" opacity=".45"/><circle cx="22" cy="17" r="6" fill="#f08f7f" opacity=".45"/>
-<path d="M-9 19 Q0 27 9 19" stroke="#8a3b2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="${p.mouth || 'M-9 19 Q0 27 9 19'}" stroke="#8a3b2a" stroke-width="3" fill="none" stroke-linecap="round"/>
 ${p.glasses ? '<g fill="none" stroke="#1c1c22" stroke-width="2.5"><circle cx="-13" cy="5" r="10"/><circle cx="13" cy="5" r="10"/><path d="M-3 5h6"/></g>' : ''}`;
 };
 
 export const avatar = (id: Who) =>
-  `<svg class="av" viewBox="-60 -62 120 120" aria-hidden="true"><rect x="-60" y="-62" width="120" height="120" fill="${id === 'M' ? '#dfe8fb' : '#fde3df'}"/>${person(id)}</svg>`;
+  `<svg class="av" viewBox="-60 -62 120 120" aria-hidden="true"><rect x="-60" y="-62" width="120" height="120" fill="${AVBG[id]}"/>${person(id)}</svg>`;
 
 const bubble = (x: number, y: number, w: number, txt: string, tail: number, fill: string, col: string) =>
   `<g transform="translate(${x} ${y})"><rect width="${w}" height="54" rx="18" fill="${fill}"/><path d="M${tail} 52 l14 0 l-10 16z" fill="${fill}"/><text x="${w / 2}" y="36" text-anchor="middle" font-family="Noto Sans KR,sans-serif" font-weight="700" font-size="24" fill="${col}">${txt}</text></g>`;

@@ -1,0 +1,1171 @@
+{
+  "id": "ja-lesson-3",
+  "slug": "lesson-3",
+  "number": 3,
+  "status": "ready",
+  "track": "learn",
+  "hz": "いくら",
+  "title": {
+    "ru": "Урок 3. Числа, время, цены",
+    "en": "Lesson 3. Numbers, time and prices",
+    "zh": "第3课 · 数字、时间、价格",
+    "uz": "3-dars. Sonlar, vaqt, narxlar",
+    "tg": "Дарси 3. Рақамҳо, вақт, нархҳо"
+  },
+  "subtitle": {
+    "ru": "Считать до 10 000, спрашивать цену, называть время и говорить «с … до …». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Count to 10,000, ask prices, tell the time and say “from … to …”. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "数到一万，会问价格、说时间、说“从……到……”。20个单词、4个语法点、课文和对话。",
+    "uz": "Sanash, narx, vaqt. 20 soʻz.",
+    "tg": "Шумориш, нарх, вақт. 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 2",
+      "en": "Review of lesson 2",
+      "zh": "复习第2课",
+      "uz": "2-darsni takrorlash",
+      "tg": "Такрори дарси 2"
+    },
+    "gram": {
+      "ru": "Грамматика: числа, いくら, 〜時〜分, から・まで",
+      "en": "Grammar: numbers, いくら, 〜時〜分, から・まで",
+      "zh": "语法：数字、いくら、〜時〜分、から・まで",
+      "uz": "Grammatika: sonlar, いくら, 〜時〜分, から・まで",
+      "tg": "Грамматика: рақамҳо, いくら, 〜時〜分, から・まで"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Пять вопросов по уроку 2: これ / この, だれ の, も.",
+      "en": "Five questions on lesson 2: これ / この, だれ の, も.",
+      "zh": "第2课的五道题：これ/この、だれ の、も。",
+      "uz": "2-dars boʻyicha besh savol.",
+      "tg": "Панҷ савол аз дарси 2."
+    },
+    "words": {
+      "ru": "20 слов: числа, деньги, часы и «с … до …». Кандзи урока — 十, 百, 円, 時.",
+      "en": "20 words: numbers, money, time and “from … to …”. Lesson kanji: 十, 百, 円, 時.",
+      "zh": "20个词：数字、钱、时间、“从……到……”。本课汉字：十、百、円、時。",
+      "uz": "20 soʻz: sonlar, pul, vaqt. Kandzi: 十, 百, 円, 時.",
+      "tg": "20 калима: рақам, пул, вақт. Канҷӣ: 十, 百, 円, 時."
+    },
+    "gram": {
+      "ru": "Числа до 10 000 и их звуковые сюрпризы, цены, время и «с … до …».",
+      "en": "Numbers up to 10,000 and their sound surprises, prices, time and “from … to …”.",
+      "zh": "一万以内的数字和音变、价格、时间、“从……到……”。",
+      "uz": "Sonlar, narx, vaqt, から/まで.",
+      "tg": "Рақамҳо, нарх, вақт, から/まで."
+    },
+    "text": {
+      "ru": "Расписание и меню раменной. Найдите все から и まで и прочитайте все цены вслух.",
+      "en": "The ramen shop’s hours and menu. Find every から and まで and read every price aloud.",
+      "zh": "拉面店的营业时间和菜单。找出所有 から 和 まで，大声读出所有价格。",
+      "uz": "Ish vaqti va menyu.",
+      "tg": "Вақти кор ва меню."
+    },
+    "rep": {
+      "ru": "Соберите слова из каны и пройдите короткий тест без подсказок.",
+      "en": "Build words from kana and take a short quiz without hints.",
+      "zh": "用假名拼词，再做一个不看提示的小测验。",
+      "uz": "Soʻzlarni kanadan yigʻing va qisqa test.",
+      "tg": "Калимаҳоро аз кана созед ва санҷиши кӯтоҳ."
+    },
+    "dlg": {
+      "ru": "До смены Эмили десять минут: она учит цены, путает «4 часа» — и снова что-то теряет.",
+      "en": "Ten minutes before Emily’s shift: she learns the prices, mixes up “four o’clock” and loses something again.",
+      "zh": "离艾米莉上班还有十分钟：她背价格，把“四点”说错了，又丢了东西。",
+      "uz": "Emili narxlarni oʻrganadi.",
+      "tg": "Эмилӣ нархҳоро меомӯзад."
+    },
+    "wrap": {
+      "ru": "Назовите время прямо сейчас и цены трёх вещей вокруг в иенах. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Say the time right now and the price of three things around you in yen. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "说出现在的时间和身边三样东西的价格（用日元）。第1、3、7、14、30天复习。",
+      "uz": "Hozirgi vaqtni va 3 narx ayting.",
+      "tg": "Вақти ҳозира ва 3 нархро гӯед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Что это?» (вещь у вас в руке)",
+        "en": "“What’s that?” (in your hand)",
+        "zh": "“那是什么？”（在你手里）",
+        "uz": "«Bu nima?» (qoʻlingizda)",
+        "tg": "«Он чист?» (дар дасти шумо)"
+      },
+      "options": [
+        "それ は 何 です か。",
+        "これ は 何 です か。",
+        "あれ は 何 です か。"
+      ],
+      "answer": "それ は 何 です か。",
+      "why": {
+        "ru": "Рядом с собеседником — それ.",
+        "en": "Near the listener: それ.",
+        "zh": "离对方近用 それ。",
+        "uz": "それ",
+        "tg": "それ"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Этот зонт — мой.»",
+        "en": "“This umbrella is mine.”",
+        "zh": "“这把伞是我的。”",
+        "uz": "«Bu soyabon meniki.»",
+        "tg": "«Ин чатр аз ман.»"
+      },
+      "options": [
+        "この かさ は 私 の です。",
+        "これ かさ は 私 の です。",
+        "この かさ は 私 です。"
+      ],
+      "answer": "この かさ は 私 の です。",
+      "why": {
+        "ru": "この + существительное; «моё» — 私 の.",
+        "en": "この + noun; mine is 私 の.",
+        "zh": "この + 名词；“我的”是 私 の。",
+        "uz": "この + ot",
+        "tg": "この + исм"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Друг тоже студент.»",
+        "en": "“My friend is a student too.”",
+        "zh": "“朋友也是学生。”",
+        "uz": "«Doʻstim ham talaba.»",
+        "tg": "«Дӯстам ҳам донишҷӯ.»"
+      },
+      "options": [
+        "ともだち も がくせい です。",
+        "ともだち は も がくせい です。",
+        "ともだち の がくせい です。"
+      ],
+      "answer": "ともだち も がくせい です。",
+      "why": {
+        "ru": "も вместо は.",
+        "en": "も replaces は.",
+        "zh": "も 替换 は。",
+        "uz": "も",
+        "tg": "も"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 車?",
+        "en": "How do you read 車?",
+        "zh": "車 怎么读？",
+        "uz": "車?",
+        "tg": "車?"
+      },
+      "options": [
+        "くるま",
+        "しゃ",
+        "くま"
+      ],
+      "answer": "くるま",
+      "why": {
+        "ru": "車 — くるま, «машина».",
+        "en": "車 is くるま, car.",
+        "zh": "車 读 くるま。",
+        "uz": "くるま",
+        "tg": "くるま"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Чей?»",
+        "en": "“Whose?”",
+        "zh": "“谁的？”",
+        "uz": "«Kimniki?»",
+        "tg": "«Аз кист?»"
+      },
+      "options": [
+        "だれ の",
+        "なん の",
+        "どれ の"
+      ],
+      "answer": "だれ の",
+      "why": {
+        "ru": "だれ «кто» + の.",
+        "en": "だれ “who” + の.",
+        "zh": "だれ + の。",
+        "uz": "だれ の",
+        "tg": "だれ の"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "十",
+      "rom": "じゅう · jū",
+      "meaning": {
+        "ru": "десять",
+        "en": "ten",
+        "zh": "十",
+        "uz": "oʻn",
+        "tg": "даҳ"
+      },
+      "note": {
+        "ru": "Кандзи урока. Числа 1–10: 一 二 三 四 五 六 七 八 九 十.",
+        "en": "Lesson kanji. 1–10: 一 二 三 四 五 六 七 八 九 十.",
+        "zh": "本课汉字。一到十：一 二 三 四 五 六 七 八 九 十。",
+        "uz": "1–10: 一…十",
+        "tg": "1–10: 一…十"
+      }
+    },
+    {
+      "ko": "百",
+      "rom": "ひゃく · hyaku",
+      "meaning": {
+        "ru": "сто",
+        "en": "hundred",
+        "zh": "百",
+        "uz": "yuz",
+        "tg": "сад"
+      },
+      "note": {
+        "ru": "Кандзи урока.",
+        "en": "Lesson kanji.",
+        "zh": "本课汉字。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "せん",
+      "rom": "sen",
+      "meaning": {
+        "ru": "тысяча",
+        "en": "thousand",
+        "zh": "千",
+        "uz": "ming",
+        "tg": "ҳазор"
+      },
+      "note": {
+        "ru": "Кандзи 千 — позже.",
+        "en": "The kanji 千 comes later.",
+        "zh": "汉字 千 以后学。",
+        "uz": "千 — keyinroq",
+        "tg": "千 — баъдтар"
+      }
+    },
+    {
+      "ko": "まん",
+      "rom": "man",
+      "meaning": {
+        "ru": "десять тысяч",
+        "en": "ten thousand",
+        "zh": "万",
+        "uz": "oʻn ming",
+        "tg": "даҳ ҳазор"
+      },
+      "note": {
+        "ru": "いちまん = 10 000: японцы считают по 4 нуля.",
+        "en": "いちまん = 10,000: Japanese counts in groups of 4 zeros.",
+        "zh": "いちまん = 10000：日语按四位数分组。",
+        "uz": "いちまん = 10 000",
+        "tg": "いちまん = 10 000"
+      }
+    },
+    {
+      "ko": "円",
+      "rom": "えん · en",
+      "meaning": {
+        "ru": "иена",
+        "en": "yen",
+        "zh": "日元",
+        "uz": "iyena",
+        "tg": "иена"
+      },
+      "note": {
+        "ru": "Кандзи урока: 八百円 — 800 иен.",
+        "en": "Lesson kanji: 八百円 is 800 yen.",
+        "zh": "本课汉字：八百円。",
+        "uz": "800 iyena — 八百円",
+        "tg": "800 иена — 八百円"
+      }
+    },
+    {
+      "ko": "いくら",
+      "rom": "ikura",
+      "meaning": {
+        "ru": "сколько стоит",
+        "en": "how much",
+        "zh": "多少钱",
+        "uz": "qancha turadi",
+        "tg": "чанд пул"
+      }
+    },
+    {
+      "ko": "時",
+      "rom": "じ · ji",
+      "meaning": {
+        "ru": "…час(ов)",
+        "en": "… o’clock",
+        "zh": "……点",
+        "uz": "soat …",
+        "tg": "соат …"
+      },
+      "note": {
+        "ru": "Кандзи урока: 三時 — три часа.",
+        "en": "Lesson kanji: 三時 is three o’clock.",
+        "zh": "本课汉字：三時。",
+        "uz": "三時 — soat uch",
+        "tg": "三時 — соат се"
+      }
+    },
+    {
+      "ko": "なんじ",
+      "rom": "nanji",
+      "meaning": {
+        "ru": "который час",
+        "en": "what time",
+        "zh": "几点",
+        "uz": "soat necha",
+        "tg": "соат чанд"
+      }
+    },
+    {
+      "ko": "〜分",
+      "rom": "ふん / ぷん · fun / pun",
+      "meaning": {
+        "ru": "…минут",
+        "en": "… minutes",
+        "zh": "……分",
+        "uz": "… daqiqa",
+        "tg": "… дақиқа"
+      },
+      "note": {
+        "ru": "いっぷん, さんぷん, ごふん, じゅっぷん",
+        "en": "いっぷん, さんぷん, ごふん, じゅっぷん",
+        "zh": "いっぷん、さんぷん、ごふん、じゅっぷん",
+        "uz": "いっぷん, ごふん",
+        "tg": "いっぷん, ごふん"
+      }
+    },
+    {
+      "ko": "はん",
+      "rom": "han",
+      "meaning": {
+        "ru": "половина (…с половиной)",
+        "en": "half (half past)",
+        "zh": "半",
+        "uz": "yarim",
+        "tg": "ним"
+      },
+      "note": {
+        "ru": "三時 はん — половина четвёртого (3:30)",
+        "en": "三時 はん is 3:30",
+        "zh": "三時 はん 三点半",
+        "uz": "3:30",
+        "tg": "3:30"
+      }
+    },
+    {
+      "ko": "いま",
+      "rom": "ima",
+      "meaning": {
+        "ru": "сейчас",
+        "en": "now",
+        "zh": "现在",
+        "uz": "hozir",
+        "tg": "ҳозир"
+      }
+    },
+    {
+      "ko": "ごぜん",
+      "rom": "gozen",
+      "meaning": {
+        "ru": "до полудня, a.m.",
+        "en": "a.m.",
+        "zh": "上午",
+        "uz": "tushgacha",
+        "tg": "пеш аз нисфирӯзӣ"
+      }
+    },
+    {
+      "ko": "ごご",
+      "rom": "gogo",
+      "meaning": {
+        "ru": "после полудня, p.m.",
+        "en": "p.m.",
+        "zh": "下午",
+        "uz": "tushdan keyin",
+        "tg": "баъд аз нисфирӯзӣ"
+      }
+    },
+    {
+      "ko": "あさ",
+      "rom": "asa",
+      "meaning": {
+        "ru": "утро",
+        "en": "morning",
+        "zh": "早上",
+        "uz": "ertalab",
+        "tg": "субҳ"
+      }
+    },
+    {
+      "ko": "ひる",
+      "rom": "hiru",
+      "meaning": {
+        "ru": "день, полдень",
+        "en": "noon, daytime",
+        "zh": "中午",
+        "uz": "tush",
+        "tg": "рӯз, нисфирӯзӣ"
+      }
+    },
+    {
+      "ko": "よる",
+      "rom": "yoru",
+      "meaning": {
+        "ru": "вечер, ночь",
+        "en": "evening, night",
+        "zh": "晚上",
+        "uz": "kechqurun",
+        "tg": "шаб"
+      }
+    },
+    {
+      "ko": "〜から",
+      "rom": "kara",
+      "meaning": {
+        "ru": "от, с (времени, места)",
+        "en": "from",
+        "zh": "从……",
+        "uz": "…dan",
+        "tg": "аз …"
+      }
+    },
+    {
+      "ko": "〜まで",
+      "rom": "made",
+      "meaning": {
+        "ru": "до",
+        "en": "until, to",
+        "zh": "到……",
+        "uz": "…gacha",
+        "tg": "то …"
+      }
+    },
+    {
+      "ko": "やすみ",
+      "rom": "yasumi",
+      "meaning": {
+        "ru": "выходной; перерыв",
+        "en": "day off; break",
+        "zh": "休息；休息日",
+        "uz": "dam olish",
+        "tg": "истироҳат"
+      }
+    },
+    {
+      "ko": "でんわばんごう",
+      "rom": "denwa bangō",
+      "meaning": {
+        "ru": "номер телефона",
+        "en": "phone number",
+        "zh": "电话号码",
+        "uz": "telefon raqami",
+        "tg": "рақами телефон"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. Числа до 10 000",
+          "en": "1. Numbers up to 10,000",
+          "zh": "1. 一万以内的数字",
+          "uz": "1. 10 000 gacha sonlar",
+          "tg": "1. Рақамҳо то 10 000"
+        },
+        "body": {
+          "ru": "1–10: いち, に, さん, <b>よん</b> (し), ご, ろく, <b>なな</b> (しち), はち, <b>きゅう</b> (く), じゅう. У 4, 7 и 9 по два чтения; в счёте чаще よん, なな, きゅう. Дальше всё складывается: 11 じゅういち, 20 にじゅう, 35 さんじゅうご. Сотни — ひゃく, тысячи — せん, а 10 000 — отдельное слово <b>まん</b>: японцы делят числа по четыре нуля. Запомните изменения звука: <b>さんびゃく</b> 300, <b>ろっぴゃく</b> 600, <b>はっぴゃく</b> 800, <b>さんぜん</b> 3000, <b>はっせん</b> 8000.",
+          "en": "1–10: いち, に, さん, <b>よん</b> (し), ご, ろく, <b>なな</b> (しち), はち, <b>きゅう</b> (く), じゅう. 4, 7 and 9 have two readings; for counting use よん, なな, きゅう. The rest is building blocks: 11 じゅういち, 20 にじゅう, 35 さんじゅうご. Hundreds are ひゃく, thousands せん, and 10,000 is its own word, <b>まん</b>: Japanese groups numbers by four zeros. Learn the sound changes: <b>さんびゃく</b> 300, <b>ろっぴゃく</b> 600, <b>はっぴゃく</b> 800, <b>さんぜん</b> 3000, <b>はっせん</b> 8000.",
+          "zh": "1–10：いち、に、さん、<b>よん</b>（し）、ご、ろく、<b>なな</b>（しち）、はち、<b>きゅう</b>（く）、じゅう。4、7、9 有两种读法，数数时多用 よん、なな、きゅう。后面都是拼起来：11 じゅういち，20 にじゅう，35 さんじゅうご。百是 ひゃく，千是 せん，一万是单独的词 <b>まん</b>：日语按四个零分组。注意音变：<b>さんびゃく</b> 300，<b>ろっぴゃく</b> 600，<b>はっぴゃく</b> 800，<b>さんぜん</b> 3000，<b>はっせん</b> 8000。",
+          "uz": "1–10: いち に さん よん ご ろく なな はち きゅう じゅう. 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 10 000 いちまん.",
+          "tg": "1–10: いち に さん よん ご ろく なな はち きゅう じゅう. 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3000 さんぜん, 10 000 いちまん."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. Цены: いくら です か",
+          "en": "2. Prices: いくら です か",
+          "zh": "2. 价格：いくら です か",
+          "uz": "2. Narx: いくら です か",
+          "tg": "2. Нарх: いくら です か"
+        },
+        "body": {
+          "ru": "«Сколько стоит?» — <b>いくら です か</b>. Ответ — число + <b>円</b> (えん): はっぴゃく円 です «800 иен». Указательные слова из урока 2 работают здесь отлично: これ は いくら です か, この ラーメン は いくら です か. Цена с налогом — <b>ぜいこみ</b>, без налога — <b>ぜいぬき</b>.",
+          "en": "“How much is it?” is <b>いくら です か</b>. The answer is a number + <b>円</b> (えん): はっぴゃく円 です “800 yen”. The pointing words from lesson 2 fit perfectly: これ は いくら です か, この ラーメン は いくら です か. Price with tax is <b>ぜいこみ</b>, without tax <b>ぜいぬき</b>.",
+          "zh": "“多少钱？”是 <b>いくら です か</b>。回答：数字 + <b>円</b>（えん）：はっぴゃく円 です“八百日元”。第2课的指示词正好用得上：これ は いくら です か，この ラーメン は いくら です か。含税价叫 <b>ぜいこみ</b>，不含税叫 <b>ぜいぬき</b>。",
+          "uz": "Narx: いくら です か — はっぴゃく円 です.",
+          "tg": "Нарх: いくら です か — はっぴゃく円 です."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Время: 〜時〜分",
+          "en": "3. Time: 〜時〜分",
+          "zh": "3. 时间：〜時〜分",
+          "uz": "3. Vaqt: 〜時〜分",
+          "tg": "3. Вақт: 〜時〜分"
+        },
+        "body": {
+          "ru": "Час — число + <b>時</b> (じ): いちじ, にじ… Особые: <b>よじ</b> 4:00, <b>しちじ</b> 7:00, <b>くじ</b> 9:00. Минуты — <b>ふん</b> или <b>ぷん</b>: いっぷん, にふん, さんぷん, よんぷん, ごふん, ろっぷん, ななふん, はっぷん, きゅうふん, じゅっぷん. Половина — <b>はん</b>: 三時 はん. До полудня — <b>ごぜん</b>, после — <b>ごご</b>, ставятся перед временем: ごご 三時. «Который час?» — <b>いま なんじ です か</b>.",
+          "en": "Hours are a number + <b>時</b> (じ): いちじ, にじ… Special ones: <b>よじ</b> 4:00, <b>しちじ</b> 7:00, <b>くじ</b> 9:00. Minutes are <b>ふん</b> or <b>ぷん</b>: いっぷん, にふん, さんぷん, よんぷん, ごふん, ろっぷん, ななふん, はっぷん, きゅうふん, じゅっぷん. Half past is <b>はん</b>: 三時 はん. a.m. is <b>ごぜん</b>, p.m. <b>ごご</b>, placed before the time: ごご 三時. “What time is it?” — <b>いま なんじ です か</b>.",
+          "zh": "点钟：数字 + <b>時</b>（じ）：いちじ、にじ……特殊的有：<b>よじ</b> 四点，<b>しちじ</b> 七点，<b>くじ</b> 九点。分钟读 <b>ふん</b> 或 <b>ぷん</b>：いっぷん、にふん、さんぷん、よんぷん、ごふん、ろっぷん、ななふん、はっぷん、きゅうふん、じゅっぷん。半是 <b>はん</b>：三時 はん。上午 <b>ごぜん</b>，下午 <b>ごご</b>，放在时间前面：ごご 三時。“现在几点？”——<b>いま なんじ です か</b>。",
+          "uz": "Soat: 〜時 (よじ, しちじ, くじ). Daqiqa: ふん/ぷん. Yarim: はん. ごぜん / ごご.",
+          "tg": "Соат: 〜時 (よじ, しちじ, くじ). Дақиқа: ふん/ぷん. Ним: はん. ごぜん / ごご."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. から・まで — «с … до …»",
+          "en": "4. から・まで: “from … until …”",
+          "zh": "4. から・まで——“从……到……”",
+          "uz": "4. から・まで — «…dan …gacha»",
+          "tg": "4. から・まで — «аз … то …»"
+        },
+        "body": {
+          "ru": "<b>から</b> — «с, от», <b>まで</b> — «до». Ставятся <b>после</b> слова: 十一時 <b>から</b> 三時 <b>まで</b> «с 11 до 3». Подходят и для мест: おおさか から とうきょう まで «от Осаки до Токио». Можно и по одному: やすみ は 二時 から です «перерыв с двух». Вопрос: なんじ から です か.",
+          "en": "<b>から</b> means “from”, <b>まで</b> “until / to”. They come <b>after</b> the word: 十一時 <b>から</b> 三時 <b>まで</b> “from 11 to 3”. They work for places too: おおさか から とうきょう まで “from Osaka to Tokyo”. You can use just one: やすみ は 二時 から です “the break is from two”. Question: なんじ から です か.",
+          "zh": "<b>から</b>“从”，<b>まで</b>“到”，都放在词<b>后面</b>：十一時 <b>から</b> 三時 <b>まで</b>“从十一点到三点”。地点也能用：おおさか から とうきょう まで“从大阪到东京”。也可以只用一个：やすみ は 二時 から です“两点开始休息”。提问：なんじ から です か。",
+          "uz": "十一時 から 三時 まで — soat 11 dan 3 gacha.",
+          "tg": "十一時 から 三時 まで — аз соати 11 то 3."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "この ラーメン は いくら です か。",
+        "rom": "Kono rāmen wa ikura desu ka.",
+        "tr": {
+          "ru": "Сколько стоит этот рамэн?",
+          "en": "How much is this ramen?",
+          "zh": "这碗拉面多少钱？",
+          "uz": "Bu ramen qancha?",
+          "tg": "Ин рамен чанд пул?"
+        }
+      },
+      {
+        "ko": "はっぴゃく円 です。",
+        "rom": "Happyaku-en desu.",
+        "tr": {
+          "ru": "800 иен.",
+          "en": "800 yen.",
+          "zh": "八百日元。",
+          "uz": "800 iyena.",
+          "tg": "800 иена."
+        }
+      },
+      {
+        "ko": "いま なんじ です か。",
+        "rom": "Ima nanji desu ka.",
+        "tr": {
+          "ru": "Который сейчас час?",
+          "en": "What time is it now?",
+          "zh": "现在几点？",
+          "uz": "Hozir soat necha?",
+          "tg": "Ҳозир соат чанд?"
+        }
+      },
+      {
+        "ko": "ごご 三時 はん です。",
+        "rom": "Gogo sanji han desu.",
+        "tr": {
+          "ru": "Половина четвёртого дня.",
+          "en": "It’s 3:30 p.m.",
+          "zh": "下午三点半。",
+          "uz": "Tushdan keyin 3:30.",
+          "tg": "3:30-и рӯз."
+        }
+      },
+      {
+        "ko": "みせ は 十一時 から です。",
+        "rom": "Mise wa jūichiji kara desu.",
+        "tr": {
+          "ru": "Заведение открыто с 11.",
+          "en": "The shop opens at 11.",
+          "zh": "店十一点开门。",
+          "uz": "Doʻkon soat 11 dan.",
+          "tg": "Дӯкон аз соати 11."
+        }
+      },
+      {
+        "ko": "でんわばんごう は 06-1234-5678 です。",
+        "rom": "Denwa bangō wa zero roku no ichi ni san yon no go roku nana hachi desu.",
+        "tr": {
+          "ru": "Номер телефона: 06-1234-5678.",
+          "en": "The phone number is 06-1234-5678.",
+          "zh": "电话号码是06-1234-5678。",
+          "uz": "Telefon raqami 06-1234-5678.",
+          "tg": "Рақами телефон 06-1234-5678."
+        },
+        "note": {
+          "ru": "Дефис читается の; 06 — код Осаки.",
+          "en": "The dash is read の; 06 is the Osaka area code.",
+          "zh": "横杠读 の；06 是大阪区号。",
+          "uz": "Chiziqcha — の",
+          "tg": "Хатча — の"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "300 円 → __円",
+        "options": [
+          "さんびゃく",
+          "さんひゃく",
+          "さんぴゃく"
+        ],
+        "answer": "さんびゃく",
+        "why": {
+          "ru": "3 × 100 — びゃく.",
+          "en": "300: びゃく.",
+          "zh": "300 读 さんびゃく。",
+          "uz": "さんびゃく",
+          "tg": "さんびゃく"
+        }
+      },
+      {
+        "question": "800 円 → __円",
+        "options": [
+          "はっぴゃく",
+          "はちひゃく",
+          "はちびゃく"
+        ],
+        "answer": "はっぴゃく",
+        "why": {
+          "ru": "8 × 100 — はっぴゃく.",
+          "en": "800: はっぴゃく.",
+          "zh": "800 读 はっぴゃく。",
+          "uz": "はっぴゃく",
+          "tg": "はっぴゃく"
+        }
+      },
+      {
+        "question": "4:00 → __",
+        "options": [
+          "よじ",
+          "しじ",
+          "よんじ"
+        ],
+        "answer": "よじ",
+        "why": {
+          "ru": "4 часа — только よじ.",
+          "en": "4 o’clock is always よじ.",
+          "zh": "四点只读 よじ。",
+          "uz": "よじ",
+          "tg": "よじ"
+        }
+      },
+      {
+        "question": "9:00 → __",
+        "options": [
+          "くじ",
+          "きゅうじ",
+          "きゅじ"
+        ],
+        "answer": "くじ",
+        "why": {
+          "ru": "9 часов — くじ.",
+          "en": "9 o’clock is くじ.",
+          "zh": "九点读 くじ。",
+          "uz": "くじ",
+          "tg": "くじ"
+        }
+      },
+      {
+        "question": "10 分 → __",
+        "options": [
+          "じゅっぷん",
+          "じゅうふん",
+          "じゅふん"
+        ],
+        "answer": "じゅっぷん",
+        "why": {
+          "ru": "10 минут — じゅっぷん.",
+          "en": "10 minutes: じゅっぷん.",
+          "zh": "十分钟读 じゅっぷん。",
+          "uz": "じゅっぷん",
+          "tg": "じゅっぷん"
+        }
+      },
+      {
+        "question": "これ は __ です か。",
+        "options": [
+          "いくら",
+          "なんじ",
+          "だれ"
+        ],
+        "answer": "いくら",
+        "why": {
+          "ru": "Цена — いくら.",
+          "en": "Price: いくら.",
+          "zh": "价格用 いくら。",
+          "uz": "いくら — narx",
+          "tg": "いくら — нарх"
+        },
+        "hint": {
+          "ru": "Спросите цену.",
+          "en": "Ask the price.",
+          "zh": "问价格。",
+          "uz": "Narxini soʻrang.",
+          "tg": "Нархро пурсед."
+        }
+      },
+      {
+        "question": "十一時 __ 三時 まで",
+        "options": [
+          "から",
+          "まで",
+          "の"
+        ],
+        "answer": "から",
+        "why": {
+          "ru": "«с … до …» — から … まで.",
+          "en": "“from … to …”: から … まで.",
+          "zh": "从……到……：から … まで。",
+          "uz": "から … まで",
+          "tg": "から … まで"
+        }
+      },
+      {
+        "question": "10 000 → __",
+        "options": [
+          "いちまん",
+          "じゅうせん",
+          "まん"
+        ],
+        "answer": "いちまん",
+        "why": {
+          "ru": "10 000 — いちまん, отдельное слово.",
+          "en": "10,000 is いちまん.",
+          "zh": "一万读 いちまん。",
+          "uz": "いちまん",
+          "tg": "いちまん"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "山田さん の みせ は 十一時 から です。",
+      "rom": "Yamada-san no mise wa jūichiji kara desu.",
+      "tr": {
+        "ru": "Раменная Ямады открывается в 11.",
+        "en": "Mr Yamada’s shop opens at 11.",
+        "zh": "山田先生的店十一点开门。",
+        "uz": "Yamadaning doʻkoni soat 11 dan.",
+        "tg": "Дӯкони Ямада аз соати 11."
+      }
+    },
+    {
+      "ko": "ひる は 十一時 から 三時 まで です。",
+      "rom": "Hiru wa jūichiji kara sanji made desu.",
+      "tr": {
+        "ru": "Днём — с 11 до 3.",
+        "en": "Lunch hours are 11 to 3.",
+        "zh": "中午是十一点到三点。",
+        "uz": "Kunduzi 11 dan 3 gacha.",
+        "tg": "Рӯзона аз 11 то 3."
+      }
+    },
+    {
+      "ko": "よる は 五時 から 十時 まで です。",
+      "rom": "Yoru wa goji kara jūji made desu.",
+      "tr": {
+        "ru": "Вечером — с 5 до 10.",
+        "en": "Evening hours are 5 to 10.",
+        "zh": "晚上是五点到十点。",
+        "uz": "Kechqurun 5 dan 10 gacha.",
+        "tg": "Бегоҳ аз 5 то 10."
+      }
+    },
+    {
+      "ko": "やすみ は すいようび です。",
+      "rom": "Yasumi wa suiyōbi desu.",
+      "tr": {
+        "ru": "Выходной — среда.",
+        "en": "The day off is Wednesday.",
+        "zh": "星期三休息。",
+        "uz": "Dam olish — chorshanba.",
+        "tg": "Рӯзи истироҳат — чоршанбе."
+      },
+      "note": {
+        "ru": "すいようび — среда; дни недели — урок 7",
+        "en": "すいようび: Wednesday; weekdays in lesson 7",
+        "zh": "すいようび：星期三；星期在第7课",
+        "uz": "すいようび — chorshanba",
+        "tg": "すいようび — чоршанбе"
+      }
+    },
+    {
+      "ko": "しょうゆ ラーメン は はっぴゃく円 です。",
+      "rom": "Shōyu rāmen wa happyaku-en desu.",
+      "tr": {
+        "ru": "Рамэн с соевым соусом — 800 иен.",
+        "en": "Soy sauce ramen is 800 yen.",
+        "zh": "酱油拉面八百日元。",
+        "uz": "Soya sousli ramen — 800 iyena.",
+        "tg": "Рамени соя — 800 иена."
+      }
+    },
+    {
+      "ko": "みそ ラーメン は きゅうひゃく円 です。",
+      "rom": "Miso rāmen wa kyūhyaku-en desu.",
+      "tr": {
+        "ru": "Рамэн с мисо — 900 иен.",
+        "en": "Miso ramen is 900 yen.",
+        "zh": "味噌拉面九百日元。",
+        "uz": "Miso ramen — 900 iyena.",
+        "tg": "Рамени мисо — 900 иена."
+      }
+    },
+    {
+      "ko": "ぎょうざ は 三百五十円 です。",
+      "rom": "Gyōza wa sanbyaku gojū-en desu.",
+      "tr": {
+        "ru": "Гёдза — 350 иен.",
+        "en": "Gyoza are 350 yen.",
+        "zh": "煎饺三百五十日元。",
+        "uz": "Gyoza — 350 iyena.",
+        "tg": "Гёза — 350 иена."
+      }
+    },
+    {
+      "ko": "エミリーさん の アルバイト は ごご 五時 から 九時 まで です。",
+      "rom": "Emirī-san no arubaito wa gogo goji kara kuji made desu.",
+      "tr": {
+        "ru": "Смена Эмили — с 5 до 9 вечера.",
+        "en": "Emily’s shift is from 5 to 9 p.m.",
+        "zh": "艾米莉打工是下午五点到九点。",
+        "uz": "Emilining ishi 17 dan 21 gacha.",
+        "tg": "Кори Эмилӣ аз 17 то 21."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "山田さん、いま なんじ です か。",
+        "rom": "Yamada-san, ima nanji desu ka.",
+        "tr": {
+          "ru": "Ямада-сан, который час?",
+          "en": "Mr Yamada, what time is it?",
+          "zh": "山田先生，现在几点？",
+          "uz": "Yamada, soat necha?",
+          "tg": "Ямада, соат чанд?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "四時 五十分 です。",
+        "rom": "Yoji gojuppun desu.",
+        "tr": {
+          "ru": "Без десяти пять.",
+          "en": "Ten to five.",
+          "zh": "四点五十分。",
+          "uz": "4:50.",
+          "tg": "4:50."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "しじ？",
+        "rom": "Shiji?",
+        "tr": {
+          "ru": "«Сидзи»?",
+          "en": "Shiji?",
+          "zh": "“しじ”？",
+          "uz": "Shiji?",
+          "tg": "Шиҷи?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いいえ、よじ です。しじ じゃありません。",
+        "rom": "Iie, yoji desu. Shiji ja arimasen.",
+        "tr": {
+          "ru": "Нет, «ёдзи». Не «сидзи».",
+          "en": "No, yoji. Not shiji.",
+          "zh": "不，是 よじ，不是 しじ。",
+          "uz": "Yoʻq, yoji. Shiji emas.",
+          "tg": "Не, ёҷи. Шиҷи не."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい！ じゃあ、ラーメン は いくら です か。",
+        "rom": "Hai! Jā, rāmen wa ikura desu ka.",
+        "tr": {
+          "ru": "Поняла! А сколько стоит рамэн?",
+          "en": "Got it! So how much is the ramen?",
+          "zh": "明白！那拉面多少钱？",
+          "uz": "Tushundim! Ramen qancha?",
+          "tg": "Фаҳмидам! Рамен чанд пул?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "しょうゆ は はっぴゃく円、みそ は きゅうひゃく円 です。",
+        "rom": "Shōyu wa happyaku-en, miso wa kyūhyaku-en desu.",
+        "tr": {
+          "ru": "С соевым соусом — 800, с мисо — 900.",
+          "en": "Soy sauce is 800, miso is 900.",
+          "zh": "酱油的八百，味噌的九百。",
+          "uz": "Soyali 800, misoli 900.",
+          "tg": "Соя 800, мисо 900."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ぎょうざ も はっぴゃく円 です か。",
+        "rom": "Gyōza mo happyaku-en desu ka.",
+        "tr": {
+          "ru": "Гёдза тоже 800?",
+          "en": "Are the gyoza 800 too?",
+          "zh": "煎饺也是八百吗？",
+          "uz": "Gyoza ham 800 mi?",
+          "tg": "Гёза ҳам 800?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いいえ、三百五十円 です。",
+        "rom": "Iie, sanbyaku gojū-en desu.",
+        "tr": {
+          "ru": "Нет, 350.",
+          "en": "No, 350.",
+          "zh": "不，三百五十。",
+          "uz": "Yoʻq, 350.",
+          "tg": "Не, 350."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "さんびゃく…… さんひゃく じゃありません ね。",
+        "rom": "Sanbyaku…… sanhyaku ja arimasen ne.",
+        "tr": {
+          "ru": "«Санбяку»… Не «санхяку», да?",
+          "en": "Sanbyaku… not sanhyaku, right?",
+          "zh": "さんびゃく……不是 さんひゃく 对吧。",
+          "uz": "Sanbyaku… sanhyaku emas, a?",
+          "tg": "Санбяку… санҳяку не, ҳа?"
+        },
+        "note": {
+          "ru": "ね в конце — «да ведь?»",
+          "en": "ね: “right?”",
+          "zh": "ね：……吧",
+          "uz": "ね — shunday emasmi?",
+          "tg": "ね — ҳамин тавр-а?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "そう です。すごい！",
+        "rom": "Sō desu. Sugoi!",
+        "tr": {
+          "ru": "Именно. Здорово!",
+          "en": "That’s right. Great!",
+          "zh": "对，厉害！",
+          "uz": "Ha. Zoʻr!",
+          "tg": "Ҳа. Офарин!"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "しごと は 五時 から です ね。あと 十分！",
+        "rom": "Shigoto wa goji kara desu ne. Ato juppun!",
+        "tr": {
+          "ru": "Работа с пяти, да? Ещё десять минут!",
+          "en": "Work starts at five, right? Ten more minutes!",
+          "zh": "五点开始上班对吧？还有十分钟！",
+          "uz": "Ish soat 5 dan, a? Yana 10 daqiqa!",
+          "tg": "Кор аз соати 5? Боз 10 дақиқа!"
+        },
+        "note": {
+          "ru": "あと — «ещё, осталось»",
+          "en": "あと: “left, more”",
+          "zh": "あと：还有",
+          "uz": "あと — yana",
+          "tg": "あと — боз"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "はい。でも、エミリーさん の エプロン は どこ？",
+        "rom": "Hai. Demo, Emirī-san no epuron wa doko?",
+        "tr": {
+          "ru": "Да. Только где твой фартук?",
+          "en": "Yes. But where’s your apron?",
+          "zh": "对。不过你的围裙呢？",
+          "uz": "Ha. Lekin fartugingiz qani?",
+          "tg": "Ҳа. Вале пешбандат куҷост?"
+        },
+        "note": {
+          "ru": "どこ «где» — в следующем уроке.",
+          "en": "どこ “where”: next lesson.",
+          "zh": "どこ“哪里”：下一课。",
+          "uz": "どこ — keyingi dars",
+          "tg": "どこ — дарси оянда"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "5円",
+    "fact": {
+      "ru": "Монеты в 5 и 50 иен — с дыркой посередине. Монету в 5 иен (ごえん) считают счастливой: ごえん звучит как «связь, судьба», и её бросают в ящик для пожертвований в храмах. А чаевые в Японии не оставляют совсем: в кафе и такси это скорее смутит, чем обрадует.",
+      "en": "The 5 and 50 yen coins have a hole in the middle. The 5 yen coin (ごえん) is considered lucky: ごえん sounds like the word for “bond, fate”, so people toss it into offering boxes at shrines. And there is no tipping in Japan at all: in cafés and taxis a tip would confuse people rather than please them.",
+      "zh": "5日元和50日元的硬币中间有个孔。5日元（ごえん）被认为是吉利的：ごえん 和“缘分”同音，人们在神社往功德箱里投这枚硬币。日本完全没有给小费的习惯，在餐馆和出租车上给小费，对方多半会困惑而不是高兴。",
+      "uz": "5 va 50 iyenalik tangalarda teshik bor. Yaponiyada choychaqa berilmaydi.",
+      "tg": "Тангаҳои 5 ва 50 иена сӯрох доранд. Дар Япония чойпулӣ намедиҳанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Скажите вслух: いま … 時 … 分 です. Назовите цены трёх вещей в иенах и своё расписание: … から … まで.",
+      "en": "Say aloud: いま … 時 … 分 です. Give the price of three things in yen and your schedule: … から … まで.",
+      "zh": "大声说：いま … 時 … 分 です。说出三样东西的日元价格和你的时间安排：… から … まで。",
+      "uz": "いま … 時 … 分 です deng.",
+      "tg": "いま … 時 … 分 です гӯед."
+    },
+    "summary": [
+      {
+        "ru": "Считаю до 10 000: さんびゃく, はっぴゃく, いちまん",
+        "en": "I can count to 10,000: さんびゃく, はっぴゃく, いちまん",
+        "zh": "会数到一万",
+        "uz": "10 000 gacha sanayman",
+        "tg": "То 10 000 мешуморам"
+      },
+      {
+        "ru": "Спрашиваю цену: いくら です か",
+        "en": "I can ask the price: いくら です か",
+        "zh": "会问价格",
+        "uz": "いくら です か",
+        "tg": "いくら です か"
+      },
+      {
+        "ru": "Называю время: よじ, くじ, じゅっぷん, はん",
+        "en": "I can tell the time: よじ, くじ, じゅっぷん, はん",
+        "zh": "会说时间",
+        "uz": "Vaqtni aytaman",
+        "tg": "Вақтро мегӯям"
+      },
+      {
+        "ru": "Говорю «с … до …»: から・まで",
+        "en": "I can say “from … to …”: から・まで",
+        "zh": "会说 から・まで",
+        "uz": "から・まで",
+        "tg": "から・まで"
+      },
+      {
+        "ru": "Знаю кандзи 十, 百, 円, 時",
+        "en": "I know the kanji 十, 百, 円, 時",
+        "zh": "认识 十、百、円、時",
+        "uz": "十, 百, 円, 時",
+        "tg": "十, 百, 円, 時"
+      }
+    ]
+  }
+}

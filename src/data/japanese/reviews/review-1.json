@@ -1,0 +1,1333 @@
+{
+  "id": "ja-lesson-6",
+  "slug": "lesson-6",
+  "number": 6,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "ふくしゅう",
+  "title": {
+    "ru": "Урок 6. Повторение и тест · блок 1",
+    "en": "Lesson 6. Review and test · Unit 1",
+    "zh": "第6课 · 复习与测试 · 第一单元",
+    "uz": "6-dars. Takrorlash va test · 1-blok",
+    "tg": "Дарси 6. Такрор ва санҷиш · блоки 1"
+  },
+  "subtitle": {
+    "ru": "Весь блок 1 на одной странице: 20 конструкций, все слова и кандзи, текст, диалог и тест из 20 вопросов.",
+    "en": "All of unit 1 on one page: 20 patterns, every word and kanji, a text, a dialogue and a 20-question test.",
+    "zh": "第一单元一页看完：20个句型、全部单词和汉字、短文、对话和20道测试题。",
+    "uz": "1-blok bir sahifada: 20 qolip, soʻzlar, matn, dialog, 20 savol.",
+    "tg": "Блоки 1 дар як саҳифа: 20 қолиб, калимаҳо, матн, муколама, 20 савол."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Первый отрезок пути: знакомство, вещи, числа, места и еда. Нажмите на урок, чтобы вернуться к нему.",
+      "en": "The first leg of the route: introductions, things, numbers, places and food. Tap a lesson to go back to it.",
+      "zh": "第一段路程：自我介绍、东西、数字、地点和饮食。点击课程可以回去复习。",
+      "uz": "Birinchi bosqich: tanishuv, narsalar, sonlar, joylar, taom.",
+      "tg": "Марҳилаи аввал: шиносоӣ, ашё, рақамҳо, ҷойҳо, хӯрок."
+    },
+    "words": {
+      "ru": "Все слова блока. Сначала вспомните сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Recall each one first, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己回忆，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval eslang, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал ёд кунед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Вся грамматика блока 1 в одной таблице — 20 конструкций. Закройте рукой пример и попробуйте придумать свой.",
+      "en": "All 20 grammar patterns of unit 1 in one table. Cover the example and try to make up your own.",
+      "zh": "第一单元的20个语法一表看完。遮住例句，试着自己造一个。",
+      "uz": "1-blok grammatikasi bitta jadvalda — 20 qolip.",
+      "tg": "Грамматикаи блоки 1 дар як ҷадвал — 20 қолиб."
+    },
+    "text": {
+      "ru": "Эмили пишет дневник о первой неделе на подработке — здесь слова и грамматика всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Emily writes a diary about her first week at her part-time job, using words and grammar from all five lessons. Read it aloud from start to finish.",
+      "zh": "艾米莉写了打工第一周的日记，用到了五课的单词和语法。从头到尾大声读一遍。",
+      "uz": "Emili birinchi ish haftasi haqida yozadi.",
+      "tg": "Эмилӣ дар бораи ҳафтаи аввали кор менависад."
+    },
+    "dlg": {
+      "ru": "Выходной Эмили: в этот раз она приходит в раменную как посетитель. Прочитайте по ролям.",
+      "en": "Emily’s day off: this time she comes to the ramen shop as a customer. Read it in roles.",
+      "zh": "艾米莉休息日这天，作为客人来到拉面店。分角色读。",
+      "uz": "Emili mijoz sifatida keladi.",
+      "tg": "Эмилӣ ҳамчун муштарӣ меояд."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам блока. Ошибки можно сразу пройти ещё раз.",
+      "en": "20 questions covering every lesson. You can redo your mistakes right away.",
+      "zh": "20道题覆盖全部课程，做错的可以马上重做。",
+      "uz": "20 savol. Xatolarni qayta ishlang.",
+      "tg": "20 савол. Хатоҳоро аз нав кунед."
+    },
+    "self": {
+      "ru": "Отметьте, что получается уверенно. Где сомневаетесь — вернитесь к уроку.",
+      "en": "Tick what you can do confidently. Where in doubt, go back to the lesson.",
+      "zh": "勾选你有把握的内容。没把握的就回到那一课。",
+      "uz": "Ishonch bilan qila oladiganlarni belgilang.",
+      "tg": "Он чиро, ки боварӣ доред, қайд кунед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Таблица грамматики",
+      "en": "Grammar table",
+      "zh": "语法总表",
+      "uz": "Grammatika jadvali",
+      "tg": "Ҷадвали грамматика"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "はじめまして … よろしく おねがいします",
+      "meaning": {
+        "ru": "шаблон знакомства",
+        "en": "the introduction formula",
+        "zh": "自我介绍套路",
+        "uz": "tanishuv",
+        "tg": "шиносоӣ"
+      },
+      "example": "はじめまして。エミリー です。よろしく おねがいします。",
+      "zh": "",
+      "lesson": 1
+    },
+    {
+      "pattern": "N は N です",
+      "meaning": {
+        "ru": "N — это N",
+        "en": "N is N",
+        "zh": "N 是 N",
+        "uz": "N — N dir",
+        "tg": "N — N аст"
+      },
+      "example": "私 は がくせい です。",
+      "zh": "",
+      "lesson": 1
+    },
+    {
+      "pattern": "N は N じゃありません",
+      "meaning": {
+        "ru": "N — не N",
+        "en": "N is not N",
+        "zh": "N 不是 N",
+        "uz": "N — N emas",
+        "tg": "N — N нест"
+      },
+      "example": "私 は いしゃ じゃありません。",
+      "zh": "",
+      "lesson": 1
+    },
+    {
+      "pattern": "〜 か",
+      "meaning": {
+        "ru": "вопрос",
+        "en": "question",
+        "zh": "疑问",
+        "uz": "savol",
+        "tg": "савол"
+      },
+      "example": "がくせい です か。",
+      "zh": "",
+      "lesson": 1
+    },
+    {
+      "pattern": "N の N",
+      "meaning": {
+        "ru": "чей, откуда",
+        "en": "whose, from where",
+        "zh": "……的……",
+        "uz": "…ning",
+        "tg": "…и"
+      },
+      "example": "おおさか だいがく の がくせい",
+      "zh": "",
+      "lesson": 1
+    },
+    {
+      "pattern": "これ・それ・あれ・どれ",
+      "meaning": {
+        "ru": "это / то / вон то / который",
+        "en": "this / that / that over there / which",
+        "zh": "这个/那个/那个（远）/哪个",
+        "uz": "bu / shu / u / qaysi",
+        "tg": "ин / он / ана он / кадом"
+      },
+      "example": "これ は 何 です か。",
+      "zh": "",
+      "lesson": 2
+    },
+    {
+      "pattern": "この・その・あの・どの + N",
+      "meaning": {
+        "ru": "этот / тот … + сущ.",
+        "en": "this / that … + noun",
+        "zh": "这/那……+名词",
+        "uz": "bu / u + ot",
+        "tg": "ин / он + исм"
+      },
+      "example": "この かさ は 私 の です。",
+      "zh": "",
+      "lesson": 2
+    },
+    {
+      "pattern": "だれ の",
+      "meaning": {
+        "ru": "чей",
+        "en": "whose",
+        "zh": "谁的",
+        "uz": "kimniki",
+        "tg": "аз кист"
+      },
+      "example": "この かさ は だれ の です か。",
+      "zh": "",
+      "lesson": 2
+    },
+    {
+      "pattern": "N も",
+      "meaning": {
+        "ru": "тоже",
+        "en": "too, also",
+        "zh": "也",
+        "uz": "ham",
+        "tg": "ҳам"
+      },
+      "example": "かさ も かばん も 私 の です。",
+      "zh": "",
+      "lesson": 2
+    },
+    {
+      "pattern": "いち … じゅう … ひゃく … せん … まん",
+      "meaning": {
+        "ru": "числа: さんびゃく, はっぴゃく, いちまん",
+        "en": "numbers: さんびゃく, はっぴゃく, いちまん",
+        "zh": "数字：さんびゃく、はっぴゃく、いちまん",
+        "uz": "sonlar",
+        "tg": "рақамҳо"
+      },
+      "example": "はっぴゃく円",
+      "zh": "",
+      "lesson": 3
+    },
+    {
+      "pattern": "いくら です か",
+      "meaning": {
+        "ru": "сколько стоит?",
+        "en": "how much?",
+        "zh": "多少钱？",
+        "uz": "qancha?",
+        "tg": "чанд пул?"
+      },
+      "example": "ラーメン は いくら です か。",
+      "zh": "",
+      "lesson": 3
+    },
+    {
+      "pattern": "〜時 〜分 · はん",
+      "meaning": {
+        "ru": "время: よじ, くじ, じゅっぷん",
+        "en": "time: よじ, くじ, じゅっぷん",
+        "zh": "时间：よじ、くじ、じゅっぷん",
+        "uz": "vaqt",
+        "tg": "вақт"
+      },
+      "example": "ごご 三時 はん です。",
+      "zh": "",
+      "lesson": 3
+    },
+    {
+      "pattern": "〜 から 〜 まで",
+      "meaning": {
+        "ru": "с … до …",
+        "en": "from … to …",
+        "zh": "从……到……",
+        "uz": "…dan …gacha",
+        "tg": "аз … то …"
+      },
+      "example": "十一時 から 三時 まで",
+      "zh": "",
+      "lesson": 3
+    },
+    {
+      "pattern": "ここ・そこ・あそこ・どこ",
+      "meaning": {
+        "ru": "здесь / там / вон там / где",
+        "en": "here / there / over there / where",
+        "zh": "这里/那里/那边/哪里",
+        "uz": "bu yer / u yer / qayer",
+        "tg": "ин ҷо / он ҷо / куҷо"
+      },
+      "example": "トイレ は どこ です か。",
+      "zh": "",
+      "lesson": 4
+    },
+    {
+      "pattern": "あります / います",
+      "meaning": {
+        "ru": "есть: вещи / живые",
+        "en": "there is: things / living beings",
+        "zh": "有：物品/活物",
+        "uz": "bor: narsa / jonli",
+        "tg": "ҳаст: ашё / ҷондор"
+      },
+      "example": "ねこ が います。いす が あります。",
+      "zh": "",
+      "lesson": 4
+    },
+    {
+      "pattern": "… に N が あります",
+      "meaning": {
+        "ru": "в таком-то месте есть …",
+        "en": "in a place there is …",
+        "zh": "某处有……",
+        "uz": "… yerda … bor",
+        "tg": "дар … … ҳаст"
+      },
+      "example": "れいぞうこ に ビール が あります。",
+      "zh": "",
+      "lesson": 4
+    },
+    {
+      "pattern": "N の 上・下・中",
+      "meaning": {
+        "ru": "на / под / внутри",
+        "en": "on / under / inside",
+        "zh": "上/下/里面",
+        "uz": "ust / ost / ich",
+        "tg": "боло / поён / дарун"
+      },
+      "example": "いす の 下 に ねこ が います。",
+      "zh": "",
+      "lesson": 4
+    },
+    {
+      "pattern": "N を ください",
+      "meaning": {
+        "ru": "дайте, пожалуйста",
+        "en": "… please",
+        "zh": "请给我……",
+        "uz": "…bering",
+        "tg": "…диҳед"
+      },
+      "example": "ぎょうざ を 二つ ください。",
+      "zh": "",
+      "lesson": 5
+    },
+    {
+      "pattern": "N を V-ます / V-ません",
+      "meaning": {
+        "ru": "делаю / не делаю",
+        "en": "I do / I don’t",
+        "zh": "做/不做",
+        "uz": "qilaman / qilmayman",
+        "tg": "мекунам / намекунам"
+      },
+      "example": "にく を 食べません。",
+      "zh": "",
+      "lesson": 5
+    },
+    {
+      "pattern": "N が すき です",
+      "meaning": {
+        "ru": "люблю, нравится",
+        "en": "I like",
+        "zh": "喜欢",
+        "uz": "yoqtiraman",
+        "tg": "дӯст медорам"
+      },
+      "example": "からい もの が すき です。",
+      "zh": "",
+      "lesson": 5
+    }
+  ],
+  "text": [
+    {
+      "ko": "エミリー の にっき",
+      "rom": "Emirī no nikki",
+      "tr": {
+        "ru": "Дневник Эмили",
+        "en": "Emily’s diary",
+        "zh": "艾米莉的日记",
+        "uz": "Emilining kundaligi",
+        "tg": "Рӯзномаи Эмилӣ"
+      },
+      "note": {
+        "ru": "にっき — дневник",
+        "en": "にっき: diary",
+        "zh": "にっき：日记",
+        "uz": "にっき — kundalik",
+        "tg": "にっき — рӯзнома"
+      }
+    },
+    {
+      "ko": "私 は エミリー です。カナダ人 です。",
+      "rom": "Watashi wa Emirī desu. Kanadajin desu.",
+      "tr": {
+        "ru": "Я Эмили, я из Канады.",
+        "en": "I’m Emily, from Canada.",
+        "zh": "我是艾米莉，加拿大人。",
+        "uz": "Men Emili, kanadalikman.",
+        "tg": "Ман Эмилӣ, канадагӣ."
+      }
+    },
+    {
+      "ko": "おおさか だいがく の りゅうがくせい です。",
+      "rom": "Ōsaka daigaku no ryūgakusei desu.",
+      "tr": {
+        "ru": "Учусь по обмену в Осакском университете.",
+        "en": "I’m an international student at Osaka University.",
+        "zh": "我是大阪大学的留学生。",
+        "uz": "Osaka universitetida oʻqiyman.",
+        "tg": "Дар донишгоҳи Осака мехонам."
+      }
+    },
+    {
+      "ko": "アルバイト は 山田さん の ラーメン の みせ です。",
+      "rom": "Arubaito wa Yamada-san no rāmen no mise desu.",
+      "tr": {
+        "ru": "Подрабатываю в раменной Ямады.",
+        "en": "My part-time job is at Mr Yamada’s ramen shop.",
+        "zh": "我在山田先生的拉面店打工。",
+        "uz": "Yamadaning doʻkonida ishlayman.",
+        "tg": "Дар дӯкони Ямада кор мекунам."
+      }
+    },
+    {
+      "ko": "しごと は ごご 五時 から 九時 まで です。",
+      "rom": "Shigoto wa gogo goji kara kuji made desu.",
+      "tr": {
+        "ru": "Работаю с 5 до 9 вечера.",
+        "en": "I work from 5 to 9 p.m.",
+        "zh": "下午五点到九点上班。",
+        "uz": "Ish 17 dan 21 gacha.",
+        "tg": "Кор аз 17 то 21."
+      }
+    },
+    {
+      "ko": "みせ に ねこ が います。名前 は こむぎ です。",
+      "rom": "Mise ni neko ga imasu. Namae wa Komugi desu.",
+      "tr": {
+        "ru": "В раменной живёт кошка Комуги.",
+        "en": "There’s a cat in the shop called Komugi.",
+        "zh": "店里有只猫，叫小麦。",
+        "uz": "Doʻkonda Komugi ismli mushuk bor.",
+        "tg": "Дар дӯкон гурбае бо номи Комуги ҳаст."
+      }
+    },
+    {
+      "ko": "こむぎ は いつも いす の 下 に います。",
+      "rom": "Komugi wa itsumo isu no shita ni imasu.",
+      "tr": {
+        "ru": "Комуги всегда сидит под стулом.",
+        "en": "Komugi is always under the chair.",
+        "zh": "小麦总是在椅子下面。",
+        "uz": "Komugi doim stul ostida.",
+        "tg": "Комуги ҳамеша зери курсӣ."
+      }
+    },
+    {
+      "ko": "あたらしい メニュー は レモン ラーメン です。",
+      "rom": "Atarashii menyū wa remon rāmen desu.",
+      "tr": {
+        "ru": "Новое блюдо — лимонный рамэн.",
+        "en": "The new menu item is lemon ramen.",
+        "zh": "新菜是柠檬拉面。",
+        "uz": "Yangi taom — limonli ramen.",
+        "tg": "Таоми нав — рамени лимӯ."
+      }
+    },
+    {
+      "ko": "きゅうひゃく円 です。私 の アイデア です！",
+      "rom": "Kyūhyaku-en desu. Watashi no aidea desu!",
+      "tr": {
+        "ru": "900 иен. Моя идея!",
+        "en": "It’s 900 yen. My idea!",
+        "zh": "九百日元，是我的主意！",
+        "uz": "900 iyena. Mening gʻoyam!",
+        "tg": "900 иена. Фикри ман!"
+      }
+    },
+    {
+      "ko": "ちょっと からい です。でも、おいしい です。",
+      "rom": "Chotto karai desu. Demo, oishii desu.",
+      "tr": {
+        "ru": "Чуть-чуть острый, но вкусный.",
+        "en": "A little spicy, but delicious.",
+        "zh": "有点辣，不过很好吃。",
+        "uz": "Biroz achchiq, lekin mazali.",
+        "tg": "Каме тунд, вале болаззат."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "R",
+        "ko": "いらっしゃいませ！",
+        "rom": "Irasshaimase!",
+        "tr": {
+          "ru": "Добро пожаловать!",
+          "en": "Welcome!",
+          "zh": "欢迎光临！",
+          "uz": "Xush kelibsiz!",
+          "tg": "Хуш омадед!"
+        },
+        "note": {
+          "ru": "Так встречают гостей в любом заведении.",
+          "en": "How every shop greets customers.",
+          "zh": "店里迎客都这么说。",
+          "uz": "Mehmonlarni kutib olish",
+          "tg": "Пешвози меҳмонон"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "山田さん、きょう は 私 が おきゃくさん です！",
+        "rom": "Yamada-san, kyō wa watashi ga okyakusan desu!",
+        "tr": {
+          "ru": "Ямада-сан, сегодня я — посетитель!",
+          "en": "Mr Yamada, today I’m the customer!",
+          "zh": "山田先生，今天我是客人！",
+          "uz": "Yamada, bugun men mijozman!",
+          "tg": "Ямада, имрӯз ман муштарӣ!"
+        },
+        "note": {
+          "ru": "おきゃくさん — гость, клиент",
+          "en": "おきゃくさん: customer",
+          "zh": "おきゃくさん：客人",
+          "uz": "mijoz",
+          "tg": "муштарӣ"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "はい、おきゃくさま。なんめいさま です か。",
+        "rom": "Hai, okyakusama. Nanmei-sama desu ka.",
+        "tr": {
+          "ru": "Да, гостья. Сколько вас?",
+          "en": "Yes, madam. How many people?",
+          "zh": "好的，客人。请问几位？",
+          "uz": "Ha. Necha kishisiz?",
+          "tg": "Ҳа. Чанд нафаред?"
+        },
+        "note": {
+          "ru": "Шутливо-официально, как с настоящим гостем.",
+          "en": "Jokingly formal, as with a real customer.",
+          "zh": "开玩笑地用正式说法。",
+          "uz": "Hazil-rasmiy",
+          "tg": "Шӯхӣ-расмӣ"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "二人 です。ともだち も います。",
+        "rom": "Futari desu. Tomodachi mo imasu.",
+        "tr": {
+          "ru": "Двое. Со мной подруга.",
+          "en": "Two. My friend is here too.",
+          "zh": "两位，朋友也来了。",
+          "uz": "Ikki kishi. Doʻstim ham bor.",
+          "tg": "Ду нафар. Дӯстам ҳам ҳаст."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "どうぞ、あそこ の テーブル へ。",
+        "rom": "Dōzo, asoko no tēburu e.",
+        "tr": {
+          "ru": "Прошу, вон за тот стол.",
+          "en": "Please, that table over there.",
+          "zh": "请到那边的桌子。",
+          "uz": "Marhamat, ana u stolga.",
+          "tg": "Марҳамат, ба он миз."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "メニュー を ください。……レモン ラーメン は いくら です か。",
+        "rom": "Menyū o kudasai. ……Remon rāmen wa ikura desu ka.",
+        "tr": {
+          "ru": "Меню, пожалуйста. …Сколько стоит лимонный рамэн?",
+          "en": "The menu, please. …How much is the lemon ramen?",
+          "zh": "请给我菜单。……柠檬拉面多少钱？",
+          "uz": "Menyu bering. …Limonli ramen qancha?",
+          "tg": "Меню диҳед. …Рамени лимӯ чанд пул?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "きゅうひゃく円 です。",
+        "rom": "Kyūhyaku-en desu.",
+        "tr": {
+          "ru": "900 иен.",
+          "en": "900 yen.",
+          "zh": "九百日元。",
+          "uz": "900 iyena.",
+          "tg": "900 иена."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "じゃあ、レモン ラーメン を 二つ と ぎょうざ を ください。",
+        "rom": "Jā, remon rāmen o futatsu to gyōza o kudasai.",
+        "tr": {
+          "ru": "Тогда два лимонных рамэна и гёдза.",
+          "en": "Then two lemon ramens and gyoza, please.",
+          "zh": "那请给我两碗柠檬拉面和一份煎饺。",
+          "uz": "Unda ikki limonli ramen va gyoza.",
+          "tg": "Пас ду рамени лимӯ ва гёза."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "のみもの は？",
+        "rom": "Nomimono wa?",
+        "tr": {
+          "ru": "А пить?",
+          "en": "Anything to drink?",
+          "zh": "喝点什么？",
+          "uz": "Ichimlik-chi?",
+          "tg": "Нӯшокӣ чӣ?"
+        },
+        "note": {
+          "ru": "のみもの — напиток",
+          "en": "のみもの: drink",
+          "zh": "のみもの：饮料",
+          "uz": "のみもの — ichimlik",
+          "tg": "のみもの — нӯшокӣ"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "水 を 二つ。ともだち は ビール が きらい です。",
+        "rom": "Mizu o futatsu. Tomodachi wa bīru ga kirai desu.",
+        "tr": {
+          "ru": "Две воды. Подруга не любит пиво.",
+          "en": "Two waters. My friend doesn’t like beer.",
+          "zh": "两杯水。朋友不喜欢啤酒。",
+          "uz": "Ikki suv. Doʻstim pivoni yoqtirmaydi.",
+          "tg": "Ду об. Дӯстам пиворо дӯст намедорад."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "かしこまりました。……こむぎ も います よ。",
+        "rom": "Kashikomarimashita. ……Komugi mo imasu yo.",
+        "tr": {
+          "ru": "Слушаюсь. …И Комуги тоже здесь.",
+          "en": "Certainly. …Komugi’s here too, by the way.",
+          "zh": "明白了。……小麦也在哦。",
+          "uz": "Xoʻp. …Komugi ham shu yerda.",
+          "tg": "Хуб. …Комуги ҳам ин ҷост."
+        },
+        "note": {
+          "ru": "かしこまりました — очень вежливое «понял».",
+          "en": "かしこまりました: a very polite “understood”.",
+          "zh": "かしこまりました：非常礼貌的“明白了”。",
+          "uz": "Juda xushmuomala «tushundim»",
+          "tg": "«Фаҳмидам»-и хеле боадабона"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "どこ です か。……あ、私 の かばん の 中！",
+        "rom": "Doko desu ka. ……A, watashi no kaban no naka!",
+        "tr": {
+          "ru": "Где? …Ой, у меня в сумке!",
+          "en": "Where? …Oh, in my bag!",
+          "zh": "在哪儿？……啊，在我包里！",
+          "uz": "Qayerda? …E, sumkamning ichida!",
+          "tg": "Куҷо? …О, дар сумкаи ман!"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "«Меня зовут Эмили.»",
+        "en": "“My name is Emily.”",
+        "zh": "“我叫艾米莉。”",
+        "uz": "«Ismim Emili.»",
+        "tg": "«Номам Эмилӣ.»"
+      },
+      "options": [
+        "私 の 名前 は エミリー です。",
+        "私 は 名前 の エミリー です。",
+        "名前 の 私 は エミリー です。"
+      ],
+      "why": {
+        "ru": "私 の 名前 — «моё имя».",
+        "en": "私 の 名前: my name.",
+        "zh": "私 の 名前：我的名字。",
+        "uz": "私 の 名前",
+        "tg": "私 の 名前"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "«Я не служащий фирмы.»",
+        "en": "“I’m not an office worker.”",
+        "zh": "“我不是公司职员。”",
+        "uz": "«Men xizmatchi emasman.»",
+        "tg": "«Ман корманди ширкат нестам.»"
+      },
+      "options": [
+        "私 は かいしゃいん じゃありません。",
+        "私 は かいしゃいん ありません。",
+        "私 は かいしゃいん です か。"
+      ],
+      "why": {
+        "ru": "Отрицание — じゃありません.",
+        "en": "Negative: じゃありません.",
+        "zh": "否定：じゃありません。",
+        "uz": "じゃありません",
+        "tg": "じゃありません"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "Что говорят в начале знакомства?",
+        "en": "What do you say first when you meet?",
+        "zh": "初次见面先说什么？",
+        "uz": "Tanishuv boshida nima deyiladi?",
+        "tg": "Дар аввали шиносоӣ чӣ мегӯянд?"
+      },
+      "options": [
+        "はじめまして",
+        "よろしく おねがいします",
+        "ごちそうさまでした"
+      ],
+      "why": {
+        "ru": "はじめまして — в начале.",
+        "en": "はじめまして comes first.",
+        "zh": "はじめまして 在开头。",
+        "uz": "はじめまして",
+        "tg": "はじめまして"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "«студентка Осакского университета»",
+        "en": "“a student at Osaka University”",
+        "zh": "“大阪大学的学生”",
+        "uz": "«Osaka universiteti talabasi»",
+        "tg": "«донишҷӯи донишгоҳи Осака»"
+      },
+      "options": [
+        "おおさか だいがく の がくせい",
+        "がくせい の おおさか だいがく",
+        "おおさか だいがく は がくせい"
+      ],
+      "why": {
+        "ru": "Главное слово — второе: … の がくせい.",
+        "en": "The main noun comes second: … の がくせい.",
+        "zh": "中心词在后：… の がくせい。",
+        "uz": "… の がくせい",
+        "tg": "… の がくせい"
+      },
+      "lesson": 1
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "だれ",
+      "optionsL": [
+        {
+          "ru": "кто",
+          "en": "who",
+          "zh": "谁",
+          "uz": "kim",
+          "tg": "кӣ"
+        },
+        {
+          "ru": "что",
+          "en": "what",
+          "zh": "什么",
+          "uz": "nima",
+          "tg": "чӣ"
+        },
+        {
+          "ru": "где",
+          "en": "where",
+          "zh": "哪里",
+          "uz": "qayerda",
+          "tg": "куҷо"
+        }
+      ],
+      "why": {
+        "ru": "だれ — кто.",
+        "en": "だれ is who.",
+        "zh": "だれ 是“谁”。",
+        "uz": "だれ — kim",
+        "tg": "だれ — кӣ"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "«Этот зонт — мой.»",
+        "en": "“This umbrella is mine.”",
+        "zh": "“这把伞是我的。”",
+        "uz": "«Bu soyabon meniki.»",
+        "tg": "«Ин чатр аз ман.»"
+      },
+      "options": [
+        "この かさ は 私 の です。",
+        "これ かさ は 私 の です。",
+        "この かさ は 私 です。"
+      ],
+      "why": {
+        "ru": "この + сущ.; «моё» — 私 の.",
+        "en": "この + noun; mine: 私 の.",
+        "zh": "この + 名词；我的：私 の。",
+        "uz": "この + ot",
+        "tg": "この + исм"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "«И зонт, и сумка — мои.»",
+        "en": "“Both the umbrella and the bag are mine.”",
+        "zh": "“伞和包都是我的。”",
+        "uz": "«Soyabon ham, sumka ham meniki.»",
+        "tg": "«Чатр ҳам, сумка ҳам аз ман.»"
+      },
+      "options": [
+        "かさ も かばん も 私 の です。",
+        "かさ と も かばん 私 の です。",
+        "かさ は かばん は 私 の です。"
+      ],
+      "why": {
+        "ru": "も … も — «и …, и …».",
+        "en": "も … も: both … and ….",
+        "zh": "も … も：……和……都",
+        "uz": "も … も",
+        "tg": "も … も"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "Как читается?",
+        "en": "How is it read?",
+        "zh": "怎么读？",
+        "uz": "Qanday oʻqiladi?",
+        "tg": "Чӣ тавр хонда мешавад?"
+      },
+      "ko": "車",
+      "options": [
+        "くるま",
+        "しゃ",
+        "くま"
+      ],
+      "why": {
+        "ru": "車 — くるま.",
+        "en": "車 is くるま.",
+        "zh": "車 读 くるま。",
+        "uz": "くるま",
+        "tg": "くるま"
+      },
+      "lesson": 2
+    },
+    {
+      "prompt": {
+        "ru": "Как читается?",
+        "en": "How is it read?",
+        "zh": "怎么读？",
+        "uz": "Qanday oʻqiladi?",
+        "tg": "Чӣ тавр хонда мешавад?"
+      },
+      "ko": "600円",
+      "options": [
+        "ろっぴゃくえん",
+        "ろくひゃくえん",
+        "ろくびゃくえん"
+      ],
+      "why": {
+        "ru": "600 — ろっぴゃく.",
+        "en": "600 is ろっぴゃく.",
+        "zh": "600 读 ろっぴゃく。",
+        "uz": "ろっぴゃく",
+        "tg": "ろっぴゃく"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "Как читается?",
+        "en": "How is it read?",
+        "zh": "怎么读？",
+        "uz": "Qanday oʻqiladi?",
+        "tg": "Чӣ тавр хонда мешавад?"
+      },
+      "ko": "7時",
+      "options": [
+        "しちじ",
+        "ななじ",
+        "しじ"
+      ],
+      "why": {
+        "ru": "7:00 — しちじ.",
+        "en": "7 o’clock is しちじ.",
+        "zh": "七点读 しちじ。",
+        "uz": "しちじ",
+        "tg": "しちじ"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«с 5 до 9»",
+        "en": "“from 5 to 9”",
+        "zh": "“从五点到九点”",
+        "uz": "«5 dan 9 gacha»",
+        "tg": "«аз 5 то 9»"
+      },
+      "options": [
+        "五時 から 九時 まで",
+        "五時 まで 九時 から",
+        "五時 と 九時"
+      ],
+      "why": {
+        "ru": "から — с, まで — до.",
+        "en": "から from, まで to.",
+        "zh": "から 从，まで 到。",
+        "uz": "から … まで",
+        "tg": "から … まで"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«Сколько стоит это?»",
+        "en": "“How much is this?”",
+        "zh": "“这个多少钱？”",
+        "uz": "«Bu qancha?»",
+        "tg": "«Ин чанд пул?»"
+      },
+      "options": [
+        "これ は いくら です か。",
+        "これ は なんじ です か。",
+        "これ は 何 円 か。"
+      ],
+      "why": {
+        "ru": "Цена — いくら.",
+        "en": "Price: いくら.",
+        "zh": "价格：いくら。",
+        "uz": "いくら",
+        "tg": "いくら"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "Как читается?",
+        "en": "How is it read?",
+        "zh": "怎么读？",
+        "uz": "Qanday oʻqiladi?",
+        "tg": "Чӣ тавр хонда мешавад?"
+      },
+      "ko": "10 000",
+      "options": [
+        "いちまん",
+        "じゅうせん",
+        "まん"
+      ],
+      "why": {
+        "ru": "10 000 — いちまん.",
+        "en": "10,000 is いちまん.",
+        "zh": "一万读 いちまん。",
+        "uz": "いちまん",
+        "tg": "いちまん"
+      },
+      "lesson": 3
+    },
+    {
+      "prompt": {
+        "ru": "«Где станция?»",
+        "en": "“Where’s the station?”",
+        "zh": "“车站在哪儿？”",
+        "uz": "«Bekat qayerda?»",
+        "tg": "«Истгоҳ куҷост?»"
+      },
+      "options": [
+        "えき は どこ です か。",
+        "えき は どれ です か。",
+        "えき は ここ です か。"
+      ],
+      "why": {
+        "ru": "Место — どこ.",
+        "en": "Place: どこ.",
+        "zh": "地点：どこ。",
+        "uz": "どこ",
+        "tg": "どこ"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«На кухне — Ямада.»",
+        "en": "“Mr Yamada is in the kitchen.”",
+        "zh": "“山田先生在厨房。”",
+        "uz": "«Yamada oshxonada.»",
+        "tg": "«Ямада дар ошхона.»"
+      },
+      "options": [
+        "だいどころ に 山田さん が います。",
+        "だいどころ に 山田さん が あります。",
+        "だいどころ の 山田さん です。"
+      ],
+      "why": {
+        "ru": "Человек — います.",
+        "en": "A person: います.",
+        "zh": "人：います。",
+        "uz": "います",
+        "tg": "います"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«В холодильнике есть вода.»",
+        "en": "“There’s water in the fridge.”",
+        "zh": "“冰箱里有水。”",
+        "uz": "«Muzlatkichda suv bor.»",
+        "tg": "«Дар яхдон об ҳаст.»"
+      },
+      "options": [
+        "れいぞうこ の 中 に 水 が あります。",
+        "れいぞうこ の 中 に 水 が います。",
+        "中 の れいぞうこ に 水 が あります。"
+      ],
+      "why": {
+        "ru": "Вещь — あります; «внутри холодильника» — れいぞうこ の 中.",
+        "en": "A thing: あります; inside the fridge: れいぞうこ の 中.",
+        "zh": "物品：あります；冰箱里：れいぞうこ の 中。",
+        "uz": "あります",
+        "tg": "あります"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "Как читается?",
+        "en": "How is it read?",
+        "zh": "怎么读？",
+        "uz": "Qanday oʻqiladi?",
+        "tg": "Чӣ тавр хонда мешавад?"
+      },
+      "ko": "下",
+      "options": [
+        "した",
+        "うえ",
+        "なか"
+      ],
+      "why": {
+        "ru": "下 — した, «под».",
+        "en": "下 is した, under.",
+        "zh": "下 读 した。",
+        "uz": "した",
+        "tg": "した"
+      },
+      "lesson": 4
+    },
+    {
+      "prompt": {
+        "ru": "«Чай, пожалуйста.»",
+        "en": "“Tea, please.”",
+        "zh": "“请给我茶。”",
+        "uz": "«Choy, iltimos.»",
+        "tg": "«Чой, лутфан.»"
+      },
+      "options": [
+        "おちゃ を ください。",
+        "おちゃ が ください。",
+        "おちゃ に ください。"
+      ],
+      "why": {
+        "ru": "ください — с を.",
+        "en": "ください takes を.",
+        "zh": "ください 前用 を。",
+        "uz": "を ください",
+        "tg": "を ください"
+      },
+      "lesson": 5
+    },
+    {
+      "prompt": {
+        "ru": "«Я люблю острое.»",
+        "en": "“I like spicy food.”",
+        "zh": "“我喜欢辣的。”",
+        "uz": "«Achchiqni yoqtiraman.»",
+        "tg": "«Тундро дӯст медорам.»"
+      },
+      "options": [
+        "からい もの が すき です。",
+        "からい もの を すき です。",
+        "からい もの に すき です。"
+      ],
+      "why": {
+        "ru": "すき — с が.",
+        "en": "すき takes が.",
+        "zh": "すき 前用 が。",
+        "uz": "が すき",
+        "tg": "が すき"
+      },
+      "lesson": 5
+    },
+    {
+      "prompt": {
+        "ru": "«Я не пью пиво.»",
+        "en": "“I don’t drink beer.”",
+        "zh": "“我不喝啤酒。”",
+        "uz": "«Men pivo ichmayman.»",
+        "tg": "«Ман пиво наменӯшам.»"
+      },
+      "options": [
+        "私 は ビール を 飲みません。",
+        "私 は ビール を 飲みます じゃありません。",
+        "私 は ビール が 飲みません。"
+      ],
+      "why": {
+        "ru": "Отрицание глагола — 〜ません.",
+        "en": "Verb negative: 〜ません.",
+        "zh": "动词否定：〜ません。",
+        "uz": "〜ません",
+        "tg": "〜ません"
+      },
+      "lesson": 5
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Представляюсь и говорю, откуда я",
+        "en": "I can introduce myself and say where I’m from",
+        "zh": "会自我介绍，说出国籍",
+        "uz": "Oʻzimni tanishtiraman",
+        "tg": "Худро муаррифӣ мекунам"
+      },
+      "say": "はじめまして。よろしく おねがいします。",
+      "lesson": 1
+    },
+    {
+      "can": {
+        "ru": "Говорю «это — …» и «это не …»",
+        "en": "I can say “it is …” and “it isn’t …”",
+        "zh": "会说“是/不是”",
+        "uz": "です / じゃありません",
+        "tg": "です / じゃありません"
+      },
+      "say": "がくせい じゃありません",
+      "lesson": 1
+    },
+    {
+      "can": {
+        "ru": "Показываю на вещи и спрашиваю «чьё?»",
+        "en": "I can point at things and ask “whose?”",
+        "zh": "会指东西、问“谁的”",
+        "uz": "これ, だれ の",
+        "tg": "これ, だれ の"
+      },
+      "say": "この かさ は だれ の です か",
+      "lesson": 2
+    },
+    {
+      "can": {
+        "ru": "Считаю до 10 000 и спрашиваю цену",
+        "en": "I can count to 10,000 and ask the price",
+        "zh": "会数到一万、问价格",
+        "uz": "Sanayman, narx soʻrayman",
+        "tg": "Мешуморам, нарх мепурсам"
+      },
+      "say": "いくら です か",
+      "lesson": 3
+    },
+    {
+      "can": {
+        "ru": "Называю время и «с … до …»",
+        "en": "I can tell the time and say “from … to …”",
+        "zh": "会说时间和从……到……",
+        "uz": "Vaqt, から・まで",
+        "tg": "Вақт, から・まで"
+      },
+      "say": "十一時 から 三時 まで",
+      "lesson": 3
+    },
+    {
+      "can": {
+        "ru": "Спрашиваю «где?» и описываю комнату",
+        "en": "I can ask “where?” and describe a room",
+        "zh": "会问在哪儿、描述房间",
+        "uz": "どこ, あります/います",
+        "tg": "どこ, あります/います"
+      },
+      "say": "トイレ は どこ です か",
+      "lesson": 4
+    },
+    {
+      "can": {
+        "ru": "Заказываю еду и говорю, что люблю",
+        "en": "I can order food and say what I like",
+        "zh": "会点餐、说喜欢什么",
+        "uz": "を ください, が すき",
+        "tg": "を ください, が すき"
+      },
+      "say": "ラーメン を ください",
+      "lesson": 5
+    },
+    {
+      "can": {
+        "ru": "Знаю 16 кандзи блока: 私 名 前 何 車 十 百 円 時 上 下 中 食 飲 水 (и цифры)",
+        "en": "I know the unit’s kanji: 私 名 前 何 車 十 百 円 時 上 下 中 食 飲 水 (and numbers)",
+        "zh": "认识本单元汉字：私 名 前 何 車 十 百 円 時 上 下 中 食 飲 水（和数字）",
+        "uz": "Blok kandzilari",
+        "tg": "Канҷии блок"
+      },
+      "say": "私 の 名前",
+      "lesson": 5
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "いらっしゃいませ",
+    "fact": {
+      "ru": "Когда вы входите в японское кафе или магазин, весь персонал хором кричит «いらっしゃいませ!» — «добро пожаловать!». Отвечать не нужно: достаточно кивнуть. А на выходе часто слышно «ありがとうございました!» — «спасибо, что зашли».",
+      "en": "When you walk into a Japanese café or shop, the whole staff calls out “いらっしゃいませ!”, “welcome!”. You don’t need to reply: a nod is enough. On the way out you’ll often hear “ありがとうございました!”, “thank you for coming”.",
+      "zh": "走进日本的餐馆或商店，店员会齐声喊“いらっしゃいませ！”（欢迎光临）。不用回应，点点头就行。离开时常会听到“ありがとうございました！”（谢谢光临）。",
+      "uz": "Doʻkonga kirsangiz «いらっしゃいませ!» deyishadi. Javob shart emas.",
+      "tg": "Ба дӯкон дароед, «いらっしゃいませ!» мегӯянд. Ҷавоб лозим нест."
+    }
+  }
+}

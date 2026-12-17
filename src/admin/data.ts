@@ -4,9 +4,20 @@ import { listDir, readJson, recentCommits, draftBranches, draftBranch, type Comm
 export const LANGS = ['ru', 'en', 'uz', 'tg', 'zh'] as const;
 export const LANG_LABEL: Record<string, string> = { ru: 'RU', en: 'EN', uz: 'UZ', tg: 'TJ', zh: '中' };
 
+/**
+ * Курс, с которым работает админка: korean или japanese (данные в src/data/<курс>/).
+ * Пока выбирается только кодом/хранилищем браузера; переключатель в интерфейсе появится после согласования макета.
+ */
+export const COURSES = ['korean', 'japanese'] as const;
+export type CourseId = (typeof COURSES)[number];
+const saved = typeof localStorage !== 'undefined' ? localStorage.getItem('adm_course') : null;
+export let COURSE: CourseId = (COURSES as readonly string[]).includes(saved || '') ? (saved as CourseId) : 'korean';
+export function setCourse(c: CourseId) { COURSE = c; try { localStorage.setItem('adm_course', c); } catch { /* без хранилища — только на эту вкладку */ } cache = null; }
+
 export const PATHS = {
-  lessons: 'src/data/korean/lessons',
-  reviews: 'src/data/korean/reviews',
+  get lessons() { return `src/data/${COURSE}/lessons`; },
+  get reviews() { return `src/data/${COURSE}/reviews`; },
+  get course() { return `src/data/${COURSE}/course.json`; },
   pages: 'src/content/pages',
   i18n: 'src/i18n',
   uploads: 'public/uploads',

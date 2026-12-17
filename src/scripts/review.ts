@@ -35,15 +35,19 @@ export function initReview() {
 
   /* ---------- озвучка ---------- */
   const hasTTS = 'speechSynthesis' in window;
+  // язык курса для озвучки: data-voice у #lesson (ko-KR, ja-JP)
+  const VOICE = (document.getElementById('lesson')?.dataset.voice || 'ko-KR');
+  const LANGTAG = VOICE.slice(0, 2);
+  const VRE = new RegExp('^' + VOICE.slice(0, 2), 'i');
   let koVoice: SpeechSynthesisVoice | null = null, playing = false;
-  const pick = () => { if (!hasTTS) return; const vs = speechSynthesis.getVoices(); koVoice = vs.find((v) => /^ko/i.test(v.lang) && /google|natural|online/i.test(v.name)) || vs.find((v) => /^ko/i.test(v.lang)) || null; };
+  const pick = () => { if (!hasTTS) return; const vs = speechSynthesis.getVoices(); koVoice = vs.find((v) => VRE.test(v.lang) && /google|natural|online/i.test(v.name)) || vs.find((v) => VRE.test(v.lang)) || null; };
   if (hasTTS) { pick(); speechSynthesis.onvoiceschanged = pick; }
   const stopQ = () => { playing = false; $$('.sn.cur').forEach((e) => e.classList.remove('cur')); };
   const say = (text: string, o: { keep?: boolean; pitch?: number; end?: () => void } = {}) => {
     if (!hasTTS) { toast(t('noVoice')); return; }
     if (!o.keep) { speechSynthesis.cancel(); stopQ(); }
     const u = new SpeechSynthesisUtterance(text.replace(/[○]/g, ''));
-    u.lang = 'ko-KR'; if (koVoice) u.voice = koVoice; u.rate = 0.88; u.pitch = o.pitch || 1; if (o.end) u.onend = o.end;
+    u.lang = VOICE; if (koVoice) u.voice = koVoice; u.rate = 0.88; u.pitch = o.pitch || 1; if (o.end) u.onend = o.end;
     speechSynthesis.speak(u);
   };
   const playList = (sel: string, pitchOf?: (e: HTMLElement) => number) => {
@@ -83,7 +87,7 @@ export function initReview() {
       <small class="rc-l">${esc(fill(t('x6_lesson'), { n: w.l }))} · ${rc.i + 1} / ${rc.order.length}</small>
       <div class="rc-q">${esc(w.mean)}</div>${hz}
       <div class="rc-hint">${t('x6_q_ko')}</div>
-      ${rc.open ? `<div class="rc-a"><span lang="ko">${esc(w.ko)}</span><button class="say" data-act="say" data-t="${esc(w.ko)}" aria-label="${esc(w.ko)}">🔊</button></div><div class="rom rc-r">${esc(w.rom)}</div>
+      ${rc.open ? `<div class="rc-a"><span lang="${LANGTAG}">${esc(w.ko)}</span><button class="say" data-act="say" data-t="${esc(w.ko)}" aria-label="${esc(w.ko)}">🔊</button></div><div class="rom rc-r">${esc(w.rom)}</div>
       <div class="fbtns"><button class="btn sec bad" data-act="rcno">${t('x6_forgot')}</button><button class="btn ok" data-act="rcyes">${t('x6_knew')}</button></div>`
       : `<div class="fbtns"><button class="btn" data-act="rcopen">${t('x6_show')}</button></div>`}
     </div>`;
@@ -104,14 +108,14 @@ export function initReview() {
       const grade = pct >= 0.85 ? 'x6_g_hi' : pct >= 0.6 ? 'x6_g_mid' : 'x6_g_lo';
       e.innerHTML = `<div class="ts-res"><p class="rc-big">${esc(fill(t('x6_res'), { a: score, b: n }))}</p><p>${t(grade)}</p>${dots}</div>
       <h3>${t('x6_err_t')}</h3>
-      ${wrong.length ? `<ol class="ts-err">${wrong.map((qi) => { const q = TQ[qi]; return `<li><b>${esc(q.prompt)}</b>${q.ko ? ` <span lang="ko" class="ko">${esc(q.ko)}</span>` : ''}
+      ${wrong.length ? `<ol class="ts-err">${wrong.map((qi) => { const q = TQ[qi]; return `<li><b>${esc(q.prompt)}</b>${q.ko ? ` <span lang="${LANGTAG}" class="ko">${esc(q.ko)}</span>` : ''}
         <div><span class="bad">✗ ${t('x6_your')}: ${esc(ts.ans[qi])}</span> · <span class="ok">✓ ${t('x6_right')}: ${esc(q.options[0])}</span></div>
         <small>${esc(q.why)} · <a href="${lessonUrl(q.lesson)}">${esc(fill(t('x6_to_lesson'), { n: q.lesson }))} →</a></small></li>`; }).join('')}</ol>` : `<p class="fb ok">${t('x6_err_none')}</p>`}
       <div class="btns">${wrong.length ? `<button class="btn" data-act="tbad">${t('x6_retry_bad')}</button>` : ''}<button class="btn sec" data-act="tagain">${t('x6_retry')}</button></div>`;
       return;
     }
     const qi = ts.ids[ts.i]; const q = TQ[qi]; const a = ts.ans[qi]; const right = q.options[0];
-    const isKo = typeof q.options[0] === 'string' && /[가-힣]/.test(q.options[0]);
+    const isKo = typeof q.options[0] === 'string' && /[가-힣\u3040-\u30ff\u4e00-\u9fff]/.test(q.options[0]);
     e.innerHTML = `<small class="rc-l">${esc(fill(t('x6_q'), { i: ts.i + 1, n }))} · ${esc(fill(t('x6_lesson'), { n: q.lesson }))}</small>
     <div class="qq"><b>${esc(q.prompt)}</b>${q.ko ? `<big class="ko">${esc(q.ko)}</big>` : ''}</div>
     <div class="opts">${ts.order[qi].map((o) => `<button class="opt${isKo ? ' ko ts-ko' : ''}${a !== undefined ? (o === right ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="tans" data-v="${esc(o)}"${a !== undefined ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>

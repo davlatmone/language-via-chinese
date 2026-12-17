@@ -1,0 +1,1336 @@
+{
+  "id": "ja-lesson-0-8",
+  "slug": "lesson-0-8",
+  "number": 0.8,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "復習",
+  "title": {
+    "ru": "Урок 0.8. Повторение и тест · блок 0",
+    "en": "Lesson 0.8. Review and test · Unit 0",
+    "zh": "第0.8课 · 复习与测试 · 第0单元",
+    "uz": "0.8-dars. Takrorlash va test · 0-blok",
+    "tg": "Дарси 0.8. Такрор ва санҷиш · блоки 0"
+  },
+  "subtitle": {
+    "ru": "Вся кана и первые кандзи на одной странице: схема звуков, все слова блока, текст, диалог и тест из 20 вопросов.",
+    "en": "All the kana and your first kanji on one page: a sound chart, every word of the unit, a text, a dialogue and a 20-question test.",
+    "zh": "假名和最初的汉字一页看完：发音总表、本单元全部单词、短文、对话和20道测试题。",
+    "uz": "Butun kana bir sahifada: jadval, soʻzlar, matn, dialog va 20 savol.",
+    "tg": "Тамоми кана дар як саҳифа: ҷадвал, калимаҳо, матн, муколама ва 20 савол."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Семь уроков — две азбуки и первые кандзи. Вот что вы уже умеете; нажмите на урок, чтобы вернуться к нему.",
+      "en": "Seven lessons: two syllabaries and your first kanji. Here’s what you can already do; tap a lesson to go back to it.",
+      "zh": "七课学完两套假名和最初的汉字。这是你已经掌握的内容，点击课程可以回去复习。",
+      "uz": "Yetti dars — ikki alifbo va ilk kandzi.",
+      "tg": "Ҳафт дарс — ду алифбо ва канҷии аввал."
+    },
+    "words": {
+      "ru": "Все слова блока. Прочитайте слово сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Read each one yourself, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己读，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval oʻqing, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал хонед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Все правила чтения каны в одной таблице. Закройте рукой столбец «Как звучат» и проверьте себя.",
+      "en": "Every kana reading rule in one table. Cover the “How they sound” column and test yourself.",
+      "zh": "假名读音规则一表看完。遮住“发音”一栏，检查一下自己。",
+      "uz": "Barcha qoidalar bitta jadvalda.",
+      "tg": "Ҳамаи қоидаҳо дар як ҷадвал."
+    },
+    "text": {
+      "ru": "Эмили пишет о своём воскресенье в Осаке — здесь слова из всех уроков блока. Прочитайте вслух целиком.",
+      "en": "Emily writes about her Sunday in Osaka, using words from every lesson of the unit. Read it aloud from start to finish.",
+      "zh": "艾米莉写了她在大阪的星期天，用到了本单元所有课的单词。从头到尾大声读一遍。",
+      "uz": "Emili Osakadagi yakshanbasi haqida yozadi.",
+      "tg": "Эмилӣ дар бораи якшанбеаш дар Осака менависад."
+    },
+    "dlg": {
+      "ru": "Рэн устраивает Эмили экзамен прямо в раменной. Прочитайте по ролям.",
+      "en": "Ren gives Emily an exam right in the ramen shop. Read it in roles.",
+      "zh": "莲在拉面店里给艾米莉出考题。分角色读。",
+      "uz": "Ren Emiliga imtihon oladi.",
+      "tg": "Рэн аз Эмилӣ имтиҳон мегирад."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам блока. Ошибки можно сразу пройти ещё раз.",
+      "en": "20 questions covering every lesson. You can redo your mistakes right away.",
+      "zh": "20道题覆盖全部课程，做错的可以马上重做。",
+      "uz": "20 savol. Xatolarni qayta ishlang.",
+      "tg": "20 савол. Хатоҳоро аз нав кунед."
+    },
+    "self": {
+      "ru": "Отметьте, что получается уверенно. Где сомневаетесь — вернитесь к уроку.",
+      "en": "Tick what you can do confidently. Where in doubt, go back to the lesson.",
+      "zh": "勾选你有把握的内容。没把握的就回到那一课。",
+      "uz": "Ishonch bilan qila oladiganlarni belgilang.",
+      "tg": "Он чиро, ки боварӣ доред, қайд кунед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Схема звуков",
+      "en": "Sound chart",
+      "zh": "发音总表",
+      "uz": "Tovushlar sxemasi",
+      "tg": "Нақшаи садоҳо"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "tableCols": {
+    "pat": {
+      "ru": "Знаки",
+      "en": "Signs",
+      "zh": "假名",
+      "uz": "Belgilar",
+      "tg": "Аломатҳо"
+    },
+    "mean": {
+      "ru": "Как звучат",
+      "en": "How they sound",
+      "zh": "发音",
+      "uz": "Qanday eshitiladi",
+      "tg": "Чӣ тавр садо медиҳанд"
+    },
+    "ex": {
+      "ru": "Примеры",
+      "en": "Examples",
+      "zh": "例词",
+      "uz": "Misollar",
+      "tg": "Мисолҳо"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "あ い う え お",
+      "meaning": {
+        "ru": "а · и · у (губы не вытягивать) · э · о",
+        "en": "a · i · u (lips relaxed) · e · o",
+        "zh": "a · i · u（不圆唇）· e · o",
+        "uz": "a · i · u · e · o",
+        "tg": "a · i · u · e · o"
+      },
+      "example": "あい · いえ · うえ",
+      "zh": "",
+      "lesson": 0.1
+    },
+    {
+      "pattern": "か さ た な は ま や ら わ",
+      "meaning": {
+        "ru": "ряды: к · с · т · н · х · м · й · р (лёгкое) · в",
+        "en": "rows: k · s · t · n · h · m · y · r (light) · w",
+        "zh": "各行：k · s · t · n · h · m · y · r（轻）· w",
+        "uz": "k · s · t · n · h · m · y · r · w",
+        "tg": "k · s · t · n · h · m · y · r · w"
+      },
+      "example": "かさ · なつ · はな",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "し ち つ ふ",
+      "meaning": {
+        "ru": "исключения: «ши», «чи», «цу», «фу» (между ф и х)",
+        "en": "exceptions: shi · chi · tsu · fu (between f and h)",
+        "zh": "例外：shi · chi · tsu · fu（介于 f 和 h）",
+        "uz": "shi · chi · tsu · fu",
+        "tg": "shi · chi · tsu · fu"
+      },
+      "example": "すし · くち · つくえ · ふね",
+      "zh": "",
+      "lesson": 0.2
+    },
+    {
+      "pattern": "ん",
+      "meaning": {
+        "ru": "слоговое «н», отдельный такт",
+        "en": "syllabic n, a beat of its own",
+        "zh": "拨音 n，自成一拍",
+        "uz": "boʻgʻinli n",
+        "tg": "н-и ҳиҷоӣ"
+      },
+      "example": "ほん · せんせい",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "が ざ だ ば · ぱ",
+      "meaning": {
+        "ru": "゛ делает звонким: г · дз · д · б; ゜ даёт «п»",
+        "en": "゛ voices: g · z · d · b; ゜ gives p",
+        "zh": "゛ 变浊音：g · z · d · b；゜ 变 p",
+        "uz": "゛: g z d b · ゜: p",
+        "tg": "゛: g z d b · ゜: p"
+      },
+      "example": "かぎ · ひざ · ぶた · さんぽ",
+      "zh": "",
+      "lesson": 0.3
+    },
+    {
+      "pattern": "きゃ きゅ きょ",
+      "meaning": {
+        "ru": "маленькие ゃゅょ: один слог «кя, кю, кё»",
+        "en": "small ゃゅょ: one syllable kya, kyu, kyo",
+        "zh": "小 ゃゅょ：一个音节 kya、kyu、kyo",
+        "uz": "kya · kyu · kyo",
+        "tg": "kya · kyu · kyo"
+      },
+      "example": "きょう · しゃしん · ちゃ",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "っ",
+      "meaning": {
+        "ru": "маленькое っ: пауза, двойной согласный",
+        "en": "small っ: a pause, double consonant",
+        "zh": "促音 っ：停顿一拍，双辅音",
+        "uz": "qoʻsh undosh",
+        "tg": "ҳамсадои дугона"
+      },
+      "example": "きって · がっこう",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "ああ · いい · うう · えい · おう",
+      "meaning": {
+        "ru": "долгие гласные: два такта, меняют смысл",
+        "en": "long vowels: two beats, they change meaning",
+        "zh": "长音：两拍，会改变意思",
+        "uz": "choʻziq unlilar",
+        "tg": "садонокҳои дароз"
+      },
+      "example": "おばあさん · せんせい · がっこう",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "は · へ · を",
+      "meaning": {
+        "ru": "как частицы читаются «ва», «э», «о»",
+        "en": "as particles they’re read wa · e · o",
+        "zh": "作助词时读 wa · e · o",
+        "uz": "wa · e · o",
+        "tg": "wa · e · o"
+      },
+      "example": "わたし は · がっこう へ · みず を",
+      "zh": "",
+      "lesson": 0.4
+    },
+    {
+      "pattern": "ア イ ウ エ オ …",
+      "meaning": {
+        "ru": "катакана: те же звуки, угловатые знаки; для заимствований и имён",
+        "en": "katakana: same sounds, angular signs; for loanwords and names",
+        "zh": "片假名：读音相同，字形有棱角；写外来词和人名",
+        "uz": "katakana: chet soʻzlar",
+        "tg": "катакана: калимаҳои хориҷӣ"
+      },
+      "example": "テニス · カナダ",
+      "zh": "",
+      "lesson": 0.5
+    },
+    {
+      "pattern": "シ / ツ · ソ / ン",
+      "meaning": {
+        "ru": "похожие пары: смотрим, где чёрточки и куда идёт штрих",
+        "en": "look-alikes: check where the dashes are and which way the stroke goes",
+        "zh": "形近字：看点在哪儿、长笔往哪儿写",
+        "uz": "oʻxshash juftlar",
+        "tg": "ҷуфтҳои монанд"
+      },
+      "example": "シャツ · ツアー · ソファ · パン",
+      "zh": "",
+      "lesson": 0.5
+    },
+    {
+      "pattern": "ー",
+      "meaning": {
+        "ru": "черта долготы в катакане",
+        "en": "the long-vowel bar in katakana",
+        "zh": "片假名长音符号",
+        "uz": "choʻziqlik belgisi",
+        "tg": "аломати дарозӣ"
+      },
+      "example": "コーヒー · ラーメン",
+      "zh": "",
+      "lesson": 0.6
+    },
+    {
+      "pattern": "ティ ファ シェ …",
+      "meaning": {
+        "ru": "маленькие ァィゥェォ для чужих звуков",
+        "en": "small ァィゥェォ for foreign sounds",
+        "zh": "小 ァィゥェォ 用于外来音",
+        "uz": "chet tovushlar",
+        "tg": "садоҳои хориҷӣ"
+      },
+      "example": "パーティー · ファン",
+      "zh": "",
+      "lesson": 0.6
+    },
+    {
+      "pattern": "一 二 三",
+      "meaning": {
+        "ru": "один · два · три",
+        "en": "one · two · three",
+        "zh": "一 · 二 · 三",
+        "uz": "bir · ikki · uch",
+        "tg": "як · ду · се"
+      },
+      "example": "一つ · 二つ · 三つ",
+      "zh": "",
+      "lesson": 0.7
+    },
+    {
+      "pattern": "日 本 人",
+      "meaning": {
+        "ru": "солнце, день · книга, основа · человек",
+        "en": "sun, day · book, origin · person",
+        "zh": "日 · 本 · 人",
+        "uz": "quyosh · kitob · odam",
+        "tg": "офтоб · китоб · одам"
+      },
+      "example": "日本 · 日本人 · 本",
+      "zh": "",
+      "lesson": 0.7
+    },
+    {
+      "pattern": "山 川 田 口",
+      "meaning": {
+        "ru": "гора · река · поле · рот, вход",
+        "en": "mountain · river · field · mouth",
+        "zh": "山 · 川 · 田 · 口",
+        "uz": "togʻ · daryo · dala · ogʻiz",
+        "tg": "кӯҳ · дарё · саҳро · даҳон"
+      },
+      "example": "山田 · 入口",
+      "zh": "",
+      "lesson": 0.7
+    },
+    {
+      "pattern": "〜さん · 〜人 です",
+      "meaning": {
+        "ru": "вежливо к чужому имени · «я из (страны)»",
+        "en": "polite after others’ names · “I’m from (country)”",
+        "zh": "接在别人名字后 · “我是……国人”",
+        "uz": "〜さん · 〜人 です",
+        "tg": "〜さん · 〜人 です"
+      },
+      "example": "エミリーさん · カナダ人 です",
+      "zh": "",
+      "lesson": 0.7
+    }
+  ],
+  "text": [
+    {
+      "ko": "きょう は にちようび。",
+      "rom": "Kyō wa nichiyōbi.",
+      "tr": {
+        "ru": "Сегодня воскресенье.",
+        "en": "Today is Sunday.",
+        "zh": "今天是星期天。",
+        "uz": "Bugun yakshanba.",
+        "tg": "Имрӯз якшанбе."
+      }
+    },
+    {
+      "ko": "わたし は エミリー。カナダ人 です。",
+      "rom": "Watashi wa Emirī. Kanadajin desu.",
+      "tr": {
+        "ru": "Я Эмили. Я из Канады.",
+        "en": "I’m Emily. I’m Canadian.",
+        "zh": "我是艾米莉，加拿大人。",
+        "uz": "Men Emili, kanadalikman.",
+        "tg": "Ман Эмилӣ, канадагӣ."
+      }
+    },
+    {
+      "ko": "あさ、コンビニ で コーヒー と パン。",
+      "rom": "Asa, konbini de kōhī to pan.",
+      "tr": {
+        "ru": "Утром — кофе и булка из круглосуточного.",
+        "en": "Morning: coffee and bread from the convenience store.",
+        "zh": "早上在便利店买咖啡和面包。",
+        "uz": "Ertalab — qahva va non.",
+        "tg": "Субҳ — қаҳва ва нон."
+      }
+    },
+    {
+      "ko": "ひる は 山田さん の みせ へ。",
+      "rom": "Hiru wa Yamada-san no mise e.",
+      "tr": {
+        "ru": "Днём — в заведение Ямады.",
+        "en": "At noon, to Yamada’s shop.",
+        "zh": "中午去山田的店。",
+        "uz": "Tushda — Yamada doʻkoniga.",
+        "tg": "Нисфирӯзӣ — ба дӯкони Ямада."
+      }
+    },
+    {
+      "ko": "ラーメン を 二つ！",
+      "rom": "Rāmen o futatsu!",
+      "tr": {
+        "ru": "Два рамэна!",
+        "en": "Two ramens!",
+        "zh": "两碗拉面！",
+        "uz": "Ikki ramen!",
+        "tg": "Ду рамен!"
+      }
+    },
+    {
+      "ko": "れんさん は ちょっと びっくり。",
+      "rom": "Ren-san wa chotto bikkuri.",
+      "tr": {
+        "ru": "Рэн немного удивился.",
+        "en": "Ren was a little surprised.",
+        "zh": "莲有点吃惊。",
+        "uz": "Ren biroz hayron.",
+        "tg": "Рэн каме ҳайрон."
+      }
+    },
+    {
+      "ko": "よる は 日本語 の べんきょう。",
+      "rom": "Yoru wa Nihongo no benkyō.",
+      "tr": {
+        "ru": "Вечером — учу японский.",
+        "en": "In the evening I study Japanese.",
+        "zh": "晚上学日语。",
+        "uz": "Kechqurun yapon tili.",
+        "tg": "Бегоҳ забони японӣ."
+      }
+    },
+    {
+      "ko": "ひらがな、カタカナ、かんじ…… たのしい！",
+      "rom": "Hiragana, katakana, kanji…… tanoshii!",
+      "tr": {
+        "ru": "Хирагана, катакана, кандзи… Весело!",
+        "en": "Hiragana, katakana, kanji… Fun!",
+        "zh": "平假名、片假名、汉字……真开心！",
+        "uz": "Hiragana, katakana, kandzi… Qiziq!",
+        "tg": "Ҳирагана, катакана, канҷӣ… Шавқовар!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "れんさん、きょう は テスト です！",
+        "rom": "Ren-san, kyō wa tesuto desu!",
+        "tr": {
+          "ru": "Рэн, у меня сегодня тест!",
+          "en": "Ren, I have a test today!",
+          "zh": "莲，我今天有测验！",
+          "uz": "Ren, bugun test!",
+          "tg": "Рэн, имрӯз санҷиш!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "テスト？ なん の？",
+        "rom": "Tesuto? Nan no?",
+        "tr": {
+          "ru": "Тест? По чему?",
+          "en": "A test? On what?",
+          "zh": "测验？什么测验？",
+          "uz": "Test? Nima boʻyicha?",
+          "tg": "Санҷиш? Аз чӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ひらがな と カタカナ。",
+        "rom": "Hiragana to katakana.",
+        "tr": {
+          "ru": "Хирагана и катакана.",
+          "en": "Hiragana and katakana.",
+          "zh": "平假名和片假名。",
+          "uz": "Hiragana va katakana.",
+          "tg": "Ҳирагана ва катакана."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "じゃあ、これ は？",
+        "rom": "Jā, kore wa?",
+        "tr": {
+          "ru": "Ну-ка, а это что?",
+          "en": "Okay, what’s this?",
+          "zh": "那这个呢？",
+          "uz": "Xoʻsh, bu-chi?",
+          "tg": "Хуб, ин чӣ?"
+        },
+        "note": {
+          "ru": "Рэн показывает на вывеску 入口.",
+          "en": "Ren points at the 入口 sign.",
+          "zh": "莲指着“入口”的牌子。",
+          "uz": "Ren 入口 ni koʻrsatadi",
+          "tg": "Рэн ба 入口 ишора мекунад"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "いりぐち！ 口 は くち です。",
+        "rom": "Iriguchi! Kuchi wa kuchi desu.",
+        "tr": {
+          "ru": "«Вход»! 口 — это «рот».",
+          "en": "Entrance! 口 means mouth.",
+          "zh": "入口！口 就是嘴。",
+          "uz": "Kirish! 口 — ogʻiz.",
+          "tg": "Даромад! 口 — даҳон."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "すごい！ じゃあ、これ。",
+        "rom": "Sugoi! Jā, kore.",
+        "tr": {
+          "ru": "Здорово! А это?",
+          "en": "Great! Now this one.",
+          "zh": "厉害！那这个呢？",
+          "uz": "Zoʻr! Bu-chi?",
+          "tg": "Офарин! Ин-чӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "メニュー…… ラーメン、ギョーザ、ビール。",
+        "rom": "Menyū…… rāmen, gyōza, bīru.",
+        "tr": {
+          "ru": "Меню… рамэн, гёдза, пиво.",
+          "en": "The menu… ramen, gyoza, beer.",
+          "zh": "菜单……拉面、饺子、啤酒。",
+          "uz": "Menyu… ramen, gyoza, pivo.",
+          "tg": "Меню… рамен, гёза, пиво."
+        },
+        "note": {
+          "ru": "ギョーザ — жареные пельмени.",
+          "en": "ギョーザ: fried dumplings.",
+          "zh": "ギョーザ 是煎饺。",
+          "uz": "ギョーザ — chuchvara",
+          "tg": "ギョーザ — тумбача"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "ぜんぶ よめます ね。ごうかく！",
+        "rom": "Zenbu yomemasu ne. Gōkaku!",
+        "tr": {
+          "ru": "Всё читаешь! Сдала!",
+          "en": "You can read it all. You pass!",
+          "zh": "全都会读了，合格！",
+          "uz": "Hammasini oʻqiysiz. Oʻtdingiz!",
+          "tg": "Ҳамаашро мехонед. Гузаштед!"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "やった！ ラーメン、一つ ください！",
+        "rom": "Yatta! Rāmen, hitotsu kudasai!",
+        "tr": {
+          "ru": "Ура! Один рамэн, пожалуйста!",
+          "en": "Yay! One ramen, please!",
+          "zh": "太好了！请来一碗拉面！",
+          "uz": "Yashasin! Bitta ramen, iltimos!",
+          "tg": "Ура! Як рамен, лутфан!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "レモン の ラーメン？",
+        "rom": "Remon no rāmen?",
+        "tr": {
+          "ru": "Лимонный?",
+          "en": "Lemon ramen?",
+          "zh": "柠檬拉面？",
+          "uz": "Limonlimi?",
+          "tg": "Лимӯгӣ?"
+        },
+        "note": {
+          "ru": "Отсылка к уроку 0.6.",
+          "en": "A nod to lesson 0.6.",
+          "zh": "呼应第0.6课。",
+          "uz": "0.6-darsga ishora",
+          "tg": "Ишора ба дарси 0.6"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "あおい",
+      "options": [
+        "aoi",
+        "aio",
+        "oai"
+      ],
+      "why": {
+        "ru": "あ а, お о, い и.",
+        "en": "あ a, お o, い i.",
+        "zh": "あ a，お o，い i。",
+        "uz": "a-o-i",
+        "tg": "a-o-i"
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "さかな",
+      "options": [
+        "sakana",
+        "sakina",
+        "sokana"
+      ],
+      "why": {
+        "ru": "さ «са», か «ка», な «на».",
+        "en": "さ sa, か ka, な na.",
+        "zh": "さ sa，か ka，な na。",
+        "uz": "sa-ka-na",
+        "tg": "sa-ka-na"
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "いえ",
+      "optionsL": [
+        {
+          "ru": "дом",
+          "en": "house",
+          "zh": "房子",
+          "uz": "uy",
+          "tg": "хона"
+        },
+        {
+          "ru": "стол",
+          "en": "desk",
+          "zh": "桌子",
+          "uz": "stol",
+          "tg": "миз"
+        },
+        {
+          "ru": "гора",
+          "en": "mountain",
+          "zh": "山",
+          "uz": "togʻ",
+          "tg": "кӯҳ"
+        }
+      ],
+      "why": {
+        "ru": "いえ — дом.",
+        "en": "いえ means house.",
+        "zh": "いえ 是房子。",
+        "uz": "いえ — uy",
+        "tg": "いえ — хона"
+      },
+      "lesson": 0.1
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "ひと",
+      "options": [
+        "hito",
+        "shito",
+        "fito"
+      ],
+      "why": {
+        "ru": "ひ — «хи».",
+        "en": "ひ is hi.",
+        "zh": "ひ 读 hi。",
+        "uz": "ひ — hi",
+        "tg": "ひ — hi"
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "つくえ",
+      "options": [
+        "tsukue",
+        "sukue",
+        "tokue"
+      ],
+      "why": {
+        "ru": "つ — «цу».",
+        "en": "つ is tsu.",
+        "zh": "つ 读 tsu。",
+        "uz": "つ — tsu",
+        "tg": "つ — tsu"
+      },
+      "lesson": 0.2
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "ほん",
+      "options": [
+        "hon",
+        "ho",
+        "hono"
+      ],
+      "why": {
+        "ru": "ん — отдельный такт «н».",
+        "en": "ん is a beat of its own: n.",
+        "zh": "ん 自成一拍。",
+        "uz": "ん — n",
+        "tg": "ん — n"
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "かぎ",
+      "options": [
+        "kagi",
+        "kaki",
+        "gaki"
+      ],
+      "why": {
+        "ru": "゛ делает き звонким: ぎ «ги».",
+        "en": "゛ voices き into ぎ gi.",
+        "zh": "゛ 让 き 变成 ぎ gi。",
+        "uz": "ぎ — gi",
+        "tg": "ぎ — gi"
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "さんぽ",
+      "options": [
+        "sanpo",
+        "sanbo",
+        "sanho"
+      ],
+      "why": {
+        "ru": "゜ даёт «п»: ぽ «по».",
+        "en": "゜ gives p: ぽ po.",
+        "zh": "゜ 变 p：ぽ po。",
+        "uz": "ぽ — po",
+        "tg": "ぽ — po"
+      },
+      "lesson": 0.3
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "きょう",
+      "options": [
+        "kyō",
+        "kiyō",
+        "kyu"
+      ],
+      "why": {
+        "ru": "きょ — один слог, う удлиняет «о».",
+        "en": "きょ is one syllable; う lengthens o.",
+        "zh": "きょ 是一个音节，う 表示长音。",
+        "uz": "kyō",
+        "tg": "kyō"
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "きって",
+      "options": [
+        "kitte",
+        "kite",
+        "kitsute"
+      ],
+      "why": {
+        "ru": "Маленькое っ удваивает «т».",
+        "en": "Small っ doubles the t.",
+        "zh": "小 っ 表示双写 t。",
+        "uz": "kitte",
+        "tg": "kitte"
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "おばあさん",
+      "optionsL": [
+        {
+          "ru": "бабушка",
+          "en": "grandmother",
+          "zh": "奶奶",
+          "uz": "buvi",
+          "tg": "бибӣ"
+        },
+        {
+          "ru": "тётя",
+          "en": "aunt",
+          "zh": "阿姨",
+          "uz": "xola",
+          "tg": "хола"
+        },
+        {
+          "ru": "мама",
+          "en": "mother",
+          "zh": "妈妈",
+          "uz": "ona",
+          "tg": "модар"
+        }
+      ],
+      "why": {
+        "ru": "Долгое ああ: おばあさん — бабушка; おばさん — тётя.",
+        "en": "Long ああ: おばあさん grandmother; おばさん aunt.",
+        "zh": "长音 ああ：おばあさん 奶奶；おばさん 阿姨。",
+        "uz": "おばあさん — buvi",
+        "tg": "おばあさん — бибӣ"
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Как читается は в этой фразе?",
+        "en": "How is は read here?",
+        "zh": "这里的 は 怎么读？",
+        "uz": "Bu yerda は qanday oʻqiladi?",
+        "tg": "Ин ҷо は чӣ тавр хонда мешавад?"
+      },
+      "ko": "わたし は エミリー です",
+      "options": [
+        "wa",
+        "ha",
+        "ba"
+      ],
+      "why": {
+        "ru": "Частица は — «ва».",
+        "en": "The particle は is wa.",
+        "zh": "助词 は 读 wa。",
+        "uz": "wa",
+        "tg": "wa"
+      },
+      "lesson": 0.4
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "テニス",
+      "options": [
+        "tenisu",
+        "tenis",
+        "tanisu"
+      ],
+      "why": {
+        "ru": "Почти каждый согласный идёт с гласным: テ-ニ-ス.",
+        "en": "Almost every consonant gets a vowel: te-ni-su.",
+        "zh": "几乎每个辅音都带元音：te-ni-su。",
+        "uz": "te-ni-su",
+        "tg": "te-ni-su"
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "シャツ",
+      "options": [
+        "shatsu",
+        "tsashi",
+        "shasu"
+      ],
+      "why": {
+        "ru": "シャ «ша», ツ «цу».",
+        "en": "シャ sha, ツ tsu.",
+        "zh": "シャ sha，ツ tsu。",
+        "uz": "sha-tsu",
+        "tg": "sha-tsu"
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "ネクタイ",
+      "optionsL": [
+        {
+          "ru": "галстук",
+          "en": "necktie",
+          "zh": "领带",
+          "uz": "galstuk",
+          "tg": "галстук"
+        },
+        {
+          "ru": "сеть",
+          "en": "net",
+          "zh": "网",
+          "uz": "tarmoq",
+          "tg": "шабака"
+        },
+        {
+          "ru": "Таиланд",
+          "en": "Thailand",
+          "zh": "泰国",
+          "uz": "Tailand",
+          "tg": "Таиланд"
+        }
+      ],
+      "why": {
+        "ru": "ネクタイ — necktie.",
+        "en": "ネクタイ is necktie.",
+        "zh": "ネクタイ 是领带。",
+        "uz": "galstuk",
+        "tg": "галстук"
+      },
+      "lesson": 0.5
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "ラーメン",
+      "options": [
+        "rāmen",
+        "ramen",
+        "ramēn"
+      ],
+      "why": {
+        "ru": "ー удлиняет «ра».",
+        "en": "ー lengthens ra.",
+        "zh": "ー 让 ra 变长音。",
+        "uz": "rāmen",
+        "tg": "rāmen"
+      },
+      "lesson": 0.6
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "コンビニ",
+      "options": [
+        "konbini",
+        "sonbini",
+        "kontsubini"
+      ],
+      "why": {
+        "ru": "ン — штрих снизу вверх.",
+        "en": "ン: the stroke goes up.",
+        "zh": "ン 的长笔从下往上。",
+        "uz": "konbini",
+        "tg": "konbini"
+      },
+      "lesson": 0.6
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "パーティー",
+      "optionsL": [
+        {
+          "ru": "вечеринка",
+          "en": "party",
+          "zh": "聚会",
+          "uz": "bazm",
+          "tg": "шабнишинӣ"
+        },
+        {
+          "ru": "хлеб",
+          "en": "bread",
+          "zh": "面包",
+          "uz": "non",
+          "tg": "нон"
+        },
+        {
+          "ru": "паспорт",
+          "en": "passport",
+          "zh": "护照",
+          "uz": "pasport",
+          "tg": "шиноснома"
+        }
+      ],
+      "why": {
+        "ru": "ティ = テ + маленькое ィ.",
+        "en": "ティ = テ + small ィ.",
+        "zh": "ティ = テ + 小 ィ。",
+        "uz": "pātī",
+        "tg": "pātī"
+      },
+      "lesson": 0.6
+    },
+    {
+      "prompt": {
+        "ru": "Как читается это слово?",
+        "en": "How do you read this word?",
+        "zh": "这个词怎么读？",
+        "uz": "Bu soʻz qanday oʻqiladi?",
+        "tg": "Ин калима чӣ тавр хонда мешавад?"
+      },
+      "ko": "日本人",
+      "options": [
+        "Nihonjin",
+        "Nihonhito",
+        "Hinihon"
+      ],
+      "why": {
+        "ru": "В составном слове 人 читается «дзин».",
+        "en": "In a compound 人 is read jin.",
+        "zh": "复合词里 人 读 jin。",
+        "uz": "Nihonjin",
+        "tg": "Nihonjin"
+      },
+      "lesson": 0.7
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "山田",
+      "optionsL": [
+        {
+          "ru": "фамилия Ямада",
+          "en": "the surname Yamada",
+          "zh": "姓山田",
+          "uz": "Yamada familiyasi",
+          "tg": "насаби Ямада"
+        },
+        {
+          "ru": "вход",
+          "en": "entrance",
+          "zh": "入口",
+          "uz": "kirish",
+          "tg": "даромад"
+        },
+        {
+          "ru": "река",
+          "en": "river",
+          "zh": "河",
+          "uz": "daryo",
+          "tg": "дарё"
+        }
+      ],
+      "why": {
+        "ru": "山 гора + 田 поле: Ямада.",
+        "en": "山 mountain + 田 field: Yamada.",
+        "zh": "山 + 田：Yamada。",
+        "uz": "Yamada",
+        "tg": "Ямада"
+      },
+      "lesson": 0.7
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Читаю всю хирагану",
+        "en": "I can read all hiragana",
+        "zh": "会读全部平假名",
+        "uz": "Butun hiraganani oʻqiyman",
+        "tg": "Тамоми ҳираганаро мехонам"
+      },
+      "say": "あいうえお",
+      "lesson": 0.1
+    },
+    {
+      "can": {
+        "ru": "Читаю ゛ и ゜: が, ぱ",
+        "en": "I can read ゛ and ゜: が, ぱ",
+        "zh": "会读浊音和半浊音",
+        "uz": "゛ va ゜ ni oʻqiyman",
+        "tg": "゛ ва ゜-ро мехонам"
+      },
+      "say": "が ぎ ぐ げ ご",
+      "lesson": 0.3
+    },
+    {
+      "can": {
+        "ru": "Читаю きゃ, っ и долгие гласные",
+        "en": "I can read きゃ, っ and long vowels",
+        "zh": "会读拗音、促音和长音",
+        "uz": "きゃ, っ, choʻziq unlilar",
+        "tg": "きゃ, っ, садонокҳои дароз"
+      },
+      "say": "きょう きって",
+      "lesson": 0.4
+    },
+    {
+      "can": {
+        "ru": "Читаю は, へ, を как частицы",
+        "en": "I can read は, へ, を as particles",
+        "zh": "会读助词 は、へ、を",
+        "uz": "は, へ, を",
+        "tg": "は, へ, を"
+      },
+      "say": "わたし は",
+      "lesson": 0.4
+    },
+    {
+      "can": {
+        "ru": "Читаю всю катакану",
+        "en": "I can read all katakana",
+        "zh": "会读全部片假名",
+        "uz": "Butun katakanani oʻqiyman",
+        "tg": "Тамоми катаканаро мехонам"
+      },
+      "say": "アイウエオ",
+      "lesson": 0.5
+    },
+    {
+      "can": {
+        "ru": "Отличаю シ/ツ и ソ/ン",
+        "en": "I can tell シ/ツ and ソ/ン apart",
+        "zh": "能分清 シ/ツ、ソ/ン",
+        "uz": "シ/ツ, ソ/ン",
+        "tg": "シ/ツ, ソ/ン"
+      },
+      "say": "シ ツ",
+      "lesson": 0.5
+    },
+    {
+      "can": {
+        "ru": "Пишу своё имя катаканой",
+        "en": "I can write my name in katakana",
+        "zh": "能用片假名写名字",
+        "uz": "Ismimni katakanada yozaman",
+        "tg": "Номамро бо катакана менависам"
+      },
+      "say": "エミリー",
+      "lesson": 0.6
+    },
+    {
+      "can": {
+        "ru": "Знаю 10 кандзи и говорю «〜人 です»",
+        "en": "I know 10 kanji and can say 〜人 です",
+        "zh": "认识10个汉字，会说 〜人 です",
+        "uz": "10 kandzi, 〜人 です",
+        "tg": "10 канҷӣ, 〜人 です"
+      },
+      "say": "日本人 です",
+      "lesson": 0.7
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "いろは",
+    "fact": {
+      "ru": "Раньше кану учили по стихотворению «Ироха» (いろは): в нём каждый знак встречается ровно один раз, а смысл — о том, что всё в мире проходит. Порядок «и-ро-ха» до сих пор встречается в нумерации мест в театре и пунктов в документах.",
+      "en": "Kana used to be learned through the Iroha poem (いろは), which uses every sign exactly once and is about how everything in the world passes. The i-ro-ha order is still used to number theatre seats and items in documents.",
+      "zh": "过去学假名用的是《伊吕波歌》（いろは），每个假名正好出现一次，内容讲世事无常。“い・ろ・は”的顺序至今还用于剧场座位和文件条目编号。",
+      "uz": "Ilgari kana «Iroha» sheʼri bilan oʻrganilgan: har bir belgi bir marta.",
+      "tg": "Пештар канаро бо шеъри «Ироха» меомӯхтанд: ҳар аломат як бор."
+    }
+  }
+}

@@ -1,0 +1,1433 @@
+{
+  "id": "ja-lesson-0-7",
+  "slug": "lesson-0-7",
+  "number": 0.7,
+  "status": "ready",
+  "track": "learn",
+  "hz": "日本",
+  "title": {
+    "ru": "Урок 0.7. Первые кандзи",
+    "en": "Lesson 0.7. First kanji",
+    "zh": "第0.7课 · 最初的汉字",
+    "uz": "0.7-dars. Ilk kandzi",
+    "tg": "Дарси 0.7. Канҷии аввал"
+  },
+  "subtitle": {
+    "ru": "Три письменности вместе, 10 первых кандзи и фраза «я из…». 18 слов.",
+    "en": "Three scripts together, your first 10 kanji and “I’m from…”. 18 words.",
+    "zh": "三种文字合用、最初10个汉字和“我是……人”。18个单词。",
+    "uz": "Uch yozuv, 10 kandzi. 18 soʻz.",
+    "tg": "Се хат, 10 канҷӣ. 18 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Кандзи и смешанное письмо",
+      "en": "Kanji and mixed writing",
+      "zh": "汉字和混合书写",
+      "uz": "Kandzi va aralash yozuv",
+      "tg": "Канҷӣ ва хати омехта"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по катакане: ー, ン, ティ.",
+      "en": "Four questions on katakana: ー, ン and ティ.",
+      "zh": "四道片假名的题：ー、ン、ティ。",
+      "uz": "Katakana boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз катакана."
+    },
+    "gram": {
+      "ru": "Первые 10 кандзи: цифры 一 二 三, 日 本 人, 山 川 田 口. И как три письменности живут в одной фразе.",
+      "en": "Your first 10 kanji: 一 二 三, 日 本 人, 山 川 田 口, and how three scripts share one sentence.",
+      "zh": "最初的10个汉字：一 二 三、日 本 人、山 川 田 口，以及三种文字如何同在一句话里。",
+      "uz": "Ilk 10 kandzi va uch yozuv.",
+      "tg": "10 канҷии аввал ва се хат."
+    },
+    "words": {
+      "ru": "18 слов с кандзи: Япония, человек, книга, гора, а ещё «я из…».",
+      "en": "18 words with kanji: Japan, person, book, mountain, and “I’m from…”.",
+      "zh": "18个带汉字的词：日本、人、书、山，还有“我是……人”。",
+      "uz": "18 soʻz kandzi bilan.",
+      "tg": "18 калима бо канҷӣ."
+    },
+    "text": {
+      "ru": "Фразы, где кандзи, хирагана и катакана стоят рядом.",
+      "en": "Phrases mixing kanji, hiragana and katakana.",
+      "zh": "汉字、平假名、片假名混合的短语。",
+      "uz": "Aralash iboralar.",
+      "tg": "Ибораҳои омехта."
+    },
+    "rep": {
+      "ru": "Соберите слово и пройдите короткий тест.",
+      "en": "Build each word and take a short quiz.",
+      "zh": "拼词，然后做小测验。",
+      "uz": "Soʻz yigʻing va test.",
+      "tg": "Калима созед ва санҷиш."
+    },
+    "dlg": {
+      "ru": "Эмили читает вывеску раменной и узнаёт фамилию Рэна.",
+      "en": "Emily reads the shop sign and learns Ren’s surname.",
+      "zh": "艾米莉读店招牌，知道了莲的姓。",
+      "uz": "Emili lavhani oʻqiydi.",
+      "tg": "Эмилӣ лавҳаро мехонад."
+    },
+    "wrap": {
+      "ru": "Напишите по 5 раз каждый из 10 кандзи. Скажите о себе: 〜人 です. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Write each of the 10 kanji 5 times. Say where you’re from: 〜人 です. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "10个汉字各写5遍。用 〜人 です 说自己是哪国人。第1、3、7、14、30天复习。",
+      "uz": "10 kandzini 5 martadan yozing.",
+      "tg": "10 канҷиро 5-тоӣ нависед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается コーヒー?",
+        "en": "How do you read コーヒー?",
+        "zh": "コーヒー 怎么读？",
+        "uz": "コーヒー?",
+        "tg": "コーヒー?"
+      },
+      "options": [
+        "kōhī",
+        "kohi",
+        "kōhiー"
+      ],
+      "answer": "kōhī",
+      "why": {
+        "ru": "Черта ー удлиняет гласный.",
+        "en": "The bar ー lengthens the vowel.",
+        "zh": "ー 表示长音。",
+        "uz": "ー — choʻziq",
+        "tg": "ー — дароз"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какой знак — «н»?",
+        "en": "Which sign is n?",
+        "zh": "哪个读 n？",
+        "uz": "Qaysi belgi n?",
+        "tg": "Кадом аломат н?"
+      },
+      "options": [
+        "ン",
+        "ソ",
+        "シ"
+      ],
+      "answer": "ン",
+      "why": {
+        "ru": "ン: штрих снизу вверх.",
+        "en": "ン: the stroke goes up.",
+        "zh": "ン 的长笔从下往上。",
+        "uz": "ン — yuqoriga",
+        "tg": "ン — ба боло"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Что значит コンビニ?",
+        "en": "What is コンビニ?",
+        "zh": "コンビニ 是什么？",
+        "uz": "コンビニ nima?",
+        "tg": "コンビニ чист?"
+      },
+      "options": [
+        "konbini",
+        "kombi",
+        "konbi"
+      ],
+      "answer": "konbini",
+      "why": {
+        "ru": "Круглосуточный магазин.",
+        "en": "A convenience store.",
+        "zh": "便利店。",
+        "uz": "Doʻkoncha",
+        "tg": "Мағозаи шабонарӯзӣ"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как записать «ти»?",
+        "en": "How is ti written?",
+        "zh": "ti 怎么写？",
+        "uz": "ti qanday yoziladi?",
+        "tg": "ti чӣ тавр навишта мешавад?"
+      },
+      "options": [
+        "ティ",
+        "チ",
+        "テ"
+      ],
+      "answer": "ティ",
+      "why": {
+        "ru": "テ + маленькое ィ.",
+        "en": "テ + small ィ.",
+        "zh": "テ + 小 ィ。",
+        "uz": "テ+ィ",
+        "tg": "テ+ィ"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "日本",
+      "rom": "Nihon",
+      "meaning": {
+        "ru": "Япония",
+        "en": "Japan",
+        "zh": "日本",
+        "uz": "Yaponiya",
+        "tg": "Япония"
+      },
+      "note": {
+        "ru": "にほん",
+        "en": "にほん",
+        "zh": "にほん",
+        "uz": "にほん",
+        "tg": "にほん"
+      }
+    },
+    {
+      "ko": "日本人",
+      "rom": "Nihonjin",
+      "meaning": {
+        "ru": "японец, японка",
+        "en": "Japanese person",
+        "zh": "日本人",
+        "uz": "yapon",
+        "tg": "японӣ"
+      },
+      "note": {
+        "ru": "にほんじん",
+        "en": "にほんじん",
+        "zh": "にほんじん",
+        "uz": "にほんじん",
+        "tg": "にほんじん"
+      }
+    },
+    {
+      "ko": "日本語",
+      "rom": "Nihongo",
+      "meaning": {
+        "ru": "японский язык",
+        "en": "Japanese language",
+        "zh": "日语",
+        "uz": "yapon tili",
+        "tg": "забони японӣ"
+      },
+      "note": {
+        "ru": "にほんご; 語 — «язык», подробнее в блоке 1",
+        "en": "にほんご; 語 “language”, more in block 1",
+        "zh": "にほんご；语 的写法在第1单元",
+        "uz": "にほんご",
+        "tg": "にほんご"
+      }
+    },
+    {
+      "ko": "人",
+      "rom": "hito",
+      "meaning": {
+        "ru": "человек",
+        "en": "person",
+        "zh": "人",
+        "uz": "odam",
+        "tg": "одам"
+      },
+      "note": {
+        "ru": "ひと",
+        "en": "ひと",
+        "zh": "ひと",
+        "uz": "ひと",
+        "tg": "ひと"
+      }
+    },
+    {
+      "ko": "本",
+      "rom": "hon",
+      "meaning": {
+        "ru": "книга",
+        "en": "book",
+        "zh": "书",
+        "uz": "kitob",
+        "tg": "китоб"
+      },
+      "note": {
+        "ru": "ほん",
+        "en": "ほん",
+        "zh": "ほん",
+        "uz": "ほん",
+        "tg": "ほん"
+      }
+    },
+    {
+      "ko": "山",
+      "rom": "yama",
+      "meaning": {
+        "ru": "гора",
+        "en": "mountain",
+        "zh": "山",
+        "uz": "togʻ",
+        "tg": "кӯҳ"
+      },
+      "note": {
+        "ru": "やま",
+        "en": "やま",
+        "zh": "やま",
+        "uz": "やま",
+        "tg": "やま"
+      }
+    },
+    {
+      "ko": "川",
+      "rom": "kawa",
+      "meaning": {
+        "ru": "река",
+        "en": "river",
+        "zh": "河",
+        "uz": "daryo",
+        "tg": "дарё"
+      },
+      "note": {
+        "ru": "かわ",
+        "en": "かわ",
+        "zh": "かわ",
+        "uz": "かわ",
+        "tg": "かわ"
+      }
+    },
+    {
+      "ko": "口",
+      "rom": "kuchi",
+      "meaning": {
+        "ru": "рот",
+        "en": "mouth",
+        "zh": "嘴",
+        "uz": "ogʻiz",
+        "tg": "даҳон"
+      },
+      "note": {
+        "ru": "くち",
+        "en": "くち",
+        "zh": "くち",
+        "uz": "くち",
+        "tg": "くち"
+      }
+    },
+    {
+      "ko": "入口",
+      "rom": "iriguchi",
+      "meaning": {
+        "ru": "вход",
+        "en": "entrance",
+        "zh": "入口",
+        "uz": "kirish",
+        "tg": "даромад"
+      },
+      "note": {
+        "ru": "いりぐち",
+        "en": "いりぐち",
+        "zh": "いりぐち",
+        "uz": "いりぐち",
+        "tg": "いりぐち"
+      }
+    },
+    {
+      "ko": "一つ",
+      "rom": "hitotsu",
+      "meaning": {
+        "ru": "одна штука",
+        "en": "one (thing)",
+        "zh": "一个",
+        "uz": "bitta",
+        "tg": "як дона"
+      },
+      "note": {
+        "ru": "ひとつ",
+        "en": "ひとつ",
+        "zh": "ひとつ",
+        "uz": "ひとつ",
+        "tg": "ひとつ"
+      }
+    },
+    {
+      "ko": "二つ",
+      "rom": "futatsu",
+      "meaning": {
+        "ru": "две штуки",
+        "en": "two (things)",
+        "zh": "两个",
+        "uz": "ikkita",
+        "tg": "ду дона"
+      },
+      "note": {
+        "ru": "ふたつ",
+        "en": "ふたつ",
+        "zh": "ふたつ",
+        "uz": "ふたつ",
+        "tg": "ふたつ"
+      }
+    },
+    {
+      "ko": "三つ",
+      "rom": "mittsu",
+      "meaning": {
+        "ru": "три штуки",
+        "en": "three (things)",
+        "zh": "三个",
+        "uz": "uchta",
+        "tg": "се дона"
+      },
+      "note": {
+        "ru": "みっつ",
+        "en": "みっつ",
+        "zh": "みっつ",
+        "uz": "みっつ",
+        "tg": "みっつ"
+      }
+    },
+    {
+      "ko": "ロシア人",
+      "rom": "Roshiajin",
+      "meaning": {
+        "ru": "россиянин",
+        "en": "Russian (person)",
+        "zh": "俄罗斯人",
+        "uz": "rossiyalik",
+        "tg": "русиягӣ"
+      },
+      "note": {
+        "ru": "ロシア + 人",
+        "en": "ロシア + 人",
+        "zh": "ロシア + 人",
+        "uz": "ロシア + 人",
+        "tg": "ロシア + 人"
+      }
+    },
+    {
+      "ko": "カナダ人",
+      "rom": "Kanadajin",
+      "meaning": {
+        "ru": "канадец",
+        "en": "Canadian",
+        "zh": "加拿大人",
+        "uz": "kanadalik",
+        "tg": "канадагӣ"
+      },
+      "note": {
+        "ru": "カナダ + 人",
+        "en": "カナダ + 人",
+        "zh": "カナダ + 人",
+        "uz": "カナダ + 人",
+        "tg": "カナダ + 人"
+      }
+    },
+    {
+      "ko": "山田",
+      "rom": "Yamada",
+      "meaning": {
+        "ru": "Ямада (фамилия)",
+        "en": "Yamada (surname)",
+        "zh": "山田（姓）",
+        "uz": "Yamada",
+        "tg": "Ямада"
+      },
+      "note": {
+        "ru": "やまだ",
+        "en": "やまだ",
+        "zh": "やまだ",
+        "uz": "やまだ",
+        "tg": "やまだ"
+      }
+    },
+    {
+      "ko": "日よう日",
+      "rom": "nichiyōbi",
+      "meaning": {
+        "ru": "воскресенье",
+        "en": "Sunday",
+        "zh": "星期日",
+        "uz": "yakshanba",
+        "tg": "якшанбе"
+      },
+      "note": {
+        "ru": "にちようび; полностью 日曜日",
+        "en": "にちようび; in full 日曜日",
+        "zh": "にちようび；完整写法 日曜日",
+        "uz": "にちようび",
+        "tg": "にちようび"
+      }
+    },
+    {
+      "ko": "〜さん",
+      "rom": "-san",
+      "meaning": {
+        "ru": "господин / госпожа (к имени)",
+        "en": "Mr / Ms (after a name)",
+        "zh": "……先生／女士（放在名字后）",
+        "uz": "janob / xonim",
+        "tg": "ҷаноб / хонум"
+      },
+      "note": {
+        "ru": "К своему имени не добавляют.",
+        "en": "Never used with your own name.",
+        "zh": "不能用在自己名字后面。",
+        "uz": "Oʻz ismingizga qoʻshilmaydi",
+        "tg": "Ба номи худ илова намешавад"
+      }
+    },
+    {
+      "ko": "〜じん",
+      "rom": "-jin",
+      "meaning": {
+        "ru": "суффикс: житель страны",
+        "en": "suffix: person from a country",
+        "zh": "后缀：……国人",
+        "uz": "…lik",
+        "tg": "…ӣ"
+      },
+      "note": {
+        "ru": "Пишется 人: ウズベキスタン人",
+        "en": "Written 人: ウズベキスタン人",
+        "zh": "写作 人：ウズベキスタン人",
+        "uz": "人: ウズベキスタン人",
+        "tg": "人: タジキスタン人"
+      }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Кандзи — знаки-смыслы. У каждого есть значение и одно или несколько чтений. Начнём с самых простых: цифры рисуются чертами.",
+        "en": "Kanji are meaning signs. Each has a meaning and one or more readings. Let’s start with the simplest: numbers are drawn with strokes.",
+        "zh": "汉字是表意文字，每个字有意思，也有一个或几个读音。先从最简单的开始：数字就是几横。",
+        "uz": "Kandzi — maʼno belgilari. Raqamlardan boshlaymiz.",
+        "tg": "Канҷӣ — аломатҳои маъно. Аз рақамҳо сар мекунем."
+      },
+      "items": [
+        {
+          "ch": "一",
+          "rom": "ichi · hito(tsu)",
+          "say": "いち",
+          "hint": {
+            "ru": "один",
+            "en": "one",
+            "zh": "一",
+            "uz": "bir",
+            "tg": "як"
+          },
+          "img": {
+            "ru": "Одна черта — один.",
+            "en": "One stroke, one.",
+            "zh": "一横就是一。",
+            "uz": "Bitta chiziq — bir",
+            "tg": "Як хат — як"
+          },
+          "ex": "一つ",
+          "exRom": "hitotsu",
+          "exTr": {
+            "ru": "одна штука",
+            "en": "one (thing)",
+            "zh": "一个",
+            "uz": "bitta",
+            "tg": "як дона"
+          }
+        },
+        {
+          "ch": "二",
+          "rom": "ni · futa(tsu)",
+          "say": "に",
+          "hint": {
+            "ru": "два",
+            "en": "two",
+            "zh": "二",
+            "uz": "ikki",
+            "tg": "ду"
+          },
+          "img": {
+            "ru": "Две черты — два.",
+            "en": "Two strokes, two.",
+            "zh": "两横就是二。",
+            "uz": "Ikki chiziq",
+            "tg": "Ду хат"
+          },
+          "ex": "二つ",
+          "exRom": "futatsu",
+          "exTr": {
+            "ru": "две штуки",
+            "en": "two (things)",
+            "zh": "两个",
+            "uz": "ikkita",
+            "tg": "ду дона"
+          }
+        },
+        {
+          "ch": "三",
+          "rom": "san · mit(tsu)",
+          "say": "さん",
+          "hint": {
+            "ru": "три",
+            "en": "three",
+            "zh": "三",
+            "uz": "uch",
+            "tg": "се"
+          },
+          "img": {
+            "ru": "Три черты — три.",
+            "en": "Three strokes, three.",
+            "zh": "三横就是三。",
+            "uz": "Uch chiziq",
+            "tg": "Се хат"
+          },
+          "ex": "三つ",
+          "exRom": "mittsu",
+          "exTr": {
+            "ru": "три штуки",
+            "en": "three (things)",
+            "zh": "三个",
+            "uz": "uchta",
+            "tg": "се дона"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "日 и 本 вместе дают 日本 — «Япония», буквально «начало солнца».",
+        "en": "日 and 本 together make 日本, Japan, literally “origin of the sun”.",
+        "zh": "日 和 本 合起来是 日本，字面意思是“太阳的本源”。",
+        "uz": "日本 — «quyosh boshlanishi»",
+        "tg": "日本 — «оғози офтоб»"
+      },
+      "items": [
+        {
+          "ch": "日",
+          "rom": "nichi · hi",
+          "say": "ひ",
+          "hint": {
+            "ru": "солнце; день",
+            "en": "sun; day",
+            "zh": "日；太阳",
+            "uz": "quyosh; kun",
+            "tg": "офтоб; рӯз"
+          },
+          "img": {
+            "ru": "Окошко с солнцем внутри.",
+            "en": "A window with the sun inside.",
+            "zh": "一个框里有太阳。",
+            "uz": "Quyoshli derazacha",
+            "tg": "Тиреза бо офтоб"
+          },
+          "ex": "日本",
+          "exRom": "Nihon",
+          "exTr": {
+            "ru": "Япония",
+            "en": "Japan",
+            "zh": "日本",
+            "uz": "Yaponiya",
+            "tg": "Япония"
+          }
+        },
+        {
+          "ch": "本",
+          "rom": "hon · moto",
+          "say": "ほん",
+          "hint": {
+            "ru": "книга; основа",
+            "en": "book; origin",
+            "zh": "书；根本",
+            "uz": "kitob; asos",
+            "tg": "китоб; асос"
+          },
+          "img": {
+            "ru": "Дерево 木 с отметкой у корня.",
+            "en": "A tree 木 with a mark at the root.",
+            "zh": "木 的根部加一横。",
+            "uz": "Ildizi belgilangan daraxt",
+            "tg": "Дарахт бо аломат дар реша"
+          },
+          "ex": "本",
+          "exRom": "hon",
+          "exTr": {
+            "ru": "книга",
+            "en": "book",
+            "zh": "书",
+            "uz": "kitob",
+            "tg": "китоб"
+          }
+        },
+        {
+          "ch": "人",
+          "rom": "jin · nin · hito",
+          "say": "ひと",
+          "hint": {
+            "ru": "человек",
+            "en": "person",
+            "zh": "人",
+            "uz": "odam",
+            "tg": "одам"
+          },
+          "img": {
+            "ru": "Человек шагает на двух ногах.",
+            "en": "A person walking on two legs.",
+            "zh": "一个人迈开两条腿。",
+            "uz": "Ikki oyoqda yurgan odam",
+            "tg": "Одам бо ду по"
+          },
+          "ex": "日本人",
+          "exRom": "Nihonjin",
+          "exTr": {
+            "ru": "японец",
+            "en": "Japanese person",
+            "zh": "日本人",
+            "uz": "yapon",
+            "tg": "японӣ"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Кандзи-картинки: гора, река, поле, рот. Их легко запомнить по рисунку.",
+        "en": "Picture kanji: mountain, river, field, mouth. Easy to remember by the picture.",
+        "zh": "象形字：山、川、田、口，看图就能记住。",
+        "uz": "Rasm-kandzi: togʻ, daryo, dala, ogʻiz",
+        "tg": "Канҷӣ-расм: кӯҳ, дарё, саҳро, даҳон"
+      },
+      "items": [
+        {
+          "ch": "山",
+          "rom": "san · yama",
+          "say": "やま",
+          "hint": {
+            "ru": "гора",
+            "en": "mountain",
+            "zh": "山",
+            "uz": "togʻ",
+            "tg": "кӯҳ"
+          },
+          "img": {
+            "ru": "Три вершины.",
+            "en": "Three peaks.",
+            "zh": "三座山峰。",
+            "uz": "Uchta choʻqqi",
+            "tg": "Се қулла"
+          },
+          "ex": "山",
+          "exRom": "yama",
+          "exTr": {
+            "ru": "гора",
+            "en": "mountain",
+            "zh": "山",
+            "uz": "togʻ",
+            "tg": "кӯҳ"
+          }
+        },
+        {
+          "ch": "川",
+          "rom": "kawa",
+          "say": "かわ",
+          "hint": {
+            "ru": "река",
+            "en": "river",
+            "zh": "河",
+            "uz": "daryo",
+            "tg": "дарё"
+          },
+          "img": {
+            "ru": "Три струи воды.",
+            "en": "Three streams of water.",
+            "zh": "三道水流。",
+            "uz": "Uch oqim",
+            "tg": "Се ҷараён"
+          },
+          "ex": "川",
+          "exRom": "kawa",
+          "exTr": {
+            "ru": "река",
+            "en": "river",
+            "zh": "河",
+            "uz": "daryo",
+            "tg": "дарё"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "田",
+          "rom": "ta · da",
+          "say": "た",
+          "hint": {
+            "ru": "рисовое поле",
+            "en": "rice field",
+            "zh": "田",
+            "uz": "sholipoya",
+            "tg": "шолизор"
+          },
+          "img": {
+            "ru": "Поле, поделённое на четыре участка.",
+            "en": "A field split into four plots.",
+            "zh": "分成四块的田地。",
+            "uz": "Toʻrt qismli dala",
+            "tg": "Саҳрои чорқисма"
+          },
+          "ex": "山田",
+          "exRom": "Yamada",
+          "exTr": {
+            "ru": "Ямада (фамилия)",
+            "en": "Yamada (surname)",
+            "zh": "山田（姓）",
+            "uz": "Yamada",
+            "tg": "Ямада"
+          }
+        },
+        {
+          "ch": "口",
+          "rom": "kuchi · guchi",
+          "say": "くち",
+          "hint": {
+            "ru": "рот; вход",
+            "en": "mouth; entrance",
+            "zh": "口；入口",
+            "uz": "ogʻiz; kirish",
+            "tg": "даҳон; даромад"
+          },
+          "img": {
+            "ru": "Открытый рот.",
+            "en": "An open mouth.",
+            "zh": "张开的嘴。",
+            "uz": "Ochiq ogʻiz",
+            "tg": "Даҳони кушода"
+          },
+          "ex": "入口",
+          "exRom": "iriguchi",
+          "exTr": {
+            "ru": "вход",
+            "en": "entrance",
+            "zh": "入口",
+            "uz": "kirish",
+            "tg": "даромад"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Три письменности в одной фразе",
+          "en": "Three scripts in one sentence",
+          "zh": "一句话里的三种文字",
+          "uz": "Bir gapda uch yozuv",
+          "tg": "Се хат дар як ҷумла"
+        },
+        "body": {
+          "ru": "Обычная японская фраза смешивает всё: <b>кандзи</b> для корней слов (山, 日本), <b>хирагану</b> для окончаний и частиц (は, の, です), <b>катакану</b> для заимствований (ラーメン). Пример: 山田さん は ラーメン の 人 です — «Ямада — человек рамэна». Пробелов в японском нет; в наших уроках они стоят между словами, чтобы было легче читать.",
+          "en": "A normal Japanese sentence mixes them all: <b>kanji</b> for word roots (山, 日本), <b>hiragana</b> for endings and particles (は, の, です), <b>katakana</b> for loanwords (ラーメン). Example: 山田さん は ラーメン の 人 です “Yamada is the ramen guy”. Japanese has no spaces; in our lessons we add them between words to make reading easier.",
+          "zh": "一句普通的日语三种文字都有：<b>汉字</b>写词根（山、日本），<b>平假名</b>写词尾和助词（は、の、です），<b>片假名</b>写外来词（ラーメン）。例如：山田さん は ラーメン の 人 です“山田是做拉面的人”。日语本来没有空格，我们的课里在词之间加了空格，方便阅读。",
+          "uz": "Gapda kandzi, hiragana va katakana aralash: 山田さん は ラーメン の 人 です.",
+          "tg": "Дар ҷумла канҷӣ, ҳирагана ва катакана якҷоя: 山田さん は ラーメン の 人 です."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Одно кандзи, несколько чтений",
+          "en": "One kanji, several readings",
+          "zh": "一个汉字，几种读法",
+          "uz": "Bitta kandzi, bir nechta oʻqilish",
+          "tg": "Як канҷӣ, якчанд хондан"
+        },
+        "body": {
+          "ru": "У кандзи обычно два вида чтения. <b>Японское</b> (кун) — когда знак стоит один или с хираганой: 人 <i>хито</i>, 山 <i>яма</i>, 一つ <i>хитоцу</i>. <b>Заимствованное</b> (он) — чаще в составных словах: 日本人 <i>нихон-дзин</i>, 富士山 <i>фудзи-сан</i>. Учить все чтения сразу не нужно: запоминайте слово целиком, вместе с его чтением.",
+          "en": "A kanji usually has two kinds of reading. The <b>native</b> (kun) reading is used when the sign stands alone or with hiragana: 人 <i>hito</i>, 山 <i>yama</i>, 一つ <i>hitotsu</i>. The <b>borrowed</b> (on) reading is common in compounds: 日本人 <i>Nihon-jin</i>, 富士山 <i>Fuji-san</i>. Don’t learn all readings at once: learn whole words together with their reading.",
+          "zh": "汉字一般有两类读音。<b>训读</b>（日本固有读音）用于单独的字或后接平假名：人 <i>hito</i>，山 <i>yama</i>，一つ <i>hitotsu</i>。<b>音读</b>（来自古汉语）多用于复合词：日本人 <i>Nihon-jin</i>，富士山 <i>Fuji-san</i>。不用一次记住所有读音，按整个词连读音一起记就好。",
+          "uz": "Kandzida ikki xil oʻqilish: 人 hito, 日本人 Nihon-jin. Soʻzni butunlay yodlang.",
+          "tg": "Канҷӣ ду хел хонда мешавад: 人 hito, 日本人 Nihon-jin. Калимаро пурра ёд гиред."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Подсказки над знаками",
+          "en": "Reading aids above kanji",
+          "zh": "汉字上方的注音",
+          "uz": "Kandzi ustidagi yordamchi",
+          "tg": "Ёрирасон болои канҷӣ"
+        },
+        "body": {
+          "ru": "Чтение кандзи часто подписывают мелкой хираганой сверху — это <b>фуригана</b>: в детских книгах, манге, учебниках. В наших уроках чтение стоит строкой ниже: <b>山田</b> → やまだ · Yamada. С блока 1 латиница постепенно уходит, остаётся только хирагана. И полезная фраза урока: <b>〜人 です</b> — «я из такой-то страны»: ウズベキスタン人 です.",
+          "en": "The reading of kanji is often printed in tiny hiragana above it: this is <b>furigana</b>, used in children’s books, manga and textbooks. In our lessons the reading goes on the line below: <b>山田</b> → やまだ · Yamada. From block 1 the romaji gradually disappears and only hiragana stays. And the key phrase of the lesson: <b>〜人 です</b> “I’m from (country)”: アメリカ人 です.",
+          "zh": "汉字的读音常用小号平假名标在上方，叫<b>振假名</b>（フリガナ），儿童书、漫画、课本里都有。我们的课把读音写在下一行：<b>山田</b> → やまだ · Yamada。从第1单元起，拉丁字母慢慢去掉，只留平假名。本课的关键句：<b>〜人 です</b>“我是……国人”：中国人 です。",
+          "uz": "Furigana — kandzi ustidagi hiragana. Darslarimizda oʻqilish pastda. 〜人 です: ウズベキスタン人 です.",
+          "tg": "Фуригана — ҳирагана болои канҷӣ. Дар дарсҳо хондан дар поён. 〜人 です: タジキスタン人 です."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "一つ、二つ、三つ",
+        "rom": "hitotsu, futatsu, mittsu",
+        "tr": {
+          "ru": "одна, две, три штуки",
+          "en": "one, two, three (things)",
+          "zh": "一个、两个、三个",
+          "uz": "bitta, ikkita, uchta",
+          "tg": "як, ду, се дона"
+        },
+        "note": {
+          "ru": "ひとつ、ふたつ、みっつ",
+          "en": "ひとつ、ふたつ、みっつ",
+          "zh": "ひとつ、ふたつ、みっつ",
+          "uz": "ひとつ、ふたつ、みっつ",
+          "tg": "ひとつ、ふたつ、みっつ"
+        }
+      },
+      {
+        "ko": "日本 · 日本人 · 日本語",
+        "rom": "Nihon · Nihonjin · Nihongo",
+        "tr": {
+          "ru": "Япония · японец · японский язык",
+          "en": "Japan · Japanese person · Japanese language",
+          "zh": "日本 · 日本人 · 日语",
+          "uz": "Yaponiya · yapon · yapon tili",
+          "tg": "Япония · японӣ · забони японӣ"
+        },
+        "note": {
+          "ru": "にほん · にほんじん · にほんご",
+          "en": "にほん · にほんじん · にほんご",
+          "zh": "にほん · にほんじん · にほんご",
+          "uz": "にほん · にほんじん · にほんご",
+          "tg": "にほん · にほんじん · にほんご"
+        }
+      },
+      {
+        "ko": "山 と 川",
+        "rom": "yama to kawa",
+        "tr": {
+          "ru": "горы и реки",
+          "en": "mountains and rivers",
+          "zh": "山和河",
+          "uz": "togʻ va daryo",
+          "tg": "кӯҳ ва дарё"
+        },
+        "note": {
+          "ru": "やま と かわ",
+          "en": "やま と かわ",
+          "zh": "やま と かわ",
+          "uz": "やま と かわ",
+          "tg": "やま と かわ"
+        }
+      },
+      {
+        "ko": "山田さん は 日本人 です。",
+        "rom": "Yamada-san wa Nihonjin desu.",
+        "tr": {
+          "ru": "Ямада — японец.",
+          "en": "Yamada is Japanese.",
+          "zh": "山田是日本人。",
+          "uz": "Yamada — yapon.",
+          "tg": "Ямада японӣ аст."
+        },
+        "note": {
+          "ru": "やまだ さん は にほんじん です",
+          "en": "やまだ さん は にほんじん です",
+          "zh": "やまだ さん は にほんじん です",
+          "uz": "やまだ さん は にほんじん です",
+          "tg": "やまだ さん は にほんじん です"
+        }
+      },
+      {
+        "ko": "わたし は ウズベキスタン人 です。",
+        "rom": "Watashi wa Uzubekisutanjin desu.",
+        "tr": {
+          "ru": "Я из Узбекистана.",
+          "en": "I’m from Uzbekistan.",
+          "zh": "我是乌兹别克斯坦人。",
+          "uz": "Men oʻzbekistonlikman.",
+          "tg": "Ман аз Ӯзбекистонам."
+        },
+        "note": {
+          "ru": "Подставьте свою страну.",
+          "en": "Put in your own country.",
+          "zh": "换成你自己的国家。",
+          "uz": "Oʻz davlatingizni qoʻying",
+          "tg": "Кишвари худро гузоред"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__本",
+        "options": [
+          "日",
+          "目",
+          "田"
+        ],
+        "answer": "日",
+        "why": {
+          "ru": "日本 — Япония",
+          "en": "日本 “Japan”",
+          "zh": "日本",
+          "uz": "日本 — Yaponiya",
+          "tg": "日本 — Япония"
+        },
+        "hint": {
+          "ru": "Япония · Nihon",
+          "en": "Japan · Nihon",
+          "zh": "日本 · Nihon",
+          "uz": "Yaponiya",
+          "tg": "Япония"
+        }
+      },
+      {
+        "question": "山__さん",
+        "options": [
+          "田",
+          "日",
+          "口"
+        ],
+        "answer": "田",
+        "why": {
+          "ru": "山田 — фамилия Рэна",
+          "en": "山田, Ren’s surname",
+          "zh": "山田，莲的姓",
+          "uz": "山田 — Renning familiyasi",
+          "tg": "山田 — насаби Рэн"
+        },
+        "hint": {
+          "ru": "Ямада · Yamada",
+          "en": "Yamada",
+          "zh": "山田",
+          "uz": "Yamada",
+          "tg": "Ямада"
+        }
+      },
+      {
+        "question": "カナダ__",
+        "options": [
+          "人",
+          "入",
+          "八"
+        ],
+        "answer": "人",
+        "why": {
+          "ru": "カナダ人 — канадец",
+          "en": "カナダ人 “Canadian”",
+          "zh": "カナダ人“加拿大人”",
+          "uz": "カナダ人",
+          "tg": "カナダ人"
+        },
+        "hint": {
+          "ru": "канадец · Kanadajin",
+          "en": "Canadian",
+          "zh": "加拿大人",
+          "uz": "kanadalik",
+          "tg": "канадагӣ"
+        }
+      },
+      {
+        "question": "__つ",
+        "options": [
+          "二",
+          "三",
+          "一"
+        ],
+        "answer": "二",
+        "why": {
+          "ru": "二つ — две штуки",
+          "en": "二つ “two things”",
+          "zh": "二つ“两个”",
+          "uz": "二つ — ikkita",
+          "tg": "二つ — ду дона"
+        },
+        "hint": {
+          "ru": "две штуки · futatsu",
+          "en": "two things · futatsu",
+          "zh": "两个 · futatsu",
+          "uz": "ikkita",
+          "tg": "ду дона"
+        }
+      },
+      {
+        "question": "入__",
+        "options": [
+          "口",
+          "日",
+          "山"
+        ],
+        "answer": "口",
+        "why": {
+          "ru": "入口 — вход",
+          "en": "入口 “entrance”",
+          "zh": "入口",
+          "uz": "入口 — kirish",
+          "tg": "入口 — даромад"
+        },
+        "hint": {
+          "ru": "вход · iriguchi",
+          "en": "entrance · iriguchi",
+          "zh": "入口 · iriguchi",
+          "uz": "kirish",
+          "tg": "даромад"
+        }
+      },
+      {
+        "question": "__ と 川",
+        "options": [
+          "山",
+          "三",
+          "田"
+        ],
+        "answer": "山",
+        "why": {
+          "ru": "山 と 川 — горы и реки",
+          "en": "山 と 川 “mountains and rivers”",
+          "zh": "山和河",
+          "uz": "togʻ va daryo",
+          "tg": "кӯҳ ва дарё"
+        },
+        "hint": {
+          "ru": "горы и реки · yama to kawa",
+          "en": "mountains and rivers",
+          "zh": "山和河 · yama to kawa",
+          "uz": "togʻ va daryo",
+          "tg": "кӯҳ ва дарё"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "山田 蓮",
+      "rom": "Yamada Ren",
+      "tr": {
+        "ru": "Ямада Рэн",
+        "en": "Yamada Ren",
+        "zh": "山田莲",
+        "uz": "Yamada Ren",
+        "tg": "Ямада Рэн"
+      },
+      "note": {
+        "ru": "やまだ れん; 蓮 «лотос» — редкий знак, его не учим",
+        "en": "やまだ れん; 蓮 “lotus” is rare, skip it",
+        "zh": "やまだ れん；蓮 不用学",
+        "uz": "蓮 ni oʻrganmaymiz",
+        "tg": "蓮-ро намеомӯзем"
+      }
+    },
+    {
+      "ko": "日本 の 山",
+      "rom": "Nihon no yama",
+      "tr": {
+        "ru": "горы Японии",
+        "en": "Japan’s mountains",
+        "zh": "日本的山",
+        "uz": "Yaponiya togʻlari",
+        "tg": "кӯҳҳои Япония"
+      }
+    },
+    {
+      "ko": "山 と 川 と 田",
+      "rom": "yama to kawa to ta",
+      "tr": {
+        "ru": "гора, река и рисовое поле",
+        "en": "a mountain, a river and a rice field",
+        "zh": "山、河和田",
+        "uz": "togʻ, daryo va dala",
+        "tg": "кӯҳ, дарё ва шолизор"
+      }
+    },
+    {
+      "ko": "本 が 三つ",
+      "rom": "hon ga mittsu",
+      "tr": {
+        "ru": "три книги",
+        "en": "three books",
+        "zh": "三本书",
+        "uz": "uchta kitob",
+        "tg": "се китоб"
+      }
+    },
+    {
+      "ko": "ラーメン、二つ！",
+      "rom": "Rāmen, futatsu!",
+      "tr": {
+        "ru": "Два рамэна!",
+        "en": "Two ramens!",
+        "zh": "两碗拉面！",
+        "uz": "Ikki ramen!",
+        "tg": "Ду рамен!"
+      }
+    },
+    {
+      "ko": "入口 は ここ です。",
+      "rom": "Iriguchi wa koko desu.",
+      "tr": {
+        "ru": "Вход здесь.",
+        "en": "The entrance is here.",
+        "zh": "入口在这里。",
+        "uz": "Kirish shu yerda.",
+        "tg": "Даромад ин ҷост."
+      }
+    },
+    {
+      "ko": "エミリーさん は カナダ人 です。",
+      "rom": "Emirī-san wa Kanadajin desu.",
+      "tr": {
+        "ru": "Эмили — канадка.",
+        "en": "Emily is Canadian.",
+        "zh": "艾米莉是加拿大人。",
+        "uz": "Emili — kanadalik.",
+        "tg": "Эмилӣ канадагӣ аст."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "れんさん、あれ は なん です か。",
+        "rom": "Ren-san, are wa nan desu ka.",
+        "tr": {
+          "ru": "Рэн, а что это там написано?",
+          "en": "Ren, what’s that over there?",
+          "zh": "莲，那是什么？",
+          "uz": "Ren, u nima?",
+          "tg": "Рэн, он чист?"
+        },
+        "note": {
+          "ru": "か в конце — знак вопроса.",
+          "en": "か at the end makes a question.",
+          "zh": "句尾的 か 表示疑问。",
+          "uz": "か — savol",
+          "tg": "か — савол"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "みせ の なまえ です。「山田」。",
+        "rom": "Mise no namae desu. “Yamada”.",
+        "tr": {
+          "ru": "Название заведения. «Ямада».",
+          "en": "The shop’s name. “Yamada”.",
+          "zh": "是店名，“山田”。",
+          "uz": "Doʻkon nomi. «Yamada».",
+          "tg": "Номи дӯкон. «Ямада»."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "山 と 田…… やま と た？",
+        "rom": "Yama to ta…… yama to ta?",
+        "tr": {
+          "ru": "Гора и поле… «яма» и «та»?",
+          "en": "Mountain and field… yama and ta?",
+          "zh": "山和田……yama 和 ta？",
+          "uz": "Togʻ va dala…",
+          "tg": "Кӯҳ ва саҳро…"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "はい。でも「やまだ」 です。",
+        "rom": "Hai. Demo “Yamada” desu.",
+        "tr": {
+          "ru": "Да. Но читается «Ямада».",
+          "en": "Yes. But it’s read Yamada.",
+          "zh": "对，不过读 Yamada。",
+          "uz": "Ha, lekin «Yamada».",
+          "tg": "Ҳа, вале «Ямада»."
+        },
+        "note": {
+          "ru": "た после другого слова звучит как だ.",
+          "en": "た after another word turns into だ.",
+          "zh": "た 接在后面时变成 だ。",
+          "uz": "た → だ",
+          "tg": "た → だ"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "わたし の なまえ は カタカナ。かんたん です！",
+        "rom": "Watashi no namae wa katakana. Kantan desu!",
+        "tr": {
+          "ru": "А моё имя катаканой. Это просто!",
+          "en": "My name is in katakana. That’s easy!",
+          "zh": "我的名字是片假名，很简单！",
+          "uz": "Mening ismim katakanada. Oson!",
+          "tg": "Номи ман бо катакана. Осон!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "エミリーさん は カナダ人、ぼく は 日本人。",
+        "rom": "Emirī-san wa Kanadajin, boku wa Nihonjin.",
+        "tr": {
+          "ru": "Ты — канадка, я — японец.",
+          "en": "You’re Canadian, I’m Japanese.",
+          "zh": "你是加拿大人，我是日本人。",
+          "uz": "Siz kanadalik, men yapon.",
+          "tg": "Ту канадагӣ, ман японӣ."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "そして、ここ は 日本 の ラーメン！",
+        "rom": "Soshite, koko wa Nihon no rāmen!",
+        "tr": {
+          "ru": "А здесь — японский рамэн!",
+          "en": "And this is Japanese ramen!",
+          "zh": "而这里是日本的拉面！",
+          "uz": "Bu yerda esa yapon rameni!",
+          "tg": "Ин ҷо рамени японӣ!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "富士山",
+    "fact": {
+      "ru": "富士山 (Фудзи-сан, 3776 м) — самая высокая гора Японии. «-сан» здесь не вежливое обращение, а чтение знака 山 «гора». Подниматься на Фудзи можно только летом, с июля по начало сентября, и многие идут ночью, чтобы встретить рассвет на вершине.",
+      "en": "富士山 (Fuji-san, 3,776 m) is Japan’s highest mountain. The “-san” here isn’t the polite suffix but a reading of 山 “mountain”. You can only climb it in summer, from July to early September, and many people climb at night to watch the sunrise from the top.",
+      "zh": "富士山（3776米）是日本最高的山。这里的 san 不是敬称，而是“山”字的音读。只有7月到9月初可以登山，很多人夜里出发，在山顶看日出。",
+      "uz": "富士山 — Yaponiyaning eng baland togʻi, 3776 m.",
+      "tg": "富士山 — баландтарин кӯҳи Япония, 3776 м."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Напишите каждый кандзи 5 раз, проговаривая значение. Скажите вслух: わたし は 〜人 です.",
+      "en": "Write each kanji 5 times, saying its meaning. Say aloud: わたし は 〜人 です.",
+      "zh": "每个汉字写5遍，边写边说意思。大声说：わたし は 〜人 です。",
+      "uz": "Har bir kandzini 5 marta yozing.",
+      "tg": "Ҳар канҷиро 5 маротиба нависед."
+    },
+    "summary": [
+      {
+        "ru": "Знаю 10 кандзи: 一 二 三 日 本 人 山 川 田 口",
+        "en": "I know 10 kanji: 一 二 三 日 本 人 山 川 田 口",
+        "zh": "认识10个汉字",
+        "uz": "10 kandzini bilaman",
+        "tg": "10 канҷиро медонам"
+      },
+      {
+        "ru": "Понимаю, зачем три письменности",
+        "en": "I understand why there are three scripts",
+        "zh": "明白三种文字的分工",
+        "uz": "Uch yozuvni tushunaman",
+        "tg": "Се хатро мефаҳмам"
+      },
+      {
+        "ru": "Читаю 日本, 日本人, 山田",
+        "en": "I can read 日本, 日本人, 山田",
+        "zh": "会读 日本、日本人、山田",
+        "uz": "日本, 山田 ni oʻqiyman",
+        "tg": "日本, 山田-ро мехонам"
+      },
+      {
+        "ru": "Говорю, откуда я: 〜人 です",
+        "en": "I can say where I’m from: 〜人 です",
+        "zh": "会说 〜人 です",
+        "uz": "〜人 です deyman",
+        "tg": "〜人 です мегӯям"
+      }
+    ]
+  }
+}

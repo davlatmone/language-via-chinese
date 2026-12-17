@@ -1,0 +1,1728 @@
+{
+  "id": "ja-lesson-0-5",
+  "slug": "lesson-0-5",
+  "number": 0.5,
+  "status": "ready",
+  "track": "learn",
+  "hz": "アイウ",
+  "title": {
+    "ru": "Урок 0.5. Катакана: ア–ノ",
+    "en": "Lesson 0.5. Katakana: ア–ノ",
+    "zh": "第0.5课 · 片假名：ア–ノ",
+    "uz": "0.5-dars. Katakana: ア–ノ",
+    "tg": "Дарси 0.5. Катакана: ア–ノ"
+  },
+  "subtitle": {
+    "ru": "Вторая азбука: первые 25 знаков катаканы, похожие пары シ/ツ и как японский переделывает чужие слова. 18 слов.",
+    "en": "The second syllabary: the first 25 katakana, the シ/ツ look-alikes and how Japanese reshapes foreign words. 18 words.",
+    "zh": "第二套假名：前25个片假名、容易混淆的 シ/ツ，以及日语怎样改造外来词。18个单词。",
+    "uz": "Ikkinchi alifbo: 25 katakana, シ/ツ. 18 soʻz.",
+    "tg": "Алифбои дуюм: 25 катакана, シ/ツ. 18 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Катакана: ア–ノ",
+      "en": "Katakana: ア–ノ",
+      "zh": "片假名：ア–ノ",
+      "uz": "Katakana: ア–ノ",
+      "tg": "Катакана: ア–ノ"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по уроку 0.4: сочетания, っ, частицы.",
+      "en": "Four questions on lesson 0.4: combinations, っ and particles.",
+      "zh": "四道 0.4 课的题：拗音、促音、助词。",
+      "uz": "0.4-dars boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз дарси 0.4."
+    },
+    "gram": {
+      "ru": "Первая половина катаканы: ア–ノ. Каждый знак сравниваем с хираганой, которую вы уже знаете.",
+      "en": "The first half of katakana: ア–ノ. Each sign is compared with the hiragana you already know.",
+      "zh": "片假名前半部分：ア–ノ。每个都和学过的平假名对照。",
+      "uz": "Katakananing birinchi yarmi: ア–ノ.",
+      "tg": "Нимаи аввали катакана: ア–ノ."
+    },
+    "words": {
+      "ru": "18 слов, которые вы, скорее всего, уже узнаёте на слух: страны, еда, вещи.",
+      "en": "18 words you’ll probably recognise by ear: countries, food, things.",
+      "zh": "18个你多半一听就懂的词：国名、食物、物品。",
+      "uz": "18 soʻz: davlatlar, taom, narsalar.",
+      "tg": "18 калима: кишварҳо, хӯрок, ашё."
+    },
+    "text": {
+      "ru": "Фразы, где хирагана и катакана стоят рядом.",
+      "en": "Phrases mixing hiragana and katakana.",
+      "zh": "平假名和片假名混在一起的短语。",
+      "uz": "Hiragana va katakana aralash.",
+      "tg": "Ҳирагана ва катакана якҷоя."
+    },
+    "rep": {
+      "ru": "Соберите слово из знаков катаканы и пройдите короткий тест.",
+      "en": "Build each word from katakana and take a short quiz.",
+      "zh": "用片假名拼词，再做小测验。",
+      "uz": "Katakanadan yigʻing.",
+      "tg": "Аз катакана созед."
+    },
+    "dlg": {
+      "ru": "Рэн узнаёт, откуда Эмили, и попадает на теннис.",
+      "en": "Ren finds out where Emily is from and gets talked into tennis.",
+      "zh": "莲知道了艾米莉是哪里人，还被拉去打网球。",
+      "uz": "Ren Emili qayerdanligini bilib oladi.",
+      "tg": "Рэн мефаҳмад, ки Эмилӣ аз куҷост."
+    },
+    "wrap": {
+      "ru": "Напишите катаканой 5 стран, которые знаете. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Write 5 countries you know in katakana. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "用片假名写出5个国名。第1、3、7、14、30天复习。",
+      "uz": "Katakanada 5 davlat yozing.",
+      "tg": "Бо катакана 5 кишвар нависед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается きょう?",
+        "en": "How do you read きょう?",
+        "zh": "きょう 怎么读？",
+        "uz": "きょう?",
+        "tg": "きょう?"
+      },
+      "options": [
+        "kyō",
+        "kiyou",
+        "kyou-u"
+      ],
+      "answer": "kyō",
+      "why": {
+        "ru": "きょ — один слог, う делает «о» долгим.",
+        "en": "きょ is one syllable; う lengthens the o.",
+        "zh": "きょ 是一个音节，う 表示长音。",
+        "uz": "きょ — bitta boʻgʻin",
+        "tg": "きょ — як ҳиҷо"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Где маленькое っ?",
+        "en": "Which word has a small っ?",
+        "zh": "哪个词有促音 っ？",
+        "uz": "Qaysi soʻzda っ bor?",
+        "tg": "Дар кадом калима っ ҳаст?"
+      },
+      "options": [
+        "きって",
+        "きて",
+        "きつね"
+      ],
+      "answer": "きって",
+      "why": {
+        "ru": "きって — «кит-тэ», три такта.",
+        "en": "きって is “kit-te”, three beats.",
+        "zh": "きって 读 kit-te，三拍。",
+        "uz": "きって — 3 zarb",
+        "tg": "きって — 3 зарб"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается は в わたし は?",
+        "en": "How is は read in わたし は?",
+        "zh": "わたし は 里的 は 怎么读？",
+        "uz": "わたし は dagi は?",
+        "tg": "は дар わたし は?"
+      },
+      "options": [
+        "wa",
+        "ha",
+        "ba"
+      ],
+      "answer": "wa",
+      "why": {
+        "ru": "Частица は читается «ва».",
+        "en": "The particle は is read wa.",
+        "zh": "助词 は 读 wa。",
+        "uz": "Yuklama は — wa",
+        "tg": "Ҳиссачаи は — ва"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «учитель»?",
+        "en": "Which word means “teacher”?",
+        "zh": "哪个词是“老师”？",
+        "uz": "Qaysi soʻz «oʻqituvchi»?",
+        "tg": "Кадом калима «муаллим»?"
+      },
+      "options": [
+        "せんせい",
+        "せいせん",
+        "がっこう"
+      ],
+      "answer": "せんせい",
+      "why": {
+        "ru": "せんせい — учитель, がっこう — школа.",
+        "en": "せんせい teacher, がっこう school.",
+        "zh": "せんせい 老师，がっこう 学校。",
+        "uz": "せんせい — oʻqituvchi",
+        "tg": "せんせい — муаллим"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "アイス",
+      "rom": "aisu",
+      "meaning": {
+        "ru": "мороженое",
+        "en": "ice cream",
+        "zh": "冰淇淋",
+        "uz": "muzqaymoq",
+        "tg": "яхмос"
+      },
+      "loan": true
+    },
+    {
+      "ko": "カナダ",
+      "rom": "Kanada",
+      "meaning": {
+        "ru": "Канада",
+        "en": "Canada",
+        "zh": "加拿大",
+        "uz": "Kanada",
+        "tg": "Канада"
+      },
+      "loan": true
+    },
+    {
+      "ko": "スイス",
+      "rom": "Suisu",
+      "meaning": {
+        "ru": "Швейцария",
+        "en": "Switzerland",
+        "zh": "瑞士",
+        "uz": "Shveytsariya",
+        "tg": "Швейтсария"
+      },
+      "loan": true
+    },
+    {
+      "ko": "タイ",
+      "rom": "Tai",
+      "meaning": {
+        "ru": "Таиланд",
+        "en": "Thailand",
+        "zh": "泰国",
+        "uz": "Tailand",
+        "tg": "Таиланд"
+      },
+      "loan": true
+    },
+    {
+      "ko": "アジア",
+      "rom": "Ajia",
+      "meaning": {
+        "ru": "Азия",
+        "en": "Asia",
+        "zh": "亚洲",
+        "uz": "Osiyo",
+        "tg": "Осиё"
+      },
+      "loan": true
+    },
+    {
+      "ko": "テニス",
+      "rom": "tenisu",
+      "meaning": {
+        "ru": "теннис",
+        "en": "tennis",
+        "zh": "网球",
+        "uz": "tennis",
+        "tg": "теннис"
+      },
+      "loan": true
+    },
+    {
+      "ko": "テスト",
+      "rom": "tesuto",
+      "meaning": {
+        "ru": "тест, контрольная",
+        "en": "test",
+        "zh": "测验",
+        "uz": "test",
+        "tg": "санҷиш"
+      },
+      "loan": true
+    },
+    {
+      "ko": "ネクタイ",
+      "rom": "nekutai",
+      "meaning": {
+        "ru": "галстук",
+        "en": "necktie",
+        "zh": "领带",
+        "uz": "galstuk",
+        "tg": "галстук"
+      },
+      "loan": true
+    },
+    {
+      "ko": "ガイド",
+      "rom": "gaido",
+      "meaning": {
+        "ru": "гид",
+        "en": "guide",
+        "zh": "导游",
+        "uz": "gid",
+        "tg": "роҳбалад"
+      },
+      "loan": true
+    },
+    {
+      "ko": "サイズ",
+      "rom": "saizu",
+      "meaning": {
+        "ru": "размер",
+        "en": "size",
+        "zh": "尺寸",
+        "uz": "oʻlcham",
+        "tg": "андоза"
+      },
+      "loan": true
+    },
+    {
+      "ko": "ネット",
+      "rom": "netto",
+      "meaning": {
+        "ru": "интернет; сетка",
+        "en": "internet; net",
+        "zh": "网络；网",
+        "uz": "internet",
+        "tg": "интернет"
+      },
+      "loan": true
+    },
+    {
+      "ko": "ドア",
+      "rom": "doa",
+      "meaning": {
+        "ru": "дверь",
+        "en": "door",
+        "zh": "门",
+        "uz": "eshik",
+        "tg": "дар"
+      },
+      "loan": true
+    },
+    {
+      "ko": "デスク",
+      "rom": "desuku",
+      "meaning": {
+        "ru": "письменный стол (в офисе)",
+        "en": "desk",
+        "zh": "办公桌",
+        "uz": "stol",
+        "tg": "миз"
+      },
+      "loan": true
+    },
+    {
+      "ko": "タコス",
+      "rom": "takosu",
+      "meaning": {
+        "ru": "тако",
+        "en": "tacos",
+        "zh": "塔可",
+        "uz": "tako",
+        "tg": "тако"
+      },
+      "loan": true
+    },
+    {
+      "ko": "キウイ",
+      "rom": "kiui",
+      "meaning": {
+        "ru": "киви",
+        "en": "kiwi",
+        "zh": "猕猴桃",
+        "uz": "kivi",
+        "tg": "киви"
+      },
+      "loan": true
+    },
+    {
+      "ko": "カタカナ",
+      "rom": "katakana",
+      "meaning": {
+        "ru": "катакана",
+        "en": "katakana",
+        "zh": "片假名",
+        "uz": "katakana",
+        "tg": "катакана"
+      }
+    },
+    {
+      "ko": "サラダ",
+      "rom": "sarada",
+      "meaning": {
+        "ru": "салат",
+        "en": "salad",
+        "zh": "沙拉",
+        "uz": "salat",
+        "tg": "салат"
+      },
+      "loan": true
+    },
+    {
+      "ko": "トマト",
+      "rom": "tomato",
+      "meaning": {
+        "ru": "помидор",
+        "en": "tomato",
+        "zh": "西红柿",
+        "uz": "pomidor",
+        "tg": "помидор"
+      },
+      "loan": true
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Катакана — те же звуки, что у хираганы, но угловатые знаки. Ей пишут заимствованные слова, имена и названия стран.",
+        "en": "Katakana has the same sounds as hiragana, written with angular signs. It’s used for loanwords, foreign names and countries.",
+        "zh": "片假名和平假名读音相同，只是字形有棱角。用来写外来词、外国人名和国名。",
+        "uz": "Katakana — xuddi shu tovushlar, burchakli belgilar. Chet soʻzlar va ismlar uchun.",
+        "tg": "Катакана — ҳамон садоҳо, аломатҳои кунҷдор. Барои калимаҳои хориҷӣ ва номҳо."
+      },
+      "items": [
+        {
+          "ch": "ア",
+          "rom": "a",
+          "say": "ア",
+          "hint": {
+            "ru": "«a», как あ",
+            "en": "a, like あ",
+            "zh": "a，同 あ",
+            "uz": "a = あ",
+            "tg": "a = あ"
+          },
+          "img": {
+            "ru": "Топорик: «А-х!»",
+            "en": "An axe: “Ah!”",
+            "zh": "一把斧头：“啊！”",
+            "uz": "Bolta: «A!»",
+            "tg": "Табар: «А!»"
+          },
+          "ex": "アイス",
+          "exRom": "aisu",
+          "exTr": {
+            "ru": "мороженое",
+            "en": "ice cream",
+            "zh": "冰淇淋",
+            "uz": "muzqaymoq",
+            "tg": "яхмос"
+          }
+        },
+        {
+          "ch": "イ",
+          "rom": "i",
+          "say": "イ",
+          "hint": {
+            "ru": "«i», как い",
+            "en": "i, like い",
+            "zh": "i，同 い",
+            "uz": "i = い",
+            "tg": "i = い"
+          },
+          "img": {
+            "ru": "Половинка い, повёрнутая боком.",
+            "en": "Half of い, turned sideways.",
+            "zh": "像侧过来的半个 い。",
+            "uz": "い ning yarmi",
+            "tg": "Нимаи い"
+          },
+          "ex": "イタリア",
+          "exRom": "Itaria",
+          "exTr": {
+            "ru": "Италия",
+            "en": "Italy",
+            "zh": "意大利",
+            "uz": "Italiya",
+            "tg": "Италия"
+          }
+        },
+        {
+          "ch": "ウ",
+          "rom": "u",
+          "say": "ウ",
+          "hint": {
+            "ru": "«u», как う",
+            "en": "u, like う",
+            "zh": "u，同 う",
+            "uz": "u = う",
+            "tg": "u = う"
+          },
+          "img": {
+            "ru": "う с крышей.",
+            "en": "う with a roof.",
+            "zh": "加了个屋顶的 う。",
+            "uz": "Tomli う",
+            "tg": "う бо бом"
+          },
+          "ex": "ウイスキー",
+          "exRom": "uisukī",
+          "exTr": {
+            "ru": "виски",
+            "en": "whisky",
+            "zh": "威士忌",
+            "uz": "viski",
+            "tg": "виски"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "エ",
+          "rom": "e",
+          "say": "エ",
+          "hint": {
+            "ru": "«e», как え",
+            "en": "e, like え",
+            "zh": "e，同 え",
+            "uz": "e = え",
+            "tg": "e = え"
+          },
+          "img": {
+            "ru": "Двутавровая балка.",
+            "en": "An I-beam.",
+            "zh": "一根工字钢。",
+            "uz": "Temir toʻsin",
+            "tg": "Тири оҳанӣ"
+          },
+          "ex": "エアコン",
+          "exRom": "eakon",
+          "exTr": {
+            "ru": "кондиционер",
+            "en": "air conditioner",
+            "zh": "空调",
+            "uz": "konditsioner",
+            "tg": "кондитсионер"
+          }
+        },
+        {
+          "ch": "オ",
+          "rom": "o",
+          "say": "オ",
+          "hint": {
+            "ru": "«o», как お",
+            "en": "o, like お",
+            "zh": "o，同 お",
+            "uz": "o = お",
+            "tg": "o = お"
+          },
+          "img": {
+            "ru": "Как お без петли.",
+            "en": "Like お without the loop.",
+            "zh": "去掉圈的 お。",
+            "uz": "Halqasiz お",
+            "tg": "お бе ҳалқа"
+          },
+          "ex": "オムライス",
+          "exRom": "omuraisu",
+          "exTr": {
+            "ru": "омлет с рисом",
+            "en": "omelette rice",
+            "zh": "蛋包饭",
+            "uz": "omlet-guruch",
+            "tg": "омлет бо биринҷ"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд カ: カ и キ похожи на хирагану か и き, только проще.",
+        "en": "The カ row: カ and キ look like hiragana か and き, just simpler.",
+        "zh": "カ 行：カ、キ 和平假名 か、き 很像，只是更简单。",
+        "uz": "カ, キ — か, き ga oʻxshaydi",
+        "tg": "カ, キ — ба か, き монанд"
+      },
+      "items": [
+        {
+          "ch": "カ",
+          "rom": "ka",
+          "say": "カ",
+          "hint": {
+            "ru": "«ka», как か",
+            "en": "ka, like か",
+            "zh": "ka，同 か",
+            "uz": "ka = か",
+            "tg": "ka = か"
+          },
+          "img": {
+            "ru": "か без точки-капли.",
+            "en": "か without the drop.",
+            "zh": "去掉一点的 か。",
+            "uz": "Nuqtasiz か",
+            "tg": "か бе нуқта"
+          },
+          "ex": "カナダ",
+          "exRom": "Kanada",
+          "exTr": {
+            "ru": "Канада",
+            "en": "Canada",
+            "zh": "加拿大",
+            "uz": "Kanada",
+            "tg": "Канада"
+          }
+        },
+        {
+          "ch": "キ",
+          "rom": "ki",
+          "say": "キ",
+          "hint": {
+            "ru": "«ki», как き",
+            "en": "ki, like き",
+            "zh": "ki，同 き",
+            "uz": "ki = き",
+            "tg": "ki = き"
+          },
+          "img": {
+            "ru": "き без нижней петли.",
+            "en": "き without the bottom loop.",
+            "zh": "去掉下面的 き。",
+            "uz": "Pastki qismsiz き",
+            "tg": "き бе қисми поён"
+          },
+          "ex": "キス",
+          "exRom": "kisu",
+          "exTr": {
+            "ru": "поцелуй",
+            "en": "kiss",
+            "zh": "吻",
+            "uz": "oʻpich",
+            "tg": "бӯса"
+          }
+        },
+        {
+          "ch": "ク",
+          "rom": "ku",
+          "say": "ク",
+          "hint": {
+            "ru": "«ku», как く",
+            "en": "ku, like く",
+            "zh": "ku，同 く",
+            "uz": "ku = く",
+            "tg": "ku = く"
+          },
+          "img": {
+            "ru": "Крыша с наклоном — как く с козырьком.",
+            "en": "A slanted roof, like く with a visor.",
+            "zh": "像带帽檐的 く。",
+            "uz": "Soyabonli く",
+            "tg": "く бо соябон"
+          },
+          "ex": "タクシー",
+          "exRom": "takushī",
+          "exTr": {
+            "ru": "такси",
+            "en": "taxi",
+            "zh": "出租车",
+            "uz": "taksi",
+            "tg": "таксӣ"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "ケ",
+          "rom": "ke",
+          "say": "ケ",
+          "hint": {
+            "ru": "«ke», как け",
+            "en": "ke, like け",
+            "zh": "ke，同 け",
+            "uz": "ke = け",
+            "tg": "ke = け"
+          },
+          "img": {
+            "ru": "Буква K, наклонённая влево.",
+            "en": "A K tilted to the left.",
+            "zh": "向左倾斜的 K。",
+            "uz": "Chapga egilgan K",
+            "tg": "K-и ба чап хамида"
+          },
+          "ex": "ケーキ",
+          "exRom": "kēki",
+          "exTr": {
+            "ru": "торт",
+            "en": "cake",
+            "zh": "蛋糕",
+            "uz": "tort",
+            "tg": "торт"
+          }
+        },
+        {
+          "ch": "コ",
+          "rom": "ko",
+          "say": "コ",
+          "hint": {
+            "ru": "«ko», как こ",
+            "en": "ko, like こ",
+            "zh": "ko，同 こ",
+            "uz": "ko = こ",
+            "tg": "ko = こ"
+          },
+          "img": {
+            "ru": "Две черты こ, соединённые справа.",
+            "en": "The two lines of こ joined on the right.",
+            "zh": "把 こ 的两横在右边连起来。",
+            "uz": "Oʻngda ulangan こ",
+            "tg": "こ-и пайваст"
+          },
+          "ex": "ココア",
+          "exRom": "kokoa",
+          "exTr": {
+            "ru": "какао",
+            "en": "cocoa",
+            "zh": "可可",
+            "uz": "kakao",
+            "tg": "какао"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Осторожно: シ (ши) и ツ (цу) похожи. У シ чёрточки слева и штрих идёт снизу вверх; у ツ чёрточки сверху и штрих сверху вниз.",
+        "en": "Careful: シ (shi) and ツ (tsu) look alike. シ has its dashes on the left and the long stroke goes up; ツ has its dashes on top and the stroke goes down.",
+        "zh": "注意：シ（shi）和 ツ（tsu）很像。シ 的两点在左边，长笔从下往上；ツ 的两点在上面，长笔从上往下。",
+        "uz": "シ va ツ oʻxshash: シ — nuqtalar chapda, ツ — tepada",
+        "tg": "シ ва ツ монанданд: シ — нуқтаҳо чап, ツ — боло"
+      },
+      "items": [
+        {
+          "ch": "サ",
+          "rom": "sa",
+          "say": "サ",
+          "hint": {
+            "ru": "«sa», как さ",
+            "en": "sa, like さ",
+            "zh": "sa，同 さ",
+            "uz": "sa = さ",
+            "tg": "sa = さ"
+          },
+          "img": {
+            "ru": "Две вертикали и перекладина.",
+            "en": "Two verticals and a crossbar.",
+            "zh": "两竖一横。",
+            "uz": "Ikki tik va koʻndalang",
+            "tg": "Ду амудӣ ва арзӣ"
+          },
+          "ex": "サラダ",
+          "exRom": "sarada",
+          "exTr": {
+            "ru": "салат",
+            "en": "salad",
+            "zh": "沙拉",
+            "uz": "salat",
+            "tg": "салат"
+          }
+        },
+        {
+          "ch": "シ",
+          "rom": "shi",
+          "say": "シ",
+          "hint": {
+            "ru": "«shi», как し",
+            "en": "shi, like し",
+            "zh": "shi，同 し",
+            "uz": "shi = し",
+            "tg": "shi = し"
+          },
+          "img": {
+            "ru": "Улыбка с двумя глазками слева: штрих снизу вверх.",
+            "en": "A smile with two eyes on the left; the stroke goes up.",
+            "zh": "左边两点加一笔从下往上，像笑脸。",
+            "uz": "Chapda ikki nuqta, chiziq pastdan yuqoriga",
+            "tg": "Ду нуқта чап, хат аз поён ба боло"
+          },
+          "ex": "シャツ",
+          "exRom": "shatsu",
+          "exTr": {
+            "ru": "рубашка",
+            "en": "shirt",
+            "zh": "衬衫",
+            "uz": "koʻylak",
+            "tg": "курта"
+          }
+        },
+        {
+          "ch": "ス",
+          "rom": "su",
+          "say": "ス",
+          "hint": {
+            "ru": "«su», как す",
+            "en": "su, like す",
+            "zh": "su，同 す",
+            "uz": "su = す",
+            "tg": "su = す"
+          },
+          "img": {
+            "ru": "Человек на лыжах.",
+            "en": "A person skiing.",
+            "zh": "滑雪的人。",
+            "uz": "Changʻichi",
+            "tg": "Лижарон"
+          },
+          "ex": "スイス",
+          "exRom": "Suisu",
+          "exTr": {
+            "ru": "Швейцария",
+            "en": "Switzerland",
+            "zh": "瑞士",
+            "uz": "Shveytsariya",
+            "tg": "Швейтсария"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "セ",
+          "rom": "se",
+          "say": "セ",
+          "hint": {
+            "ru": "«se», как せ",
+            "en": "se, like せ",
+            "zh": "se，同 せ",
+            "uz": "se = せ",
+            "tg": "se = せ"
+          },
+          "img": {
+            "ru": "Почти как せ.",
+            "en": "Almost like せ.",
+            "zh": "几乎和 せ 一样。",
+            "uz": "せ ga oʻxshaydi",
+            "tg": "Ба せ монанд"
+          },
+          "ex": "セーター",
+          "exRom": "sētā",
+          "exTr": {
+            "ru": "свитер",
+            "en": "sweater",
+            "zh": "毛衣",
+            "uz": "sviter",
+            "tg": "свитер"
+          }
+        },
+        {
+          "ch": "ソ",
+          "rom": "so",
+          "say": "ソ",
+          "hint": {
+            "ru": "«so», как そ",
+            "en": "so, like そ",
+            "zh": "so，同 そ",
+            "uz": "so = そ",
+            "tg": "so = そ"
+          },
+          "img": {
+            "ru": "Две чёрточки сверху, штрих вниз — не путать с ン (урок 0.6).",
+            "en": "Two dashes on top and a stroke down; don’t confuse it with ン (lesson 0.6).",
+            "zh": "上面两点、一笔向下；别和 ン（0.6 课）搞混。",
+            "uz": "ン bilan adashtirmang",
+            "tg": "Бо ン омехта накунед"
+          },
+          "ex": "ソファ",
+          "exRom": "sofa",
+          "exTr": {
+            "ru": "диван",
+            "en": "sofa",
+            "zh": "沙发",
+            "uz": "divan",
+            "tg": "диван"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд タ: チ — «чи», ツ — «цу», как в хирагане.",
+        "en": "The タ row: チ is chi, ツ is tsu, as in hiragana.",
+        "zh": "タ 行：チ 读 chi，ツ 读 tsu，和平假名一样。",
+        "uz": "チ — chi, ツ — tsu",
+        "tg": "チ — чи, ツ — цу"
+      },
+      "items": [
+        {
+          "ch": "タ",
+          "rom": "ta",
+          "say": "タ",
+          "hint": {
+            "ru": "«ta», как た",
+            "en": "ta, like た",
+            "zh": "ta，同 た",
+            "uz": "ta = た",
+            "tg": "ta = た"
+          },
+          "img": {
+            "ru": "Как ク с чёрточкой внутри.",
+            "en": "Like ク with a dash inside.",
+            "zh": "像 ク 里面加一点。",
+            "uz": "Ichida chiziqli ク",
+            "tg": "ク бо хатча дар дарун"
+          },
+          "ex": "タイ",
+          "exRom": "Tai",
+          "exTr": {
+            "ru": "Таиланд",
+            "en": "Thailand",
+            "zh": "泰国",
+            "uz": "Tailand",
+            "tg": "Таиланд"
+          }
+        },
+        {
+          "ch": "チ",
+          "rom": "chi",
+          "say": "チ",
+          "hint": {
+            "ru": "«chi», как ち",
+            "en": "chi, like ち",
+            "zh": "chi，同 ち",
+            "uz": "chi = ち",
+            "tg": "chi = ち"
+          },
+          "img": {
+            "ru": "Перекладина и крестик: «чи-рк».",
+            "en": "A bar and a cross.",
+            "zh": "一横加一个十字。",
+            "uz": "Koʻndalang va xoch",
+            "tg": "Хат ва салиб"
+          },
+          "ex": "チーズ",
+          "exRom": "chīzu",
+          "exTr": {
+            "ru": "сыр",
+            "en": "cheese",
+            "zh": "奶酪",
+            "uz": "pishloq",
+            "tg": "панир"
+          }
+        },
+        {
+          "ch": "ツ",
+          "rom": "tsu",
+          "say": "ツ",
+          "hint": {
+            "ru": "«tsu», как つ",
+            "en": "tsu, like つ",
+            "zh": "tsu，同 つ",
+            "uz": "tsu = つ",
+            "tg": "tsu = つ"
+          },
+          "img": {
+            "ru": "Три капли падают сверху вниз.",
+            "en": "Three drops falling down.",
+            "zh": "三滴水从上往下落。",
+            "uz": "Tepadan uchta tomchi",
+            "tg": "Се қатра аз боло"
+          },
+          "ex": "ツアー",
+          "exRom": "tsuā",
+          "exTr": {
+            "ru": "тур, экскурсия",
+            "en": "tour",
+            "zh": "旅游团",
+            "uz": "tur",
+            "tg": "саёҳат"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "テ",
+          "rom": "te",
+          "say": "テ",
+          "hint": {
+            "ru": "«te», как て",
+            "en": "te, like て",
+            "zh": "te，同 て",
+            "uz": "te = て",
+            "tg": "te = て"
+          },
+          "img": {
+            "ru": "Телевизионная антенна.",
+            "en": "A TV antenna.",
+            "zh": "一根电视天线。",
+            "uz": "Antenna",
+            "tg": "Антенна"
+          },
+          "ex": "テニス",
+          "exRom": "tenisu",
+          "exTr": {
+            "ru": "теннис",
+            "en": "tennis",
+            "zh": "网球",
+            "uz": "tennis",
+            "tg": "теннис"
+          }
+        },
+        {
+          "ch": "ト",
+          "rom": "to",
+          "say": "ト",
+          "hint": {
+            "ru": "«to», как と",
+            "en": "to, like と",
+            "zh": "to，同 と",
+            "uz": "to = と",
+            "tg": "to = と"
+          },
+          "img": {
+            "ru": "Тотем: столб и веточка.",
+            "en": "A totem pole with a twig.",
+            "zh": "一根柱子加一根小枝。",
+            "uz": "Ustun va novda",
+            "tg": "Сутун ва навда"
+          },
+          "ex": "トマト",
+          "exRom": "tomato",
+          "exTr": {
+            "ru": "помидор",
+            "en": "tomato",
+            "zh": "西红柿",
+            "uz": "pomidor",
+            "tg": "помидор"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд ナ: простые знаки, ニ — как два мазка.",
+        "en": "The ナ row: simple signs; ニ is just two strokes.",
+        "zh": "ナ 行：字形简单，ニ 就是两横。",
+        "uz": "ナ qatori: oddiy belgilar",
+        "tg": "Қатори ナ: аломатҳои содда"
+      },
+      "items": [
+        {
+          "ch": "ナ",
+          "rom": "na",
+          "say": "ナ",
+          "hint": {
+            "ru": "«na», как な",
+            "en": "na, like な",
+            "zh": "na，同 な",
+            "uz": "na = な",
+            "tg": "na = な"
+          },
+          "img": {
+            "ru": "Крест с наклоном: «на-искосок».",
+            "en": "A slanted cross.",
+            "zh": "一个斜十字。",
+            "uz": "Qiya xoch",
+            "tg": "Салиби каҷ"
+          },
+          "ex": "バナナ",
+          "exRom": "banana",
+          "exTr": {
+            "ru": "банан",
+            "en": "banana",
+            "zh": "香蕉",
+            "uz": "banan",
+            "tg": "банан"
+          }
+        },
+        {
+          "ch": "ニ",
+          "rom": "ni",
+          "say": "ニ",
+          "hint": {
+            "ru": "«ni», как に",
+            "en": "ni, like に",
+            "zh": "ni，同 に",
+            "uz": "ni = に",
+            "tg": "ni = に"
+          },
+          "img": {
+            "ru": "Две черты — «ни» как «2» (に).",
+            "en": "Two lines, like the “2” in に.",
+            "zh": "两横，像 に 的右边。",
+            "uz": "Ikki chiziq",
+            "tg": "Ду хат"
+          },
+          "ex": "テニス",
+          "exRom": "tenisu",
+          "exTr": {
+            "ru": "теннис",
+            "en": "tennis",
+            "zh": "网球",
+            "uz": "tennis",
+            "tg": "теннис"
+          }
+        },
+        {
+          "ch": "ヌ",
+          "rom": "nu",
+          "say": "ヌ",
+          "hint": {
+            "ru": "«nu», как ぬ",
+            "en": "nu, like ぬ",
+            "zh": "nu，同 ぬ",
+            "uz": "nu = ぬ",
+            "tg": "nu = ぬ"
+          },
+          "img": {
+            "ru": "Палочки для еды над лапшой.",
+            "en": "Chopsticks over noodles.",
+            "zh": "筷子夹面条。",
+            "uz": "Choʻplar",
+            "tg": "Чӯбчаҳо"
+          },
+          "ex": "カヌー",
+          "exRom": "kanū",
+          "exTr": {
+            "ru": "каноэ",
+            "en": "canoe",
+            "zh": "独木舟",
+            "uz": "kanoe",
+            "tg": "қаиқ"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "ネ",
+          "rom": "ne",
+          "say": "ネ",
+          "hint": {
+            "ru": "«ne», как ね",
+            "en": "ne, like ね",
+            "zh": "ne，同 ね",
+            "uz": "ne = ね",
+            "tg": "ne = ね"
+          },
+          "img": {
+            "ru": "Крестик с ножкой: «нэ-т».",
+            "en": "A cross on a stand.",
+            "zh": "像个十字架带脚。",
+            "uz": "Oyoqli xoch",
+            "tg": "Салиби поядор"
+          },
+          "ex": "ネクタイ",
+          "exRom": "nekutai",
+          "exTr": {
+            "ru": "галстук",
+            "en": "necktie",
+            "zh": "领带",
+            "uz": "galstuk",
+            "tg": "галстук"
+          }
+        },
+        {
+          "ch": "ノ",
+          "rom": "no",
+          "say": "ノ",
+          "hint": {
+            "ru": "«no», как の",
+            "en": "no, like の",
+            "zh": "no，同 の",
+            "uz": "no = の",
+            "tg": "no = の"
+          },
+          "img": {
+            "ru": "Одна косая черта — половинка の.",
+            "en": "One slash: half of の.",
+            "zh": "一撇，就是半个 の。",
+            "uz": "Bitta qiya chiziq",
+            "tg": "Як хати каҷ"
+          },
+          "ex": "ノート",
+          "exRom": "nōto",
+          "exTr": {
+            "ru": "тетрадь",
+            "en": "notebook",
+            "zh": "笔记本",
+            "uz": "daftar",
+            "tg": "дафтар"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Зачем вторая азбука",
+          "en": "Why a second syllabary",
+          "zh": "为什么还要一套假名",
+          "uz": "Ikkinchi alifbo nima uchun",
+          "tg": "Алифбои дуюм барои чӣ"
+        },
+        "body": {
+          "ru": "Звуки катаканы те же, что у хираганы: ア = あ, カ = か, ガ = が. Меняется только вид. Катаканой пишут <b>заимствованные слова</b> (テニス — теннис), <b>иностранные имена и страны</b> (カナダ), а ещё названия фирм и выделенные слова, как курсив у нас. Японский текст обычно смешанный: хирагана, катакана и кандзи в одной фразе.",
+          "en": "Katakana sounds are the same as hiragana: ア = あ, カ = か, ガ = が. Only the shape changes. Katakana is used for <b>loanwords</b> (テニス tennis), <b>foreign names and countries</b> (カナダ), brand names and emphasis, a bit like italics. Real Japanese text mixes hiragana, katakana and kanji in one sentence.",
+          "zh": "片假名的读音和平假名一样：ア = あ，カ = か，ガ = が，只是字形不同。片假名用来写<b>外来词</b>（テニス 网球）、<b>外国人名和国名</b>（カナダ），还有公司名和需要强调的词，有点像斜体。日语句子通常混用平假名、片假名和汉字。",
+          "uz": "Katakana tovushlari hiraganadek: ア = あ. Chet soʻzlar (テニス), ismlar va davlatlar (カナダ) uchun.",
+          "tg": "Садоҳои катакана мисли ҳирагана: ア = あ. Барои калимаҳои хориҷӣ (テニス), номҳо ва кишварҳо (カナダ)."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Похожие пары: シ/ツ и ソ/ン",
+          "en": "Look-alikes: シ/ツ and ソ/ン",
+          "zh": "容易混淆：シ/ツ、ソ/ン",
+          "uz": "Oʻxshash juftlar: シ/ツ, ソ/ン",
+          "tg": "Ҷуфтҳои монанд: シ/ツ, ソ/ン"
+        },
+        "body": {
+          "ru": "<b>シ</b> «ши»: две чёрточки <b>слева</b>, длинный штрих пишется снизу вверх. <b>ツ</b> «цу»: чёрточки <b>сверху</b>, штрих сверху вниз. С парой <b>ソ</b> «со» и <b>ン</b> «н» то же правило (ン будет в уроке 0.6). Подсказка: у シ и ン «лицо смотрит» вбок, у ツ и ソ — вниз.",
+          "en": "<b>シ</b> shi: two dashes <b>on the left</b>, the long stroke written upwards. <b>ツ</b> tsu: dashes <b>on top</b>, stroke written downwards. The same rule holds for <b>ソ</b> so and <b>ン</b> n (ン comes in lesson 0.6). Tip: シ and ン “look sideways”, ツ and ソ “look down”.",
+          "zh": "<b>シ</b>（shi）：两点在<b>左边</b>，长笔从下往上写。<b>ツ</b>（tsu）：两点在<b>上面</b>，长笔从上往下写。<b>ソ</b>（so）和 <b>ン</b>（n）也一样（ン 在 0.6 课）。提示：シ、ン“脸朝侧面”，ツ、ソ“脸朝下”。",
+          "uz": "<b>シ</b>: nuqtalar chapda, chiziq yuqoriga. <b>ツ</b>: nuqtalar tepada, chiziq pastga. ソ/ン — xuddi shunday.",
+          "tg": "<b>シ</b>: нуқтаҳо чап, хат ба боло. <b>ツ</b>: нуқтаҳо боло, хат ба поён. ソ/ン — ҳамин тавр."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Как японский переделывает слова",
+          "en": "How Japanese reshapes loanwords",
+          "zh": "日语怎样改造外来词",
+          "uz": "Yapon tili soʻzlarni qanday oʻzgartiradi",
+          "tg": "Японӣ калимаҳоро чӣ тавр тағйир медиҳад"
+        },
+        "body": {
+          "ru": "В японском почти каждый согласный идёт с гласным, поэтому чужие слова «обрастают» гласными: test → テスト «тэ-су-то», desk → デスク «дэ-су-ку». Двойные согласные пишутся через маленькое ッ: net → ネット. Если узнали слово по звучанию — вы уже его знаете.",
+          "en": "In Japanese almost every consonant comes with a vowel, so foreign words gain vowels: test → テスト “te-su-to”, desk → デスク “de-su-ku”. Double consonants use a small ッ: net → ネット. If you recognise a word by its sound, you already know it.",
+          "zh": "日语里几乎每个辅音后面都跟元音，所以外来词会“长出”元音：test → テスト te-su-to，desk → デスク de-su-ku。促音用小写 ッ：net → ネット。听出了原词，你就已经会了。",
+          "uz": "Chet soʻzlarga unli qoʻshiladi: test → テスト. Qoʻsh undosh — ッ: net → ネット.",
+          "tg": "Ба калимаҳои хориҷӣ садонок илова мешавад: test → テスト. Ҳамсадои дугона — ッ: net → ネット."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "ア イ ウ エ オ",
+        "rom": "a i u e o",
+        "tr": {
+          "ru": "гласные катаканой",
+          "en": "the vowels in katakana",
+          "zh": "片假名的元音",
+          "uz": "katakana unlilari",
+          "tg": "садонокҳои катакана"
+        }
+      },
+      {
+        "ko": "カ キ ク ケ コ · サ シ ス セ ソ",
+        "rom": "ka ki ku ke ko · sa shi su se so",
+        "tr": {
+          "ru": "ряды カ и サ",
+          "en": "the カ and サ rows",
+          "zh": "カ 行和 サ 行",
+          "uz": "カ va サ",
+          "tg": "カ ва サ"
+        }
+      },
+      {
+        "ko": "タ チ ツ テ ト · ナ ニ ヌ ネ ノ",
+        "rom": "ta chi tsu te to · na ni nu ne no",
+        "tr": {
+          "ru": "ряды タ и ナ",
+          "en": "the タ and ナ rows",
+          "zh": "タ 行和 ナ 行",
+          "uz": "タ va ナ",
+          "tg": "タ ва ナ"
+        }
+      },
+      {
+        "ko": "シ · ツ",
+        "rom": "shi · tsu",
+        "tr": {
+          "ru": "не путать!",
+          "en": "don’t mix them up!",
+          "zh": "别搞混！",
+          "uz": "adashtirmang!",
+          "tg": "омехта накунед!"
+        }
+      },
+      {
+        "ko": "テスト · デスク · ネット",
+        "rom": "tesuto · desuku · netto",
+        "tr": {
+          "ru": "test, desk, net",
+          "en": "test, desk, net",
+          "zh": "test、desk、net",
+          "uz": "test, desk, net",
+          "tg": "test, desk, net"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "カ__ダ",
+        "options": [
+          "ナ",
+          "ノ",
+          "ネ"
+        ],
+        "answer": "ナ",
+        "why": {
+          "ru": "カナダ — Канада",
+          "en": "カナダ “Canada”",
+          "zh": "カナダ“加拿大”",
+          "uz": "カナダ — Kanada",
+          "tg": "カナダ — Канада"
+        },
+        "hint": {
+          "ru": "Канада · Kanada",
+          "en": "Canada",
+          "zh": "加拿大",
+          "uz": "Kanada",
+          "tg": "Канада"
+        }
+      },
+      {
+        "question": "テ__ス",
+        "options": [
+          "ニ",
+          "ネ",
+          "ヌ"
+        ],
+        "answer": "ニ",
+        "why": {
+          "ru": "テニス — теннис",
+          "en": "テニス “tennis”",
+          "zh": "テニス“网球”",
+          "uz": "テニス — tennis",
+          "tg": "テニス — теннис"
+        },
+        "hint": {
+          "ru": "теннис · tenisu",
+          "en": "tennis",
+          "zh": "网球",
+          "uz": "tennis",
+          "tg": "теннис"
+        }
+      },
+      {
+        "question": "ス__ス",
+        "options": [
+          "イ",
+          "エ",
+          "ア"
+        ],
+        "answer": "イ",
+        "why": {
+          "ru": "スイス — Швейцария",
+          "en": "スイス “Switzerland”",
+          "zh": "スイス“瑞士”",
+          "uz": "スイス",
+          "tg": "スイス"
+        },
+        "hint": {
+          "ru": "Швейцария · Suisu",
+          "en": "Switzerland",
+          "zh": "瑞士",
+          "uz": "Shveytsariya",
+          "tg": "Швейтсария"
+        }
+      },
+      {
+        "question": "ネ__ト",
+        "options": [
+          "ッ",
+          "ツ",
+          "シ"
+        ],
+        "answer": "ッ",
+        "why": {
+          "ru": "ネット: маленькое ッ = двойное «т»",
+          "en": "ネット: small ッ = double t",
+          "zh": "ネット：小写 ッ = 双写 t",
+          "uz": "ネット — ッ",
+          "tg": "ネット — ッ"
+        },
+        "hint": {
+          "ru": "интернет · netto",
+          "en": "net · netto",
+          "zh": "网络 · netto",
+          "uz": "internet",
+          "tg": "интернет"
+        }
+      },
+      {
+        "question": "__ア",
+        "options": [
+          "ド",
+          "ト",
+          "ソ"
+        ],
+        "answer": "ド",
+        "why": {
+          "ru": "ドア — дверь: ト + ゛",
+          "en": "ドア “door”: ト + ゛",
+          "zh": "ドア“门”：ト 加 ゛",
+          "uz": "ドア — eshik",
+          "tg": "ドア — дар"
+        },
+        "hint": {
+          "ru": "дверь · doa",
+          "en": "door · doa",
+          "zh": "门 · doa",
+          "uz": "eshik",
+          "tg": "дар"
+        }
+      },
+      {
+        "question": "__クタイ",
+        "options": [
+          "ネ",
+          "ヌ",
+          "ナ"
+        ],
+        "answer": "ネ",
+        "why": {
+          "ru": "ネクタイ — галстук",
+          "en": "ネクタイ “necktie”",
+          "zh": "ネクタイ“领带”",
+          "uz": "ネクタイ",
+          "tg": "ネクタイ"
+        },
+        "hint": {
+          "ru": "галстук · nekutai",
+          "en": "necktie",
+          "zh": "领带",
+          "uz": "galstuk",
+          "tg": "галстук"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "カナダ の ガイド",
+      "rom": "Kanada no gaido",
+      "tr": {
+        "ru": "гид из Канады",
+        "en": "a guide from Canada",
+        "zh": "加拿大的导游",
+        "uz": "Kanadalik gid",
+        "tg": "роҳбалади Канада"
+      }
+    },
+    {
+      "ko": "スイス と タイ",
+      "rom": "Suisu to Tai",
+      "tr": {
+        "ru": "Швейцария и Таиланд",
+        "en": "Switzerland and Thailand",
+        "zh": "瑞士和泰国",
+        "uz": "Shveytsariya va Tailand",
+        "tg": "Швейтсария ва Таиланд"
+      }
+    },
+    {
+      "ko": "テニス の テスト",
+      "rom": "tenisu no tesuto",
+      "tr": {
+        "ru": "экзамен по теннису",
+        "en": "a tennis test",
+        "zh": "网球测验",
+        "uz": "tennis testi",
+        "tg": "санҷиши теннис"
+      }
+    },
+    {
+      "ko": "アイス、おいしい！",
+      "rom": "Aisu, oishii!",
+      "tr": {
+        "ru": "Мороженое — вкусно!",
+        "en": "Ice cream — yum!",
+        "zh": "冰淇淋，好吃！",
+        "uz": "Muzqaymoq mazali!",
+        "tg": "Яхмос болаззат!"
+      }
+    },
+    {
+      "ko": "ドア の サイズ",
+      "rom": "doa no saizu",
+      "tr": {
+        "ru": "размер двери",
+        "en": "the size of the door",
+        "zh": "门的尺寸",
+        "uz": "eshik oʻlchami",
+        "tg": "андозаи дар"
+      }
+    },
+    {
+      "ko": "トマト と キウイ の サラダ",
+      "rom": "tomato to kiui no sarada",
+      "tr": {
+        "ru": "салат из помидоров и киви",
+        "en": "a tomato and kiwi salad",
+        "zh": "西红柿和猕猴桃沙拉",
+        "uz": "pomidor va kivi salati",
+        "tg": "салати помидор ва киви"
+      }
+    },
+    {
+      "ko": "カタカナ、むずかしい？",
+      "rom": "Katakana, muzukashii?",
+      "tr": {
+        "ru": "Катакана — сложно?",
+        "en": "Is katakana hard?",
+        "zh": "片假名难吗？",
+        "uz": "Katakana qiyinmi?",
+        "tg": "Катакана душвор аст?"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "R",
+        "ko": "エミリーさん は どこ から？",
+        "rom": "Emirī-san wa doko kara?",
+        "tr": {
+          "ru": "Эмили, ты откуда?",
+          "en": "Emily, where are you from?",
+          "zh": "艾米莉，你是哪里人？",
+          "uz": "Emili, qayerdansiz?",
+          "tg": "Эмилӣ, аз куҷоӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "カナダ から です。",
+        "rom": "Kanada kara desu.",
+        "tr": {
+          "ru": "Из Канады.",
+          "en": "From Canada.",
+          "zh": "我来自加拿大。",
+          "uz": "Kanadadanman.",
+          "tg": "Аз Канада."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "カナダ！ スキー？",
+        "rom": "Kanada! Sukī?",
+        "tr": {
+          "ru": "Канада! Лыжи?",
+          "en": "Canada! Skiing?",
+          "zh": "加拿大！滑雪？",
+          "uz": "Kanada! Changʻi?",
+          "tg": "Канада! Лижа?"
+        },
+        "note": {
+          "ru": "ー — знак долготы в катакане, урок 0.6.",
+          "en": "ー is the katakana long-vowel mark, lesson 0.6.",
+          "zh": "ー 是片假名的长音符号，0.6 课学。",
+          "uz": "ー — 0.6-dars",
+          "tg": "ー — дарси 0.6"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい、スキー と テニス が すき です。",
+        "rom": "Hai, sukī to tenisu ga suki desu.",
+        "tr": {
+          "ru": "Да, люблю лыжи и теннис.",
+          "en": "Yes, I like skiing and tennis.",
+          "zh": "是的，我喜欢滑雪和网球。",
+          "uz": "Ha, changʻi va tennisni yaxshi koʻraman.",
+          "tg": "Ҳа, лижа ва теннисро дӯст медорам."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "ぼく は テニス、へた です。",
+        "rom": "Boku wa tenisu, heta desu.",
+        "tr": {
+          "ru": "А я в теннис играю плохо.",
+          "en": "I’m bad at tennis.",
+          "zh": "我网球打得很差。",
+          "uz": "Men tennisni yomon oʻynayman.",
+          "tg": "Ман теннисро бад бозӣ мекунам."
+        },
+        "note": {
+          "ru": "ぼく — «я» в мужской речи.",
+          "en": "ぼく is a male “I”.",
+          "zh": "ぼく 是男性的“我”。",
+          "uz": "ぼく — erkaklar «men»i",
+          "tg": "ぼく — «ман»-и мардона"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "じゃあ、いっしょ に テニス！",
+        "rom": "Jā, issho ni tenisu!",
+        "tr": {
+          "ru": "Тогда давай играть вместе!",
+          "en": "Then let’s play together!",
+          "zh": "那我们一起打网球吧！",
+          "uz": "Unda birga tennis!",
+          "tg": "Пас якҷоя теннис!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "ドキドキ",
+    "fact": {
+      "ru": "Катаканой пишут и звуки: ドキドキ — сердце колотится, ワクワク — радостное ожидание, ペコペコ — очень хочется есть. Таких слов в японском тысячи, ими полна любая манга.",
+      "en": "Katakana also writes sounds: ドキドキ is a pounding heart, ワクワク excited anticipation, ペコペコ being starving. Japanese has thousands of these words, and every manga is full of them.",
+      "zh": "片假名也用来写拟声拟态词：ドキドキ 心怦怦跳，ワクワク 兴奋期待，ペコペコ 饿得不行。日语里这样的词有好几千，漫画里到处都是。",
+      "uz": "Katakana tovushlarni ham yozadi: ドキドキ — yurak urishi.",
+      "tg": "Катакана садоҳоро ҳам менависад: ドキドキ — тапиши дил."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Прочитайте вслух все 18 слов и угадайте, из какого языка каждое. Напишите катаканой 5 стран.",
+      "en": "Read all 18 words aloud and guess which language each comes from. Write 5 countries in katakana.",
+      "zh": "大声读18个词，猜猜每个词来自哪种语言。用片假名写5个国名。",
+      "uz": "18 soʻzni oʻqing, 5 davlat yozing.",
+      "tg": "18 калимаро хонед, 5 кишвар нависед."
+    },
+    "summary": [
+      {
+        "ru": "Читаю катакану ア–ノ",
+        "en": "I can read katakana ア–ノ",
+        "zh": "会读片假名 ア–ノ",
+        "uz": "ア–ノ ni oʻqiyman",
+        "tg": "ア–ノ-ро мехонам"
+      },
+      {
+        "ru": "Отличаю シ от ツ",
+        "en": "I can tell シ from ツ",
+        "zh": "能分清 シ 和 ツ",
+        "uz": "シ va ツ ni farqlayman",
+        "tg": "シ ва ツ-ро фарқ мекунам"
+      },
+      {
+        "ru": "Узнаю заимствованные слова: テニス, テスト, ネット",
+        "en": "I recognise loanwords: テニス, テスト, ネット",
+        "zh": "认得外来词：テニス、テスト、ネット",
+        "uz": "Chet soʻzlarni taniyman",
+        "tg": "Калимаҳои хориҷиро мешиносам"
+      },
+      {
+        "ru": "Говорю: ○○ から です",
+        "en": "I can say: ○○ から です",
+        "zh": "会说：○○ から です",
+        "uz": "○○ から です deyman",
+        "tg": "○○ から です мегӯям"
+      }
+    ]
+  }
+}

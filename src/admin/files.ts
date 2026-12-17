@@ -9,7 +9,7 @@ import { Form } from './form';
 import { emptyLoc, type Field } from './schema';
 import { listDir, commitFiles, blobSha, MAIN, type DirEntry } from './github';
 import { esc, ask, toast, plural } from './ui';
-import { LANGS, LANG_LABEL, PATHS, summary } from './data';
+import { LANGS, LANG_LABEL, PATHS, COURSE, summary } from './data';
 
 type Head = (t: string, crumb?: string, actions?: string) => string;
 const fmt = (d: any) => JSON.stringify(d, null, 2) + '\n';
@@ -303,7 +303,7 @@ const COURSE_FIELDS: Field[] = [
 ];
 export function openCourse(host: HTMLElement, reopen: () => void) {
   return openJsonForm(host, {
-    name: 'korean-course', path: 'src/data/korean/course.json', title: 'Корейский', what: 'темы курса', fields: COURSE_FIELDS, langs: true, reopen,
+    name: `${COURSE}-course`, path: PATHS.course, title: COURSE === 'japanese' ? 'Японский' : 'Корейский', what: 'темы курса', fields: COURSE_FIELDS, langs: true, reopen,
     check: (d) => ((d.topics || []).some((t: any) => t.status === 'ready' && !t.lesson) ? 'У темы со статусом «Готово» должен быть указан урок' : ''),
   });
 }

@@ -2,15 +2,17 @@
 import LessonShell from '../components/LessonShell.astro';
 import Step from '../components/Step.astro';
 import ShareStudio from '../components/ShareStudio.astro';
-import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { useT, ui, uiFor, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
-import { topicsFor, totalMinutes, type Lesson } from '../lib/data';
+import { getCourse, totalMinutes, type Lesson, type CourseId } from '../lib/data';
 import { avatar } from '../lib/art';
 import { hzOf } from '../lib/hz';
 import en from '../i18n/en.json';
 
-interface Props { lang: Lang; lesson: Lesson; mode: 'via' | 'learn' }
-const { lang, mode } = Astro.props;
+interface Props { lang: Lang; lesson: Lesson; mode: 'via' | 'learn'; course?: CourseId }
+const { lang, mode, course = 'korean' } = Astro.props;
+const C = getCourse(course);
+const tag = C.lang.tag;
 const via = mode === 'via';
 // обычный курс: без иероглифов и пиньиня; разминку по звукам 漢字 убираем, если в уроке нет повторения прошлой темы
 const lesson: Lesson = via ? Astro.props.lesson : {
@@ -18,14 +20,15 @@ const lesson: Lesson = via ? Astro.props.lesson : {
   blocks: Astro.props.lesson.blocks.filter((b) => b.id !== 'warm' || (Astro.props.lesson as any).review),
   words: Astro.props.lesson.words.map(({ trad, simp, pinyin, warning, suffix, ...w }: any) => w),
 };
-// база адресов курса: /{lang}/via-chinese/korean/ или /{lang}/learn/korean/
-const base = (mode === 'via' ? 'via-chinese' : 'learn') + '/korean';
-const canonicalPath = `via-chinese/korean/${lesson.slug}`;
-const t = useT(lang);
+// база адресов курса: /{lang}/via-chinese/korean/ или /{lang}/learn/japanese/ …
+const base = C.base(mode);
+// у корейского основной адрес урока — «через китайский», у остальных курсов — обычный курс
+const canonicalPath = `${course === 'korean' ? C.base('via') : base}/${lesson.slug}`;
+const t = useT(lang, course);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
 // программа курса в этом режиме: следующий урок и номер прошлого (у блока 0 номера 0.1–0.6)
-const ready = topicsFor(mode).filter((x: any) => x.status === 'ready' && x.lesson);
+const ready = C.topicsFor(mode).filter((x: any) => x.status === 'ready' && x.lesson);
 const idx = ready.findIndex((x: any) => x.lesson === lesson.slug);
 const next = ready[idx + 1] as any;
 const prevN = idx > 0 ? (ready[idx - 1] as any).number : undefined;
@@ -39,14 +42,14 @@ const sp = lesson.dialogue.speakers;
 const pageTitle = A(lesson.title);
 // данные для интерактивных упражнений (клиентский скрипт)
 const payload = {
-  lang, locale: langInfo(lang).locale, ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
+  lang, locale: langInfo(lang).locale, ui: uiFor(lang, course),
   lesson, title: pageTitle, learn: !via,
 };
 const rv: any[] = (lesson as any).review || [];
 const steps = lesson.blocks.map((b) => ({ id: b.id, title: bTitle(b.id), minutes: b.minutes, optional: b.optional }));
 const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
 ---
-<LessonShell lang={lang} mode={mode} lessonId={lesson.id} title={pageTitle} subtitle={A(lesson.subtitle)} path={`${base}/${lesson.slug}`} canonical={canonicalPath} steps={steps} view={via ? ['py', 'rom', 'tr', 'hz', 'script', 'slow'] : ['rom', 'tr', 'slow']} nextUrl={nextUrl}>
+<LessonShell lang={lang} mode={mode} course={course} lessonId={lesson.id} title={pageTitle} subtitle={A(lesson.subtitle)} path={`${base}/${lesson.slug}`} canonical={canonicalPath} steps={steps} view={via ? ['py', 'rom', 'tr', 'hz', 'script', 'slow'] : ['rom', 'tr', 'slow']} nextUrl={nextUrl}>
   <script type="application/json" id="lesson-data" set:html={JSON.stringify(payload).replace(/</g, '\\u003c')} slot="head" />
     {/* ---------- 1. разминка ---------- */}
     {B.warm && <Step id="warm" intro={A(lesson.blockIntro.warm)}>
@@ -65,7 +68,7 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
         <div class="wlist" id="wlist">
           {lesson.words.map((w: any) => (
             <div class="wt" data-k={w.ko}>
-              <span class="k" lang="ko">{w.ko}</span>
+              <span class="k" lang={tag}>{w.ko}</span>
               <button class="say" data-act="say" data-t={w.ko} aria-label={w.ko} set:html={SPK} />
               <span class="h">{w.trad ? <Fragment set:html={hzOf(w)} /> : w.loan ? <span class="nat">{t('loan')}</span> : via ? <span class="nat">{t('native')}</span> : null}</span><span></span>
               <span class="s"><span class="rom">{w.rom}</span>{w.pinyin && <> · <span class="py">{w.pinyin}</span></>}</span>
@@ -113,7 +116,7 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
           <div class="sents">{g.examples.map((x: any, i: number) => (
             <div class="sn" data-k={x.ko} data-i={i}>
               <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
-              <div><div class="kl" lang="ko">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div></div>
+              <div><div class="kl" lang={tag}>{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div></div>
             </div>
           ))}</div>
         </div>
@@ -127,7 +130,7 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
       <div class="sents" id="txt">{lesson.text.map((x: any, i: number) => (
         <div class="sn" data-k={x.ko} data-i={i}>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
-          <div><div class="kl" lang="ko">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <div><div class="kl" lang={tag}>{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
         </div>
       ))}</div>
     </Step>
@@ -157,9 +160,9 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
       </div>
       <p class="sub" id="roleh" hidden style="color:var(--mute)">{t('role_h')}</p>
       <div class="sents" id="dlgl">{lesson.dialogue.lines.map((x: any, i: number) => (
-        <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
+        <div class={'sn' + (x.speaker === 'W' || x.speaker === 'E' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
           <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
-          <div><div class="kl" lang="ko" data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
+          <div><div class="kl" lang={tag} data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
         </div>
       ))}</div>
