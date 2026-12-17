@@ -272,6 +272,643 @@
       "ko": "복습",
       "lesson": "lesson-12",
       "kind": "review"
+    },
+    {
+      "number": 13,
+      "hz": "약속",
+      "status": "soon",
+      "title": {
+        "ru": "Договариваемся о встрече",
+        "en": "Making plans",
+        "zh": "约好见面",
+        "uz": "Uchrashuvga kelishish",
+        "tg": "Вохӯрӣ таъин кардан"
+      },
+      "ko": "약속",
+      "lesson": "lesson-13",
+      "track": "learn"
+    },
+    {
+      "number": 14,
+      "hz": "전화",
+      "status": "soon",
+      "title": {
+        "ru": "Звонки и сообщения",
+        "en": "Calls and messages",
+        "zh": "打电话和发信息",
+        "uz": "Qoʻngʻiroq va xabarlar",
+        "tg": "Занг ва паёмҳо"
+      },
+      "ko": "전화",
+      "lesson": "lesson-14",
+      "track": "learn"
+    },
+    {
+      "number": 15,
+      "hz": "집",
+      "status": "soon",
+      "title": {
+        "ru": "Дом и комната",
+        "en": "Home and my room",
+        "zh": "家和房间",
+        "uz": "Uy va xona",
+        "tg": "Хона ва ҳуҷра"
+      },
+      "ko": "집",
+      "lesson": "lesson-15",
+      "track": "learn"
+    },
+    {
+      "number": 16,
+      "hz": "옷",
+      "status": "soon",
+      "title": {
+        "ru": "Внешность и одежда",
+        "en": "Looks and clothes",
+        "zh": "外貌和衣服",
+        "uz": "Tashqi koʻrinish va kiyim",
+        "tg": "Намуди зоҳирӣ ва либос"
+      },
+      "ko": "옷",
+      "lesson": "lesson-16",
+      "track": "learn"
+    },
+    {
+      "number": 17,
+      "hz": "비교",
+      "status": "soon",
+      "title": {
+        "ru": "Друзья и сравнение",
+        "en": "Friends and comparisons",
+        "zh": "朋友和比较",
+        "uz": "Doʻstlar va taqqoslash",
+        "tg": "Дӯстон ва муқоиса"
+      },
+      "ko": "비교",
+      "lesson": "lesson-17",
+      "track": "learn"
+    },
+    {
+      "number": 18,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 3",
+        "en": "Unit 3 review",
+        "zh": "第三单元总复习",
+        "uz": "3-blok xulosasi",
+        "tg": "Хулосаи блоки 3"
+      },
+      "ko": "복습",
+      "lesson": "lesson-18",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 19,
+      "hz": "학교",
+      "status": "soon",
+      "title": {
+        "ru": "Учёба и экзамены",
+        "en": "School and exams",
+        "zh": "学习和考试",
+        "uz": "Oʻqish va imtihonlar",
+        "tg": "Таҳсил ва имтиҳон"
+      },
+      "ko": "학교",
+      "lesson": "lesson-19",
+      "track": "learn"
+    },
+    {
+      "number": 20,
+      "hz": "규칙",
+      "status": "soon",
+      "title": {
+        "ru": "Можно и нельзя",
+        "en": "Rules: allowed and not allowed",
+        "zh": "可以和不可以",
+        "uz": "Mumkin va mumkin emas",
+        "tg": "Мумкин ва мумкин нест"
+      },
+      "ko": "규칙",
+      "lesson": "lesson-20",
+      "track": "learn"
+    },
+    {
+      "number": 21,
+      "hz": "이유",
+      "status": "soon",
+      "title": {
+        "ru": "Причины и извинения",
+        "en": "Reasons and apologies",
+        "zh": "原因和道歉",
+        "uz": "Sabablar va uzr",
+        "tg": "Сабабҳо ва узрхоҳӣ"
+      },
+      "ko": "이유",
+      "lesson": "lesson-21",
+      "track": "learn"
+    },
+    {
+      "number": 22,
+      "hz": "직장",
+      "status": "soon",
+      "title": {
+        "ru": "Работа и подработка",
+        "en": "Work and part-time jobs",
+        "zh": "工作和打工",
+        "uz": "Ish va yarim kunlik ish",
+        "tg": "Кор ва кори нимрӯза"
+      },
+      "ko": "직장",
+      "lesson": "lesson-22",
+      "track": "learn"
+    },
+    {
+      "number": 23,
+      "hz": "은행",
+      "status": "soon",
+      "title": {
+        "ru": "Банк, почта, услуги",
+        "en": "Bank, post office, services",
+        "zh": "银行、邮局和服务",
+        "uz": "Bank, pochta, xizmatlar",
+        "tg": "Бонк, почта, хизматҳо"
+      },
+      "ko": "은행",
+      "lesson": "lesson-23",
+      "track": "learn"
+    },
+    {
+      "number": 24,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 4",
+        "en": "Unit 4 review",
+        "zh": "第四单元总复习",
+        "uz": "4-blok xulosasi",
+        "tg": "Хулосаи блоки 4"
+      },
+      "ko": "복습",
+      "lesson": "lesson-24",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 25,
+      "hz": "습니다",
+      "status": "soon",
+      "title": {
+        "ru": "Официальный стиль",
+        "en": "Formal speech",
+        "zh": "正式语体",
+        "uz": "Rasmiy uslub",
+        "tg": "Услуби расмӣ"
+      },
+      "ko": "습니다",
+      "lesson": "lesson-25",
+      "track": "learn"
+    },
+    {
+      "number": 26,
+      "hz": "높임말",
+      "status": "soon",
+      "title": {
+        "ru": "Говорим со старшими",
+        "en": "Talking to elders",
+        "zh": "对长辈说话",
+        "uz": "Kattalar bilan gaplashish",
+        "tg": "Бо калонсолон сӯҳбат"
+      },
+      "ko": "높임말",
+      "lesson": "lesson-26",
+      "track": "learn"
+    },
+    {
+      "number": 27,
+      "hz": "선물",
+      "status": "soon",
+      "title": {
+        "ru": "Подарки и поздравления",
+        "en": "Gifts and congratulations",
+        "zh": "礼物和祝贺",
+        "uz": "Sovgʻalar va tabriklar",
+        "tg": "Тӯҳфаҳо ва табрикот"
+      },
+      "ko": "선물",
+      "lesson": "lesson-27",
+      "track": "learn"
+    },
+    {
+      "number": 28,
+      "hz": "명절",
+      "status": "soon",
+      "title": {
+        "ru": "Праздники: Соллаль и Чхусок",
+        "en": "Holidays: Seollal and Chuseok",
+        "zh": "节日：春节和中秋",
+        "uz": "Bayramlar: Sollal va Chxusok",
+        "tg": "Идҳо: Соллал ва Чхусок"
+      },
+      "ko": "명절",
+      "lesson": "lesson-28",
+      "track": "learn"
+    },
+    {
+      "number": 29,
+      "hz": "감정",
+      "status": "soon",
+      "title": {
+        "ru": "Чувства и настроение",
+        "en": "Feelings and moods",
+        "zh": "感情和心情",
+        "uz": "Hissiyotlar va kayfiyat",
+        "tg": "Ҳиссиёт ва кайфият"
+      },
+      "ko": "감정",
+      "lesson": "lesson-29",
+      "track": "learn"
+    },
+    {
+      "number": 30,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 5",
+        "en": "Unit 5 review",
+        "zh": "第五单元总复习",
+        "uz": "5-blok xulosasi",
+        "tg": "Хулосаи блоки 5"
+      },
+      "ko": "복습",
+      "lesson": "lesson-30",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 31,
+      "hz": "계획",
+      "status": "soon",
+      "title": {
+        "ru": "Планируем поездку",
+        "en": "Planning a trip",
+        "zh": "计划旅行",
+        "uz": "Sayohatni rejalash",
+        "tg": "Нақшаи сафар"
+      },
+      "ko": "계획",
+      "lesson": "lesson-31",
+      "track": "learn"
+    },
+    {
+      "number": 32,
+      "hz": "경험",
+      "status": "soon",
+      "title": {
+        "ru": "Опыт: я уже пробовал",
+        "en": "Experiences",
+        "zh": "经验",
+        "uz": "Tajriba",
+        "tg": "Таҷриба"
+      },
+      "ko": "경험",
+      "lesson": "lesson-32",
+      "track": "learn"
+    },
+    {
+      "number": 33,
+      "hz": "호텔",
+      "status": "soon",
+      "title": {
+        "ru": "Гостиница и бронирование",
+        "en": "Hotels and booking",
+        "zh": "酒店和预订",
+        "uz": "Mehmonxona va bron",
+        "tg": "Меҳмонхона ва фармоиш"
+      },
+      "ko": "호텔",
+      "lesson": "lesson-33",
+      "track": "learn"
+    },
+    {
+      "number": 34,
+      "hz": "길",
+      "status": "soon",
+      "title": {
+        "ru": "Как пройти?",
+        "en": "Asking for directions",
+        "zh": "问路",
+        "uz": "Yoʻl soʻrash",
+        "tg": "Роҳ пурсидан"
+      },
+      "ko": "길",
+      "lesson": "lesson-34",
+      "track": "learn"
+    },
+    {
+      "number": 35,
+      "hz": "후기",
+      "status": "soon",
+      "title": {
+        "ru": "Впечатления о поездке",
+        "en": "Sharing travel impressions",
+        "zh": "旅行感想",
+        "uz": "Sayohat taassurotlari",
+        "tg": "Таассуроти сафар"
+      },
+      "ko": "후기",
+      "lesson": "lesson-35",
+      "track": "learn"
+    },
+    {
+      "number": 36,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 6",
+        "en": "Unit 6 review",
+        "zh": "第六单元总复习",
+        "uz": "6-blok xulosasi",
+        "tg": "Хулосаи блоки 6"
+      },
+      "ko": "복습",
+      "lesson": "lesson-36",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 37,
+      "hz": "운동",
+      "status": "soon",
+      "title": {
+        "ru": "Спорт и привычки",
+        "en": "Sports and habits",
+        "zh": "运动和习惯",
+        "uz": "Sport va odatlar",
+        "tg": "Варзиш ва одатҳо"
+      },
+      "ko": "운동",
+      "lesson": "lesson-37",
+      "track": "learn"
+    },
+    {
+      "number": 38,
+      "hz": "인터넷",
+      "status": "soon",
+      "title": {
+        "ru": "Телефон и интернет",
+        "en": "Phones and the internet",
+        "zh": "手机和网络",
+        "uz": "Telefon va internet",
+        "tg": "Телефон ва интернет"
+      },
+      "ko": "인터넷",
+      "lesson": "lesson-38",
+      "track": "learn"
+    },
+    {
+      "number": 39,
+      "hz": "요리",
+      "status": "soon",
+      "title": {
+        "ru": "Готовим вместе",
+        "en": "Cooking together",
+        "zh": "一起做饭",
+        "uz": "Birga ovqat pishiramiz",
+        "tg": "Якҷоя хӯрок мепазем"
+      },
+      "ko": "요리",
+      "lesson": "lesson-39",
+      "track": "learn"
+    },
+    {
+      "number": 40,
+      "hz": "분실물",
+      "status": "soon",
+      "title": {
+        "ru": "Я потерял вещь",
+        "en": "Lost and found",
+        "zh": "丢东西",
+        "uz": "Narsani yoʻqotdim",
+        "tg": "Чизро гум кардам"
+      },
+      "ko": "분실물",
+      "lesson": "lesson-40",
+      "track": "learn"
+    },
+    {
+      "number": 41,
+      "hz": "집안일",
+      "status": "soon",
+      "title": {
+        "ru": "Домашние дела",
+        "en": "Housework",
+        "zh": "家务",
+        "uz": "Uy ishlari",
+        "tg": "Корҳои хона"
+      },
+      "ko": "집안일",
+      "lesson": "lesson-41",
+      "track": "learn"
+    },
+    {
+      "number": 42,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 7",
+        "en": "Unit 7 review",
+        "zh": "第七单元总复习",
+        "uz": "7-blok xulosasi",
+        "tg": "Хулосаи блоки 7"
+      },
+      "ko": "복습",
+      "lesson": "lesson-42",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 43,
+      "hz": "꿈",
+      "status": "soon",
+      "title": {
+        "ru": "Мечты и цели",
+        "en": "Dreams and goals",
+        "zh": "梦想和目标",
+        "uz": "Orzular va maqsadlar",
+        "tg": "Орзуҳо ва ҳадафҳо"
+      },
+      "ko": "꿈",
+      "lesson": "lesson-43",
+      "track": "learn"
+    },
+    {
+      "number": 44,
+      "hz": "변화",
+      "status": "soon",
+      "title": {
+        "ru": "Перемены",
+        "en": "Changes",
+        "zh": "变化",
+        "uz": "Oʻzgarishlar",
+        "tg": "Тағйирот"
+      },
+      "ko": "변화",
+      "lesson": "lesson-44",
+      "track": "learn"
+    },
+    {
+      "number": 45,
+      "hz": "조언",
+      "status": "soon",
+      "title": {
+        "ru": "Советы и рекомендации",
+        "en": "Advice and suggestions",
+        "zh": "建议",
+        "uz": "Maslahat va tavsiyalar",
+        "tg": "Маслиҳат ва тавсия"
+      },
+      "ko": "조언",
+      "lesson": "lesson-45",
+      "track": "learn"
+    },
+    {
+      "number": 46,
+      "hz": "고향",
+      "status": "soon",
+      "title": {
+        "ru": "Мой родной город",
+        "en": "My hometown",
+        "zh": "我的家乡",
+        "uz": "Mening tugʻilgan shahrim",
+        "tg": "Зодгоҳи ман"
+      },
+      "ko": "고향",
+      "lesson": "lesson-46",
+      "track": "learn"
+    },
+    {
+      "number": 47,
+      "hz": "소식",
+      "status": "soon",
+      "title": {
+        "ru": "Новости и слухи",
+        "en": "News and gossip",
+        "zh": "消息",
+        "uz": "Yangiliklar",
+        "tg": "Хабарҳо"
+      },
+      "ko": "소식",
+      "lesson": "lesson-47",
+      "track": "learn"
+    },
+    {
+      "number": 48,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Выжимка блока 8",
+        "en": "Unit 8 review",
+        "zh": "第八单元总复习",
+        "uz": "8-blok xulosasi",
+        "tg": "Хулосаи блоки 8"
+      },
+      "ko": "복습",
+      "lesson": "lesson-48",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 49,
+      "hz": "안내문",
+      "status": "soon",
+      "title": {
+        "ru": "Читаем объявления и вывески",
+        "en": "Reading signs and notices",
+        "zh": "看告示和招牌",
+        "uz": "Eʼlon va lavhalarni oʻqish",
+        "tg": "Хондани эълон ва лавҳаҳо"
+      },
+      "ko": "안내문",
+      "lesson": "lesson-49",
+      "track": "learn"
+    },
+    {
+      "number": 50,
+      "hz": "듣기",
+      "status": "soon",
+      "title": {
+        "ru": "Короткие разговоры на слух",
+        "en": "Short conversations by ear",
+        "zh": "听简短对话",
+        "uz": "Qisqa suhbatlarni tinglash",
+        "tg": "Шунидани сӯҳбатҳои кӯтоҳ"
+      },
+      "ko": "듣기",
+      "lesson": "lesson-50",
+      "track": "learn"
+    },
+    {
+      "number": 51,
+      "hz": "편지",
+      "status": "soon",
+      "title": {
+        "ru": "Письмо и сообщение другу",
+        "en": "Letters and messages",
+        "zh": "写信和留言",
+        "uz": "Xat va xabar",
+        "tg": "Мактуб ва паём"
+      },
+      "ko": "편지",
+      "lesson": "lesson-51",
+      "track": "learn"
+    },
+    {
+      "number": 52,
+      "hz": "접속사",
+      "status": "soon",
+      "title": {
+        "ru": "Связываем предложения",
+        "en": "Linking sentences",
+        "zh": "连接句子",
+        "uz": "Gaplarni bogʻlash",
+        "tg": "Пайваст кардани ҷумлаҳо"
+      },
+      "ko": "접속사",
+      "lesson": "lesson-52",
+      "track": "learn"
+    },
+    {
+      "number": 53,
+      "hz": "토픽",
+      "status": "soon",
+      "title": {
+        "ru": "День экзамена TOPIK",
+        "en": "TOPIK exam day",
+        "zh": "TOPIK考试那天",
+        "uz": "TOPIK imtihoni kuni",
+        "tg": "Рӯзи имтиҳони TOPIK"
+      },
+      "ko": "토픽",
+      "lesson": "lesson-53",
+      "track": "learn"
+    },
+    {
+      "number": 54,
+      "hz": "복습",
+      "status": "soon",
+      "title": {
+        "ru": "Итоговая выжимка и пробный TOPIK 1",
+        "en": "Final review and TOPIK 1 practice test",
+        "zh": "总复习和TOPIK 1模拟考试",
+        "uz": "Yakuniy xulosa va TOPIK 1 sinov testi",
+        "tg": "Хулосаи ниҳоӣ ва санҷиши озмоишии TOPIK 1"
+      },
+      "ko": "복습",
+      "lesson": "lesson-54",
+      "track": "learn",
+      "kind": "review"
     }
   ]
 }
