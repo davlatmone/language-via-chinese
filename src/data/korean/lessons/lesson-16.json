@@ -1,0 +1,1368 @@
+{
+  "id": "lesson-16",
+  "slug": "lesson-16",
+  "number": 16,
+  "status": "ready",
+  "track": "learn",
+  "hz": "옷",
+  "title": {
+    "ru": "Урок 16. Внешность и одежда",
+    "en": "Lesson 16. Looks and clothes",
+    "zh": "第16课 · 外貌和衣服",
+    "uz": "16-dars. Tashqi koʻrinish va kiyim",
+    "tg": "Дарси 16. Намуди зоҳирӣ ва либос"
+  },
+  "subtitle": {
+    "ru": "Описать человека и одежду: «красивая куртка», «в очках», «в синем пальто». Выбрать одежду в магазине. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Describe people and clothes: “a pretty jacket”, “wearing glasses”, “in a blue coat”. Choose clothes in a shop. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "描述人和衣服：“漂亮的外套”、“戴着眼镜”、“穿着蓝色大衣”，在商店挑衣服。20个单词、4个语法、课文和对话。",
+    "uz": "Odam va kiyimni tasvirlash: «chiroyli kurtka», «koʻzoynakda». Doʻkonda kiyim tanlash. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Тасвири одам ва либос: «куртаи зебо», «айнак дар чашм». Интихоби либос дар мағоза. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 15",
+      "en": "Review of lesson 15",
+      "zh": "复习第15课",
+      "uz": "15-darsni takrorlash",
+      "tg": "Такрори дарси 15"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄴ + N, 입다 / 신다 / 쓰다, ㅡ выпадает, -고 있어요 «одет в»",
+      "en": "Grammar: -(으)ㄴ + N, 입다 / 신다 / 쓰다, ㅡ выпадает, -고 있어요 «одет в»",
+      "zh": "语法：-(으)ㄴ + N、입다 / 신다 / 쓰다、ㅡ выпадает、-고 있어요 «одет в»",
+      "uz": "Grammatika: -(으)ㄴ + N, 입다 / 신다 / 쓰다, ㅡ выпадает, -고 있어요 «одет в»",
+      "tg": "Грамматика: -(으)ㄴ + N, 입다 / 신다 / 쓰다, ㅡ выпадает, -고 있어요 «одет в»"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 15: «сейчас делаю», «на, под, между», капризная ㄹ и «я вам помогу».",
+      "en": "Recall lesson 15: “doing now”, “on, under, between”, the tricky ㄹ and “I’ll help you”.",
+      "zh": "复习第15课：“正在做”、“上、下、之间”、调皮的 ㄹ 和“我帮你”。",
+      "uz": "15-darsni eslang: -고 있어요, 위 / 아래 / 사이, ㄹ, 도와줄게요.",
+      "tg": "Дарси 15-ро ёд кунед: -고 있어요, 위 / 아래 / 사이, ㄹ, 도와줄게요."
+    },
+    "words": {
+      "ru": "20 слов об одежде и внешности. Внимание: в корейском у каждой вещи свой глагол «надеть».",
+      "en": "20 words for clothes and looks. Note: in Korean each item has its own verb “to put on”.",
+      "zh": "20个关于衣服和外貌的词。注意：韩语里不同的东西用不同的“穿戴”动词。",
+      "uz": "Kiyim va tashqi koʻrinish haqida 20 soʻz. Har bir narsaning oʻz «kiymoq» fe’li bor.",
+      "tg": "20 калима дар бораи либос ва намуд. Ҳар чиз феъли «пӯшидан»-и худро дорад."
+    },
+    "gram": {
+      "ru": "Прилагательное перед существительным, четыре глагола «надеть», исчезающая ㅡ в 예쁘다 и 바쁘다 и -고 있어요 для описания людей.",
+      "en": "Adjectives before nouns, four verbs for “put on”, the disappearing ㅡ in 예쁘다 and 바쁘다, and -고 있어요 to describe people.",
+      "zh": "形容词修饰名词、四个“穿戴”动词、예쁘다 和 바쁘다 里消失的 ㅡ，以及用 -고 있어요 描述人。",
+      "uz": "Sifat + ot, toʻrtta «kiymoq», ㅡ tushishi, -고 있어요 bilan odamni tasvirlash.",
+      "tg": "Сифат + исм, чор феъли «пӯшидан», афтидани ㅡ, тасвири одам бо -고 있어요."
+    },
+    "text": {
+      "ru": "Ли Вэй описывает фото с новоселья. Найдите все -고 있어요 и прилагательные перед существительными.",
+      "en": "Li Wei describes a photo from his housewarming. Find every -고 있어요 and every adjective before a noun.",
+      "zh": "李伟介绍乔迁宴上的照片。找出所有的 -고 있어요 和修饰名词的形容词。",
+      "uz": "Li Vey uy toʻyi suratini tasvirlaydi.",
+      "tg": "Ли Вей акси ҷашни хонаи навро тасвир мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй и Минджун выбирают зимнее пальто в универмаге. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei and Minjun choose a winter coat in a department store. Listen first, then pick a role.",
+      "zh": "李伟和民俊在百货商店挑冬天的大衣。先听，再选一个角色。",
+      "uz": "Li Vey va Minjun univermagda qishki palto tanlashadi.",
+      "tg": "Ли Вей ва Минҷун дар универмаг палтои зимистона интихоб мекунанд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Сейчас я ем.»",
+        "en": "“I’m eating right now.”",
+        "zh": "“我现在正在吃饭。”",
+        "uz": "«Hozir ovqatlanyapman.»",
+        "tg": "«Ҳозир хӯрок мехӯрам.»"
+      },
+      "options": [
+        "지금 밥을 먹고 있어요.",
+        "지금 밥을 먹을게요.",
+        "지금 밥을 먹고 있었어요."
+      ],
+      "answer": "지금 밥을 먹고 있어요.",
+      "why": {
+        "ru": "сейчас → -고 있어요",
+        "en": "now → -고 있어요",
+        "zh": "现在 → -고 있어요",
+        "uz": "hozir → -고 있어요",
+        "tg": "ҳозир → -고 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сумка под столом.»",
+        "en": "“The bag is under the desk.”",
+        "zh": "“包在书桌下面。”",
+        "uz": "«Sumka stol ostida.»",
+        "tg": "«Сумка зери миз аст.»"
+      },
+      "options": [
+        "가방은 아래 책상에 있어요.",
+        "가방은 책상 위에 있어요.",
+        "가방은 책상 아래에 있어요."
+      ],
+      "answer": "가방은 책상 아래에 있어요.",
+      "why": {
+        "ru": "под → N 아래에",
+        "en": "under → N 아래에",
+        "zh": "下面 → N 아래에",
+        "uz": "ostida → 아래에",
+        "tg": "зери → 아래에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Где вы живёте?»",
+        "en": "“Where do you live?”",
+        "zh": "“您住在哪儿？”",
+        "uz": "«Qayerda yashaysiz?»",
+        "tg": "«Дар куҷо зиндагӣ мекунед?»"
+      },
+      "options": [
+        "어디에 사요세요?",
+        "어디에 살으세요?",
+        "어디에 사세요?"
+      ],
+      "answer": "어디에 사세요?",
+      "why": {
+        "ru": "살다: ㄹ выпадает перед ㅅ",
+        "en": "살다: ㄹ drops before ㅅ",
+        "zh": "살다：ㄹ 遇 ㅅ 脱落",
+        "uz": "ㄹ tushadi",
+        "tg": "ㄹ меафтад"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я вам помогу.»",
+        "en": "“I’ll help you.”",
+        "zh": "“我来帮你。”",
+        "uz": "«Sizga yordam beraman.»",
+        "tg": "«Ба шумо ёрӣ медиҳам.»"
+      },
+      "options": [
+        "제가 도와줄게요.",
+        "제가 도와줄까요요.",
+        "제가 도와주세요."
+      ],
+      "answer": "제가 도와줄게요.",
+      "why": {
+        "ru": "помогаю я → 줄게요",
+        "en": "I help → 줄게요",
+        "zh": "我帮 → 줄게요",
+        "uz": "→ 줄게요",
+        "tg": "→ 줄게요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«холодильник»",
+        "en": "“fridge”",
+        "zh": "“冰箱”",
+        "uz": "«muzlatgich»",
+        "tg": "«яхдон»"
+      },
+      "options": [
+        "옷장",
+        "책상",
+        "냉장고"
+      ],
+      "answer": "냉장고",
+      "why": {
+        "ru": "냉장고 — холодильник; 옷장 — шкаф",
+        "en": "냉장고 = fridge; 옷장 = wardrobe",
+        "zh": "냉장고＝冰箱；옷장＝衣柜",
+        "uz": "옷장 — javon",
+        "tg": "옷장 — ҷевон"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "모자",
+      "rom": "moja",
+      "meaning": {
+        "ru": "шапка, шляпа",
+        "en": "hat, cap",
+        "zh": "帽子",
+        "uz": "shapka",
+        "tg": "кулоҳ"
+      },
+      "note": {
+        "ru": "모자를 써요 — надеваю шапку",
+        "en": "모자를 써요 = I put on a hat",
+        "zh": "모자를 써요＝戴帽子",
+        "uz": "shapka kiyaman",
+        "tg": "кулоҳ мепӯшам"
+      }
+    },
+    {
+      "ko": "안경",
+      "rom": "angyeong",
+      "meaning": {
+        "ru": "очки",
+        "en": "glasses",
+        "zh": "眼镜",
+        "uz": "koʻzoynak",
+        "tg": "айнак"
+      },
+      "note": {
+        "ru": "안경을 써요 — надеваю / ношу очки",
+        "en": "안경을 써요 = I wear glasses",
+        "zh": "안경을 써요＝戴眼镜",
+        "uz": "koʻzoynak taqaman",
+        "tg": "айнак мезанам"
+      }
+    },
+    {
+      "ko": "장갑",
+      "rom": "janggap",
+      "meaning": {
+        "ru": "перчатки",
+        "en": "gloves",
+        "zh": "手套",
+        "uz": "qoʻlqop",
+        "tg": "дастпӯшак"
+      },
+      "note": {
+        "ru": "장갑을 껴요 — надеваю перчатки",
+        "en": "장갑을 껴요 = I put on gloves",
+        "zh": "장갑을 껴요＝戴手套",
+        "uz": "qoʻlqop kiyaman",
+        "tg": "дастпӯшак мепӯшам"
+      }
+    },
+    {
+      "ko": "목도리",
+      "rom": "mokdori",
+      "meaning": {
+        "ru": "шарф",
+        "en": "scarf",
+        "zh": "围巾",
+        "uz": "sharf",
+        "tg": "гарданбанд"
+      },
+      "note": {
+        "ru": "목 «шея» + 도리; 목도리를 해요",
+        "en": "목 “neck” + 도리; 목도리를 해요",
+        "zh": "목“脖子”；목도리를 해요＝围围巾",
+        "uz": "목도리를 해요",
+        "tg": "목도리를 해요"
+      }
+    },
+    {
+      "ko": "티셔츠",
+      "rom": "tisyeocheu",
+      "meaning": {
+        "ru": "футболка",
+        "en": "T-shirt",
+        "zh": "T恤",
+        "uz": "futbolka",
+        "tg": "футболка |"
+      }
+    },
+    {
+      "ko": "코트",
+      "rom": "koteu",
+      "meaning": {
+        "ru": "пальто",
+        "en": "coat",
+        "zh": "大衣",
+        "uz": "palto",
+        "tg": "палто"
+      },
+      "note": {
+        "ru": "겨울 코트 — зимнее пальто",
+        "en": "겨울 코트 = winter coat",
+        "zh": "겨울 코트＝冬季大衣",
+        "uz": "qishki palto",
+        "tg": "палтои зимистона"
+      }
+    },
+    {
+      "ko": "청바지",
+      "rom": "cheongbaji",
+      "meaning": {
+        "ru": "джинсы",
+        "en": "jeans",
+        "zh": "牛仔裤",
+        "uz": "jinsi shim",
+        "tg": "ҷинс"
+      },
+      "note": {
+        "ru": "청 «синий» + 바지 «брюки»",
+        "en": "청 “blue” + 바지 “trousers”",
+        "zh": "청“蓝”＋바지“裤子”",
+        "uz": "청 + 바지",
+        "tg": "청 + 바지"
+      }
+    },
+    {
+      "ko": "구두",
+      "rom": "gudu",
+      "meaning": {
+        "ru": "туфли",
+        "en": "dress shoes",
+        "zh": "皮鞋",
+        "uz": "tufli",
+        "tg": "туфлӣ"
+      },
+      "note": {
+        "ru": "구두를 신어요",
+        "en": "구두를 신어요 = I put on shoes",
+        "zh": "구두를 신어요＝穿皮鞋",
+        "uz": "구두를 신어요",
+        "tg": "구두를 신어요"
+      }
+    },
+    {
+      "ko": "운동화",
+      "rom": "undonghwa",
+      "meaning": {
+        "ru": "кроссовки",
+        "en": "trainers, sneakers",
+        "zh": "运动鞋",
+        "uz": "krossovka",
+        "tg": "кроссовка"
+      },
+      "note": {
+        "ru": "운동 «спорт» + 화 «обувь»",
+        "en": "운동 “sport” + 화 “shoes”",
+        "zh": "운동“运动”＋화“鞋”",
+        "uz": "운동 + 화",
+        "tg": "운동 + 화"
+      }
+    },
+    {
+      "ko": "입다",
+      "rom": "ipda",
+      "meaning": {
+        "ru": "надевать, носить (одежду)",
+        "en": "to put on, wear (clothes)",
+        "zh": "穿（衣服）",
+        "uz": "kiymoq (kiyim)",
+        "tg": "пӯшидан (либос)"
+      },
+      "note": {
+        "ru": "→ 입어요: 코트, 바지, 치마, 티셔츠",
+        "en": "→ 입어요: coats, trousers, skirts, T-shirts",
+        "zh": "→ 입어요：大衣、裤子、裙子、T恤",
+        "uz": "→ 입어요",
+        "tg": "→ 입어요"
+      }
+    },
+    {
+      "ko": "신다",
+      "rom": "sinda",
+      "meaning": {
+        "ru": "надевать, носить (обувь, носки)",
+        "en": "to put on, wear (shoes, socks)",
+        "zh": "穿（鞋、袜子）",
+        "uz": "kiymoq (poyabzal)",
+        "tg": "пӯшидан (пойафзол)"
+      },
+      "note": {
+        "ru": "→ 신어요",
+        "en": "→ 신어요",
+        "zh": "→ 신어요",
+        "uz": "→ 신어요",
+        "tg": "→ 신어요"
+      }
+    },
+    {
+      "ko": "쓰다",
+      "rom": "sseuda",
+      "meaning": {
+        "ru": "надевать (шапку, очки); писать",
+        "en": "to put on (hat, glasses); to write",
+        "zh": "戴（帽子、眼镜）；写",
+        "uz": "taqmoq (shapka, koʻzoynak); yozmoq",
+        "tg": "гузоштан (кулоҳ, айнак); навиштан"
+      },
+      "note": {
+        "ru": "→ 써요 (ㅡ выпадает)",
+        "en": "→ 써요 (ㅡ drops)",
+        "zh": "→ 써요（ㅡ 脱落）",
+        "uz": "→ 써요",
+        "tg": "→ 써요"
+      }
+    },
+    {
+      "ko": "끼다",
+      "rom": "kkida",
+      "meaning": {
+        "ru": "надевать (перчатки, кольцо)",
+        "en": "to put on (gloves, a ring)",
+        "zh": "戴（手套、戒指）",
+        "uz": "taqmoq (qoʻlqop, uzuk)",
+        "tg": "пӯшидан (дастпӯшак, ангуштарин)"
+      },
+      "note": {
+        "ru": "→ 껴요",
+        "en": "→ 껴요",
+        "zh": "→ 껴요",
+        "uz": "→ 껴요",
+        "tg": "→ 껴요"
+      }
+    },
+    {
+      "ko": "벗다",
+      "rom": "beotda",
+      "meaning": {
+        "ru": "снимать (одежду, обувь)",
+        "en": "to take off",
+        "zh": "脱，摘",
+        "uz": "yechmoq",
+        "tg": "кашидан (либос)"
+      },
+      "note": {
+        "ru": "→ 벗어요; 신발을 벗으세요 — снимите обувь",
+        "en": "→ 벗어요; 신발을 벗으세요 = please take off your shoes",
+        "zh": "→ 벗어요；신발을 벗으세요＝请脱鞋",
+        "uz": "→ 벗어요",
+        "tg": "→ 벗어요"
+      }
+    },
+    {
+      "ko": "예쁘다",
+      "rom": "yeppeuda",
+      "meaning": {
+        "ru": "красивый, милый",
+        "en": "pretty",
+        "zh": "漂亮",
+        "uz": "chiroyli",
+        "tg": "зебо"
+      },
+      "note": {
+        "ru": "→ 예뻐요; 예쁜 옷 — красивая одежда",
+        "en": "→ 예뻐요; 예쁜 옷 = pretty clothes",
+        "zh": "→ 예뻐요；예쁜 옷＝漂亮的衣服",
+        "uz": "→ 예뻐요",
+        "tg": "→ 예뻐요"
+      }
+    },
+    {
+      "ko": "멋있다",
+      "rom": "meositda",
+      "meaning": {
+        "ru": "классный, стильный (часто о мужчинах)",
+        "en": "cool, stylish",
+        "zh": "帅，有型",
+        "uz": "zoʻr, koʻrkam",
+        "tg": "зебо, бошукӯҳ"
+      },
+      "note": {
+        "ru": "→ 멋있어요; 멋있는 코트",
+        "en": "→ 멋있어요; 멋있는 코트 = a cool coat",
+        "zh": "→ 멋있어요；멋있는 코트＝很有型的大衣",
+        "uz": "→ 멋있어요",
+        "tg": "→ 멋있어요"
+      }
+    },
+    {
+      "ko": "귀엽다",
+      "rom": "gwiyeopda",
+      "meaning": {
+        "ru": "милый, симпатичный",
+        "en": "cute",
+        "zh": "可爱",
+        "uz": "yoqimtoy",
+        "tg": "дилрабо"
+      },
+      "note": {
+        "ru": "→ 귀여워요 (ㅂ → 워), 귀여운",
+        "en": "→ 귀여워요 (ㅂ → 워), 귀여운",
+        "zh": "→ 귀여워요（ㅂ → 워），귀여운",
+        "uz": "→ 귀여워요",
+        "tg": "→ 귀여워요"
+      }
+    },
+    {
+      "ko": "길다",
+      "rom": "gilda",
+      "meaning": {
+        "ru": "длинный",
+        "en": "long",
+        "zh": "长",
+        "uz": "uzun",
+        "tg": "дароз"
+      },
+      "note": {
+        "ru": "→ 길어요; 긴 머리 — длинные волосы",
+        "en": "→ 길어요; 긴 머리 = long hair",
+        "zh": "→ 길어요；긴 머리＝长发",
+        "uz": "→ 길어요, 긴",
+        "tg": "→ 길어요, 긴"
+      }
+    },
+    {
+      "ko": "짧다",
+      "rom": "jjalda",
+      "meaning": {
+        "ru": "короткий",
+        "en": "short",
+        "zh": "短",
+        "uz": "qisqa",
+        "tg": "кӯтоҳ"
+      },
+      "note": {
+        "ru": "→ 짧아요 [짤바요]; 짧은 머리",
+        "en": "→ 짧아요 [짤바요]; 짧은 머리 = short hair",
+        "zh": "→ 짧아요 [짤바요]；짧은 머리＝短发",
+        "uz": "→ 짧아요",
+        "tg": "→ 짧아요"
+      }
+    },
+    {
+      "ko": "어울리다",
+      "rom": "eoullida",
+      "meaning": {
+        "ru": "идти, подходить (об одежде)",
+        "en": "to suit, go well with",
+        "zh": "适合，相配",
+        "uz": "yarashmoq",
+        "tg": "мувофиқ омадан"
+      },
+      "note": {
+        "ru": "잘 어울려요! — вам очень идёт!",
+        "en": "잘 어울려요! = it really suits you!",
+        "zh": "잘 어울려요!＝很适合你！",
+        "uz": "yarashibdi!",
+        "tg": "ба шумо мезебад!"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄴ + существительное: 예쁜 옷",
+          "en": "1. -(으)ㄴ + noun: 예쁜 옷",
+          "zh": "1. -(으)ㄴ + 名词：예쁜 옷",
+          "uz": "1. -(으)ㄴ + ot: 예쁜 옷",
+          "tg": "1. -(으)ㄴ + исм: 예쁜 옷"
+        },
+        "body": {
+          "ru": "Чтобы прилагательное стояло перед существительным, к основе добавляем ㄴ (после гласной) или 은 (после согласной): 예쁘다 → 예쁜 옷, 크다 → 큰 가방, 작다 → 작은 방, 좋다 → 좋은 사람. Слова на 있다 / 없다 берут 는: 맛있는 음식, 재미있는 영화. Знакомые правила работают: ㅂ → 운 (귀엽다 → 귀여운, 춥다 → 추운), ㄹ исчезает (길다 → 긴 머리). Цвета: 빨간 (красный), 파란 (синий), 노란 (жёлтый), 하얀 (белый), 까만 / 검은 (чёрный).",
+          "en": "To put an adjective before a noun, add ㄴ (after a vowel) or 은 (after a consonant) to the stem: 예쁘다 → 예쁜 옷, 크다 → 큰 가방, 작다 → 작은 방, 좋다 → 좋은 사람. Words ending in 있다 / 없다 take 는: 맛있는 음식, 재미있는 영화. The familiar rules apply: ㅂ → 운 (귀엽다 → 귀여운, 춥다 → 추운), ㄹ drops (길다 → 긴 머리). Colours: 빨간 (red), 파란 (blue), 노란 (yellow), 하얀 (white), 까만 / 검은 (black).",
+          "zh": "形容词修饰名词时，元音结尾的词干加 ㄴ，辅音结尾加 은：예쁘다 → 예쁜 옷，크다 → 큰 가방，작다 → 작은 방，좋다 → 좋은 사람。以 있다／없다 结尾的词加 는：맛있는 음식，재미있는 영화。学过的规则照样适用：ㅂ → 운（귀엽다 → 귀여운，춥다 → 추운），ㄹ 脱落（길다 → 긴 머리）。颜色：빨간（红）、파란（蓝）、노란（黄）、하얀（白）、까만／검은（黑）。",
+          "uz": "Sifat otdan oldin: unlidan keyin ㄴ, undoshdan keyin 은: 예쁜 옷, 작은 방. 있다 / 없다 — 는: 맛있는. ㅂ → 운, ㄹ tushadi: 긴.",
+          "tg": "Сифат пеш аз исм: баъди садонок ㄴ, баъди ҳамсадо 은: 예쁜 옷, 작은 방. 있다 / 없다 — 는: 맛있는. ㅂ → 운, ㄹ меафтад: 긴."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. Четыре «надеть»: 입다, 신다, 쓰다, 끼다",
+          "en": "2. Four ways to “put on”: 입다, 신다, 쓰다, 끼다",
+          "zh": "2. 四个“穿戴”：입다、신다、쓰다、끼다",
+          "uz": "2. Toʻrtta «kiymoq»: 입다, 신다, 쓰다, 끼다",
+          "tg": "2. Чор «пӯшидан»: 입다, 신다, 쓰다, 끼다"
+        },
+        "body": {
+          "ru": "Одежду на тело — 입다: 코트를 입어요. На ноги (обувь, носки) — 신다: 운동화를 신어요. На голову и лицо (шапка, очки, маска) — 쓰다: 모자를 써요, 안경을 써요. Тесно на пальцы (перчатки, кольцо) — 끼다: 장갑을 껴요. Шарф, галстук, украшения — просто 하다: 목도리를 해요. Снять почти всё — 벗다; очки и кольцо можно и 빼다.",
+          "en": "For clothes on the body use 입다: 코트를 입어요. For the feet (shoes, socks) — 신다: 운동화를 신어요. For the head and face (hat, glasses, mask) — 쓰다: 모자를 써요, 안경을 써요. For things that fit snugly on fingers (gloves, a ring) — 끼다: 장갑을 껴요. Scarves, ties and jewellery simply take 하다: 목도리를 해요. To take almost anything off — 벗다; glasses and rings can also be 빼다.",
+          "zh": "穿在身上的用 입다：코트를 입어요。穿在脚上（鞋、袜子）用 신다：운동화를 신어요。戴在头上脸上（帽子、眼镜、口罩）用 쓰다：모자를 써요、안경을 써요。套在手指上（手套、戒指）用 끼다：장갑을 껴요。围巾、领带、首饰直接用 하다：목도리를 해요。脱下几乎都用 벗다；眼镜和戒指也可以说 빼다。",
+          "uz": "Tanaga — 입다, oyoqqa — 신다, boshga — 쓰다, barmoqqa — 끼다, sharf — 하다. Yechmoq — 벗다.",
+          "tg": "Ба бадан — 입다, ба пой — 신다, ба сар — 쓰다, ба ангушт — 끼다, гарданбанд — 하다. Кашидан — 벗다."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Исчезающая ㅡ: 예쁘다 → 예뻐요",
+          "en": "3. The disappearing ㅡ: 예쁘다 → 예뻐요",
+          "zh": "3. 消失的 ㅡ：예쁘다 → 예뻐요",
+          "uz": "3. Tushib qoluvchi ㅡ: 예쁘다 → 예뻐요",
+          "tg": "3. ㅡ-и афтанда: 예쁘다 → 예뻐요"
+        },
+        "body": {
+          "ru": "Если основа кончается на ㅡ, перед -아요/-어요 эта ㅡ выпадает. Какое окончание взять, решает предыдущий слог: после ㅏ/ㅗ — 아요 (바쁘다 → 바빠요, 아프다 → 아파요 из урока 10), иначе — 어요 (예쁘다 → 예뻐요). Если слог один — всегда 어요: 크다 → 커요, 쓰다 → 써요. В прошедшем так же: 바빴어요, 커요 → 컸어요.",
+          "en": "If a stem ends in ㅡ, the ㅡ drops before -아요/-어요. The syllable before it decides the ending: after ㅏ/ㅗ use 아요 (바쁘다 → 바빠요, and 아프다 → 아파요 from lesson 10), otherwise 어요 (예쁘다 → 예뻐요). One-syllable stems always take 어요: 크다 → 커요, 쓰다 → 써요. The past works the same way: 바빴어요, 컸어요.",
+          "zh": "词干以 ㅡ 结尾时，接 -아요/-어요 的时候 ㅡ 脱落。用哪个由前一个音节决定：前面是 ㅏ/ㅗ 用 아요（바쁘다 → 바빠요，第10课的 아프다 → 아파요），否则用 어요（예쁘다 → 예뻐요）。只有一个音节时总用 어요：크다 → 커요，쓰다 → 써요。过去时同理：바빴어요、컸어요。",
+          "uz": "ㅡ bilan tugasa, -아요/-어요 oldidan tushadi: 바빠요, 예뻐요, 커요, 써요.",
+          "tg": "Агар бо ㅡ анҷом ёбад, пеш аз -아요/-어요 меафтад: 바빠요, 예뻐요, 커요, 써요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -고 있어요 — «одет в…»",
+          "en": "4. -고 있어요 — “is wearing…”",
+          "zh": "4. -고 있어요 —— “穿着／戴着……”",
+          "uz": "4. -고 있어요 — «…kiygan»",
+          "tg": "4. -고 있어요 — «…пӯшидааст»"
+        },
+        "body": {
+          "ru": "С глаголами «надеть» -고 있어요 значит не процесс, а результат — во что человек одет: 민준 씨는 안경을 쓰고 있어요 — Минджун в очках; 수아 씨는 빨간 코트를 입고 있어요 — Суа в красном пальто. Так удобно описывать людей на фото и находить друзей в толпе: 저는 까만 모자를 쓰고 있어요 — я в чёрной шапке.",
+          "en": "With “put on” verbs, -고 있어요 shows the result rather than the process — what someone has on: 민준 씨는 안경을 쓰고 있어요 = Minjun is wearing glasses; 수아 씨는 빨간 코트를 입고 있어요 = Sua is wearing a red coat. It’s handy for describing people in photos or finding a friend in a crowd: 저는 까만 모자를 쓰고 있어요 = I’m in a black hat.",
+          "zh": "和“穿戴”动词连用时，-고 있어요 表示结果而不是过程，即穿着什么：민준 씨는 안경을 쓰고 있어요＝民俊戴着眼镜；수아 씨는 빨간 코트를 입고 있어요＝秀雅穿着红色大衣。描述照片里的人或在人群中找朋友时很好用：저는 까만 모자를 쓰고 있어요＝我戴着黑帽子。",
+          "uz": "«Kiymoq» fe’llarida -고 있어요 — natija: 안경을 쓰고 있어요 — koʻzoynakda.",
+          "tg": "Бо феълҳои «пӯшидан» -고 있어요 — натиҷа: 안경을 쓰고 있어요 — айнак дар чашм."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "A-ㄴ + N",
+          "examples": "예쁜 옷 · 큰 가방 · 비싼 구두",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "A-은 + N",
+          "examples": "작은 방 · 좋은 사람 · 짧은 머리",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "-는 + N",
+          "examples": "맛있는 음식 · 멋있는 코트",
+          "label": {
+            "ru": "있다 / 없다",
+            "en": "있다 / 없다",
+            "zh": "있다／없다",
+            "uz": "있다 / 없다",
+            "tg": "있다 / 없다"
+          }
+        },
+        {
+          "form": "ㅂ → 운 · ㄹ выпадает",
+          "examples": "귀여운 · 추운 · 긴",
+          "label": {
+            "ru": "особые",
+            "en": "special cases",
+            "zh": "特殊情况",
+            "uz": "maxsus",
+            "tg": "махсус"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "입다",
+          "examples": "코트 · 바지 · 치마 · 티셔츠",
+          "label": {
+            "ru": "тело",
+            "en": "body",
+            "zh": "身上",
+            "uz": "tana",
+            "tg": "бадан"
+          }
+        },
+        {
+          "form": "신다",
+          "examples": "구두 · 운동화 · 양말",
+          "label": {
+            "ru": "ноги",
+            "en": "feet",
+            "zh": "脚上",
+            "uz": "oyoq",
+            "tg": "пой"
+          }
+        },
+        {
+          "form": "쓰다",
+          "examples": "모자 · 안경 · 마스크",
+          "label": {
+            "ru": "голова, лицо",
+            "en": "head, face",
+            "zh": "头上、脸上",
+            "uz": "bosh, yuz",
+            "tg": "сар, рӯй"
+          }
+        },
+        {
+          "form": "끼다 · 하다",
+          "examples": "장갑을 껴요 · 목도리를 해요",
+          "label": {
+            "ru": "пальцы и прочее",
+            "en": "fingers and more",
+            "zh": "手指等",
+            "uz": "barmoq va boshqalar",
+            "tg": "ангушт ва ғ."
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "ㅡ + 아요 → ㅏ요",
+          "examples": "바빠요 · 아파요 · 나빠요",
+          "label": {
+            "ru": "после ㅏ / ㅗ",
+            "en": "after ㅏ / ㅗ",
+            "zh": "ㅏ／ㅗ 后",
+            "uz": "ㅏ / ㅗ dan keyin",
+            "tg": "баъди ㅏ / ㅗ"
+          }
+        },
+        {
+          "form": "ㅡ + 어요 → ㅓ요",
+          "examples": "예뻐요 · 커요 · 써요",
+          "label": {
+            "ru": "остальные",
+            "en": "others",
+            "zh": "其他",
+            "uz": "boshqalar",
+            "tg": "дигарон"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-고 있어요",
+          "examples": "안경을 쓰고 있어요 · 코트를 입고 있어요",
+          "label": {
+            "ru": "во что одет",
+            "en": "what someone has on",
+            "zh": "穿戴着",
+            "uz": "kiygan",
+            "tg": "пӯшидааст"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "리웨이 씨는 귀여운 모자를 좋아해요.",
+        "rom": "Riwei ssineun gwiyeoun mojareul joahaeyo.",
+        "tr": {
+          "ru": "Ли Вэй любит милые шапки.",
+          "en": "Li Wei likes cute hats.",
+          "zh": "李伟喜欢可爱的帽子。",
+          "uz": "Li Vey yoqimtoy shapkalarni yaxshi koʻradi.",
+          "tg": "Ли Вей кулоҳҳои дилраборо дӯст медорад."
+        }
+      },
+      {
+        "ko": "수아 씨는 긴 머리가 잘 어울려요.",
+        "rom": "Sua ssineun gin meoriga jal eoullyeoyo.",
+        "tr": {
+          "ru": "Суа очень идут длинные волосы.",
+          "en": "Long hair really suits Sua.",
+          "zh": "秀雅很适合长发。",
+          "uz": "Suaga uzun soch yarashadi.",
+          "tg": "Ба Суа мӯи дароз мезебад."
+        }
+      },
+      {
+        "ko": "겨울에는 장갑을 끼고 목도리를 해요.",
+        "rom": "Gyeoureneun janggabeul kkigo mokdorireul haeyo.",
+        "tr": {
+          "ru": "Зимой надеваю перчатки и шарф.",
+          "en": "In winter I wear gloves and a scarf.",
+          "zh": "冬天我戴手套、围围巾。",
+          "uz": "Qishda qoʻlqop va sharf taqaman.",
+          "tg": "Зимистон дастпӯшак ва гарданбанд мепӯшам."
+        }
+      },
+      {
+        "ko": "요즘 회사 일이 많아서 바빠요.",
+        "rom": "Yojeum hoesa iri manaseo bappayo.",
+        "tr": {
+          "ru": "Сейчас много работы, я занят.",
+          "en": "I’m busy these days — lots of work.",
+          "zh": "最近公司事情多，很忙。",
+          "uz": "Hozir ish koʻp, bandman.",
+          "tg": "Ҳоло кор зиёд, бандам."
+        },
+        "note": {
+          "ru": "요즘 — в последнее время",
+          "en": "요즘 = these days",
+          "zh": "요즘＝最近",
+          "uz": "hozir",
+          "tg": "ҳоло"
+        }
+      },
+      {
+        "ko": "이 바지는 좀 커요. 작은 사이즈 있어요?",
+        "rom": "I bajineun jom keoyo. Jageun saijeu isseoyo?",
+        "tr": {
+          "ru": "Эти брюки великоваты. Есть размер поменьше?",
+          "en": "These trousers are a bit big. Do you have a smaller size?",
+          "zh": "这条裤子有点大。有小一点的号吗？",
+          "uz": "Bu shim biroz katta. Kichikrogʻi bormi?",
+          "tg": "Ин шим каме калон. Андозаи хурдтар ҳаст?"
+        }
+      },
+      {
+        "ko": "저 사람은 까만 안경을 쓰고 있어요.",
+        "rom": "Jeo sarameun kkaman angyeongeul sseugo isseoyo.",
+        "tr": {
+          "ru": "Вон тот человек в чёрных очках.",
+          "en": "That person is wearing black glasses.",
+          "zh": "那个人戴着黑色眼镜。",
+          "uz": "Ana u odam qora koʻzoynak taqqan.",
+          "tg": "Он одам айнаки сиёҳ дорад."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 __ 가방을 사고 싶어요.",
+        "options": [
+          "큰",
+          "크은"
+        ],
+        "answer": "큰",
+        "why": {
+          "ru": "크 — гласная → ㄴ",
+          "en": "크 ends in a vowel → ㄴ",
+          "zh": "크 无收音 → ㄴ",
+          "uz": "크 → 큰",
+          "tg": "크 → 큰"
+        }
+      },
+      {
+        "question": "어제 __ 영화를 봤어요.",
+        "options": [
+          "재미있은",
+          "재미있는"
+        ],
+        "answer": "재미있는",
+        "why": {
+          "ru": "있다 → 는",
+          "en": "있다 → 는",
+          "zh": "있다 → 는",
+          "uz": "있다 → 는",
+          "tg": "있다 → 는"
+        }
+      },
+      {
+        "question": "오늘은 __ 날씨예요.",
+        "options": [
+          "춥은",
+          "추운"
+        ],
+        "answer": "추운",
+        "why": {
+          "ru": "춥다: ㅂ → 운",
+          "en": "춥다: ㅂ → 운",
+          "zh": "춥다：ㅂ → 운",
+          "uz": "ㅂ → 운",
+          "tg": "ㅂ → 운"
+        }
+      },
+      {
+        "question": "비가 와요. 장화를 __.",
+        "options": [
+          "입으세요",
+          "신으세요"
+        ],
+        "answer": "신으세요",
+        "why": {
+          "ru": "на ноги → 신다 (장화 — резиновые сапоги)",
+          "en": "for the feet → 신다 (장화 = rain boots)",
+          "zh": "穿在脚上 → 신다（장화＝雨靴）",
+          "uz": "oyoqqa → 신다",
+          "tg": "ба пой → 신다"
+        }
+      },
+      {
+        "question": "햇빛이 강해요. 모자를 __.",
+        "options": [
+          "입으세요",
+          "쓰세요"
+        ],
+        "answer": "쓰세요",
+        "why": {
+          "ru": "на голову → 쓰다",
+          "en": "on the head → 쓰다",
+          "zh": "戴在头上 → 쓰다",
+          "uz": "boshga → 쓰다",
+          "tg": "ба сар → 쓰다"
+        }
+      },
+      {
+        "question": "이 치마 정말 __!",
+        "options": [
+          "예뻐요",
+          "예쁘어요"
+        ],
+        "answer": "예뻐요",
+        "why": {
+          "ru": "ㅡ выпадает: 예쁘 + 어요 → 예뻐요",
+          "en": "ㅡ drops: 예쁘 + 어요 → 예뻐요",
+          "zh": "ㅡ 脱落：예쁘 + 어요 → 예뻐요",
+          "uz": "ㅡ tushadi",
+          "tg": "ㅡ меафтад"
+        }
+      },
+      {
+        "question": "어제 너무 __. 전화 못 했어요.",
+        "options": [
+          "바빴어요",
+          "바뻤어요"
+        ],
+        "answer": "바빴어요",
+        "why": {
+          "ru": "перед ㅡ стоит ㅏ → 바빴어요",
+          "en": "ㅏ before ㅡ → 바빴어요",
+          "zh": "ㅡ 前是 ㅏ → 바빴어요",
+          "uz": "ㅏ → 바빴어요",
+          "tg": "ㅏ → 바빴어요"
+        }
+      },
+      {
+        "question": "사진에서 민준 씨는 파란 셔츠를 __.",
+        "options": [
+          "입을게요",
+          "입고 있어요"
+        ],
+        "answer": "입고 있어요",
+        "why": {
+          "ru": "во что одет → -고 있어요",
+          "en": "what he’s wearing → -고 있어요",
+          "zh": "穿着 → -고 있어요",
+          "uz": "kiygan → -고 있어요",
+          "tg": "пӯшидааст → -고 있어요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "이 사진은 제 집들이 사진이에요.",
+      "rom": "I sajineun je jipdeuri sajinieyo.",
+      "tr": {
+        "ru": "Это фото с моего новоселья.",
+        "en": "This is a photo from my housewarming.",
+        "zh": "这是我乔迁宴的照片。",
+        "uz": "Bu mening uy toʻyim surati.",
+        "tg": "Ин акси ҷашни хонаи нави ман аст."
+      }
+    },
+    {
+      "ko": "안경을 쓰고 있는 사람은 민준 씨예요.",
+      "rom": "Angyeongeul sseugo inneun sarameun Minjun ssiyeyo.",
+      "tr": {
+        "ru": "Тот, кто в очках, — Минджун.",
+        "en": "The one wearing glasses is Minjun.",
+        "zh": "戴眼镜的是民俊。",
+        "uz": "Koʻzoynak taqqan — Minjun.",
+        "tg": "Он ки айнак дорад, Минҷун аст."
+      },
+      "note": {
+        "ru": "-고 있는 사람 — «человек, который…» (урок 33)",
+        "en": "-고 있는 사람 = “the person who is…” (lesson 33)",
+        "zh": "-고 있는 사람＝“正在……的人”（第33课）",
+        "uz": "…gan odam",
+        "tg": "одаме, ки…"
+      }
+    },
+    {
+      "ko": "민준 씨는 파란 셔츠를 입고 까만 바지를 입고 있어요.",
+      "rom": "Minjun ssineun paran syeocheureul ipgo kkaman bajireul ipgo isseoyo.",
+      "tr": {
+        "ru": "Минджун в синей рубашке и чёрных брюках.",
+        "en": "Minjun is in a blue shirt and black trousers.",
+        "zh": "民俊穿着蓝衬衫和黑裤子。",
+        "uz": "Minjun koʻk koʻylak va qora shimda.",
+        "tg": "Минҷун куртаи кабуд ва шими сиёҳ дорад."
+      }
+    },
+    {
+      "ko": "옆에 있는 여자는 민준 씨 동생 수아 씨예요.",
+      "rom": "Yeope inneun yeojaneun Minjun ssi dongsaeng Sua ssiyeyo.",
+      "tr": {
+        "ru": "Девушка рядом — его младшая сестра Суа.",
+        "en": "The woman next to him is his younger sister Sua.",
+        "zh": "旁边的女生是民俊的妹妹秀雅。",
+        "uz": "Yonidagi qiz — uning singlisi Sua.",
+        "tg": "Духтари паҳлӯ хоҳари хурдиаш Суа аст."
+      }
+    },
+    {
+      "ko": "수아 씨는 머리가 길고 빨간 원피스를 입고 있어요.",
+      "rom": "Sua ssineun meoriga gilgo ppalgan wonpiseureul ipgo isseoyo.",
+      "tr": {
+        "ru": "У Суа длинные волосы, она в красном платье.",
+        "en": "Sua has long hair and is wearing a red dress.",
+        "zh": "秀雅留着长发，穿着红色连衣裙。",
+        "uz": "Suaning sochi uzun, qizil koʻylakda.",
+        "tg": "Суа мӯи дароз дорад ва пероҳани сурх пӯшидааст."
+      },
+      "note": {
+        "ru": "원피스 — платье",
+        "en": "원피스 = dress",
+        "zh": "원피스＝连衣裙",
+        "uz": "koʻylak (ayollar)",
+        "tg": "пероҳан (занона)"
+      }
+    },
+    {
+      "ko": "수아 씨는 대학생이에요. 웃는 얼굴이 정말 예뻐요.",
+      "rom": "Sua ssineun daehaksaengieyo. Unneun eolguri jeongmal yeppeoyo.",
+      "tr": {
+        "ru": "Суа студентка. У неё очень красивая улыбка.",
+        "en": "Sua is a university student. She has a lovely smile.",
+        "zh": "秀雅是大学生，笑起来很好看。",
+        "uz": "Sua talaba. Kulgan yuzi juda chiroyli.",
+        "tg": "Суа донишҷӯ аст. Табассумаш хеле зебо."
+      },
+      "note": {
+        "ru": "웃는 얼굴 — улыбающееся лицо",
+        "en": "웃는 얼굴 = smiling face",
+        "zh": "웃는 얼굴＝笑脸",
+        "uz": "kulgan yuz",
+        "tg": "чеҳраи хандон"
+      }
+    },
+    {
+      "ko": "저는 하얀 티셔츠를 입고 모자를 쓰고 있어요.",
+      "rom": "Jeoneun hayan tisyeocheureul ipgo mojareul sseugo isseoyo.",
+      "tr": {
+        "ru": "Я в белой футболке и в шапке.",
+        "en": "I’m in a white T-shirt and a cap.",
+        "zh": "我穿着白T恤，戴着帽子。",
+        "uz": "Men oq futbolkada va shapkadaman.",
+        "tg": "Ман футболкаи сафед ва кулоҳ дорам."
+      }
+    },
+    {
+      "ko": "그런데 곧 겨울이에요. 따뜻한 코트를 사러 갈 거예요.",
+      "rom": "Geureonde got gyeourieyo. Ttatteuthan koteureul sareo gal geoyeyo.",
+      "tr": {
+        "ru": "Но скоро зима. Пойду покупать тёплое пальто.",
+        "en": "But winter is coming soon. I’m going to buy a warm coat.",
+        "zh": "不过快到冬天了，我要去买一件暖和的大衣。",
+        "uz": "Lekin tez orada qish. Issiq palto olgani boraman.",
+        "tg": "Аммо ба зудӣ зимистон. Барои харидани палтои гарм меравам."
+      },
+      "note": {
+        "ru": "그런데 — но, кстати; 곧 — скоро",
+        "en": "그런데 = but, by the way; 곧 = soon",
+        "zh": "그런데＝不过；곧＝马上",
+        "uz": "lekin; tez orada",
+        "tg": "аммо; ба зудӣ"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 이 까만 코트 어때요?",
+        "rom": "Riwei ssi, i kkaman koteu eottaeyo?",
+        "tr": {
+          "ru": "Ли Вэй, как вам это чёрное пальто?",
+          "en": "Li Wei, what do you think of this black coat?",
+          "zh": "李伟，这件黑大衣怎么样？",
+          "uz": "Li Vey, bu qora palto qanday?",
+          "tg": "Ли Вей, ин палтои сиёҳ чӣ хел?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "멋있지만 너무 길어요. 저는 키가 작아요.",
+        "rom": "Meositjiman neomu gireoyo. Jeoneun kiga jagayo.",
+        "tr": {
+          "ru": "Стильное, но слишком длинное. Я невысокий.",
+          "en": "It’s stylish but too long. I’m not tall.",
+          "zh": "挺帅的，但是太长了。我个子矮。",
+          "uz": "Zoʻr, lekin juda uzun. Boʻyim past.",
+          "tg": "Зебо, аммо хеле дароз. Ман қадпастам."
+        },
+        "note": {
+          "ru": "키가 작아요 — невысокий",
+          "en": "키가 작아요 = I’m short",
+          "zh": "키가 작아요＝个子矮",
+          "uz": "boʻyim past",
+          "tg": "қадам паст"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 이 짧은 코트를 입어 보세요.",
+        "rom": "Geureom i jjalbeun koteureul ibeo boseyo.",
+        "tr": {
+          "ru": "Тогда примерьте вот это короткое.",
+          "en": "Then try on this short one.",
+          "zh": "那你试试这件短的。",
+          "uz": "Unda bu qisqasini kiyib koʻring.",
+          "tg": "Пас ин кӯтоҳашро пӯшида бинед."
+        },
+        "note": {
+          "ru": "-아/어 보세요 — «попробуйте» (урок 32)",
+          "en": "-아/어 보세요 = “try …ing” (lesson 32)",
+          "zh": "-아/어 보세요＝“试试”（第32课）",
+          "uz": "kiyib koʻring",
+          "tg": "пӯшида бинед"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "어때요? 잘 어울려요?",
+        "rom": "Eottaeyo? Jal eoullyeoyo?",
+        "tr": {
+          "ru": "Ну как? Идёт?",
+          "en": "How is it? Does it suit me?",
+          "zh": "怎么样？合适吗？",
+          "uz": "Qanday? Yarashdimi?",
+          "tg": "Чӣ хел? Мезебад?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 아주 잘 어울려요! 색도 예뻐요.",
+        "rom": "Ne, aju jal eoullyeoyo! Saekdo yeppeoyo.",
+        "tr": {
+          "ru": "Да, очень идёт! И цвет красивый.",
+          "en": "Yes, it really suits you! The colour’s nice too.",
+          "zh": "嗯，很适合你！颜色也好看。",
+          "uz": "Ha, juda yarashdi! Rangi ham chiroyli.",
+          "tg": "Ҳа, хеле мезебад! Рангаш ҳам зебо."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좀 비싸네요. 이십만 원이에요.",
+        "rom": "Jom bissaneyo. Isimman wonieyo.",
+        "tr": {
+          "ru": "Дороговато. Двести тысяч вон.",
+          "en": "It’s a bit pricey. Two hundred thousand won.",
+          "zh": "有点贵啊。二十万韩元。",
+          "uz": "Biroz qimmat. Ikki yuz ming von.",
+          "tg": "Каме гарон. Дусад ҳазор вон."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "오늘 할인해요. 삼십 퍼센트 싸요.",
+        "rom": "Oneul harinhaeyo. Samsip peosenteu ssayo.",
+        "tr": {
+          "ru": "Сегодня скидка. На тридцать процентов дешевле.",
+          "en": "There’s a sale today. It’s thirty percent off.",
+          "zh": "今天打折，便宜百分之三十。",
+          "uz": "Bugun chegirma. Oʻttiz foiz arzon.",
+          "tg": "Имрӯз тахфиф. Сӣ фоиз арзонтар."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 그럼 살게요! 장갑도 하나 살까요?",
+        "rom": "Wa, geureom salgeyo! Janggapdo hana salkkayo?",
+        "tr": {
+          "ru": "Ух ты, тогда беру! Может, ещё и перчатки купить?",
+          "en": "Wow, then I’ll take it! Shall I get some gloves too?",
+          "zh": "哇，那我买了！要不要也买副手套？",
+          "uz": "Voy, unda olaman! Qoʻlqop ham olaymi?",
+          "tg": "Во, пас мегирам! Дастпӯшак ҳам гирам?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 서울 겨울은 정말 추워요. 꼭 끼세요.",
+        "rom": "Joayo. Seoul gyeoureun jeongmal chuwoyo. Kkok kkiseyo.",
+        "tr": {
+          "ru": "Да. Зима в Сеуле очень холодная. Обязательно носите.",
+          "en": "Good idea. Seoul winters are really cold. Be sure to wear them.",
+          "zh": "好啊。首尔的冬天特别冷，一定要戴。",
+          "uz": "Ha. Seul qishi juda sovuq. Albatta taqing.",
+          "tg": "Ҳа. Зимистони Сеул хеле хунук. Ҳатман пӯшед."
+        },
+        "note": {
+          "ru": "꼭 — обязательно",
+          "en": "꼭 = be sure to",
+          "zh": "꼭＝一定",
+          "uz": "albatta",
+          "tg": "ҳатман"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "이제 겨울도 괜찮아요. 감사합니다, 패션 선생님!",
+        "rom": "Ije gyeouldo gwaenchanayo. Gamsahamnida, paesyeon seonsaengnim!",
+        "tr": {
+          "ru": "Теперь и зима не страшна. Спасибо, учитель моды!",
+          "en": "Now I’m ready for winter. Thank you, fashion teacher!",
+          "zh": "现在冬天也不怕了。谢谢你，时尚老师！",
+          "uz": "Endi qish ham qoʻrqinchli emas. Rahmat, moda ustozi!",
+          "tg": "Акнун зимистон ҳам натарсонад. Ташаккур, устоди мӯд!"
+        },
+        "note": {
+          "ru": "이제 — теперь",
+          "en": "이제 = now",
+          "zh": "이제＝现在",
+          "uz": "endi",
+          "tg": "акнун"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "커플룩",
+    "fact": {
+      "ru": "В Корее пары часто одеваются одинаково — 커플룩 («парный образ»): одинаковые футболки, кроссовки или куртки. На свиданиях в парках развлечений это почти норма. Бывают даже «семейные образы» — 가족룩 — для фото. Если увидите в Сеуле двух людей в одинаковых худи, скорее всего, это пара.",
+      "en": "In Korea couples often dress alike — 커플룩, the “couple look”: matching T-shirts, trainers or jackets. On dates at amusement parks it’s almost the norm. There are even “family looks” — 가족룩 — for photos. If you see two people in identical hoodies in Seoul, they’re probably a couple.",
+      "zh": "在韩国，情侣常常穿一样的衣服——커플룩（情侣装）：一样的T恤、运动鞋或外套。去游乐园约会时几乎成了惯例。拍照时还有“家庭装”——가족룩。如果你在首尔看到两个人穿着一样的卫衣，他们多半是一对情侣。",
+      "uz": "Koreyada juftliklar bir xil kiyinishadi — 커플룩: bir xil futbolka, krossovka.",
+      "tg": "Дар Корея ҷуфтҳо якхела либос мепӯшанд — 커플룩: футболка, кроссовкаи якхела."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите себя или друга. Шаблоны: 저는 {thing}을/를 입고 있어요 — 저는 파란 셔츠를 입고 있어요, я в синей рубашке; {person}은/는 안경을 써요 — 민준 씨는 안경을 써요, Минджун носит очки; 이 {thing} 정말 예뻐요 — 이 코트 정말 예뻐요, это пальто очень красивое.",
+      "en": "Describe yourself or a friend. Patterns: 저는 {thing}을/를 입고 있어요 — 저는 파란 셔츠를 입고 있어요, I’m in a blue shirt; {person}은/는 안경을 써요 — 민준 씨는 안경을 써요, Minjun wears glasses; 이 {thing} 정말 예뻐요 — 이 코트 정말 예뻐요, this coat is really pretty.",
+      "zh": "描述自己或朋友。句型：저는 {thing}을/를 입고 있어요 —— 저는 파란 셔츠를 입고 있어요，我穿着蓝衬衫；{person}은/는 안경을 써요 —— 민준 씨는 안경을 써요，民俊戴眼镜；이 {thing} 정말 예뻐요 —— 이 코트 정말 예뻐요，这件大衣真漂亮。",
+      "uz": "Oʻzingizni tasvirlang: 저는 {thing}을/를 입고 있어요; {person}은/는 안경을 써요; 이 {thing} 정말 예뻐요.",
+      "tg": "Худро тасвир кунед: 저는 {thing}을/를 입고 있어요; {person}은/는 안경을 써요; 이 {thing} 정말 예뻐요."
+    },
+    "summary": [
+      {
+        "ru": "Прилагательное перед существительным: 예쁜 옷, 작은 방, 맛있는 음식",
+        "en": "Adjectives before nouns: 예쁜 옷, 작은 방, 맛있는 음식",
+        "zh": "形容词修饰名词：예쁜 옷、작은 방、맛있는 음식",
+        "uz": "예쁜 옷, 작은 방",
+        "tg": "예쁜 옷, 작은 방"
+      },
+      {
+        "ru": "«Надеть»: 입다, 신다, 쓰다, 끼다, 하다; снять — 벗다",
+        "en": "“Put on”: 입다, 신다, 쓰다, 끼다, 하다; take off — 벗다",
+        "zh": "“穿戴”：입다、신다、쓰다、끼다、하다；脱 —— 벗다",
+        "uz": "입다, 신다, 쓰다, 끼다; 벗다",
+        "tg": "입다, 신다, 쓰다, 끼다; 벗다"
+      },
+      {
+        "ru": "ㅡ выпадает: 예뻐요, 바빠요, 커요, 써요",
+        "en": "ㅡ drops: 예뻐요, 바빠요, 커요, 써요",
+        "zh": "ㅡ 脱落：예뻐요、바빠요、커요、써요",
+        "uz": "예뻐요, 바빠요",
+        "tg": "예뻐요, 바빠요"
+      },
+      {
+        "ru": "Описывать людей: 안경을 쓰고 있어요, 잘 어울려요",
+        "en": "Describe people: 안경을 쓰고 있어요, 잘 어울려요",
+        "zh": "描述人：안경을 쓰고 있어요、잘 어울려요",
+        "uz": "안경을 쓰고 있어요",
+        "tg": "안경을 쓰고 있어요"
+      }
+    ]
+  }
+}
