@@ -458,7 +458,7 @@
     {
       "number": 25,
       "hz": "습니다",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Официальный стиль",
         "en": "Formal speech",
@@ -473,7 +473,7 @@
     {
       "number": 26,
       "hz": "높임말",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Говорим со старшими",
         "en": "Talking to elders",
@@ -488,7 +488,7 @@
     {
       "number": 27,
       "hz": "선물",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Подарки и поздравления",
         "en": "Gifts and congratulations",
@@ -503,7 +503,7 @@
     {
       "number": 28,
       "hz": "명절",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Праздники: Соллаль и Чхусок",
         "en": "Holidays: Seollal and Chuseok",
@@ -518,7 +518,7 @@
     {
       "number": 29,
       "hz": "감정",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Чувства и настроение",
         "en": "Feelings and moods",
@@ -533,7 +533,7 @@
     {
       "number": 30,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Выжимка блока 5",
         "en": "Unit 5 review",
