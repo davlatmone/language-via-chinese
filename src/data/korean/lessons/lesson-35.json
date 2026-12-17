@@ -1,0 +1,1260 @@
+{
+  "id": "lesson-35",
+  "slug": "lesson-35",
+  "number": 35,
+  "status": "ready",
+  "track": "learn",
+  "hz": "후기",
+  "title": {
+    "ru": "Урок 35. Впечатления о поездке",
+    "en": "Lesson 35. Trip impressions",
+    "zh": "第35课 · 旅行感想",
+    "uz": "35-dars. Sayohat taassurotlari",
+    "tg": "Дарси 35. Таассуроти сафар"
+  },
+  "subtitle": {
+    "ru": "Поделиться впечатлениями, мягко высказать мнение и написать отзыв: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Share impressions, give a gentle opinion and write a review: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "分享感想、委婉地表达看法、写评价：-는 것 같아요、-(으)ㄴ 것 같아요、-았/었는데、-아/어서 좋았어요／아쉬웠어요。20个单词、4个语法、课文和对话。",
+    "uz": "Taassurot bilan boʻlishish, sharh yozish: -는 것 같아요, -았/었는데, -아/어서 좋았어요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Таассурот нақл кардан, тақриз навиштан: -는 것 같아요, -았/었는데, -아/어서 좋았어요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 34",
+      "en": "Review of lesson 34",
+      "zh": "复习第34课",
+      "uz": "34-darsni takrorlash",
+      "tg": "Такрори дарси 34"
+    },
+    "gram": {
+      "ru": "Грамматика: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요",
+      "en": "Grammar: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요",
+      "zh": "语法：-는 것 같아요、-(으)ㄴ 것 같아요、-았/었는데、-아/어서 좋았어요 / 아쉬웠어요",
+      "uz": "Grammatika: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요",
+      "tg": "Грамматика: -는 것 같아요, -(으)ㄴ 것 같아요, -았/었는데, -아/어서 좋았어요 / 아쉬웠어요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним, как объяснять дорогу: (으)로, -아/어서, -다가, -(으)면 돼요.",
+      "en": "Recall giving directions: (으)로, -아/어서, -다가, -(으)면 돼요.",
+      "zh": "复习指路：(으)로、-아/어서、-다가、-(으)면 돼요。",
+      "uz": "Yoʻl tushuntirishni eslang: (으)로, -아/어서, -다가, -(으)면 돼요.",
+      "tg": "Роҳ фаҳмонданро ёд кунед: (으)로, -아/어서, -다가, -(으)면 돼요."
+    },
+    "words": {
+      "ru": "20 слов для отзывов: «отзыв», «советовать», «атмосфера», «жаль», «воспоминание», «ночной рынок», «рассвет».",
+      "en": "20 words for reviews: “review”, “to recommend”, “atmosphere”, “a pity”, “memory”, “night market”, “sunrise”.",
+      "zh": "20个写评价用的词：“评价”“推荐”“气氛”“可惜”“回忆”“夜市”“日出”。",
+      "uz": "Sharh uchun 20 soʻz: «sharh», «tavsiya qilmoq», «muhit», «afsus», «xotira».",
+      "tg": "20 калима барои тақриз: «тақриз», «тавсия кардан», «фазо», «афсӯс», «хотира»."
+    },
+    "gram": {
+      "ru": "Корейцы редко говорят прямо «это так». Чаще — «кажется, …». Учимся мягко высказывать мнение и рассказывать, что было хорошо, а что — жаль.",
+      "en": "Koreans rarely say bluntly “it is so”. More often — “it seems…”. We learn to give opinions gently and say what was good and what was a pity.",
+      "zh": "韩国人很少直接说“就是这样”，更常说“好像……”。我们来学委婉地表达看法，说说哪里好、哪里可惜。",
+      "uz": "Koreyslar toʻgʻridan-toʻgʻri emas, «shekilli» deydi. Fikrni yumshoq aytishni oʻrganamiz.",
+      "tg": "Кореягиҳо рост не, «гумон мекунам» мегӯянд. Фикрро мулоим гуфтанро меомӯзем."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет в блог отзыв обо всей поездке в Пусан. Найдите все 것 같아요.",
+      "en": "Li Wei writes a blog review of the whole Busan trip. Find every 것 같아요.",
+      "zh": "李伟在博客上写整个釜山之行的感想。找出所有的 것 같아요。",
+      "uz": "Li Vey butun Pusan sayohati haqida sharh yozadi.",
+      "tg": "Ли Вей дар бораи тамоми сафари Пусан тақриз менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "В поезде домой друзья вспоминают поездку и решают, что было лучше всего. Сначала послушайте, потом выберите роль.",
+      "en": "On the train home the friends look back on the trip and decide what was best. Listen first, then pick a role.",
+      "zh": "回程的火车上，两人回忆这次旅行，聊聊什么最好。先听，再选一个角色。",
+      "uz": "Uyga qaytish poyezdida doʻstlar sayohatni eslaydi.",
+      "tg": "Дар қатораи бозгашт дӯстон сафарро ёд мекунанд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Поверните на перекрёстке направо.»",
+        "en": "“Turn right at the crossroads.”",
+        "zh": "“在十字路口往右拐。”",
+        "uz": "«Chorrahada oʻngga buriling.»",
+        "tg": "«Дар чорроҳа ба рост гардед.»"
+      },
+      "options": [
+        "사거리에서 오른쪽에 도세요.",
+        "사거리에서 오른쪽으로 도세요.",
+        "사거리에서 오른쪽으로 돌으세요."
+      ],
+      "answer": "사거리에서 오른쪽으로 도세요.",
+      "why": {
+        "ru": "돌다 → 도세요; направление → (으)로",
+        "en": "돌다 → 도세요; direction → (으)로",
+        "zh": "돌다 → 도세요；方向 → (으)로",
+        "uz": "→ 으로 도세요",
+        "tg": "→ 으로 도세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Перейдите дорогу и идите налево.»",
+        "en": "“Cross the road and go left.”",
+        "zh": "“过马路后往左走。”",
+        "uz": "«Yoʻldan oʻtib, chapga boring.»",
+        "tg": "«Аз роҳ гузашта, ба чап равед.»"
+      },
+      "options": [
+        "길을 건너다가서 왼쪽으로 가세요.",
+        "길을 건너서 왼쪽으로 가세요.",
+        "길을 건넜어서 왼쪽으로 가세요."
+      ],
+      "answer": "길을 건너서 왼쪽으로 가세요.",
+      "why": {
+        "ru": "сделав, потом → -아/어서",
+        "en": "do, then → -아/어서",
+        "zh": "……然后 → -아/어서",
+        "uz": "→ 건너서",
+        "tg": "→ 건너서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Идите прямо, а у светофора поверните.»",
+        "en": "“Go straight, then turn at the traffic lights.”",
+        "zh": "“一直走，到红绿灯拐弯。”",
+        "uz": "«Toʻgʻri borib, svetoforda buriling.»",
+        "tg": "«Рост рафта, дар светофор гардед.»"
+      },
+      "options": [
+        "쭉 가다가 신호등에서 도세요.",
+        "쭉 가다서 신호등에서 도세요.",
+        "쭉 가면서다가 신호등에서 도세요."
+      ],
+      "answer": "쭉 가다가 신호등에서 도세요.",
+      "why": {
+        "ru": "«идите, а потом» → -다가",
+        "en": "“go, then” → -다가",
+        "zh": "“走着，然后” → -다가",
+        "uz": "→ 가다가",
+        "tg": "→ 가다가"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Просто садитесь на вторую линию.»",
+        "en": "“Just take Line 2.”",
+        "zh": "“坐2号线就行。”",
+        "uz": "«2-liniyaga chiqsangiz boʻldi.»",
+        "tg": "«Ба хати 2 нишинед, басанда.»"
+      },
+      "options": [
+        "2호선을 타면 안 돼요.",
+        "2호선을 타면 돼요.",
+        "2호선을 타도 안 돼요."
+      ],
+      "answer": "2호선을 타면 돼요.",
+      "why": {
+        "ru": "«достаточно» → -(으)면 돼요",
+        "en": "“all you need” → -(으)면 돼요",
+        "zh": "“就行” → -(으)면 돼요",
+        "uz": "→ 타면 돼요",
+        "tg": "→ 타면 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я заблудился.»",
+        "en": "“I’m lost.”",
+        "zh": "“我迷路了。”",
+        "uz": "«Adashib qoldim.»",
+        "tg": "«Гум шудам.»"
+      },
+      "options": [
+        "길을 돌았어요.",
+        "길을 건넜어요.",
+        "길을 잃었어요."
+      ],
+      "answer": "길을 잃었어요.",
+      "why": {
+        "ru": "заблудиться → 길을 잃다",
+        "en": "get lost → 길을 잃다",
+        "zh": "迷路 → 길을 잃다",
+        "uz": "→ 길을 잃었어요",
+        "tg": "→ 길을 잃었어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "후기",
+      "rom": "hugi",
+      "meaning": {
+        "ru": "отзыв",
+        "en": "review",
+        "zh": "评价，后记",
+        "uz": "sharh",
+        "tg": "тақриз"
+      },
+      "note": {
+        "ru": "후기를 남겨요 — оставляю отзыв",
+        "en": "후기를 남겨요 = I leave a review",
+        "zh": "후기를 남겨요＝留评价",
+        "uz": "sharh qoldiraman",
+        "tg": "тақриз мегузорам"
+      }
+    },
+    {
+      "ko": "남기다",
+      "rom": "namgida",
+      "meaning": {
+        "ru": "оставлять",
+        "en": "to leave (behind)",
+        "zh": "留下",
+        "uz": "qoldirmoq",
+        "tg": "гузоштан"
+      },
+      "note": {
+        "ru": "음식을 남겨요 — оставляю еду (не доедаю)",
+        "en": "음식을 남겨요 = I leave food uneaten",
+        "zh": "음식을 남겨요＝剩饭",
+        "uz": "ovqat qoldiraman",
+        "tg": "хӯрок мемонам"
+      }
+    },
+    {
+      "ko": "추천하다",
+      "rom": "chucheonhada",
+      "meaning": {
+        "ru": "рекомендовать, советовать",
+        "en": "to recommend",
+        "zh": "推荐",
+        "uz": "tavsiya qilmoq",
+        "tg": "тавсия кардан"
+      },
+      "note": {
+        "ru": "강력 추천! — очень советую!",
+        "en": "강력 추천! = highly recommended!",
+        "zh": "강력 추천!＝强烈推荐！",
+        "uz": "qatʼiy tavsiya!",
+        "tg": "ҳатман тавсия!"
+      }
+    },
+    {
+      "ko": "별점",
+      "rom": "byeoljeom",
+      "meaning": {
+        "ru": "оценка в звёздах",
+        "en": "star rating",
+        "zh": "星级评分",
+        "uz": "yulduzli baho",
+        "tg": "баҳои ситорагӣ"
+      }
+    },
+    {
+      "ko": "최고",
+      "rom": "choego",
+      "meaning": {
+        "ru": "лучший, высший",
+        "en": "the best",
+        "zh": "最好，最棒",
+        "uz": "eng zoʻr",
+        "tg": "беҳтарин"
+      },
+      "note": {
+        "ru": "최고예요! — супер!",
+        "en": "최고예요! = it’s the best!",
+        "zh": "최고예요!＝太棒了！",
+        "uz": "eng zoʻr!",
+        "tg": "олӣ!"
+      }
+    },
+    {
+      "ko": "분위기",
+      "rom": "bunwigi",
+      "meaning": {
+        "ru": "атмосфера",
+        "en": "atmosphere, vibe",
+        "zh": "气氛",
+        "uz": "muhit",
+        "tg": "фазо"
+      },
+      "note": {
+        "ru": "분위기가 좋아요 — приятная атмосфера",
+        "en": "분위기가 좋아요 = nice atmosphere",
+        "zh": "분위기가 좋아요＝气氛很好",
+        "uz": "muhit yaxshi",
+        "tg": "фазо хуб"
+      }
+    },
+    {
+      "ko": "만족하다",
+      "rom": "manjokada",
+      "meaning": {
+        "ru": "быть довольным",
+        "en": "to be satisfied",
+        "zh": "满意",
+        "uz": "mamnun boʻlmoq",
+        "tg": "қонеъ будан"
+      }
+    },
+    {
+      "ko": "아쉽다",
+      "rom": "aswipda",
+      "meaning": {
+        "ru": "жаль, досадно",
+        "en": "to be a pity",
+        "zh": "可惜，遗憾",
+        "uz": "afsus",
+        "tg": "афсӯс"
+      },
+      "note": {
+        "ru": "ㅂ: 아쉬워요 — жаль",
+        "en": "ㅂ: 아쉬워요 = what a pity",
+        "zh": "ㅂ：아쉬워요＝真可惜",
+        "uz": "afsus",
+        "tg": "афсӯс"
+      }
+    },
+    {
+      "ko": "불편하다",
+      "rom": "bulpyeonhada",
+      "meaning": {
+        "ru": "неудобный",
+        "en": "inconvenient, uncomfortable",
+        "zh": "不方便，不舒服",
+        "uz": "noqulay",
+        "tg": "нороҳат"
+      }
+    },
+    {
+      "ko": "힘들다",
+      "rom": "himdeulda",
+      "meaning": {
+        "ru": "тяжёлый, утомительный",
+        "en": "hard, tiring",
+        "zh": "累，辛苦",
+        "uz": "qiyin, charchatadigan",
+        "tg": "вазнин, хастакунанда"
+      },
+      "note": {
+        "ru": "ㄹ: 힘든 하루 — тяжёлый день",
+        "en": "ㄹ: 힘든 하루 = a hard day",
+        "zh": "ㄹ：힘든 하루＝辛苦的一天",
+        "uz": "qiyin kun",
+        "tg": "рӯзи вазнин"
+      }
+    },
+    {
+      "ko": "아름답다",
+      "rom": "areumdapda",
+      "meaning": {
+        "ru": "красивый, прекрасный",
+        "en": "beautiful",
+        "zh": "美丽",
+        "uz": "goʻzal",
+        "tg": "зебо"
+      },
+      "note": {
+        "ru": "ㅂ: 아름다워요",
+        "en": "ㅂ: 아름다워요",
+        "zh": "ㅂ：아름다워요",
+        "uz": "→ 아름다워요",
+        "tg": "→ 아름다워요"
+      }
+    },
+    {
+      "ko": "붐비다",
+      "rom": "bumbida",
+      "meaning": {
+        "ru": "быть переполненным",
+        "en": "to be crowded",
+        "zh": "拥挤",
+        "uz": "gavjum boʻlmoq",
+        "tg": "серодам будан"
+      }
+    },
+    {
+      "ko": "즐기다",
+      "rom": "jeulgida",
+      "meaning": {
+        "ru": "наслаждаться",
+        "en": "to enjoy",
+        "zh": "享受",
+        "uz": "zavqlanmoq",
+        "tg": "лаззат бурдан"
+      },
+      "note": {
+        "ru": "여행을 즐겨요 — наслаждаюсь поездкой",
+        "en": "여행을 즐겨요 = I enjoy the trip",
+        "zh": "여행을 즐겨요＝享受旅行",
+        "uz": "sayohatdan zavqlanaman",
+        "tg": "аз сафар лаззат мебарам"
+      }
+    },
+    {
+      "ko": "볼거리",
+      "rom": "bolgeori",
+      "meaning": {
+        "ru": "на что посмотреть",
+        "en": "things to see",
+        "zh": "看头，景点",
+        "uz": "koʻrishga arziydigan narsalar",
+        "tg": "дидании чизҳо"
+      },
+      "note": {
+        "ru": "먹거리 — что поесть",
+        "en": "먹거리 = things to eat",
+        "zh": "먹거리＝吃的东西",
+        "uz": "yeyiladigan narsalar",
+        "tg": "хӯрдании чизҳо"
+      }
+    },
+    {
+      "ko": "야시장",
+      "rom": "yasijang",
+      "meaning": {
+        "ru": "ночной рынок",
+        "en": "night market",
+        "zh": "夜市",
+        "uz": "tungi bozor",
+        "tg": "бозори шабона"
+      }
+    },
+    {
+      "ko": "일출",
+      "rom": "ilchul",
+      "meaning": {
+        "ru": "рассвет, восход солнца",
+        "en": "sunrise",
+        "zh": "日出",
+        "uz": "quyosh chiqishi",
+        "tg": "тулӯи офтоб"
+      },
+      "note": {
+        "ru": "일몰 — закат",
+        "en": "일몰 = sunset",
+        "zh": "일몰＝日落",
+        "uz": "quyosh botishi",
+        "tg": "ғуруби офтоб"
+      }
+    },
+    {
+      "ko": "추억",
+      "rom": "chueok",
+      "meaning": {
+        "ru": "воспоминание",
+        "en": "memory (fond)",
+        "zh": "回忆",
+        "uz": "xotira",
+        "tg": "хотира"
+      },
+      "note": {
+        "ru": "좋은 추억이 됐어요 — осталось хорошее воспоминание",
+        "en": "좋은 추억이 됐어요 = it became a good memory",
+        "zh": "좋은 추억이 됐어요＝成了美好的回忆",
+        "uz": "yaxshi xotira boʻldi",
+        "tg": "хотираи хуб шуд"
+      }
+    },
+    {
+      "ko": "기억에 남다",
+      "rom": "gieoge namda",
+      "meaning": {
+        "ru": "запомниться",
+        "en": "to stay in your memory",
+        "zh": "难忘，记忆犹新",
+        "uz": "esda qolmoq",
+        "tg": "дар хотир мондан"
+      },
+      "note": {
+        "ru": "제일 기억에 남는 곳 — самое запомнившееся место",
+        "en": "제일 기억에 남는 곳 = the most memorable place",
+        "zh": "제일 기억에 남는 곳＝印象最深的地方",
+        "uz": "eng esda qolgan joy",
+        "tg": "ҷои аз ҳама хотирмон"
+      }
+    },
+    {
+      "ko": "다녀오다",
+      "rom": "danyeooda",
+      "meaning": {
+        "ru": "съездить и вернуться",
+        "en": "to go and come back",
+        "zh": "去了一趟（回来）",
+        "uz": "borib kelmoq",
+        "tg": "рафта омадан"
+      },
+      "note": {
+        "ru": "부산에 다녀왔어요 — съездил в Пусан",
+        "en": "부산에 다녀왔어요 = I’ve been to Busan (and back)",
+        "zh": "부산에 다녀왔어요＝去了一趟釜山",
+        "uz": "Pusanga borib keldim",
+        "tg": "ба Пусан рафта омадам"
+      }
+    },
+    {
+      "ko": "여행지",
+      "rom": "yeohaengji",
+      "meaning": {
+        "ru": "место путешествия",
+        "en": "travel destination",
+        "zh": "旅游地",
+        "uz": "sayohat joyi",
+        "tg": "ҷои сафар"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -는 것 같아요 — кажется (сейчас)",
+          "en": "1. -는 것 같아요 — it seems (now)",
+          "zh": "1. -는 것 같아요 —— 好像（现在）",
+          "uz": "1. -는 것 같아요 — shekilli (hozir)",
+          "tg": "1. -는 것 같아요 — гумон мекунам (ҳозир)"
+        },
+        "body": {
+          "ru": "«Кажется, …» — самый корейский способ высказать мнение или догадку. С глаголом в настоящем: -는 것 같아요: 비가 오는 것 같아요 — кажется, идёт дождь; 민준 씨가 피곤해하는 것 같아요 — похоже, Минджун устал. С прилагательным — -(으)ㄴ 것 같아요: 이 식당이 더 맛있는 것 같아요 (맛있다 → -는), 바다가 더 예쁜 것 같아요. Корейцы говорят так даже о своём мнении: 이게 더 좋은 것 같아요 — по-моему, это лучше. Так звучит скромнее.",
+          "en": "“It seems…” is the most Korean way to give an opinion or a guess. With a verb in the present: -는 것 같아요 — 비가 오는 것 같아요 = it seems to be raining; 민준 씨가 피곤해하는 것 같아요 = Minjun seems tired. With an adjective: -(으)ㄴ 것 같아요 — 바다가 더 예쁜 것 같아요 (but 맛있다 takes -는: 맛있는 것 같아요). Koreans say this even about their own opinion: 이게 더 좋은 것 같아요 = I think this one is better. It sounds more modest.",
+          "zh": "“好像……”是韩国人表达看法或推测最常用的方式。动词现在时用 -는 것 같아요：비가 오는 것 같아요＝好像在下雨；민준 씨가 피곤해하는 것 같아요＝民俊好像累了。形容词用 -(으)ㄴ 것 같아요：바다가 더 예쁜 것 같아요（但 맛있다 用 -는：맛있는 것 같아요）。韩国人连说自己的看法都这样说：이게 더 좋은 것 같아요＝我觉得这个更好。听起来更谦虚。",
+          "uz": "Feʼl + -는 것 같아요 — shekilli: 비가 오는 것 같아요. Sifat + -(으)ㄴ: 예쁜 것 같아요.",
+          "tg": "Феъл + -는 것 같아요 — гумон мекунам: 비가 오는 것 같아요. Сифат + -(으)ㄴ: 예쁜 것 같아요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)ㄴ 것 같아요 — кажется (уже случилось)",
+          "en": "2. -(으)ㄴ 것 같아요 — it seems (it happened)",
+          "zh": "2. -(으)ㄴ 것 같아요 —— 好像（已经发生）",
+          "uz": "2. -(으)ㄴ 것 같아요 — shekilli (boʻlib oʻtgan)",
+          "tg": "2. -(으)ㄴ 것 같아요 — гумон мекунам (рух дод)"
+        },
+        "body": {
+          "ru": "Если догадка о прошлом, глагол берёт -(으)ㄴ: 수아 씨가 벌써 집에 간 것 같아요 — кажется, Суа уже ушла домой; 제가 길을 잘못 든 것 같아요 — похоже, я свернул не туда; 너무 많이 먹은 것 같아요 — кажется, я переел. Это то же -(으)ㄴ, что в определениях прошлого (урок 33). О будущем будет -(으)ㄹ 것 같아요 — в уроке 44.",
+          "en": "If the guess is about the past, the verb takes -(으)ㄴ: 수아 씨가 벌써 집에 간 것 같아요 = it seems 수아 has already gone home; 제가 길을 잘못 든 것 같아요 = I think I took a wrong turn; 너무 많이 먹은 것 같아요 = I think I ate too much. It’s the same -(으)ㄴ as in past modifiers (lesson 33). For the future there’s -(으)ㄹ 것 같아요 — lesson 44.",
+          "zh": "如果推测的是过去的事，动词用 -(으)ㄴ：수아 씨가 벌써 집에 간 것 같아요＝秀雅好像已经回家了；제가 길을 잘못 든 것 같아요＝我好像走错路了；너무 많이 먹은 것 같아요＝我好像吃太多了。这和过去时定语的 -(으)ㄴ 一样（第33课）。将来时 -(으)ㄹ 것 같아요 在第44课。",
+          "uz": "Oʻtgan: feʼl + -(으)ㄴ 것 같아요: 간 것 같아요, 먹은 것 같아요.",
+          "tg": "Гузашта: феъл + -(으)ㄴ 것 같아요: 간 것 같아요, 먹은 것 같아요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -았/었는데 — было…, а / но",
+          "en": "3. -았/었는데 — it was…, but / and",
+          "zh": "3. -았/었는데 —— ……了，可是／而且",
+          "uz": "3. -았/었는데 — …di, lekin",
+          "tg": "3. -았/었는데 — … буд, аммо"
+        },
+        "body": {
+          "ru": "-는데 вы знаете как «мягкое начало» (урок 23). В прошедшем -았/었는데 связывает две части рассказа: «было вот так, а…». Часто это контраст: 날씨는 추웠는데 바다는 정말 예뻤어요 — было холодно, но море было прекрасное; 회를 처음 먹었는데 맛있었어요 — впервые ел сырую рыбу, и было вкусно (фон → результат). С прилагательным в настоящем — -(으)ㄴ데: 비싼데 맛있어요.",
+          "en": "You know -는데 as a “soft opener” (lesson 23). In the past, -았/었는데 links two parts of a story: “it was like this, and/but…”. Often it’s a contrast: 날씨는 추웠는데 바다는 정말 예뻤어요 = it was cold, but the sea was beautiful; 회를 처음 먹었는데 맛있었어요 = it was my first time eating raw fish, and it was delicious (background → result). With a present adjective: -(으)ㄴ데 — 비싼데 맛있어요.",
+          "zh": "-는데 你学过“委婉开头”的用法（第23课）。过去时 -았/었는데 把叙述的两部分连起来：“是这样的，可是／结果……”。常表示对比：날씨는 추웠는데 바다는 정말 예뻤어요＝天气很冷，但大海特别美；회를 처음 먹었는데 맛있었어요＝第一次吃生鱼片，很好吃（背景 → 结果）。形容词现在时用 -(으)ㄴ데：비싼데 맛있어요。",
+          "uz": "-았/었는데 — …di, lekin: 추웠는데 예뻤어요.",
+          "tg": "-았/었는데 — … буд, аммо: 추웠는데 예뻤어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -아/어서 좋았어요 / 아쉬웠어요",
+          "en": "4. -아/어서 좋았어요 / 아쉬웠어요",
+          "zh": "4. -아/어서 좋았어요／아쉬웠어요",
+          "uz": "4. -아/어서 좋았어요 / 아쉬웠어요",
+          "tg": "4. -아/어서 좋았어요 / 아쉬웠어요"
+        },
+        "body": {
+          "ru": "Для отзыва нужна простая схема: причина + чувство. -아/어서 (урок 21) + 좋았어요 / 아쉬웠어요 / 힘들었어요: 바다가 보여서 좋았어요 — было здорово, что видно море; 시간이 짧아서 아쉬웠어요 — жаль, что было мало времени; 사람이 많아서 좀 힘들었어요 — было тяжеловато из-за толпы. С существительным: N(이)라서 — 겨울이라서 수영을 못 해서 아쉬웠어요.",
+          "en": "A review needs a simple scheme: reason + feeling. -아/어서 (lesson 21) + 좋았어요 / 아쉬웠어요 / 힘들었어요: 바다가 보여서 좋았어요 = it was great that you could see the sea; 시간이 짧아서 아쉬웠어요 = it’s a pity the time was so short; 사람이 많아서 좀 힘들었어요 = the crowds made it a bit tiring. With a noun: N(이)라서 — 겨울이라서 수영을 못 해서 아쉬웠어요.",
+          "zh": "写评价有个简单公式：原因 + 感受。-아/어서（第21课）+ 좋았어요／아쉬웠어요／힘들었어요：바다가 보여서 좋았어요＝能看到海真好；시간이 짧아서 아쉬웠어요＝时间太短，很可惜；사람이 많아서 좀 힘들었어요＝人太多，有点累。名词用 N(이)라서：겨울이라서 수영을 못 해서 아쉬웠어요。",
+          "uz": "Sabab + his: 바다가 보여서 좋았어요; 시간이 짧아서 아쉬웠어요.",
+          "tg": "Сабаб + эҳсос: 바다가 보여서 좋았어요; 시간이 짧아서 아쉬웠어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-는 것 같아요",
+          "examples": "비가 오는 것 같아요",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "A-(으)ㄴ 것 같아요",
+          "examples": "바다가 더 예쁜 것 같아요",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        },
+        {
+          "form": "-는 것 같아요",
+          "examples": "맛있는 것 같아요",
+          "label": {
+            "ru": "있다 / 없다",
+            "en": "있다 / 없다",
+            "zh": "있다／없다",
+            "uz": "있다 / 없다",
+            "tg": "있다 / 없다"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-(으)ㄴ 것 같아요",
+          "examples": "간 것 같아요 · 먹은 것 같아요",
+          "label": {
+            "ru": "уже случилось",
+            "en": "already happened",
+            "zh": "已发生",
+            "uz": "boʻlib oʻtgan",
+            "tg": "рух дода"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-았/었는데",
+          "examples": "추웠는데 예뻤어요",
+          "label": {
+            "ru": "контраст",
+            "en": "contrast",
+            "zh": "对比",
+            "uz": "qarama-qarshilik",
+            "tg": "муқобил"
+          }
+        },
+        {
+          "form": "-았/었는데",
+          "examples": "처음 먹었는데 맛있었어요",
+          "label": {
+            "ru": "фон → результат",
+            "en": "background → result",
+            "zh": "背景 → 结果",
+            "uz": "fon → natija",
+            "tg": "замина → натиҷа"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-아/어서 좋았어요",
+          "examples": "바다가 보여서 좋았어요",
+          "label": {
+            "ru": "хорошо",
+            "en": "good",
+            "zh": "好",
+            "uz": "yaxshi",
+            "tg": "хуб"
+          }
+        },
+        {
+          "form": "-아/어서 아쉬웠어요",
+          "examples": "시간이 짧아서 아쉬웠어요",
+          "label": {
+            "ru": "жаль",
+            "en": "a pity",
+            "zh": "可惜",
+            "uz": "afsus",
+            "tg": "афсӯс"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "이 식당이 부산에서 제일 유명한 것 같아요.",
+        "rom": "I sikdangi Busaneseo jeil yumyeonghan geot gatayo.",
+        "tr": {
+          "ru": "Кажется, это самый известный ресторан в Пусане.",
+          "en": "This seems to be the most famous restaurant in Busan.",
+          "zh": "这家饭店好像是釜山最有名的。",
+          "uz": "Bu restoran Pusandagi eng mashhuri shekilli.",
+          "tg": "Гумон мекунам, ин машҳуртарин тарабхонаи Пусан аст."
+        }
+      },
+      {
+        "ko": "밖에 비가 오는 것 같아요. 우산 있어요?",
+        "rom": "Bakke biga oneun geot gatayo. Usan isseoyo?",
+        "tr": {
+          "ru": "Кажется, на улице дождь. У вас есть зонт?",
+          "en": "It seems to be raining outside. Do you have an umbrella?",
+          "zh": "外面好像在下雨。你有伞吗？",
+          "uz": "Tashqarida yomgʻir yogʻayapti shekilli. Soyabon bormi?",
+          "tg": "Гумон мекунам, борон меборад. Чатр доред?"
+        }
+      },
+      {
+        "ko": "수아 씨가 벌써 호텔에 돌아간 것 같아요.",
+        "rom": "Sua ssiga beolsseo hotere doragan geot gatayo.",
+        "tr": {
+          "ru": "Кажется, Суа уже вернулась в гостиницу.",
+          "en": "It looks like 수아 has already gone back to the hotel.",
+          "zh": "秀雅好像已经回酒店了。",
+          "uz": "Sua allaqachon mehmonxonaga qaytgan shekilli.",
+          "tg": "Гумон мекунам, Суа аллакай ба меҳмонхона баргашт."
+        }
+      },
+      {
+        "ko": "날씨는 추웠는데 바다는 정말 아름다웠어요.",
+        "rom": "Nalssineun chuwonneunde badaneun jeongmal areumdawosseoyo.",
+        "tr": {
+          "ru": "Было холодно, но море было прекрасным.",
+          "en": "It was cold, but the sea was beautiful.",
+          "zh": "天气很冷，但大海真美。",
+          "uz": "Havo sovuq edi, lekin dengiz goʻzal edi.",
+          "tg": "Ҳаво хунук буд, аммо баҳр зебо буд."
+        }
+      },
+      {
+        "ko": "시간이 짧아서 아쉬웠어요. 다음에 또 오고 싶어요.",
+        "rom": "Sigani jjalbaseo aswiwosseoyo. Daeume tto ogo sipeoyo.",
+        "tr": {
+          "ru": "Жаль, что времени было мало. Хочу приехать ещё.",
+          "en": "It’s a pity it was so short. I want to come again.",
+          "zh": "时间太短了，很可惜。下次还想来。",
+          "uz": "Vaqt qisqa boʻlgani afsus. Yana kelgim keladi.",
+          "tg": "Афсӯс, ки вақт кам буд. Боз омадан мехоҳам."
+        }
+      },
+      {
+        "ko": "별점 다섯 개! 강력 추천합니다.",
+        "rom": "Byeoljeom daseot gae! Gangryeok chucheonhamnida.",
+        "tr": {
+          "ru": "Пять звёзд! Очень рекомендую.",
+          "en": "Five stars! Highly recommended.",
+          "zh": "五星！强烈推荐。",
+          "uz": "Besh yulduz! Qatʼiy tavsiya qilaman.",
+          "tg": "Панҷ ситора! Ҳатман тавсия медиҳам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "민준 씨가 요즘 많이 바쁜 __ 같아요.",
+        "options": [
+          "것",
+          "거를"
+        ],
+        "answer": "것",
+        "why": {
+          "ru": "«кажется» → -(으)ㄴ 것 같아요",
+          "en": "“it seems” → -(으)ㄴ 것 같아요",
+          "zh": "“好像” → -(으)ㄴ 것 같아요",
+          "uz": "→ 것",
+          "tg": "→ 것"
+        }
+      },
+      {
+        "question": "밖에 눈이 __ 것 같아요.",
+        "options": [
+          "오는",
+          "온는"
+        ],
+        "answer": "오는",
+        "why": {
+          "ru": "сейчас (глагол) → -는",
+          "en": "now (verb) → -는",
+          "zh": "现在（动词）→ -는",
+          "uz": "→ 오는",
+          "tg": "→ 오는"
+        }
+      },
+      {
+        "question": "이 바지가 저한테 좀 __ 것 같아요.",
+        "options": [
+          "작는",
+          "작은"
+        ],
+        "answer": "작은",
+        "why": {
+          "ru": "прилагательное → -(으)ㄴ",
+          "en": "adjective → -(으)ㄴ",
+          "zh": "形容词 → -(으)ㄴ",
+          "uz": "→ 작은",
+          "tg": "→ 작은"
+        }
+      },
+      {
+        "question": "이 떡볶이 정말 __ 것 같아요!",
+        "options": [
+          "맛있는",
+          "맛있은"
+        ],
+        "answer": "맛있는",
+        "why": {
+          "ru": "있다/없다 → -는",
+          "en": "있다/없다 → -는",
+          "zh": "있다／없다 → -는",
+          "uz": "→ 맛있는",
+          "tg": "→ 맛있는"
+        }
+      },
+      {
+        "question": "제가 지갑을 호텔에 __ 것 같아요.",
+        "options": [
+          "두고 온",
+          "두고 오는"
+        ],
+        "answer": "두고 온",
+        "why": {
+          "ru": "уже случилось → -(으)ㄴ",
+          "en": "already happened → -(으)ㄴ",
+          "zh": "已经发生 → -(으)ㄴ",
+          "uz": "→ 두고 온",
+          "tg": "→ 두고 온"
+        }
+      },
+      {
+        "question": "야시장은 사람이 __ 정말 재미있었어요.",
+        "options": [
+          "많는데었",
+          "많았는데"
+        ],
+        "answer": "많았는데",
+        "why": {
+          "ru": "было…, но → -았/었는데",
+          "en": "it was…, but → -았/었는데",
+          "zh": "……了，但 → -았/었는데",
+          "uz": "→ 많았는데",
+          "tg": "→ 많았는데"
+        }
+      },
+      {
+        "question": "호텔에서 바다가 __ 좋았어요.",
+        "options": [
+          "보이서",
+          "보여서"
+        ],
+        "answer": "보여서",
+        "why": {
+          "ru": "причина + чувство → -아/어서",
+          "en": "reason + feeling → -아/어서",
+          "zh": "原因 + 感受 → -아/어서",
+          "uz": "→ 보여서",
+          "tg": "→ 보여서"
+        }
+      },
+      {
+        "question": "여행이 너무 짧아서 __.",
+        "options": [
+          "아쉽었어요",
+          "아쉬웠어요"
+        ],
+        "answer": "아쉬웠어요",
+        "why": {
+          "ru": "아쉽다: ㅂ → 웠어요",
+          "en": "아쉽다: ㅂ → 웠어요",
+          "zh": "아쉽다：ㅂ → 웠어요",
+          "uz": "→ 아쉬웠어요",
+          "tg": "→ 아쉬웠어요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "부산에 2박 3일 동안 다녀왔어요. 솔직한 후기를 남길게요!",
+      "rom": "Busane 2bak 3il dongan danyeowasseoyo. Soljikan hugireul namgilgeyo!",
+      "tr": {
+        "ru": "Я на три дня съездил в Пусан. Оставлю честный отзыв!",
+        "en": "I’ve just been to Busan for three days. Here’s my honest review!",
+        "zh": "我去釜山玩了三天两夜。来写个真实的感想！",
+        "uz": "Pusanga 3 kunga borib keldim. Samimiy sharh qoldiraman!",
+        "tg": "Ба Пусан 3 рӯз рафта омадам. Тақризи самимӣ мегузорам!"
+      },
+      "note": {
+        "ru": "솔직하다 — честный, откровенный",
+        "en": "솔직하다 = honest",
+        "zh": "솔직하다＝坦率",
+        "uz": "samimiy",
+        "tg": "самимӣ"
+      }
+    },
+    {
+      "ko": "제일 기억에 남는 곳은 자갈치 시장이에요. 회를 처음 먹었는데 정말 맛있었어요.",
+      "rom": "Jeil gieoge namneun goseun jagalchi sijangieyo. Hoereul cheoeum meogeonneunde jeongmal masisseosseoyo.",
+      "tr": {
+        "ru": "Больше всего запомнился рынок Чагальчхи. Впервые ел сырую рыбу — и было очень вкусно.",
+        "en": "The most memorable place was Jagalchi Market. It was my first time eating raw fish, and it was delicious.",
+        "zh": "印象最深的是札嘎其市场。第一次吃生鱼片，非常好吃。",
+        "uz": "Eng esda qolgan joy — Jagalchi bozori. Ilk bor xom baliq yedim, juda mazali edi.",
+        "tg": "Аз ҳама хотирмон бозори Ҷагалчӣ. Бори аввал моҳии хом хӯрдам, хеле болаззат буд."
+      }
+    },
+    {
+      "ko": "감천문화마을은 볼거리가 많았어요. 골목마다 분위기가 달라서 좋았어요.",
+      "rom": "Gamcheonmunhwamaeureun bolgeoriga manasseoyo. Golmongmada bunwigiga dallaseo joasseoyo.",
+      "tr": {
+        "ru": "В деревне Камчхон было на что посмотреть. Было здорово, что в каждом переулке своя атмосфера.",
+        "en": "Gamcheon Village had lots to see. I loved that every alley had its own vibe.",
+        "zh": "甘川文化村有很多看头。每条小巷气氛都不一样，很棒。",
+        "uz": "Gamchonda koʻradigan narsa koʻp. Har koʻchaning muhiti boshqacha.",
+        "tg": "Дар Гамчон дидании бисёр буд. Ҳар кӯча фазои худро дорад."
+      }
+    },
+    {
+      "ko": "해동용궁사에서는 길을 잃어서 좀 힘들었어요. 하지만 바다 위의 절은 최고였어요.",
+      "rom": "Haedongyonggungsaeseoneun gireul ireoseo jom himdeureosseoyo. Hajiman bada wiui jeoreun choegoyeosseoyo.",
+      "tr": {
+        "ru": "У храма Хэдон Ёнгунса я заблудился, было тяжеловато. Но храм над морем — лучше всего.",
+        "en": "At Haedong Yonggungsa I got lost, which was a bit stressful. But the temple above the sea was the best.",
+        "zh": "在海东龙宫寺迷了路，有点辛苦。不过海边的寺庙太棒了。",
+        "uz": "Ibodatxonada adashib qiynaldim. Lekin dengiz ustidagi ibodatxona eng zoʻri.",
+        "tg": "Дар маъбад гум шуда, каме душвор шуд. Аммо маъбади болои баҳр беҳтарин буд."
+      }
+    },
+    {
+      "ko": "마지막 날 아침에는 해운대에서 일출을 봤어요. 추웠는데 정말 아름다웠어요.",
+      "rom": "Majimak nal achimeneun Haeundaeeseo ilchureul bwasseoyo. Chuwonneunde jeongmal areumdawosseoyo.",
+      "tr": {
+        "ru": "В последнее утро смотрели рассвет на Хэундэ. Было холодно, но невероятно красиво.",
+        "en": "On the last morning we watched the sunrise at Haeundae. It was cold but really beautiful.",
+        "zh": "最后一天早上在海云台看了日出。虽然很冷，但特别美。",
+        "uz": "Oxirgi kuni ertalab Xeundeda quyosh chiqishini koʻrdik. Sovuq edi, lekin goʻzal.",
+        "tg": "Субҳи рӯзи охир дар Ҳеундэ тулӯи офтобро дидем. Хунук буд, аммо зебо."
+      }
+    },
+    {
+      "ko": "아쉬운 점도 있었어요. 겨울이라서 바다에서 수영을 못 해서 아쉬웠어요.",
+      "rom": "Aswiun jeomdo isseosseoyo. Gyeouriraseo badaeseo suyeongeul mot haeseo aswiwosseoyo.",
+      "tr": {
+        "ru": "Были и минусы. Жаль, что зимой нельзя было искупаться в море.",
+        "en": "There were downsides too. Since it was winter, we couldn’t swim in the sea, which was a pity.",
+        "zh": "也有遗憾的地方。因为是冬天，不能下海游泳，很可惜。",
+        "uz": "Afsuslanarli tomoni ham bor. Qish boʻlgani uchun dengizda suza olmadik.",
+        "tg": "Камбудӣ ҳам буд. Зимистон буд, дар баҳр шино карда натавонистем."
+      },
+      "note": {
+        "ru": "점 — момент, сторона",
+        "en": "점 = point, aspect",
+        "zh": "점＝方面，地方",
+        "uz": "jihat",
+        "tg": "ҷиҳат"
+      }
+    },
+    {
+      "ko": "부산은 여름에 더 붐비는 것 같아요. 그래서 겨울 여행도 괜찮은 것 같아요.",
+      "rom": "Busaneun yeoreume deo bumbineun geot gatayo. Geuraeseo gyeoul yeohaengdo gwaenchaneun geot gatayo.",
+      "tr": {
+        "ru": "Похоже, летом в Пусане больше народу. Так что и зимняя поездка — неплохой вариант.",
+        "en": "Busan seems to be more crowded in summer. So a winter trip seems like a good option too.",
+        "zh": "釜山好像夏天人更多，所以冬天去旅行也不错。",
+        "uz": "Pusan yozda gavjumroq shekilli. Shuning uchun qishki sayohat ham yaxshi.",
+        "tg": "Гумон мекунам, Пусан тобистон серодамтар аст. Пас сафари зимистона ҳам хуб."
+      }
+    },
+    {
+      "ko": "좋은 친구들하고 같이 가서 더 즐거웠던 것 같아요. 별점 다섯 개, 강력 추천!",
+      "rom": "Joeun chingudeulhago gachi gaseo deo jeulgeowotdeon geot gatayo. Byeoljeom daseot gae, gangryeok chucheon!",
+      "tr": {
+        "ru": "Наверное, с хорошими друзьями было ещё веселее. Пять звёзд, очень рекомендую!",
+        "en": "I think it was even more fun because I went with good friends. Five stars, highly recommended!",
+        "zh": "好像因为和好朋友一起去，所以更开心了。五星，强烈推荐！",
+        "uz": "Yaxshi doʻstlar bilan borganimiz uchun yanada quvnoq boʻldi shekilli. Besh yulduz!",
+        "tg": "Гумон мекунам, бо дӯстони хуб рафтем, шодтар шуд. Панҷ ситора!"
+      },
+      "note": {
+        "ru": "-았/었던 것 같아요 — «кажется, было» (о прошлом состоянии)",
+        "en": "-았/었던 것 같아요 = “I think it was” (past state)",
+        "zh": "-았/었던 것 같아요＝好像（过去的状态）",
+        "uz": "…boʻlgan shekilli",
+        "tg": "… буд, гумон мекунам"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 이번 여행 어땠어요?",
+        "rom": "Riwei ssi, ibeon yeohaeng eottaesseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, как вам поездка?",
+          "en": "Li Wei, how was the trip?",
+          "zh": "李伟，这次旅行怎么样？",
+          "uz": "Li Vey, sayohat qanday boʻldi?",
+          "tg": "Ли Вей, сафар чӣ хел гузашт?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "정말 좋았어요. 짧았는데 많은 걸 경험한 것 같아요.",
+        "rom": "Jeongmal joasseoyo. Jjalbanneunde maneun geol gyeongheomhan geot gatayo.",
+        "tr": {
+          "ru": "Отлично. Было коротко, но, кажется, я столько всего испытал.",
+          "en": "Really great. It was short, but I feel like I experienced a lot.",
+          "zh": "特别好。时间虽短，但好像经历了很多。",
+          "uz": "Juda yaxshi. Qisqa edi, lekin koʻp narsani boshdan kechirdim shekilli.",
+          "tg": "Хеле хуб. Кӯтоҳ буд, аммо гумон мекунам бисёр чизро аз сар гузарондам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "뭐가 제일 기억에 남아요?",
+        "rom": "Mwoga jeil gieoge namayo?",
+        "tr": {
+          "ru": "Что запомнилось больше всего?",
+          "en": "What do you remember most?",
+          "zh": "你印象最深的是什么？",
+          "uz": "Eng koʻp nima esda qoldi?",
+          "tg": "Аз ҳама чӣ дар хотир монд?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 회요! 처음엔 무서웠는데 지금은 또 먹고 싶어요.",
+        "rom": "Eum… hoeyo! Cheoeumen museowonneunde jigeumeun tto meokgo sipeoyo.",
+        "tr": {
+          "ru": "Хм… сырая рыба! Сначала было страшно, а теперь хочу ещё.",
+          "en": "Hmm… the raw fish! I was scared at first, but now I want it again.",
+          "zh": "嗯……生鱼片！一开始很害怕，现在又想吃了。",
+          "uz": "Hmm… xom baliq! Avval qoʻrqdim, endi yana yegim keladi.",
+          "tg": "Ҳм… моҳии хом! Аввал тарсидам, акнун боз хӯрдан мехоҳам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 리웨이 씨가 이제 부산 사람이 된 것 같아요.",
+        "rom": "Haha, Riwei ssiga ije Busan sarami doen geot gatayo.",
+        "tr": {
+          "ru": "Ха-ха, похоже, вы уже стали настоящим пусанцем.",
+          "en": "Ha ha, it seems you’ve become a real Busan local.",
+          "zh": "哈哈，你好像已经变成釜山人了。",
+          "uz": "Ha-ha, siz endi pusanlik boʻlib qolibsiz shekilli.",
+          "tg": "Ҳа-ҳа, гумон мекунам акнун пусонӣ шудед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨는요? 아쉬운 점은 없었어요?",
+        "rom": "Minjun ssineunyo? Aswiun jeomeun eopseosseoyo?",
+        "tr": {
+          "ru": "А вам? Не было ничего досадного?",
+          "en": "And you? Was there anything you were disappointed about?",
+          "zh": "你呢？有没有遗憾的地方？",
+          "uz": "Sizchi? Afsuslanarli narsa boʻlmadimi?",
+          "tg": "Шумо чӣ? Чизе афсӯсовар набуд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨가 길을 잃어서 좀 걱정했어요. 그래도 금방 찾아서 다행이었어요.",
+        "rom": "Riwei ssiga gireul ireoseo jom geokjeonghaesseoyo. Geuraedo geumbang chajaseo dahaengieosseoyo.",
+        "tr": {
+          "ru": "Немного переживал, когда вы заблудились. Но хорошо, что быстро нашлись.",
+          "en": "I was a bit worried when you got lost. But luckily we found you quickly.",
+          "zh": "你迷路的时候我有点担心。不过很快找到了，还好。",
+          "uz": "Adashib qolganingizda xavotirlandim. Lekin tez topilgani yaxshi boʻldi.",
+          "tg": "Вақте гум шудед, каме нигарон шудам. Аммо хуб шуд, ки зуд ёфтед."
+        },
+        "note": {
+          "ru": "다행이다 — к счастью, хорошо что",
+          "en": "다행이다 = it’s lucky / a relief",
+          "zh": "다행이다＝幸好，万幸",
+          "uz": "yaxshiyamki",
+          "tg": "хайрият"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그건 제 실수였어요. 다음에는 제가 길을 안내할게요!",
+        "rom": "Geugeon je silsuyeosseoyo. Daeumeneun jega gireul annaehalgeyo!",
+        "tr": {
+          "ru": "Это была моя ошибка. В следующий раз я буду вести!",
+          "en": "That was my mistake. Next time I’ll lead the way!",
+          "zh": "那是我的失误。下次我来带路！",
+          "uz": "Bu mening xatoyim. Keyingi safar men yoʻl koʻrsataman!",
+          "tg": "Ин хатои ман буд. Дафъаи дигар ман роҳ нишон медиҳам!"
+        },
+        "note": {
+          "ru": "실수 — ошибка",
+          "en": "실수 = mistake",
+          "zh": "실수＝失误",
+          "uz": "xato",
+          "tg": "хато"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 다음 여행지는 제주도 어때요? 여름에 가면 수영도 할 수 있어요.",
+        "rom": "Joayo. Daeum yeohaengjineun Jejudo eottaeyo? Yeoreume gamyeon suyeongdo hal su isseoyo.",
+        "tr": {
+          "ru": "Давайте. Следующее направление — Чеджу? Летом там можно и поплавать.",
+          "en": "Deal. How about Jeju for the next trip? If we go in summer, we can swim too.",
+          "zh": "好啊。下一个旅行地去济州岛怎么样？夏天去还能游泳。",
+          "uz": "Mayli. Keyingi joy Chejudo boʻlsinmi? Yozda borsak, suzsa ham boʻladi.",
+          "tg": "Хуб. Ҷои навбатӣ Ҷеҷу чӣ? Тобистон равем, шино ҳам кардан мумкин."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "강력 추천!",
+    "fact": {
+      "ru": "Корейцы — чемпионы по отзывам: прежде чем пойти в ресторан или кафе, почти все читают 후기 на Naver или Kakao Map. Отзывы часто пишут с фотографиями каждого блюда и подробным разбором. Есть даже слово 맛집 — «место, где вкусно», и целые блоги, которые ищут лучшие 맛집 в каждом районе. А туристические места советуют по сезонам: весна — вишня, осень — красные клёны 단풍.",
+      "en": "Koreans are review champions: before going to a restaurant or café, nearly everyone reads the 후기 on Naver or Kakao Map. Reviews often include photos of every dish and a detailed breakdown. There’s even a word, 맛집 — “a place where the food is great” — and whole blogs hunting the best 맛집 in every neighbourhood. Sights are recommended by season: cherry blossoms in spring, red maples (단풍) in autumn.",
+      "zh": "韩国人是写评价的冠军：去饭店或咖啡馆之前，几乎人人都先在 Naver 或 Kakao Map 上看 후기。评价常常配上每道菜的照片和详细分析。甚至有个词叫 맛집——“好吃的店”，还有专门寻找各个街区最佳 맛집 的博客。旅游景点按季节推荐：春天看樱花，秋天看红叶（단풍）。",
+      "uz": "Koreyslar restoranga borishdan oldin 후기 oʻqiydi. 맛집 — mazali joy.",
+      "tg": "Кореягиҳо пеш аз рафтан ба тарабхона 후기 мехонанд. 맛집 — ҷои болаззат."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Напишите короткий отзыв о месте, где вы были. Шаблоны: 제일 기억에 남는 곳은 {place}이에요 — 제일 기억에 남는 곳은 바다예요, больше всего запомнилось море; … -았/었는데 … — 추웠는데 예뻤어요, было холодно, но красиво; … -아/어서 좋았어요 / 아쉬웠어요 — 시간이 짧아서 아쉬웠어요, жаль, что было мало времени.",
+      "en": "Write a short review of a place you’ve been. Patterns: 제일 기억에 남는 곳은 {place}이에요 — 제일 기억에 남는 곳은 바다예요, the most memorable place was the sea; … -았/었는데 … — 추웠는데 예뻤어요, it was cold but beautiful; … -아/어서 좋았어요 / 아쉬웠어요 — 시간이 짧아서 아쉬웠어요, it’s a pity the time was short.",
+      "zh": "给去过的一个地方写段简短的评价。句型：제일 기억에 남는 곳은 {place}이에요 —— 제일 기억에 남는 곳은 바다예요，印象最深的是大海；… -았/었는데 … —— 추웠는데 예뻤어요，很冷但很美；… -아/어서 좋았어요／아쉬웠어요 —— 시간이 짧아서 아쉬웠어요，时间太短很可惜。",
+      "uz": "Qisqa sharh yozing: 제일 기억에 남는 곳은 {place}이에요; …-았/었는데…; …-아/어서 좋았어요.",
+      "tg": "Тақризи кӯтоҳ нависед: 제일 기억에 남는 곳은 {place}이에요; …-았/었는데…; …-아/어서 좋았어요."
+    },
+    "summary": [
+      {
+        "ru": "-는 것 같아요 (глагол сейчас), -(으)ㄴ 것 같아요 (прилагательное)",
+        "en": "-는 것 같아요 (verb, now), -(으)ㄴ 것 같아요 (adjective)",
+        "zh": "-는 것 같아요（动词现在）、-(으)ㄴ 것 같아요（形容词）",
+        "uz": "-는 것 같아요",
+        "tg": "-는 것 같아요"
+      },
+      {
+        "ru": "-(으)ㄴ 것 같아요 — догадка о прошлом",
+        "en": "-(으)ㄴ 것 같아요 — guess about the past",
+        "zh": "-(으)ㄴ 것 같아요 —— 推测过去",
+        "uz": "-(으)ㄴ 것 같아요",
+        "tg": "-(으)ㄴ 것 같아요"
+      },
+      {
+        "ru": "-았/었는데 — было…, а / но",
+        "en": "-았/었는데 — it was…, but",
+        "zh": "-았/었는데 —— ……了，可是",
+        "uz": "-았/었는데",
+        "tg": "-았/었는데"
+      },
+      {
+        "ru": "-아/어서 좋았어요 / 아쉬웠어요 / 힘들었어요",
+        "en": "-아/어서 좋았어요 / 아쉬웠어요 / 힘들었어요",
+        "zh": "-아/어서 좋았어요／아쉬웠어요／힘들었어요",
+        "uz": "-아/어서 좋았어요",
+        "tg": "-아/어서 좋았어요"
+      }
+    ]
+  }
+}

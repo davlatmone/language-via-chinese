@@ -1,0 +1,1298 @@
+{
+  "id": "lesson-32",
+  "slug": "lesson-32",
+  "number": 32,
+  "status": "ready",
+  "track": "learn",
+  "hz": "경험",
+  "title": {
+    "ru": "Урок 32. Опыт: я уже пробовал",
+    "en": "Lesson 32. Experience: I’ve tried it",
+    "zh": "第32课 · 经验：我试过",
+    "uz": "32-dars. Tajriba: men sinab koʻrganman",
+    "tg": "Дарси 32. Таҷриба: ман озмудаам"
+  },
+  "subtitle": {
+    "ru": "Рассказать, что вы уже делали и чего ещё ни разу не пробовали, предложить попробовать: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 안. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Say what you’ve done and what you’ve never tried, and suggest trying something: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 안. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说说做过什么、从来没试过什么，并建议别人试试：-아/어 보다、-아/어 봤어요、-(으)ㄴ 적이 있어요／없어요、한 번도 안。20个单词、4个语法、课文和对话。",
+    "uz": "Nimani qilganingiz va hali sinamaganingiz: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Чиро кардаед ва ҳоло наозмудаед: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 31",
+      "en": "Review of lesson 31",
+      "zh": "复习第31课",
+      "uz": "31-darsni takrorlash",
+      "tg": "Такрори дарси 31"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 · N 번",
+      "en": "Grammar: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 · N 번",
+      "zh": "语法：-아/어 보다、-아/어 봤어요、-(으)ㄴ 적이 있어요 / 없어요、한 번도 · N 번",
+      "uz": "Grammatika: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 · N 번",
+      "tg": "Грамматика: -아/어 보다, -아/어 봤어요, -(으)ㄴ 적이 있어요 / 없어요, 한 번도 · N 번"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним планы поездки: -기로 했어요, 동안, 쯤, -고 싶어 해요.",
+      "en": "Recall trip planning: -기로 했어요, 동안, 쯤, -고 싶어 해요.",
+      "zh": "复习旅行计划：-기로 했어요、동안、쯤、-고 싶어 해요。",
+      "uz": "Sayohat rejasini eslang: -기로 했어요, 동안, 쯤, -고 싶어 해요.",
+      "tg": "Нақшаи сафарро ёд кунед: -기로 했어요, 동안, 쯤, -고 싶어 해요."
+    },
+    "words": {
+      "ru": "20 слов для новых впечатлений: «впервые», «опыт», «морепродукты», «острый», «непривычный», «ночной вид».",
+      "en": "20 words for new experiences: “for the first time”, “experience”, “seafood”, “spicy”, “unfamiliar”, “night view”.",
+      "zh": "20个关于新体验的词：“第一次”“经验”“海鲜”“辣”“陌生”“夜景”。",
+      "uz": "Yangi taassurotlar uchun 20 soʻz: «birinchi marta», «tajriba», «dengiz mahsulotlari», «achchiq».",
+      "tg": "20 калима барои таассуроти нав: «бори аввал», «таҷриба», «маҳсулоти баҳрӣ», «тунд»."
+    },
+    "gram": {
+      "ru": "Как сказать «попробуйте», «я уже пробовал» и «я ни разу не был»? Учимся говорить об опыте — это одна из любимых тем TOPIK.",
+      "en": "How do you say “try it”, “I’ve tried it” and “I’ve never been”? We learn to talk about experience — one of TOPIK’s favourite topics.",
+      "zh": "怎么说“试试吧”“我试过”和“我一次也没去过”？我们来学谈论经验——这是 TOPIK 最爱考的话题之一。",
+      "uz": "«Sinab koʻring», «sinab koʻrganman», «hech borganmaganman» — tajriba haqida gapirishni oʻrganamiz.",
+      "tg": "«Озмоед», «озмудаам», «ҳеҷ нарафтаам» — дар бораи таҷриба гап заданро меомӯзем."
+    },
+    "text": {
+      "ru": "Первый день в Пусане: Ли Вэй пишет в блог о рынке Чагальчхи и деревне Камчхон. Найдите все -아/어 봤어요.",
+      "en": "Day one in Busan: Li Wei blogs about Jagalchi Market and Gamcheon Village. Find every -아/어 봤어요.",
+      "zh": "在釜山的第一天：李伟在博客里写札嘎其市场和甘川文化村。找出所有的 -아/어 봤어요。",
+      "uz": "Pusandagi birinchi kun: Li Vey Jagalchi bozori haqida yozadi.",
+      "tg": "Рӯзи аввал дар Пусан: Ли Вей дар бораи бозори Ҷагалчӣ менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "На рыбном рынке Минджун уговаривает Ли Вэя попробовать сырую рыбу. Сначала послушайте, потом выберите роль.",
+      "en": "At the fish market Minjun talks Li Wei into trying raw fish. Listen first, then pick a role.",
+      "zh": "在鱼市场，民俊劝李伟尝尝生鱼片。先听，再选一个角色。",
+      "uz": "Baliq bozorida Minjun Li Veyni xom baliq tatib koʻrishga koʻndiradi.",
+      "tg": "Дар бозори моҳӣ Минҷун Ли Вейро ба чашидани моҳии хом водор мекунад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Мы решили поехать в Пусан.»",
+        "en": "“We’ve decided to go to Busan.”",
+        "zh": "“我们决定去釜山。”",
+        "uz": "«Pusanga borishga qaror qildik.»",
+        "tg": "«Қарор додем ба Пусан равем.»"
+      },
+      "options": [
+        "부산에 가기로 해요 했어요.",
+        "부산에 가기로 했어요.",
+        "부산에 가려고 했기로요."
+      ],
+      "answer": "부산에 가기로 했어요.",
+      "why": {
+        "ru": "решение → -기로 했어요",
+        "en": "decision → -기로 했어요",
+        "zh": "决定 → -기로 했어요",
+        "uz": "→ 가기로 했어요",
+        "tg": "→ 가기로 했어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я неделю был в Пусане.»",
+        "en": "“I was in Busan for a week.”",
+        "zh": "“我在釜山待了一个星期。”",
+        "uz": "«Bir hafta Pusanda boʻldim.»",
+        "tg": "«Як ҳафта дар Пусан будам.»"
+      },
+      "options": [
+        "일주일 동안 부산에 있었어요.",
+        "일주일 때 부산에 있었어요.",
+        "일주일 마다 부산에 있었어요."
+      ],
+      "answer": "일주일 동안 부산에 있었어요.",
+      "why": {
+        "ru": "срок → N 동안",
+        "en": "duration → N 동안",
+        "zh": "时长 → N 동안",
+        "uz": "→ 동안",
+        "tg": "→ 동안"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Встретимся около трёх.»",
+        "en": "“Let’s meet around three.”",
+        "zh": "“三点左右见吧。”",
+        "uz": "«Soat uchlarda uchrashamiz.»",
+        "tg": "«Тақрибан соати се вомехӯрем.»"
+      },
+      "options": [
+        "쯤 세 시 만나요.",
+        "세 시쯤 만나요.",
+        "세 시 동안 만나요."
+      ],
+      "answer": "세 시쯤 만나요.",
+      "why": {
+        "ru": "«около» → N쯤",
+        "en": "“around” → N쯤",
+        "zh": "“左右” → N쯤",
+        "uz": "→ 세 시쯤",
+        "tg": "→ 세 시쯤"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Мой друг хочет увидеть море.»",
+        "en": "“My friend wants to see the sea.”",
+        "zh": "“我朋友想看海。”",
+        "uz": "«Doʻstim dengizni koʻrmoqchi.»",
+        "tg": "«Дӯстам мехоҳад баҳрро бинад.»"
+      },
+      "options": [
+        "친구가 바다를 보고 싶어요.",
+        "친구가 바다를 보고 싶하세요.",
+        "친구가 바다를 보고 싶어 해요."
+      ],
+      "answer": "친구가 바다를 보고 싶어 해요.",
+      "why": {
+        "ru": "о другом → -고 싶어 해요",
+        "en": "about someone else → -고 싶어 해요",
+        "zh": "说别人 → -고 싶어 해요",
+        "uz": "→ 싶어 해요",
+        "tg": "→ 싶어 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я купил билеты на поезд заранее.»",
+        "en": "“I booked the train tickets in advance.”",
+        "zh": "“我提前订了火车票。”",
+        "uz": "«Poyezd chiptasini oldindan oldim.»",
+        "tg": "«Чиптаи қатораро пешакӣ харидам.»"
+      },
+      "options": [
+        "기차표를 미리 출발했어요.",
+        "기차표를 미리 도착했어요.",
+        "기차표를 미리 예매했어요."
+      ],
+      "answer": "기차표를 미리 예매했어요.",
+      "why": {
+        "ru": "купить заранее → 예매하다",
+        "en": "book in advance → 예매하다",
+        "zh": "提前买 → 예매하다",
+        "uz": "→ 예매했어요",
+        "tg": "→ 예매했어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "처음",
+      "rom": "cheoeum",
+      "meaning": {
+        "ru": "впервые, в первый раз",
+        "en": "for the first time, first",
+        "zh": "第一次，最初",
+        "uz": "birinchi marta",
+        "tg": "бори аввал"
+      },
+      "note": {
+        "ru": "처음 먹어 봤어요 — впервые попробовал",
+        "en": "처음 먹어 봤어요 = I tried it for the first time",
+        "zh": "처음 먹어 봤어요＝第一次吃",
+        "uz": "ilk bor yeb koʻrdim",
+        "tg": "бори аввал хӯрда дидам"
+      }
+    },
+    {
+      "ko": "번",
+      "rom": "beon",
+      "meaning": {
+        "ru": "раз (счётное)",
+        "en": "time(s) (counter)",
+        "zh": "次（量词）",
+        "uz": "marta",
+        "tg": "бор"
+      },
+      "note": {
+        "ru": "한 번, 두 번 — один раз, два раза",
+        "en": "한 번, 두 번 = once, twice",
+        "zh": "한 번、두 번＝一次、两次",
+        "uz": "bir marta, ikki marta",
+        "tg": "як бор, ду бор"
+      }
+    },
+    {
+      "ko": "경험",
+      "rom": "gyeongheom",
+      "meaning": {
+        "ru": "опыт",
+        "en": "experience",
+        "zh": "经验，经历",
+        "uz": "tajriba",
+        "tg": "таҷриба"
+      },
+      "note": {
+        "ru": "좋은 경험이었어요 — это был хороший опыт",
+        "en": "좋은 경험이었어요 = it was a good experience",
+        "zh": "좋은 경험이었어요＝是很好的经历",
+        "uz": "yaxshi tajriba boʻldi",
+        "tg": "таҷрибаи хуб буд"
+      }
+    },
+    {
+      "ko": "체험",
+      "rom": "cheheom",
+      "meaning": {
+        "ru": "опыт на практике, мастер-класс",
+        "en": "hands-on experience",
+        "zh": "体验",
+        "uz": "amaliy tajriba",
+        "tg": "таҷрибаи амалӣ"
+      },
+      "note": {
+        "ru": "한복 체험 — примерить ханбок",
+        "en": "한복 체험 = trying on hanbok",
+        "zh": "한복 체험＝韩服体验",
+        "uz": "xanbok kiyib koʻrish",
+        "tg": "пӯшидани ханбок"
+      }
+    },
+    {
+      "ko": "기회",
+      "rom": "gihoe",
+      "meaning": {
+        "ru": "возможность, шанс",
+        "en": "chance, opportunity",
+        "zh": "机会",
+        "uz": "imkoniyat",
+        "tg": "имконият"
+      },
+      "note": {
+        "ru": "기회가 있으면 — если будет возможность",
+        "en": "기회가 있으면 = if I get the chance",
+        "zh": "기회가 있으면＝有机会的话",
+        "uz": "imkon boʻlsa",
+        "tg": "агар имконият бошад"
+      }
+    },
+    {
+      "ko": "해산물",
+      "rom": "haesanmul",
+      "meaning": {
+        "ru": "морепродукты",
+        "en": "seafood",
+        "zh": "海鲜",
+        "uz": "dengiz mahsulotlari",
+        "tg": "маҳсулоти баҳрӣ"
+      }
+    },
+    {
+      "ko": "생선",
+      "rom": "saengseon",
+      "meaning": {
+        "ru": "рыба (как еда)",
+        "en": "fish (as food)",
+        "zh": "鱼（食物）",
+        "uz": "baliq (taom)",
+        "tg": "моҳӣ (хӯрок)"
+      },
+      "note": {
+        "ru": "живая рыба — 물고기",
+        "en": "a living fish is 물고기",
+        "zh": "活鱼叫 물고기",
+        "uz": "tirik baliq — 물고기",
+        "tg": "моҳии зинда — 물고기"
+      }
+    },
+    {
+      "ko": "회",
+      "rom": "hoe",
+      "meaning": {
+        "ru": "сырая рыба (сашими)",
+        "en": "raw fish (sashimi)",
+        "zh": "生鱼片",
+        "uz": "xom baliq",
+        "tg": "моҳии хом"
+      }
+    },
+    {
+      "ko": "맵다",
+      "rom": "maepda",
+      "meaning": {
+        "ru": "острый",
+        "en": "spicy",
+        "zh": "辣",
+        "uz": "achchiq",
+        "tg": "тунд"
+      },
+      "note": {
+        "ru": "ㅂ: 매워요",
+        "en": "ㅂ: 매워요",
+        "zh": "ㅂ：매워요",
+        "uz": "→ 매워요",
+        "tg": "→ 매워요"
+      }
+    },
+    {
+      "ko": "비리다",
+      "rom": "birida",
+      "meaning": {
+        "ru": "пахнет рыбой",
+        "en": "fishy (smell, taste)",
+        "zh": "腥",
+        "uz": "baliq hidli",
+        "tg": "бӯи моҳӣ"
+      }
+    },
+    {
+      "ko": "신기하다",
+      "rom": "singihada",
+      "meaning": {
+        "ru": "удивительный, диковинный",
+        "en": "amazing, fascinating",
+        "zh": "神奇，新奇",
+        "uz": "ajoyib, gʻaroyib",
+        "tg": "аҷиб"
+      },
+      "note": {
+        "ru": "정말 신기해요! — как удивительно!",
+        "en": "정말 신기해요! = how amazing!",
+        "zh": "정말 신기해요!＝太神奇了！",
+        "uz": "juda ajoyib!",
+        "tg": "хеле аҷиб!"
+      }
+    },
+    {
+      "ko": "낯설다",
+      "rom": "natseolda",
+      "meaning": {
+        "ru": "незнакомый, непривычный",
+        "en": "unfamiliar, strange",
+        "zh": "陌生",
+        "uz": "notanish",
+        "tg": "ношинос"
+      },
+      "note": {
+        "ru": "ㄹ: 낯선 곳 — незнакомое место",
+        "en": "ㄹ: 낯선 곳 = an unfamiliar place",
+        "zh": "ㄹ：낯선 곳＝陌生的地方",
+        "uz": "notanish joy",
+        "tg": "ҷои ношинос"
+      }
+    },
+    {
+      "ko": "익숙하다",
+      "rom": "iksukada",
+      "meaning": {
+        "ru": "привычный, освоившийся",
+        "en": "familiar, used to",
+        "zh": "熟悉，习惯",
+        "uz": "koʻnikkan",
+        "tg": "одат кардан"
+      },
+      "note": {
+        "ru": "이제 익숙해요 — я уже привык",
+        "en": "이제 익숙해요 = I’m used to it now",
+        "zh": "이제 익숙해요＝现在习惯了",
+        "uz": "endi koʻnikdim",
+        "tg": "акнун одат кардам"
+      }
+    },
+    {
+      "ko": "마을",
+      "rom": "maeul",
+      "meaning": {
+        "ru": "деревня, посёлок",
+        "en": "village",
+        "zh": "村子",
+        "uz": "qishloq",
+        "tg": "деҳа"
+      },
+      "note": {
+        "ru": "감천문화마을 — деревня культуры Камчхон в Пусане",
+        "en": "감천문화마을 = Gamcheon Culture Village in Busan",
+        "zh": "감천문화마을＝釜山甘川文化村",
+        "uz": "Pusandagi Gamchon qishlogʻi",
+        "tg": "деҳаи Гамчон дар Пусан"
+      }
+    },
+    {
+      "ko": "골목",
+      "rom": "golmok",
+      "meaning": {
+        "ru": "переулок",
+        "en": "alley",
+        "zh": "胡同，小巷",
+        "uz": "tor koʻcha",
+        "tg": "кӯча"
+      }
+    },
+    {
+      "ko": "벽화",
+      "rom": "byeokwa",
+      "meaning": {
+        "ru": "роспись на стене",
+        "en": "mural",
+        "zh": "壁画",
+        "uz": "devoriy rasm",
+        "tg": "нақши девор"
+      }
+    },
+    {
+      "ko": "전망대",
+      "rom": "jeonmangdae",
+      "meaning": {
+        "ru": "смотровая площадка",
+        "en": "observation deck",
+        "zh": "观景台",
+        "uz": "tomosha maydoni",
+        "tg": "манзарагоҳ"
+      }
+    },
+    {
+      "ko": "야경",
+      "rom": "yagyeong",
+      "meaning": {
+        "ru": "ночной вид",
+        "en": "night view",
+        "zh": "夜景",
+        "uz": "tungi manzara",
+        "tg": "манзараи шаб"
+      },
+      "note": {
+        "ru": "야경이 아름다워요 — ночной вид прекрасен",
+        "en": "야경이 아름다워요 = the night view is beautiful",
+        "zh": "야경이 아름다워요＝夜景很美",
+        "uz": "tungi manzara goʻzal",
+        "tg": "манзараи шаб зебо"
+      }
+    },
+    {
+      "ko": "케이블카",
+      "rom": "keibeulka",
+      "meaning": {
+        "ru": "канатная дорога",
+        "en": "cable car",
+        "zh": "缆车",
+        "uz": "osma yoʻl",
+        "tg": "роҳи кабелӣ"
+      }
+    },
+    {
+      "ko": "호떡",
+      "rom": "hotteok",
+      "meaning": {
+        "ru": "хоттоки, сладкие лепёшки",
+        "en": "hotteok, sweet pancake",
+        "zh": "糖饼",
+        "uz": "hottok, shirin kulcha",
+        "tg": "ҳоттток, кулчаи ширин"
+      },
+      "note": {
+        "ru": "в Пусане — с семечками (씨앗호떡)",
+        "en": "in Busan they come with seeds (씨앗호떡)",
+        "zh": "釜山的糖饼里有坚果（씨앗호떡）",
+        "uz": "Pusanda urugʻli",
+        "tg": "дар Пусан бо тухмӣ"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어 보다 — попробовать",
+          "en": "1. -아/어 보다 — to try",
+          "zh": "1. -아/어 보다 —— 试试",
+          "uz": "1. -아/어 보다 — sinab koʻrmoq",
+          "tg": "1. -아/어 보다 — озмудан"
+        },
+        "body": {
+          "ru": "보다 «смотреть» после другого глагола значит «попробовать сделать»: 먹어 보다 — попробовать (на вкус); 입어 보다 — примерить; 가 보다 — побывать, съездить. Чаще всего в просьбе и совете: 한번 먹어 보세요! — попробуйте!; 이거 입어 봐도 돼요? — можно примерить? Слово 한번 «разок» делает предложение ещё мягче. Осторожно: «посмотреть» + «попробовать» — 봐 보다 не говорят, просто 보세요.",
+          "en": "보다 “to see” after another verb means “to try doing”: 먹어 보다 = to try (food); 입어 보다 = to try on; 가 보다 = to go and see, visit. It’s most common in requests and advice: 한번 먹어 보세요! = give it a try!; 이거 입어 봐도 돼요? = may I try this on? 한번 “once” makes it softer still. Note: “try watching” is not 봐 보다 — just 보세요.",
+          "zh": "보다“看”放在别的动词后面表示“试着做”：먹어 보다＝尝尝；입어 보다＝试穿；가 보다＝去看看。最常用在请求和建议里：한번 먹어 보세요!＝尝尝看！；이거 입어 봐도 돼요?＝可以试穿吗？加上 한번“一次”语气更委婉。注意：“看看”不说 봐 보다，直接说 보세요。",
+          "uz": "Feʼl + -아/어 보다 = sinab koʻrmoq: 먹어 보세요, 입어 봐도 돼요?",
+          "tg": "Феъл + -아/어 보다 = озмудан: 먹어 보세요, 입어 봐도 돼요?"
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어 봤어요 — пробовал, бывал",
+          "en": "2. -아/어 봤어요 — have tried, have been",
+          "zh": "2. -아/어 봤어요 —— 试过，去过",
+          "uz": "2. -아/어 봤어요 — sinab koʻrganman",
+          "tg": "2. -아/어 봤어요 — озмудаам"
+        },
+        "body": {
+          "ru": "В прошедшем -아/어 봤어요 рассказывает об опыте: 부산에 가 봤어요 — я бывал в Пусане; 김치를 만들어 봤어요 — пробовал делать кимчи. Вопрос «вы когда-нибудь…?» — -아/어 봤어요?: 회 먹어 봤어요? Отрицание — 안 -아/어 봤어요 или -아/어 보지 않았어요: 아직 안 먹어 봤어요 — ещё не пробовал.",
+          "en": "In the past, -아/어 봤어요 talks about experience: 부산에 가 봤어요 = I’ve been to Busan; 김치를 만들어 봤어요 = I’ve tried making kimchi. “Have you ever …?” is -아/어 봤어요?: 회 먹어 봤어요? Negative: 안 -아/어 봤어요 or -아/어 보지 않았어요 — 아직 안 먹어 봤어요 = I haven’t tried it yet.",
+          "zh": "过去时 -아/어 봤어요 表示经验：부산에 가 봤어요＝我去过釜山；김치를 만들어 봤어요＝我试着做过泡菜。“你……过吗？”用 -아/어 봤어요?：회 먹어 봤어요?。否定：안 -아/어 봤어요 或 -아/어 보지 않았어요：아직 안 먹어 봤어요＝还没吃过。",
+          "uz": "Tajriba: 가 봤어요 — borganman; 먹어 봤어요? — yeb koʻrganmisiz?",
+          "tg": "Таҷриба: 가 봤어요 — рафтаам; 먹어 봤어요? — хӯрдаед?"
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -(으)ㄴ 적이 있어요 / 없어요 — приходилось",
+          "en": "3. -(으)ㄴ 적이 있어요 / 없어요 — have (ever) / have never",
+          "zh": "3. -(으)ㄴ 적이 있어요／없어요 —— ……过／没……过",
+          "uz": "3. -(으)ㄴ 적이 있어요 / 없어요 — …gan boʻlganman",
+          "tg": "3. -(으)ㄴ 적이 있어요 / 없어요 — …кардаам / накардаам"
+        },
+        "body": {
+          "ru": "적 — «раз, случай». -(으)ㄴ 적이 있어요 = «было такое, что…», 없어요 — «не было ни разу»: 제주도에 간 적이 있어요 — я бывал на Чеджу; 한국 영화를 본 적이 없어요 — ни разу не смотрел корейского кино. Гласная + ㄴ, согласная + 은: 먹은 적, 읽은 적. Очень часто вместе с 보다: 가 본 적이 있어요 — доводилось побывать. Для привычных вещей (ел вчера) так не говорят — только для опыта.",
+          "en": "적 means “occasion”. -(으)ㄴ 적이 있어요 = “there was a time when I…”, 없어요 = “never”: 제주도에 간 적이 있어요 = I’ve been to Jeju; 한국 영화를 본 적이 없어요 = I’ve never seen a Korean film. Vowel + ㄴ, consonant + 은: 먹은 적, 읽은 적. Very often combined with 보다: 가 본 적이 있어요 = I’ve had the chance to visit. Not used for routine things (what you ate yesterday) — only for experience.",
+          "zh": "적 是“……的时候、经历”。-(으)ㄴ 적이 있어요＝“曾经……过”，없어요＝“从来没……过”：제주도에 간 적이 있어요＝我去过济州岛；한국 영화를 본 적이 없어요＝我从没看过韩国电影。元音 + ㄴ，辅音 + 은：먹은 적、읽은 적。常和 보다 连用：가 본 적이 있어요＝去过。日常的事情（昨天吃了什么）不这样说，只用于经历。",
+          "uz": "-(으)ㄴ 적이 있어요 — …ganman; 없어요 — hech …maganman: 간 적이 있어요.",
+          "tg": "-(으)ㄴ 적이 있어요 — …кардаам; 없어요 — ҳеҷ …накардаам: 간 적이 있어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 한 번도 · N 번 — ни разу, сколько раз",
+          "en": "4. 한 번도 · N 번 — never once, how many times",
+          "zh": "4. 한 번도 · N 번 —— 一次也没，几次",
+          "uz": "4. 한 번도 · N 번 — bir marta ham, necha marta",
+          "tg": "4. 한 번도 · N 번 — ягон бор ҳам, чанд бор"
+        },
+        "body": {
+          "ru": "Счёт раз — родные числа + 번: 한 번, 두 번, 세 번, 여러 번 (много раз). Вопрос: 몇 번 가 봤어요? — сколько раз бывали? 한 번도 + отрицание = «ни разу»: 한 번도 안 가 봤어요, 한 번도 본 적이 없어요. Не путайте: 한번 (слитно) — «как-нибудь, разок» в совете, 한 번 (раздельно) — именно «один раз».",
+          "en": "Counting times uses native numbers + 번: 한 번, 두 번, 세 번, 여러 번 (many times). Question: 몇 번 가 봤어요? = how many times have you been? 한 번도 + negative = “not once”: 한 번도 안 가 봤어요, 한 번도 본 적이 없어요. Don’t mix up 한번 (one word) — “sometime, give it a go” in advice — and 한 번 (two words) — literally “once”.",
+          "zh": "计算次数用固有数词 + 번：한 번、두 번、세 번、여러 번（好几次）。疑问：몇 번 가 봤어요?＝去过几次？한 번도 + 否定＝“一次也没”：한 번도 안 가 봤어요、한 번도 본 적이 없어요。别混淆：한번（连写）是建议里的“试一下、哪天”，한 번（分写）就是“一次”。",
+          "uz": "Necha marta: 한 번, 두 번. 한 번도 + inkor = bir marta ham: 한 번도 안 가 봤어요.",
+          "tg": "Чанд бор: 한 번, 두 번. 한 번도 + инкор = ягон бор ҳам: 한 번도 안 가 봤어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-아/어 보세요",
+          "examples": "한번 먹어 보세요",
+          "label": {
+            "ru": "совет",
+            "en": "advice",
+            "zh": "建议",
+            "uz": "maslahat",
+            "tg": "маслиҳат"
+          }
+        },
+        {
+          "form": "-아/어 봐도 돼요?",
+          "examples": "입어 봐도 돼요?",
+          "label": {
+            "ru": "просьба",
+            "en": "asking",
+            "zh": "请求",
+            "uz": "iltimos",
+            "tg": "хоҳиш"
+          }
+        },
+        {
+          "form": "-아/어 볼게요",
+          "examples": "제가 한번 해 볼게요",
+          "label": {
+            "ru": "намерение",
+            "en": "intention",
+            "zh": "打算",
+            "uz": "niyat",
+            "tg": "ният"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-아/어 봤어요",
+          "examples": "가 봤어요 · 먹어 봤어요",
+          "label": {
+            "ru": "опыт",
+            "en": "experience",
+            "zh": "经验",
+            "uz": "tajriba",
+            "tg": "таҷриба"
+          }
+        },
+        {
+          "form": "아직 안 -아/어 봤어요",
+          "examples": "아직 안 가 봤어요",
+          "label": {
+            "ru": "ещё нет",
+            "en": "not yet",
+            "zh": "还没",
+            "uz": "hali yoʻq",
+            "tg": "ҳоло не"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-(으)ㄴ 적이 있어요",
+          "examples": "간 적이 있어요 · 먹은 적이 있어요",
+          "label": {
+            "ru": "было",
+            "en": "have done",
+            "zh": "做过",
+            "uz": "qilganman",
+            "tg": "кардаам"
+          }
+        },
+        {
+          "form": "-(으)ㄴ 적이 없어요",
+          "examples": "본 적이 없어요",
+          "label": {
+            "ru": "не было",
+            "en": "never",
+            "zh": "没做过",
+            "uz": "hech qilmaganman",
+            "tg": "ҳеҷ накардаам"
+          }
+        },
+        {
+          "form": "-아/어 본 적이 있어요",
+          "examples": "가 본 적이 있어요",
+          "label": {
+            "ru": "с 보다",
+            "en": "with 보다",
+            "zh": "和 보다",
+            "uz": "보다 bilan",
+            "tg": "бо 보다"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N 번",
+          "examples": "두 번 가 봤어요 · 몇 번?",
+          "label": {
+            "ru": "сколько раз",
+            "en": "how many times",
+            "zh": "几次",
+            "uz": "necha marta",
+            "tg": "чанд бор"
+          }
+        },
+        {
+          "form": "한 번도 안 / 없어요",
+          "examples": "한 번도 안 먹어 봤어요",
+          "label": {
+            "ru": "ни разу",
+            "en": "never once",
+            "zh": "一次也没",
+            "uz": "bir marta ham",
+            "tg": "ягон бор ҳам"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "이 호떡 정말 맛있어요. 한번 먹어 보세요!",
+        "rom": "I hotteok jeongmal masisseoyo. Hanbeon meogeo boseyo!",
+        "tr": {
+          "ru": "Эти хоттоки очень вкусные. Попробуйте!",
+          "en": "This hotteok is really good. Give it a try!",
+          "zh": "这个糖饼真好吃，你尝尝！",
+          "uz": "Bu hottok juda mazali. Tatib koʻring!",
+          "tg": "Ин ҳоттток хеле болаззат. Чашида бинед!"
+        }
+      },
+      {
+        "ko": "저는 부산에 두 번 가 봤어요.",
+        "rom": "Jeoneun Busane du beon ga bwasseoyo.",
+        "tr": {
+          "ru": "Я был в Пусане два раза.",
+          "en": "I’ve been to Busan twice.",
+          "zh": "我去过釜山两次。",
+          "uz": "Pusanda ikki marta boʻlganman.",
+          "tg": "Ман ду бор дар Пусан будам."
+        }
+      },
+      {
+        "ko": "회를 먹은 적이 있어요? — 아니요, 한 번도 없어요.",
+        "rom": "Hoereul meogeun jeogi isseoyo? — aniyo, han beondo eopseoyo.",
+        "tr": {
+          "ru": "Вы когда-нибудь ели сырую рыбу? — Нет, ни разу.",
+          "en": "Have you ever eaten raw fish? — No, never.",
+          "zh": "你吃过生鱼片吗？——没有，一次也没吃过。",
+          "uz": "Xom baliq yeganmisiz? — Yoʻq, hech qachon.",
+          "tg": "Моҳии хом хӯрдаед? — Не, ягон бор ҳам."
+        }
+      },
+      {
+        "ko": "한복을 입어 본 적이 있어요. 정말 좋은 경험이었어요.",
+        "rom": "Hanbogeul ibeo bon jeogi isseoyo. Jeongmal joeun gyeongheomieosseoyo.",
+        "tr": {
+          "ru": "Мне доводилось надевать ханбок. Это был отличный опыт.",
+          "en": "I’ve worn a hanbok before. It was a great experience.",
+          "zh": "我穿过韩服，是很好的经历。",
+          "uz": "Xanbok kiyib koʻrganman. Ajoyib tajriba boʻldi.",
+          "tg": "Ханбок пӯшида дидаам. Таҷрибаи олӣ буд."
+        }
+      },
+      {
+        "ko": "이 신발 신어 봐도 돼요?",
+        "rom": "I sinbal sineo bwado dwaeyo?",
+        "tr": {
+          "ru": "Можно примерить эти туфли?",
+          "en": "May I try these shoes on?",
+          "zh": "这双鞋可以试穿吗？",
+          "uz": "Bu poyabzalni kiyib koʻrsam boʻladimi?",
+          "tg": "Ин пойафзолро пӯшида бинам мумкин?"
+        },
+        "note": {
+          "ru": "신다 — надевать обувь (урок 16)",
+          "en": "신다 = to put on shoes (lesson 16)",
+          "zh": "신다＝穿（鞋）（第16课）",
+          "uz": "kiymoq (poyabzal)",
+          "tg": "пӯшидан (пойафзол)"
+        }
+      },
+      {
+        "ko": "처음에는 낯설었지만 이제는 익숙해요.",
+        "rom": "Cheoeumeneun natseoreotjiman ijeneun iksukaeyo.",
+        "tr": {
+          "ru": "Сначала было непривычно, а теперь я привык.",
+          "en": "At first it was unfamiliar, but now I’m used to it.",
+          "zh": "一开始很陌生，现在习惯了。",
+          "uz": "Avval notanish edi, endi koʻnikdim.",
+          "tg": "Аввал ношинос буд, акнун одат кардам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "이 김치 정말 맛있어요. 한번 __ 보세요.",
+        "options": [
+          "드셔",
+          "드시"
+        ],
+        "answer": "드셔",
+        "why": {
+          "ru": "드시다 → 드셔 보세요",
+          "en": "드시다 → 드셔 보세요",
+          "zh": "드시다 → 드셔 보세요",
+          "uz": "→ 드셔 보세요",
+          "tg": "→ 드셔 보세요"
+        }
+      },
+      {
+        "question": "이 바지 입어 __ 돼요?",
+        "options": [
+          "봐도",
+          "보도"
+        ],
+        "answer": "봐도",
+        "why": {
+          "ru": "-아/어 봐도 돼요? — можно примерить?",
+          "en": "-아/어 봐도 돼요? = may I try it?",
+          "zh": "-아/어 봐도 돼요?＝可以试试吗？",
+          "uz": "→ 봐도",
+          "tg": "→ 봐도"
+        }
+      },
+      {
+        "question": "제주도에 가 __? — 네, 작년에 가 봤어요.",
+        "options": [
+          "봤어요",
+          "볼래요"
+        ],
+        "answer": "봤어요",
+        "why": {
+          "ru": "опыт → -아/어 봤어요?",
+          "en": "experience → -아/어 봤어요?",
+          "zh": "经验 → -아/어 봤어요?",
+          "uz": "→ 봤어요",
+          "tg": "→ 봤어요"
+        }
+      },
+      {
+        "question": "저는 한국 소설을 __ 적이 없어요.",
+        "options": [
+          "읽은",
+          "읽는"
+        ],
+        "answer": "읽은",
+        "why": {
+          "ru": "согласная → 은 적",
+          "en": "consonant → 은 적",
+          "zh": "有收音 → 은 적",
+          "uz": "→ 읽은 적",
+          "tg": "→ 읽은 적"
+        }
+      },
+      {
+        "question": "비행기를 __ 적이 있어요?",
+        "options": [
+          "타은",
+          "탄"
+        ],
+        "answer": "탄",
+        "why": {
+          "ru": "гласная → ㄴ 적",
+          "en": "vowel → ㄴ 적",
+          "zh": "元音 → ㄴ 적",
+          "uz": "→ 탄 적",
+          "tg": "→ 탄 적"
+        }
+      },
+      {
+        "question": "케이블카를 한 번__ 안 타 봤어요.",
+        "options": [
+          "도",
+          "만"
+        ],
+        "answer": "도",
+        "why": {
+          "ru": "«ни разу» → 한 번도 + не",
+          "en": "“never once” → 한 번도 + not",
+          "zh": "“一次也没” → 한 번도 + 否定",
+          "uz": "→ 한 번도",
+          "tg": "→ 한 번도"
+        }
+      },
+      {
+        "question": "서울에 몇 __ 와 봤어요?",
+        "options": [
+          "개",
+          "번"
+        ],
+        "answer": "번",
+        "why": {
+          "ru": "счёт раз → 번",
+          "en": "counting times → 번",
+          "zh": "次数 → 번",
+          "uz": "→ 번",
+          "tg": "→ 번"
+        }
+      },
+      {
+        "question": "회를 처음 먹었어요. 좋은 __이었어요.",
+        "options": [
+          "기회",
+          "경험"
+        ],
+        "answer": "경험",
+        "why": {
+          "ru": "«опыт» → 경험",
+          "en": "“experience” → 경험",
+          "zh": "“经历” → 경험",
+          "uz": "→ 경험",
+          "tg": "→ 경험"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "부산 여행 첫날이에요! 아침 여덟 시쯤 KTX를 타고 열 시 반에 부산역에 도착했어요.",
+      "rom": "Busan yeohaeng cheonnarieyo! Achim yeodeol sijjeum KTXreul tago yeol si bane Busanyeoge dochakaesseoyo.",
+      "tr": {
+        "ru": "Первый день в Пусане! Сели на KTX около восьми и в половине одиннадцатого были на вокзале Пусан.",
+        "en": "Day one in Busan! We took the KTX around eight and arrived at Busan Station at half past ten.",
+        "zh": "釜山旅行第一天！早上八点左右坐上KTX，十点半到了釜山站。",
+        "uz": "Pusandagi birinchi kun! Soat sakkizlarda KTXga chiqib, oʻn yarimda yetib keldik.",
+        "tg": "Рӯзи аввали Пусан! Тақрибан соати ҳашт ба KTX нишаста, соати даҳуним расидем."
+      }
+    },
+    {
+      "ko": "먼저 자갈치 시장에 갔어요. 저는 이렇게 큰 수산 시장은 처음 봤어요.",
+      "rom": "Meonjeo jagalchi sijange gasseoyo. Jeoneun ireoke keun susan sijangeun cheoeum bwasseoyo.",
+      "tr": {
+        "ru": "Сначала пошли на рынок Чагальчхи. Такого огромного рыбного рынка я ещё не видел.",
+        "en": "First we went to Jagalchi Market. I’d never seen such a huge fish market.",
+        "zh": "我们先去了札嘎其市场。我第一次见到这么大的水产市场。",
+        "uz": "Avval Jagalchi bozoriga bordik. Bunday katta baliq bozorini ilk bor koʻrdim.",
+        "tg": "Аввал ба бозори Ҷагалчӣ рафтем. Бори аввал чунин бозори калони моҳиро дидам."
+      },
+      "note": {
+        "ru": "수산 시장 — рыбный рынок",
+        "en": "수산 시장 = fish market",
+        "zh": "수산 시장＝水产市场",
+        "uz": "baliq bozori",
+        "tg": "бозори моҳӣ"
+      }
+    },
+    {
+      "ko": "베이징에서는 회를 한 번도 먹어 본 적이 없어요. 그래서 조금 무서웠어요.",
+      "rom": "Beijingeseoneun hoereul han beondo meogeo bon jeogi eopseoyo. Geuraeseo jogeum museowosseoyo.",
+      "tr": {
+        "ru": "В Пекине я ни разу не ел сырую рыбу. Поэтому было немного страшно.",
+        "en": "I’d never eaten raw fish in Beijing, so I was a bit scared.",
+        "zh": "在北京我一次也没吃过生鱼片，所以有点害怕。",
+        "uz": "Pekinda bir marta ham xom baliq yemaganman. Shuning uchun biroz qoʻrqdim.",
+        "tg": "Дар Пекин ягон бор моҳии хом нахӯрда будам. Барои ҳамин каме тарсидам."
+      }
+    },
+    {
+      "ko": "그런데 먹어 보니까 하나도 비리지 않고 정말 신선했어요!",
+      "rom": "Geureonde meogeo bonikka hanado biriji anko jeongmal sinseonhaesseoyo!",
+      "tr": {
+        "ru": "Но когда попробовал — совсем не пахнет рыбой и очень свежая!",
+        "en": "But when I tried it, it wasn’t fishy at all and was really fresh!",
+        "zh": "可是尝了以后，一点也不腥，非常新鲜！",
+        "uz": "Lekin tatib koʻrsam, umuman hid yoʻq, juda yangi ekan!",
+        "tg": "Аммо чашида дидам — тамоман бӯй надорад, хеле тоза!"
+      },
+      "note": {
+        "ru": "-아/어 보니까 — «попробовал и понял»",
+        "en": "-아/어 보니까 = “having tried it, I found”",
+        "zh": "-아/어 보니까＝试了以后发现",
+        "uz": "sinab koʻrsam",
+        "tg": "озмуда дидам"
+      }
+    },
+    {
+      "ko": "오후에는 감천문화마을에 가 봤어요. 골목마다 예쁜 벽화가 있었어요.",
+      "rom": "Ohueneun gamcheonmunhwamaeure ga bwasseoyo. Golmongmada yeppeun byeokwaga isseosseoyo.",
+      "tr": {
+        "ru": "После обеда побывали в деревне Камчхон. В каждом переулке — красивые росписи.",
+        "en": "In the afternoon we visited Gamcheon Culture Village. Every alley had pretty murals.",
+        "zh": "下午我们去了甘川文化村，每条小巷都有漂亮的壁画。",
+        "uz": "Tushdan keyin Gamchon qishlogʻiga bordik. Har koʻchada chiroyli rasmlar bor.",
+        "tg": "Баъди зӯҳр ба деҳаи Гамчон рафтем. Дар ҳар кӯча нақшҳои зебо."
+      }
+    },
+    {
+      "ko": "수아 씨가 길에서 씨앗호떡을 사 줬어요. 호떡 안에 견과류가 들어 있어서 신기했어요.",
+      "rom": "Sua ssiga gireseo ssiathotteogeul sa jwosseoyo. Hotteok ane gyeongwaryuga deureo isseoseo singihaesseoyo.",
+      "tr": {
+        "ru": "Суа купила нам на улице хоттоки с семечками. Удивительно — внутри орехи!",
+        "en": "수아 bought us seed hotteok on the street. It was amazing — there were nuts inside!",
+        "zh": "秀雅在路边给我们买了坚果糖饼，里面有坚果，很新奇。",
+        "uz": "Sua koʻchada urugʻli hottok olib berdi. Ichida yongʻoq bor ekan!",
+        "tg": "Суа дар кӯча ҳоттоки тухмидор харид. Даруни он чормағз!"
+      },
+      "note": {
+        "ru": "견과류 — орехи",
+        "en": "견과류 = nuts",
+        "zh": "견과류＝坚果",
+        "uz": "yongʻoqlar",
+        "tg": "чормағзҳо"
+      }
+    },
+    {
+      "ko": "저녁에는 전망대에서 부산 야경을 봤어요. 서울 야경도 예쁘지만 바다가 있어서 더 멋있었어요.",
+      "rom": "Jeonyeogeneun jeonmangdaeeseo Busan yagyeongeul bwasseoyo. Seoul yagyeongdo yeppeujiman badaga isseoseo deo meosisseosseoyo.",
+      "tr": {
+        "ru": "Вечером смотрели на ночной Пусан со смотровой площадки. Ночной Сеул тоже красив, но с морем — ещё лучше.",
+        "en": "In the evening we watched Busan’s night view from an observation deck. Seoul at night is pretty too, but with the sea it was even better.",
+        "zh": "晚上在观景台看了釜山的夜景。首尔的夜景也很美，但有大海更漂亮。",
+        "uz": "Kechqurun tomosha maydonidan tungi Pusanni koʻrdik. Dengiz bilan yanada chiroyli.",
+        "tg": "Бегоҳ аз манзарагоҳ Пусани шабро дидем. Бо баҳр боз ҳам зеботар."
+      }
+    },
+    {
+      "ko": "오늘은 처음 해 본 것이 정말 많았어요. 잊을 수 없는 경험이에요!",
+      "rom": "Oneureun cheoeum hae bon geosi jeongmal manasseoyo. Ijeul su eomneun gyeongheomieyo!",
+      "tr": {
+        "ru": "Сегодня я столько всего попробовал впервые. Незабываемый опыт!",
+        "en": "Today I tried so many things for the first time. An unforgettable experience!",
+        "zh": "今天第一次尝试的事情特别多，真是难忘的经历！",
+        "uz": "Bugun koʻp narsani ilk bor sinab koʻrdim. Unutilmas tajriba!",
+        "tg": "Имрӯз бисёр чизро бори аввал озмудам. Таҷрибаи фаромӯшнашаванда!"
+      },
+      "note": {
+        "ru": "잊다 — забывать",
+        "en": "잊다 = to forget",
+        "zh": "잊다＝忘记",
+        "uz": "unutmoq",
+        "tg": "фаромӯш кардан"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 회 먹어 본 적이 있어요?",
+        "rom": "Riwei ssi, hoe meogeo bon jeogi isseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, вы когда-нибудь ели сырую рыбу?",
+          "en": "Li Wei, have you ever eaten raw fish?",
+          "zh": "李伟，你吃过生鱼片吗？",
+          "uz": "Li Vey, xom baliq yeganmisiz?",
+          "tg": "Ли Вей, моҳии хом хӯрдаед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아니요, 한 번도 없어요. 중국에서는 생선을 보통 익혀서 먹어요.",
+        "rom": "Aniyo, han beondo eopseoyo. Junggukeseoneun saengseoneul botong ikyeoseo meogeoyo.",
+        "tr": {
+          "ru": "Нет, ни разу. В Китае рыбу обычно едят приготовленной.",
+          "en": "No, never. In China we usually eat fish cooked.",
+          "zh": "没有，一次也没吃过。在中国鱼一般是做熟了吃。",
+          "uz": "Yoʻq, hech qachon. Xitoyda baliqni pishirib yeymiz.",
+          "tg": "Не, ягон бор. Дар Чин моҳиро пухта мехӯранд."
+        },
+        "note": {
+          "ru": "익히다 — готовить, доводить до готовности",
+          "en": "익히다 = to cook through",
+          "zh": "익히다＝做熟",
+          "uz": "pishirmoq",
+          "tg": "пухтан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 오늘 한번 먹어 보세요. 자갈치 시장 회는 정말 신선해요.",
+        "rom": "Geureom oneul hanbeon meogeo boseyo. Jagalchi sijang hoeneun jeongmal sinseonhaeyo.",
+        "tr": {
+          "ru": "Тогда сегодня обязательно попробуйте. На Чагальчхи рыба очень свежая.",
+          "en": "Then try it today. The raw fish at Jagalchi is really fresh.",
+          "zh": "那今天尝尝吧。札嘎其市场的生鱼片特别新鲜。",
+          "uz": "Unda bugun tatib koʻring. Jagalchi baligʻi juda yangi.",
+          "tg": "Пас имрӯз чашида бинед. Моҳии Ҷагалчӣ хеле тоза."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 비리지 않아요? 좀 무서워요.",
+        "rom": "Eum… biriji anayo? Jom museowoyo.",
+        "tr": {
+          "ru": "Хм… а она не пахнет рыбой? Мне немного страшно.",
+          "en": "Hmm… isn’t it fishy? I’m a bit scared.",
+          "zh": "嗯……不腥吗？我有点害怕。",
+          "uz": "Hmm… hid qilmaydimi? Biroz qoʻrqaman.",
+          "tg": "Ҳм… бӯй намекунад? Каме метарсам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "전혀 안 비려요. 이 간장에 찍어서 먹어 보세요. 자, 처음이니까 작은 걸로요.",
+        "rom": "Jeonhyeo an biryeoyo. I ganjange jjigeoseo meogeo boseyo. Ja, cheoeuminikka jageun geolloyo.",
+        "tr": {
+          "ru": "Совсем не пахнет. Обмакните в этот соевый соус. Вот, раз впервые — возьмите маленький кусочек.",
+          "en": "Not fishy at all. Dip it in this soy sauce and try. Here — since it’s your first time, a small piece.",
+          "zh": "一点也不腥。蘸这个酱油尝尝。来，第一次吃，挑块小的。",
+          "uz": "Umuman hid yoʻq. Mana bu soyaga botirib yeng. Birinchi marta — kichigini oling.",
+          "tg": "Тамоман бӯй надорад. Ба ин соя ғӯтонда хӯред. Бори аввал — порчаи хурдро гиред."
+        },
+        "note": {
+          "ru": "찍다 — обмакивать",
+          "en": "찍다 = to dip",
+          "zh": "찍다＝蘸",
+          "uz": "botirmoq",
+          "tg": "ғӯтондан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "…와! 생각보다 맛있어요! 입에서 녹아요.",
+        "rom": "…wa! Saenggakboda masisseoyo! Ibeseo nogayo.",
+        "tr": {
+          "ru": "…Ого! Вкуснее, чем я думал! Тает во рту.",
+          "en": "…Wow! It’s tastier than I thought! It melts in your mouth.",
+          "zh": "……哇！比想象的好吃！入口即化。",
+          "uz": "…Voy! Oʻylaganimdan mazali! Ogʻizda eriydi.",
+          "tg": "…Во! Аз он ки фикр мекардам болаззаттар! Дар даҳон об мешавад."
+        },
+        "note": {
+          "ru": "녹다 — таять",
+          "en": "녹다 = to melt",
+          "zh": "녹다＝融化",
+          "uz": "erimoq",
+          "tg": "об шудан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그렇죠? 저는 부산에 올 때마다 꼭 회를 먹어요. 이것도 먹어 볼래요? 산낙지예요.",
+        "rom": "Geureochyo? Jeoneun Busane ol ttaemada kkok hoereul meogeoyo. Igeotdo meogeo bollaeyo? Sannakjiyeyo.",
+        "tr": {
+          "ru": "Правда ведь? Я каждый раз, как приезжаю в Пусан, обязательно ем сырую рыбу. А это попробуете? Живой осьминог.",
+          "en": "Right? Every time I come to Busan I always eat raw fish. Want to try this too? It’s live octopus.",
+          "zh": "是吧？我每次来釜山都一定吃生鱼片。这个也尝尝吗？活章鱼。",
+          "uz": "Toʻgʻrimi? Pusanga har kelganimda albatta xom baliq yeyman. Buni ham tatib koʻrasizmi? Tirik sakkizoyoq.",
+          "tg": "Дуруст-а? Ҳар бор ба Пусан омада, ҳатман моҳии хом мехӯрам. Инро ҳам мечашед? Ҳаштпои зинда."
+        },
+        "note": {
+          "ru": "산낙지 — живой осьминог",
+          "en": "산낙지 = live octopus",
+          "zh": "산낙지＝活章鱼",
+          "uz": "tirik sakkizoyoq",
+          "tg": "ҳаштпои зинда"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그건… 다음에 먹어 볼게요! 아직 마음의 준비가 안 됐어요.",
+        "rom": "Geugeon… daeume meogeo bolgeyo! Ajik maeumui junbiga an dwaesseoyo.",
+        "tr": {
+          "ru": "Это… попробую в другой раз! Я ещё морально не готов.",
+          "en": "That one… I’ll try it next time! I’m not mentally prepared yet.",
+          "zh": "那个……下次再尝吧！我还没做好心理准备。",
+          "uz": "Uni… keyingi safar tatib koʻraman! Hali tayyor emasman.",
+          "tg": "Инро… дафъаи дигар мечашам! Ҳоло омода нестам."
+        },
+        "note": {
+          "ru": "마음의 준비 — моральная готовность",
+          "en": "마음의 준비 = mental preparation",
+          "zh": "마음의 준비＝心理准备",
+          "uz": "ruhiy tayyorgarlik",
+          "tg": "омодагии рӯҳӣ"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "한번 먹어 보세요!",
+    "fact": {
+      "ru": "Рынок Чагальчхи — крупнейший рыбный рынок Кореи. Его символ — 자갈치 아지매, бойкие пусанские тётушки-торговки. Здесь выбираешь живую рыбу в аквариуме на первом этаже, а на втором её тут же разделывают и подают. Пусанцы говорят на диалекте 사투리: вместо 뭐 해요? можно услышать 뭐 하노?, а вместо 안녕하세요 у торговок — громкое 어서 오이소!",
+      "en": "Jagalchi is Korea’s biggest fish market. Its symbol is the 자갈치 아지매, Busan’s feisty fishwives. You choose a live fish from a tank on the ground floor, and upstairs it’s prepared and served on the spot. Busan people speak a dialect, 사투리: instead of 뭐 해요? you may hear 뭐 하노?, and the sellers greet you with a loud 어서 오이소!",
+      "zh": "札嘎其是韩国最大的鱼市场，它的象征是 자갈치 아지매——泼辣能干的釜山大婶。在一楼的水箱里挑活鱼，二楼马上就给你切好端上来。釜山人说方言 사투리：뭐 해요? 可能会听到 뭐 하노?，摊主们会大声招呼 어서 오이소!",
+      "uz": "Jagalchi — Koreyaning eng katta baliq bozori. Pusanliklar 사투리 shevasida gapiradi: 어서 오이소!",
+      "tg": "Ҷагалчӣ — бузургтарин бозори моҳии Корея. Пусониҳо бо лаҳҷаи 사투리 гап мезананд: 어서 오이소!"
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своём опыте. Шаблоны: {place}에 가 본 적이 있어요 — 서울에 가 본 적이 있어요, мне доводилось бывать в Сеуле; {thing}을/를 한 번도 안 먹어 봤어요 — 회를 한 번도 안 먹어 봤어요, ни разу не пробовал сырую рыбу; 한번 {action}-아/어 보세요 — 한번 가 보세요, обязательно съездите.",
+      "en": "Talk about your experiences. Patterns: {place}에 가 본 적이 있어요 — 서울에 가 본 적이 있어요, I’ve been to Seoul; {thing}을/를 한 번도 안 먹어 봤어요 — 회를 한 번도 안 먹어 봤어요, I’ve never tried raw fish; 한번 {action}-아/어 보세요 — 한번 가 보세요, do go there sometime.",
+      "zh": "说说你的经历。句型：{place}에 가 본 적이 있어요 —— 서울에 가 본 적이 있어요，我去过首尔；{thing}을/를 한 번도 안 먹어 봤어요 —— 회를 한 번도 안 먹어 봤어요，我一次也没吃过生鱼片；한번 {action}-아/어 보세요 —— 한번 가 보세요，去看看吧。",
+      "uz": "Tajribangiz: {place}에 가 본 적이 있어요; {thing}을/를 한 번도 안 먹어 봤어요; 한번 {action}-아/어 보세요.",
+      "tg": "Таҷрибаатон: {place}에 가 본 적이 있어요; {thing}을/를 한 번도 안 먹어 봤어요; 한번 {action}-아/어 보세요."
+    },
+    "summary": [
+      {
+        "ru": "-아/어 보세요, -아/어 봐도 돼요?, -아/어 볼게요",
+        "en": "-아/어 보세요, -아/어 봐도 돼요?, -아/어 볼게요",
+        "zh": "-아/어 보세요、-아/어 봐도 돼요?、-아/어 볼게요",
+        "uz": "-아/어 보다",
+        "tg": "-아/어 보다"
+      },
+      {
+        "ru": "-아/어 봤어요 — опыт; 아직 안 -아/어 봤어요",
+        "en": "-아/어 봤어요 — experience; 아직 안 -아/어 봤어요",
+        "zh": "-아/어 봤어요 —— 经验；아직 안 -아/어 봤어요",
+        "uz": "-아/어 봤어요",
+        "tg": "-아/어 봤어요"
+      },
+      {
+        "ru": "-(으)ㄴ 적이 있어요 / 없어요",
+        "en": "-(으)ㄴ 적이 있어요 / 없어요",
+        "zh": "-(으)ㄴ 적이 있어요／없어요",
+        "uz": "-(으)ㄴ 적이 있어요",
+        "tg": "-(으)ㄴ 적이 있어요"
+      },
+      {
+        "ru": "N 번, 한 번도 + отрицание; 한번 и 한 번",
+        "en": "N 번, 한 번도 + negative; 한번 vs 한 번",
+        "zh": "N 번、한 번도 + 否定；한번 和 한 번",
+        "uz": "N 번, 한 번도",
+        "tg": "N 번, 한 번도"
+      }
+    ]
+  }
+}

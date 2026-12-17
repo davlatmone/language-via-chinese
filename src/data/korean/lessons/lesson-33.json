@@ -1,0 +1,1245 @@
+{
+  "id": "lesson-33",
+  "slug": "lesson-33",
+  "number": 33,
+  "status": "ready",
+  "track": "learn",
+  "hz": "호텔",
+  "title": {
+    "ru": "Урок 33. Гостиница и бронирование",
+    "en": "Lesson 33. Hotels and bookings",
+    "zh": "第33课 · 酒店和预订",
+    "uz": "33-dars. Mehmonxona va bron",
+    "tg": "Дарси 33. Меҳмонхона ва брон"
+  },
+  "subtitle": {
+    "ru": "Заселиться в гостиницу, попросить о помощи и описывать вещи целыми фразами: определения -는 / -(으)ㄴ / -(으)ㄹ, -(으)ㄹ 수 있을까요? 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Check into a hotel, ask for help and describe things with whole clauses: the modifiers -는 / -(으)ㄴ / -(으)ㄹ and -(으)ㄹ 수 있을까요? 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "入住酒店、请求帮助，用整句话来修饰名词：定语 -는／-(으)ㄴ／-(으)ㄹ，以及 -(으)ㄹ 수 있을까요? 20个单词、4个语法、课文和对话。",
+    "uz": "Mehmonxonaga joylashish, yordam soʻrash: -는 / -(으)ㄴ / -(으)ㄹ, -(으)ㄹ 수 있을까요? 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Ба меҳмонхона ҷойгир шудан, кӯмак пурсидан: -는 / -(으)ㄴ / -(으)ㄹ, -(으)ㄹ 수 있을까요? 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 32",
+      "en": "Review of lesson 32",
+      "zh": "复习第32课",
+      "uz": "32-darsni takrorlash",
+      "tg": "Такрори дарси 32"
+    },
+    "gram": {
+      "ru": "Грамматика: -는 N, -(으)ㄴ N, -(으)ㄹ N, -(으)ㄹ 수 있을까요?",
+      "en": "Grammar: -는 N, -(으)ㄴ N, -(으)ㄹ N, -(으)ㄹ 수 있을까요?",
+      "zh": "语法：-는 N、-(으)ㄴ N、-(으)ㄹ N、-(으)ㄹ 수 있을까요?",
+      "uz": "Grammatika: -는 N, -(으)ㄴ N, -(으)ㄹ N, -(으)ㄹ 수 있을까요?",
+      "tg": "Грамматика: -는 N, -(으)ㄴ N, -(으)ㄹ N, -(으)ㄹ 수 있을까요?"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним опыт: -아/어 보세요, -아/어 봤어요, -(으)ㄴ 적이 있어요, 한 번도.",
+      "en": "Recall experiences: -아/어 보세요, -아/어 봤어요, -(으)ㄴ 적이 있어요, 한 번도.",
+      "zh": "复习经验：-아/어 보세요、-아/어 봤어요、-(으)ㄴ 적이 있어요、한 번도。",
+      "uz": "Tajribani eslang: -아/어 보세요, -아/어 봤어요, -(으)ㄴ 적이 있어요.",
+      "tg": "Таҷрибаро ёд кунед: -아/어 보세요, -아/어 봤어요, -(으)ㄴ 적이 있어요."
+    },
+    "words": {
+      "ru": "20 слов для гостиницы: «бронировать», «отменять», «заселение», «завтрак включён», «оставить вещи», «бесплатно».",
+      "en": "20 hotel words: “to book”, “to cancel”, “check-in”, “breakfast included”, “to leave luggage”, “free”.",
+      "zh": "20个酒店用词：“预订”“取消”“入住”“含早餐”“寄存行李”“免费”。",
+      "uz": "Mehmonxona uchun 20 soʻz: «bron qilmoq», «bekor qilmoq», «nonushta kiritilgan».",
+      "tg": "20 калима барои меҳмонхона: «брон кардан», «бекор кардан», «наҳорӣ дохил аст»."
+    },
+    "gram": {
+      "ru": "Самая важная грамматика блока: как сказать «комната, из которой видно море», «еда, которую я ел вчера» и «место, куда мы пойдём». В корейском всё описание стоит перед словом.",
+      "en": "The most important grammar of the unit: how to say “the room you can see the sea from”, “the food I ate yesterday” and “the place we’ll go”. In Korean the whole description comes before the noun.",
+      "zh": "本单元最重要的语法：怎么说“能看到海的房间”“我昨天吃的菜”和“我们要去的地方”。韩语里修饰的部分都放在名词前面。",
+      "uz": "Blokning eng muhim grammatikasi: «dengiz koʻrinadigan xona», «kecha yegan taomim». Koreyschada taʼrif otdan oldin turadi.",
+      "tg": "Муҳимтарин грамматикаи блок: «утоқе, ки баҳр намоён аст», «хӯроке, ки дирӯз хӯрдам». Дар кореягӣ тавсиф пеш аз исм меояд."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет отзыв о гостинице, где они жили в Пусане. Найдите все определения перед существительными.",
+      "en": "Li Wei writes a review of the hotel where they stayed in Busan. Find all the modifiers before nouns.",
+      "zh": "李伟给在釜山住过的酒店写评价。找出所有名词前的定语。",
+      "uz": "Li Vey Pusandagi mehmonxona haqida sharh yozadi.",
+      "tg": "Ли Вей дар бораи меҳмонхонаи Пусан тақриз менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья заселяются в гостиницу, и что-то идёт не так. Сначала послушайте, потом выберите роль.",
+      "en": "The friends check into the hotel, and something goes wrong. Listen first, then pick a role.",
+      "zh": "两人入住酒店，结果出了点小问题。先听，再选一个角色。",
+      "uz": "Doʻstlar mehmonxonaga joylashadi va muammo chiqadi.",
+      "tg": "Дӯстон ба меҳмонхона ҷойгир мешаванд ва мушкил пайдо мешавад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Попробуйте эти хоттоки!»",
+        "en": "“Try this hotteok!”",
+        "zh": "“尝尝这个糖饼！”",
+        "uz": "«Bu hottokni tatib koʻring!»",
+        "tg": "«Ин ҳотттокро чашида бинед!»"
+      },
+      "options": [
+        "이 호떡 한번 먹고 보세요!",
+        "이 호떡 한번 먹어 봐요세요!",
+        "이 호떡 한번 먹어 보세요!"
+      ],
+      "answer": "이 호떡 한번 먹어 보세요!",
+      "why": {
+        "ru": "совет → -아/어 보세요",
+        "en": "advice → -아/어 보세요",
+        "zh": "建议 → -아/어 보세요",
+        "uz": "→ 먹어 보세요",
+        "tg": "→ 먹어 보세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я бывал на Чеджу.»",
+        "en": "“I’ve been to Jeju.”",
+        "zh": "“我去过济州岛。”",
+        "uz": "«Chejuda boʻlganman.»",
+        "tg": "«Дар Ҷеҷу будаам.»"
+      },
+      "options": [
+        "제주도에 갈 적이 있어요.",
+        "제주도에 가 보는 적이 있어요.",
+        "제주도에 가 본 적이 있어요."
+      ],
+      "answer": "제주도에 가 본 적이 있어요.",
+      "why": {
+        "ru": "опыт → -(으)ㄴ 적이 있어요",
+        "en": "experience → -(으)ㄴ 적이 있어요",
+        "zh": "经验 → -(으)ㄴ 적이 있어요",
+        "uz": "→ 가 본 적",
+        "tg": "→ 가 본 적"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я ни разу не катался на канатной дороге.»",
+        "en": "“I’ve never ridden a cable car.”",
+        "zh": "“我一次也没坐过缆车。”",
+        "uz": "«Osma yoʻlda hech qachon yurmaganman.»",
+        "tg": "«Ягон бор бо роҳи кабелӣ нарафтаам.»"
+      },
+      "options": [
+        "케이블카를 한 번도 안 타 봤어요.",
+        "케이블카를 한 번도 타 봤어요.",
+        "케이블카를 한 번만 안 타 봤어요."
+      ],
+      "answer": "케이블카를 한 번도 안 타 봤어요.",
+      "why": {
+        "ru": "«ни разу» → 한 번도 + не",
+        "en": "“never” → 한 번도 + negative",
+        "zh": "“一次也没” → 한 번도 + 否定",
+        "uz": "→ 한 번도 안",
+        "tg": "→ 한 번도 안"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Можно примерить?»",
+        "en": "“May I try it on?”",
+        "zh": "“可以试穿吗？”",
+        "uz": "«Kiyib koʻrsam boʻladimi?»",
+        "tg": "«Пӯшида бинам мумкин?»"
+      },
+      "options": [
+        "입어 봐도 돼요?",
+        "입어 보면 돼요? 안",
+        "입어 봤어요?"
+      ],
+      "answer": "입어 봐도 돼요?",
+      "why": {
+        "ru": "просьба → -아/어 봐도 돼요?",
+        "en": "asking → -아/어 봐도 돼요?",
+        "zh": "请求 → -아/어 봐도 돼요?",
+        "uz": "→ 봐도 돼요",
+        "tg": "→ 봐도 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сколько раз вы были в Сеуле?»",
+        "en": "“How many times have you been to Seoul?”",
+        "zh": "“你去过首尔几次？”",
+        "uz": "«Seulda necha marta boʻlgansiz?»",
+        "tg": "«Дар Сеул чанд бор будед?»"
+      },
+      "options": [
+        "서울에 몇 번도 가 봤어요?",
+        "서울에 몇 번 가 봤어요?",
+        "서울에 몇 개 가 봤어요?"
+      ],
+      "answer": "서울에 몇 번 가 봤어요?",
+      "why": {
+        "ru": "счёт раз → 번",
+        "en": "counting times → 번",
+        "zh": "次数 → 번",
+        "uz": "→ 몇 번",
+        "tg": "→ 몇 번"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "호텔",
+      "rom": "hotel",
+      "meaning": {
+        "ru": "гостиница, отель",
+        "en": "hotel",
+        "zh": "酒店",
+        "uz": "mehmonxona",
+        "tg": "меҳмонхона"
+      }
+    },
+    {
+      "ko": "예약하다",
+      "rom": "yeyakada",
+      "meaning": {
+        "ru": "бронировать",
+        "en": "to book, reserve",
+        "zh": "预订",
+        "uz": "bron qilmoq",
+        "tg": "брон кардан"
+      },
+      "note": {
+        "ru": "방을 예약했어요 — забронировал номер",
+        "en": "방을 예약했어요 = I booked a room",
+        "zh": "방을 예약했어요＝订了房间",
+        "uz": "xona bron qildim",
+        "tg": "утоқ брон кардам"
+      }
+    },
+    {
+      "ko": "취소하다",
+      "rom": "chwisohada",
+      "meaning": {
+        "ru": "отменять",
+        "en": "to cancel",
+        "zh": "取消",
+        "uz": "bekor qilmoq",
+        "tg": "бекор кардан"
+      }
+    },
+    {
+      "ko": "확인하다",
+      "rom": "hwaginhada",
+      "meaning": {
+        "ru": "проверять, подтверждать",
+        "en": "to check, confirm",
+        "zh": "确认",
+        "uz": "tekshirmoq",
+        "tg": "тасдиқ кардан"
+      },
+      "note": {
+        "ru": "예약을 확인해 주세요 — проверьте бронь",
+        "en": "예약을 확인해 주세요 = please check my booking",
+        "zh": "예약을 확인해 주세요＝请确认一下预订",
+        "uz": "bronni tekshiring",
+        "tg": "бронро санҷед"
+      }
+    },
+    {
+      "ko": "묵다",
+      "rom": "mukda",
+      "meaning": {
+        "ru": "останавливаться (в гостинице)",
+        "en": "to stay (at a hotel)",
+        "zh": "住（旅馆）",
+        "uz": "qolmoq (mehmonxonada)",
+        "tg": "истодан (дар меҳмонхона)"
+      },
+      "note": {
+        "ru": "이틀 묵어요 — живу два дня",
+        "en": "이틀 묵어요 = I’m staying two nights",
+        "zh": "이틀 묵어요＝住两天",
+        "uz": "ikki kun qolaman",
+        "tg": "ду рӯз мемонам"
+      }
+    },
+    {
+      "ko": "체크인",
+      "rom": "chekeuin",
+      "meaning": {
+        "ru": "заселение",
+        "en": "check-in",
+        "zh": "入住",
+        "uz": "roʻyxatdan oʻtish",
+        "tg": "ворид шудан"
+      }
+    },
+    {
+      "ko": "체크아웃",
+      "rom": "chekeuaut",
+      "meaning": {
+        "ru": "выселение",
+        "en": "check-out",
+        "zh": "退房",
+        "uz": "chiqish",
+        "tg": "баромадан"
+      }
+    },
+    {
+      "ko": "프런트",
+      "rom": "peureonteu",
+      "meaning": {
+        "ru": "стойка регистрации, ресепшн",
+        "en": "front desk",
+        "zh": "前台",
+        "uz": "qabulxona",
+        "tg": "қабулгоҳ"
+      }
+    },
+    {
+      "ko": "객실",
+      "rom": "gaeksil",
+      "meaning": {
+        "ru": "гостиничный номер",
+        "en": "guest room",
+        "zh": "客房",
+        "uz": "mehmonxona xonasi",
+        "tg": "утоқи меҳмонхона"
+      }
+    },
+    {
+      "ko": "카드키",
+      "rom": "kadeuki",
+      "meaning": {
+        "ru": "ключ-карта",
+        "en": "key card",
+        "zh": "房卡",
+        "uz": "kalit-karta",
+        "tg": "калиди корт"
+      }
+    },
+    {
+      "ko": "조식",
+      "rom": "josik",
+      "meaning": {
+        "ru": "завтрак (в гостинице)",
+        "en": "breakfast (at a hotel)",
+        "zh": "早餐（酒店）",
+        "uz": "nonushta (mehmonxonada)",
+        "tg": "наҳорӣ (дар меҳмонхона)"
+      },
+      "note": {
+        "ru": "조식 포함 — завтрак включён",
+        "en": "조식 포함 = breakfast included",
+        "zh": "조식 포함＝含早餐",
+        "uz": "nonushta kiritilgan",
+        "tg": "наҳорӣ дохил"
+      }
+    },
+    {
+      "ko": "포함되다",
+      "rom": "pohamdoeda",
+      "meaning": {
+        "ru": "быть включённым",
+        "en": "to be included",
+        "zh": "包含",
+        "uz": "kiritilgan boʻlmoq",
+        "tg": "дохил будан"
+      }
+    },
+    {
+      "ko": "요금",
+      "rom": "yogeum",
+      "meaning": {
+        "ru": "плата, тариф",
+        "en": "fee, charge",
+        "zh": "费用，价钱",
+        "uz": "toʻlov",
+        "tg": "пардохт"
+      },
+      "note": {
+        "ru": "추가 요금 — доплата",
+        "en": "추가 요금 = extra charge",
+        "zh": "추가 요금＝额外费用",
+        "uz": "qoʻshimcha toʻlov",
+        "tg": "пардохти иловагӣ"
+      }
+    },
+    {
+      "ko": "무료",
+      "rom": "muryo",
+      "meaning": {
+        "ru": "бесплатно",
+        "en": "free (of charge)",
+        "zh": "免费",
+        "uz": "bepul",
+        "tg": "ройгон"
+      },
+      "note": {
+        "ru": "유료 — платно",
+        "en": "유료 = paid",
+        "zh": "유료＝收费",
+        "uz": "pullik",
+        "tg": "пулакӣ"
+      }
+    },
+    {
+      "ko": "수건",
+      "rom": "sugeon",
+      "meaning": {
+        "ru": "полотенце",
+        "en": "towel",
+        "zh": "毛巾",
+        "uz": "sochiq",
+        "tg": "дастмол"
+      }
+    },
+    {
+      "ko": "베개",
+      "rom": "begae",
+      "meaning": {
+        "ru": "подушка",
+        "en": "pillow",
+        "zh": "枕头",
+        "uz": "yostiq",
+        "tg": "болишт"
+      }
+    },
+    {
+      "ko": "에어컨",
+      "rom": "eeokeon",
+      "meaning": {
+        "ru": "кондиционер",
+        "en": "air conditioner",
+        "zh": "空调",
+        "uz": "konditsioner",
+        "tg": "кондитсионер"
+      }
+    },
+    {
+      "ko": "와이파이",
+      "rom": "waipai",
+      "meaning": {
+        "ru": "вайфай",
+        "en": "Wi-Fi",
+        "zh": "无线网",
+        "uz": "Wi-Fi",
+        "tg": "Wi-Fi"
+      },
+      "note": {
+        "ru": "와이파이 비밀번호 — пароль от вайфая",
+        "en": "와이파이 비밀번호 = Wi-Fi password",
+        "zh": "와이파이 비밀번호＝WiFi密码",
+        "uz": "Wi-Fi paroli",
+        "tg": "пароли Wi-Fi"
+      }
+    },
+    {
+      "ko": "시끄럽다",
+      "rom": "sikkeureopda",
+      "meaning": {
+        "ru": "шумный",
+        "en": "noisy",
+        "zh": "吵",
+        "uz": "shovqinli",
+        "tg": "пурғавғо"
+      },
+      "note": {
+        "ru": "ㅂ: 시끄러워요",
+        "en": "ㅂ: 시끄러워요",
+        "zh": "ㅂ：시끄러워요",
+        "uz": "→ 시끄러워요",
+        "tg": "→ 시끄러워요"
+      }
+    },
+    {
+      "ko": "맡기다",
+      "rom": "matgida",
+      "meaning": {
+        "ru": "оставлять (на хранение)",
+        "en": "to leave (in someone’s care)",
+        "zh": "寄存，托付",
+        "uz": "qoldirmoq (saqlashga)",
+        "tg": "супурдан"
+      },
+      "note": {
+        "ru": "짐을 맡기다 — сдать багаж на хранение",
+        "en": "짐을 맡기다 = to leave luggage",
+        "zh": "짐을 맡기다＝寄存行李",
+        "uz": "yukni topshirmoq",
+        "tg": "бағоҷ супурдан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -는 N — «который (сейчас) делает»",
+          "en": "1. -는 N — “that does (now)”",
+          "zh": "1. -는 N ——“正在……的”",
+          "uz": "1. -는 N — «…adigan»",
+          "tg": "1. -는 N — «ки … мекунад»"
+        },
+        "body": {
+          "ru": "В корейском описание всегда стоит перед существительным, как прилагательное. Чтобы глагол описывал предмет в настоящем, к основе добавляют -는: 바다가 보이다 → 바다가 보이는 방 — номер, из которого видно море; 제가 묵다 → 제가 묵는 호텔 — гостиница, где я живу; 한국어를 배우는 학생 — студент, который учит корейский. Внимание: вся фраза перед -는 — это описание, а главное слово — в конце. ㄹ выпадает: 살다 → 서울에 사는 친구. С 있다/없다 тоже -는: 맛있는 음식, 재미없는 영화.",
+          "en": "In Korean a description always comes before the noun, like an adjective. To make a verb describe something in the present, add -는 to the stem: 바다가 보이다 → 바다가 보이는 방 = a room you can see the sea from; 제가 묵다 → 제가 묵는 호텔 = the hotel I’m staying at; 한국어를 배우는 학생 = a student who is learning Korean. Note: the whole clause before -는 is the description; the main word comes last. ㄹ drops: 살다 → 서울에 사는 친구. 있다/없다 also take -는: 맛있는 음식, 재미없는 영화.",
+          "zh": "韩语的修饰语总是放在名词前面，像形容词一样。要让动词在现在时修饰名词，就在词干后加 -는：바다가 보이다 → 바다가 보이는 방＝能看到海的房间；제가 묵다 → 제가 묵는 호텔＝我住的酒店；한국어를 배우는 학생＝学韩语的学生。注意：-는 前面整个部分是修饰语，中心词在最后。ㄹ 脱落：살다 → 서울에 사는 친구。있다／없다 也用 -는：맛있는 음식、재미없는 영화。",
+          "uz": "Hozirgi: feʼl + -는 + ot: 바다가 보이는 방, 서울에 사는 친구, 맛있는 음식.",
+          "tg": "Ҳозира: феъл + -는 + исм: 바다가 보이는 방, 서울에 사는 친구, 맛있는 음식."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)ㄴ N — «который сделал» и прилагательные",
+          "en": "2. -(으)ㄴ N — “that was done” and adjectives",
+          "zh": "2. -(으)ㄴ N ——“……了的”和形容词",
+          "uz": "2. -(으)ㄴ N — «…gan» va sifatlar",
+          "tg": "2. -(으)ㄴ N — «ки … кард» ва сифатҳо"
+        },
+        "body": {
+          "ru": "С глаголом -(으)ㄴ значит прошлое: 어제 먹은 음식 — еда, которую ел вчера; 예약한 방 — забронированный номер; 지난번에 간 식당 — ресторан, куда мы ходили. Гласная + ㄴ, согласная + 은. С прилагательным то же окончание значит просто «какой» (урок 16): 깨끗한 방, 작은 가방, 시끄러운 방 (ㅂ → 운). Это и есть те «загадочные» 온, 가져온, 계신, которые встречались в прошлых уроках.",
+          "en": "With a verb, -(으)ㄴ means past: 어제 먹은 음식 = the food I ate yesterday; 예약한 방 = the room I booked; 지난번에 간 식당 = the restaurant we went to last time. Vowel + ㄴ, consonant + 은. With an adjective the same ending just means “which is…” (lesson 16): 깨끗한 방, 작은 가방, 시끄러운 방 (ㅂ → 운). These are the “mysterious” 온, 가져온, 계신 you met in earlier lessons.",
+          "zh": "和动词连用时 -(으)ㄴ 表示过去：어제 먹은 음식＝昨天吃的菜；예약한 방＝预订的房间；지난번에 간 식당＝上次去的饭店。元音 + ㄴ，辅音 + 은。和形容词连用时只表示“……的”（第16课）：깨끗한 방、작은 가방、시끄러운 방（ㅂ → 운）。前几课里那些“神秘的”온、가져온、계신 就是它。",
+          "uz": "Feʼl: oʻtgan — 어제 먹은 음식, 예약한 방. Sifat: 깨끗한 방, 시끄러운 방.",
+          "tg": "Феъл: гузашта — 어제 먹은 음식, 예약한 방. Сифат: 깨끗한 방, 시끄러운 방."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -(으)ㄹ N — «который сделаю»",
+          "en": "3. -(으)ㄹ N — “that will be done”",
+          "zh": "3. -(으)ㄹ N ——“要……的”",
+          "uz": "3. -(으)ㄹ N — «…adigan (kelajak)»",
+          "tg": "3. -(으)ㄹ N — «ки … мекунам»"
+        },
+        "body": {
+          "ru": "-(으)ㄹ описывает то, что ещё будет или нужно сделать: 내일 갈 곳 — место, куда пойдём завтра; 먹을 음식 — еда, которую будем есть; 할 일이 많아요 — много дел (которые нужно сделать). Гласная + ㄹ, согласная + 을, ㄹ-основа — без изменений: 살 집. Многие уже знакомые обороты построены так: -(으)ㄹ 때, -(으)ㄹ 수 있어요, -(으)ㄹ 거예요.",
+          "en": "-(으)ㄹ describes something still to come or to be done: 내일 갈 곳 = the place we’ll go tomorrow; 먹을 음식 = food to eat; 할 일이 많아요 = I have a lot to do. Vowel + ㄹ, consonant + 을, ㄹ stems unchanged: 살 집. Many patterns you know are built this way: -(으)ㄹ 때, -(으)ㄹ 수 있어요, -(으)ㄹ 거예요.",
+          "zh": "-(으)ㄹ 修饰还没发生或要做的事：내일 갈 곳＝明天要去的地方；먹을 음식＝要吃的东西；할 일이 많아요＝要做的事很多。元音 + ㄹ，辅音 + 을，ㄹ 词干不变：살 집。很多学过的句型都是这样构成的：-(으)ㄹ 때、-(으)ㄹ 수 있어요、-(으)ㄹ 거예요。",
+          "uz": "Kelajak: 내일 갈 곳, 먹을 음식, 할 일.",
+          "tg": "Оянда: 내일 갈 곳, 먹을 음식, 할 일."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)ㄹ 수 있을까요? — вежливая просьба",
+          "en": "4. -(으)ㄹ 수 있을까요? — a polite request",
+          "zh": "4. -(으)ㄹ 수 있을까요? —— 礼貌的请求",
+          "uz": "4. -(으)ㄹ 수 있을까요? — xushmuomala iltimos",
+          "tg": "4. -(으)ㄹ 수 있을까요? — хоҳиши боодобона"
+        },
+        "body": {
+          "ru": "Соединяем -(으)ㄹ 수 있다 «мочь» (урок 14) и -(으)ㄹ까요? (урок 13). Получается мягкий вопрос «можно ли…?», «не получится ли…?»: 짐을 맡길 수 있을까요? — можно оставить вещи?; 방을 바꿀 수 있을까요? — можно поменять номер?; 조금 늦게 체크아웃할 수 있을까요? Ещё вежливее с 혹시 «случайно»: 혹시 수건을 더 받을 수 있을까요?",
+          "en": "We combine -(으)ㄹ 수 있다 “can” (lesson 14) and -(으)ㄹ까요? (lesson 13). The result is a soft question, “would it be possible to…?”: 짐을 맡길 수 있을까요? = could I leave my luggage?; 방을 바꿀 수 있을까요? = could I change rooms?; 조금 늦게 체크아웃할 수 있을까요? Even more polite with 혹시 “by any chance”: 혹시 수건을 더 받을 수 있을까요?",
+          "zh": "把 -(으)ㄹ 수 있다“能”（第14课）和 -(으)ㄹ까요?（第13课）结合起来，就成了委婉的“可以……吗？”：짐을 맡길 수 있을까요?＝可以寄存行李吗？；방을 바꿀 수 있을까요?＝可以换房间吗？；조금 늦게 체크아웃할 수 있을까요?。加上 혹시“请问、是否”更礼貌：혹시 수건을 더 받을 수 있을까요?",
+          "uz": "-(으)ㄹ 수 있을까요? — …sa boʻladimi?: 짐을 맡길 수 있을까요? 혹시 — yanada xushmuomala.",
+          "tg": "-(으)ㄹ 수 있을까요? — … мумкин?: 짐을 맡길 수 있을까요? 혹시 — боз ҳам боодобона."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-는 N",
+          "examples": "바다가 보이는 방 · 제가 묵는 호텔",
+          "label": {
+            "ru": "глагол сейчас",
+            "en": "verb, present",
+            "zh": "动词现在",
+            "uz": "feʼl, hozir",
+            "tg": "феъл, ҳозир"
+          }
+        },
+        {
+          "form": "ㄹ → -는",
+          "examples": "살다 → 사는 · 만들다 → 만드는",
+          "label": {
+            "ru": "ㄹ-основа",
+            "en": "ㄹ stem",
+            "zh": "ㄹ 词干",
+            "uz": "ㄹ asos",
+            "tg": "асоси ㄹ"
+          }
+        },
+        {
+          "form": "-는",
+          "examples": "맛있는 음식 · 재미없는 영화",
+          "label": {
+            "ru": "있다 / 없다",
+            "en": "있다 / 없다",
+            "zh": "있다／없다",
+            "uz": "있다 / 없다",
+            "tg": "있다 / 없다"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-(으)ㄴ N",
+          "examples": "어제 먹은 음식 · 예약한 방",
+          "label": {
+            "ru": "глагол, прошлое",
+            "en": "verb, past",
+            "zh": "动词过去",
+            "uz": "feʼl, oʻtgan",
+            "tg": "феъл, гузашта"
+          }
+        },
+        {
+          "form": "A-(으)ㄴ N",
+          "examples": "깨끗한 방 · 시끄러운 방",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-(으)ㄹ N",
+          "examples": "내일 갈 곳 · 먹을 음식",
+          "label": {
+            "ru": "будущее",
+            "en": "future",
+            "zh": "将来",
+            "uz": "kelajak",
+            "tg": "оянда"
+          }
+        },
+        {
+          "form": "할 일 · 살 집",
+          "examples": "오늘 할 일이 많아요",
+          "label": {
+            "ru": "«нужно сделать»",
+            "en": "“to do”",
+            "zh": "要做的",
+            "uz": "qilinadigan",
+            "tg": "карданӣ"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-(으)ㄹ 수 있을까요?",
+          "examples": "맡길 수 있을까요? · 바꿀 수 있을까요?",
+          "label": {
+            "ru": "можно ли",
+            "en": "could I",
+            "zh": "可以……吗",
+            "uz": "…sa boʻladimi",
+            "tg": "… мумкин"
+          }
+        },
+        {
+          "form": "혹시 … -(으)ㄹ 수 있을까요?",
+          "examples": "혹시 수건을 더 받을 수 있을까요?",
+          "label": {
+            "ru": "ещё вежливее",
+            "en": "more polite",
+            "zh": "更礼貌",
+            "uz": "yanada xushmuomala",
+            "tg": "боодобтар"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "바다가 보이는 방으로 예약했어요.",
+        "rom": "Badaga boineun bangeuro yeyakaesseoyo.",
+        "tr": {
+          "ru": "Я забронировал номер с видом на море.",
+          "en": "I booked a room with a sea view.",
+          "zh": "我订了能看到海的房间。",
+          "uz": "Dengiz koʻrinadigan xonani bron qildim.",
+          "tg": "Утоқи бо манзараи баҳр брон кардам."
+        }
+      },
+      {
+        "ko": "어제 먹은 회가 정말 신선했어요.",
+        "rom": "Eoje meogeun hoega jeongmal sinseonhaesseoyo.",
+        "tr": {
+          "ru": "Сырая рыба, которую мы ели вчера, была очень свежей.",
+          "en": "The raw fish we ate yesterday was really fresh.",
+          "zh": "昨天吃的生鱼片非常新鲜。",
+          "uz": "Kecha yegan xom baligʻimiz juda yangi edi.",
+          "tg": "Моҳии хоме, ки дирӯз хӯрдем, хеле тоза буд."
+        }
+      },
+      {
+        "ko": "내일 갈 곳을 아직 못 정했어요.",
+        "rom": "Naeil gal goseul ajik mot jeonghaesseoyo.",
+        "tr": {
+          "ru": "Мы ещё не решили, куда пойдём завтра.",
+          "en": "We haven’t decided where to go tomorrow yet.",
+          "zh": "明天要去的地方还没定。",
+          "uz": "Ertaga boradigan joyni hali belgilamadik.",
+          "tg": "Ҷоеро, ки фардо меравем, ҳоло муайян накардем."
+        }
+      },
+      {
+        "ko": "서울에 사는 친구가 이 호텔을 추천했어요.",
+        "rom": "Seoule saneun chinguga i hotereul chucheonhaesseoyo.",
+        "tr": {
+          "ru": "Этот отель посоветовал друг, который живёт в Сеуле.",
+          "en": "A friend who lives in Seoul recommended this hotel.",
+          "zh": "住在首尔的朋友推荐了这家酒店。",
+          "uz": "Seulda yashaydigan doʻstim bu mehmonxonani tavsiya qildi.",
+          "tg": "Дӯсте, ки дар Сеул зиндагӣ мекунад, ин меҳмонхонаро тавсия кард."
+        },
+        "note": {
+          "ru": "추천하다 — рекомендовать (урок 35)",
+          "en": "추천하다 = to recommend (lesson 35)",
+          "zh": "추천하다＝推荐（第35课）",
+          "uz": "tavsiya qilmoq",
+          "tg": "тавсия кардан"
+        }
+      },
+      {
+        "ko": "체크인 전에 짐을 맡길 수 있을까요?",
+        "rom": "Chekeuin jeone jimeul matgil su isseulkkayo?",
+        "tr": {
+          "ru": "Можно оставить вещи до заселения?",
+          "en": "Could I leave my luggage before check-in?",
+          "zh": "入住前可以寄存行李吗？",
+          "uz": "Roʻyxatdan oldin yukni qoldirsam boʻladimi?",
+          "tg": "Пеш аз воридшавӣ бағоҷро супорам мумкин?"
+        }
+      },
+      {
+        "ko": "조식이 포함된 요금이에요?",
+        "rom": "Josigi pohamdoen yogeumieyo?",
+        "tr": {
+          "ru": "Это цена с завтраком?",
+          "en": "Is breakfast included in the price?",
+          "zh": "这个价格含早餐吗？",
+          "uz": "Narxga nonushta kiritilganmi?",
+          "tg": "Ин нарх бо наҳорӣ аст?"
+        },
+        "note": {
+          "ru": "포함된 — «включённый»",
+          "en": "포함된 = “included”",
+          "zh": "포함된＝包含的",
+          "uz": "kiritilgan",
+          "tg": "дохилшуда"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저기 커피를 __ 사람이 민준 씨예요.",
+        "options": [
+          "마시는",
+          "마신는"
+        ],
+        "answer": "마시는",
+        "why": {
+          "ru": "сейчас → -는",
+          "en": "now → -는",
+          "zh": "现在 → -는",
+          "uz": "→ 마시는",
+          "tg": "→ 마시는"
+        }
+      },
+      {
+        "question": "부산에 __ 친구가 있어요.",
+        "options": [
+          "살는",
+          "사는"
+        ],
+        "answer": "사는",
+        "why": {
+          "ru": "살다: ㄹ выпадает → 사는",
+          "en": "살다: ㄹ drops → 사는",
+          "zh": "살다：ㄹ 脱落 → 사는",
+          "uz": "→ 사는",
+          "tg": "→ 사는"
+        }
+      },
+      {
+        "question": "어제 __ 영화가 정말 재미있었어요.",
+        "options": [
+          "보는",
+          "본"
+        ],
+        "answer": "본",
+        "why": {
+          "ru": "вчера → прошлое -(으)ㄴ",
+          "en": "yesterday → past -(으)ㄴ",
+          "zh": "昨天 → 过去 -(으)ㄴ",
+          "uz": "→ 본",
+          "tg": "→ 본"
+        }
+      },
+      {
+        "question": "제가 __ 방은 302호예요.",
+        "options": [
+          "예약할",
+          "예약한"
+        ],
+        "answer": "예약한",
+        "why": {
+          "ru": "уже забронировал → -(으)ㄴ",
+          "en": "already booked → -(으)ㄴ",
+          "zh": "已经订了 → -(으)ㄴ",
+          "uz": "→ 예약한",
+          "tg": "→ 예약한"
+        }
+      },
+      {
+        "question": "방이 너무 __ 바꾸고 싶어요.",
+        "options": [
+          "시끄러워서",
+          "시끄러운서"
+        ],
+        "answer": "시끄러워서",
+        "why": {
+          "ru": "ㅂ → 워서",
+          "en": "ㅂ → 워서",
+          "zh": "ㅂ → 워서",
+          "uz": "→ 시끄러워서",
+          "tg": "→ 시끄러워서"
+        }
+      },
+      {
+        "question": "오늘 저녁에 __ 음식을 사러 가요.",
+        "options": [
+          "먹은",
+          "먹을"
+        ],
+        "answer": "먹을",
+        "why": {
+          "ru": "ещё будем есть → -(으)ㄹ",
+          "en": "still to eat → -(으)ㄹ",
+          "zh": "还要吃 → -(으)ㄹ",
+          "uz": "→ 먹을",
+          "tg": "→ 먹을"
+        }
+      },
+      {
+        "question": "이번 주에 할 __이 너무 많아요.",
+        "options": [
+          "것을",
+          "일"
+        ],
+        "answer": "일",
+        "why": {
+          "ru": "«дела» → 할 일",
+          "en": "“things to do” → 할 일",
+          "zh": "“要做的事” → 할 일",
+          "uz": "→ 할 일",
+          "tg": "→ 할 일"
+        }
+      },
+      {
+        "question": "혹시 수건을 더 받을 수 __?",
+        "options": [
+          "있을래요",
+          "있을까요"
+        ],
+        "answer": "있을까요",
+        "why": {
+          "ru": "вежливая просьба → -(으)ㄹ 수 있을까요?",
+          "en": "polite request → -(으)ㄹ 수 있을까요?",
+          "zh": "礼貌请求 → -(으)ㄹ 수 있을까요?",
+          "uz": "→ 있을까요",
+          "tg": "→ 있을까요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "우리가 부산에서 묵은 호텔은 해운대 바로 앞에 있어요.",
+      "rom": "Uriga Busaneseo mugeun hotereun Haeundae baro ape isseoyo.",
+      "tr": {
+        "ru": "Гостиница, где мы жили в Пусане, стоит прямо у пляжа Хэундэ.",
+        "en": "The hotel we stayed at in Busan is right in front of Haeundae.",
+        "zh": "我们在釜山住的酒店就在海云台正前方。",
+        "uz": "Pusanda qolgan mehmonxonamiz Xeundening roppa-rosa oldida.",
+        "tg": "Меҳмонхонае, ки дар Пусан будем, рост дар назди Ҳеундэ."
+      }
+    },
+    {
+      "ko": "제가 예약한 방은 12층에 있는 바다가 보이는 방이었어요.",
+      "rom": "Jega yeyakan bangeun 12cheunge inneun badaga boineun bangieosseoyo.",
+      "tr": {
+        "ru": "Мой номер был на 12-м этаже, с видом на море.",
+        "en": "The room I booked was on the 12th floor, with a sea view.",
+        "zh": "我订的房间在12楼，能看到大海。",
+        "uz": "Bron qilgan xonam 12-qavatda, dengiz koʻrinadigan xona edi.",
+        "tg": "Утоқи брон кардаам дар ошёнаи 12, бо манзараи баҳр буд."
+      }
+    },
+    {
+      "ko": "아침에 창문을 열면 해가 뜨는 바다를 볼 수 있어요. 정말 아름다웠어요.",
+      "rom": "Achime changmuneul yeolmyeon haega tteuneun badareul bol su isseoyo. Jeongmal areumdawosseoyo.",
+      "tr": {
+        "ru": "Утром открываешь окно — и видишь море, над которым встаёт солнце. Это было прекрасно.",
+        "en": "In the morning you open the window and see the sun rising over the sea. It was beautiful.",
+        "zh": "早上打开窗户，就能看到太阳从海上升起，真美。",
+        "uz": "Ertalab derazani ochsangiz, quyosh chiqayotgan dengizni koʻrasiz.",
+        "tg": "Субҳ тиреза кушоед, баҳре мебинед, ки офтоб аз он тулӯъ мекунад."
+      },
+      "note": {
+        "ru": "해가 뜨다 — восходит солнце",
+        "en": "해가 뜨다 = the sun rises",
+        "zh": "해가 뜨다＝日出",
+        "uz": "quyosh chiqmoq",
+        "tg": "офтоб баромадан"
+      }
+    },
+    {
+      "ko": "조식이 포함된 요금이라서 좀 비쌌지만 음식이 정말 다양했어요.",
+      "rom": "Josigi pohamdoen yogeumiraseo jom bissatjiman eumsigi jeongmal dayanghaesseoyo.",
+      "tr": {
+        "ru": "Цена с завтраком, поэтому было дороговато, но еда была очень разнообразная.",
+        "en": "The rate included breakfast, so it was a bit pricey, but the food was very varied.",
+        "zh": "价格含早餐，所以有点贵，不过吃的东西种类很多。",
+        "uz": "Narxga nonushta kiritilgani uchun qimmatroq, lekin taom xilma-xil edi.",
+        "tg": "Нарх бо наҳорӣ буд, каме гарон, аммо хӯрок гуногун буд."
+      },
+      "note": {
+        "ru": "다양하다 — разнообразный",
+        "en": "다양하다 = varied",
+        "zh": "다양하다＝多样",
+        "uz": "xilma-xil",
+        "tg": "гуногун"
+      }
+    },
+    {
+      "ko": "그런데 첫날 밤에 옆방이 너무 시끄러워서 잠을 잘 못 잤어요.",
+      "rom": "Geureonde cheonnal bame yeopbangi neomu sikkeureowoseo jameul jal mot jasseoyo.",
+      "tr": {
+        "ru": "Но в первую ночь в соседнем номере было так шумно, что я плохо спал.",
+        "en": "But on the first night the room next door was so noisy that I couldn’t sleep well.",
+        "zh": "但是第一天晚上隔壁房间太吵了，我没睡好。",
+        "uz": "Lekin birinchi tun qoʻshni xona shovqinli boʻlib, yaxshi uxlay olmadim.",
+        "tg": "Аммо шаби аввал утоқи ҳамсоя пурғавғо буд, хуб хоб накардам."
+      }
+    },
+    {
+      "ko": "프런트에 전화해서 \"방을 바꿀 수 있을까요?\" 하고 물어봤어요.",
+      "rom": "Peureonteue jeonhwahaeseo \"bangeul bakkul su isseulkkayo?\" hago mureobwasseoyo.",
+      "tr": {
+        "ru": "Я позвонил на ресепшн и спросил: «Можно поменять номер?»",
+        "en": "I called the front desk and asked, “Could I change rooms?”",
+        "zh": "我给前台打电话问：“可以换房间吗？”",
+        "uz": "Qabulxonaga qoʻngʻiroq qilib, «Xonani almashtirsam boʻladimi?» deb soʻradim.",
+        "tg": "Ба қабулгоҳ занг зада пурсидам: «Утоқро иваз кунам мумкин?»"
+      }
+    },
+    {
+      "ko": "친절한 직원이 바로 조용한 방으로 바꿔 줬어요. 추가 요금도 없었어요.",
+      "rom": "Chinjeolhan jigwoni baro joyonghan bangeuro bakkwo jwosseoyo. Chuga yogeumdo eopseosseoyo.",
+      "tr": {
+        "ru": "Любезная сотрудница сразу переселила меня в тихий номер. Без доплаты.",
+        "en": "A kind staff member moved me to a quiet room straight away. No extra charge.",
+        "zh": "热情的工作人员马上给我换了一间安静的房间，也没有额外收费。",
+        "uz": "Mehribon xodim darhol tinch xonaga oʻtkazdi. Qoʻshimcha toʻlov yoʻq.",
+        "tg": "Корманди меҳрубон фавран ба утоқи ором гузаронд. Бе пардохти иловагӣ."
+      }
+    },
+    {
+      "ko": "다음에 부산에 올 때도 이 호텔에 묵을 거예요. 별 다섯 개!",
+      "rom": "Daeume Busane ol ttaedo i hotere mugeul geoyeyo. Byeol daseot gae!",
+      "tr": {
+        "ru": "В следующий раз в Пусане тоже остановлюсь здесь. Пять звёзд!",
+        "en": "Next time I come to Busan, I’ll stay here again. Five stars!",
+        "zh": "下次来釜山我还住这家酒店。五颗星！",
+        "uz": "Keyingi safar ham shu yerda qolaman. Besh yulduz!",
+        "tg": "Дафъаи дигар ҳам дар ҳамин ҷо мемонам. Панҷ ситора!"
+      },
+      "note": {
+        "ru": "별 — звезда",
+        "en": "별 = star",
+        "zh": "별＝星星",
+        "uz": "yulduz",
+        "tg": "ситора"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "안녕하세요. 리웨이 이름으로 예약했는데요.",
+        "rom": "Annyeonghaseyo. Riwei ireumeuro yeyakaenneundeyo.",
+        "tr": {
+          "ru": "Здравствуйте. У меня бронь на имя Ли Вэй.",
+          "en": "Hello. I have a booking under the name Li Wei.",
+          "zh": "您好，我用李伟的名字预订了。",
+          "uz": "Salom. Li Vey nomiga bron qilganman.",
+          "tg": "Салом. Бо номи Ли Вей брон кардаам."
+        },
+        "note": {
+          "ru": "-는데요 — мягкое начало (урок 23)",
+          "en": "-는데요 = soft opener (lesson 23)",
+          "zh": "-는데요＝委婉开头（第23课）",
+          "uz": "yumshoq boshlash",
+          "tg": "оғози мулоим"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "(직원 역할) 네, 확인해 드릴게요. 2박 3일 동안 묵으시는 손님이시죠?",
+        "rom": "(jigwon yeokal) ne, hwaginhae deurilgeyo. 2bak 3il dongan mugeusineun sonnimisijyo?",
+        "tr": {
+          "ru": "(в роли администратора) Да, сейчас проверю. Вы гость на три дня и две ночи, верно?",
+          "en": "(as the receptionist) Yes, let me check. You’re staying three days and two nights, correct?",
+          "zh": "（扮演前台）好的，我帮您确认一下。您是住三天两夜的客人吧？",
+          "uz": "(xodim rolida) Ha, tekshiraman. 2 tun 3 kun qoladigan mehmonmisiz?",
+          "tg": "(дар нақши корманд) Ҳа, месанҷам. Шумо меҳмони 2 шаб 3 рӯз ҳастед?"
+        },
+        "note": {
+          "ru": "Минджун тренирует Ли Вэя, играя администратора",
+          "en": "Minjun plays the receptionist so Li Wei can practise",
+          "zh": "民俊扮演前台帮李伟练习",
+          "uz": "Minjun xodim rolini oʻynaydi",
+          "tg": "Минҷун нақши кормандро мебозад"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 맞아요. 혹시 지금 체크인할 수 있을까요?",
+        "rom": "Ne, majayo. Hoksi jigeum chekeuinhal su isseulkkayo?",
+        "tr": {
+          "ru": "Да, верно. Скажите, а можно заселиться прямо сейчас?",
+          "en": "Yes, that’s right. Could I possibly check in now?",
+          "zh": "对。请问现在可以入住吗？",
+          "uz": "Ha. Hozir joylashsam boʻladimi?",
+          "tg": "Ҳа. Ҳозир ворид шавам мумкин?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "죄송하지만 체크인은 세 시부터예요. 짐은 맡기실 수 있어요.",
+        "rom": "Joesonghajiman chekeuineun se sibuteoyeyo. Jimeun matgisil su isseoyo.",
+        "tr": {
+          "ru": "Простите, заселение с трёх часов. Но вещи можно оставить.",
+          "en": "Sorry, check-in is from three. But you can leave your luggage.",
+          "zh": "抱歉，入住从三点开始。行李可以寄存。",
+          "uz": "Kechirasiz, joylashish soat uchdan. Yukni qoldirishingiz mumkin.",
+          "tg": "Бубахшед, воридшавӣ аз соати се. Бағоҷро супурдан мумкин."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 그리고 조식은 포함된 거죠? 몇 시부터 먹을 수 있어요?",
+        "rom": "Joayo. Geurigo josigeun pohamdoen geojyo? Myeot sibuteo meogeul su isseoyo?",
+        "tr": {
+          "ru": "Хорошо. И завтрак включён, да? С какого времени можно завтракать?",
+          "en": "Good. And breakfast is included, right? From what time can I have it?",
+          "zh": "好的。早餐是包含的吧？几点开始可以吃？",
+          "uz": "Yaxshi. Nonushta kiritilgan-a? Soat nechadan?",
+          "tg": "Хуб. Наҳорӣ дохил аст-а? Аз соати чанд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "일곱 시부터 열 시까지 2층 식당에서 드실 수 있어요. 여기 카드키요.",
+        "rom": "Ilgop sibuteo yeol sikkaji 2cheung sikdangeseo deusil su isseoyo. Yeogi kadeukiyo.",
+        "tr": {
+          "ru": "С семи до десяти в ресторане на втором этаже. Вот ваш ключ-карта.",
+          "en": "From seven to ten in the restaurant on the 2nd floor. Here’s your key card.",
+          "zh": "七点到十点在二楼餐厅用餐。这是您的房卡。",
+          "uz": "Soat yettidan oʻngacha 2-qavat restoranda. Mana kalit-karta.",
+          "tg": "Аз ҳафт то даҳ дар тарабхонаи ошёнаи 2. Ин калиди корт."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하, 민준 씨 진짜 호텔 직원 같아요! 이제 실제로 할 수 있을 것 같아요.",
+        "rom": "Haha, Minjun ssi jinjja hotel jigwon gatayo! Ije siljero hal su isseul geot gatayo.",
+        "tr": {
+          "ru": "Ха-ха, Минджун, вы прямо как настоящий администратор! Теперь, кажется, я справлюсь и по-настоящему.",
+          "en": "Ha ha, Minjun, you sound like a real receptionist! I think I can do it for real now.",
+          "zh": "哈哈，民俊你真像酒店前台！现在我觉得真的可以应付了。",
+          "uz": "Ha-ha, Minjun, haqiqiy xodimdek! Endi haqiqatda ham uddalayman shekilli.",
+          "tg": "Ҳа-ҳа, Минҷун, мисли корманди воқеӣ! Акнун гумон мекунам, воқеан ҳам метавонам."
+        },
+        "note": {
+          "ru": "-(으)ㄹ 것 같아요 — «кажется» (урок 44)",
+          "en": "-(으)ㄹ 것 같아요 = “I think” (lesson 44)",
+          "zh": "-(으)ㄹ 것 같아요＝“好像”（第44课）",
+          "uz": "shekilli",
+          "tg": "гумон мекунам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 진짜 프런트로 가 볼까요? 저기 웃고 있는 직원한테 말해 보세요.",
+        "rom": "Geureom jinjja peureonteuro ga bolkkayo? Jeogi utgo inneun jigwonhante malhae boseyo.",
+        "tr": {
+          "ru": "Тогда идём на настоящую стойку? Вон к той улыбающейся сотруднице — попробуйте.",
+          "en": "Then shall we go to the real front desk? Try talking to that smiling staff member over there.",
+          "zh": "那我们去真正的前台吧？去跟那边正在笑的工作人员说说看。",
+          "uz": "Unda haqiqiy qabulxonaga boramizmi? Ana u jilmayib turgan xodimga gapiring.",
+          "tg": "Пас ба қабулгоҳи воқеӣ равем? Ба он корманде, ки табассум мекунад, гап занед."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "바다가 보이는 방",
+    "fact": {
+      "ru": "В Корее кроме отелей есть 모텔 — недорогие гостиницы, где номер часто больше и современнее, чем можно ожидать, и 게스트하우스 для путешественников. Ещё один корейский вариант — 찜질방: огромная баня, где за 10–15 тысяч вон можно переночевать на тёплом полу вместе с сотней других людей. В отелях обычно дают тапочки, а иногда даже зубную щётку — но из-за экологии одноразовые вещи постепенно убирают.",
+      "en": "Besides hotels, Korea has 모텔 — cheap hotels whose rooms are often bigger and more modern than you’d expect — and 게스트하우스 for backpackers. Another Korean option is the 찜질방: a huge bathhouse where for 10–15 thousand won you can sleep on a heated floor alongside a hundred other people. Hotels usually provide slippers and sometimes even a toothbrush — though single-use items are being phased out for environmental reasons.",
+      "zh": "韩国除了酒店，还有 모텔——价格便宜，房间常常比想象的更大更新——以及给背包客住的 게스트하우스。还有一种很韩国的选择：찜질방，一个巨大的汗蒸房，花一万到一万五千韩元就能和上百人一起睡在暖和的地板上。酒店一般提供拖鞋，有时还有牙刷，不过出于环保，一次性用品正在逐步取消。",
+      "uz": "Koreyada 모텔, 게스트하우스 va 찜질방 bor: 10–15 ming vonga issiq polda tunash mumkin.",
+      "tg": "Дар Корея 모텔, 게스트하우스 ва 찜질방 ҳаст: бо 10–15 ҳазор вон дар фарши гарм хоб кардан мумкин."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите место, где вы останавливались, и попросите о помощи. Шаблоны: 제가 묵은 {place}은/는 … — 제가 묵은 호텔은 깨끗했어요, отель, где я жил, был чистым; 혹시 {action}-(으)ㄹ 수 있을까요? — 혹시 짐을 맡길 수 있을까요?, можно ли оставить вещи?",
+      "en": "Describe a place you stayed at and ask for help. Patterns: 제가 묵은 {place}은/는 … — 제가 묵은 호텔은 깨끗했어요, the hotel I stayed at was clean; 혹시 {action}-(으)ㄹ 수 있을까요? — 혹시 짐을 맡길 수 있을까요?, could I possibly leave my luggage?",
+      "zh": "描述一个你住过的地方，并提出请求。句型：제가 묵은 {place}은/는 … —— 제가 묵은 호텔은 깨끗했어요，我住的酒店很干净；혹시 {action}-(으)ㄹ 수 있을까요? —— 혹시 짐을 맡길 수 있을까요?，请问可以寄存行李吗？",
+      "uz": "Qolgan joyingizni tasvirlang: 제가 묵은 {place}은/는 …; 혹시 {action}-(으)ㄹ 수 있을까요?",
+      "tg": "Ҷои истодаатонро тасвир кунед: 제가 묵은 {place}은/는 …; 혹시 {action}-(으)ㄹ 수 있을까요?"
+    },
+    "summary": [
+      {
+        "ru": "-는 N — сейчас: 바다가 보이는 방",
+        "en": "-는 N — present: 바다가 보이는 방",
+        "zh": "-는 N —— 现在：바다가 보이는 방",
+        "uz": "-는 N",
+        "tg": "-는 N"
+      },
+      {
+        "ru": "-(으)ㄴ N — прошлое (глагол) и «какой» (прилагательное)",
+        "en": "-(으)ㄴ N — past (verb) and “which is” (adjective)",
+        "zh": "-(으)ㄴ N —— 过去（动词）和“……的”（形容词）",
+        "uz": "-(으)ㄴ N",
+        "tg": "-(으)ㄴ N"
+      },
+      {
+        "ru": "-(으)ㄹ N — будущее: 내일 갈 곳, 할 일",
+        "en": "-(으)ㄹ N — future: 내일 갈 곳, 할 일",
+        "zh": "-(으)ㄹ N —— 将来：내일 갈 곳、할 일",
+        "uz": "-(으)ㄹ N",
+        "tg": "-(으)ㄹ N"
+      },
+      {
+        "ru": "(혹시) -(으)ㄹ 수 있을까요? — вежливая просьба",
+        "en": "(혹시) -(으)ㄹ 수 있을까요? — polite request",
+        "zh": "（혹시）-(으)ㄹ 수 있을까요? —— 礼貌请求",
+        "uz": "-(으)ㄹ 수 있을까요?",
+        "tg": "-(으)ㄹ 수 있을까요?"
+      }
+    ]
+  }
+}
