@@ -1,0 +1,1242 @@
+{
+  "id": "lesson-51",
+  "slug": "lesson-51",
+  "number": 51,
+  "status": "ready",
+  "track": "learn",
+  "hz": "편지",
+  "title": {
+    "ru": "Урок 51. Письмо и сообщение другу",
+    "en": "Lesson 51. A letter and a message to a friend",
+    "zh": "第51课 · 给朋友写信和发消息",
+    "uz": "51-dars. Doʻstga xat va xabar",
+    "tg": "Дарси 51. Нома ва паём ба дӯст"
+  },
+  "subtitle": {
+    "ru": "Написать письмо, открытку и пожелание: -기를 바라요, пожелания на -(으)세요, начало и конец письма, дата и адрес. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Write a letter, a card and a wish: -기를 바라요, wishes with -(으)세요, opening and closing a letter, dates and addresses. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "写信、贺卡和祝福：-기를 바라요、用 -(으)세요 表达祝愿、信的开头和结尾、日期和地址。20个单词、4个语法、课文和对话。",
+    "uz": "Xat, otkritka va tilak yozish: -기를 바라요, -(으)세요, xat boshi va oxiri, sana va manzil. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Навиштани нома ва табрик: -기를 바라요, -(으)세요, оғоз ва анҷоми нома, сана ва суроға. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 50",
+      "en": "Review of lesson 50",
+      "zh": "复习第50课",
+      "uz": "50-darsni takrorlash",
+      "tg": "Такрори дарси 50"
+    },
+    "gram": {
+      "ru": "Грамматика: -기를 바라요, пожелания -(으)세요, начало и конец письма, дата и адрес",
+      "en": "Grammar: -기를 바라요, пожелания -(으)세요, начало и конец письма, дата и адрес",
+      "zh": "语法：-기를 바라요、пожелания -(으)세요、начало и конец письма、дата и адрес",
+      "uz": "Grammatika: -기를 바라요, пожелания -(으)세요, начало и конец письма, дата и адрес",
+      "tg": "Грамматика: -기를 바라요, пожелания -(으)세요, начало и конец письма, дата и адрес"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним разговоры на слух: ответные реплики, реакции, -아/어 드릴까요?, ключевые слова места.",
+      "en": "Recall listening: set replies, reactions, -아/어 드릴까요?, place keywords.",
+      "zh": "复习听力：应答语、回应、-아/어 드릴까요?、场所关键词。",
+      "uz": "Tinglashni eslang: javob iboralari, -아/어 드릴까요?, kalit soʻzlar.",
+      "tg": "Шуниданро ёд кунед: ҷавобҳо, -아/어 드릴까요?, калимаҳои калидӣ."
+    },
+    "words": {
+      "ru": "20 слов для писем: «открытка», «привет (передать)», «почтовый индекс», «Новый год», «счастье», «от руки», «благодаря», «помнить», «забыть», «обещать».",
+      "en": "20 words for letters: “postcard”, “regards”, “postcode”, “New Year”, “good fortune”, “handwriting”, “thanks to”, “to remember”, “to forget”, “to promise”.",
+      "zh": "20个写信用的词：“明信片”“问候”“邮编”“新年”“福气”“手写”“多亏”“记得”“忘记”“约定”。",
+      "uz": "Xat uchun 20 soʻz: «otkritka», «salom», «pochta indeksi», «Yangi yil», «baxt», «qoʻlyozma».",
+      "tg": "20 калима барои нома: «откритка», «салом», «индекси почта», «Соли нав», «бахт», «дастхат»."
+    },
+    "gram": {
+      "ru": "Пишем тепло: «желаю вам здоровья», «будьте счастливы», «дорогая бабушка…», «с уважением, Ли Вэй», «2027 год, 3 мая».",
+      "en": "Writing warmly: “I wish you good health”, “be happy”, “dear Grandma…”, “respectfully, Li Wei”, “3 May 2027”.",
+      "zh": "温暖地写信：“祝您健康”“祝你幸福”“亲爱的奶奶……”“李伟敬上”“2027年5月3日”。",
+      "uz": "Iliq yozamiz: «sogʻlik tilayman», «baxtli boʻling», «aziz buvijon…».",
+      "tg": "Гарм менависем: «саломатӣ орзу дорам», «хушбахт бошед», «бибиҷони азиз…»."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет от руки письмо бабушке Минджуна в Пусан — благодарит за 추석 и рассказывает о TOPIK. Найдите начало, пожелания и подпись.",
+      "en": "Li Wei handwrites a letter to Minjun’s grandmother in Busan, thanking her for Chuseok and telling her about TOPIK. Find the opening, the wishes and the signature.",
+      "zh": "李伟给民俊在釜山的奶奶手写了一封信，感谢她秋夕的招待，还讲了TOPIK的事。找出开头、祝愿和署名。",
+      "uz": "Li Vey Minjunning Pusandagi buvisiga xat yozadi.",
+      "tg": "Ли Вей ба бибии Минҷун дар Пусан нома менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Учительница 어학당 выходит замуж. Ли Вэй пишет ей открытку и просит Минджуна проверить. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei’s language-school teacher is getting married. He writes her a card and asks Minjun to check it. Listen first, then pick a role.",
+      "zh": "语学堂的老师要结婚了。李伟给她写贺卡，请民俊帮忙看看。先听，再选一个角色。",
+      "uz": "Oʻqituvchi turmushga chiqyapti. Li Vey otkritka yozadi va Minjundan tekshirishni soʻraydi.",
+      "tg": "Муаллима шавҳар мекунад. Ли Вей откритка менависад ва аз Минҷун хоҳиш мекунад санҷад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Спасибо за помощь. — Не за что.»",
+        "en": "“Thanks for your help. — Don’t mention it.”",
+        "zh": "“谢谢帮忙。——不客气。”",
+        "uz": "«Yordam uchun rahmat. — Arzimaydi.»",
+        "tg": "«Барои кӯмак ташаккур. — Қобили шукр нест.»"
+      },
+      "options": [
+        "도와주셔서 감사합니다. — 괜찮아요 축하해요.",
+        "도와주셔서 감사합니다. — 그렇군요.",
+        "도와주셔서 감사합니다. — 별말씀을요."
+      ],
+      "answer": "도와주셔서 감사합니다. — 별말씀을요.",
+      "why": {
+        "ru": "спасибо → 별말씀을요",
+        "en": "thanks → 별말씀을요",
+        "zh": "谢谢 → 별말씀을요",
+        "uz": "→ 별말씀을요",
+        "tg": "→ 별말씀을요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Вам упаковать?»",
+        "en": "“Shall I wrap it for you?”",
+        "zh": "“给您包起来吗？”",
+        "uz": "«Oʻrab beraymi?»",
+        "tg": "«Печонда диҳам?»"
+      },
+      "options": [
+        "포장하 드릴까요?",
+        "포장해 주실까요?",
+        "포장해 드릴까요?"
+      ],
+      "answer": "포장해 드릴까요?",
+      "why": {
+        "ru": "услуга → -아/어 드릴까요?",
+        "en": "service → -아/어 드릴까요?",
+        "zh": "服务 → -아/어 드릴까요?",
+        "uz": "→ 포장해 드릴까요",
+        "tg": "→ 포장해 드릴까요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Пойдём вместе? — Конечно!»",
+        "en": "“Shall we go together? — Of course!”",
+        "zh": "“一起去吗？——当然！”",
+        "uz": "«Birga boramizmi? — Albatta!»",
+        "tg": "«Якҷоя меравем? — Албатта!»"
+      },
+      "options": [
+        "같이 갈래요? — 괜찮아요 미안해요!",
+        "같이 갈래요? — 별말씀을요!",
+        "같이 갈래요? — 물론이죠!"
+      ],
+      "answer": "같이 갈래요? — 물론이죠!",
+      "why": {
+        "ru": "согласие → 물론이죠",
+        "en": "agreement → 물론이죠",
+        "zh": "同意 → 물론이죠",
+        "uz": "→ 물론이죠",
+        "tg": "→ 물론이죠"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Рецепт, пожалуйста. Два раза в день.» Где это?",
+        "en": "“Your prescription, please. Twice a day.” Where is this?",
+        "zh": "“请给我处方。一天两次。”这是哪儿？",
+        "uz": "«Retseptni bering. Kuniga ikki marta.» Qayerda?",
+        "tg": "«Дорухатро диҳед. Рӯзе ду бор.» Куҷо?"
+      },
+      "options": [
+        "은행",
+        "우체국",
+        "약국"
+      ],
+      "answer": "약국",
+      "why": {
+        "ru": "처방전 → аптека",
+        "en": "처방전 → pharmacy",
+        "zh": "처방전 → 药店",
+        "uz": "→ 약국",
+        "tg": "→ 약국"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Водитель, остановите здесь, пожалуйста.»",
+        "en": "“Driver, please stop here.”",
+        "zh": "“师傅，这儿停一下。”",
+        "uz": "«Haydovchi, shu yerda toʻxtating.»",
+        "tg": "«Ронанда, ин ҷо истед.»"
+      },
+      "options": [
+        "기사님, 여기를 세워 주세요.",
+        "기사님, 여기서 세워 드릴까요.",
+        "기사님, 여기서 세워 주세요."
+      ],
+      "answer": "기사님, 여기서 세워 주세요.",
+      "why": {
+        "ru": "просьба → -아/어 주세요",
+        "en": "request → -아/어 주세요",
+        "zh": "请求 → -아/어 주세요",
+        "uz": "→ 세워 주세요",
+        "tg": "→ 세워 주세요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "편지",
+      "rom": "pyeonji",
+      "meaning": {
+        "ru": "письмо",
+        "en": "letter",
+        "zh": "信",
+        "uz": "xat",
+        "tg": "нома"
+      },
+      "note": {
+        "ru": "편지를 쓰다 — писать письмо",
+        "en": "편지를 쓰다 = to write a letter",
+        "zh": "편지를 쓰다＝写信",
+        "uz": "xat yozmoq",
+        "tg": "нома навиштан"
+      }
+    },
+    {
+      "ko": "엽서",
+      "rom": "yeopseo",
+      "meaning": {
+        "ru": "открытка",
+        "en": "postcard",
+        "zh": "明信片",
+        "uz": "otkritka",
+        "tg": "откритка"
+      }
+    },
+    {
+      "ko": "안부",
+      "rom": "anbu",
+      "meaning": {
+        "ru": "привет, весточка",
+        "en": "regards",
+        "zh": "问候",
+        "uz": "salom, hol-ahvol",
+        "tg": "салом, аҳвол"
+      },
+      "note": {
+        "ru": "안부를 전하다 — передать привет",
+        "en": "안부를 전하다 = to send regards",
+        "zh": "안부를 전하다＝转达问候",
+        "uz": "salom yetkazmoq",
+        "tg": "салом расондан"
+      }
+    },
+    {
+      "ko": "우편번호",
+      "rom": "upyeonbeonho",
+      "meaning": {
+        "ru": "почтовый индекс",
+        "en": "postcode",
+        "zh": "邮政编码",
+        "uz": "pochta indeksi",
+        "tg": "индекси почта"
+      }
+    },
+    {
+      "ko": "손글씨",
+      "rom": "songeulssi",
+      "meaning": {
+        "ru": "почерк, написанное от руки",
+        "en": "handwriting",
+        "zh": "手写",
+        "uz": "qoʻlyozma",
+        "tg": "дастхат"
+      }
+    },
+    {
+      "ko": "이메일",
+      "rom": "imeil",
+      "meaning": {
+        "ru": "электронное письмо",
+        "en": "email",
+        "zh": "电子邮件",
+        "uz": "elektron xat",
+        "tg": "почтаи электронӣ"
+      }
+    },
+    {
+      "ko": "바라다",
+      "rom": "barada",
+      "meaning": {
+        "ru": "желать, надеяться",
+        "en": "to wish, hope",
+        "zh": "希望，盼望",
+        "uz": "tilamoq",
+        "tg": "орзу кардан"
+      }
+    },
+    {
+      "ko": "행복하다",
+      "rom": "haengbokada",
+      "meaning": {
+        "ru": "счастливый",
+        "en": "happy",
+        "zh": "幸福",
+        "uz": "baxtli",
+        "tg": "хушбахт"
+      },
+      "note": {
+        "ru": "행복하세요 — будьте счастливы",
+        "en": "행복하세요 = be happy",
+        "zh": "행복하세요＝祝你幸福",
+        "uz": "baxtli boʻling",
+        "tg": "хушбахт бошед"
+      }
+    },
+    {
+      "ko": "새해",
+      "rom": "saehae",
+      "meaning": {
+        "ru": "Новый год",
+        "en": "New Year",
+        "zh": "新年",
+        "uz": "Yangi yil",
+        "tg": "Соли нав"
+      },
+      "note": {
+        "ru": "새해 복 많이 받으세요 — с Новым годом!",
+        "en": "새해 복 많이 받으세요 = Happy New Year!",
+        "zh": "새해 복 많이 받으세요＝新年快乐，新年多福！",
+        "uz": "Yangi yilingiz bilan!",
+        "tg": "Соли нав муборак!"
+      }
+    },
+    {
+      "ko": "복",
+      "rom": "bok",
+      "meaning": {
+        "ru": "счастье, удача (благо)",
+        "en": "good fortune, blessing",
+        "zh": "福",
+        "uz": "baxt, omad",
+        "tg": "бахт"
+      }
+    },
+    {
+      "ko": "늘",
+      "rom": "neul",
+      "meaning": {
+        "ru": "всегда",
+        "en": "always",
+        "zh": "总是",
+        "uz": "doim",
+        "tg": "ҳамеша"
+      },
+      "note": {
+        "ru": "= 항상, 언제나",
+        "en": "= 항상, 언제나",
+        "zh": "＝항상、언제나",
+        "uz": "= 항상",
+        "tg": "= 항상"
+      }
+    },
+    {
+      "ko": "그동안",
+      "rom": "geudongan",
+      "meaning": {
+        "ru": "за это время, всё это время",
+        "en": "all this time, meanwhile",
+        "zh": "这段时间",
+        "uz": "shu vaqt ichida",
+        "tg": "дар ин муддат"
+      },
+      "note": {
+        "ru": "그동안 잘 지내셨어요? — как вы всё это время?",
+        "en": "그동안 잘 지내셨어요? = how have you been?",
+        "zh": "그동안 잘 지내셨어요?＝这段时间过得好吗？",
+        "uz": "yaxshi yurdingizmi?",
+        "tg": "дар ин муддат хуб будед?"
+      }
+    },
+    {
+      "ko": "덕분에",
+      "rom": "deokbune",
+      "meaning": {
+        "ru": "благодаря",
+        "en": "thanks to",
+        "zh": "多亏",
+        "uz": "tufayli",
+        "tg": "ба шарофати"
+      },
+      "note": {
+        "ru": "덕분에 잘 지내요 — благодаря вам всё хорошо",
+        "en": "덕분에 잘 지내요 = I’m well, thanks to you",
+        "zh": "덕분에 잘 지내요＝托您的福，过得很好",
+        "uz": "sizning tufayli yaxshiman",
+        "tg": "ба шарофати шумо хубам"
+      }
+    },
+    {
+      "ko": "올림",
+      "rom": "ollim",
+      "meaning": {
+        "ru": "с уважением (подпись старшему)",
+        "en": "respectfully (sign-off to an elder)",
+        "zh": "敬上",
+        "uz": "hurmat bilan",
+        "tg": "бо эҳтиром"
+      },
+      "note": {
+        "ru": "리웨이 올림 — с уважением, Ли Вэй",
+        "en": "리웨이 올림 = respectfully, Li Wei",
+        "zh": "리웨이 올림＝李伟敬上",
+        "uz": "hurmat bilan, Li Vey",
+        "tg": "бо эҳтиром, Ли Вей"
+      }
+    },
+    {
+      "ko": "드림",
+      "rom": "deurim",
+      "meaning": {
+        "ru": "от (подпись, вежливо)",
+        "en": "from (polite sign-off)",
+        "zh": "敬上（略轻）",
+        "uz": "…dan (hurmat)",
+        "tg": "аз (эҳтиромӣ)"
+      },
+      "note": {
+        "ru": "친구에게는 씀 / 가 — другу проще",
+        "en": "to a friend: 씀 / 가",
+        "zh": "给朋友用 씀／가",
+        "uz": "doʻstga: 씀",
+        "tg": "ба дӯст: 씀"
+      }
+    },
+    {
+      "ko": "사랑하는",
+      "rom": "saranghaneun",
+      "meaning": {
+        "ru": "дорогой, любимый",
+        "en": "dear, beloved",
+        "zh": "亲爱的",
+        "uz": "aziz",
+        "tg": "азиз"
+      },
+      "note": {
+        "ru": "사랑하는 할머니께 — дорогой бабушке",
+        "en": "사랑하는 할머니께 = to my dear grandma",
+        "zh": "사랑하는 할머니께＝亲爱的奶奶",
+        "uz": "aziz buvijonga",
+        "tg": "ба бибиҷони азиз"
+      }
+    },
+    {
+      "ko": "기억하다",
+      "rom": "gieokada",
+      "meaning": {
+        "ru": "помнить",
+        "en": "to remember",
+        "zh": "记得",
+        "uz": "eslamoq",
+        "tg": "дар ёд доштан"
+      }
+    },
+    {
+      "ko": "잊다",
+      "rom": "itda",
+      "meaning": {
+        "ru": "забывать",
+        "en": "to forget",
+        "zh": "忘记",
+        "uz": "unutmoq",
+        "tg": "фаромӯш кардан"
+      },
+      "note": {
+        "ru": "잊지 않을게요 — не забуду",
+        "en": "잊지 않을게요 = I won’t forget",
+        "zh": "잊지 않을게요＝我不会忘记",
+        "uz": "unutmayman",
+        "tg": "фаромӯш намекунам"
+      }
+    },
+    {
+      "ko": "약속하다",
+      "rom": "yaksokada",
+      "meaning": {
+        "ru": "обещать",
+        "en": "to promise",
+        "zh": "约定，答应",
+        "uz": "vaʼda bermoq",
+        "tg": "ваъда додан"
+      }
+    },
+    {
+      "ko": "언제나",
+      "rom": "eonjena",
+      "meaning": {
+        "ru": "всегда, в любое время",
+        "en": "always, at any time",
+        "zh": "无论何时",
+        "uz": "har doim",
+        "tg": "ҳамеша"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -기를 바라요 — желаю, надеюсь",
+          "en": "1. -기를 바라요 — I wish, I hope",
+          "zh": "1. -기를 바라요 —— 希望，祝",
+          "uz": "1. -기를 바라요 — tilayman",
+          "tg": "1. -기를 바라요 — орзу дорам"
+        },
+        "body": {
+          "ru": "Главная формула пожеланий в письмах: глагол + -기를 바라요 / 바랍니다 «желаю, чтобы…». 늘 건강하시기를 바랍니다 — желаю вам всегда быть здоровыми; 시험에 꼭 합격하기를 바라요 — желаю обязательно сдать экзамен; 좋은 일만 가득하기를 바라요 — пусть будет только хорошее. Старшим — с -시-: 건강하시기를. В объявлениях (урок 49) та же форма значит «просим».",
+          "en": "The key formula for wishes in letters: verb + -기를 바라요 / 바랍니다, “I wish/hope that…”. 늘 건강하시기를 바랍니다 = I wish you good health always; 시험에 꼭 합격하기를 바라요 = I hope you pass the exam; 좋은 일만 가득하기를 바라요 = may you have nothing but good things. To elders, add -시-: 건강하시기를. In notices (lesson 49) the same form means “please”.",
+          "zh": "信里最常用的祝福公式：动词 + -기를 바라요／바랍니다“希望……，祝……”。늘 건강하시기를 바랍니다＝祝您永远健康；시험에 꼭 합격하기를 바라요＝祝你一定考过；좋은 일만 가득하기를 바라요＝愿你好事连连。对长辈加 -시-：건강하시기를。在通知里（第49课）同样的形式是“请”。",
+          "uz": "-기를 바라요 — tilak: 건강하시기를 바랍니다, 합격하기를 바라요.",
+          "tg": "-기를 바라요 — орзу: 건강하시기를 바랍니다, 합격하기를 바라요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. Пожелания на -(으)세요",
+          "en": "2. Wishes with -(으)세요",
+          "zh": "2. 用 -(으)세요 表达祝愿",
+          "uz": "2. -(으)세요 bilan tilaklar",
+          "tg": "2. Орзуҳо бо -(으)세요"
+        },
+        "body": {
+          "ru": "Короткие пожелания звучат как вежливая просьба -(으)세요: 건강하세요 — будьте здоровы; 행복하세요 — будьте счастливы; 좋은 하루 보내세요 — хорошего дня; 즐거운 주말 보내세요; 새해 복 많이 받으세요 — с Новым годом (букв. «получите много счастья»); 생신 축하드려요 — старшему «с днём рождения». В конце письма часто: 그럼 또 연락할게요 — ну, ещё напишу.",
+          "en": "Short wishes sound like the polite request -(으)세요: 건강하세요 = stay healthy; 행복하세요 = be happy; 좋은 하루 보내세요 = have a good day; 즐거운 주말 보내세요; 새해 복 많이 받으세요 = Happy New Year (lit. “receive lots of good fortune”); 생신 축하드려요 = happy birthday (to an elder). Letters often end: 그럼 또 연락할게요 = I’ll write again.",
+          "zh": "简短的祝福听起来像客气的请求 -(으)세요：건강하세요＝祝你健康；행복하세요＝祝你幸福；좋은 하루 보내세요＝祝你今天愉快；즐거운 주말 보내세요；새해 복 많이 받으세요＝新年快乐（直译“多多接福”）；생신 축하드려요＝（对长辈）生日快乐。信的结尾常写：그럼 또 연락할게요＝那我再联系你。",
+          "uz": "Qisqa tilaklar: 건강하세요, 행복하세요, 좋은 하루 보내세요, 새해 복 많이 받으세요.",
+          "tg": "Орзуҳои кӯтоҳ: 건강하세요, 행복하세요, 좋은 하루 보내세요, 새해 복 많이 받으세요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Начало и конец письма",
+          "en": "3. Opening and closing a letter",
+          "zh": "3. 信的开头和结尾",
+          "uz": "3. Xat boshi va oxiri",
+          "tg": "3. Оғоз ва анҷоми нома"
+        },
+        "body": {
+          "ru": "Начало: N에게 «кому» (другу), старшему — N께: 수아에게, 할머니께, 선생님께. Перед именем можно 사랑하는 / 보고 싶은. Дальше вопрос о делах: 잘 지내? (другу), 그동안 잘 지내셨어요? (старшему). Конец: 보고 싶어요, 또 연락할게요 + подпись: другу N(이)가 или N 씀, старшему N 올림 / 드림. Дата пишется от большего к меньшему: 2027년 5월 3일.",
+          "en": "Opening: N에게 “to” (a friend), to an elder N께: 수아에게, 할머니께, 선생님께. You can add 사랑하는 / 보고 싶은 before the name. Then ask how they are: 잘 지내? (friend), 그동안 잘 지내셨어요? (elder). Closing: 보고 싶어요, 또 연락할게요 + signature: to a friend N(이)가 or N 씀, to an elder N 올림 / 드림. Dates go from big to small: 2027년 5월 3일.",
+          "zh": "开头：给朋友写 N에게“给……”，给长辈写 N께：수아에게、할머니께、선생님께。名字前可以加 사랑하는／보고 싶은。接着问候：잘 지내?（朋友），그동안 잘 지내셨어요?（长辈）。结尾：보고 싶어요、또 연락할게요 + 署名：给朋友写 N(이)가 或 N 씀，给长辈写 N 올림／드림。日期从大到小：2027년 5월 3일。",
+          "uz": "Boshi: N에게 (doʻst), N께 (katta). Oxiri: 보고 싶어요 + imzo: N 씀 (doʻst), N 올림 (katta). Sana: 2027년 5월 3일.",
+          "tg": "Оғоз: N에게 (дӯст), N께 (калон). Анҷом: 보고 싶어요 + имзо: N 씀 (дӯст), N 올림 (калон). Сана: 2027년 5월 3일."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. Дата, адрес и конверт",
+          "en": "4. Date, address and envelope",
+          "zh": "4. 日期、地址和信封",
+          "uz": "4. Sana, manzil, konvert",
+          "tg": "4. Сана, суроға ва лифофа"
+        },
+        "body": {
+          "ru": "Корейский порядок — всегда от большего к меньшему. Дата: 2027년 5월 3일 (수요일). Адрес: город → район → улица → дом → квартира: 부산시 해운대구 바다로 12, 101동 502호. На конверте: 보내는 사람 «отправитель» слева вверху, 받는 사람 «получатель» справа внизу, плюс 우편번호. Время тоже от большего: 오후 3시 30분.",
+          "en": "Korean order always goes from big to small. Date: 2027년 5월 3일 (수요일). Address: city → district → street → building → flat: 부산시 해운대구 바다로 12, 101동 502호. On the envelope: 보내는 사람 “sender” top left, 받는 사람 “recipient” bottom right, plus the 우편번호. Time is big to small too: 오후 3시 30분.",
+          "zh": "韩国的顺序总是从大到小。日期：2027년 5월 3일（수요일）。地址：市 → 区 → 路 → 楼 → 室：부산시 해운대구 바다로 12, 101동 502호。信封上：보내는 사람“寄件人”在左上，받는 사람“收件人”在右下，再加 우편번호。时间也是从大到小：오후 3시 30분。",
+          "uz": "Tartib kattadan kichikka: 2027년 5월 3일; 부산시 해운대구 … 502호. Konvert: 보내는 사람, 받는 사람, 우편번호.",
+          "tg": "Тартиб аз калон ба хурд: 2027년 5월 3일; 부산시 해운대구 … 502호. Лифофа: 보내는 사람, 받는 사람, 우편번호."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V/A-기를 바라요 / 바랍니다",
+          "examples": "합격하기를 바라요",
+          "label": {
+            "ru": "желаю",
+            "en": "I wish",
+            "zh": "祝",
+            "uz": "tilayman",
+            "tg": "орзу дорам"
+          }
+        },
+        {
+          "form": "V/A-(으)시기를 바랍니다",
+          "examples": "건강하시기를 바랍니다",
+          "label": {
+            "ru": "старшему",
+            "en": "to an elder",
+            "zh": "对长辈",
+            "uz": "kattaga",
+            "tg": "ба калонсол"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "건강하세요 · 행복하세요",
+          "examples": "할머니, 늘 건강하세요.",
+          "label": {
+            "ru": "здоровья / счастья",
+            "en": "health / happiness",
+            "zh": "健康／幸福",
+            "uz": "sogʻlik / baxt",
+            "tg": "саломатӣ / бахт"
+          }
+        },
+        {
+          "form": "새해 복 많이 받으세요 · 생신 축하드려요",
+          "examples": "새해 복 많이 받으세요!",
+          "label": {
+            "ru": "праздник",
+            "en": "holidays",
+            "zh": "节日",
+            "uz": "bayram",
+            "tg": "ид"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N에게 … N(이)가 / N 씀",
+          "examples": "수아에게 … 리웨이가",
+          "label": {
+            "ru": "другу",
+            "en": "to a friend",
+            "zh": "给朋友",
+            "uz": "doʻstga",
+            "tg": "ба дӯст"
+          }
+        },
+        {
+          "form": "N께 … N 올림 / 드림",
+          "examples": "할머니께 … 리웨이 올림",
+          "label": {
+            "ru": "старшему",
+            "en": "to an elder",
+            "zh": "给长辈",
+            "uz": "kattaga",
+            "tg": "ба калонсол"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N년 N월 N일",
+          "examples": "2027년 5월 3일",
+          "label": {
+            "ru": "дата",
+            "en": "date",
+            "zh": "日期",
+            "uz": "sana",
+            "tg": "сана"
+          }
+        },
+        {
+          "form": "시 → 구 → 로 → 동 → 호",
+          "examples": "부산시 해운대구 바다로 12, 101동 502호",
+          "label": {
+            "ru": "адрес",
+            "en": "address",
+            "zh": "地址",
+            "uz": "manzil",
+            "tg": "суроға"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "새해에는 원하는 일이 모두 이루어지기를 바랍니다.",
+        "rom": "Saehaeeneun wonhaneun iri modu irueojigireul baramnida.",
+        "tr": {
+          "ru": "Желаю, чтобы в новом году сбылось всё, чего вы хотите.",
+          "en": "May everything you wish for come true in the New Year.",
+          "zh": "祝你新的一年心想事成。",
+          "uz": "Yangi yilda barcha orzularingiz roʻyobga chiqsin.",
+          "tg": "Дар соли нав ҳамаи орзуҳоятон амалӣ шаванд."
+        },
+        "note": {
+          "ru": "이루어지다 — сбываться",
+          "en": "이루어지다 = to come true",
+          "zh": "이루어지다＝实现",
+          "uz": "amalga oshmoq",
+          "tg": "амалӣ шудан"
+        }
+      },
+      {
+        "ko": "할머니, 날씨가 추운데 늘 건강하세요.",
+        "rom": "Halmeoni, nalssiga chuunde neul geonganghaseyo.",
+        "tr": {
+          "ru": "Бабушка, сейчас холодно — берегите здоровье.",
+          "en": "Grandma, it’s cold now — please stay healthy.",
+          "zh": "奶奶，天气冷了，您一定要保重身体。",
+          "uz": "Buvijon, havo sovuq, doim sogʻ boʻling.",
+          "tg": "Бибиҷон, ҳаво хунук, ҳамеша солим бошед."
+        }
+      },
+      {
+        "ko": "사랑하는 수아에게. 잘 지내? 요즘 많이 바쁘지?",
+        "rom": "Saranghaneun Suaege. Jal jinae? Yojeum mani bappeuji?",
+        "tr": {
+          "ru": "Дорогая Суа! Как ты? Наверное, сейчас очень занята?",
+          "en": "Dear Sua, how are you? You must be really busy these days.",
+          "zh": "亲爱的秀雅：你好吗？最近很忙吧？",
+          "uz": "Aziz Sua! Yaxshimisan? Hozir bandmisan?",
+          "tg": "Суаи азиз! Чӣ хел? Ҳозир хеле бандӣ?"
+        },
+        "note": {
+          "ru": "-지? — «ведь…, да?»",
+          "en": "-지? = “…, right?”",
+          "zh": "-지?＝“……吧？”",
+          "uz": "…-a?",
+          "tg": "…-а?"
+        }
+      },
+      {
+        "ko": "선생님 덕분에 한국어 실력이 많이 늘었습니다. 정말 감사합니다.",
+        "rom": "Seonsaengnim deokbune Hangukeo sillyeogi mani neureotseumnida. Jeongmal gamsahamnida.",
+        "tr": {
+          "ru": "Благодаря вам мой корейский сильно улучшился. Огромное спасибо.",
+          "en": "Thanks to you, my Korean has improved a lot. Thank you so much.",
+          "zh": "多亏了老师，我的韩语进步了很多。真的非常感谢。",
+          "uz": "Sizning tufayli koreys tilim ancha yaxshilandi. Katta rahmat.",
+          "tg": "Ба шарофати шумо кореягиам хеле беҳтар шуд. Ташаккури зиёд."
+        }
+      },
+      {
+        "ko": "2027년 5월 3일 리웨이 올림",
+        "rom": "2027nyeon 5wol 3il Riwei ollim",
+        "tr": {
+          "ru": "3 мая 2027 года. С уважением, Ли Вэй.",
+          "en": "3 May 2027. Respectfully, Li Wei.",
+          "zh": "2027年5月3日 李伟敬上",
+          "uz": "2027-yil 3-may. Hurmat bilan, Li Vey.",
+          "tg": "3 майи 2027. Бо эҳтиром, Ли Вей."
+        }
+      },
+      {
+        "ko": "받는 사람 주소 밑에 우편번호를 꼭 쓰세요.",
+        "rom": "Banneun saram juso mite upyeonbeonhoreul kkok sseuseyo.",
+        "tr": {
+          "ru": "Под адресом получателя обязательно напишите индекс.",
+          "en": "Be sure to write the postcode under the recipient’s address.",
+          "zh": "收件人地址下面一定要写邮编。",
+          "uz": "Qabul qiluvchi manzili ostiga indeksni yozing.",
+          "tg": "Зери суроғаи гиранда индексро нависед."
+        },
+        "note": {
+          "ru": "밑에 — под",
+          "en": "밑에 = under",
+          "zh": "밑에＝下面",
+          "uz": "ostida",
+          "tg": "зери"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "시험에 꼭 합격하__ 바라요.",
+        "options": [
+          "기를",
+          "게를"
+        ],
+        "answer": "기를",
+        "why": {
+          "ru": "желаю → -기를 바라요",
+          "en": "I wish → -기를 바라요",
+          "zh": "祝 → -기를 바라요",
+          "uz": "→ 합격하기를",
+          "tg": "→ 합격하기를"
+        }
+      },
+      {
+        "question": "할머니, 늘 건강하시__ 바랍니다.",
+        "options": [
+          "고를",
+          "기를"
+        ],
+        "answer": "기를",
+        "why": {
+          "ru": "старшему → -(으)시기를",
+          "en": "to an elder → -(으)시기를",
+          "zh": "对长辈 → -(으)시기를",
+          "uz": "→ 건강하시기를",
+          "tg": "→ 건강하시기를"
+        }
+      },
+      {
+        "question": "새해 복 많이 __!",
+        "options": [
+          "받으세요",
+          "받아요세요"
+        ],
+        "answer": "받으세요",
+        "why": {
+          "ru": "пожелание → -(으)세요",
+          "en": "wish → -(으)세요",
+          "zh": "祝愿 → -(으)세요",
+          "uz": "→ 받으세요",
+          "tg": "→ 받으세요"
+        }
+      },
+      {
+        "question": "즐거운 주말 __.",
+        "options": [
+          "보내세요",
+          "보내기를요"
+        ],
+        "answer": "보내세요",
+        "why": {
+          "ru": "пожелание → -(으)세요",
+          "en": "wish → -(으)세요",
+          "zh": "祝愿 → -(으)세요",
+          "uz": "→ 보내세요",
+          "tg": "→ 보내세요"
+        }
+      },
+      {
+        "question": "사랑하는 할머니__. 그동안 잘 지내셨어요?",
+        "options": [
+          "께",
+          "에게서"
+        ],
+        "answer": "께",
+        "why": {
+          "ru": "старшему «кому» → 께",
+          "en": "“to” an elder → 께",
+          "zh": "给长辈 → 께",
+          "uz": "→ 할머니께",
+          "tg": "→ 할머니께"
+        }
+      },
+      {
+        "question": "선생님께 쓰는 편지 마지막에: 리웨이 __",
+        "options": [
+          "가",
+          "올림"
+        ],
+        "answer": "올림",
+        "why": {
+          "ru": "подпись старшему → 올림",
+          "en": "sign-off to an elder → 올림",
+          "zh": "给长辈署名 → 올림",
+          "uz": "→ 올림",
+          "tg": "→ 올림"
+        }
+      },
+      {
+        "question": "날짜: 2027__ 5월 3일",
+        "options": [
+          "년",
+          "일"
+        ],
+        "answer": "년",
+        "why": {
+          "ru": "год → 년",
+          "en": "year → 년",
+          "zh": "年 → 년",
+          "uz": "→ 2027년",
+          "tg": "→ 2027년"
+        }
+      },
+      {
+        "question": "수아 씨 __ 시험을 잘 봤어요. 고마워요!",
+        "options": [
+          "때문에서",
+          "덕분에"
+        ],
+        "answer": "덕분에",
+        "why": {
+          "ru": "благодаря → 덕분에",
+          "en": "thanks to → 덕분에",
+          "zh": "多亏 → 덕분에",
+          "uz": "→ 덕분에",
+          "tg": "→ 덕분에"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "사랑하는 할머니께",
+      "rom": "Saranghaneun halmeonikke",
+      "tr": {
+        "ru": "Дорогой бабушке",
+        "en": "To dear Grandma",
+        "zh": "亲爱的奶奶：",
+        "uz": "Aziz buvijonga",
+        "tg": "Ба бибиҷони азиз"
+      }
+    },
+    {
+      "ko": "할머니, 그동안 잘 지내셨어요? 저는 민준 씨 친구 리웨이예요. 추석 때 부산에서 만났어요. 기억하세요?",
+      "rom": "Halmeoni, geudongan jal jinaesyeosseoyo? Jeoneun Minjun ssi chingu Riweiyeyo. Chuseok ttae Busaneseo mannasseoyo. Gieokaseyo?",
+      "tr": {
+        "ru": "Бабушка, как вы всё это время? Я Ли Вэй, друг Минджуна. Мы познакомились в Пусане на 추석. Помните?",
+        "en": "Grandma, how have you been? I’m Li Wei, Minjun’s friend. We met in Busan at Chuseok. Do you remember?",
+        "zh": "奶奶，这段时间您过得好吗？我是民俊的朋友李伟。秋夕的时候我们在釜山见过。您还记得吗？",
+        "uz": "Buvijon, yaxshi yurdingizmi? Men Minjunning doʻsti Li Veyman. Chuseokda Pusanda tanishganmiz. Esingizdami?",
+        "tg": "Бибиҷон, хуб будед? Ман Ли Вей, дӯсти Минҷун. Дар Чусок дар Пусан шинос шудем. Дар ёдатон ҳаст?"
+      }
+    },
+    {
+      "ko": "그때 할머니께서 만들어 주신 송편과 갈비찜을 아직도 잊지 못해요. 정말 감사했습니다.",
+      "rom": "Geuttae halmeonikkeseo mandeureo jusin songpyeongwa galbijjimeul ajikdo itji mothaeyo. Jeongmal gamsahaetseumnida.",
+      "tr": {
+        "ru": "Я до сих пор не могу забыть сонпхён и тушёные рёбрышки, которые вы тогда приготовили. Огромное спасибо.",
+        "en": "I still can’t forget the songpyeon and braised ribs you made for us then. Thank you so much.",
+        "zh": "我到现在都忘不了您那时给我们做的松饼和炖排骨。真的非常感谢。",
+        "uz": "Oʻshanda pishirgan songpyon va qovurgʻalaringizni hali ham unutolmayman. Katta rahmat.",
+        "tg": "То ҳол сонпхён ва қабурғаи пухтаатонро фаромӯш карда наметавонам. Ташаккури зиёд."
+      },
+      "note": {
+        "ru": "갈비찜 — тушёные рёбрышки",
+        "en": "갈비찜 = braised short ribs",
+        "zh": "갈비찜＝炖排骨",
+        "uz": "qovurgʻa taomi",
+        "tg": "қабурғаи пухта"
+      }
+    },
+    {
+      "ko": "저는 요즘 TOPIK 시험을 준비하고 있어요. 다음 달에 시험을 봐요. 민준 씨 덕분에 많이 배웠어요.",
+      "rom": "Jeoneun yojeum TOPIK siheomeul junbihago isseoyo. Daeum dare siheomeul bwayo. Minjun ssi deokbune mani baewosseoyo.",
+      "tr": {
+        "ru": "Сейчас я готовлюсь к экзамену TOPIK. Сдаю в следующем месяце. Благодаря Минджуну я многому научился.",
+        "en": "I’m preparing for the TOPIK exam now. I take it next month. I’ve learned a lot thanks to Minjun.",
+        "zh": "我最近在准备TOPIK考试，下个月考。多亏了民俊，我学到了很多。",
+        "uz": "Hozir TOPIKga tayyorlanyapman. Keyingi oy topshiraman. Minjun tufayli koʻp oʻrgandim.",
+        "tg": "Ҳозир ба TOPIK омодагӣ мебинам. Моҳи оянда месупорам. Ба шарофати Минҷун бисёр омӯхтам."
+      }
+    },
+    {
+      "ko": "시험에 합격하면 꼭 다시 부산에 가서 할머니께 인사드릴게요. 약속해요!",
+      "rom": "Siheome hapgyeokamyeon kkok dasi Busane gaseo halmeonikke insadeurilgeyo. Yaksokaeyo!",
+      "tr": {
+        "ru": "Если сдам, обязательно снова приеду в Пусан и навещу вас. Обещаю!",
+        "en": "If I pass, I’ll definitely come back to Busan to see you. I promise!",
+        "zh": "如果考过了，我一定再去釜山看望您。说好了！",
+        "uz": "Imtihondan oʻtsam, albatta Pusanga borib sizni koʻraman. Vaʼda!",
+        "tg": "Агар супорам, ҳатман боз ба Пусан омада шуморо мебинам. Ваъда!"
+      },
+      "note": {
+        "ru": "인사드리다 — навестить, поздороваться со старшим",
+        "en": "인사드리다 = to pay one’s respects",
+        "zh": "인사드리다＝拜访，问候长辈",
+        "uz": "salom bermoq",
+        "tg": "салом додан"
+      }
+    },
+    {
+      "ko": "날씨가 점점 더워지는데 늘 건강하시기를 바랍니다. 할아버지께도 안부 전해 주세요.",
+      "rom": "Nalssiga jeomjeom deowojineunde neul geonganghasigireul baramnida. Harabeojikkedo anbu jeonhae juseyo.",
+      "tr": {
+        "ru": "Становится всё жарче — желаю вам всегда быть здоровой. Передайте привет и дедушке.",
+        "en": "It’s getting warmer and warmer — I wish you good health always. Please give my regards to Grandpa too.",
+        "zh": "天气越来越热了，祝您身体永远健康。也请代我向爷爷问好。",
+        "uz": "Havo isib boryapti, doim sogʻ boʻling. Bobojonga ham salom ayting.",
+        "tg": "Ҳаво торафт гарм мешавад, ҳамеша солим бошед. Ба бобо ҳам салом расонед."
+      }
+    },
+    {
+      "ko": "2027년 5월 3일 서울에서 리웨이 올림",
+      "rom": "2027nyeon 5wol 3il Seouleseo Riwei ollim",
+      "tr": {
+        "ru": "3 мая 2027 года, Сеул. С уважением, Ли Вэй.",
+        "en": "3 May 2027, Seoul. Respectfully, Li Wei.",
+        "zh": "2027年5月3日 于首尔 李伟敬上",
+        "uz": "2027-yil 3-may, Seul. Hurmat bilan, Li Vey.",
+        "tg": "3 майи 2027, Сеул. Бо эҳтиром, Ли Вей."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 선생님 결혼 축하 카드를 썼는데 한번 봐 줄 수 있어요?",
+        "rom": "Minjun ssi, seonsaengnim gyeolhon chuka kadeureul sseonneunde hanbeon bwa jul su isseoyo?",
+        "tr": {
+          "ru": "Минджун, я написал учительнице открытку к свадьбе. Можете посмотреть?",
+          "en": "Minjun, I’ve written a wedding card for my teacher. Could you take a look?",
+          "zh": "民俊，我给老师写了结婚贺卡，你能帮我看看吗？",
+          "uz": "Minjun, oʻqituvchiga toʻy otkritkasini yozdim. Koʻrib bera olasizmi?",
+          "tg": "Минҷун, ба муаллима откриткаи тӯй навиштам. Дида метавонед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼요. \"선생님에게. 결혼 축하해. 행복해!\" 음… 이건 좀 문제가 있네요.",
+        "rom": "Geureomyo. \"seonsaengnimege. Gyeolhon chukahae. Haengbokae!\" eum… igeon jom munjega inneyo.",
+        "tr": {
+          "ru": "Конечно. «Учительнице. Поздравляю со свадьбой. Будь счастлива!» Хм… тут есть проблема.",
+          "en": "Of course. “To Teacher. Congrats on your wedding. Be happy!” Hmm… there’s a bit of a problem here.",
+          "zh": "当然。“给老师。结婚快乐。要幸福哦！”嗯……这有点问题。",
+          "uz": "Albatta. «Oʻqituvchiga. Toʻying muborak. Baxtli boʻl!» Hmm… muammo bor.",
+          "tg": "Албатта. «Ба муаллима. Тӯят муборак. Хушбахт бош!» Ҳм… мушкил ҳаст."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "왜요? 틀렸어요?",
+        "rom": "Waeyo? Teullyeosseoyo?",
+        "tr": {
+          "ru": "Почему? Неправильно?",
+          "en": "Why? Is it wrong?",
+          "zh": "怎么了？写错了吗？",
+          "uz": "Nega? Notoʻgʻrimi?",
+          "tg": "Чаро? Хато аст?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "선생님께는 반말을 쓰면 안 돼요. \"선생님에게\" 대신 \"선생님께\"라고 쓰세요.",
+        "rom": "Seonsaengnimkkeneun banmareul sseumyeon an dwaeyo. \"seonsaengnimege\" daesin \"seonsaengnimkke\"rago sseuseyo.",
+        "tr": {
+          "ru": "Учительнице нельзя писать на «ты». Вместо «선생님에게» пишите «선생님께».",
+          "en": "You can’t use casual speech with your teacher. Write “선생님께” instead of “선생님에게”.",
+          "zh": "对老师不能用非敬语。别写“선생님에게”，要写“선생님께”。",
+          "uz": "Oʻqituvchiga «sen» deb yozilmaydi. «선생님에게» oʻrniga «선생님께» yozing.",
+          "tg": "Ба муаллима бо «ту» навиштан мумкин нест. Ба ҷои «선생님에게» «선생님께» нависед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그렇군요. 그럼 \"결혼 축하드립니다. 늘 행복하시기를 바랍니다.\" 어때요?",
+        "rom": "A, geureokunyo. Geureom \"gyeolhon chukadeurimnida. Neul haengbokasigireul baramnida.\" eottaeyo?",
+        "tr": {
+          "ru": "А, понятно. Тогда «Поздравляю со свадьбой. Желаю вам всегда быть счастливой». Как?",
+          "en": "Ah, I see. Then how about “Congratulations on your wedding. I wish you happiness always.”?",
+          "zh": "啊，原来如此。那写“祝贺您新婚。祝您永远幸福。”怎么样？",
+          "uz": "Tushunarli. Unda «Toʻyingiz muborak. Doim baxtli boʻlishingizni tilayman» qanday?",
+          "tg": "Фаҳмидам. Пас «Тӯятон муборак. Ҳамеша хушбахт бошед» чӣ хел?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아주 좋아요! 마지막에 이름은 어떻게 쓸 거예요?",
+        "rom": "Aju joayo! Majimage ireumeun eotteoke sseul geoyeyo?",
+        "tr": {
+          "ru": "Отлично! А как подпишетесь в конце?",
+          "en": "Very good! How will you sign it at the end?",
+          "zh": "很好！最后名字怎么写？",
+          "uz": "Juda yaxshi! Oxirida ismni qanday yozasiz?",
+          "tg": "Хеле хуб! Дар охир номро чӣ тавр менависед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "선생님은 윗사람이니까… \"리웨이 올림\"!",
+        "rom": "Seonsaengnimeun witsaraminikka… \"Riwei ollim\"!",
+        "tr": {
+          "ru": "Учительница старше… значит, «Ли Вэй 올림»!",
+          "en": "My teacher is my senior… so “리웨이 올림”!",
+          "zh": "老师是长辈……所以写“李伟敬上”！",
+          "uz": "Oʻqituvchi katta… demak, «리웨이 올림»!",
+          "tg": "Муаллима калон… пас «리웨이 올림»!"
+        },
+        "note": {
+          "ru": "윗사람 — старший (по положению)",
+          "en": "윗사람 = one’s senior",
+          "zh": "윗사람＝长辈，上级",
+          "uz": "katta (mavqe)",
+          "tg": "калон (мақом)"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "완벽해요. 손글씨로 쓰면 선생님이 더 기뻐하실 거예요.",
+        "rom": "Wanbyeokaeyo. Songeulssiro sseumyeon seonsaengnimi deo gippeohasil geoyeyo.",
+        "tr": {
+          "ru": "Идеально. Если напишете от руки, учительница обрадуется ещё больше.",
+          "en": "Perfect. If you write it by hand, your teacher will be even happier.",
+          "zh": "完美。手写的话老师会更高兴的。",
+          "uz": "Mukammal. Qoʻlda yozsangiz, oʻqituvchi yanada xursand boʻladi.",
+          "tg": "Комил. Агар бо даст нависед, муаллима боз ҳам шод мешавад."
+        },
+        "note": {
+          "ru": "기뻐하다 — радоваться (о другом)",
+          "en": "기뻐하다 = to be glad (of others)",
+          "zh": "기뻐하다＝（别人）高兴",
+          "uz": "xursand boʻlmoq",
+          "tg": "шод шудан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 오늘 밤에 예쁜 카드에 다시 쓸게요!",
+        "rom": "Joayo. Oneul bame yeppeun kadeue dasi sseulgeyo!",
+        "tr": {
+          "ru": "Хорошо. Сегодня вечером перепишу на красивую открытку!",
+          "en": "Great. I’ll rewrite it on a nice card tonight!",
+          "zh": "好。今晚我在漂亮的贺卡上重新写一遍！",
+          "uz": "Yaxshi. Bugun kechqurun chiroyli otkritkaga qayta yozaman!",
+          "tg": "Хуб. Имшаб ба откриткаи зебо аз нав менависам!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "새해 복 많이 받으세요!",
+    "fact": {
+      "ru": "Корейцы до сих пор любят писать от руки: на 스승의 날 (День учителя, 15 мая) ученики дарят учителям открытки, на 어버이날 (День родителей, 8 мая) — письма и гвоздики. Обратите внимание на 올림: эта подпись буквально значит «поднимаю (вам)» — так пишут только старшим. В электронных письмах и мессенджерах вместо неё чаще ставят 드림.",
+      "en": "Koreans still love writing by hand: on 스승의 날 (Teachers’ Day, 15 May) students give their teachers cards, and on 어버이날 (Parents’ Day, 8 May) — letters and carnations. Note the sign-off 올림: it literally means “I raise (this) up to you”, so it’s only used to elders. In emails and messengers people more often use 드림.",
+      "zh": "韩国人至今仍喜欢手写：스승의 날（教师节，5月15日）学生给老师送贺卡，어버이날（父母节，5月8日）送信和康乃馨。注意署名 올림：字面意思是“呈上”，只对长辈用。电子邮件和聊天软件里更常用 드림。",
+      "uz": "Koreyslar hali ham qoʻlda yozishni yaxshi koʻradi: 스승의 날 (15-may) va 어버이날 (8-may). 올림 imzosi faqat kattalarga.",
+      "tg": "Кореягиҳо то ҳол бо даст навиштанро дӯст медоранд: 스승의 날 (15 май) ва 어버이날 (8 май). Имзои 올림 танҳо ба калонсолон."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Напишите короткую открытку другу или старшему. Шаблоны: 사랑하는 {person}에게 / {person}께; 그동안 잘 지내셨어요?; {action}-기를 바라요 — 시험에 합격하기를 바라요, желаю сдать экзамен; 늘 건강하세요; подпись: {name} 씀 / {name} 올림; дата: 2027년 5월 3일.",
+      "en": "Write a short card to a friend or an elder. Patterns: 사랑하는 {person}에게 / {person}께; 그동안 잘 지내셨어요?; {action}-기를 바라요 — 시험에 합격하기를 바라요, I hope you pass the exam; 늘 건강하세요; sign-off: {name} 씀 / {name} 올림; date: 2027년 5월 3일.",
+      "zh": "给朋友或长辈写一张短贺卡。句型：사랑하는 {person}에게／{person}께；그동안 잘 지내셨어요?；{action}-기를 바라요 —— 시험에 합격하기를 바라요，祝你考试通过；늘 건강하세요；署名：{name} 씀／{name} 올림；日期：2027년 5월 3일。",
+      "uz": "Qisqa otkritka yozing: {person}께; {action}-기를 바라요; 늘 건강하세요; {name} 올림.",
+      "tg": "Откриткаи кӯтоҳ нависед: {person}께; {action}-기를 바라요; 늘 건강하세요; {name} 올림."
+    },
+    "summary": [
+      {
+        "ru": "-기를 바라요 / -(으)시기를 바랍니다 — желаю",
+        "en": "-기를 바라요 / -(으)시기를 바랍니다 — I wish",
+        "zh": "-기를 바라요／-(으)시기를 바랍니다 —— 祝",
+        "uz": "-기를 바라요",
+        "tg": "-기를 바라요"
+      },
+      {
+        "ru": "건강하세요 · 행복하세요 · 새해 복 많이 받으세요",
+        "en": "건강하세요 · 행복하세요 · 새해 복 많이 받으세요",
+        "zh": "건강하세요 · 행복하세요 · 새해 복 많이 받으세요",
+        "uz": "건강하세요",
+        "tg": "건강하세요"
+      },
+      {
+        "ru": "N에게 / N께 … N 씀 / N 올림",
+        "en": "N에게 / N께 … N 씀 / N 올림",
+        "zh": "N에게／N께 … N 씀／N 올림",
+        "uz": "N께 … 올림",
+        "tg": "N께 … 올림"
+      },
+      {
+        "ru": "дата и адрес — от большего к меньшему",
+        "en": "date and address — big to small",
+        "zh": "日期和地址——从大到小",
+        "uz": "sana, manzil — kattadan kichikka",
+        "tg": "сана, суроға — аз калон ба хурд"
+      }
+    ]
+  }
+}

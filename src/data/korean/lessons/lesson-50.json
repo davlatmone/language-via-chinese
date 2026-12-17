@@ -1,0 +1,1282 @@
+{
+  "id": "lesson-50",
+  "slug": "lesson-50",
+  "number": 50,
+  "status": "ready",
+  "track": "learn",
+  "hz": "듣기",
+  "title": {
+    "ru": "Урок 50. Короткие разговоры на слух",
+    "en": "Lesson 50. Short conversations by ear",
+    "zh": "第50课 · 听懂简短对话",
+    "uz": "50-dars. Qisqa suhbatlarni tinglash",
+    "tg": "Дарси 50. Шунидани гуфтугӯҳои кӯтоҳ"
+  },
+  "subtitle": {
+    "ru": "Понимать короткие разговоры в магазине, такси, больнице, на почте и в гостинице: ответные реплики, реакции, -아/어 드릴까요?, ключевые слова места. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Understand short conversations in a shop, taxi, clinic, post office and hotel: set replies, reactions, -아/어 드릴까요?, place keywords. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "听懂商店、出租车、医院、邮局和酒店里的简短对话：应答语、回应、-아/어 드릴까요?、场所关键词。20个单词、4个语法、课文和对话。",
+    "uz": "Doʻkon, taksi, shifoxona, pochta, mehmonxonadagi qisqa suhbatlar: javob iboralari, -아/어 드릴까요?. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Гуфтугӯҳои кӯтоҳ дар мағоза, такси, беморхона, почта, меҳмонхона: ҷавобҳо, -아/어 드릴까요?. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 49",
+      "en": "Review of lesson 49",
+      "zh": "复习第49课",
+      "uz": "49-darsni takrorlash",
+      "tg": "Такрори дарси 49"
+    },
+    "gram": {
+      "ru": "Грамматика: ответные реплики, реакции, -아/어 드릴까요?, где мы? ключевые слова",
+      "en": "Grammar: ответные реплики, реакции, -아/어 드릴까요?, где мы? ключевые слова",
+      "zh": "语法：ответные реплики、реакции、-아/어 드릴까요?、где мы? ключевые слова",
+      "uz": "Grammatika: ответные реплики, реакции, -아/어 드릴까요?, где мы? ключевые слова",
+      "tg": "Грамматика: ответные реплики, реакции, -아/어 드릴까요?, где мы? ключевые слова"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним объявления: -ㅂ/습니다, -(으)십시오, -기 바랍니다, стиль -다.",
+      "en": "Recall notices: -ㅂ/습니다, -(으)십시오, -기 바랍니다, the -다 style.",
+      "zh": "复习通知：-ㅂ/습니다、-(으)십시오、-기 바랍니다、-다 体。",
+      "uz": "Eʼlonlarni eslang: -ㅂ/습니다, -(으)십시오, -기 바랍니다.",
+      "tg": "Эълонҳоро ёд кунед: -ㅂ/습니다, -(으)십시오, -기 바랍니다."
+    },
+    "words": {
+      "ru": "20 слов из разговоров с продавцом, врачом, водителем и почтой: «марка», «посылка», «регистратура», «рецепт», «упаковка», «обмен», «возврат денег», «не за что», «очередь».",
+      "en": "20 words from talking to shop staff, doctors, drivers and the post office: “stamp”, “parcel”, “reception”, “prescription”, “wrapping”, “exchange”, “refund”, “don’t mention it”, “turn”.",
+      "zh": "20个和店员、医生、司机、邮局打交道的词：“邮票”“快递”“挂号处”“处方”“包装”“换货”“退款”“哪里哪里”“顺序”。",
+      "uz": "Sotuvchi, shifokor, haydovchi va pochta bilan suhbatdan 20 soʻz: «marka», «posilka», «retsept», «almashtirish», «pulni qaytarish».",
+      "tg": "20 калима аз гуфтугӯ бо фурӯшанда, духтур, ронанда ва почта: «марка», «бастаи почта», «дорухат», «иваз», «баргардонидани пул»."
+    },
+    "gram": {
+      "ru": "Слушаем и отвечаем: «спасибо — не за что», «правда? — вот как», «вам упаковать?», «по каким словам понять, что это аптека».",
+      "en": "Listening and replying: “thank you — don’t mention it”, “really? — I see”, “shall I wrap it for you?”, “which words tell you it’s a pharmacy”.",
+      "zh": "听和回应：“谢谢——哪里哪里”“是吗？——原来如此”“给您包起来吗？”“听到哪些词就知道是药店”。",
+      "uz": "Tinglash va javob: «rahmat — arzimaydi», «oʻrab beraymi?», «qaysi soʻzdan dorixona ekanini bilamiz».",
+      "tg": "Шунидан ва ҷавоб: «ташаккур — қобили шукр нест», «печонда диҳам?», «аз кадом калима мефаҳмем, ки дорухона аст»."
+    },
+    "text": {
+      "ru": "Минджун записал для Ли Вэя шесть коротких сценок, как на TOPIK. Прочитайте каждую и угадайте: где это происходит?",
+      "en": "Minjun has recorded six short scenes for Li Wei, just like on TOPIK. Read each one and guess: where is it happening?",
+      "zh": "民俊给李伟录了六个和TOPIK一样的小对话。读每一个，猜猜：这是在哪儿？",
+      "uz": "Minjun Li Vey uchun TOPIKdagidek oltita qisqa sahna yozdi. Qayerda boʻlayotganini toping.",
+      "tg": "Минҷун барои Ли Вей шаш саҳнаи кӯтоҳ мисли TOPIK сабт кард. Ҷойро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун играет разных людей — водителя, фармацевта, продавца, а Ли Вэй угадывает, где он. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun plays different people — a driver, a pharmacist, a shop assistant — and Li Wei guesses where he is. Listen first, then pick a role.",
+      "zh": "民俊扮演不同的人——司机、药剂师、店员，李伟猜他在哪儿。先听，再选一个角色。",
+      "uz": "Minjun turli odamlarni oʻynaydi, Li Vey joyni topadi.",
+      "tg": "Минҷун одамони гуногунро бозӣ мекунад, Ли Вей ҷойро меёбад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Мы работаем с 9 часов.»",
+        "en": "“We open at 9 o’clock.”",
+        "zh": "“我们9点开始营业。”",
+        "uz": "«Biz soat 9 dan ishlaymiz.»",
+        "tg": "«Мо аз соати 9 кор мекунем.»"
+      },
+      "options": [
+        "9시부터 영업합니다.",
+        "9시부터 영업합습니다.",
+        "9시부터 영업하습니다."
+      ],
+      "answer": "9시부터 영업합니다.",
+      "why": {
+        "ru": "после гласной → -ㅂ니다",
+        "en": "after a vowel → -ㅂ니다",
+        "zh": "元音后 → -ㅂ니다",
+        "uz": "→ 영업합니다",
+        "tg": "→ 영업합니다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Здесь не фотографируйте.»",
+        "en": "“Do not take photos here.”",
+        "zh": "“请勿在此拍照。”",
+        "uz": "«Bu yerda suratga olmang.»",
+        "tg": "«Ин ҷо акс нагиред.»"
+      },
+      "options": [
+        "여기에서 사진을 찍지 않으십시오.",
+        "여기에서 사진을 찍마십시오.",
+        "여기에서 사진을 찍지 마십시오."
+      ],
+      "answer": "여기에서 사진을 찍지 마십시오.",
+      "why": {
+        "ru": "запрет → -지 마십시오",
+        "en": "ban → -지 마십시오",
+        "zh": "禁止 → -지 마십시오",
+        "uz": "→ 찍지 마십시오",
+        "tg": "→ 찍지 마십시오"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Просим записаться заранее.»",
+        "en": "“Please register in advance.”",
+        "zh": "“请提前报名。”",
+        "uz": "«Oldindan roʻyxatdan oʻting.»",
+        "tg": "«Пешакӣ сабти ном кунед.»"
+      },
+      "options": [
+        "미리 신청하시게 바랍니다.",
+        "미리 신청하시기 바랍니다.",
+        "미리 신청하시고 바랍니다."
+      ],
+      "answer": "미리 신청하시기 바랍니다.",
+      "why": {
+        "ru": "просим → -기 바랍니다",
+        "en": "please → -기 바랍니다",
+        "zh": "请 → -기 바랍니다",
+        "uz": "→ 신청하시기",
+        "tg": "→ 신청하시기"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я каждый день читаю газету.» (стиль -다)",
+        "en": "“I read the paper every day.” (-다 style)",
+        "zh": "“我每天看报纸。”（-다 体）",
+        "uz": "«Har kuni gazeta oʻqiyman.» (-다)",
+        "tg": "«Ҳар рӯз рӯзнома мехонам.» (-다)"
+      },
+      "options": [
+        "나는 매일 신문을 읽는다.",
+        "나는 매일 신문을 읽은다.",
+        "나는 매일 신문을 읽다."
+      ],
+      "answer": "나는 매일 신문을 읽는다.",
+      "why": {
+        "ru": "глагол → -는다",
+        "en": "verb → -는다",
+        "zh": "动词 → -는다",
+        "uz": "→ 읽는다",
+        "tg": "→ 읽는다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Во вторник библиотека закрыта.»",
+        "en": "“The library is closed on Tuesday.”",
+        "zh": "“图书馆周二闭馆。”",
+        "uz": "«Kutubxona seshanba yopiq.»",
+        "tg": "«Китобхона сешанбе баста.»"
+      },
+      "options": [
+        "도서관은 화요일에 휴관합습니다.",
+        "도서관은 화요일을 휴관입니다.",
+        "도서관은 화요일에 휴관입니다."
+      ],
+      "answer": "도서관은 화요일에 휴관입니다.",
+      "why": {
+        "ru": "N + 입니다",
+        "en": "N + 입니다",
+        "zh": "名词 + 입니다",
+        "uz": "→ 휴관입니다",
+        "tg": "→ 휴관입니다"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "우표",
+      "rom": "upyo",
+      "meaning": {
+        "ru": "марка (почтовая)",
+        "en": "stamp",
+        "zh": "邮票",
+        "uz": "marka",
+        "tg": "марка"
+      }
+    },
+    {
+      "ko": "택배",
+      "rom": "taekbae",
+      "meaning": {
+        "ru": "посылка, доставка",
+        "en": "parcel delivery",
+        "zh": "快递",
+        "uz": "posilka, yetkazish",
+        "tg": "бастаи почта"
+      },
+      "note": {
+        "ru": "택배를 보내다 — отправить посылку",
+        "en": "택배를 보내다 = to send a parcel",
+        "zh": "택배를 보내다＝寄快递",
+        "uz": "posilka joʻnatmoq",
+        "tg": "баста фиристодан"
+      }
+    },
+    {
+      "ko": "봉투",
+      "rom": "bongtu",
+      "meaning": {
+        "ru": "конверт; пакет",
+        "en": "envelope; bag",
+        "zh": "信封；袋子",
+        "uz": "konvert; paket",
+        "tg": "лифофа; халта"
+      },
+      "note": {
+        "ru": "봉투 필요하세요? — пакет нужен?",
+        "en": "봉투 필요하세요? = do you need a bag?",
+        "zh": "봉투 필요하세요?＝需要袋子吗？",
+        "uz": "paket kerakmi?",
+        "tg": "халта лозим?"
+      }
+    },
+    {
+      "ko": "무게",
+      "rom": "muge",
+      "meaning": {
+        "ru": "вес",
+        "en": "weight",
+        "zh": "重量",
+        "uz": "ogʻirlik",
+        "tg": "вазн"
+      }
+    },
+    {
+      "ko": "접수처",
+      "rom": "jeopsucheo",
+      "meaning": {
+        "ru": "регистратура, приёмная",
+        "en": "reception desk",
+        "zh": "挂号处，接待处",
+        "uz": "qabulxona",
+        "tg": "қабулгоҳ"
+      }
+    },
+    {
+      "ko": "진료",
+      "rom": "jillyo",
+      "meaning": {
+        "ru": "приём (у врача)",
+        "en": "medical consultation",
+        "zh": "诊疗",
+        "uz": "qabul (shifokor)",
+        "tg": "қабули духтур"
+      },
+      "note": {
+        "ru": "진료 시간 — часы приёма",
+        "en": "진료 시간 = consultation hours",
+        "zh": "진료 시간＝门诊时间",
+        "uz": "qabul vaqti",
+        "tg": "соатҳои қабул"
+      }
+    },
+    {
+      "ko": "처방전",
+      "rom": "cheobangjeon",
+      "meaning": {
+        "ru": "рецепт (врача)",
+        "en": "prescription",
+        "zh": "处方",
+        "uz": "retsept",
+        "tg": "дорухат"
+      }
+    },
+    {
+      "ko": "예약",
+      "rom": "yeyak",
+      "meaning": {
+        "ru": "бронь, запись",
+        "en": "reservation, booking",
+        "zh": "预约",
+        "uz": "bron",
+        "tg": "фармоиш"
+      },
+      "note": {
+        "ru": "예약하셨어요? — вы записаны?",
+        "en": "예약하셨어요? = do you have a booking?",
+        "zh": "예약하셨어요?＝您预约了吗？",
+        "uz": "bron qilganmisiz?",
+        "tg": "фармоиш додаед?"
+      }
+    },
+    {
+      "ko": "확인",
+      "rom": "hwagin",
+      "meaning": {
+        "ru": "проверка, подтверждение",
+        "en": "check, confirmation",
+        "zh": "确认",
+        "uz": "tasdiq",
+        "tg": "тасдиқ"
+      },
+      "note": {
+        "ru": "확인해 드릴게요 — сейчас проверю",
+        "en": "확인해 드릴게요 = let me check that for you",
+        "zh": "확인해 드릴게요＝我帮您确认一下",
+        "uz": "tekshirib beraman",
+        "tg": "месанҷам"
+      }
+    },
+    {
+      "ko": "대기",
+      "rom": "daegi",
+      "meaning": {
+        "ru": "ожидание",
+        "en": "waiting",
+        "zh": "等候",
+        "uz": "kutish",
+        "tg": "интизорӣ"
+      },
+      "note": {
+        "ru": "대기 번호 — номер в очереди",
+        "en": "대기 번호 = queue number",
+        "zh": "대기 번호＝排队号",
+        "uz": "navbat raqami",
+        "tg": "рақами навбат"
+      }
+    },
+    {
+      "ko": "순서",
+      "rom": "sunseo",
+      "meaning": {
+        "ru": "очередь, порядок",
+        "en": "turn, order",
+        "zh": "顺序",
+        "uz": "navbat",
+        "tg": "навбат"
+      },
+      "note": {
+        "ru": "순서대로 — по порядку",
+        "en": "순서대로 = in order",
+        "zh": "순서대로＝按顺序",
+        "uz": "navbat bilan",
+        "tg": "бо навбат"
+      }
+    },
+    {
+      "ko": "기사님",
+      "rom": "gisanim",
+      "meaning": {
+        "ru": "водитель (вежливо)",
+        "en": "driver (polite)",
+        "zh": "司机师傅",
+        "uz": "haydovchi (hurmat)",
+        "tg": "ронанда (эҳтиромӣ)"
+      },
+      "note": {
+        "ru": "기사님, 여기서 세워 주세요 — остановите здесь",
+        "en": "기사님, 여기서 세워 주세요 = driver, please stop here",
+        "zh": "기사님，여기서 세워 주세요＝师傅，这儿停",
+        "uz": "shu yerda toʻxtating",
+        "tg": "ин ҷо истед"
+      }
+    },
+    {
+      "ko": "점원",
+      "rom": "jeomwon",
+      "meaning": {
+        "ru": "продавец",
+        "en": "shop assistant",
+        "zh": "店员",
+        "uz": "sotuvchi",
+        "tg": "фурӯшанда"
+      }
+    },
+    {
+      "ko": "포장",
+      "rom": "pojang",
+      "meaning": {
+        "ru": "упаковка; с собой",
+        "en": "wrapping; takeaway",
+        "zh": "包装；打包",
+        "uz": "oʻrash; olib ketish",
+        "tg": "печондан; бо худ"
+      },
+      "note": {
+        "ru": "포장해 주세요 — заверните / с собой",
+        "en": "포장해 주세요 = wrap it / to take away",
+        "zh": "포장해 주세요＝请包起来／打包",
+        "uz": "oʻrab bering",
+        "tg": "печонед"
+      }
+    },
+    {
+      "ko": "교환",
+      "rom": "gyohwan",
+      "meaning": {
+        "ru": "обмен (товара)",
+        "en": "exchange",
+        "zh": "换货",
+        "uz": "almashtirish",
+        "tg": "иваз"
+      }
+    },
+    {
+      "ko": "환불",
+      "rom": "hwanbul",
+      "meaning": {
+        "ru": "возврат денег",
+        "en": "refund",
+        "zh": "退款",
+        "uz": "pulni qaytarish",
+        "tg": "баргардонидани пул"
+      }
+    },
+    {
+      "ko": "사이즈",
+      "rom": "saijeu",
+      "meaning": {
+        "ru": "размер",
+        "en": "size",
+        "zh": "尺码",
+        "uz": "oʻlcham",
+        "tg": "андоза"
+      }
+    },
+    {
+      "ko": "별말씀을요",
+      "rom": "byeolmalsseumeuryo",
+      "meaning": {
+        "ru": "не за что (вежливо)",
+        "en": "don’t mention it",
+        "zh": "哪里哪里，不客气",
+        "uz": "arzimaydi",
+        "tg": "қобили шукр нест"
+      }
+    },
+    {
+      "ko": "물론",
+      "rom": "mullon",
+      "meaning": {
+        "ru": "конечно",
+        "en": "of course",
+        "zh": "当然",
+        "uz": "albatta",
+        "tg": "албатта"
+      },
+      "note": {
+        "ru": "물론이죠 — конечно!",
+        "en": "물론이죠 = of course!",
+        "zh": "물론이죠＝当然了！",
+        "uz": "albatta!",
+        "tg": "албатта!"
+      }
+    },
+    {
+      "ko": "상관없다",
+      "rom": "sanggwaneopda",
+      "meaning": {
+        "ru": "неважно, всё равно",
+        "en": "it doesn’t matter",
+        "zh": "无所谓",
+        "uz": "farqi yoʻq",
+        "tg": "фарқ надорад"
+      },
+      "note": {
+        "ru": "아무거나 상관없어요 — что угодно, всё равно",
+        "en": "아무거나 상관없어요 = anything’s fine",
+        "zh": "아무거나 상관없어요＝什么都行",
+        "uz": "farqi yoʻq",
+        "tg": "фарқ надорад"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. Ответные реплики — пары",
+          "en": "1. Set replies — pairs",
+          "zh": "1. 应答语——成对出现",
+          "uz": "1. Javob iboralari — juftlar",
+          "tg": "1. Ҷавобҳо — ҷуфтҳо"
+        },
+        "body": {
+          "ru": "На TOPIK часто спрашивают: «что ответит второй человек?» Запомните пары. 감사합니다 / 고맙습니다 → 별말씀을요, 아니에요 «не за что». 미안합니다 / 죄송합니다 → 괜찮아요 «ничего». 축하해요 → 고마워요, 감사합니다. 처음 뵙겠습니다 → 반갑습니다. 수고하셨습니다 «спасибо за работу» → 수고하셨습니다 тоже. 잘 먹겠습니다 (перед едой) → 맛있게 드세요.",
+          "en": "TOPIK often asks “what will the second speaker say?” Learn the pairs. 감사합니다 / 고맙습니다 → 별말씀을요, 아니에요 “don’t mention it”. 미안합니다 / 죄송합니다 → 괜찮아요 “that’s OK”. 축하해요 → 고마워요, 감사합니다. 처음 뵙겠습니다 → 반갑습니다. 수고하셨습니다 “thanks for your hard work” → 수고하셨습니다 back. 잘 먹겠습니다 (before eating) → 맛있게 드세요.",
+          "zh": "TOPIK常考“第二个人会怎么回答？”记住这些成对的说法。감사합니다／고맙습니다 → 별말씀을요、아니에요“不客气”。미안합니다／죄송합니다 → 괜찮아요“没关系”。축하해요 → 고마워요、감사합니다。처음 뵙겠습니다 → 반갑습니다。수고하셨습니다“辛苦了” → 也说 수고하셨습니다。잘 먹겠습니다（饭前） → 맛있게 드세요。",
+          "uz": "Juftlar: 감사합니다 → 별말씀을요; 죄송합니다 → 괜찮아요; 축하해요 → 고마워요; 잘 먹겠습니다 → 맛있게 드세요.",
+          "tg": "Ҷуфтҳо: 감사합니다 → 별말씀을요; 죄송합니다 → 괜찮아요; 축하해요 → 고마워요; 잘 먹겠습니다 → 맛있게 드세요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. Реакции: 그래요? 그렇군요, 그럼요",
+          "en": "2. Reactions: 그래요? 그렇군요, 그럼요",
+          "zh": "2. 回应：그래요? 그렇군요、그럼요",
+          "uz": "2. Munosabat: 그래요? 그렇군요, 그럼요",
+          "tg": "2. Вокуниш: 그래요? 그렇군요, 그럼요"
+        },
+        "body": {
+          "ru": "Короткие реакции показывают, что вы слушаете. 그래요? / 정말요? — «правда?» (удивление); 그렇군요 / 아, 그래요 — «вот как, понятно»; 그럼요 / 물론이죠 — «конечно»; 글쎄요 — «ну, не знаю» (сомнение); 맞아요 — «точно»; 저도요 — «я тоже». На TOPIK неверный вариант часто звучит неуместно: на «спасибо» нельзя ответить 그렇군요.",
+          "en": "Short reactions show you’re listening. 그래요? / 정말요? = “really?” (surprise); 그렇군요 / 아, 그래요 = “I see”; 그럼요 / 물론이죠 = “of course”; 글쎄요 = “hmm, I’m not sure”; 맞아요 = “exactly”; 저도요 = “me too”. On TOPIK the wrong option often just doesn’t fit: you can’t answer “thank you” with 그렇군요.",
+          "zh": "简短的回应表示你在听。그래요?／정말요?＝“是吗？真的？”（惊讶）；그렇군요／아，그래요＝“原来如此”；그럼요／물론이죠＝“当然”；글쎄요＝“嗯，不好说”（犹豫）；맞아요＝“对”；저도요＝“我也是”。TOPIK里错误选项往往是不合适的回应：别人说“谢谢”不能回答 그렇군요。",
+          "uz": "그래요? — rostdanmi?; 그렇군요 — tushunarli; 그럼요 — albatta; 글쎄요 — bilmadim; 저도요 — men ham.",
+          "tg": "그래요? — ростӣ?; 그렇군요 — фаҳмо; 그럼요 — албатта; 글쎄요 — намедонам; 저도요 — ман ҳам."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -아/어 드릴까요? — Вам…? (предложение услуги)",
+          "en": "3. -아/어 드릴까요? — shall I … for you?",
+          "zh": "3. -아/어 드릴까요? —— 要我帮您……吗？",
+          "uz": "3. -아/어 드릴까요? — …ib beraymi?",
+          "tg": "3. -아/어 드릴까요? — … карда диҳам?"
+        },
+        "body": {
+          "ru": "Продавцы, медсёстры и администраторы постоянно предлагают услугу: -아/어 드릴까요? «сделать для вас?». 포장해 드릴까요? — вам упаковать?; 영수증 드릴까요? — чек нужен?; 확인해 드릴게요 — сейчас проверю для вас. Ответ: 네, 해 주세요 / 아니요, 괜찮아요. Это вежливая пара к -아/어 주세요 (урок 8): 드리다 — вежливое «давать».",
+          "en": "Shop staff, nurses and receptionists constantly offer services: -아/어 드릴까요? “shall I … for you?”. 포장해 드릴까요? = shall I wrap it?; 영수증 드릴까요? = do you want a receipt?; 확인해 드릴게요 = let me check for you. Answer: 네, 해 주세요 / 아니요, 괜찮아요. It pairs with -아/어 주세요 (lesson 8): 드리다 is the polite “give”.",
+          "zh": "店员、护士、前台经常主动提供服务：-아/어 드릴까요?“要我帮您……吗？”：포장해 드릴까요?＝要包起来吗？；영수증 드릴까요?＝要小票吗？；확인해 드릴게요＝我帮您确认一下。回答：네，해 주세요／아니요，괜찮아요。这是 -아/어 주세요（第8课）的敬语搭档：드리다 是“给”的敬语。",
+          "uz": "-아/어 드릴까요? — xizmat taklifi: 포장해 드릴까요? Javob: 네, 해 주세요 / 아니요, 괜찮아요.",
+          "tg": "-아/어 드릴까요? — пешниҳоди хизмат: 포장해 드릴까요? Ҷавоб: 네, 해 주세요 / 아니요, 괜찮아요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. Где мы? Ключевые слова",
+          "en": "4. Where are we? Keywords",
+          "zh": "4. 在哪儿？关键词",
+          "uz": "4. Qayerdamiz? Kalit soʻzlar",
+          "tg": "4. Мо куҷоем? Калимаҳои калидӣ"
+        },
+        "body": {
+          "ru": "В заданиях «где идёт разговор?» место почти никогда не называют. Ищите 2–3 ключевых слова. 우표, 택배, 무게, 봉투 → 우체국. 처방전, 하루에 세 번, 식후 → 약국. 어디가 아프세요?, 접수, 진료 → 병원. 기사님, 세워 주세요, 내릴게요 → 택시. 사이즈, 교환, 환불, 입어 봐도 돼요? → 옷 가게. 체크인, 예약, 방 → 호텔. 대출, 반납 → 도서관.",
+          "en": "In “where is this conversation?” questions, the place is almost never named. Listen for 2–3 keywords. 우표, 택배, 무게, 봉투 → 우체국. 처방전, 하루에 세 번, 식후 → 약국. 어디가 아프세요?, 접수, 진료 → 병원. 기사님, 세워 주세요, 내릴게요 → 택시. 사이즈, 교환, 환불, 입어 봐도 돼요? → 옷 가게. 체크인, 예약, 방 → 호텔. 대출, 반납 → 도서관.",
+          "zh": "“对话发生在哪里？”这类题几乎不会直接说出地点。抓住2—3个关键词。우표、택배、무게、봉투 → 우체국。처방전、하루에 세 번、식후 → 약국。어디가 아프세요?、접수、진료 → 병원。기사님、세워 주세요、내릴게요 → 택시。사이즈、교환、환불、입어 봐도 돼요? → 옷 가게。체크인、예약、방 → 호텔。대출、반납 → 도서관。",
+          "uz": "Joy aytilmaydi — kalit soʻzlarni tinglang: 우표, 택배 → 우체국; 처방전 → 약국; 기사님 → 택시; 환불 → 옷 가게.",
+          "tg": "Ҷой гуфта намешавад — калимаҳои калидиро гӯш кунед: 우표, 택배 → 우체국; 처방전 → 약국; 기사님 → 택시; 환불 → 옷 가게."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "감사합니다 → 별말씀을요 / 아니에요",
+          "examples": "도와주셔서 감사합니다. — 별말씀을요.",
+          "label": {
+            "ru": "спасибо → не за что",
+            "en": "thanks → don’t mention it",
+            "zh": "谢谢 → 不客气",
+            "uz": "rahmat → arzimaydi",
+            "tg": "ташаккур → қобили шукр нест"
+          }
+        },
+        {
+          "form": "죄송합니다 → 괜찮아요",
+          "examples": "늦어서 죄송합니다. — 괜찮아요.",
+          "label": {
+            "ru": "извините → ничего",
+            "en": "sorry → that’s OK",
+            "zh": "对不起 → 没关系",
+            "uz": "kechirasiz → hechqisi yoʻq",
+            "tg": "бубахшед → ҳеҷ гап не"
+          }
+        },
+        {
+          "form": "잘 먹겠습니다 → 맛있게 드세요",
+          "examples": "잘 먹겠습니다! — 맛있게 드세요.",
+          "label": {
+            "ru": "перед едой",
+            "en": "before a meal",
+            "zh": "饭前",
+            "uz": "ovqatdan oldin",
+            "tg": "пеш аз хӯрок"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "그래요? · 정말요?",
+          "examples": "내일 시험이래요. — 정말요?",
+          "label": {
+            "ru": "удивление",
+            "en": "surprise",
+            "zh": "惊讶",
+            "uz": "hayrat",
+            "tg": "ҳайрат"
+          }
+        },
+        {
+          "form": "그렇군요 · 그럼요 · 물론이죠",
+          "examples": "같이 갈래요? — 그럼요!",
+          "label": {
+            "ru": "понял / конечно",
+            "en": "I see / of course",
+            "zh": "明白／当然",
+            "uz": "tushundim / albatta",
+            "tg": "фаҳмидам / албатта"
+          }
+        },
+        {
+          "form": "글쎄요",
+          "examples": "내일 비가 올까요? — 글쎄요.",
+          "label": {
+            "ru": "сомнение",
+            "en": "doubt",
+            "zh": "犹豫",
+            "uz": "shubha",
+            "tg": "шубҳа"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-아/어 드릴까요?",
+          "examples": "포장해 드릴까요? · 도와 드릴까요?",
+          "label": {
+            "ru": "предложение",
+            "en": "offer",
+            "zh": "主动提供",
+            "uz": "taklif",
+            "tg": "пешниҳод"
+          }
+        },
+        {
+          "form": "네, V-아/어 주세요 · 아니요, 괜찮아요",
+          "examples": "네, 포장해 주세요.",
+          "label": {
+            "ru": "ответ",
+            "en": "reply",
+            "zh": "回答",
+            "uz": "javob",
+            "tg": "ҷавоб"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "우표 · 택배 · 무게 → 우체국",
+          "examples": "무게 좀 확인할게요.",
+          "label": {
+            "ru": "почта",
+            "en": "post office",
+            "zh": "邮局",
+            "uz": "pochta",
+            "tg": "почта"
+          }
+        },
+        {
+          "form": "처방전 · 식후 → 약국 · 진료 → 병원",
+          "examples": "처방전 주시겠어요?",
+          "label": {
+            "ru": "аптека / больница",
+            "en": "pharmacy / clinic",
+            "zh": "药店／医院",
+            "uz": "dorixona / shifoxona",
+            "tg": "дорухона / беморхона"
+          }
+        },
+        {
+          "form": "기사님 → 택시 · 사이즈, 환불 → 가게",
+          "examples": "기사님, 여기서 세워 주세요.",
+          "label": {
+            "ru": "такси / магазин",
+            "en": "taxi / shop",
+            "zh": "出租车／商店",
+            "uz": "taksi / doʻkon",
+            "tg": "такси / мағоза"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "도와주셔서 정말 감사합니다. — 별말씀을요.",
+        "rom": "Dowajusyeoseo jeongmal gamsahamnida. — byeolmalsseumeuryo.",
+        "tr": {
+          "ru": "Большое спасибо за помощь. — Не за что.",
+          "en": "Thank you so much for your help. — Don’t mention it.",
+          "zh": "非常感谢您的帮助。——哪里哪里。",
+          "uz": "Yordamingiz uchun katta rahmat. — Arzimaydi.",
+          "tg": "Барои кӯмак ташаккури зиёд. — Қобили шукр нест."
+        }
+      },
+      {
+        "ko": "회의에 늦어서 죄송합니다. — 괜찮아요. 앉으세요.",
+        "rom": "Hoeuie neujeoseo joesonghamnida. — gwaenchanayo. Anjeuseyo.",
+        "tr": {
+          "ru": "Простите, что опоздал на совещание. — Ничего. Садитесь.",
+          "en": "Sorry I’m late for the meeting. — That’s OK. Have a seat.",
+          "zh": "开会迟到了，对不起。——没关系，请坐。",
+          "uz": "Yigʻilishga kechikkanim uchun kechirasiz. — Hechqisi yoʻq. Oʻtiring.",
+          "tg": "Барои дер омадан ба ҷаласа бубахшед. — Ҳеҷ гап не. Шинед."
+        }
+      },
+      {
+        "ko": "선물이에요? 포장해 드릴까요? — 네, 예쁘게 포장해 주세요.",
+        "rom": "Seonmurieyo? Pojanghae deurilkkayo? — ne, yeppeuge pojanghae juseyo.",
+        "tr": {
+          "ru": "Это подарок? Вам упаковать? — Да, упакуйте, пожалуйста, красиво.",
+          "en": "Is it a gift? Shall I wrap it? — Yes, please wrap it nicely.",
+          "zh": "是礼物吗？给您包起来吗？——好，请包得漂亮点。",
+          "uz": "Sovgʻami? Oʻrab beraymi? — Ha, chiroyli oʻrab bering.",
+          "tg": "Тӯҳфа аст? Печонда диҳам? — Ҳа, зебо печонед."
+        }
+      },
+      {
+        "ko": "이 옷이 좀 작은데 큰 사이즈로 교환할 수 있어요?",
+        "rom": "I osi jom jageunde keun saijeuro gyohwanhal su isseoyo?",
+        "tr": {
+          "ru": "Эта вещь маловата, можно обменять на размер больше?",
+          "en": "This is a bit small — can I exchange it for a bigger size?",
+          "zh": "这件衣服有点小，能换大一号的吗？",
+          "uz": "Bu kiyim kichik, kattaroq oʻlchamga almashtirsa boʻladimi?",
+          "tg": "Ин либос хурд аст, ба андозаи калонтар иваз кардан мумкин?"
+        }
+      },
+      {
+        "ko": "이 약은 하루에 세 번, 식후 30분에 드세요.",
+        "rom": "I yageun harue se beon, siku 30bune deuseyo.",
+        "tr": {
+          "ru": "Это лекарство принимайте три раза в день, через 30 минут после еды.",
+          "en": "Take this medicine three times a day, 30 minutes after meals.",
+          "zh": "这个药一天三次，饭后30分钟吃。",
+          "uz": "Bu dorini kuniga uch marta, ovqatdan 30 daqiqa keyin iching.",
+          "tg": "Ин доруро рӯзе се бор, 30 дақиқа баъди хӯрок нӯшед."
+        },
+        "note": {
+          "ru": "식후 — после еды",
+          "en": "식후 = after meals",
+          "zh": "식후＝饭后",
+          "uz": "ovqatdan keyin",
+          "tg": "баъди хӯрок"
+        }
+      },
+      {
+        "ko": "기사님, 저 앞 횡단보도에서 세워 주세요.",
+        "rom": "Gisanim, jeo ap hoengdanbodoeseo sewo juseyo.",
+        "tr": {
+          "ru": "Водитель, остановите, пожалуйста, у того перехода впереди.",
+          "en": "Driver, please stop at the crossing just ahead.",
+          "zh": "师傅，前面人行横道那儿停一下。",
+          "uz": "Haydovchi, oldindagi piyodalar oʻtish joyida toʻxtating.",
+          "tg": "Ронанда, дар гузаргоҳи пеш истед."
+        },
+        "note": {
+          "ru": "횡단보도 — пешеходный переход",
+          "en": "횡단보도 = pedestrian crossing",
+          "zh": "횡단보도＝人行横道",
+          "uz": "piyodalar oʻtish joyi",
+          "tg": "гузаргоҳи пиёдагард"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "생일 축하해요! — __.",
+        "options": [
+          "고마워요",
+          "그렇군요"
+        ],
+        "answer": "고마워요",
+        "why": {
+          "ru": "на поздравление → 고마워요",
+          "en": "to congratulations → 고마워요",
+          "zh": "对祝贺 → 고마워요",
+          "uz": "→ 고마워요",
+          "tg": "→ 고마워요"
+        }
+      },
+      {
+        "question": "기다리게 해서 미안해요. — __.",
+        "options": [
+          "괜찮아요",
+          "별말씀을요"
+        ],
+        "answer": "괜찮아요",
+        "why": {
+          "ru": "на извинение → 괜찮아요",
+          "en": "to an apology → 괜찮아요",
+          "zh": "对道歉 → 괜찮아요",
+          "uz": "→ 괜찮아요",
+          "tg": "→ 괜찮아요"
+        }
+      },
+      {
+        "question": "내일 같이 도서관에 갈래요? — __, 좋아요!",
+        "options": [
+          "글쎄요",
+          "그럼요"
+        ],
+        "answer": "그럼요",
+        "why": {
+          "ru": "согласие → 그럼요",
+          "en": "agreement → 그럼요",
+          "zh": "同意 → 그럼요",
+          "uz": "→ 그럼요",
+          "tg": "→ 그럼요"
+        }
+      },
+      {
+        "question": "무거워 보이네요. 가방 좀 들어 __?",
+        "options": [
+          "주세요까요",
+          "드릴까요"
+        ],
+        "answer": "드릴까요",
+        "why": {
+          "ru": "предложение помощи → -아/어 드릴까요?",
+          "en": "offering help → -아/어 드릴까요?",
+          "zh": "主动帮忙 → -아/어 드릴까요?",
+          "uz": "→ 들어 드릴까요",
+          "tg": "→ 들어 드릴까요"
+        }
+      },
+      {
+        "question": "영수증 __? — 아니요, 괜찮아요.",
+        "options": [
+          "받을까요",
+          "드릴까요"
+        ],
+        "answer": "드릴까요",
+        "why": {
+          "ru": "продавец предлагает → 드릴까요?",
+          "en": "the clerk offers → 드릴까요?",
+          "zh": "店员主动提供 → 드릴까요?",
+          "uz": "→ 드릴까요",
+          "tg": "→ 드릴까요"
+        }
+      },
+      {
+        "question": "\"이 소포 무게 좀 확인할게요.\" — 어디예요? __",
+        "options": [
+          "약국",
+          "우체국"
+        ],
+        "answer": "우체국",
+        "why": {
+          "ru": "소포, 무게 → почта",
+          "en": "소포, 무게 → post office",
+          "zh": "소포、무게 → 邮局",
+          "uz": "→ 우체국",
+          "tg": "→ 우체국"
+        }
+      },
+      {
+        "question": "\"처방전 주시겠어요? 하루에 두 번 드세요.\" — 어디예요? __",
+        "options": [
+          "약국",
+          "은행"
+        ],
+        "answer": "약국",
+        "why": {
+          "ru": "처방전 → аптека",
+          "en": "처방전 → pharmacy",
+          "zh": "처방전 → 药店",
+          "uz": "→ 약국",
+          "tg": "→ 약국"
+        }
+      },
+      {
+        "question": "\"어제 산 바지인데 환불돼요?\" — 어디예요? __",
+        "options": [
+          "옷 가게",
+          "도서관"
+        ],
+        "answer": "옷 가게",
+        "why": {
+          "ru": "환불, 바지 → магазин одежды",
+          "en": "환불, 바지 → clothes shop",
+          "zh": "환불、바지 → 服装店",
+          "uz": "→ 옷 가게",
+          "tg": "→ 옷 가게"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "[1] 가: 어서 오세요. 어디로 모실까요? 나: 서울역으로 가 주세요.",
+      "rom": "[1] ga: eoseo oseyo. Eodiro mosilkkayo? Na: Seoulyeogeuro ga juseyo.",
+      "tr": {
+        "ru": "[1] А: Здравствуйте. Куда едем? Б: На вокзал Сеул, пожалуйста. (такси)",
+        "en": "[1] A: Hello. Where to? B: Seoul Station, please. (taxi)",
+        "zh": "[1] 甲：您好，去哪儿？乙：请去首尔站。（出租车）",
+        "uz": "[1] A: Xush kelibsiz. Qayerga? B: Seul vokzaliga. (taksi)",
+        "tg": "[1] А: Хуш омадед. Ба куҷо? Б: Ба вокзали Сеул. (такси)"
+      },
+      "note": {
+        "ru": "모시다 — везти (вежливо); 가/나 — А/Б в заданиях TOPIK",
+        "en": "모시다 = to take someone (polite); 가/나 = A/B in TOPIK tasks",
+        "zh": "모시다＝送（敬语）；가/나＝TOPIK题里的甲/乙",
+        "uz": "olib bormoq (hurmat)",
+        "tg": "бурдан (эҳтиромӣ)"
+      }
+    },
+    {
+      "ko": "[2] 가: 이거 중국으로 보내려고 하는데요. 나: 무게를 확인해 드릴게요. 안에 뭐가 들어 있어요?",
+      "rom": "[2] ga: igeo Junggukeuro bonaeryeogo haneundeyo. Na: mugereul hwaginhae deurilgeyo. Ane mwoga deureo isseoyo?",
+      "tr": {
+        "ru": "[2] А: Хочу отправить это в Китай. Б: Сейчас проверю вес. Что внутри? (почта)",
+        "en": "[2] A: I’d like to send this to China. B: Let me check the weight. What’s inside? (post office)",
+        "zh": "[2] 甲：我想把这个寄到中国。乙：我帮您称一下重量。里面装的是什么？（邮局）",
+        "uz": "[2] A: Buni Xitoyga yubormoqchiman. B: Ogʻirligini tekshiraman. Ichida nima bor? (pochta)",
+        "tg": "[2] А: Инро ба Чин фиристодан мехоҳам. Б: Вазнашро месанҷам. Дарун чист? (почта)"
+      }
+    },
+    {
+      "ko": "[3] 가: 어디가 불편해서 오셨어요? 나: 어제부터 목이 아프고 열이 나요.",
+      "rom": "[3] ga: eodiga bulpyeonhaeseo osyeosseoyo? Na: eojebuteo mogi apeugo yeori nayo.",
+      "tr": {
+        "ru": "[3] А: На что жалуетесь? Б: Со вчерашнего дня болит горло и температура. (больница)",
+        "en": "[3] A: What seems to be the problem? B: Since yesterday I’ve had a sore throat and a fever. (clinic)",
+        "zh": "[3] 甲：您哪里不舒服？乙：从昨天开始嗓子疼，还发烧。（医院）",
+        "uz": "[3] A: Nima bezovta qilyapti? B: Kechadan beri tomogʻim ogʻriydi, isitmam bor. (shifoxona)",
+        "tg": "[3] А: Чӣ шикоят доред? Б: Аз дирӯз гулӯям дард мекунад ва таб дорам. (беморхона)"
+      },
+      "note": {
+        "ru": "불편하다 — неудобно; беспокоит",
+        "en": "불편하다 = to be uncomfortable; to bother",
+        "zh": "불편하다＝不舒服",
+        "uz": "bezovta qilmoq",
+        "tg": "нороҳат кардан"
+      }
+    },
+    {
+      "ko": "[4] 가: 이 신발 다른 사이즈도 있어요? 나: 네, 잠깐만요. 신어 보세요.",
+      "rom": "[4] ga: i sinbal dareun saijeudo isseoyo? Na: ne, jamkkanmanyo. Sineo boseyo.",
+      "tr": {
+        "ru": "[4] А: У этих туфель есть другой размер? Б: Да, минутку. Примерьте. (обувной магазин)",
+        "en": "[4] A: Do these shoes come in another size? B: Yes, just a moment. Try them on. (shoe shop)",
+        "zh": "[4] 甲：这双鞋有别的尺码吗？乙：有，请稍等。您试试。（鞋店）",
+        "uz": "[4] A: Bu poyabzalning boshqa oʻlchami bormi? B: Ha, bir daqiqa. Kiyib koʻring. (poyabzal doʻkoni)",
+        "tg": "[4] А: Ин пойафзол андозаи дигар дорад? Б: Ҳа, як дақиқа. Пӯшида бинед. (мағозаи пойафзол)"
+      },
+      "note": {
+        "ru": "신다 — надевать (обувь)",
+        "en": "신다 = to put on (shoes)",
+        "zh": "신다＝穿（鞋）",
+        "uz": "kiymoq (poyabzal)",
+        "tg": "пӯшидан (пойафзол)"
+      }
+    },
+    {
+      "ko": "[5] 가: 예약하신 분 성함이 어떻게 되세요? 나: 리웨이입니다. 2박 예약했어요.",
+      "rom": "[5] ga: yeyakasin bun seonghami eotteoke doeseyo? Na: Riweiimnida. 2bak yeyakaesseoyo.",
+      "tr": {
+        "ru": "[5] А: На чьё имя бронь? Б: Ли Вэй. Я бронировал на две ночи. (гостиница)",
+        "en": "[5] A: What name is the booking under? B: Li Wei. I booked two nights. (hotel)",
+        "zh": "[5] 甲：请问预约人的姓名是？乙：李伟。我订了两晚。（酒店）",
+        "uz": "[5] A: Bron kimning nomiga? B: Li Vey. Ikki kechaga bron qilganman. (mehmonxona)",
+        "tg": "[5] А: Фармоиш ба номи кӣ? Б: Ли Вей. Ду шаб фармоиш додам. (меҳмонхона)"
+      },
+      "note": {
+        "ru": "성함 — имя (вежливо)",
+        "en": "성함 = name (polite)",
+        "zh": "성함＝姓名（敬语）",
+        "uz": "ism (hurmat)",
+        "tg": "ном (эҳтиромӣ)"
+      }
+    },
+    {
+      "ko": "[6] 가: 이 책 언제까지 반납해야 돼요? 나: 다음 주 화요일까지요. 늦지 마세요.",
+      "rom": "[6] ga: i chaek eonjekkaji bannaphaeya dwaeyo? Na: daeum ju hwayoilkkajiyo. Neutji maseyo.",
+      "tr": {
+        "ru": "[6] А: До какого числа нужно вернуть эту книгу? Б: До следующего вторника. Не опаздывайте. (библиотека)",
+        "en": "[6] A: When do I need to return this book? B: By next Tuesday. Don’t be late. (library)",
+        "zh": "[6] 甲：这本书什么时候之前要还？乙：下周二之前。别过期。（图书馆）",
+        "uz": "[6] A: Bu kitobni qachongacha qaytarish kerak? B: Keyingi seshanbagacha. (kutubxona)",
+        "tg": "[6] А: Ин китобро то кай баргардонам? Б: То сешанбеи оянда. (китобхона)"
+      }
+    },
+    {
+      "ko": "장소를 말하지 않아도 단어를 잘 들으면 어디인지 알 수 있다. 이것이 듣기의 비밀이다.",
+      "rom": "Jangsoreul malhaji anado daneoreul jal deureumyeon eodiinji al su itda. Igeosi deutgiui bimirida.",
+      "tr": {
+        "ru": "Даже если место не называют, по словам можно понять, где это. В этом и секрет аудирования.",
+        "en": "Even if the place isn’t named, you can tell where it is by listening to the words. That’s the secret of listening.",
+        "zh": "即使不说地点，仔细听单词也能知道是哪儿。这就是听力的秘诀。",
+        "uz": "Joy aytilmasa ham, soʻzlarni yaxshi tinglasangiz, qayerligini bilasiz. Tinglashning siri shu.",
+        "tg": "Агар ҷой гуфта нашавад ҳам, калимаҳоро хуб гӯш кунед, мефаҳмед. Сирри шунидан ҳамин."
+      },
+      "note": {
+        "ru": "вывод Минджуна в стиле -다",
+        "en": "Minjun’s conclusion in the -다 style",
+        "zh": "民俊用 -다 体写的总结",
+        "uz": "-다 uslubidagi xulosa",
+        "tg": "хулоса бо услуби -다"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "자, 리웨이 씨. 듣기 연습을 해 봐요. 제가 말하면 어디인지 맞혀 보세요.",
+        "rom": "Ja, Riwei ssi. Deutgi yeonseubeul hae bwayo. Jega malhamyeon eodiinji mathyeo boseyo.",
+        "tr": {
+          "ru": "Итак, Ли Вэй. Давайте потренируем аудирование. Я говорю — вы угадываете, где я.",
+          "en": "Right, Li Wei. Let’s practise listening. I’ll say something, and you guess where I am.",
+          "zh": "来，李伟。我们练练听力。我说一句，你猜猜是在哪儿。",
+          "uz": "Xoʻsh, Li Vey. Tinglashni mashq qilaylik. Men gapiraman, siz joyni topasiz.",
+          "tg": "Хуб, Ли Вей. Шуниданро машқ кунем. Ман мегӯям, шумо ҷойро ёбед."
+        },
+        "note": {
+          "ru": "맞히다 — угадать",
+          "en": "맞히다 = to guess right",
+          "zh": "맞히다＝猜中",
+          "uz": "topmoq",
+          "tg": "ёфтан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 시작하세요!",
+        "rom": "Joayo. Sijakaseyo!",
+        "tr": {
+          "ru": "Давайте. Начинайте!",
+          "en": "OK. Go ahead!",
+          "zh": "好，开始吧！",
+          "uz": "Mayli. Boshlang!",
+          "tg": "Хуб. Сар кунед!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "\"손님, 이 약은 식후에 드시고, 졸리면 운전하지 마세요.\"",
+        "rom": "\"sonnim, i yageun sikue deusigo, jollimyeon unjeonhaji maseyo.\"",
+        "tr": {
+          "ru": "«Этот препарат принимайте после еды, а если будет клонить в сон — не садитесь за руль».",
+          "en": "“Take this after meals, and if you feel drowsy, don’t drive.”",
+          "zh": "“这个药饭后吃，如果犯困就别开车。”",
+          "uz": "«Bu dorini ovqatdan keyin iching, uyqungiz kelsa, mashina haydamang».",
+          "tg": "«Ин доруро баъди хӯрок нӯшед, агар хобатон ояд, мошин наронед»."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "식후, 약… 약국이죠?",
+        "rom": "Siku, yak… yakgugijyo?",
+        "tr": {
+          "ru": "После еды, лекарство… Аптека, да?",
+          "en": "After meals, medicine… The pharmacy, right?",
+          "zh": "饭后，药……是药店吧？",
+          "uz": "Ovqatdan keyin, dori… Dorixona-a?",
+          "tg": "Баъди хӯрок, дору… Дорухона, ҳа?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "맞아요! 다음이요. \"손님, 여기서 내리시면 돼요? 카드로 계산하실 거죠?\"",
+        "rom": "Majayo! Daeumiyo. \"sonnim, yeogiseo naerisimyeon dwaeyo? Kadeuro gyesanhasil geojyo?\"",
+        "tr": {
+          "ru": "Верно! Следующее. «Вам здесь выходить? Картой будете платить?»",
+          "en": "Right! Next. “Is here OK for you to get out? You’ll pay by card?”",
+          "zh": "对！下一个。“您在这儿下车吗？刷卡吧？”",
+          "uz": "Toʻgʻri! Keyingisi: «Shu yerda tushasizmi? Karta bilan toʻlaysizmi?»",
+          "tg": "Дуруст! Дигар: «Ин ҷо мефуроед? Бо корт пардохт мекунед?»"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 버스는 카드를 먼저 찍으니까… 택시예요!",
+        "rom": "Eum… beoseuneun kadeureul meonjeo jjigeunikka… taeksiyeyo!",
+        "tr": {
+          "ru": "Хм… в автобусе картой платят сразу при входе… Значит, такси!",
+          "en": "Hmm… on a bus you tap your card first… so it’s a taxi!",
+          "zh": "嗯……公交车是上车先刷卡……所以是出租车！",
+          "uz": "Hmm… avtobusda kartani oldin bosiladi… demak, taksi!",
+          "tg": "Ҳм… дар автобус кортро аввал мезананд… пас такси!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "대단해요! 마지막이요. \"이거 어제 샀는데 영수증 있으면 환불돼요?\" 그리고 제가 점원이에요. 뭐라고 대답해요?",
+        "rom": "Daedanhaeyo! Majimagiyo. \"igeo eoje sanneunde yeongsujeung isseumyeon hwanbuldwaeyo?\" geurigo jega jeomwonieyo. Mworago daedaphaeyo?",
+        "tr": {
+          "ru": "Отлично! Последнее. «Купил вчера — если есть чек, можно вернуть деньги?» И я продавец. Что ответите?",
+          "en": "Brilliant! Last one. “I bought this yesterday — can I get a refund with the receipt?” And I’m the shop assistant. What do you say?",
+          "zh": "厉害！最后一个。“这是昨天买的，有小票能退款吗？”我是店员，你怎么回答？",
+          "uz": "Zoʻr! Oxirgisi: «Kecha oldim, chek bilan pulni qaytarsa boʻladimi?» Men sotuvchiman. Nima deysiz?",
+          "tg": "Олӣ! Охирин: «Дирӯз харидам, бо чек пулро баргардондан мумкин?» Ман фурӯшанда. Чӣ мегӯед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "\"네, 물론이죠. 확인해 드릴게요. 카드 좀 주시겠어요?\"",
+        "rom": "\"ne, mullonijyo. Hwaginhae deurilgeyo. Kadeu jom jusigesseoyo?\"",
+        "tr": {
+          "ru": "«Да, конечно. Сейчас проверю. Дадите вашу карту?»",
+          "en": "“Yes, of course. Let me check that for you. Could I have your card?”",
+          "zh": "“好的，当然可以。我帮您确认一下。能给我您的卡吗？”",
+          "uz": "«Ha, albatta. Tekshirib beraman. Kartangizni berasizmi?»",
+          "tg": "«Ҳа, албатта. Месанҷам. Кортатонро медиҳед?»"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "완벽해요! 리웨이 씨는 TOPIK 1 합격할 것 같아요.",
+        "rom": "Wanbyeokaeyo! Riwei ssineun TOPIK 1 hapgyeokal geot gatayo.",
+        "tr": {
+          "ru": "Идеально! Думаю, TOPIK 1 вы сдадите.",
+          "en": "Perfect! I think you’ll pass TOPIK 1.",
+          "zh": "完美！我觉得你能通过TOPIK 1。",
+          "uz": "Mukammal! TOPIK 1dan oʻtasiz shekilli.",
+          "tg": "Комил! Гӯё TOPIK 1-ро месупоред."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "잘 먹겠습니다!",
+    "fact": {
+      "ru": "Корейский полон «формул»: перед едой говорят 잘 먹겠습니다 («хорошо поем»), после — 잘 먹었습니다; уходящему с работы — 수고하셨습니다 («вы потрудились»); в магазине на входе слышите 어서 오세요, на выходе — 안녕히 가세요. На TOPIK I в части 듣기 первые задания как раз проверяют, знаете ли вы, что ответить на такие фразы.",
+      "en": "Korean is full of set phrases: before eating you say 잘 먹겠습니다 (“I’ll eat well”), afterwards 잘 먹었습니다; to someone leaving work, 수고하셨습니다 (“you’ve worked hard”); in a shop you hear 어서 오세요 on the way in and 안녕히 가세요 on the way out. The first TOPIK I 듣기 questions test exactly whether you know how to reply to phrases like these.",
+      "zh": "韩语里有很多“固定说法”：饭前说 잘 먹겠습니다（我要开动了），饭后说 잘 먹었습니다；对下班的人说 수고하셨습니다（辛苦了）；进商店听到 어서 오세요，出来听到 안녕히 가세요。TOPIK I 听力的前几道题考的正是怎么回应这些话。",
+      "uz": "Koreys tilida tayyor iboralar koʻp: 잘 먹겠습니다, 수고하셨습니다, 어서 오세요. TOPIK I tinglash qismining birinchi savollari aynan shularga javobni tekshiradi.",
+      "tg": "Дар кореягӣ ибораҳои тайёр зиёданд: 잘 먹겠습니다, 수고하셨습니다, 어서 오세요. Саволҳои аввали шунидани TOPIK I маҳз ҷавоб ба инҳоро месанҷанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Придумайте короткую сценку «где это?» для друга. Шаблоны: 가: {action}-아/어 드릴까요? 나: 네, … 주세요 — 가: 포장해 드릴까요? 나: 네, 포장해 주세요; 가: 감사합니다. 나: 별말씀을요; ключевые слова места: {place} — 우표, 택배 → 우체국.",
+      "en": "Make up a short “where is this?” scene for a friend. Patterns: 가: {action}-아/어 드릴까요? 나: 네, … 주세요 — 가: 포장해 드릴까요? 나: 네, 포장해 주세요; 가: 감사합니다. 나: 별말씀을요; place keywords: {place} — 우표, 택배 → 우체국.",
+      "zh": "给朋友编一个“这是在哪儿？”的小对话。句型：가：{action}-아/어 드릴까요? 나：네，… 주세요 —— 가：포장해 드릴까요? 나：네，포장해 주세요；가：감사합니다. 나：별말씀을요；场所关键词：{place} —— 우표、택배 → 우체국。",
+      "uz": "Doʻstingiz uchun «qayerda?» sahnasini tuzing: {action}-아/어 드릴까요?; 감사합니다 — 별말씀을요; kalit soʻzlar → {place}.",
+      "tg": "Барои дӯстатон саҳнаи «дар куҷо?» созед: {action}-아/어 드릴까요?; 감사합니다 — 별말씀을요; калимаҳои калидӣ → {place}."
+    },
+    "summary": [
+      {
+        "ru": "감사합니다 → 별말씀을요; 죄송합니다 → 괜찮아요",
+        "en": "감사합니다 → 별말씀을요; 죄송합니다 → 괜찮아요",
+        "zh": "감사합니다 → 별말씀을요；죄송합니다 → 괜찮아요",
+        "uz": "감사합니다 → 별말씀을요",
+        "tg": "감사합니다 → 별말씀을요"
+      },
+      {
+        "ru": "그래요? · 그렇군요 · 그럼요 · 글쎄요 — реакции",
+        "en": "그래요? · 그렇군요 · 그럼요 · 글쎄요 — reactions",
+        "zh": "그래요? · 그렇군요 · 그럼요 · 글쎄요 —— 回应",
+        "uz": "그래요? · 그렇군요",
+        "tg": "그래요? · 그렇군요"
+      },
+      {
+        "ru": "-아/어 드릴까요? — Вам …? (услуга)",
+        "en": "-아/어 드릴까요? — shall I … for you?",
+        "zh": "-아/어 드릴까요? —— 要我帮您……吗？",
+        "uz": "-아/어 드릴까요?",
+        "tg": "-아/어 드릴까요?"
+      },
+      {
+        "ru": "место по ключевым словам: 우표 → 우체국, 처방전 → 약국",
+        "en": "place by keywords: 우표 → 우체국, 처방전 → 약국",
+        "zh": "凭关键词判断地点：우표 → 우체국，처방전 → 약국",
+        "uz": "kalit soʻzlar → joy",
+        "tg": "калимаҳои калидӣ → ҷой"
+      }
+    ]
+  }
+}

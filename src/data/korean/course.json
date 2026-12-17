@@ -822,7 +822,7 @@
     {
       "number": 49,
       "hz": "안내문",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Читаем объявления и вывески",
         "en": "Reading signs and notices",
@@ -837,7 +837,7 @@
     {
       "number": 50,
       "hz": "듣기",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Короткие разговоры на слух",
         "en": "Short conversations by ear",
@@ -852,7 +852,7 @@
     {
       "number": 51,
       "hz": "편지",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Письмо и сообщение другу",
         "en": "Letters and messages",
@@ -867,7 +867,7 @@
     {
       "number": 52,
       "hz": "접속사",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Связываем предложения",
         "en": "Linking sentences",
@@ -882,7 +882,7 @@
     {
       "number": 53,
       "hz": "토픽",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "День экзамена TOPIK",
         "en": "TOPIK exam day",
@@ -897,7 +897,7 @@
     {
       "number": 54,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Итоговая выжимка и пробный TOPIK 1",
         "en": "Final review and TOPIK 1 practice test",
