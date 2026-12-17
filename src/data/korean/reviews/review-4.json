@@ -1,0 +1,1400 @@
+{
+  "id": "lesson-24",
+  "slug": "lesson-24",
+  "number": 24,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "복습",
+  "title": {
+    "ru": "Урок 24. Выжимка блока 4",
+    "en": "Lesson 24. Unit 4 review",
+    "zh": "第24课 · 第四单元总复习",
+    "uz": "24-dars. 4-blok xulosasi",
+    "tg": "Дарси 24. Хулосаи блоки 4"
+  },
+  "subtitle": {
+    "ru": "Всё главное из уроков 19–23 на одной странице: слова, грамматика, текст, диалог и итоговый тест на 20 вопросов.",
+    "en": "Everything important from lessons 19–23 on one page: words, grammar, a text, a dialogue and a 20-question final test.",
+    "zh": "第19–23课的重点都在这一页：单词、语法、课文、对话和20道综合测试题。",
+    "uz": "19–23-darslarning eng muhimi bir sahifada: soʻzlar, grammatika, matn, dialog va 20 savollik test.",
+    "tg": "Муҳимтарини дарсҳои 19–23 дар як саҳифа: калимаҳо, грамматика, матн, гуфтугӯ ва тести 20-саволӣ."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Четвёртый отрезок пройден: учёба, правила, причины, работа и банк. Нажмите на урок, чтобы вернуться к нему.",
+      "en": "The fourth leg is done: studying, rules, reasons, work and the bank. Tap a lesson to go back to it.",
+      "zh": "第四段完成了：学习、规则、原因、工作和银行。点击课程可以回去复习。",
+      "uz": "Toʻrtinchi qism tugadi: oʻqish, qoidalar, sabablar, ish, bank.",
+      "tg": "Қисми чорум анҷом ёфт: таҳсил, қоидаҳо, сабабҳо, кор, бонк."
+    },
+    "words": {
+      "ru": "Все слова блока. Сначала вспомните сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Recall each one first, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己回忆，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval eslang, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал ёд кунед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Вся грамматика блока 4 в одной таблице — 20 конструкций. Закройте рукой пример и попробуйте придумать свой.",
+      "en": "All 20 grammar patterns of unit 4 in one table. Cover the example and try to make up your own.",
+      "zh": "第四单元的20个语法一表看完。遮住例句，试着自己造一个。",
+      "uz": "4-blok grammatikasi bitta jadvalda — 20 ta qolip.",
+      "tg": "Грамматикаи блоки 4 дар як ҷадвал — 20 қолиб."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет письмо маме о своей новой жизни — здесь слова и грамматика всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Li Wei writes to his mum about his new life, using words and grammar from all five lessons. Read it aloud from start to finish.",
+      "zh": "李伟给妈妈写信讲自己的新生活，用到了五课的单词和语法。从头到尾大声读一遍。",
+      "uz": "Li Vey oyisiga yangi hayoti haqida yozadi.",
+      "tg": "Ли Вей ба модараш дар бораи ҳаёти нав менависад."
+    },
+    "dlg": {
+      "ru": "Сквозной диалог: у Ли Вэя первая зарплата, и друзья решают, как её потратить. Сыграйте обе роли по очереди.",
+      "en": "A through-dialogue: Li Wei gets his first pay and the friends decide how to spend it. Play both roles in turn.",
+      "zh": "综合对话：李伟拿到了第一份工资，两人商量怎么花。两个角色轮流练。",
+      "uz": "Li Vey birinchi maoshini oldi. Ikkala rolni oʻynang.",
+      "tg": "Ли Вей маоши аввалро гирифт. Ҳарду нақшро бозӣ кунед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам. В конце — разбор ошибок со ссылками на уроки.",
+      "en": "20 questions covering all the lessons. At the end you get a review of your mistakes with links to the lessons.",
+      "zh": "20道题覆盖全部课程。最后会有错题分析和对应课程的链接。",
+      "uz": "Barcha darslar boʻyicha 20 savol. Oxirida xatolar tahlili.",
+      "tg": "20 савол аз ҳамаи дарсҳо. Дар охир таҳлили хатоҳо."
+    },
+    "self": {
+      "ru": "Пять минут честной самопроверки: скажите вслух фразу-образец и отметьте, что получается.",
+      "en": "Five minutes of honest self-check: say the sample phrase aloud and tick what you can do.",
+      "zh": "五分钟自我检查：大声说出示例句，勾选你能做到的。",
+      "uz": "Besh daqiqa oʻzini tekshirish: namunani ovoz chiqarib ayting.",
+      "tg": "Панҷ дақиқа худсанҷӣ: намунаро баланд гӯед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Таблица грамматики",
+      "en": "Grammar table",
+      "zh": "语法总表",
+      "uz": "Grammatika jadvali",
+      "tg": "Ҷадвали грамматика"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "V-아/어야 해요",
+      "meaning": {
+        "ru": "нужно, должен",
+        "en": "have to",
+        "zh": "必须，得",
+        "uz": "kerak",
+        "tg": "бояд"
+      },
+      "example": "내일 일찍 일어나야 해요.",
+      "zh": "",
+      "lesson": 19
+    },
+    {
+      "pattern": "V-(으)면",
+      "meaning": {
+        "ru": "если, когда",
+        "en": "if, when",
+        "zh": "如果",
+        "uz": "agar",
+        "tg": "агар"
+      },
+      "example": "모르면 질문하세요.",
+      "zh": "",
+      "lesson": 19
+    },
+    {
+      "pattern": "르 → ㄹ라 / ㄹ러",
+      "meaning": {
+        "ru": "모르다 → 몰라요",
+        "en": "모르다 → 몰라요",
+        "zh": "모르다 → 몰라요",
+        "uz": "몰라요",
+        "tg": "몰라요"
+      },
+      "example": "지하철이 빨라요.",
+      "zh": "",
+      "lesson": 19
+    },
+    {
+      "pattern": "ㅂ → 우",
+      "meaning": {
+        "ru": "어렵다 → 어려워요, 어려운",
+        "en": "어렵다 → 어려워요, 어려운",
+        "zh": "어렵다 → 어려워요、어려운",
+        "uz": "어려워요",
+        "tg": "어려워요"
+      },
+      "example": "쉬운 단어부터 외워요.",
+      "zh": "",
+      "lesson": 19
+    },
+    {
+      "pattern": "V-아/어도 돼요",
+      "meaning": {
+        "ru": "можно",
+        "en": "may",
+        "zh": "可以",
+        "uz": "mumkin",
+        "tg": "мумкин"
+      },
+      "example": "사진을 찍어도 돼요?",
+      "zh": "",
+      "lesson": 20
+    },
+    {
+      "pattern": "V-(으)면 안 돼요",
+      "meaning": {
+        "ru": "нельзя",
+        "en": "mustn’t",
+        "zh": "不可以",
+        "uz": "mumkin emas",
+        "tg": "мумкин нест"
+      },
+      "example": "여기서 담배를 피우면 안 돼요.",
+      "zh": "",
+      "lesson": 20
+    },
+    {
+      "pattern": "A/V-지 않아요",
+      "meaning": {
+        "ru": "не (длинное)",
+        "en": "not (long form)",
+        "zh": "不（长形）",
+        "uz": "emas (uzun)",
+        "tg": "не (дароз)"
+      },
+      "example": "별로 비싸지 않아요.",
+      "zh": "",
+      "lesson": 20
+    },
+    {
+      "pattern": "안 V-아/어도 돼요",
+      "meaning": {
+        "ru": "не обязательно",
+        "en": "don’t have to",
+        "zh": "不必",
+        "uz": "shart emas",
+        "tg": "ҳатмӣ нест"
+      },
+      "example": "내일은 안 와도 돼요.",
+      "zh": "",
+      "lesson": 20
+    },
+    {
+      "pattern": "A/V-아/어서 · N(이)라서",
+      "meaning": {
+        "ru": "потому что",
+        "en": "because",
+        "zh": "因为",
+        "uz": "chunki",
+        "tg": "чунки"
+      },
+      "example": "늦잠을 자서 늦었어요.",
+      "zh": "",
+      "lesson": 21
+    },
+    {
+      "pattern": "A/V-(으)니까",
+      "meaning": {
+        "ru": "раз так, поэтому",
+        "en": "since, so",
+        "zh": "既然，因为",
+        "uz": "…gani uchun",
+        "tg": "чун ки"
+      },
+      "example": "비가 오니까 우산을 가져가세요.",
+      "zh": "",
+      "lesson": 21
+    },
+    {
+      "pattern": "A/V-기 때문에 · N 때문에",
+      "meaning": {
+        "ru": "из-за",
+        "en": "because of",
+        "zh": "由于",
+        "uz": "sababli",
+        "tg": "аз сабаби"
+      },
+      "example": "비 때문에 길이 막혀요.",
+      "zh": "",
+      "lesson": 21
+    },
+    {
+      "pattern": "V-아/어서 죄송해요",
+      "meaning": {
+        "ru": "извините, что…",
+        "en": "sorry for…",
+        "zh": "对不起……",
+        "uz": "… uchun uzr",
+        "tg": "бубахшед, ки…"
+      },
+      "example": "연락 못 해서 죄송해요.",
+      "zh": "",
+      "lesson": 21
+    },
+    {
+      "pattern": "V-기 전에 · N 전에",
+      "meaning": {
+        "ru": "перед тем как",
+        "en": "before",
+        "zh": "……之前",
+        "uz": "…dan oldin",
+        "tg": "пеш аз"
+      },
+      "example": "자기 전에 책을 읽어요.",
+      "zh": "",
+      "lesson": 22
+    },
+    {
+      "pattern": "V-(으)ㄴ 후에 · N 후에",
+      "meaning": {
+        "ru": "после того как",
+        "en": "after",
+        "zh": "……之后",
+        "uz": "…dan keyin",
+        "tg": "баъд аз"
+      },
+      "example": "퇴근한 후에 운동해요.",
+      "zh": "",
+      "lesson": 22
+    },
+    {
+      "pattern": "V-고 나서",
+      "meaning": {
+        "ru": "сделав, потом",
+        "en": "after finishing",
+        "zh": "做完……再",
+        "uz": "…ib boʻlgach",
+        "tg": "карда, баъд"
+      },
+      "example": "숙제를 하고 나서 놀아요.",
+      "zh": "",
+      "lesson": 22
+    },
+    {
+      "pattern": "V-(으)려고 해요 · -(으)려고",
+      "meaning": {
+        "ru": "собираюсь · чтобы",
+        "en": "plan to · in order to",
+        "zh": "打算 · 为了",
+        "uz": "…moqchiman · uchun",
+        "tg": "мехоҳам · барои"
+      },
+      "example": "회사를 바꾸려고 해요.",
+      "zh": "",
+      "lesson": 22
+    },
+    {
+      "pattern": "A/V-는데요 / -(으)ㄴ데요",
+      "meaning": {
+        "ru": "мягкое начало",
+        "en": "soft opener",
+        "zh": "委婉开头",
+        "uz": "yumshoq boshlash",
+        "tg": "оғози мулоим"
+      },
+      "example": "통장을 만들고 싶은데요.",
+      "zh": "",
+      "lesson": 23
+    },
+    {
+      "pattern": "V-아/어 주시겠어요?",
+      "meaning": {
+        "ru": "не могли бы вы",
+        "en": "could you please",
+        "zh": "能不能请您",
+        "uz": "…bera olasizmi",
+        "tg": "… карда метавонед"
+      },
+      "example": "다시 말해 주시겠어요?",
+      "zh": "",
+      "lesson": 23
+    },
+    {
+      "pattern": "V-(으)려면",
+      "meaning": {
+        "ru": "чтобы…, нужно",
+        "en": "to…, you need",
+        "zh": "要……的话",
+        "uz": "…ish uchun",
+        "tg": "барои…"
+      },
+      "example": "통장을 만들려면 여권이 필요해요.",
+      "zh": "",
+      "lesson": 23
+    },
+    {
+      "pattern": "N이/가 필요해요",
+      "meaning": {
+        "ru": "нужен",
+        "en": "need",
+        "zh": "需要",
+        "uz": "kerak",
+        "tg": "лозим"
+      },
+      "example": "서명이 필요해요.",
+      "zh": "",
+      "lesson": 23
+    }
+  ],
+  "text": [
+    {
+      "ko": "엄마, 잘 지내세요? 저는 서울에서 잘 지내고 있어요.",
+      "rom": "Eomma, jal jinaeseyo? Jeoneun Seouleseo jal jinaego isseoyo.",
+      "tr": {
+        "ru": "Мама, как ты? У меня в Сеуле всё хорошо.",
+        "en": "Mum, how are you? I’m doing well in Seoul.",
+        "zh": "妈妈，您好吗？我在首尔过得很好。",
+        "uz": "Oyi, yaxshimisiz? Men Seulda yaxshi yashayapman.",
+        "tg": "Модарҷон, хубед? Ман дар Сеул хуб зиндагӣ мекунам."
+      },
+      "note": {
+        "ru": "잘 지내다 — жить хорошо, поживать",
+        "en": "잘 지내다 = to be doing well",
+        "zh": "잘 지내다＝过得好",
+        "uz": "yaxshi yashamoq",
+        "tg": "хуб зиндагӣ кардан"
+      }
+    },
+    {
+      "ko": "어학당 수업은 어렵지만 재미있어요. 매일 단어를 외워야 해요.",
+      "rom": "Eohakdang sueobeun eoryeopjiman jaemiisseoyo. Maeil daneoreul oewoya haeyo.",
+      "tr": {
+        "ru": "Занятия трудные, но интересные. Каждый день нужно учить слова.",
+        "en": "My classes are hard but fun. I have to memorise words every day.",
+        "zh": "语学堂的课虽然难，但很有意思。每天都得背单词。",
+        "uz": "Darslar qiyin, lekin qiziq. Har kuni soʻz yodlashim kerak.",
+        "tg": "Дарсҳо душвор, аммо ҷолиб. Ҳар рӯз бояд калима аз ёд кунам."
+      }
+    },
+    {
+      "ko": "지난주에 중간시험이 있었는데 합격했어요!",
+      "rom": "Jinanjue junggansiheomi isseonneunde hapgyeokaesseoyo!",
+      "tr": {
+        "ru": "На прошлой неделе был промежуточный экзамен — я сдал!",
+        "en": "Last week there was a midterm, and I passed!",
+        "zh": "上周有期中考试，我考过了！",
+        "uz": "Oʻtgan hafta oraliq imtihon boʻldi, oʻtdim!",
+        "tg": "Ҳафтаи гузашта имтиҳони мобайнӣ буд, гузаштам!"
+      }
+    },
+    {
+      "ko": "수업이 끝난 후에 카페에서 아르바이트를 해요.",
+      "rom": "Sueobi kkeunnan hue kapeeseo areubaiteureul haeyo.",
+      "tr": {
+        "ru": "После занятий подрабатываю в кафе.",
+        "en": "After class I work part-time at a café.",
+        "zh": "下课后我在咖啡店打工。",
+        "uz": "Darsdan keyin kafeda ishlayman.",
+        "tg": "Баъди дарс дар қаҳвахона кор мекунам."
+      }
+    },
+    {
+      "ko": "카페에서는 휴대폰을 보면 안 돼요. 하지만 커피는 마셔도 돼요.",
+      "rom": "Kapeeseoneun hyudaeponeul bomyeon an dwaeyo. Hajiman keopineun masyeodo dwaeyo.",
+      "tr": {
+        "ru": "В кафе на работе нельзя смотреть в телефон. Зато кофе пить можно.",
+        "en": "At the café I’m not allowed to look at my phone. But I can drink coffee.",
+        "zh": "在咖啡店上班时不能看手机，但是可以喝咖啡。",
+        "uz": "Kafeda telefonga qarash mumkin emas. Lekin qahva ichsa boʻladi.",
+        "tg": "Дар қаҳвахона ба телефон нигоҳ кардан мумкин нест. Аммо қаҳва нӯшидан мумкин."
+      }
+    },
+    {
+      "ko": "월급을 받으려고 은행에서 통장도 만들었어요.",
+      "rom": "Wolgeubeul badeuryeogo eunhaengeseo tongjangdo mandeureosseoyo.",
+      "tr": {
+        "ru": "Чтобы получать зарплату, я открыл счёт в банке.",
+        "en": "I opened a bank account to receive my wages.",
+        "zh": "为了领工资，我在银行开了户。",
+        "uz": "Maosh olish uchun bankda hisob ochdim.",
+        "tg": "Барои гирифтани маош дар бонк ҳисоб кушодам."
+      }
+    },
+    {
+      "ko": "처음에는 말이 빨라서 잘 몰랐어요. 그래서 천천히 말해 달라고 부탁했어요.",
+      "rom": "Cheoeumeneun mari ppallaseo jal mollasseoyo. Geuraeseo cheoncheonhi malhae dallago butakaesseoyo.",
+      "tr": {
+        "ru": "Сначала не понимал — говорят быстро. Поэтому попросил говорить медленнее.",
+        "en": "At first I didn’t understand because people speak fast, so I asked them to speak slowly.",
+        "zh": "一开始大家说得快，我听不太懂，就请他们说慢一点。",
+        "uz": "Avval tez gapirishgani uchun tushunmadim, sekinroq gapirishni soʻradim.",
+        "tg": "Аввал тез гап мезаданд ва нафаҳмидам, хоҳиш кардам оҳиста гӯянд."
+      },
+      "note": {
+        "ru": "-아/어 달라고 — «попросил сделать»",
+        "en": "-아/어 달라고 = asked (someone) to do",
+        "zh": "-아/어 달라고＝请求（别人）做",
+        "uz": "…ishni soʻradim",
+        "tg": "хоҳиш кардам"
+      }
+    },
+    {
+      "ko": "어제 늦잠을 자서 수업에 늦었어요. 죄송했어요.",
+      "rom": "Eoje neutjameul jaseo sueobe neujeosseoyo. Joesonghaesseoyo.",
+      "tr": {
+        "ru": "Вчера проспал и опоздал на урок. Было стыдно.",
+        "en": "Yesterday I overslept and was late for class. I felt bad.",
+        "zh": "昨天睡过头，上课迟到了，挺不好意思的。",
+        "uz": "Kecha uxlab qolib, darsga kechikdim. Uyaldim.",
+        "tg": "Дирӯз хоб монда, ба дарс дер мондам. Шарм доштам."
+      }
+    },
+    {
+      "ko": "다음 달에 첫 월급을 받으면 엄마한테 선물을 보낼게요.",
+      "rom": "Daeum dare cheot wolgeubeul badeumyeon eommahante seonmureul bonaelgeyo.",
+      "tr": {
+        "ru": "Когда в следующем месяце получу первую зарплату, пришлю тебе подарок.",
+        "en": "When I get my first pay next month, I’ll send you a present.",
+        "zh": "下个月拿到第一份工资，我就给您寄礼物。",
+        "uz": "Keyingi oy birinchi maoshni olsam, sizga sovgʻa yuboraman.",
+        "tg": "Моҳи оянда маоши аввалро гирам, ба шумо тӯҳфа мефиристам."
+      }
+    },
+    {
+      "ko": "걱정하지 마세요. 건강 조심하세요! 리웨이 올림",
+      "rom": "Geokjeonghaji maseyo. Geongang josimhaseyo! Riwei ollim",
+      "tr": {
+        "ru": "Не волнуйся. Береги здоровье! Твой Ли Вэй.",
+        "en": "Don’t worry. Take care of yourself! Love, Li Wei.",
+        "zh": "别担心。注意身体！李伟敬上",
+        "uz": "Xavotir olmang. Salomatlikni asrang! Li Vey.",
+        "tg": "Хавотир нашавед. Саломатиро нигоҳ доред! Ли Вей."
+      },
+      "note": {
+        "ru": "올림 — «с уважением» в конце письма старшим",
+        "en": "올림 = “respectfully” at the end of a letter to elders",
+        "zh": "올림＝敬上（写给长辈的信末）",
+        "uz": "hurmat bilan",
+        "tg": "бо эҳтиром"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨! 오늘 첫 월급을 받았어요!",
+        "rom": "Minjun ssi! Oneul cheot wolgeubeul badasseoyo!",
+        "tr": {
+          "ru": "Минджун! Сегодня я получил первую зарплату!",
+          "en": "Minjun! I got my first pay today!",
+          "zh": "民俊！我今天拿到第一份工资了！",
+          "uz": "Minjun! Bugun birinchi maoshimni oldim!",
+          "tg": "Минҷун! Имрӯз маоши аввалро гирифтам!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 축하해요! 뭐 하려고 해요?",
+        "rom": "Wa, chukahaeyo! Mwo haryeogo haeyo?",
+        "tr": {
+          "ru": "Ура, поздравляю! И что собираетесь делать?",
+          "en": "Wow, congratulations! What are you planning to do?",
+          "zh": "哇，恭喜！打算做什么？",
+          "uz": "Voy, tabriklayman! Nima qilmoqchisiz?",
+          "tg": "Во, табрик! Чӣ кор кардан мехоҳед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "먼저 엄마한테 선물을 보내려고 해요. 그리고 민준 씨한테 밥을 사야 해요.",
+        "rom": "Meonjeo eommahante seonmureul bonaeryeogo haeyo. Geurigo Minjun ssihante babeul saya haeyo.",
+        "tr": {
+          "ru": "Сначала отправлю маме подарок. А ещё я должен угостить вас ужином.",
+          "en": "First I’m going to send Mum a present. And I have to buy you dinner.",
+          "zh": "先给妈妈寄礼物。还有，我得请你吃饭。",
+          "uz": "Avval oyimga sovgʻa yubormoqchiman. Va sizni ovqatga taklif qilishim kerak.",
+          "tg": "Аввал ба модарам тӯҳфа мефиристам. Ва бояд шуморо ба хӯрок даъват кунам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "왜요? 안 사도 돼요.",
+        "rom": "Waeyo? An sado dwaeyo.",
+        "tr": {
+          "ru": "Почему? Не обязательно.",
+          "en": "Why? You don’t have to.",
+          "zh": "为什么？不用请。",
+          "uz": "Nega? Shart emas.",
+          "tg": "Чаро? Ҳатмӣ нест."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨가 많이 도와줬으니까요. 이사할 때도, 시험 볼 때도요.",
+        "rom": "Minjun ssiga mani dowajwosseunikkayo. Isahal ttaedo, siheom bol ttaedoyo.",
+        "tr": {
+          "ru": "Вы же мне столько помогали. И с переездом, и с экзаменом.",
+          "en": "Because you helped me so much — with the move and the exam.",
+          "zh": "因为你帮了我很多，搬家的时候、考试的时候都是。",
+          "uz": "Siz koʻp yordam berdingiz — koʻchishda ham, imtihonda ham.",
+          "tg": "Шумо бисёр ёрӣ додед — ҳангоми кӯчидан ҳам, имтиҳон ҳам."
+        },
+        "note": {
+          "ru": "-(으)ㄹ 때 — «когда» (урок 28)",
+          "en": "-(으)ㄹ 때 = “when” (lesson 28)",
+          "zh": "-(으)ㄹ 때＝“……的时候”（第28课）",
+          "uz": "…ganda",
+          "tg": "вақте ки"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 고맙게 먹을게요. 뭐 먹을까요?",
+        "rom": "Geureom gomapge meogeulgeyo. Mwo meogeulkkayo?",
+        "tr": {
+          "ru": "Тогда с благодарностью приму. Что будем есть?",
+          "en": "Then I’ll gladly accept. What shall we eat?",
+          "zh": "那我就不客气了。吃什么？",
+          "uz": "Unda rahmat bilan qabul qilaman. Nima yeymiz?",
+          "tg": "Пас бо ташаккур мепазирам. Чӣ хӯрем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "삼겹살 어때요? 회사 끝나고 나서 신촌에서 만나요.",
+        "rom": "Samgyeopsal eottaeyo? Hoesa kkeunnago naseo Sinchoneseo mannayo.",
+        "tr": {
+          "ru": "Как насчёт свиной грудинки? После вашей работы встретимся в Синчхоне.",
+          "en": "How about samgyeopsal? Let’s meet in Sinchon after you finish work.",
+          "zh": "吃五花肉怎么样？你下班后在新村见。",
+          "uz": "Samgyopsal qanday? Ishdan keyin Sinchonda uchrashaylik.",
+          "tg": "Самгёпсал чӣ хел? Баъди кор дар Синчхон вохӯрем."
+        },
+        "note": {
+          "ru": "삼겹살 — жареная свиная грудинка",
+          "en": "삼겹살 = grilled pork belly",
+          "zh": "삼겹살＝烤五花肉",
+          "uz": "choʻchqa goʻshti",
+          "tg": "гӯшти хук"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 그런데 오늘 회의가 있어서 좀 늦을 수 있어요.",
+        "rom": "Joayo. Geureonde oneul hoeuiga isseoseo jom neujeul su isseoyo.",
+        "tr": {
+          "ru": "Хорошо. Но сегодня у меня совещание, могу немного опоздать.",
+          "en": "OK. But I have a meeting today, so I might be a bit late.",
+          "zh": "好。不过今天有会，可能会晚一点。",
+          "uz": "Yaxshi. Lekin bugun majlisim bor, biroz kechikishim mumkin.",
+          "tg": "Хуб. Аммо имрӯз ҷаласа дорам, шояд каме дер монам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "괜찮아요. 늦으면 문자 보내 주세요. 기다릴게요.",
+        "rom": "Gwaenchanayo. Neujeumyeon munja bonae juseyo. Gidarilgeyo.",
+        "tr": {
+          "ru": "Ничего. Если опоздаете, напишите. Я подожду.",
+          "en": "No problem. If you’re late, text me. I’ll wait.",
+          "zh": "没关系。晚了的话给我发信息，我等你。",
+          "uz": "Hechqisi yoʻq. Kechiksangiz, xabar yozing. Kutaman.",
+          "tg": "Ҳеҷ гап не. Агар дер монед, паём нависед. Интизор мешавам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "알겠어요. 식당에 가기 전에 꼭 연락할게요.",
+        "rom": "Algesseoyo. Sikdange gagi jeone kkok yeollakalgeyo.",
+        "tr": {
+          "ru": "Понял. Перед тем как идти в ресторан, обязательно напишу.",
+          "en": "Got it. I’ll definitely get in touch before heading to the restaurant.",
+          "zh": "好的。去餐厅之前我一定联系你。",
+          "uz": "Xoʻp. Restoranga borishdan oldin albatta xabar beraman.",
+          "tg": "Хуб. Пеш аз рафтан ба тарабхона ҳатман хабар медиҳам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 오늘은 제가 사장님이에요. 많이 드세요!",
+        "rom": "Ne! Oneureun jega sajangnimieyo. Mani deuseyo!",
+        "tr": {
+          "ru": "Да! Сегодня я — начальник. Ешьте сколько хотите!",
+          "en": "Yes! Today I’m the boss. Eat as much as you like!",
+          "zh": "好！今天我是老板，多吃点！",
+          "uz": "Ha! Bugun men xoʻjayinman. Koʻp yeng!",
+          "tg": "Ҳа! Имрӯз ман сардорам. Бисёр хӯред!"
+        },
+        "note": {
+          "ru": "드세요 — «ешьте» (вежливо, урок 26)",
+          "en": "드세요 = “please eat” (polite, lesson 26)",
+          "zh": "드세요＝“请吃”（敬语，第26课）",
+          "uz": "yeng",
+          "tg": "хӯред"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "«Сегодня нужно сделать домашку.»",
+        "en": "“I have to do my homework today.”",
+        "zh": "“今天得写作业。”",
+        "uz": "«Bugun uy vazifasini qilishim kerak.»",
+        "tg": "«Имрӯз бояд вазифаи хонагӣ кунам.»"
+      },
+      "options": [
+        "오늘 숙제를 해야 해요.",
+        "오늘 숙제를 하야 해요.",
+        "오늘 숙제를 해도 해요."
+      ],
+      "why": {
+        "ru": "하다 → 해야 해요",
+        "en": "하다 → 해야 해요",
+        "zh": "하다 → 해야 해요",
+        "uz": "→ 해야 해요",
+        "tg": "→ 해야 해요"
+      },
+      "lesson": 19
+    },
+    {
+      "prompt": {
+        "ru": "«Если будет время, пойдём в кино.»",
+        "en": "“If we have time, let’s go to the cinema.”",
+        "zh": "“有时间的话去看电影吧。”",
+        "uz": "«Vaqt boʻlsa, kinoga boraylik.»",
+        "tg": "«Агар вақт бошад, ба кино равем.»"
+      },
+      "options": [
+        "시간이 있으면 영화관에 가요.",
+        "시간이 있면 영화관에 가요.",
+        "시간이 있어서면 영화관에 가요."
+      ],
+      "why": {
+        "ru": "있 — согласная → 으면",
+        "en": "consonant → 으면",
+        "zh": "有收音 → 으면",
+        "uz": "→ 으면",
+        "tg": "→ 으면"
+      },
+      "lesson": 19
+    },
+    {
+      "prompt": {
+        "ru": "«Я не знаю его номер.»",
+        "en": "“I don’t know his number.”",
+        "zh": "“我不知道他的号码。”",
+        "uz": "«Uning raqamini bilmayman.»",
+        "tg": "«Рақамашро намедонам.»"
+      },
+      "options": [
+        "그 사람 번호를 몰라요.",
+        "그 사람 번호를 모라요.",
+        "그 사람 번호를 모르아요."
+      ],
+      "why": {
+        "ru": "르: 모르 → 몰라요",
+        "en": "르: 몰라요",
+        "zh": "르：몰라요",
+        "uz": "→ 몰라요",
+        "tg": "→ 몰라요"
+      },
+      "lesson": 19
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "합격하다",
+      "optionsL": [
+        {
+          "ru": "сдать (экзамен)",
+          "en": "to pass (an exam)",
+          "zh": "考上，合格",
+          "uz": "imtihondan oʻtmoq",
+          "tg": "аз имтиҳон гузаштан"
+        },
+        {
+          "ru": "объяснять",
+          "en": "to explain",
+          "zh": "解释",
+          "uz": "tushuntirmoq",
+          "tg": "фаҳмондан"
+        },
+        {
+          "ru": "повторять",
+          "en": "to review",
+          "zh": "复习",
+          "uz": "takrorlamoq",
+          "tg": "такрор кардан"
+        }
+      ],
+      "why": {
+        "ru": "시험에 합격했어요 — сдал экзамен",
+        "en": "시험에 합격했어요 = I passed the exam",
+        "zh": "시험에 합격했어요＝考试通过了",
+        "uz": "oʻtdim",
+        "tg": "гузаштам"
+      },
+      "lesson": 19
+    },
+    {
+      "prompt": {
+        "ru": "«Можно открыть окно?»",
+        "en": "“May I open the window?”",
+        "zh": "“可以开窗吗？”",
+        "uz": "«Derazani ochsam boʻladimi?»",
+        "tg": "«Тирезаро кушоям мумкин?»"
+      },
+      "options": [
+        "창문을 열어도 돼요?",
+        "창문을 열면 안 돼요?",
+        "창문을 열어야 돼요?"
+      ],
+      "why": {
+        "ru": "разрешение → -아/어도 돼요?",
+        "en": "permission → -아/어도 돼요?",
+        "zh": "征求同意 → -아/어도 돼요?",
+        "uz": "→ 도 돼요",
+        "tg": "→ 도 돼요"
+      },
+      "lesson": 20
+    },
+    {
+      "prompt": {
+        "ru": "«В библиотеке нельзя шуметь.»",
+        "en": "“You mustn’t make noise in the library.”",
+        "zh": "“图书馆里不能吵。”",
+        "uz": "«Kutubxonada shovqin qilish mumkin emas.»",
+        "tg": "«Дар китобхона ғавғо кардан мумкин нест.»"
+      },
+      "options": [
+        "도서관에서 떠들면 안 돼요.",
+        "도서관에서 떠들어도 돼요.",
+        "도서관에서 떠들지 않아도 돼요."
+      ],
+      "why": {
+        "ru": "правило «нельзя» → -(으)면 안 돼요",
+        "en": "rule → -(으)면 안 돼요",
+        "zh": "规定 → -(으)면 안 돼요",
+        "uz": "→ 면 안 돼요",
+        "tg": "→ 면 안 돼요"
+      },
+      "lesson": 20
+    },
+    {
+      "prompt": {
+        "ru": "«Обувь можно не снимать.»",
+        "en": "“You don’t have to take off your shoes.”",
+        "zh": "“不用脱鞋。”",
+        "uz": "«Poyabzalni yechish shart emas.»",
+        "tg": "«Пойафзолро кашидан ҳатмӣ нест.»"
+      },
+      "options": [
+        "신발을 안 벗어도 돼요.",
+        "신발을 벗으면 안 돼요.",
+        "신발을 벗어야 돼요."
+      ],
+      "why": {
+        "ru": "«не обязательно» → 안 -아/어도 돼요",
+        "en": "“don’t have to” → 안 -아/어도 돼요",
+        "zh": "“不必” → 안 -아/어도 돼요",
+        "uz": "→ 안 벗어도",
+        "tg": "→ 안 벗어도"
+      },
+      "lesson": 20
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "금지",
+      "optionsL": [
+        {
+          "ru": "запрет",
+          "en": "prohibition",
+          "zh": "禁止",
+          "uz": "taqiq",
+          "tg": "манъ"
+        },
+        {
+          "ru": "вход для посетителей",
+          "en": "admission",
+          "zh": "入场",
+          "uz": "kirish",
+          "tg": "даромад"
+        },
+        {
+          "ru": "очередь",
+          "en": "queue",
+          "zh": "队",
+          "uz": "navbat",
+          "tg": "навбат"
+        }
+      ],
+      "why": {
+        "ru": "주차 금지 — парковка запрещена",
+        "en": "주차 금지 = no parking",
+        "zh": "주차 금지＝禁止停车",
+        "uz": "taqiqlangan",
+        "tg": "манъ"
+      },
+      "lesson": 20
+    },
+    {
+      "prompt": {
+        "ru": "«Я устал, поэтому рано лёг.»",
+        "en": "“I was tired, so I went to bed early.”",
+        "zh": "“我累了，所以早早睡了。”",
+        "uz": "«Charchadim, erta yotdim.»",
+        "tg": "«Хаста шудам, барвақт хобидам.»"
+      },
+      "options": [
+        "피곤해서 일찍 잤어요.",
+        "피곤했어서 일찍 잤어요.",
+        "피곤하니까 일찍 잤어서요."
+      ],
+      "why": {
+        "ru": "факт о прошлом → -아/어서, время в конце",
+        "en": "past fact → -아/어서, tense at the end",
+        "zh": "过去的事实 → -아/어서，时态在句末",
+        "uz": "→ 피곤해서",
+        "tg": "→ 피곤해서"
+      },
+      "lesson": 21
+    },
+    {
+      "prompt": {
+        "ru": "«Времени нет — давайте на такси.»",
+        "en": "“We’re short on time — let’s take a taxi.”",
+        "zh": "“没时间了，我们打车吧。”",
+        "uz": "«Vaqt yoʻq — taksiga chiqaylik.»",
+        "tg": "«Вақт нест — бо такси равем.»"
+      },
+      "options": [
+        "시간이 없으니까 택시를 탑시다.",
+        "시간이 없어서 택시를 탑시다.",
+        "시간이 없기 때문에 택시를 탑시다요."
+      ],
+      "why": {
+        "ru": "дальше «давайте» → -(으)니까",
+        "en": "“let’s” follows → -(으)니까",
+        "zh": "后面是“……吧” → -(으)니까",
+        "uz": "→ 니까",
+        "tg": "→ 니까"
+      },
+      "lesson": 21
+    },
+    {
+      "prompt": {
+        "ru": "«из-за дождя»",
+        "en": "“because of the rain”",
+        "zh": "“因为下雨”",
+        "uz": "«yomgʻir sababli»",
+        "tg": "«аз сабаби борон»"
+      },
+      "options": [
+        "비 때문에",
+        "비라서 때문에",
+        "비 때문이"
+      ],
+      "why": {
+        "ru": "существительное + 때문에",
+        "en": "noun + 때문에",
+        "zh": "名词 + 때문에",
+        "uz": "ot + 때문에",
+        "tg": "исм + 때문에"
+      },
+      "lesson": 21
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "깜빡하다",
+      "optionsL": [
+        {
+          "ru": "вылететь из головы",
+          "en": "to slip one’s mind",
+          "zh": "一时忘了",
+          "uz": "yoddan chiqmoq",
+          "tg": "аз ёд баромадан"
+        },
+        {
+          "ru": "опоздать на автобус",
+          "en": "to miss a bus",
+          "zh": "错过车",
+          "uz": "avtobusga ulgurmaslik",
+          "tg": "ба автобус нарасидан"
+        },
+        {
+          "ru": "сломаться",
+          "en": "to break down",
+          "zh": "坏了",
+          "uz": "buzilmoq",
+          "tg": "вайрон шудан"
+        }
+      ],
+      "why": {
+        "ru": "깜빡했어요! — совсем забыл!",
+        "en": "깜빡했어요! = it slipped my mind!",
+        "zh": "깜빡했어요!＝一下子忘了！",
+        "uz": "yodimdan chiqdi",
+        "tg": "аз ёдам баромад"
+      },
+      "lesson": 21
+    },
+    {
+      "prompt": {
+        "ru": "«Перед едой мою руки.»",
+        "en": "“I wash my hands before eating.”",
+        "zh": "“吃饭前洗手。”",
+        "uz": "«Ovqatdan oldin qoʻl yuvaman.»",
+        "tg": "«Пеш аз хӯрок даст мешӯям.»"
+      },
+      "options": [
+        "밥을 먹기 전에 손을 씻어요.",
+        "밥을 먹은 전에 손을 씻어요.",
+        "밥을 먹기 후에 손을 씻어요."
+      ],
+      "why": {
+        "ru": "«перед» → -기 전에",
+        "en": "“before” → -기 전에",
+        "zh": "“之前” → -기 전에",
+        "uz": "→ 먹기 전에",
+        "tg": "→ 먹기 전에"
+      },
+      "lesson": 22
+    },
+    {
+      "prompt": {
+        "ru": "«После работы иду в спортзал.»",
+        "en": "“After work I go to the gym.”",
+        "zh": "“下班后去健身房。”",
+        "uz": "«Ishdan keyin sport zaliga boraman.»",
+        "tg": "«Баъди кор ба толори варзиш меравам.»"
+      },
+      "options": [
+        "퇴근한 후에 헬스장에 가요.",
+        "퇴근하는 후에 헬스장에 가요.",
+        "퇴근하기 후에 헬스장에 가요."
+      ],
+      "why": {
+        "ru": "«после» → -(으)ㄴ 후에",
+        "en": "“after” → -(으)ㄴ 후에",
+        "zh": "“之后” → -(으)ㄴ 후에",
+        "uz": "→ 퇴근한 후에",
+        "tg": "→ 퇴근한 후에"
+      },
+      "lesson": 22
+    },
+    {
+      "prompt": {
+        "ru": "«Подрабатываю, чтобы накопить денег.»",
+        "en": "“I work part-time to save money.”",
+        "zh": "“为了攒钱打工。”",
+        "uz": "«Pul yigʻish uchun ishlayman.»",
+        "tg": "«Барои пул ҷамъ кардан кор мекунам.»"
+      },
+      "options": [
+        "돈을 모으려고 아르바이트를 해요.",
+        "돈을 모으려면 아르바이트를 해요.",
+        "돈을 모으러 아르바이트를 해요."
+      ],
+      "why": {
+        "ru": "«чтобы» → -(으)려고",
+        "en": "“in order to” → -(으)려고",
+        "zh": "“为了” → -(으)려고",
+        "uz": "→ 려고",
+        "tg": "→ 려고"
+      },
+      "lesson": 22
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "면접",
+      "optionsL": [
+        {
+          "ru": "собеседование",
+          "en": "job interview",
+          "zh": "面试",
+          "uz": "ish suhbati",
+          "tg": "мусоҳиба"
+        },
+        {
+          "ru": "зарплата",
+          "en": "salary",
+          "zh": "工资",
+          "uz": "maosh",
+          "tg": "маош"
+        },
+        {
+          "ru": "коллега",
+          "en": "colleague",
+          "zh": "同事",
+          "uz": "hamkasb",
+          "tg": "ҳамкор"
+        }
+      ],
+      "why": {
+        "ru": "면접을 봐요 — прохожу собеседование",
+        "en": "면접을 봐요 = I have an interview",
+        "zh": "면접을 봐요＝参加面试",
+        "uz": "suhbatdan oʻtaman",
+        "tg": "мусоҳиба мегузарам"
+      },
+      "lesson": 22
+    },
+    {
+      "prompt": {
+        "ru": "В банке. Как вежливо начать?",
+        "en": "At the bank. How do you start politely?",
+        "zh": "在银行，怎么礼貌地开口？",
+        "uz": "Bankda. Qanday boshlash kerak?",
+        "tg": "Дар бонк. Чӣ тавр боодобона сар кунем?"
+      },
+      "options": [
+        "통장을 만들고 싶은데요.",
+        "통장을 만들고 싶는데요.",
+        "통장을 만들어도 돼요."
+      ],
+      "why": {
+        "ru": "мягкое начало: 싶다 → 싶은데요",
+        "en": "soft opener: 싶다 → 싶은데요",
+        "zh": "委婉开头：싶다 → 싶은데요",
+        "uz": "→ 싶은데요",
+        "tg": "→ 싶은데요"
+      },
+      "lesson": 23
+    },
+    {
+      "prompt": {
+        "ru": "«Не могли бы вы говорить медленнее?»",
+        "en": "“Could you speak more slowly?”",
+        "zh": "“能说慢一点吗？”",
+        "uz": "«Sekinroq gapira olasizmi?»",
+        "tg": "«Оҳистатар гуфта метавонед?»"
+      },
+      "options": [
+        "천천히 말해 주시겠어요?",
+        "천천히 말해 줄게요?",
+        "천천히 말하면 안 돼요?"
+      ],
+      "why": {
+        "ru": "очень вежливая просьба → -아/어 주시겠어요?",
+        "en": "very polite request → -아/어 주시겠어요?",
+        "zh": "非常客气的请求 → -아/어 주시겠어요?",
+        "uz": "→ 주시겠어요?",
+        "tg": "→ 주시겠어요?"
+      },
+      "lesson": 23
+    },
+    {
+      "prompt": {
+        "ru": "«Что нужно, чтобы обменять деньги?»",
+        "en": "“What do I need to exchange money?”",
+        "zh": "“换钱需要什么？”",
+        "uz": "«Pul almashtirish uchun nima kerak?»",
+        "tg": "«Барои иваз кардани пул чӣ лозим?»"
+      },
+      "options": [
+        "환전하려면 뭐가 필요해요?",
+        "환전하려고 뭐가 필요해요?",
+        "환전하면 뭐를 필요해요?"
+      ],
+      "why": {
+        "ru": "«чтобы…, нужно» → -(으)려면",
+        "en": "“to…, you need” → -(으)려면",
+        "zh": "“要……的话” → -(으)려면",
+        "uz": "→ 려면",
+        "tg": "→ 려면"
+      },
+      "lesson": 23
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "번호표",
+      "optionsL": [
+        {
+          "ru": "талон очереди",
+          "en": "queue ticket",
+          "zh": "号码牌",
+          "uz": "navbat raqami",
+          "tg": "рақами навбат"
+        },
+        {
+          "ru": "пароль",
+          "en": "password",
+          "zh": "密码",
+          "uz": "parol",
+          "tg": "рамз"
+        },
+        {
+          "ru": "подпись",
+          "en": "signature",
+          "zh": "签名",
+          "uz": "imzo",
+          "tg": "имзо"
+        }
+      ],
+      "why": {
+        "ru": "번호표를 뽑아요 — беру талон",
+        "en": "번호표를 뽑아요 = I take a ticket",
+        "zh": "번호표를 뽑아요＝取号",
+        "uz": "raqam olaman",
+        "tg": "рақам мегирам"
+      },
+      "lesson": 23
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Рассказать, что нужно делать для учёбы",
+        "en": "Say what I have to do for my studies",
+        "zh": "说学习上必须做的事",
+        "uz": "Oʻqish uchun nima qilish kerakligini ayta olaman",
+        "tg": "Гуфта метавонам, ки барои таҳсил чӣ бояд кард"
+      },
+      "say": "매일 {action}아/어야 해요. 모르면 {action}.",
+      "lesson": 19,
+      "ex": "매일 단어를 외워야 해요. 모르면 선생님한테 질문해요."
+    },
+    {
+      "can": {
+        "ru": "Спросить разрешения и объяснить правило",
+        "en": "Ask for permission and explain a rule",
+        "zh": "征求同意并说明规则",
+        "uz": "Ruxsat soʻrab, qoidani tushuntira olaman",
+        "tg": "Иҷозат пурсида, қоидаро фаҳмонда метавонам"
+      },
+      "say": "{action}아/어도 돼요? {place}에서 {action}(으)면 안 돼요.",
+      "lesson": 20,
+      "ex": "사진을 찍어도 돼요? 박물관에서 음식을 먹으면 안 돼요."
+    },
+    {
+      "can": {
+        "ru": "Объяснить причину опоздания и извиниться",
+        "en": "Explain why I was late and apologise",
+        "zh": "解释迟到原因并道歉",
+        "uz": "Kechikish sababini aytib, uzr soʻray olaman",
+        "tg": "Сабаби дер монданро гуфта, узр пурсида метавонам"
+      },
+      "say": "{action}아/어서 늦었어요. 죄송해요.",
+      "lesson": 21,
+      "ex": "버스를 놓쳐서 늦었어요. 정말 죄송해요."
+    },
+    {
+      "can": {
+        "ru": "Посоветовать что-то с причиной",
+        "en": "Give advice with a reason",
+        "zh": "带理由地给建议",
+        "uz": "Sabab bilan maslahat bera olaman",
+        "tg": "Бо сабаб маслиҳат дода метавонам"
+      },
+      "say": "{action}(으)니까 {action}(으)세요.",
+      "lesson": 21,
+      "ex": "비가 오니까 우산을 가져가세요."
+    },
+    {
+      "can": {
+        "ru": "Рассказать о рабочем дне по порядку",
+        "en": "Describe my working day in order",
+        "zh": "按顺序介绍一天的工作",
+        "uz": "Ish kunimni tartib bilan aytib bera olaman",
+        "tg": "Рӯзи кориамро бо тартиб нақл карда метавонам"
+      },
+      "say": "{action}기 전에 {action}. {action}(으)ㄴ 후에 {action}.",
+      "lesson": 22,
+      "ex": "출근하기 전에 커피를 마셔요. 퇴근한 후에 운동해요."
+    },
+    {
+      "can": {
+        "ru": "Рассказать о своих намерениях",
+        "en": "Talk about my intentions",
+        "zh": "说自己的打算",
+        "uz": "Niyatlarimni ayta olaman",
+        "tg": "Дар бораи ниятҳоям гуфта метавонам"
+      },
+      "say": "{action}(으)려고 해요.",
+      "lesson": 22,
+      "ex": "다음 달에 회사를 바꾸려고 해요."
+    },
+    {
+      "can": {
+        "ru": "Вежливо начать разговор у стойки",
+        "en": "Start a conversation politely at a counter",
+        "zh": "在柜台礼貌地开口",
+        "uz": "Peshtaxtada xushmuomala boshlay olaman",
+        "tg": "Дар пештахта боодобона сар карда метавонам"
+      },
+      "say": "{thing}을/를 {action}고 싶은데요.",
+      "lesson": 23,
+      "ex": "소포를 보내고 싶은데요."
+    },
+    {
+      "can": {
+        "ru": "Узнать, что нужно, и попросить повторить",
+        "en": "Ask what’s needed and ask someone to repeat",
+        "zh": "问需要什么，并请对方重复",
+        "uz": "Nima kerakligini soʻrab, takrorlashni soʻray olaman",
+        "tg": "Пурсида метавонам, ки чӣ лозим ва хоҳиш кунам такрор кунанд"
+      },
+      "say": "{action}(으)려면 뭐가 필요해요? 다시 말해 주시겠어요?",
+      "lesson": 23,
+      "ex": "통장을 만들려면 뭐가 필요해요? 다시 말해 주시겠어요?"
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "학원",
+    "fact": {
+      "ru": "학원 — частные вечерние школы, без которых сложно представить корейское детство: английский, математика, фортепиано, тхэквондо. Школьники часто приходят домой в десять вечера. Для взрослых тоже есть 학원 — по языкам, программированию, кулинарии. А у иностранцев своя дорога: 어학당 — языковые курсы при университетах, где учится и Ли Вэй.",
+      "en": "학원 — private after-school academies — are a huge part of growing up in Korea: English, maths, piano, taekwondo. Pupils often get home at ten at night. Adults have 학원 too — for languages, coding, cooking. Foreigners have their own path: 어학당, the university language institutes, like the one Li Wei attends.",
+      "zh": "학원——课外补习班——是韩国孩子成长中很重要的一部分：英语、数学、钢琴、跆拳道。学生常常晚上十点才到家。成年人也有 학원：语言、编程、烹饪。外国人则有自己的路：大学里的语学堂（어학당），李伟就在那里学习。",
+      "uz": "학원 — xususiy kechki maktablar. Chet elliklar uchun — 어학당, Li Vey oʻqiydigan joy.",
+      "tg": "학원 — мактабҳои хусусии шомгоҳӣ. Барои хориҷиён — 어학당, ҷое ки Ли Вей мехонад."
+    }
+  }
+}

@@ -1,0 +1,1351 @@
+{
+  "id": "lesson-15",
+  "slug": "lesson-15",
+  "number": 15,
+  "status": "ready",
+  "track": "learn",
+  "hz": "집",
+  "title": {
+    "ru": "Урок 15. Дом и комната",
+    "en": "Lesson 15. Home and my room",
+    "zh": "第15课 · 家和房间",
+    "uz": "15-dars. Uy va xona",
+    "tg": "Дарси 15. Хона ва ҳуҷра"
+  },
+  "subtitle": {
+    "ru": "Рассказать о квартире и комнате, где что стоит, что вы делаете прямо сейчас, и предложить помощь. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Describe your flat and room, say where things are and what you’re doing right now, and offer help. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "介绍房子和房间、东西放在哪儿、现在正在做什么，以及主动帮忙。20个单词、4个语法、课文和对话。",
+    "uz": "Uy va xonani, narsalar qayerdaligini, hozir nima qilayotganingizni aytish, yordam taklif qilish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи хона ва ҳуҷра, ҷойи чизҳо ва корҳои ҳозира гуфтан, ёрӣ пешниҳод кардан. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 14",
+      "en": "Review of lesson 14",
+      "zh": "复习第14课",
+      "uz": "14-darsni takrorlash",
+      "tg": "Такрори дарси 14"
+    },
+    "gram": {
+      "ru": "Грамматика: -고 있어요, 위 / 아래 / 사이, ㄹ выпадает, -아/어 줄게요",
+      "en": "Grammar: -고 있어요, 위 / 아래 / 사이, ㄹ выпадает, -아/어 줄게요",
+      "zh": "语法：-고 있어요、위 / 아래 / 사이、ㄹ выпадает、-아/어 줄게요",
+      "uz": "Grammatika: -고 있어요, 위 / 아래 / 사이, ㄹ выпадает, -아/어 줄게요",
+      "tg": "Грамматика: -고 있어요, 위 / 아래 / 사이, ㄹ выпадает, -아/어 줄게요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 14: «могу / не могу», 못, «кому» и обещание -(으)ㄹ게요.",
+      "en": "Recall lesson 14: “can / can’t”, 못, “to whom” and the promise -(으)ㄹ게요.",
+      "zh": "复习第14课：“能／不能”、못、“给谁”和承诺 -(으)ㄹ게요。",
+      "uz": "14-darsni eslang: «olaman / olmayman», 못, «kimga», -(으)ㄹ게요.",
+      "tg": "Дарси 14-ро ёд кунед: «метавонам / наметавонам», 못, «ба кӣ», -(으)ㄹ게요."
+    },
+    "words": {
+      "ru": "20 слов о доме: комнаты, мебель, этаж, «просторный» и «тесный», «жить» и «открывать».",
+      "en": "20 home words: rooms, furniture, floors, “spacious” and “cramped”, “to live” and “to open”.",
+      "zh": "20个关于家的词：房间、家具、楼层、“宽敞”和“窄”、“住”和“打开”。",
+      "uz": "Uy haqida 20 soʻz: xonalar, mebel, qavat, «keng» va «tor».",
+      "tg": "20 калима дар бораи хона: ҳуҷраҳо, мебел, ошёна, «васеъ» ва «танг»."
+    },
+    "gram": {
+      "ru": "«Сейчас делаю», «на, под, между», капризная ㄹ в 살다 и 열다 и вежливое «я вам помогу».",
+      "en": "“I’m doing it now”, “on, under, between”, the tricky ㄹ in 살다 and 열다, and the polite “I’ll do it for you”.",
+      "zh": "“正在做”、“上面、下面、中间”、살다 和 열다 里调皮的 ㄹ，还有客气的“我帮你……”。",
+      "uz": "«Hozir qilyapman», «ustida, ostida, orasida», 살다 dagi ㄹ va «sizga yordam beraman».",
+      "tg": "«Ҳозир мекунам», «болои, зери, байни», ㄹ дар 살다 ва «ба шумо ёрӣ медиҳам»."
+    },
+    "text": {
+      "ru": "Ли Вэй описывает новую комнату. Найдите все -고 있어요 и места: 위, 아래, 사이.",
+      "en": "Li Wei describes his new room. Find every -고 있어요 and the places: 위, 아래, 사이.",
+      "zh": "李伟介绍自己的新房间。找出所有的 -고 있어요 和方位词 위、아래、사이。",
+      "uz": "Li Vey yangi xonasini tasvirlaydi.",
+      "tg": "Ли Вей ҳуҷраи навашро тасвир мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "День переезда: Минджун помогает носить вещи, друзья решают, что куда поставить. Сначала послушайте, потом выберите роль.",
+      "en": "Moving day: Minjun helps carry things and the friends decide where everything goes. Listen first, then pick a role.",
+      "zh": "搬家这天：民俊帮忙搬东西，两人商量东西放哪儿。先听，再选一个角色。",
+      "uz": "Koʻchish kuni: Minjun narsalarni tashishga yordam beradi.",
+      "tg": "Рӯзи кӯчидан: Минҷун дар бурдани чизҳо ёрӣ медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я умею водить машину.»",
+        "en": "“I can drive.”",
+        "zh": "“我会开车。”",
+        "uz": "«Mashina hayday olaman.»",
+        "tg": "«Мошин ронда метавонам.»"
+      },
+      "options": [
+        "운전할 수 있어서요.",
+        "운전하을 수 있어요.",
+        "운전할 수 있어요."
+      ],
+      "answer": "운전할 수 있어요.",
+      "why": {
+        "ru": "하 — гласная → ㄹ 수 있어요",
+        "en": "vowel → ㄹ 수 있어요",
+        "zh": "元音 → ㄹ 수 있어요",
+        "uz": "→ ㄹ 수 있어요",
+        "tg": "→ ㄹ 수 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сегодня не смогу прийти.» (дела)",
+        "en": "“I can’t come today.” (busy)",
+        "zh": "“今天来不了。”（有事）",
+        "uz": "«Bugun kela olmayman.»",
+        "tg": "«Имрӯз омада наметавонам.»"
+      },
+      "options": [
+        "오늘은 와요 못.",
+        "오늘은 못 와요.",
+        "오늘은 못 오어요."
+      ],
+      "answer": "오늘은 못 와요.",
+      "why": {
+        "ru": "못 — прямо перед глаголом",
+        "en": "못 goes right before the verb",
+        "zh": "못 直接放在动词前",
+        "uz": "못 fe’l oldidan",
+        "tg": "못 пеш аз феъл"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Пишу сообщение другу.»",
+        "en": "“I’m texting a friend.”",
+        "zh": "“我给朋友发短信。”",
+        "uz": "«Doʻstimga xabar yozaman.»",
+        "tg": "«Ба дӯстам паём менависам.»"
+      },
+      "options": [
+        "친구한테 문자를 보내요.",
+        "친구한테서 문자를 보내요.",
+        "친구에 문자를 보내요."
+      ],
+      "answer": "친구한테 문자를 보내요.",
+      "why": {
+        "ru": "человеку → 한테; 한테서 — «от»",
+        "en": "to a person → 한테; 한테서 means “from”",
+        "zh": "给人 → 한테；한테서 是“从”",
+        "uz": "odamga → 한테",
+        "tg": "ба одам → 한테"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я перезвоню позже.» (обещаю)",
+        "en": "“I’ll call back later.” (promise)",
+        "zh": "“我等会儿再打给你。”（承诺）",
+        "uz": "«Keyinroq qayta qoʻngʻiroq qilaman.»",
+        "tg": "«Баъдтар боз занг мезанам.»"
+      },
+      "options": [
+        "나중에 다시 걸게요.",
+        "나중에 다시 걸게요?",
+        "나중에 다시 걸을게요."
+      ],
+      "answer": "나중에 다시 걸게요.",
+      "why": {
+        "ru": "걸다 на ㄹ → 걸게요; не вопрос",
+        "en": "걸다 ends in ㄹ → 걸게요; not a question",
+        "zh": "ㄹ 结尾 → 걸게요；不能问",
+        "uz": "ㄹ → 걸게요",
+        "tg": "ㄹ → 걸게요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«ответ на сообщение»",
+        "en": "“a reply to a message”",
+        "zh": "“回复”",
+        "uz": "«xabarga javob»",
+        "tg": "«ҷавоб ба паём»"
+      },
+      "options": [
+        "문자",
+        "통화",
+        "답장"
+      ],
+      "answer": "답장",
+      "why": {
+        "ru": "답장을 보내요 — отвечаю",
+        "en": "답장을 보내요 = I reply",
+        "zh": "답장을 보내요＝回复",
+        "uz": "javob yozaman",
+        "tg": "ҷавоб менависам"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "방",
+      "rom": "bang",
+      "meaning": {
+        "ru": "комната",
+        "en": "room",
+        "zh": "房间",
+        "uz": "xona",
+        "tg": "ҳуҷра"
+      },
+      "note": {
+        "ru": "제 방 — моя комната",
+        "en": "제 방 = my room",
+        "zh": "제 방＝我的房间",
+        "uz": "mening xonam",
+        "tg": "ҳуҷраи ман"
+      }
+    },
+    {
+      "ko": "이사하다",
+      "rom": "isahada",
+      "meaning": {
+        "ru": "переезжать",
+        "en": "to move (house)",
+        "zh": "搬家",
+        "uz": "koʻchmoq",
+        "tg": "кӯчидан"
+      },
+      "note": {
+        "ru": "→ 이사해요; 이사 — переезд",
+        "en": "→ 이사해요; 이사 = a move",
+        "zh": "→ 이사해요；이사＝搬家",
+        "uz": "→ 이사해요",
+        "tg": "→ 이사해요"
+      }
+    },
+    {
+      "ko": "층",
+      "rom": "cheung",
+      "meaning": {
+        "ru": "этаж",
+        "en": "floor (storey)",
+        "zh": "层，楼",
+        "uz": "qavat",
+        "tg": "ошёна"
+      },
+      "note": {
+        "ru": "삼 층 — третий этаж (сино-корейские числа)",
+        "en": "삼 층 = third floor (Sino-Korean numbers)",
+        "zh": "삼 층＝三楼（汉字词数字）",
+        "uz": "uchinchi qavat",
+        "tg": "ошёнаи сеюм"
+      }
+    },
+    {
+      "ko": "창문",
+      "rom": "changmun",
+      "meaning": {
+        "ru": "окно",
+        "en": "window",
+        "zh": "窗户",
+        "uz": "deraza",
+        "tg": "тиреза"
+      },
+      "note": {
+        "ru": "창문을 열어요 — открываю окно",
+        "en": "창문을 열어요 = I open the window",
+        "zh": "창문을 열어요＝开窗",
+        "uz": "derazani ochaman",
+        "tg": "тирезаро мекушоям"
+      }
+    },
+    {
+      "ko": "침대",
+      "rom": "chimdae",
+      "meaning": {
+        "ru": "кровать",
+        "en": "bed",
+        "zh": "床",
+        "uz": "karavot",
+        "tg": "кат |"
+      }
+    },
+    {
+      "ko": "책상",
+      "rom": "chaeksang",
+      "meaning": {
+        "ru": "письменный стол",
+        "en": "desk",
+        "zh": "书桌",
+        "uz": "yozuv stoli",
+        "tg": "мизи корӣ"
+      },
+      "note": {
+        "ru": "책 «книга» + 상 «стол»",
+        "en": "책 “book” + 상 “table”",
+        "zh": "책“书”＋상“桌”",
+        "uz": "책 + 상",
+        "tg": "책 + 상"
+      }
+    },
+    {
+      "ko": "의자",
+      "rom": "uija",
+      "meaning": {
+        "ru": "стул",
+        "en": "chair",
+        "zh": "椅子",
+        "uz": "stul",
+        "tg": "курсӣ |"
+      }
+    },
+    {
+      "ko": "옷장",
+      "rom": "otjang",
+      "meaning": {
+        "ru": "шкаф для одежды",
+        "en": "wardrobe",
+        "zh": "衣柜",
+        "uz": "kiyim javoni",
+        "tg": "ҷевони либос"
+      },
+      "note": {
+        "ru": "옷 «одежда» + 장 «шкаф»",
+        "en": "옷 “clothes” + 장 “cabinet”",
+        "zh": "옷“衣服”＋장“柜”",
+        "uz": "옷 + 장",
+        "tg": "옷 + 장"
+      }
+    },
+    {
+      "ko": "냉장고",
+      "rom": "naengjanggo",
+      "meaning": {
+        "ru": "холодильник",
+        "en": "fridge",
+        "zh": "冰箱",
+        "uz": "muzlatgich",
+        "tg": "яхдон |"
+      }
+    },
+    {
+      "ko": "거실",
+      "rom": "geosil",
+      "meaning": {
+        "ru": "гостиная",
+        "en": "living room",
+        "zh": "客厅",
+        "uz": "mehmonxona (xona)",
+        "tg": "меҳмонхона (ҳуҷра) |"
+      }
+    },
+    {
+      "ko": "부엌",
+      "rom": "bueok",
+      "meaning": {
+        "ru": "кухня",
+        "en": "kitchen",
+        "zh": "厨房",
+        "uz": "oshxona",
+        "tg": "ошхона"
+      },
+      "note": {
+        "ru": "читается [부억]",
+        "en": "pronounced [부억]",
+        "zh": "读作 [부억]",
+        "uz": "[부억]",
+        "tg": "[부억]"
+      }
+    },
+    {
+      "ko": "엘리베이터",
+      "rom": "ellibeiteo",
+      "meaning": {
+        "ru": "лифт",
+        "en": "lift, elevator",
+        "zh": "电梯",
+        "uz": "lift",
+        "tg": "лифт |"
+      }
+    },
+    {
+      "ko": "아래",
+      "rom": "arae",
+      "meaning": {
+        "ru": "низ; под",
+        "en": "below, under",
+        "zh": "下面",
+        "uz": "past, ostida",
+        "tg": "зер, поён"
+      },
+      "note": {
+        "ru": "책상 아래에 — под столом; в разговоре и 밑에",
+        "en": "책상 아래에 = under the desk; also 밑에",
+        "zh": "책상 아래에＝桌子下面；口语也说 밑에",
+        "uz": "ostida",
+        "tg": "зери"
+      }
+    },
+    {
+      "ko": "사이",
+      "rom": "sai",
+      "meaning": {
+        "ru": "промежуток; между",
+        "en": "space between; between",
+        "zh": "之间，中间",
+        "uz": "oraliq; orasida",
+        "tg": "байн"
+      },
+      "note": {
+        "ru": "A하고 B 사이에 — между A и B",
+        "en": "A하고 B 사이에 = between A and B",
+        "zh": "A하고 B 사이에＝A和B之间",
+        "uz": "orasida",
+        "tg": "байни"
+      }
+    },
+    {
+      "ko": "넓다",
+      "rom": "neolda",
+      "meaning": {
+        "ru": "просторный, широкий",
+        "en": "spacious, wide",
+        "zh": "宽敞，宽",
+        "uz": "keng",
+        "tg": "васеъ"
+      },
+      "note": {
+        "ru": "→ 넓어요 [널버요]",
+        "en": "→ 넓어요 [널버요]",
+        "zh": "→ 넓어요 [널버요]",
+        "uz": "→ 넓어요",
+        "tg": "→ 넓어요"
+      }
+    },
+    {
+      "ko": "좁다",
+      "rom": "jopda",
+      "meaning": {
+        "ru": "тесный, узкий",
+        "en": "cramped, narrow",
+        "zh": "窄，小",
+        "uz": "tor",
+        "tg": "танг"
+      },
+      "note": {
+        "ru": "→ 좁아요",
+        "en": "→ 좁아요",
+        "zh": "→ 좁아요",
+        "uz": "→ 좁아요",
+        "tg": "→ 좁아요"
+      }
+    },
+    {
+      "ko": "깨끗하다",
+      "rom": "kkaekkeuthada",
+      "meaning": {
+        "ru": "чистый",
+        "en": "clean",
+        "zh": "干净",
+        "uz": "toza",
+        "tg": "тоза"
+      },
+      "note": {
+        "ru": "→ 깨끗해요 [깨끄태요]",
+        "en": "→ 깨끗해요 [깨끄태요]",
+        "zh": "→ 깨끗해요 [깨끄태요]",
+        "uz": "→ 깨끗해요",
+        "tg": "→ 깨끗해요"
+      }
+    },
+    {
+      "ko": "살다",
+      "rom": "salda",
+      "meaning": {
+        "ru": "жить",
+        "en": "to live",
+        "zh": "住，生活",
+        "uz": "yashamoq",
+        "tg": "зиндагӣ кардан"
+      },
+      "note": {
+        "ru": "→ 살아요, но 사세요 (ㄹ выпадает)",
+        "en": "→ 살아요, but 사세요 (ㄹ drops)",
+        "zh": "→ 살아요，但 사세요（ㄹ 脱落）",
+        "uz": "→ 살아요, 사세요",
+        "tg": "→ 살아요, 사세요"
+      }
+    },
+    {
+      "ko": "열다",
+      "rom": "yeolda",
+      "meaning": {
+        "ru": "открывать",
+        "en": "to open",
+        "zh": "打开",
+        "uz": "ochmoq",
+        "tg": "кушодан"
+      },
+      "note": {
+        "ru": "→ 열어요, 여세요",
+        "en": "→ 열어요, 여세요",
+        "zh": "→ 열어요，여세요",
+        "uz": "→ 열어요, 여세요",
+        "tg": "→ 열어요, 여세요"
+      }
+    },
+    {
+      "ko": "도와주다",
+      "rom": "dowajuda",
+      "meaning": {
+        "ru": "помогать",
+        "en": "to help",
+        "zh": "帮助，帮忙",
+        "uz": "yordam bermoq",
+        "tg": "ёрӣ додан"
+      },
+      "note": {
+        "ru": "→ 도와줘요; 도와주세요! — помогите!",
+        "en": "→ 도와줘요; 도와주세요! = help me, please!",
+        "zh": "→ 도와줘요；도와주세요!＝请帮帮我！",
+        "uz": "→ 도와줘요",
+        "tg": "→ 도와줘요"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -고 있어요 — «сейчас делаю»",
+          "en": "1. -고 있어요 — “I’m doing it now”",
+          "zh": "1. -고 있어요 —— “正在做”",
+          "uz": "1. -고 있어요 — «hozir qilyapman»",
+          "tg": "1. -고 있어요 — «ҳозир мекунам»"
+        },
+        "body": {
+          "ru": "Основа + 고 있어요 — действие идёт прямо сейчас: 지금 짐을 옮기고 있어요 — я сейчас переношу вещи; 민준 씨는 운전하고 있어요 — Минджун за рулём. Это то же, что 正在 или английское -ing. В прошедшем — -고 있었어요: 그때 자고 있었어요 — тогда я спал. Отрицание обычное: 지금 공부 안 하고 있어요. Простое -아/어요 тоже может значить «сейчас», но -고 있어요 подчёркивает процесс.",
+          "en": "Stem + 고 있어요 means the action is happening right now: 지금 짐을 옮기고 있어요 = I’m carrying things now; 민준 씨는 운전하고 있어요 = Minjun is driving. It is like English -ing. In the past: -고 있었어요: 그때 자고 있었어요 = I was asleep then. Negation is as usual: 지금 공부 안 하고 있어요. The plain -아/어요 can also mean “now”, but -고 있어요 stresses the process.",
+          "zh": "词干 + 고 있어요 表示动作正在进行：지금 짐을 옮기고 있어요＝我正在搬东西；민준 씨는 운전하고 있어요＝民俊正在开车。相当于“正在……”。过去时是 -고 있었어요：그때 자고 있었어요＝那时我正在睡觉。否定照常：지금 공부 안 하고 있어요。普通的 -아/어요 也能表示现在，但 -고 있어요 更强调过程。",
+          "uz": "Asos + 고 있어요 — harakat hozir boʻlyapti: 짐을 옮기고 있어요. Oʻtgan: -고 있었어요.",
+          "tg": "Асос + 고 있어요 — амал ҳозир иҷро мешавад: 짐을 옮기고 있어요. Гузашта: -고 있었어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. 위 · 아래 · 사이 — «на, под, между»",
+          "en": "2. 위 · 아래 · 사이 — “on, under, between”",
+          "zh": "2. 위 · 아래 · 사이 —— “上、下、之间”",
+          "uz": "2. 위 · 아래 · 사이 — «ustida, ostida, orasida»",
+          "tg": "2. 위 · 아래 · 사이 — «болои, зери, байни»"
+        },
+        "body": {
+          "ru": "Схема как в уроке 4: предмет + 위 / 아래 / 사이 + 에 있어요. 책상 위에 — на столе, 침대 아래에 (밑에) — под кроватью, 창문하고 옷장 사이에 — между окном и шкафом. Вспомните и старые: 앞 (перед), 뒤 (за), 옆 (рядом), 안 (внутри), 밖 (снаружи). Если там что-то делают — 에서: 거실에서 텔레비전을 봐요.",
+          "en": "Same pattern as lesson 4: object + 위 / 아래 / 사이 + 에 있어요. 책상 위에 = on the desk, 침대 아래에 (밑에) = under the bed, 창문하고 옷장 사이에 = between the window and the wardrobe. Remember the old ones too: 앞 (in front), 뒤 (behind), 옆 (next to), 안 (inside), 밖 (outside). If you do something there, use 에서: 거실에서 텔레비전을 봐요.",
+          "zh": "和第4课一样：物品 + 위 / 아래 / 사이 + 에 있어요。책상 위에＝在桌子上，침대 아래에（밑에）＝在床下，창문하고 옷장 사이에＝在窗户和衣柜之间。复习一下学过的：앞（前）、뒤（后）、옆（旁边）、안（里）、밖（外）。在那儿做事用 에서：거실에서 텔레비전을 봐요。",
+          "uz": "Joy + 위 / 아래 / 사이 + 에 있어요: 책상 위에, 침대 아래에, A하고 B 사이에.",
+          "tg": "Ҷой + 위 / 아래 / 사이 + 에 있어요: 책상 위에, 침대 아래에, A하고 B 사이에."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Капризная ㄹ: 살다 → 사세요",
+          "en": "3. The tricky ㄹ: 살다 → 사세요",
+          "zh": "3. 调皮的 ㄹ：살다 → 사세요",
+          "uz": "3. Injiq ㄹ: 살다 → 사세요",
+          "tg": "3. ㄹ-и инҷиқ: 살다 → 사세요"
+        },
+        "body": {
+          "ru": "У основ на ㄹ (살다, 열다, 만들다, 알다, 놀다) два правила. Первое: связка 으 не нужна — 살 수 있어요, 놀러 가요, 열게요. Второе: перед ㄴ, ㅂ и ㅅ сама ㄹ исчезает: 살다 → 사세요 (где вы живёте?), 열다 → 여세요, 만들다 → 만드세요, 알다 → 아세요? С -아/어요 всё обычно: 살아요, 열어요, 만들어요. Так что 어디에 사세요? — «где вы живёте?» — от 살다, не от 사다 «покупать».",
+          "en": "Stems ending in ㄹ (살다, 열다, 만들다, 알다, 놀다) follow two rules. One: no linking 으 is added — 살 수 있어요, 놀러 가요, 열게요. Two: before ㄴ, ㅂ and ㅅ the ㄹ itself disappears: 살다 → 사세요 (where do you live?), 열다 → 여세요, 만들다 → 만드세요, 알다 → 아세요? With -아/어요 nothing changes: 살아요, 열어요, 만들어요. So 어디에 사세요? = “where do you live?” comes from 살다, not 사다 “to buy”.",
+          "zh": "ㄹ 结尾的词干（살다、열다、만들다、알다、놀다）有两条规则。一：不加连接音 으——살 수 있어요、놀러 가요、열게요。二：遇到 ㄴ、ㅂ、ㅅ，ㄹ 本身脱落：살다 → 사세요（您住哪儿？），열다 → 여세요，만들다 → 만드세요，알다 → 아세요? 接 -아/어요 时照常：살아요、열어요、만들어요。所以 어디에 사세요?＝“您住在哪儿？”来自 살다，不是 사다“买”。",
+          "uz": "ㄹ li asoslar: 으 qoʻshilmaydi (살 수 있어요), ㄴ, ㅂ, ㅅ oldida ㄹ tushadi: 사세요, 여세요, 만드세요.",
+          "tg": "Асосҳои ㄹ-дор: 으 илова намешавад (살 수 있어요), пеш аз ㄴ, ㅂ, ㅅ ㄹ меафтад: 사세요, 여세요, 만드세요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -아/어 줄게요 — «я вам сделаю»",
+          "en": "4. -아/어 줄게요 — “I’ll do it for you”",
+          "zh": "4. -아/어 줄게요 —— “我帮你……”",
+          "uz": "4. -아/어 줄게요 — «sizga qilib beraman»",
+          "tg": "4. -아/어 줄게요 — «барои шумо мекунам»"
+        },
+        "body": {
+          "ru": "Помните -아/어 주세요 — «сделайте для меня» (урок 8)? Если делаете для другого вы, добавьте обещание из урока 14: -아/어 줄게요. 창문을 열어 줄게요 — я открою вам окно; 짐을 옮겨 줄게요 — перенесу вам вещи; 사진을 찍어 줄게요 — сфотографирую вас. Само «помогать» — 도와주다: 도와줄게요 — помогу; 도와주세요 — помогите.",
+          "en": "Remember -아/어 주세요 = “do it for me” (lesson 8)? When you do something for someone, add the promise from lesson 14: -아/어 줄게요. 창문을 열어 줄게요 = I’ll open the window for you; 짐을 옮겨 줄게요 = I’ll carry your things; 사진을 찍어 줄게요 = I’ll take your photo. “To help” itself is 도와주다: 도와줄게요 = I’ll help; 도와주세요 = please help.",
+          "zh": "还记得 -아/어 주세요＝“请为我做……”（第8课）吗？如果是你为别人做，就加上第14课的承诺：-아/어 줄게요。창문을 열어 줄게요＝我帮你开窗；짐을 옮겨 줄게요＝我帮你搬东西；사진을 찍어 줄게요＝我给你拍照。“帮忙”本身是 도와주다：도와줄게요＝我来帮你；도와주세요＝请帮帮我。",
+          "uz": "-아/어 주세요 (8-dars) — «menga qiling». Siz qilsangiz: -아/어 줄게요: 열어 줄게요, 도와줄게요.",
+          "tg": "-아/어 주세요 (дарси 8) — «барои ман кунед». Агар шумо кунед: -아/어 줄게요: 열어 줄게요, 도와줄게요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-고 있어요",
+          "examples": "먹고 있어요 · 운전하고 있어요",
+          "label": {
+            "ru": "сейчас",
+            "en": "now",
+            "zh": "现在",
+            "uz": "hozir",
+            "tg": "ҳозир"
+          }
+        },
+        {
+          "form": "V-고 있었어요",
+          "examples": "자고 있었어요 · 일하고 있었어요",
+          "label": {
+            "ru": "тогда (прошлое)",
+            "en": "then (past)",
+            "zh": "那时（过去）",
+            "uz": "oʻshanda",
+            "tg": "он вақт"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N 위에",
+          "examples": "책상 위에 · 냉장고 위에",
+          "label": {
+            "ru": "на, над",
+            "en": "on, above",
+            "zh": "上面",
+            "uz": "ustida",
+            "tg": "болои"
+          }
+        },
+        {
+          "form": "N 아래에 (밑에)",
+          "examples": "침대 아래에 · 의자 밑에",
+          "label": {
+            "ru": "под",
+            "en": "under",
+            "zh": "下面",
+            "uz": "ostida",
+            "tg": "зери"
+          }
+        },
+        {
+          "form": "A하고 B 사이에",
+          "examples": "창문하고 옷장 사이에",
+          "label": {
+            "ru": "между",
+            "en": "between",
+            "zh": "之间",
+            "uz": "orasida",
+            "tg": "байни"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "ㄹ + 수 있어요 / 러 / 게요",
+          "examples": "살 수 있어요 · 놀러 가요 · 열게요",
+          "label": {
+            "ru": "без 으",
+            "en": "no 으",
+            "zh": "不加 으",
+            "uz": "으 siz",
+            "tg": "бе 으"
+          }
+        },
+        {
+          "form": "ㄹ + 세요 → -세요",
+          "examples": "사세요 · 여세요 · 만드세요 · 아세요",
+          "label": {
+            "ru": "ㄹ исчезает",
+            "en": "ㄹ drops",
+            "zh": "ㄹ 脱落",
+            "uz": "ㄹ tushadi",
+            "tg": "ㄹ меафтад"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-아/어 줄게요",
+          "examples": "열어 줄게요 · 찍어 줄게요 · 도와줄게요",
+          "label": {
+            "ru": "сделаю для вас",
+            "en": "I’ll do it for you",
+            "zh": "我帮你做",
+            "uz": "qilib beraman",
+            "tg": "мекунам барои шумо"
+          }
+        },
+        {
+          "form": "V-아/어 주세요",
+          "examples": "열어 주세요 · 도와주세요",
+          "label": {
+            "ru": "сделайте для меня",
+            "en": "please do it for me",
+            "zh": "请为我做",
+            "uz": "qilib bering",
+            "tg": "барои ман кунед"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "지금 리웨이 씨는 짐을 옮기고 있어요.",
+        "rom": "Jigeum Riwei ssineun jimeul omgigo isseoyo.",
+        "tr": {
+          "ru": "Сейчас Ли Вэй переносит вещи.",
+          "en": "Li Wei is carrying his things right now.",
+          "zh": "李伟现在正在搬东西。",
+          "uz": "Hozir Li Vey narsalarni tashiyapti.",
+          "tg": "Ҳозир Ли Вей чизҳоро мебарад."
+        }
+      },
+      {
+        "ko": "그때 저는 샤워하고 있었어요.",
+        "rom": "Geuttae jeoneun syawohago isseosseoyo.",
+        "tr": {
+          "ru": "Я тогда был в душе.",
+          "en": "I was in the shower then.",
+          "zh": "那时我正在洗澡。",
+          "uz": "Oʻshanda dushda edim.",
+          "tg": "Он вақт дар душ будам."
+        },
+        "note": {
+          "ru": "샤워하다 — принимать душ",
+          "en": "샤워하다 = to take a shower",
+          "zh": "샤워하다＝洗澡",
+          "uz": "dush qabul qilmoq",
+          "tg": "душ гирифтан"
+        }
+      },
+      {
+        "ko": "휴대폰은 침대 위에 있어요.",
+        "rom": "Hyudaeponeun chimdae wie isseoyo.",
+        "tr": {
+          "ru": "Телефон на кровати.",
+          "en": "The phone is on the bed.",
+          "zh": "手机在床上。",
+          "uz": "Telefon karavot ustida.",
+          "tg": "Телефон болои кат аст."
+        }
+      },
+      {
+        "ko": "책상하고 옷장 사이에 의자가 있어요.",
+        "rom": "Chaeksanghago otjang saie uijaga isseoyo.",
+        "tr": {
+          "ru": "Между столом и шкафом стоит стул.",
+          "en": "There’s a chair between the desk and the wardrobe.",
+          "zh": "书桌和衣柜之间有一把椅子。",
+          "uz": "Stol va javon orasida stul bor.",
+          "tg": "Байни миз ва ҷевон курсӣ ҳаст."
+        }
+      },
+      {
+        "ko": "민준 씨, 어디에 사세요?",
+        "rom": "Minjun ssi, eodie saseyo?",
+        "tr": {
+          "ru": "Минджун, где вы живёте?",
+          "en": "Minjun, where do you live?",
+          "zh": "民俊，您住在哪儿？",
+          "uz": "Minjun, qayerda yashaysiz?",
+          "tg": "Минҷун, дар куҷо зиндагӣ мекунед?"
+        }
+      },
+      {
+        "ko": "무거워요? 제가 들어 줄게요.",
+        "rom": "Mugeowoyo? Jega deureo julgeyo.",
+        "tr": {
+          "ru": "Тяжело? Давайте я понесу.",
+          "en": "Is it heavy? Let me carry it for you.",
+          "zh": "重吗？我帮你拿。",
+          "uz": "Ogʻirmi? Men koʻtarib beraman.",
+          "tg": "Вазнин аст? Ман мебардорам."
+        },
+        "note": {
+          "ru": "무겁다 → 무거워요 (ㅂ → 워); 들다 — держать, нести",
+          "en": "무겁다 → 무거워요 (ㅂ → 워); 들다 = to hold, carry",
+          "zh": "무겁다 → 무거워요（ㅂ → 워）；들다＝拿",
+          "uz": "ogʻir; koʻtarmoq",
+          "tg": "вазнин; бардоштан"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "쉿! 아기가 __.",
+        "options": [
+          "자고 있을게요",
+          "자고 있어요"
+        ],
+        "answer": "자고 있어요",
+        "why": {
+          "ru": "действие идёт сейчас → -고 있어요",
+          "en": "happening now → -고 있어요",
+          "zh": "正在进行 → -고 있어요",
+          "uz": "hozir → -고 있어요",
+          "tg": "ҳозир → -고 있어요"
+        }
+      },
+      {
+        "question": "어제 전화했어요? 미안해요, 그때 수업을 __.",
+        "options": [
+          "듣고 있어요",
+          "듣고 있었어요"
+        ],
+        "answer": "듣고 있었어요",
+        "why": {
+          "ru": "«тогда, вчера» → -고 있었어요",
+          "en": "“then, yesterday” → -고 있었어요",
+          "zh": "“那时” → -고 있었어요",
+          "uz": "oʻshanda → -고 있었어요",
+          "tg": "он вақт → -고 있었어요"
+        }
+      },
+      {
+        "question": "고양이가 침대 __에 있어요. 안 보여요.",
+        "options": [
+          "위",
+          "아래"
+        ],
+        "answer": "아래",
+        "why": {
+          "ru": "«не видно» → под кроватью",
+          "en": "“can’t see it” → under the bed",
+          "zh": "“看不见” → 在床下",
+          "uz": "koʻrinmaydi → ostida",
+          "tg": "намоён нест → зери"
+        }
+      },
+      {
+        "question": "은행은 우체국하고 편의점 __에 있어요.",
+        "options": [
+          "사이",
+          "옆"
+        ],
+        "answer": "사이",
+        "why": {
+          "ru": "два ориентира → 사이",
+          "en": "two landmarks → 사이",
+          "zh": "两个参照物 → 사이",
+          "uz": "ikki joy → 사이",
+          "tg": "ду ҷой → 사이"
+        }
+      },
+      {
+        "question": "리웨이 씨, 어디에 __?",
+        "options": [
+          "살으세요",
+          "사세요"
+        ],
+        "answer": "사세요",
+        "why": {
+          "ru": "살다: ㄹ перед ㅅ выпадает",
+          "en": "살다: ㄹ drops before ㅅ",
+          "zh": "살다：ㄹ 遇 ㅅ 脱落",
+          "uz": "ㄹ tushadi",
+          "tg": "ㄹ меафтад"
+        }
+      },
+      {
+        "question": "더워요. 창문 좀 __.",
+        "options": [
+          "열으세요",
+          "여세요"
+        ],
+        "answer": "여세요",
+        "why": {
+          "ru": "열다: ㄹ выпадает, 으 не нужен",
+          "en": "열다: ㄹ drops, no 으",
+          "zh": "열다：ㄹ 脱落，不加 으",
+          "uz": "ㄹ tushadi",
+          "tg": "ㄹ меафтад"
+        }
+      },
+      {
+        "question": "김치를 __ 수 있어요?",
+        "options": [
+          "만들을",
+          "만들"
+        ],
+        "answer": "만들",
+        "why": {
+          "ru": "основа на ㄹ + 수 있어요",
+          "en": "a stem in ㄹ + 수 있어요",
+          "zh": "ㄹ 结尾 + 수 있어요",
+          "uz": "ㄹ + 수",
+          "tg": "ㄹ + 수"
+        }
+      },
+      {
+        "question": "짐이 많아요? 제가 __.",
+        "options": [
+          "도와주세요",
+          "도와줄게요"
+        ],
+        "answer": "도와줄게요",
+        "why": {
+          "ru": "помогаю я → 줄게요",
+          "en": "I’m the one helping → 줄게요",
+          "zh": "是我帮忙 → 줄게요",
+          "uz": "men yordam beraman",
+          "tg": "ман ёрӣ медиҳам"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "저는 지난주에 신촌으로 이사했어요.",
+      "rom": "Jeoneun jinanjue Sinchoneuro isahaesseoyo.",
+      "tr": {
+        "ru": "На прошлой неделе я переехал в Синчхон.",
+        "en": "Last week I moved to Sinchon.",
+        "zh": "上周我搬到了新村。",
+        "uz": "Oʻtgan hafta Sinchonga koʻchdim.",
+        "tg": "Ҳафтаи гузашта ба Синчхон кӯчидам."
+      },
+      "note": {
+        "ru": "지난주 — прошлая неделя; 으로 — направление",
+        "en": "지난주 = last week; 으로 = towards",
+        "zh": "지난주＝上周；으로＝表示方向",
+        "uz": "oʻtgan hafta",
+        "tg": "ҳафтаи гузашта"
+      }
+    },
+    {
+      "ko": "제 방은 오 층에 있어요. 엘리베이터가 있어서 편해요.",
+      "rom": "Je bangeun o cheunge isseoyo. Ellibeiteoga isseoseo pyeonhaeyo.",
+      "tr": {
+        "ru": "Моя комната на пятом этаже. Есть лифт, поэтому удобно.",
+        "en": "My room is on the fifth floor. There’s a lift, so it’s convenient.",
+        "zh": "我的房间在五楼。有电梯，很方便。",
+        "uz": "Xonam beshinchi qavatda. Lift bor, qulay.",
+        "tg": "Ҳуҷраам дар ошёнаи панҷум. Лифт ҳаст, бароҳат аст."
+      },
+      "note": {
+        "ru": "-어서 — «поэтому» (урок 21)",
+        "en": "-어서 = “so” (lesson 21)",
+        "zh": "-어서＝“因为”（第21课）",
+        "uz": "-어서 — shuning uchun",
+        "tg": "-어서 — барои ҳамин"
+      }
+    },
+    {
+      "ko": "방은 좀 좁지만 깨끗하고 밝아요.",
+      "rom": "Bangeun jom jopjiman kkaekkeuthago balgayo.",
+      "tr": {
+        "ru": "Комната тесновата, но чистая и светлая.",
+        "en": "The room is a bit small, but clean and bright.",
+        "zh": "房间有点小，但是又干净又亮。",
+        "uz": "Xona biroz tor, lekin toza va yorugʻ.",
+        "tg": "Ҳуҷра каме танг, аммо тоза ва равшан."
+      },
+      "note": {
+        "ru": "밝다 — светлый",
+        "en": "밝다 = bright",
+        "zh": "밝다＝亮",
+        "uz": "yorugʻ",
+        "tg": "равшан"
+      }
+    },
+    {
+      "ko": "창문 아래에 책상이 있어요. 책상 위에 컴퓨터가 있어요.",
+      "rom": "Changmun araee chaeksangi isseoyo. Chaeksang wie keompyuteoga isseoyo.",
+      "tr": {
+        "ru": "Под окном стоит стол. На столе — компьютер.",
+        "en": "There’s a desk under the window, with a computer on it.",
+        "zh": "窗户下面有书桌。书桌上有电脑。",
+        "uz": "Deraza ostida stol, stol ustida kompyuter bor.",
+        "tg": "Зери тиреза миз, болои миз компютер ҳаст."
+      }
+    },
+    {
+      "ko": "침대하고 옷장 사이에 작은 냉장고도 있어요.",
+      "rom": "Chimdaehago otjang saie jageun naengjanggodo isseoyo.",
+      "tr": {
+        "ru": "Между кроватью и шкафом есть ещё маленький холодильник.",
+        "en": "Between the bed and the wardrobe there’s also a small fridge.",
+        "zh": "床和衣柜之间还有一个小冰箱。",
+        "uz": "Karavot va javon orasida kichik muzlatgich ham bor.",
+        "tg": "Байни кат ва ҷевон яхдони хурд ҳам ҳаст."
+      }
+    },
+    {
+      "ko": "부엌은 없어요. 그래서 밖에서 밥을 먹어요.",
+      "rom": "Bueokeun eopseoyo. Geuraeseo bakkeseo babeul meogeoyo.",
+      "tr": {
+        "ru": "Кухни нет, поэтому ем вне дома.",
+        "en": "There’s no kitchen, so I eat out.",
+        "zh": "没有厨房，所以在外面吃饭。",
+        "uz": "Oshxona yoʻq, shuning uchun tashqarida ovqatlanaman.",
+        "tg": "Ошхона нест, барои ҳамин берун хӯрок мехӯрам."
+      }
+    },
+    {
+      "ko": "지금 저는 책상에서 엄마한테 방 사진을 보내고 있어요.",
+      "rom": "Jigeum jeoneun chaeksangeseo eommahante bang sajineul bonaego isseoyo.",
+      "tr": {
+        "ru": "Сейчас я сижу за столом и отправляю маме фото комнаты.",
+        "en": "Right now I’m at my desk sending Mum photos of the room.",
+        "zh": "我现在在书桌前给妈妈发房间的照片。",
+        "uz": "Hozir stol oldida oyimga xona suratlarini yuboryapman.",
+        "tg": "Ҳозир дар паси миз ба модарам аксҳои ҳуҷраро мефиристам."
+      }
+    },
+    {
+      "ko": "엄마가 \"방이 예뻐요!\" 답장했어요.",
+      "rom": "Eommaga \"bangi yeppeoyo!\" dapjanghaesseoyo.",
+      "tr": {
+        "ru": "Мама ответила: «Красивая комната!»",
+        "en": "Mum replied, “What a pretty room!”",
+        "zh": "妈妈回复说：“房间很漂亮！”",
+        "uz": "Oyim «Xona chiroyli!» deb javob yozdi.",
+        "tg": "Модарам ҷавоб навишт: «Ҳуҷра зебо!»"
+      },
+      "note": {
+        "ru": "예뻐요 — от 예쁘다 (урок 16)",
+        "en": "예뻐요 from 예쁘다 (lesson 16)",
+        "zh": "예뻐요 来自 예쁘다（第16课）",
+        "uz": "예쁘다 → 예뻐요",
+        "tg": "예쁘다 → 예뻐요"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 저 도착했어요. 지금 엘리베이터를 기다리고 있어요.",
+        "rom": "Riwei ssi, jeo dochakaesseoyo. Jigeum ellibeiteoreul gidarigo isseoyo.",
+        "tr": {
+          "ru": "Ли Вэй, я приехал. Сейчас жду лифт.",
+          "en": "Li Wei, I’ve arrived. I’m waiting for the lift.",
+          "zh": "李伟，我到了。现在在等电梯。",
+          "uz": "Li Vey, yetib keldim. Liftni kutyapman.",
+          "tg": "Ли Вей, расидам. Ҳозир лифтро интизорам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "고마워요! 저는 오 층에서 짐을 싸고 있어요.",
+        "rom": "Gomawoyo! Jeoneun o cheungeseo jimeul ssago isseoyo.",
+        "tr": {
+          "ru": "Спасибо! А я на пятом этаже собираю вещи.",
+          "en": "Thanks! I’m on the fifth floor packing.",
+          "zh": "谢谢！我在五楼收拾行李。",
+          "uz": "Rahmat! Men beshinchi qavatda narsalarni yigʻyapman.",
+          "tg": "Ташаккур! Ман дар ошёнаи панҷум чизҳоро ҷамъ мекунам."
+        },
+        "note": {
+          "ru": "짐을 싸다 — паковать вещи",
+          "en": "짐을 싸다 = to pack",
+          "zh": "짐을 싸다＝打包行李",
+          "uz": "narsa yigʻmoq",
+          "tg": "чиз ҷамъ кардан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 짐이 많네요! 이 상자는 무거워요. 제가 들게요.",
+        "rom": "Wa, jimi manneyo! I sangjaneun mugeowoyo. Jega deulgeyo.",
+        "tr": {
+          "ru": "Ого, сколько вещей! Эта коробка тяжёлая, я понесу.",
+          "en": "Wow, that’s a lot of stuff! This box is heavy, I’ll take it.",
+          "zh": "哇，东西真多！这个箱子很重，我来拿。",
+          "uz": "Voy, narsa koʻp ekan! Bu quti ogʻir, men koʻtaraman.",
+          "tg": "Во, чизҳо бисёранд! Ин қуттӣ вазнин, ман мебардорам."
+        },
+        "note": {
+          "ru": "상자 — коробка; -네요 — «надо же» (урок 17)",
+          "en": "상자 = box; -네요 = “oh, …!” (lesson 17)",
+          "zh": "상자＝箱子；-네요＝感叹（第17课）",
+          "uz": "quti",
+          "tg": "қуттӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 저는 의자하고 이불을 옮길게요.",
+        "rom": "Geureom jeoneun uijahago ibureul omgilgeyo.",
+        "tr": {
+          "ru": "Тогда я понесу стул и одеяло.",
+          "en": "Then I’ll carry the chair and the duvet.",
+          "zh": "那我搬椅子和被子。",
+          "uz": "Unda men stul va koʻrpani olib boraman.",
+          "tg": "Пас ман курсӣ ва кӯрпаро мебарам."
+        },
+        "note": {
+          "ru": "이불 — одеяло",
+          "en": "이불 = duvet",
+          "zh": "이불＝被子",
+          "uz": "koʻrpa",
+          "tg": "кӯрпа"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "새 방은 어디에 있어요?",
+        "rom": "Sae bangeun eodie isseoyo?",
+        "tr": {
+          "ru": "А где новая комната?",
+          "en": "Where’s the new room?",
+          "zh": "新房间在哪儿？",
+          "uz": "Yangi xona qayerda?",
+          "tg": "Ҳуҷраи нав дар куҷост?"
+        },
+        "note": {
+          "ru": "새 — новый",
+          "en": "새 = new",
+          "zh": "새＝新",
+          "uz": "yangi",
+          "tg": "нав"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "신촌역 근처에 있어요. 차로 십 분 걸려요.",
+        "rom": "Sinchonyeok geuncheoe isseoyo. Charo sip bun geollyeoyo.",
+        "tr": {
+          "ru": "Рядом со станцией «Синчхон». На машине десять минут.",
+          "en": "Near Sinchon station. Ten minutes by car.",
+          "zh": "在新村站附近。开车十分钟。",
+          "uz": "Sinchon bekati yonida. Mashinada oʻn daqiqa.",
+          "tg": "Назди истгоҳи Синчхон. Бо мошин даҳ дақиқа."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "도착했어요. 침대는 어디에 놓을까요?",
+        "rom": "Dochakaesseoyo. Chimdaeneun eodie noeulkkayo?",
+        "tr": {
+          "ru": "Приехали. Куда поставим кровать?",
+          "en": "We’re here. Where shall we put the bed?",
+          "zh": "到了。床放哪儿？",
+          "uz": "Keldik. Karavotni qayerga qoʻyamiz?",
+          "tg": "Расидем. Катро куҷо гузорем?"
+        },
+        "note": {
+          "ru": "놓다 — ставить, класть",
+          "en": "놓다 = to put",
+          "zh": "놓다＝放",
+          "uz": "qoʻymoq",
+          "tg": "гузоштан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "창문 옆에 놓아 주세요. 책상은 창문 아래에 놓을게요.",
+        "rom": "Changmun yeope noa juseyo. Chaeksangeun changmun araee noeulgeyo.",
+        "tr": {
+          "ru": "Поставьте у окна, пожалуйста. А стол я поставлю под окном.",
+          "en": "Please put it by the window. I’ll put the desk under the window.",
+          "zh": "请放在窗户旁边。书桌我放在窗户下面。",
+          "uz": "Deraza yoniga qoʻying. Stolni deraza ostiga qoʻyaman.",
+          "tg": "Лутфан назди тиреза гузоред. Мизро зери тиреза мегузорам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "방이 좁지만 밝고 좋네요. 창문을 열어 줄게요.",
+        "rom": "Bangi jopjiman bakgo jonneyo. Changmuneul yeoreo julgeyo.",
+        "tr": {
+          "ru": "Комната небольшая, но светлая и хорошая. Давайте я открою окно.",
+          "en": "The room’s small, but bright and nice. Let me open the window for you.",
+          "zh": "房间虽然小，但是很亮很好。我帮你开窗。",
+          "uz": "Xona tor, lekin yorugʻ va yaxshi. Derazani ochib beraman.",
+          "tg": "Ҳуҷра танг, аммо равшан ва хуб. Тирезаро мекушоям."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 정말 고마워요. 제가 저녁을 살게요!",
+        "rom": "Minjun ssi, jeongmal gomawoyo. Jega jeonyeogeul salgeyo!",
+        "tr": {
+          "ru": "Минджун, огромное спасибо. Ужин с меня!",
+          "en": "Minjun, thank you so much. Dinner’s on me!",
+          "zh": "民俊，真的谢谢你。晚饭我请！",
+          "uz": "Minjun, katta rahmat. Kechki ovqat mendan!",
+          "tg": "Минҷун, ташаккури зиёд. Шом аз ман!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요! 이사 축하해요!",
+        "rom": "Joayo! Isa chukahaeyo!",
+        "tr": {
+          "ru": "Отлично! С новосельем!",
+          "en": "Great! Congratulations on the move!",
+          "zh": "好啊！恭喜乔迁！",
+          "uz": "Zoʻr! Yangi uy muborak!",
+          "tg": "Олӣ! Хонаи нав муборак!"
+        },
+        "note": {
+          "ru": "이사 축하해요 — поздравление с переездом",
+          "en": "이사 축하해요 = congrats on moving",
+          "zh": "이사 축하해요＝恭喜搬家",
+          "uz": "yangi uy muborak",
+          "tg": "хонаи нав муборак"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "집들이",
+    "fact": {
+      "ru": "После переезда корейцы устраивают 집들이 — новоселье. Гости приносят практичные подарки: туалетную бумагу (чтобы всё «разматывалось» легко, как рулон) или стиральный порошок (чтобы богатство «пенилось»). Цветы и торт тоже подойдут. А хозяин обычно угощает гостей домашней едой или заказанной курицей.",
+      "en": "After a move Koreans throw a 집들이 — a housewarming party. Guests bring practical gifts: toilet paper (so that life “unrolls” smoothly) or washing powder (so that wealth “foams up”). Flowers and cake are fine too. The host usually treats everyone to home cooking or delivery fried chicken.",
+      "zh": "搬家后，韩国人会办 집들이——乔迁宴。客人会带实用的礼物：卫生纸（寓意事事顺利，像卷纸一样顺）或洗衣粉（寓意财富像泡沫一样越来越多）。也可以带花和蛋糕。主人通常请大家吃家常菜或者外卖炸鸡。",
+      "uz": "Koʻchgandan keyin koreyslar 집들이 — uy toʻyi qilishadi. Mehmonlar hojatxona qogʻozi yoki kir yuvish kukuni olib kelishadi.",
+      "tg": "Баъди кӯчидан кореягиҳо 집들이 — ҷашни хонаи нав мегузаронанд. Меҳмонон коғази ҳоҷатхона ё хокаи ҷомашӯӣ меоранд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свою комнату. Шаблоны: 제 방은 {num} 층에 있어요 — 제 방은 삼 층에 있어요, моя комната на третьем этаже; {thing} 위에 {thing}이/가 있어요 — 책상 위에 컴퓨터가 있어요, на столе компьютер; 지금 {action}고 있어요 — 지금 공부하고 있어요, сейчас я занимаюсь.",
+      "en": "Describe your room. Patterns: 제 방은 {num} 층에 있어요 — 제 방은 삼 층에 있어요, my room is on the third floor; {thing} 위에 {thing}이/가 있어요 — 책상 위에 컴퓨터가 있어요, there’s a computer on the desk; 지금 {action}고 있어요 — 지금 공부하고 있어요, I’m studying now.",
+      "zh": "介绍你的房间。句型：제 방은 {num} 층에 있어요 —— 제 방은 삼 층에 있어요，我的房间在三楼；{thing} 위에 {thing}이/가 있어요 —— 책상 위에 컴퓨터가 있어요，书桌上有电脑；지금 {action}고 있어요 —— 지금 공부하고 있어요，我正在学习。",
+      "uz": "Xonangizni tasvirlang: 제 방은 {num} 층에 있어요; {thing} 위에 {thing}이/가 있어요; 지금 {action}고 있어요.",
+      "tg": "Ҳуҷраатонро тасвир кунед: 제 방은 {num} 층에 있어요; {thing} 위에 {thing}이/가 있어요; 지금 {action}고 있어요."
+    },
+    "summary": [
+      {
+        "ru": "Говорить, что делаете сейчас: -고 있어요, -고 있었어요",
+        "en": "Say what you’re doing now: -고 있어요, -고 있었어요",
+        "zh": "说正在做的事：-고 있어요、-고 있었어요",
+        "uz": "-고 있어요, -고 있었어요",
+        "tg": "-고 있어요, -고 있었어요"
+      },
+      {
+        "ru": "Где что стоит: 위, 아래, 사이 + 에 있어요",
+        "en": "Where things are: 위, 아래, 사이 + 에 있어요",
+        "zh": "东西在哪儿：위、아래、사이 + 에 있어요",
+        "uz": "위, 아래, 사이",
+        "tg": "위, 아래, 사이"
+      },
+      {
+        "ru": "ㄹ выпадает: 사세요, 여세요, 만드세요",
+        "en": "The ㄹ drops: 사세요, 여세요, 만드세요",
+        "zh": "ㄹ 脱落：사세요、여세요、만드세요",
+        "uz": "사세요, 여세요",
+        "tg": "사세요, 여세요"
+      },
+      {
+        "ru": "Предлагать помощь: 도와줄게요, -아/어 줄게요",
+        "en": "Offer help: 도와줄게요, -아/어 줄게요",
+        "zh": "主动帮忙：도와줄게요、-아/어 줄게요",
+        "uz": "도와줄게요",
+        "tg": "도와줄게요"
+      }
+    ]
+  }
+}

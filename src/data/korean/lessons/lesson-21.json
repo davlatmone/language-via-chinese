@@ -1,0 +1,1365 @@
+{
+  "id": "lesson-21",
+  "slug": "lesson-21",
+  "number": 21,
+  "status": "ready",
+  "track": "learn",
+  "hz": "이유",
+  "title": {
+    "ru": "Урок 21. Причины и извинения",
+    "en": "Lesson 21. Reasons and apologies",
+    "zh": "第21课 · 原因和道歉",
+    "uz": "21-dars. Sabablar va uzr",
+    "tg": "Дарси 21. Сабабҳо ва узрхоҳӣ"
+  },
+  "subtitle": {
+    "ru": "Объяснить, почему опоздали или не пришли, извиниться и ответить на извинение. Три способа сказать «потому что». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Explain why you were late or didn’t come, apologise and respond to an apology. Three ways to say “because”. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "解释迟到或没来的原因，道歉以及回应道歉。三种说“因为”的方法。20个单词、4个语法、课文和对话。",
+    "uz": "Nega kechikkaningizni tushuntirish, uzr soʻrash. «Chunki»ning uch usuli. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Фаҳмондани сабаби дер мондан, узр пурсидан. Се роҳи гуфтани «чунки». 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 20",
+      "en": "Review of lesson 20",
+      "zh": "复习第20课",
+      "uz": "20-darsni takrorlash",
+      "tg": "Такрори дарси 20"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어서, -(으)니까, -기 때문에, извинения",
+      "en": "Grammar: -아/어서, -(으)니까, -기 때문에, извинения",
+      "zh": "语法：-아/어서、-(으)니까、-기 때문에、извинения",
+      "uz": "Grammatika: -아/어서, -(으)니까, -기 때문에, извинения",
+      "tg": "Грамматика: -아/어서, -(으)니까, -기 때문에, извинения"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 20: «можно», «нельзя», «не обязательно» и -지 않아요.",
+      "en": "Recall lesson 20: “may”, “mustn’t”, “don’t have to” and -지 않아요.",
+      "zh": "复习第20课：“可以”、“不可以”、“不必”和 -지 않아요。",
+      "uz": "20-darsni eslang: mumkin, mumkin emas, shart emas.",
+      "tg": "Дарси 20-ро ёд кунед: мумкин, мумкин нест, ҳатмӣ нест."
+    },
+    "words": {
+      "ru": "20 слов для оправданий: проспал, пробка, сломался, забыл, «вдруг», «уже», «ещё не» и настроение.",
+      "en": "20 words for excuses: overslept, traffic jam, broke down, forgot, “suddenly”, “already”, “not yet” and mood.",
+      "zh": "20个找理由用的词：睡过头、堵车、坏了、忘了、“突然”“已经”“还没”和心情。",
+      "uz": "Bahonalar uchun 20 soʻz: uxlab qoldim, tirbandlik, buzildi, unutdim.",
+      "tg": "20 калима барои баҳона: хоб мондам, роҳбандӣ, вайрон шуд, фаромӯш кардам."
+    },
+    "gram": {
+      "ru": "Три «потому что»: -아/어서 — самое частое, -(으)니까 — когда дальше совет или просьба, -기 때문에 — серьёзно и книжно. И как правильно извиняться.",
+      "en": "Three “because”s: -아/어서 is the most common, -(으)니까 when advice or a request follows, -기 때문에 is serious and bookish. Plus how to apologise properly.",
+      "zh": "三个“因为”：-아/어서 最常用，-(으)니까 后面可以接建议或请求，-기 때문에 比较郑重、书面。还有怎么道歉。",
+      "uz": "Uch «chunki»: -아/어서, -(으)니까, -기 때문에. Va uzr soʻrash.",
+      "tg": "Се «чунки»: -아/어서, -(으)니까, -기 때문에. Ва узрхоҳӣ."
+    },
+    "text": {
+      "ru": "Самое неудачное утро Ли Вэя. Найдите все -아/어서 и 때문에.",
+      "en": "Li Wei’s worst morning. Find every -아/어서 and 때문에.",
+      "zh": "李伟最倒霉的一个早上。找出所有的 -아/어서 和 때문에。",
+      "uz": "Li Veyning eng omadsiz ertalabi.",
+      "tg": "Бадтарин субҳи Ли Вей."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй опаздывает на ужин с Минджуном и извиняется. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei is late for dinner with Minjun and apologises. Listen first, then pick a role.",
+      "zh": "李伟和民俊吃晚饭迟到了，向他道歉。先听，再选一个角色。",
+      "uz": "Li Vey kechki ovqatga kechikib, uzr soʻraydi.",
+      "tg": "Ли Вей ба шом дер монда, узр мепурсад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Здесь можно сесть?»",
+        "en": "“May I sit here?”",
+        "zh": "“可以坐这儿吗？”",
+        "uz": "«Bu yerga oʻtirsam boʻladimi?»",
+        "tg": "«Дар ин ҷо нишастан мумкин?»"
+      },
+      "options": [
+        "여기 앉아도 돼요?",
+        "여기 앉아야 돼요?",
+        "여기 앉으면 안 돼요?"
+      ],
+      "answer": "여기 앉아도 돼요?",
+      "why": {
+        "ru": "разрешение → -아/어도 돼요?",
+        "en": "permission → -아/어도 돼요?",
+        "zh": "征求同意 → -아/어도 돼요?",
+        "uz": "→ 도 돼요",
+        "tg": "→ 도 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Здесь курить нельзя.»",
+        "en": "“You mustn’t smoke here.”",
+        "zh": "“这里不能抽烟。”",
+        "uz": "«Bu yerda chekish mumkin emas.»",
+        "tg": "«Дар ин ҷо кашидан мумкин нест.»"
+      },
+      "options": [
+        "여기서 담배를 피워도 돼요.",
+        "여기서 담배를 피우면 안 돼요.",
+        "여기서 담배를 피우지 않아도 돼요."
+      ],
+      "answer": "여기서 담배를 피우면 안 돼요.",
+      "why": {
+        "ru": "«нельзя» → -(으)면 안 돼요",
+        "en": "“mustn’t” → -(으)면 안 돼요",
+        "zh": "“不可以” → -(으)면 안 돼요",
+        "uz": "→ 면 안 돼요",
+        "tg": "→ 면 안 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Завтра можно не приходить.»",
+        "en": "“You don’t have to come tomorrow.”",
+        "zh": "“明天不用来。”",
+        "uz": "«Ertaga kelish shart emas.»",
+        "tg": "«Фардо омадан ҳатмӣ нест.»"
+      },
+      "options": [
+        "내일은 안 와도 돼요.",
+        "내일은 와야 해요.",
+        "내일은 오면 안 돼요."
+      ],
+      "answer": "내일은 안 와도 돼요.",
+      "why": {
+        "ru": "«не обязательно» → 안 -아/어도 돼요",
+        "en": "“don’t have to” → 안 -아/어도 돼요",
+        "zh": "“不用” → 안 -아/어도 돼요",
+        "uz": "→ 안 와도 돼요",
+        "tg": "→ 안 와도 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Это недорого.» (длинное отрицание)",
+        "en": "“It’s not expensive.” (long negation)",
+        "zh": "“不贵。”（长形否定）",
+        "uz": "«Qimmat emas.» (uzun)",
+        "tg": "«Гарон нест.» (дароз)"
+      },
+      "options": [
+        "비싸 않아요.",
+        "비싸지 안아요.",
+        "비싸지 않아요."
+      ],
+      "answer": "비싸지 않아요.",
+      "why": {
+        "ru": "основа + 지 않아요",
+        "en": "stem + 지 않아요",
+        "zh": "词干 + 지 않아요",
+        "uz": "+ 지 않아요",
+        "tg": "+ 지 않아요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«стоять в очереди»",
+        "en": "“to queue”",
+        "zh": "“排队”",
+        "uz": "«navbatda turmoq»",
+        "tg": "«дар навбат истодан»"
+      },
+      "options": [
+        "줄을 버리다",
+        "줄을 앉다",
+        "줄을 서다"
+      ],
+      "answer": "줄을 서다",
+      "why": {
+        "ru": "줄 — очередь, 서다 — стоять",
+        "en": "줄 = queue, 서다 = to stand",
+        "zh": "줄＝队，서다＝站",
+        "uz": "navbat + turmoq",
+        "tg": "навбат + истодан"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "이유",
+      "rom": "iyu",
+      "meaning": {
+        "ru": "причина",
+        "en": "reason",
+        "zh": "理由，原因",
+        "uz": "sabab",
+        "tg": "сабаб"
+      },
+      "note": {
+        "ru": "이유가 뭐예요? — какая причина?",
+        "en": "이유가 뭐예요? = what’s the reason?",
+        "zh": "이유가 뭐예요?＝什么原因？",
+        "uz": "sababi nima?",
+        "tg": "сабаб чист?"
+      }
+    },
+    {
+      "ko": "늦잠",
+      "rom": "neutjam",
+      "meaning": {
+        "ru": "долгий сон утром",
+        "en": "sleeping in",
+        "zh": "睡懒觉",
+        "uz": "uxlab qolish",
+        "tg": "хоби дароз"
+      },
+      "note": {
+        "ru": "늦잠을 잤어요 — проспал",
+        "en": "늦잠을 잤어요 = I overslept",
+        "zh": "늦잠을 잤어요＝睡过头了",
+        "uz": "uxlab qoldim",
+        "tg": "хоб мондам"
+      }
+    },
+    {
+      "ko": "막히다",
+      "rom": "makida",
+      "meaning": {
+        "ru": "быть забитым, перекрытым",
+        "en": "to be blocked, jammed",
+        "zh": "堵，不通",
+        "uz": "tiqilmoq",
+        "tg": "банд шудан"
+      },
+      "note": {
+        "ru": "길이 막혀요 — пробка",
+        "en": "길이 막혀요 = the roads are jammed",
+        "zh": "길이 막혀요＝堵车",
+        "uz": "tirbandlik",
+        "tg": "роҳбандӣ"
+      }
+    },
+    {
+      "ko": "사고",
+      "rom": "sago",
+      "meaning": {
+        "ru": "авария, происшествие",
+        "en": "accident",
+        "zh": "事故",
+        "uz": "avariya",
+        "tg": "садама"
+      },
+      "note": {
+        "ru": "교통사고 — ДТП",
+        "en": "교통사고 = traffic accident",
+        "zh": "교통사고＝交通事故",
+        "uz": "yoʻl-transport hodisasi",
+        "tg": "садамаи нақлиётӣ"
+      }
+    },
+    {
+      "ko": "고장 나다",
+      "rom": "gojang nada",
+      "meaning": {
+        "ru": "ломаться (о технике)",
+        "en": "to break down",
+        "zh": "坏，出故障",
+        "uz": "buzilmoq",
+        "tg": "вайрон шудан"
+      },
+      "note": {
+        "ru": "→ 고장 났어요 — сломалось",
+        "en": "→ 고장 났어요 = it broke",
+        "zh": "→ 고장 났어요＝坏了",
+        "uz": "buzildi",
+        "tg": "вайрон шуд"
+      }
+    },
+    {
+      "ko": "놓치다",
+      "rom": "nochida",
+      "meaning": {
+        "ru": "упустить, опоздать на (транспорт)",
+        "en": "to miss (a bus, a chance)",
+        "zh": "错过",
+        "uz": "oʻtkazib yubormoq",
+        "tg": "аз даст додан"
+      },
+      "note": {
+        "ru": "버스를 놓쳤어요 — опоздал на автобус",
+        "en": "버스를 놓쳤어요 = I missed the bus",
+        "zh": "버스를 놓쳤어요＝没赶上公交车",
+        "uz": "avtobusga ulgurmadim",
+        "tg": "ба автобус нарасидам"
+      }
+    },
+    {
+      "ko": "잊어버리다",
+      "rom": "ijeobeorida",
+      "meaning": {
+        "ru": "забыть",
+        "en": "to forget",
+        "zh": "忘记",
+        "uz": "unutmoq",
+        "tg": "фаромӯш кардан"
+      },
+      "note": {
+        "ru": "→ 잊어버렸어요",
+        "en": "→ 잊어버렸어요 = I forgot",
+        "zh": "→ 잊어버렸어요＝忘了",
+        "uz": "→ 잊어버렸어요",
+        "tg": "→ 잊어버렸어요"
+      }
+    },
+    {
+      "ko": "깜빡하다",
+      "rom": "kkamppakada",
+      "meaning": {
+        "ru": "забыть на минуту, вылететь из головы",
+        "en": "to slip one’s mind",
+        "zh": "一时忘了",
+        "uz": "yoddan chiqmoq",
+        "tg": "аз ёд баромадан"
+      },
+      "note": {
+        "ru": "깜빡했어요! — совсем забыл!",
+        "en": "깜빡했어요! = it slipped my mind!",
+        "zh": "깜빡했어요!＝一下子忘了！",
+        "uz": "yodimdan chiqdi!",
+        "tg": "аз ёдам баромад!"
+      }
+    },
+    {
+      "ko": "죄송하다",
+      "rom": "joesonghada",
+      "meaning": {
+        "ru": "сожалеть (вежливо)",
+        "en": "to be sorry (polite)",
+        "zh": "抱歉（客气）",
+        "uz": "uzr soʻramoq (hurmat bilan)",
+        "tg": "бубахшед (эҳтиромона)"
+      },
+      "note": {
+        "ru": "→ 죄송해요, 죄송합니다",
+        "en": "→ 죄송해요, 죄송합니다",
+        "zh": "→ 죄송해요、죄송합니다",
+        "uz": "→ 죄송해요",
+        "tg": "→ 죄송해요"
+      }
+    },
+    {
+      "ko": "사과하다",
+      "rom": "sagwahada",
+      "meaning": {
+        "ru": "извиняться",
+        "en": "to apologise",
+        "zh": "道歉",
+        "uz": "uzr soʻramoq",
+        "tg": "узр пурсидан"
+      },
+      "note": {
+        "ru": "→ 사과해요; не путать с 사과 «яблоко»",
+        "en": "→ 사과해요; not to be confused with 사과 “apple”",
+        "zh": "→ 사과해요；别和 사과“苹果”搞混",
+        "uz": "olma bilan adashtirmang",
+        "tg": "бо себ омехта накунед"
+      }
+    },
+    {
+      "ko": "급하다",
+      "rom": "geuphada",
+      "meaning": {
+        "ru": "срочный, спешный",
+        "en": "urgent",
+        "zh": "急",
+        "uz": "shoshilinch",
+        "tg": "фаврӣ"
+      },
+      "note": {
+        "ru": "급한 일 — срочное дело",
+        "en": "급한 일 = something urgent",
+        "zh": "급한 일＝急事",
+        "uz": "shoshilinch ish",
+        "tg": "кори фаврӣ"
+      }
+    },
+    {
+      "ko": "갑자기",
+      "rom": "gapjagi",
+      "meaning": {
+        "ru": "вдруг, внезапно",
+        "en": "suddenly",
+        "zh": "突然",
+        "uz": "birdan",
+        "tg": "ногаҳон |"
+      }
+    },
+    {
+      "ko": "아직",
+      "rom": "ajik",
+      "meaning": {
+        "ru": "ещё (не)",
+        "en": "still, (not) yet",
+        "zh": "还，尚未",
+        "uz": "hali",
+        "tg": "ҳанӯз"
+      },
+      "note": {
+        "ru": "아직 안 왔어요 — ещё не пришёл",
+        "en": "아직 안 왔어요 = hasn’t come yet",
+        "zh": "아직 안 왔어요＝还没来",
+        "uz": "hali kelmadi",
+        "tg": "ҳанӯз наомад"
+      }
+    },
+    {
+      "ko": "벌써",
+      "rom": "beolsseo",
+      "meaning": {
+        "ru": "уже",
+        "en": "already",
+        "zh": "已经",
+        "uz": "allaqachon",
+        "tg": "аллакай"
+      },
+      "note": {
+        "ru": "벌써 왔어요? — уже пришли?",
+        "en": "벌써 왔어요? = you’re here already?",
+        "zh": "벌써 왔어요?＝已经来了？",
+        "uz": "allaqachon keldingizmi?",
+        "tg": "аллакай омадед?"
+      }
+    },
+    {
+      "ko": "왜냐하면",
+      "rom": "waenyahamyeon",
+      "meaning": {
+        "ru": "потому что (в начале фразы)",
+        "en": "because (at the start of a sentence)",
+        "zh": "因为（句首）",
+        "uz": "chunki",
+        "tg": "чунки"
+      },
+      "note": {
+        "ru": "왜냐하면 …기 때문이에요",
+        "en": "왜냐하면 …기 때문이에요",
+        "zh": "왜냐하면 …기 때문이에요",
+        "uz": "chunki",
+        "tg": "чунки"
+      }
+    },
+    {
+      "ko": "기분",
+      "rom": "gibun",
+      "meaning": {
+        "ru": "настроение",
+        "en": "mood, feeling",
+        "zh": "心情",
+        "uz": "kayfiyat",
+        "tg": "кайфият"
+      },
+      "note": {
+        "ru": "기분이 좋아요 — хорошее настроение",
+        "en": "기분이 좋아요 = I’m in a good mood",
+        "zh": "기분이 좋아요＝心情好",
+        "uz": "kayfiyat yaxshi",
+        "tg": "кайфият хуб"
+      }
+    },
+    {
+      "ko": "화나다",
+      "rom": "hwanada",
+      "meaning": {
+        "ru": "злиться",
+        "en": "to get angry",
+        "zh": "生气",
+        "uz": "jahli chiqmoq",
+        "tg": "хашмгин шудан"
+      },
+      "note": {
+        "ru": "→ 화났어요? — вы сердитесь?",
+        "en": "→ 화났어요? = are you angry?",
+        "zh": "→ 화났어요?＝生气了吗？",
+        "uz": "jahlingiz chiqdimi?",
+        "tg": "хашмгин шудед?"
+      }
+    },
+    {
+      "ko": "배고프다",
+      "rom": "baegopeuda",
+      "meaning": {
+        "ru": "голодный",
+        "en": "hungry",
+        "zh": "饿",
+        "uz": "och",
+        "tg": "гурусна"
+      },
+      "note": {
+        "ru": "→ 배고파요 (ㅡ выпадает)",
+        "en": "→ 배고파요 (ㅡ drops)",
+        "zh": "→ 배고파요（ㅡ 脱落）",
+        "uz": "→ 배고파요",
+        "tg": "→ 배고파요"
+      }
+    },
+    {
+      "ko": "때문",
+      "rom": "ttaemun",
+      "meaning": {
+        "ru": "из-за, по причине",
+        "en": "because of",
+        "zh": "因为，由于",
+        "uz": "sababli",
+        "tg": "аз сабаби"
+      },
+      "note": {
+        "ru": "비 때문에 — из-за дождя",
+        "en": "비 때문에 = because of the rain",
+        "zh": "비 때문에＝因为下雨",
+        "uz": "yomgʻir sababli",
+        "tg": "аз сабаби борон"
+      }
+    },
+    {
+      "ko": "우산",
+      "rom": "usan",
+      "meaning": {
+        "ru": "зонт",
+        "en": "umbrella",
+        "zh": "雨伞",
+        "uz": "soyabon",
+        "tg": "чатр"
+      },
+      "note": {
+        "ru": "우산을 가져가세요 — возьмите зонт",
+        "en": "우산을 가져가세요 = take an umbrella",
+        "zh": "우산을 가져가세요＝带上伞吧",
+        "uz": "soyabon oling",
+        "tg": "чатр гиред"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어서 — «потому что» (самое частое)",
+          "en": "1. -아/어서 — “because” (the most common)",
+          "zh": "1. -아/어서 —— “因为”（最常用）",
+          "uz": "1. -아/어서 — «chunki» (eng koʻp)",
+          "tg": "1. -아/어서 — «чунки» (маъмултарин)"
+        },
+        "body": {
+          "ru": "Форма как у -아요/-어요, только вместо 요 — 서: 늦잠을 자서 늦었어요 — проспал, поэтому опоздал; 배고파서 밥을 먹었어요. Время ставится только в конце: 늦어서 (а не 늦었어서) 미안해요. После существительного — (이)라서: 휴일이라서 사람이 많아요 — выходной, поэтому много людей. Важно: после -아/어서 нельзя «давайте» и «сделайте» — для этого есть -(으)니까.",
+          "en": "Same form as -아요/-어요, but 서 instead of 요: 늦잠을 자서 늦었어요 = I overslept, so I was late; 배고파서 밥을 먹었어요. Tense goes only at the end: 늦어서 (not 늦었어서) 미안해요. After a noun use (이)라서: 휴일이라서 사람이 많아요 = it’s a holiday, so it’s crowded. Important: you can’t follow -아/어서 with “let’s” or “please do” — use -(으)니까 for that.",
+          "zh": "形式和 -아요/-어요 一样，只是把 요 换成 서：늦잠을 자서 늦었어요＝睡过头了，所以迟到了；배고파서 밥을 먹었어요。时态只放在句末：늦어서（不是 늦었어서）미안해요。名词后用 (이)라서：휴일이라서 사람이 많아요＝因为是假日，人很多。注意：-아/어서 后面不能接“……吧”和“请……”，那要用 -(으)니까。",
+          "uz": "-아요/-어요 shakli + 서: 늦잠을 자서 늦었어요. Zamon faqat oxirida. Ot + (이)라서. Keyin buyruq boʻlmaydi.",
+          "tg": "Шакли -아요/-어요 + 서: 늦잠을 자서 늦었어요. Замон танҳо дар охир. Исм + (이)라서. Баъд амр намешавад."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)니까 — «раз так, поэтому»",
+          "en": "2. -(으)니까 — “since, so”",
+          "zh": "2. -(으)니까 —— “既然，因为……所以”",
+          "uz": "2. -(으)니까 — «…gani uchun»",
+          "tg": "2. -(으)니까 — «чун ки»"
+        },
+        "body": {
+          "ru": "Основа на гласную или ㄹ + 니까, на согласную + 으니까: 비가 오니까 우산을 가져가세요 — идёт дождь, так что возьмите зонт; 늦었으니까 택시를 탑시다 — мы опаздываем, давайте на такси. Отличие от -아/어서: после -(으)니까 можно просить, советовать, предлагать, и прошедшее время внутри допустимо: 늦었으니까. Звучит как «раз уж так, то…». Для извинения не подходит: 늦었으니까 미안해요 — странно, нужно 늦어서 미안해요. У ㄹ выпадает: 머니까, 사니까.",
+          "en": "Stem ending in a vowel or ㄹ + 니까, in a consonant + 으니까: 비가 오니까 우산을 가져가세요 = it’s raining, so take an umbrella; 늦었으니까 택시를 탑시다 = we’re late, let’s take a taxi. Unlike -아/어서, -(으)니까 can be followed by requests, advice and suggestions, and it allows the past inside: 늦었으니까. It feels like “since that’s the case…”. It doesn’t work for apologies: 늦었으니까 미안해요 sounds odd — use 늦어서 미안해요. ㄹ drops: 머니까, 사니까.",
+          "zh": "元音或 ㄹ 结尾的词干 + 니까，辅音结尾 + 으니까：비가 오니까 우산을 가져가세요＝下雨了，带上伞吧；늦었으니까 택시를 탑시다＝已经晚了，我们打车吧。和 -아/어서 不同：-(으)니까 后面可以接请求、建议、提议，前面也可以用过去时：늦었으니까。感觉像“既然……那就……”。道歉时不能用：늦었으니까 미안해요 很奇怪，要说 늦어서 미안해요。ㄹ 会脱落：머니까、사니까。",
+          "uz": "Unli va ㄹ dan keyin 니까, undoshdan keyin 으니까: 비가 오니까 우산을 가져가세요. Keyin taklif va buyruq boʻladi. Uzr uchun emas.",
+          "tg": "Баъди садонок ва ㄹ 니까, баъди ҳамсадо 으니까: 비가 오니까 우산을 가져가세요. Баъд пешниҳод ва амр мешавад. Барои узр не."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -기 때문에 / N 때문에 — «из-за того, что»",
+          "en": "3. -기 때문에 / N 때문에 — “because of”",
+          "zh": "3. -기 때문에 / N 때문에 —— “因为，由于”",
+          "uz": "3. -기 때문에 / N 때문에 — «sababli»",
+          "tg": "3. -기 때문에 / N 때문에 — «аз сабаби»"
+        },
+        "body": {
+          "ru": "Самое серьёзное «потому что» — в письме, новостях, объяснениях начальнику. Основа + 기 때문에: 길이 막히기 때문에 늦었습니다. Прошедшее можно: 사고가 났기 때문에. С существительным — просто 때문에: 비 때문에, 시험 때문에 바빠요. Частая пара: 왜냐하면 … 때문이에요 — «потому что …»: 왜 늦었어요? — 왜냐하면 버스를 놓쳤기 때문이에요.",
+          "en": "The most serious “because” — for writing, news, explaining to your boss. Stem + 기 때문에: 길이 막히기 때문에 늦었습니다. The past is fine: 사고가 났기 때문에. With a noun just use 때문에: 비 때문에, 시험 때문에 바빠요. A common pair: 왜냐하면 … 때문이에요 = “that’s because …”: 왜 늦었어요? — 왜냐하면 버스를 놓쳤기 때문이에요.",
+          "zh": "最郑重的“因为”，用于书面、新闻、向上司解释。词干 + 기 때문에：길이 막히기 때문에 늦었습니다。可以用过去时：사고가 났기 때문에。名词后直接加 때문에：비 때문에，시험 때문에 바빠요。常见搭配：왜냐하면 … 때문이에요＝“因为……”：왜 늦었어요? —— 왜냐하면 버스를 놓쳤기 때문이에요。",
+          "uz": "Eng jiddiy «chunki»: 막히기 때문에. Ot + 때문에: 비 때문에. 왜냐하면 … 때문이에요.",
+          "tg": "«Чунки»-и ҷиддитарин: 막히기 때문에. Исм + 때문에: 비 때문에. 왜냐하면 … 때문이에요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. Как извиниться и ответить",
+          "en": "4. How to apologise and respond",
+          "zh": "4. 怎么道歉和回应",
+          "uz": "4. Uzr soʻrash va javob berish",
+          "tg": "4. Узр пурсидан ва ҷавоб додан"
+        },
+        "body": {
+          "ru": "Извинение = причина с -아/어서 + 미안해요 / 죄송해요: 늦어서 죄송해요; 연락 못 해서 미안해요. 죄송합니다 — вежливее всего (начальнику, незнакомым). Ответить: 괜찮아요 — ничего; 신경 쓰지 마세요 — не берите в голову; 다음부터 조심하세요 — в следующий раз будьте внимательнее. А чтобы попросить прощения у друга, говорят 미안해, но это уже неформальная речь.",
+          "en": "An apology = reason with -아/어서 + 미안해요 / 죄송해요: 늦어서 죄송해요; 연락 못 해서 미안해요. 죄송합니다 is the most polite (to a boss or strangers). To respond: 괜찮아요 = it’s fine; 신경 쓰지 마세요 = don’t worry about it; 다음부터 조심하세요 = be more careful next time. Between close friends people say 미안해, but that’s casual speech.",
+          "zh": "道歉＝用 -아/어서 说原因 + 미안해요／죄송해요：늦어서 죄송해요；연락 못 해서 미안해요。죄송합니다 最客气（对上司、陌生人）。回应：괜찮아요＝没关系；신경 쓰지 마세요＝别放在心上；다음부터 조심하세요＝下次注意。好朋友之间说 미안해，那是非敬语。",
+          "uz": "Uzr = sabab (-아/어서) + 미안해요 / 죄송해요. Javob: 괜찮아요, 신경 쓰지 마세요.",
+          "tg": "Узр = сабаб (-아/어서) + 미안해요 / 죄송해요. Ҷавоб: 괜찮아요, 신경 쓰지 마세요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "A/V-아/어서",
+          "examples": "늦어서 · 바빠서 · 아파서",
+          "label": {
+            "ru": "глагол / прилагательное",
+            "en": "verb / adjective",
+            "zh": "动词／形容词",
+            "uz": "fe’l / sifat",
+            "tg": "феъл / сифат"
+          }
+        },
+        {
+          "form": "N(이)라서",
+          "examples": "휴일이라서 · 학생이라서",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-니까",
+          "examples": "오니까 · 바쁘니까 · 머니까",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "-으니까",
+          "examples": "있으니까 · 늦었으니까 · 많으니까",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "A/V-기 때문에",
+          "examples": "막히기 때문에 · 바쁘기 때문에 · 늦었기 때문에",
+          "label": {
+            "ru": "глагол / прилагательное",
+            "en": "verb / adjective",
+            "zh": "动词／形容词",
+            "uz": "fe’l / sifat",
+            "tg": "феъл / сифат"
+          }
+        },
+        {
+          "form": "N 때문에",
+          "examples": "비 때문에 · 시험 때문에",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        },
+        {
+          "form": "왜냐하면 …기 때문이에요",
+          "examples": "왜냐하면 아팠기 때문이에요",
+          "label": {
+            "ru": "ответ «почему»",
+            "en": "answering “why”",
+            "zh": "回答“为什么”",
+            "uz": "«nega»ga javob",
+            "tg": "ҷавоб ба «чаро»"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-아/어서 미안해요 / 죄송해요",
+          "examples": "늦어서 죄송해요 · 연락 못 해서 미안해요",
+          "label": {
+            "ru": "извинение",
+            "en": "apology",
+            "zh": "道歉",
+            "uz": "uzr",
+            "tg": "узр"
+          }
+        },
+        {
+          "form": "괜찮아요 · 신경 쓰지 마세요",
+          "examples": "다음부터 조심하세요",
+          "label": {
+            "ru": "ответ",
+            "en": "response",
+            "zh": "回应",
+            "uz": "javob",
+            "tg": "ҷавоб"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "늦잠을 자서 수업에 늦었어요.",
+        "rom": "Neutjameul jaseo sueobe neujeosseoyo.",
+        "tr": {
+          "ru": "Я проспал и опоздал на занятие.",
+          "en": "I overslept and was late for class.",
+          "zh": "我睡过头了，上课迟到了。",
+          "uz": "Uxlab qolib, darsga kechikdim.",
+          "tg": "Хоб монда, ба дарс дер мондам."
+        }
+      },
+      {
+        "ko": "오늘은 휴일이라서 지하철에 사람이 적어요.",
+        "rom": "Oneureun hyuiriraseo jihacheore sarami jeogeoyo.",
+        "tr": {
+          "ru": "Сегодня выходной, поэтому в метро мало людей.",
+          "en": "It’s a holiday today, so the metro isn’t busy.",
+          "zh": "今天是假日，所以地铁里人很少。",
+          "uz": "Bugun bayram, shuning uchun metroda odam kam.",
+          "tg": "Имрӯз рӯзи истироҳат, барои ҳамин дар метро одам кам."
+        },
+        "note": {
+          "ru": "적다 — мало",
+          "en": "적다 = few, little",
+          "zh": "적다＝少",
+          "uz": "kam",
+          "tg": "кам"
+        }
+      },
+      {
+        "ko": "비가 오니까 우산을 가져가세요.",
+        "rom": "Biga onikka usaneul gajyeogaseyo.",
+        "tr": {
+          "ru": "Идёт дождь, так что возьмите зонт.",
+          "en": "It’s raining, so take an umbrella.",
+          "zh": "下雨了，带上伞吧。",
+          "uz": "Yomgʻir yogʻyapti, soyabon oling.",
+          "tg": "Борон меборад, чатр гиред."
+        },
+        "note": {
+          "ru": "가져가다 — брать с собой",
+          "en": "가져가다 = to take along",
+          "zh": "가져가다＝带走",
+          "uz": "olib ketmoq",
+          "tg": "бо худ бурдан"
+        }
+      },
+      {
+        "ko": "시간이 없으니까 택시를 탑시다.",
+        "rom": "Sigani eopseunikka taeksireul tapsida.",
+        "tr": {
+          "ru": "Времени нет, давайте возьмём такси.",
+          "en": "We’re short on time, let’s take a taxi.",
+          "zh": "没时间了，我们打车吧。",
+          "uz": "Vaqt yoʻq, taksiga chiqaylik.",
+          "tg": "Вақт нест, бо такси равем."
+        }
+      },
+      {
+        "ko": "교통사고 때문에 길이 많이 막혀요.",
+        "rom": "Gyotongsago ttaemune giri mani makyeoyo.",
+        "tr": {
+          "ru": "Из-за аварии большая пробка.",
+          "en": "There’s a big jam because of an accident.",
+          "zh": "因为交通事故，路堵得很厉害。",
+          "uz": "Avariya sababli katta tirbandlik.",
+          "tg": "Аз сабаби садама роҳбандии калон."
+        }
+      },
+      {
+        "ko": "연락 못 해서 정말 죄송합니다.",
+        "rom": "Yeollak mot haeseo jeongmal joesonghamnida.",
+        "tr": {
+          "ru": "Простите, пожалуйста, что не смог связаться.",
+          "en": "I’m really sorry I couldn’t get in touch.",
+          "zh": "没能联系您，真是抱歉。",
+          "uz": "Bogʻlana olmaganim uchun kechirasiz.",
+          "tg": "Бубахшед, ки тамос гирифта натавонистам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "머리가 __ 병원에 갔어요.",
+        "options": [
+          "아프니까",
+          "아파서"
+        ],
+        "answer": "아파서",
+        "why": {
+          "ru": "факт о прошлом, дальше нет просьбы → -아/어서",
+          "en": "a past fact, no request follows → -아/어서",
+          "zh": "过去的事实，后面没有请求 → -아/어서",
+          "uz": "→ 아파서",
+          "tg": "→ 아파서"
+        }
+      },
+      {
+        "question": "늦어서 __.",
+        "options": [
+          "미안해요",
+          "미안했어서요"
+        ],
+        "answer": "미안해요",
+        "why": {
+          "ru": "извинение: -아/어서 + 미안해요",
+          "en": "apology: -아/어서 + 미안해요",
+          "zh": "道歉：-아/어서 + 미안해요",
+          "uz": "→ 미안해요",
+          "tg": "→ 미안해요"
+        }
+      },
+      {
+        "question": "길이 __ 지하철을 타세요.",
+        "options": [
+          "막혀서",
+          "막히니까"
+        ],
+        "answer": "막히니까",
+        "why": {
+          "ru": "дальше совет «сядьте» → -(으)니까",
+          "en": "advice follows → -(으)니까",
+          "zh": "后面是建议 → -(으)니까",
+          "uz": "maslahat → 니까",
+          "tg": "маслиҳат → 니까"
+        }
+      },
+      {
+        "question": "날씨가 __ 같이 산책합시다.",
+        "options": [
+          "좋으니까",
+          "좋아서"
+        ],
+        "answer": "좋으니까",
+        "why": {
+          "ru": "дальше «давайте» → -(으)니까",
+          "en": "“let’s” follows → -(으)니까",
+          "zh": "后面是“……吧” → -(으)니까",
+          "uz": "→ 좋으니까",
+          "tg": "→ 좋으니까"
+        }
+      },
+      {
+        "question": "어제 너무 __ 일찍 잤어요.",
+        "options": [
+          "피곤해서",
+          "피곤했어서"
+        ],
+        "answer": "피곤해서",
+        "why": {
+          "ru": "время только в конце: 피곤해서",
+          "en": "tense only at the end: 피곤해서",
+          "zh": "时态只放句末：피곤해서",
+          "uz": "→ 피곤해서",
+          "tg": "→ 피곤해서"
+        }
+      },
+      {
+        "question": "시험 __ 요즘 바빠요.",
+        "options": [
+          "이라서 때문에",
+          "때문에"
+        ],
+        "answer": "때문에",
+        "why": {
+          "ru": "существительное + 때문에",
+          "en": "noun + 때문에",
+          "zh": "名词 + 때문에",
+          "uz": "ot + 때문에",
+          "tg": "исм + 때문에"
+        }
+      },
+      {
+        "question": "왜 안 왔어요? — 왜냐하면 갑자기 일이 __ 때문이에요.",
+        "options": [
+          "생겨서",
+          "생겼기"
+        ],
+        "answer": "생겼기",
+        "why": {
+          "ru": "왜냐하면 … -기 때문이에요",
+          "en": "왜냐하면 … -기 때문이에요",
+          "zh": "왜냐하면 … -기 때문이에요",
+          "uz": "→ 생겼기",
+          "tg": "→ 생겼기"
+        }
+      },
+      {
+        "question": "내일은 __ 학교에 안 가요.",
+        "options": [
+          "휴일이라서",
+          "휴일이어서 때문에"
+        ],
+        "answer": "휴일이라서",
+        "why": {
+          "ru": "существительное → (이)라서",
+          "en": "noun → (이)라서",
+          "zh": "名词 → (이)라서",
+          "uz": "ot → 이라서",
+          "tg": "исм → 이라서"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "오늘 아침은 정말 힘들었어요.",
+      "rom": "Oneul achimeun jeongmal himdeureosseoyo.",
+      "tr": {
+        "ru": "Сегодняшнее утро было очень тяжёлым.",
+        "en": "This morning was really rough.",
+        "zh": "今天早上真是太难了。",
+        "uz": "Bugun ertalab juda ogʻir boʻldi.",
+        "tg": "Субҳи имрӯз хеле душвор буд."
+      }
+    },
+    {
+      "ko": "어제 늦게 자서 늦잠을 잤어요.",
+      "rom": "Eoje neutge jaseo neutjameul jasseoyo.",
+      "tr": {
+        "ru": "Вчера поздно лёг и проспал.",
+        "en": "I went to bed late yesterday, so I overslept.",
+        "zh": "昨天睡得晚，今天睡过头了。",
+        "uz": "Kecha kech yotib, uxlab qoldim.",
+        "tg": "Дирӯз дер хобидам ва хоб мондам."
+      }
+    },
+    {
+      "ko": "휴대폰이 고장 나서 알람이 안 울렸어요.",
+      "rom": "Hyudaeponi gojang naseo allami an ullyeosseoyo.",
+      "tr": {
+        "ru": "Телефон сломался, поэтому будильник не прозвенел.",
+        "en": "My phone broke, so the alarm didn’t go off.",
+        "zh": "手机坏了，闹钟没响。",
+        "uz": "Telefon buzilib, budilnik chalinmadi.",
+        "tg": "Телефон вайрон шуда, соатзанг занг назад."
+      },
+      "note": {
+        "ru": "알람이 울리다 — звонит будильник",
+        "en": "알람이 울리다 = the alarm rings",
+        "zh": "알람이 울리다＝闹钟响",
+        "uz": "budilnik chalinadi",
+        "tg": "соатзанг занг мезанад"
+      }
+    },
+    {
+      "ko": "급하게 나갔지만 버스를 놓쳤어요.",
+      "rom": "Geuphage nagatjiman beoseureul nochyeosseoyo.",
+      "tr": {
+        "ru": "Выбежал в спешке, но опоздал на автобус.",
+        "en": "I rushed out, but missed the bus.",
+        "zh": "我急急忙忙出门，可还是没赶上公交车。",
+        "uz": "Shoshib chiqdim, lekin avtobusga ulgurmadim.",
+        "tg": "Шитобон баромадам, аммо ба автобус нарасидам."
+      },
+      "note": {
+        "ru": "급하게 — в спешке",
+        "en": "급하게 = in a hurry",
+        "zh": "급하게＝急忙地",
+        "uz": "shoshib",
+        "tg": "шитобон"
+      }
+    },
+    {
+      "ko": "그리고 비가 오는데 우산도 잊어버렸어요.",
+      "rom": "Geurigo biga oneunde usando ijeobeoryeosseoyo.",
+      "tr": {
+        "ru": "А ещё шёл дождь, а я забыл зонт.",
+        "en": "And it was raining, and I’d forgotten my umbrella.",
+        "zh": "而且下着雨，我还忘了带伞。",
+        "uz": "Yana yomgʻir yogʻardi, soyabonni ham unutibman.",
+        "tg": "Ва борон меборид, чатрро ҳам фаромӯш кардам."
+      },
+      "note": {
+        "ru": "-는데 — «а при этом» (урок 23)",
+        "en": "-는데 = “and meanwhile” (lesson 23)",
+        "zh": "-는데＝“……而……”（第23课）",
+        "uz": "-는데 — holbuki",
+        "tg": "-는데 — дар ҳоле ки"
+      }
+    },
+    {
+      "ko": "중간시험 날이라서 정말 걱정했어요.",
+      "rom": "Junggansiheom nariraseo jeongmal geokjeonghaesseoyo.",
+      "tr": {
+        "ru": "А ведь это был день промежуточного экзамена — я так переживал.",
+        "en": "It was the midterm day, so I was really worried.",
+        "zh": "那天是期中考试，我特别着急。",
+        "uz": "Oraliq imtihon kuni edi, juda xavotirlandim.",
+        "tg": "Рӯзи имтиҳони мобайнӣ буд, хеле хавотир шудам."
+      }
+    },
+    {
+      "ko": "다행히 선생님이 \"괜찮아요. 시험은 아직 시작 안 했어요.\"라고 말했어요.",
+      "rom": "Dahaenghi seonsaengnimi \"gwaenchanayo. Siheomeun ajik sijak an haesseoyo.\"rago malhaesseoyo.",
+      "tr": {
+        "ru": "К счастью, учитель сказал: «Ничего. Экзамен ещё не начался».",
+        "en": "Luckily, the teacher said, “It’s fine. The exam hasn’t started yet.”",
+        "zh": "幸好老师说：“没关系，考试还没开始。”",
+        "uz": "Baxtimga oʻqituvchi «Hechqisi yoʻq, imtihon hali boshlanmadi» dedi.",
+        "tg": "Хушбахтона муаллим гуфт: «Ҳеҷ гап не, имтиҳон ҳанӯз сар нашуд»."
+      },
+      "note": {
+        "ru": "다행히 — к счастью; -라고 말했어요 — «сказал: …»",
+        "en": "다행히 = luckily; -라고 말했어요 = said “…”",
+        "zh": "다행히＝幸好；-라고 말했어요＝说“……”",
+        "uz": "baxtimga",
+        "tg": "хушбахтона"
+      }
+    },
+    {
+      "ko": "오늘은 일찍 자야 해요. 그리고 새 휴대폰을 사야 해요!",
+      "rom": "Oneureun iljjik jaya haeyo. Geurigo sae hyudaeponeul saya haeyo!",
+      "tr": {
+        "ru": "Сегодня нужно лечь пораньше. И купить новый телефон!",
+        "en": "Tonight I have to go to bed early. And buy a new phone!",
+        "zh": "今天得早点睡，还得买个新手机！",
+        "uz": "Bugun erta yotishim kerak. Va yangi telefon olishim kerak!",
+        "tg": "Имшаб бояд барвақт хобам. Ва телефони нав харам!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨! 여기예요.",
+        "rom": "Riwei ssi! Yeogiyeyo.",
+        "tr": {
+          "ru": "Ли Вэй! Я здесь.",
+          "en": "Li Wei! Over here.",
+          "zh": "李伟！我在这儿。",
+          "uz": "Li Vey! Shu yerdaman.",
+          "tg": "Ли Вей! Ман дар ин ҷо."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 늦어서 정말 미안해요. 많이 기다렸어요?",
+        "rom": "Minjun ssi, neujeoseo jeongmal mianhaeyo. Mani gidaryeosseoyo?",
+        "tr": {
+          "ru": "Минджун, простите, что опоздал. Долго ждали?",
+          "en": "Minjun, I’m so sorry I’m late. Have you been waiting long?",
+          "zh": "民俊，对不起我来晚了。等了很久吗？",
+          "uz": "Minjun, kechikkanim uchun kechiring. Koʻp kutdingizmi?",
+          "tg": "Минҷун, бубахшед, ки дер мондам. Бисёр интизор шудед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 괜찮아요. 저도 방금 왔어요. 무슨 일 있었어요?",
+        "rom": "Aniyo, gwaenchanayo. Jeodo banggeum wasseoyo. Museun il isseosseoyo?",
+        "tr": {
+          "ru": "Нет, ничего. Я тоже только пришёл. Что-то случилось?",
+          "en": "No, it’s fine. I just got here too. Did something happen?",
+          "zh": "没事，我也刚到。出什么事了吗？",
+          "uz": "Yoʻq, hechqisi yoʻq. Men ham hozirgina keldim. Nima boʻldi?",
+          "tg": "Не, ҳеҷ гап не. Ман ҳам ҳозир омадам. Чизе шуд?"
+        },
+        "note": {
+          "ru": "방금 — только что",
+          "en": "방금 = just now",
+          "zh": "방금＝刚刚",
+          "uz": "hozirgina",
+          "tg": "ҳозир"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "학교에서 갑자기 회의가 생겨서 늦게 나왔어요.",
+        "rom": "Hakgyoeseo gapjagi hoeuiga saenggyeoseo neutge nawasseoyo.",
+        "tr": {
+          "ru": "В школе вдруг назначили собрание, поэтому вышел поздно.",
+          "en": "A meeting suddenly came up at school, so I left late.",
+          "zh": "学校突然有个会，所以出来晚了。",
+          "uz": "Maktabda birdan yigʻilish boʻlib, kech chiqdim.",
+          "tg": "Дар мактаб ногаҳон ҷаласа шуд, барои ҳамин дер баромадам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그리고 비 때문에 길도 많이 막혔어요.",
+        "rom": "Geurigo bi ttaemune gildo mani makyeosseoyo.",
+        "tr": {
+          "ru": "А ещё из-за дождя были большие пробки.",
+          "en": "And the roads were jammed because of the rain.",
+          "zh": "而且因为下雨，路上很堵。",
+          "uz": "Yana yomgʻir sababli tirbandlik katta edi.",
+          "tg": "Ва аз сабаби борон роҳбандӣ калон буд."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "비 오는 날에는 항상 그래요. 전화하지 그랬어요?",
+        "rom": "Bi oneun nareneun hangsang geuraeyo. Jeonhwahaji geuraesseoyo?",
+        "tr": {
+          "ru": "В дождь всегда так. Почему не позвонили?",
+          "en": "It’s always like that when it rains. Why didn’t you call?",
+          "zh": "下雨天总是这样。怎么没打个电话？",
+          "uz": "Yomgʻirli kunda doim shunday. Nega qoʻngʻiroq qilmadingiz?",
+          "tg": "Дар рӯзи боронӣ ҳамеша ҳамин тавр. Чаро занг назадед?"
+        },
+        "note": {
+          "ru": "항상 — всегда; -지 그랬어요? — «надо было бы…»",
+          "en": "항상 = always; -지 그랬어요? = “why didn’t you…?”",
+          "zh": "항상＝总是；-지 그랬어요?＝“怎么不……呢”",
+          "uz": "doim",
+          "tg": "ҳамеша"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "휴대폰 배터리가 다 돼서 전화를 못 했어요. 죄송해요.",
+        "rom": "Hyudaepon baeteoriga da dwaeseo jeonhwareul mot haesseoyo. Joesonghaeyo.",
+        "tr": {
+          "ru": "Телефон сел, поэтому не смог позвонить. Простите.",
+          "en": "My phone battery died, so I couldn’t call. Sorry.",
+          "zh": "手机没电了，没能打电话。对不起。",
+          "uz": "Telefon quvvati tugab, qoʻngʻiroq qila olmadim.",
+          "tg": "Батареяи телефон тамом шуд, занг зада натавонистам."
+        },
+        "note": {
+          "ru": "배터리가 다 되다 — разрядиться",
+          "en": "배터리가 다 되다 = the battery runs out",
+          "zh": "배터리가 다 되다＝没电",
+          "uz": "quvvat tugadi",
+          "tg": "батарея тамом шуд"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "신경 쓰지 마세요. 배고프니까 빨리 주문합시다!",
+        "rom": "Singyeong sseuji maseyo. Baegopeunikka ppalli jumunhapsida!",
+        "tr": {
+          "ru": "Не берите в голову. Мы голодные — давайте скорее заказывать!",
+          "en": "Don’t worry about it. We’re hungry, so let’s order quickly!",
+          "zh": "别放在心上。饿了，我们快点菜吧！",
+          "uz": "Ahamiyat bermang. Ochmiz, tezroq buyurtma beraylik!",
+          "tg": "Парво накунед. Гуруснаем, зудтар фармоиш диҳем!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 오늘은 제가 늦었으니까 제가 살게요.",
+        "rom": "Ne! Oneureun jega neujeosseunikka jega salgeyo.",
+        "tr": {
+          "ru": "Да! Сегодня я опоздал, так что угощаю я.",
+          "en": "Yes! I was late today, so it’s my treat.",
+          "zh": "好！今天我迟到了，我请客。",
+          "uz": "Ha! Bugun men kechikdim, shuning uchun men toʻlayman.",
+          "tg": "Ҳа! Имрӯз ман дер мондам, барои ҳамин ман мепардозам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 그럼 제일 비싼 걸 먹을게요!",
+        "rom": "Haha, geureom jeil bissan geol meogeulgeyo!",
+        "tr": {
+          "ru": "Ха-ха, тогда закажу самое дорогое!",
+          "en": "Haha, then I’ll order the most expensive thing!",
+          "zh": "哈哈，那我点最贵的！",
+          "uz": "Ha-ha, unda eng qimmatini yeyman!",
+          "tg": "Ҳа-ҳа, пас аз ҳама гаронро мехӯрам!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "농담이죠? 다음부터는 꼭 일찍 올게요!",
+        "rom": "Nongdamijyo? Daeumbuteoneun kkok iljjik olgeyo!",
+        "tr": {
+          "ru": "Вы шутите? В следующий раз обязательно приду пораньше!",
+          "en": "You’re joking, right? Next time I’ll definitely come early!",
+          "zh": "开玩笑的吧？下次我一定早点来！",
+          "uz": "Hazillashyapsizmi? Keyingi safar albatta erta kelaman!",
+          "tg": "Шӯхӣ мекунед? Дафъаи дигар ҳатман барвақт меоям!"
+        },
+        "note": {
+          "ru": "농담 — шутка",
+          "en": "농담 = joke",
+          "zh": "농담＝玩笑",
+          "uz": "hazil",
+          "tg": "шӯхӣ"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "코리안 타임",
+    "fact": {
+      "ru": "Раньше в Корее говорили 코리안 타임 — «корейское время», то есть привычка опаздывать на 10–20 минут. Сегодня это почти ушло: метро ходит по минутам, а опоздание на работу или экзамен — серьёзное дело. Если опаздываете хотя бы на пять минут, принято написать заранее: 죄송해요, 10분 정도 늦을 것 같아요.",
+      "en": "Koreans used to talk about 코리안 타임 — “Korean time” — the habit of being 10–20 minutes late. Today it has mostly gone: the metro runs to the minute and being late for work or an exam is serious. If you’ll be even five minutes late, it’s polite to text ahead: 죄송해요, 10분 정도 늦을 것 같아요.",
+      "zh": "以前韩国人常说 코리안 타임——“韩国时间”，指迟到十到二十分钟的习惯。现在这种说法已经不多了：地铁准点到分钟，上班或考试迟到是很严重的事。哪怕只晚五分钟，也最好提前发信息：죄송해요, 10분 정도 늦을 것 같아요。",
+      "uz": "Ilgari 코리안 타임 — kechikish odati — deyishardi. Hozir kechiksangiz, oldindan yozing.",
+      "tg": "Пештар 코리안 타임 — одати дер мондан — мегуфтанд. Ҳоло агар дер монед, пешакӣ нависед."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Объясните, почему вы опоздали или не пришли. Шаблоны: {action}아/어서 늦었어요 — 버스를 놓쳐서 늦었어요, опоздал на автобус, поэтому опоздал; {action}아/어서 죄송해요 — 연락 못 해서 죄송해요; {action}(으)니까 {action}(으)ㅂ시다 — 비가 오니까 택시를 탑시다.",
+      "en": "Explain why you were late or didn’t come. Patterns: {action}아/어서 늦었어요 — 버스를 놓쳐서 늦었어요, I missed the bus, so I was late; {action}아/어서 죄송해요 — 연락 못 해서 죄송해요; {action}(으)니까 {action}(으)ㅂ시다 — 비가 오니까 택시를 탑시다.",
+      "zh": "解释你为什么迟到或没来。句型：{action}아/어서 늦었어요 —— 버스를 놓쳐서 늦었어요，没赶上公交车所以迟到了；{action}아/어서 죄송해요 —— 연락 못 해서 죄송해요；{action}(으)니까 {action}(으)ㅂ시다 —— 비가 오니까 택시를 탑시다。",
+      "uz": "Kechikish sababini ayting: {action}아/어서 늦었어요; 죄송해요; (으)니까.",
+      "tg": "Сабаби дер монданро гӯед: {action}아/어서 늦었어요; 죄송해요; (으)니까."
+    },
+    "summary": [
+      {
+        "ru": "«Потому что»: -아/어서, N(이)라서",
+        "en": "“Because”: -아/어서, N(이)라서",
+        "zh": "“因为”：-아/어서、N(이)라서",
+        "uz": "-아/어서, (이)라서",
+        "tg": "-아/어서, (이)라서"
+      },
+      {
+        "ru": "«Раз так — давайте»: -(으)니까",
+        "en": "“Since — let’s”: -(으)니까",
+        "zh": "“既然……那就……”：-(으)니까",
+        "uz": "-(으)니까",
+        "tg": "-(으)니까"
+      },
+      {
+        "ru": "Серьёзно: -기 때문에, N 때문에, 왜냐하면",
+        "en": "Formally: -기 때문에, N 때문에, 왜냐하면",
+        "zh": "正式：-기 때문에、N 때문에、왜냐하면",
+        "uz": "-기 때문에, 때문에",
+        "tg": "-기 때문에, 때문에"
+      },
+      {
+        "ru": "Извиниться и ответить: 늦어서 죄송해요 — 괜찮아요",
+        "en": "Apologise and respond: 늦어서 죄송해요 — 괜찮아요",
+        "zh": "道歉和回应：늦어서 죄송해요 —— 괜찮아요",
+        "uz": "죄송해요 — 괜찮아요",
+        "tg": "죄송해요 — 괜찮아요"
+      }
+    ]
+  }
+}

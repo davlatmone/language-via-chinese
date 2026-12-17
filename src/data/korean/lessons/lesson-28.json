@@ -1,0 +1,1319 @@
+{
+  "id": "lesson-28",
+  "slug": "lesson-28",
+  "number": 28,
+  "status": "ready",
+  "track": "learn",
+  "hz": "명절",
+  "title": {
+    "ru": "Урок 28. Праздники",
+    "en": "Lesson 28. Holidays",
+    "zh": "第28课 · 节日",
+    "uz": "28-dars. Bayramlar",
+    "tg": "Дарси 28. Ҷашнҳо"
+  },
+  "subtitle": {
+    "ru": "Рассказать о 추석 и 설날, вспомнить детство и попросить согласия собеседника: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Talk about 추석 and 설날, recall your childhood and ask for agreement: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "介绍中秋和春节、回忆小时候、征求对方同意：-(으)ㄹ 때、-았/었을 때、-지요?／-죠?、N마다。20个单词、4个语法、课文和对话。",
+    "uz": "추석 va 설날 haqida gapirish, bolalikni eslash: -(으)ㄹ 때, -았/었을 때, -지요?, N마다. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи 추석 ва 설날 гуфтан, кӯдакиро ёд кардан: -(으)ㄹ 때, -았/었을 때, -지요?, N마다. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 27",
+      "en": "Review of lesson 27",
+      "zh": "复习第27课",
+      "uz": "27-darsni takrorlash",
+      "tg": "Такрори дарси 27"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다",
+      "en": "Grammar: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다",
+      "zh": "语法：-(으)ㄹ 때、-았/었을 때、-지요? / -죠?、N마다",
+      "uz": "Grammatika: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다",
+      "tg": "Грамматика: -(으)ㄹ 때, -았/었을 때, -지요? / -죠?, N마다"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним подарки: 주다 и 드리다, -아/어 드릴까요?, -(으)ㄹ래요?",
+      "en": "Recall gifts: 주다 and 드리다, -아/어 드릴까요?, -(으)ㄹ래요?",
+      "zh": "复习送礼：주다 和 드리다、-아/어 드릴까요?、-(으)ㄹ래요?",
+      "uz": "Sovgʻalarni eslang: 주다 / 드리다, 드릴까요?, -(으)ㄹ래요?",
+      "tg": "Тӯҳфаҳоро ёд кунед: 주다 / 드리다, 드릴까요?, -(으)ㄹ래요?"
+    },
+    "words": {
+      "ru": "20 слов о корейских праздниках: «родные края», «родственники», «полная луна», «загадать желание», «новогодний поклон».",
+      "en": "20 words about Korean holidays: “hometown”, “relatives”, “full moon”, “to make a wish”, “New Year’s bow”.",
+      "zh": "20个关于韩国节日的词：“故乡”“亲戚”“满月”“许愿”“拜年”。",
+      "uz": "Koreys bayramlari haqida 20 soʻz: «ona yurt», «qarindoshlar», «toʻlin oy», «tilak».",
+      "tg": "20 калима дар бораи ҷашнҳои Корея: «ватан», «хешовандон», «моҳи пурра», «орзу»."
+    },
+    "gram": {
+      "ru": "Учимся говорить «когда…» — о настоящем и о прошлом, «каждый…» и мягко искать согласия: «правда ведь?»",
+      "en": "We learn to say “when…” about the present and the past, “every…”, and to gently seek agreement: “right?”",
+      "zh": "我们来学说“……的时候”（现在和过去）、“每……”，以及温和地寻求对方认同：“……吧？”",
+      "uz": "«…ganda», «har…» va «shundaymi?» deyishni oʻrganamiz.",
+      "tg": "«вақте ки…», «ҳар…» ва «ҳамин тавр-ку?» гуфтанро меомӯзем."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет в блог о своём первом 추석 в семье Минджуна. Найдите все «когда» — 때.",
+      "en": "Li Wei blogs about his first 추석 with Minjun’s family. Find every “when” — 때.",
+      "zh": "李伟在博客里写他和民俊家人过的第一个中秋。找出所有的“时候”——때。",
+      "uz": "Li Vey Minjun oilasidagi birinchi 추석 haqida yozadi. Barcha 때 ni toping.",
+      "tg": "Ли Вей дар бораи аввалин 추석 дар оилаи Минҷун менависад. Ҳамаи 때-ро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Вечером на 추석 друзья смотрят на полную луну и вспоминают детство. Сначала послушайте, потом выберите роль.",
+      "en": "On 추석 evening the friends look at the full moon and remember their childhood. Listen first, then pick a role.",
+      "zh": "中秋晚上，两人看着满月回忆童年。先听，再选一个角色。",
+      "uz": "추석 kechasi doʻstlar toʻlin oyga qarab bolalikni eslaydi. Avval tinglang, keyin rol tanlang.",
+      "tg": "Шоми 추석 дӯстон ба моҳи пурра нигариста кӯдакиро ёд мекунанд. Аввал гӯш кунед, баъд нақш интихоб кунед."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я подарил учителю цветы.»",
+        "en": "“I gave my teacher flowers.”",
+        "zh": "“我送了老师花。”",
+        "uz": "«Ustozga gul berdim.»",
+        "tg": "«Ба муаллим гул додам.»"
+      },
+      "options": [
+        "선생님께 꽃을 줬어요.",
+        "선생님께 꽃을 드렸어요.",
+        "선생님께서 꽃을 드리셨어요."
+      ],
+      "answer": "선생님께 꽃을 드렸어요.",
+      "why": {
+        "ru": "старшему → 께 드리다",
+        "en": "to an elder → 께 드리다",
+        "zh": "给长辈 → 께 드리다",
+        "uz": "→ 께 드렸어요",
+        "tg": "→ 께 드렸어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Давайте я понесу.»",
+        "en": "“Let me carry it for you.”",
+        "zh": "“我来帮您拿。”",
+        "uz": "«Men koʻtarib beraman.»",
+        "tg": "«Ман бардошта медиҳам.»"
+      },
+      "options": [
+        "제가 들어 주세요.",
+        "제가 들어 드릴게요.",
+        "제가 들어 드릴래요."
+      ],
+      "answer": "제가 들어 드릴게요.",
+      "why": {
+        "ru": "обещание помощи → -아/어 드릴게요",
+        "en": "promise to help → -아/어 드릴게요",
+        "zh": "承诺帮忙 → -아/어 드릴게요",
+        "uz": "→ 드릴게요",
+        "tg": "→ 드릴게요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Завернуть вам?»",
+        "en": "“Shall I wrap it for you?”",
+        "zh": "“要帮您包装吗？”",
+        "uz": "«Oʻrab beraymi?»",
+        "tg": "«Печонда диҳам?»"
+      },
+      "options": [
+        "포장해 드릴까요?",
+        "포장해 드릴게요?",
+        "포장해 주실래요?"
+      ],
+      "answer": "포장해 드릴까요?",
+      "why": {
+        "ru": "предложение → -아/어 드릴까요?",
+        "en": "offer → -아/어 드릴까요?",
+        "zh": "主动询问 → -아/어 드릴까요?",
+        "uz": "→ 드릴까요",
+        "tg": "→ 드릴까요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Хотите пообедать вместе?»",
+        "en": "“Do you want to have lunch together?”",
+        "zh": "“要一起吃午饭吗？”",
+        "uz": "«Birga tushlik qilamizmi?»",
+        "tg": "«Якҷоя хӯроки нисфирӯзӣ мехӯрем?»"
+      },
+      "options": [
+        "같이 점심 먹을게요?",
+        "같이 점심 먹래요?",
+        "같이 점심 먹을래요?"
+      ],
+      "answer": "같이 점심 먹을래요?",
+      "why": {
+        "ru": "먹 — согласная → 을래요?",
+        "en": "consonant → 을래요?",
+        "zh": "有收音 → 을래요?",
+        "uz": "→ 먹을래요",
+        "tg": "→ 먹을래요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Мне очень нравится этот кошелёк.»",
+        "en": "“I really like this wallet.”",
+        "zh": "“我很喜欢这个钱包。”",
+        "uz": "«Bu hamyon menga juda yoqdi.»",
+        "tg": "«Ин ҳамён ба ман хеле писанд аст.»"
+      },
+      "options": [
+        "이 지갑이 정말 마음이 들어요.",
+        "이 지갑을 정말 마음에 들어요.",
+        "이 지갑이 정말 마음에 들어요."
+      ],
+      "answer": "이 지갑이 정말 마음에 들어요.",
+      "why": {
+        "ru": "마음에 들다: вещь + 이/가",
+        "en": "마음에 들다: thing + 이/가",
+        "zh": "마음에 들다：东西 + 이/가",
+        "uz": "→ 이 … 마음에 들어요",
+        "tg": "→ 이 … 마음에 들어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "명절",
+      "rom": "myeongjeol",
+      "meaning": {
+        "ru": "(традиционный) праздник",
+        "en": "traditional holiday",
+        "zh": "（传统）节日",
+        "uz": "milliy bayram",
+        "tg": "ҷашни миллӣ"
+      },
+      "note": {
+        "ru": "추석과 설날 — два главных 명절",
+        "en": "추석 and 설날 are the two big 명절",
+        "zh": "中秋和春节是两大节日",
+        "uz": "ikki katta bayram",
+        "tg": "ду ҷашни калон"
+      }
+    },
+    {
+      "ko": "추석",
+      "rom": "Chuseok",
+      "meaning": {
+        "ru": "추석, праздник урожая",
+        "en": "추석, harvest festival",
+        "zh": "中秋节",
+        "uz": "추석, hosil bayrami",
+        "tg": "추석, ҷашни ҳосил"
+      },
+      "note": {
+        "ru": "15-й день 8-го лунного месяца",
+        "en": "the 15th day of the 8th lunar month",
+        "zh": "农历八月十五",
+        "uz": "oy taqvimi 8-oy 15-kun",
+        "tg": "рӯзи 15-уми моҳи 8-уми қамарӣ"
+      }
+    },
+    {
+      "ko": "설날",
+      "rom": "Seollal",
+      "meaning": {
+        "ru": "Новый год по лунному календарю",
+        "en": "Lunar New Year",
+        "zh": "春节",
+        "uz": "Oy yili bayrami",
+        "tg": "Соли нави қамарӣ"
+      }
+    },
+    {
+      "ko": "연휴",
+      "rom": "yeonhyu",
+      "meaning": {
+        "ru": "несколько выходных подряд",
+        "en": "long weekend, holidays",
+        "zh": "连休，长假",
+        "uz": "ketma-ket dam olish kunlari",
+        "tg": "рӯзҳои истироҳати пай дар пай"
+      },
+      "note": {
+        "ru": "추석 연휴 — каникулы на 추석",
+        "en": "추석 연휴 = the 추석 holidays",
+        "zh": "추석 연휴＝中秋假期",
+        "uz": "추석 taʼtili",
+        "tg": "таътили 추석"
+      }
+    },
+    {
+      "ko": "고향",
+      "rom": "gohyang",
+      "meaning": {
+        "ru": "родной город, родные края",
+        "en": "hometown",
+        "zh": "故乡，老家",
+        "uz": "ona yurt",
+        "tg": "зодгоҳ, ватан"
+      },
+      "note": {
+        "ru": "고향에 가요 — еду домой",
+        "en": "고향에 가요 = I’m going home",
+        "zh": "고향에 가요＝回老家",
+        "uz": "ona yurtga boraman",
+        "tg": "ба ватан меравам"
+      }
+    },
+    {
+      "ko": "친척",
+      "rom": "chincheok",
+      "meaning": {
+        "ru": "родственники",
+        "en": "relatives",
+        "zh": "亲戚",
+        "uz": "qarindoshlar",
+        "tg": "хешовандон"
+      }
+    },
+    {
+      "ko": "모이다",
+      "rom": "moida",
+      "meaning": {
+        "ru": "собираться",
+        "en": "to gather",
+        "zh": "聚集，聚在一起",
+        "uz": "yigʻilmoq",
+        "tg": "ҷамъ шудан"
+      },
+      "note": {
+        "ru": "가족이 모여요 — семья собирается",
+        "en": "가족이 모여요 = the family gets together",
+        "zh": "가족이 모여요＝一家人团聚",
+        "uz": "oila yigʻiladi",
+        "tg": "оила ҷамъ мешавад"
+      }
+    },
+    {
+      "ko": "송편",
+      "rom": "songpyeon",
+      "meaning": {
+        "ru": "сонпхён (рисовые пирожки на 추석)",
+        "en": "songpyeon (추석 rice cakes)",
+        "zh": "松饼（中秋吃的米糕）",
+        "uz": "songpyon",
+        "tg": "сонпён"
+      },
+      "note": {
+        "ru": "в форме полумесяца",
+        "en": "shaped like a half-moon",
+        "zh": "半月形",
+        "uz": "yarim oy shaklida",
+        "tg": "шакли нимҳилол"
+      }
+    },
+    {
+      "ko": "빚다",
+      "rom": "bitda",
+      "meaning": {
+        "ru": "лепить (пирожки, пельмени)",
+        "en": "to shape (dumplings, rice cakes)",
+        "zh": "包，捏（饺子、年糕）",
+        "uz": "yasamoq (chuchvara)",
+        "tg": "сохтан (тушбера)"
+      },
+      "note": {
+        "ru": "송편을 빚어요 — лепим сонпхён",
+        "en": "송편을 빚어요 = we make songpyeon",
+        "zh": "송편을 빚어요＝包松饼",
+        "uz": "songpyon yasaymiz",
+        "tg": "сонпён месозем"
+      }
+    },
+    {
+      "ko": "떡국",
+      "rom": "tteokguk",
+      "meaning": {
+        "ru": "суп с рисовыми клёцками",
+        "en": "rice cake soup",
+        "zh": "年糕汤",
+        "uz": "tteokguk shoʻrvasi",
+        "tg": "шӯрбои ттокгук"
+      },
+      "note": {
+        "ru": "едят на 설날: «стал на год старше»",
+        "en": "eaten on 설날: “one year older”",
+        "zh": "春节喝：“又长了一岁”",
+        "uz": "설날da yeyiladi",
+        "tg": "дар 설날 мехӯранд"
+      }
+    },
+    {
+      "ko": "세배",
+      "rom": "sebae",
+      "meaning": {
+        "ru": "новогодний поклон старшим",
+        "en": "New Year’s bow to elders",
+        "zh": "拜年（行大礼）",
+        "uz": "yangi yil taʼzimi",
+        "tg": "таъзими солинавӣ"
+      }
+    },
+    {
+      "ko": "세뱃돈",
+      "rom": "sebaetdon",
+      "meaning": {
+        "ru": "новогодние деньги (детям)",
+        "en": "New Year’s money (for children)",
+        "zh": "压岁钱",
+        "uz": "yangi yil puli",
+        "tg": "пули солинавӣ"
+      },
+      "note": {
+        "ru": "дают после 세배",
+        "en": "given after the 세배",
+        "zh": "拜年后给",
+        "uz": "taʼzimdan keyin beriladi",
+        "tg": "баъди таъзим медиҳанд"
+      }
+    },
+    {
+      "ko": "한복",
+      "rom": "hanbok",
+      "meaning": {
+        "ru": "ханбок, традиционная одежда",
+        "en": "hanbok, traditional clothes",
+        "zh": "韩服",
+        "uz": "xanbok",
+        "tg": "ханбок"
+      }
+    },
+    {
+      "ko": "성묘",
+      "rom": "seongmyo",
+      "meaning": {
+        "ru": "посещение могил предков",
+        "en": "visiting ancestors’ graves",
+        "zh": "扫墓",
+        "uz": "ota-bobolar qabrini ziyorat",
+        "tg": "зиёрати қабри гузаштагон"
+      }
+    },
+    {
+      "ko": "보름달",
+      "rom": "boreumdal",
+      "meaning": {
+        "ru": "полная луна",
+        "en": "full moon",
+        "zh": "满月，圆月",
+        "uz": "toʻlin oy",
+        "tg": "моҳи пурра"
+      }
+    },
+    {
+      "ko": "소원",
+      "rom": "sowon",
+      "meaning": {
+        "ru": "желание",
+        "en": "wish",
+        "zh": "愿望",
+        "uz": "tilak",
+        "tg": "орзу"
+      },
+      "note": {
+        "ru": "소원을 빌어요 — загадываю желание",
+        "en": "소원을 빌어요 = I make a wish",
+        "zh": "소원을 빌어요＝许愿",
+        "uz": "tilak tilayman",
+        "tg": "орзу мекунам"
+      }
+    },
+    {
+      "ko": "빌다",
+      "rom": "bilda",
+      "meaning": {
+        "ru": "загадывать, молить",
+        "en": "to wish, pray",
+        "zh": "祈求，许（愿）",
+        "uz": "tilamoq",
+        "tg": "орзу кардан"
+      },
+      "note": {
+        "ru": "ㄹ выпадает: 빌어요 / 빕니다",
+        "en": "ㄹ drops: 빕니다",
+        "zh": "ㄹ 脱落：빕니다",
+        "uz": "→ 빕니다",
+        "tg": "→ 빕니다"
+      }
+    },
+    {
+      "ko": "전통",
+      "rom": "jeontong",
+      "meaning": {
+        "ru": "традиция",
+        "en": "tradition",
+        "zh": "传统",
+        "uz": "anʼana",
+        "tg": "анъана"
+      },
+      "note": {
+        "ru": "전통 음식 — традиционная еда",
+        "en": "전통 음식 = traditional food",
+        "zh": "전통 음식＝传统食物",
+        "uz": "anʼanaviy taom",
+        "tg": "хӯроки анъанавӣ"
+      }
+    },
+    {
+      "ko": "음력",
+      "rom": "eumryeok",
+      "meaning": {
+        "ru": "лунный календарь",
+        "en": "lunar calendar",
+        "zh": "农历，阴历",
+        "uz": "oy taqvimi",
+        "tg": "тақвими қамарӣ"
+      },
+      "note": {
+        "ru": "양력 — солнечный календарь",
+        "en": "양력 = solar calendar",
+        "zh": "양력＝阳历",
+        "uz": "quyosh taqvimi",
+        "tg": "тақвими шамсӣ"
+      }
+    },
+    {
+      "ko": "윷놀이",
+      "rom": "yunnori",
+      "meaning": {
+        "ru": "юннори (игра с палочками)",
+        "en": "yunnori (stick-throwing game)",
+        "zh": "掷柶游戏",
+        "uz": "yunnori oʻyini",
+        "tg": "бозии юннорӣ"
+      },
+      "note": {
+        "ru": "играют всей семьёй",
+        "en": "the whole family plays",
+        "zh": "全家一起玩",
+        "uz": "butun oila oʻynaydi",
+        "tg": "тамоми оила бозӣ мекунад"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄹ 때 — когда",
+          "en": "1. -(으)ㄹ 때 — when",
+          "zh": "1. -(으)ㄹ 때 —— ……的时候",
+          "uz": "1. -(으)ㄹ 때 — …ganda",
+          "tg": "1. -(으)ㄹ 때 — вақте ки"
+        },
+        "body": {
+          "ru": "때 — «время, момент». Глагол + -(으)ㄹ 때 = «когда…»: 밥을 먹을 때 — когда ем; 한국에 갈 때 — когда еду в Корею. Гласная + ㄹ 때, согласная + 을 때, ㄹ просто + 때: 살 때, 만들 때. С существительным — N 때: 추석 때, 방학 때, 어릴 때 (в детстве). Не путайте с -(으)면 (урок 19): -(으)면 — условие «если», а -(으)ㄹ 때 — просто момент времени.",
+          "en": "때 means “time, moment”. Verb + -(으)ㄹ 때 = “when…”: 밥을 먹을 때 = when I eat; 한국에 갈 때 = when I go to Korea. Vowel + ㄹ 때, consonant + 을 때, ㄹ stems just + 때: 살 때, 만들 때. With a noun: N 때 — 추석 때, 방학 때, 어릴 때 (as a child). Don’t confuse it with -(으)면 (lesson 19): -(으)면 is a condition, “if”, while -(으)ㄹ 때 is simply a point in time.",
+          "zh": "때 是“时候”。动词 + -(으)ㄹ 때＝“……的时候”：밥을 먹을 때＝吃饭的时候；한국에 갈 때＝去韩国的时候。元音 + ㄹ 때，辅音 + 을 때，ㄹ 结尾直接 + 때：살 때、만들 때。名词直接加 때：추석 때、방학 때、어릴 때（小时候）。别和 -(으)면（第19课）混淆：-(으)면 是条件“如果”，-(으)ㄹ 때 只表示时间点。",
+          "uz": "Feʼl + -(으)ㄹ 때 = «…ganda»: 먹을 때, 갈 때. Ot + 때: 추석 때, 어릴 때.",
+          "tg": "Феъл + -(으)ㄹ 때 = «вақте ки»: 먹을 때, 갈 때. Исм + 때: 추석 때, 어릴 때."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -았/었을 때 — когда (в прошлом)",
+          "en": "2. -았/었을 때 — when (in the past)",
+          "zh": "2. -았/었을 때 ——（过去）……的时候",
+          "uz": "2. -았/었을 때 — (oʻtgan) …ganda",
+          "tg": "2. -았/었을 때 — вақте ки (гузашта)"
+        },
+        "body": {
+          "ru": "Если действие уже закончилось к тому моменту, берём прошедшее: -았/었을 때. 처음 한국에 왔을 때 — когда я впервые приехал в Корею; 대학교에 다녔을 때 — когда я учился в университете. Сравните: 집에 갈 때 우산을 샀어요 — купил зонт по дороге домой; 집에 갔을 때 아무도 없었어요 — когда я пришёл домой, никого не было. «В детстве» — 어렸을 때 или 어릴 때, оба верны.",
+          "en": "If the action was already finished at that moment, use the past: -았/었을 때. 처음 한국에 왔을 때 = when I first came to Korea; 대학교에 다녔을 때 = when I was at university. Compare: 집에 갈 때 우산을 샀어요 = I bought an umbrella on my way home; 집에 갔을 때 아무도 없었어요 = when I got home, nobody was there. “As a child” is 어렸을 때 or 어릴 때 — both are fine.",
+          "zh": "如果那个动作在那时已经完成，就用过去时 -았/었을 때：처음 한국에 왔을 때＝刚来韩国的时候；대학교에 다녔을 때＝上大学的时候。比较：집에 갈 때 우산을 샀어요＝回家路上买了伞；집에 갔을 때 아무도 없었어요＝到家的时候谁也不在。“小时候”说 어렸을 때 或 어릴 때 都对。",
+          "uz": "Harakat tugagan boʻlsa: -았/었을 때 — 왔을 때, 다녔을 때. 어렸을 때 — bolaligimda.",
+          "tg": "Агар амал анҷом ёфта бошад: -았/었을 때 — 왔을 때, 다녔을 때. 어렸을 때 — дар кӯдакӣ."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -지요? / -죠? — «правда ведь?»",
+          "en": "3. -지요? / -죠? — “…, right?”",
+          "zh": "3. -지요?／-죠? ——“……吧？”",
+          "uz": "3. -지요? / -죠? — «shundaymi?»",
+          "tg": "3. -지요? / -죠? — «ҳамин тавр-ку?»"
+        },
+        "body": {
+          "ru": "-지요? (в речи почти всегда коротко -죠?) — когда вы ждёте, что собеседник согласится: 송편이 맛있죠? — сонпхён вкусные, правда?; 오늘 춥죠? — сегодня холодно, да? С существительным — N(이)죠?: 추석이죠? Без вопроса -죠 звучит как мягкое «конечно»: 그럼요, 알죠! — ну конечно, знаю! В прошедшем — -았/었죠?: 재미있었죠?",
+          "en": "-지요? (in speech almost always short: -죠?) is used when you expect the listener to agree: 송편이 맛있죠? = songpyeon are tasty, aren’t they?; 오늘 춥죠? = it’s cold today, right? With a noun: N(이)죠? — 추석이죠? Without a question -죠 sounds like a soft “of course”: 그럼요, 알죠! = of course I know! Past: -았/었죠? — 재미있었죠?",
+          "zh": "-지요?（口语里几乎都缩成 -죠?）用在期待对方同意的时候：송편이 맛있죠?＝松饼好吃吧？；오늘 춥죠?＝今天很冷吧？名词用 N(이)죠?：추석이죠?。不是疑问时 -죠 听起来像温和的“当然”：그럼요, 알죠!＝当然知道！过去时：-았/었죠?：재미있었죠?",
+          "uz": "-죠? — rozilik kutib soʻrash: 맛있죠?, 춥죠? Ot bilan: 추석이죠?",
+          "tg": "-죠? — интизори розигӣ: 맛있죠?, 춥죠? Бо исм: 추석이죠?"
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. N마다 — каждый",
+          "en": "4. N마다 — every",
+          "zh": "4. N마다 —— 每",
+          "uz": "4. N마다 — har",
+          "tg": "4. N마다 — ҳар"
+        },
+        "body": {
+          "ru": "마다 прибавляется прямо к существительному: 날마다 — каждый день (= 매일), 주말마다 — каждые выходные, 사람마다 — у каждого человека (по-своему), 집마다 — в каждом доме. 추석마다 고향에 가요 — каждый 추석 еду домой. Для времени можно сказать и через 매: 매일, 매주, 매년 — но 마다 гибче, его можно приставить почти к любому слову.",
+          "en": "마다 is added straight to a noun: 날마다 = every day (= 매일), 주말마다 = every weekend, 사람마다 = each person (differently), 집마다 = in every house. 추석마다 고향에 가요 = every 추석 I go home. For time you can also use 매: 매일, 매주, 매년 — but 마다 is more flexible and fits almost any noun.",
+          "zh": "마다 直接加在名词后面：날마다＝每天（= 매일），주말마다＝每个周末，사람마다＝每个人（各不相同），집마다＝每家每户。추석마다 고향에 가요＝每年中秋都回老家。表示时间也可以用 매：매일、매주、매년，不过 마다 更灵活，几乎能接任何名词。",
+          "uz": "Ot + 마다 = har: 날마다, 주말마다, 추석마다.",
+          "tg": "Исм + 마다 = ҳар: 날마다, 주말마다, 추석마다."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-ㄹ 때",
+          "examples": "갈 때 · 잘 때",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-을 때",
+          "examples": "먹을 때 · 읽을 때",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "N 때",
+          "examples": "추석 때 · 방학 때",
+          "label": {
+            "ru": "с существительным",
+            "en": "with a noun",
+            "zh": "名词",
+            "uz": "ot bilan",
+            "tg": "бо исм"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-았/었을 때",
+          "examples": "왔을 때 · 갔을 때",
+          "label": {
+            "ru": "уже случилось",
+            "en": "already happened",
+            "zh": "已发生",
+            "uz": "boʻlib oʻtgan",
+            "tg": "рух дода"
+          }
+        },
+        {
+          "form": "어렸을 때",
+          "examples": "어렸을 때 부산에 살았어요",
+          "label": {
+            "ru": "в детстве",
+            "en": "as a child",
+            "zh": "小时候",
+            "uz": "bolaligimda",
+            "tg": "дар кӯдакӣ"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-죠?",
+          "examples": "맛있죠? · 춥죠?",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "N(이)죠?",
+          "examples": "추석이죠? · 학생이죠?",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        },
+        {
+          "form": "-았/었죠?",
+          "examples": "재미있었죠?",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N마다",
+          "examples": "날마다 · 주말마다 · 추석마다",
+          "label": {
+            "ru": "время",
+            "en": "time",
+            "zh": "时间",
+            "uz": "vaqt",
+            "tg": "вақт"
+          }
+        },
+        {
+          "form": "N마다",
+          "examples": "사람마다 · 집마다",
+          "label": {
+            "ru": "люди, места",
+            "en": "people, places",
+            "zh": "人，地方",
+            "uz": "odam, joy",
+            "tg": "одам, ҷой"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "추석 때 가족들이 고향에 모여요.",
+        "rom": "Chuseok ttae gajokdeuri gohyange moyeoyo.",
+        "tr": {
+          "ru": "На 추석 семья собирается в родных краях.",
+          "en": "On 추석 the family gathers in the hometown.",
+          "zh": "中秋的时候一家人在老家团聚。",
+          "uz": "추석da oila ona yurtda yigʻiladi.",
+          "tg": "Дар 추석 оила дар ватан ҷамъ мешавад."
+        }
+      },
+      {
+        "ko": "송편을 빚을 때 소원을 빌어요.",
+        "rom": "Songpyeoneul bijeul ttae sowoneul bireoyo.",
+        "tr": {
+          "ru": "Когда лепят сонпхён, загадывают желание.",
+          "en": "You make a wish when you shape songpyeon.",
+          "zh": "包松饼的时候会许愿。",
+          "uz": "Songpyon yasayotganda tilak tilaymiz.",
+          "tg": "Ҳангоми сохтани сонпён орзу мекунанд."
+        }
+      },
+      {
+        "ko": "어렸을 때 설날마다 세뱃돈을 받았어요.",
+        "rom": "Eoryeosseul ttae Seollalmada sebaetdoneul badasseoyo.",
+        "tr": {
+          "ru": "В детстве на каждый Новый год я получал деньги.",
+          "en": "As a child I got New Year’s money every 설날.",
+          "zh": "小时候每年春节都能收到压岁钱。",
+          "uz": "Bolaligimda har 설날da pul olardim.",
+          "tg": "Дар кӯдакӣ ҳар 설날 пул мегирифтам."
+        }
+      },
+      {
+        "ko": "처음 한국에 왔을 때 한국어를 하나도 몰랐어요.",
+        "rom": "Cheoeum Hanguke wasseul ttae Hangukeoreul hanado mollasseoyo.",
+        "tr": {
+          "ru": "Когда я впервые приехал в Корею, совсем не знал корейского.",
+          "en": "When I first came to Korea, I didn’t know any Korean.",
+          "zh": "我刚来韩国的时候一点韩语也不会。",
+          "uz": "Koreyaga ilk kelganimda koreyschani umuman bilmasdim.",
+          "tg": "Вақте бори аввал ба Корея омадам, кореягиро тамоман намедонистам."
+        },
+        "note": {
+          "ru": "하나도 — «совсем ни…»",
+          "en": "하나도 = “not … at all”",
+          "zh": "하나도＝一点也（不）",
+          "uz": "umuman",
+          "tg": "тамоман"
+        }
+      },
+      {
+        "ko": "오늘 보름달이 정말 밝죠?",
+        "rom": "Oneul boreumdari jeongmal bakjyo?",
+        "tr": {
+          "ru": "Сегодня полная луна такая яркая, правда?",
+          "en": "The full moon is really bright tonight, isn’t it?",
+          "zh": "今晚的满月真亮啊，是吧？",
+          "uz": "Bugun toʻlin oy juda yorugʻ, toʻgʻrimi?",
+          "tg": "Имшаб моҳи пурра хеле равшан, дуруст-ку?"
+        }
+      },
+      {
+        "ko": "나라마다 명절 음식이 달라요.",
+        "rom": "Naramada myeongjeol eumsigi dallayo.",
+        "tr": {
+          "ru": "В каждой стране своя праздничная еда.",
+          "en": "Every country has different holiday food.",
+          "zh": "每个国家的节日食物都不一样。",
+          "uz": "Har davlatda bayram taomi boshqacha.",
+          "tg": "Дар ҳар кишвар хӯроки ҷашн дигар аст."
+        },
+        "note": {
+          "ru": "다르다 → 달라요 (르)",
+          "en": "다르다 → 달라요 (르)",
+          "zh": "다르다 → 달라요（르）",
+          "uz": "→ 달라요",
+          "tg": "→ 달라요"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 주말__ 산에 가요.",
+        "options": [
+          "매",
+          "마다"
+        ],
+        "answer": "마다",
+        "why": {
+          "ru": "«каждый» → N마다",
+          "en": "“every” → N마다",
+          "zh": "“每” → N마다",
+          "uz": "har → 마다",
+          "tg": "ҳар → 마다"
+        }
+      },
+      {
+        "question": "밥을 __ 때 휴대폰을 보지 마세요.",
+        "options": [
+          "먹는",
+          "먹을"
+        ],
+        "answer": "먹을",
+        "why": {
+          "ru": "먹 — согласная → 을 때",
+          "en": "consonant → 을 때",
+          "zh": "有收音 → 을 때",
+          "uz": "→ 먹을 때",
+          "tg": "→ 먹을 때"
+        }
+      },
+      {
+        "question": "저는 고향에 __ 때 기차를 타요.",
+        "options": [
+          "가을",
+          "갈"
+        ],
+        "answer": "갈",
+        "why": {
+          "ru": "가 — гласная → ㄹ 때",
+          "en": "vowel → ㄹ 때",
+          "zh": "元音 → ㄹ 때",
+          "uz": "→ 갈 때",
+          "tg": "→ 갈 때"
+        }
+      },
+      {
+        "question": "송편을 __ 때 할머니께서 도와주셨어요.",
+        "options": [
+          "만들",
+          "만들을"
+        ],
+        "answer": "만들",
+        "why": {
+          "ru": "만들다: ㄹ-основа + 때",
+          "en": "ㄹ stem + 때",
+          "zh": "ㄹ 结尾直接 + 때",
+          "uz": "→ 만들 때",
+          "tg": "→ 만들 때"
+        }
+      },
+      {
+        "question": "어제 집에 __ 때 아무도 없었어요.",
+        "options": [
+          "도착할",
+          "도착했을"
+        ],
+        "answer": "도착했을",
+        "why": {
+          "ru": "уже пришёл → -았/었을 때",
+          "en": "already arrived → -았/었을 때",
+          "zh": "已经到了 → -았/었을 때",
+          "uz": "→ 도착했을 때",
+          "tg": "→ 도착했을 때"
+        }
+      },
+      {
+        "question": "__ 때 부산에서 살았어요.",
+        "options": [
+          "어렸을",
+          "어린을"
+        ],
+        "answer": "어렸을",
+        "why": {
+          "ru": "«в детстве» → 어렸을 때",
+          "en": "“as a child” → 어렸을 때",
+          "zh": "“小时候” → 어렸을 때",
+          "uz": "→ 어렸을 때",
+          "tg": "→ 어렸을 때"
+        }
+      },
+      {
+        "question": "한복이 정말 __?",
+        "options": [
+          "예쁘지요죠",
+          "예쁘죠"
+        ],
+        "answer": "예쁘죠",
+        "why": {
+          "ru": "«правда ведь?» → -죠?",
+          "en": "“…, right?” → -죠?",
+          "zh": "“……吧？” → -죠?",
+          "uz": "→ 예쁘죠",
+          "tg": "→ 예쁘죠"
+        }
+      },
+      {
+        "question": "내일이 추석__?",
+        "options": [
+          "죠이",
+          "이죠"
+        ],
+        "answer": "이죠",
+        "why": {
+          "ru": "после согласной → 이죠?",
+          "en": "after a consonant → 이죠?",
+          "zh": "有收音 → 이죠?",
+          "uz": "→ 추석이죠",
+          "tg": "→ 추석이죠"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "이번 추석 연휴에 민준 씨 부모님 댁에 갔어요.",
+      "rom": "Ibeon Chuseok yeonhyue Minjun ssi bumonim daege gasseoyo.",
+      "tr": {
+        "ru": "На каникулах 추석 я поехал к родителям Минджуна.",
+        "en": "During the 추석 holidays I went to Minjun’s parents’ home.",
+        "zh": "这个中秋假期我去了民俊父母家。",
+        "uz": "추석 taʼtilida Minjunning ota-onasinikiga bordim.",
+        "tg": "Дар таътили 추석 ба хонаи падару модари Минҷун рафтам."
+      }
+    },
+    {
+      "ko": "부산에 도착했을 때 친척들이 벌써 다 모여 있었어요.",
+      "rom": "Busane dochakaesseul ttae chincheokdeuri beolsseo da moyeo isseosseoyo.",
+      "tr": {
+        "ru": "Когда мы приехали в Пусан, все родственники уже собрались.",
+        "en": "When we arrived in Busan, all the relatives had already gathered.",
+        "zh": "到釜山的时候，亲戚们已经都到齐了。",
+        "uz": "Pusanga kelganimizda qarindoshlar allaqachon yigʻilgan edi.",
+        "tg": "Вақте ба Пусан расидем, хешовандон аллакай ҷамъ буданд."
+      },
+      "note": {
+        "ru": "모여 있다 — «собрались и находятся» (урок 40)",
+        "en": "모여 있다 = “are gathered” (lesson 40)",
+        "zh": "모여 있다＝聚在那里（第40课）",
+        "uz": "yigʻilgan",
+        "tg": "ҷамъ шуда"
+      }
+    },
+    {
+      "ko": "저녁에 다 같이 송편을 빚었어요. 할머니께서 송편을 예쁘게 빚으면 예쁜 딸을 낳는다고 하셨어요.",
+      "rom": "Jeonyeoge da gachi songpyeoneul bijeosseoyo. Halmeonikkeseo songpyeoneul yeppeuge bijeumyeon yeppeun ttareul nanneundago hasyeosseoyo.",
+      "tr": {
+        "ru": "Вечером все вместе лепили сонпхён. Бабушка сказала: кто красиво лепит сонпхён, у того родится красивая дочь.",
+        "en": "In the evening we all made songpyeon. Grandma said that if you shape songpyeon prettily, you’ll have a pretty daughter.",
+        "zh": "晚上大家一起包松饼。奶奶说，松饼包得漂亮，就会生漂亮的女儿。",
+        "uz": "Kechqurun birga songpyon yasadik. Buvim: chiroyli yasasangiz, chiroyli qiz tugʻiladi, dedi.",
+        "tg": "Бегоҳ якҷоя сонпён сохтем. Бибӣ гуфтанд: кӣ зебо созад, духтари зебо таваллуд мекунад."
+      },
+      "note": {
+        "ru": "-는다고 하셨어요 — пересказ (урок 47)",
+        "en": "-는다고 하셨어요 = reported speech (lesson 47)",
+        "zh": "-는다고 하셨어요＝转述（第47课）",
+        "uz": "aytdi",
+        "tg": "гуфтанд"
+      }
+    },
+    {
+      "ko": "제 송편은 모양이 좀 이상했어요. 모두 웃었어요.",
+      "rom": "Je songpyeoneun moyangi jom isanghaesseoyo. Modu useosseoyo.",
+      "tr": {
+        "ru": "Мои сонпхён вышли немного странной формы. Все смеялись.",
+        "en": "My songpyeon came out a bit odd-shaped. Everyone laughed.",
+        "zh": "我包的松饼形状有点奇怪，大家都笑了。",
+        "uz": "Mening songpyonim gʻalati chiqdi. Hamma kuldi.",
+        "tg": "Сонпёни ман каме аҷиб шуд. Ҳама хандиданд."
+      },
+      "note": {
+        "ru": "모양 — форма",
+        "en": "모양 = shape",
+        "zh": "모양＝形状",
+        "uz": "shakl",
+        "tg": "шакл"
+      }
+    },
+    {
+      "ko": "다음 날 아침에는 한복을 입고 성묘를 갔어요.",
+      "rom": "Daeum nal achimeneun hanbogeul ipgo seongmyoreul gasseoyo.",
+      "tr": {
+        "ru": "На следующее утро мы надели ханбок и поехали на могилы предков.",
+        "en": "The next morning we put on hanbok and visited the ancestors’ graves.",
+        "zh": "第二天早上我们穿上韩服去扫墓。",
+        "uz": "Ertasi tongda xanbok kiyib, qabrlarni ziyorat qildik.",
+        "tg": "Субҳи дигар ханбок пӯшида ба зиёрати қабрҳо рафтем."
+      }
+    },
+    {
+      "ko": "중국에서도 추석 때마다 가족이 모여서 월병을 먹어요.",
+      "rom": "Junggukeseodo Chuseok ttaemada gajogi moyeoseo wolbyeongeul meogeoyo.",
+      "tr": {
+        "ru": "В Китае тоже каждый праздник Луны семья собирается и ест лунные пряники.",
+        "en": "In China too, the family gathers every Mid-Autumn Festival and eats mooncakes.",
+        "zh": "在中国，每年中秋一家人也会团聚吃月饼。",
+        "uz": "Xitoyda ham har bu bayramda oila yigʻilib, oy pishiriqlari yeydi.",
+        "tg": "Дар Чин низ ҳар ин ҷашн оила ҷамъ шуда кулчаи моҳӣ мехӯрад."
+      },
+      "note": {
+        "ru": "월병 — лунный пряник",
+        "en": "월병 = mooncake",
+        "zh": "월병＝月饼",
+        "uz": "oy pishirigʻi",
+        "tg": "кулчаи моҳӣ"
+      }
+    },
+    {
+      "ko": "나라마다 음식은 다르지만 가족이 모이는 마음은 같아요.",
+      "rom": "Naramada eumsigeun dareujiman gajogi moineun maeumeun gatayo.",
+      "tr": {
+        "ru": "В каждой стране своя еда, но желание собраться всей семьёй одно и то же.",
+        "en": "The food differs from country to country, but the wish to be together as a family is the same.",
+        "zh": "每个国家的食物不同，但家人团聚的心意是一样的。",
+        "uz": "Har davlatda taom har xil, lekin oila yigʻilish istagi bir xil.",
+        "tg": "Дар ҳар кишвар хӯрок гуногун, аммо орзуи ҷамъ шудани оила якест."
+      },
+      "note": {
+        "ru": "모이는 — «которое собирается» (урок 33)",
+        "en": "모이는 = “gathering” (lesson 33)",
+        "zh": "모이는＝团聚的（第33课）",
+        "uz": "yigʻiladigan",
+        "tg": "ҷамъшаванда"
+      }
+    },
+    {
+      "ko": "한국의 첫 추석은 정말 따뜻했어요.",
+      "rom": "Hangukui cheot Chuseokeun jeongmal ttatteuthaesseoyo.",
+      "tr": {
+        "ru": "Мой первый 추석 в Корее был очень тёплым.",
+        "en": "My first 추석 in Korea was really heart-warming.",
+        "zh": "我在韩国的第一个中秋节非常温暖。",
+        "uz": "Koreyadagi ilk 추석im juda iliq oʻtdi.",
+        "tg": "Аввалин 추석-и ман дар Корея хеле гарм гузашт."
+      },
+      "note": {
+        "ru": "따뜻하다 — тёплый (и о чувствах)",
+        "en": "따뜻하다 = warm (also about feelings)",
+        "zh": "따뜻하다＝温暖",
+        "uz": "iliq",
+        "tg": "гарм"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 저기 보름달 좀 보세요. 정말 크죠?",
+        "rom": "Riwei ssi, jeogi boreumdal jom boseyo. Jeongmal keujyo?",
+        "tr": {
+          "ru": "Ли Вэй, посмотрите на полную луну. Огромная, правда?",
+          "en": "Li Wei, look at the full moon. It’s huge, isn’t it?",
+          "zh": "李伟，你看那边的满月，真大啊，是吧？",
+          "uz": "Li Vey, toʻlin oyga qarang. Juda katta-ya?",
+          "tg": "Ли Вей, ба моҳи пурра нигаред. Хеле калон-а?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 정말 밝네요. 중국에서도 추석 때 달을 봐요.",
+        "rom": "Wa, jeongmal bangneyo. Junggukeseodo Chuseok ttae dareul bwayo.",
+        "tr": {
+          "ru": "Ого, какая яркая. В Китае на этот праздник тоже смотрят на луну.",
+          "en": "Wow, it’s so bright. In China we look at the moon at this festival too.",
+          "zh": "哇，真亮啊。在中国中秋的时候也赏月。",
+          "uz": "Voy, juda yorugʻ. Xitoyda ham bu bayramda oyga qaraymiz.",
+          "tg": "Во, хеле равшан. Дар Чин низ дар ин ҷашн ба моҳ менигаранд."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "한국에서는 보름달을 볼 때 소원을 빌어요. 리웨이 씨도 빌어 보세요.",
+        "rom": "Hangukeseoneun boreumdareul bol ttae sowoneul bireoyo. Riwei ssido bireo boseyo.",
+        "tr": {
+          "ru": "В Корее, глядя на полную луну, загадывают желание. Загадайте и вы.",
+          "en": "In Korea people make a wish when they look at the full moon. You try too.",
+          "zh": "在韩国，看满月的时候要许愿。你也许个愿吧。",
+          "uz": "Koreyada toʻlin oyga qaraganda tilak tilashadi. Siz ham tilang.",
+          "tg": "Дар Корея ҳангоми дидани моҳи пурра орзу мекунанд. Шумо ҳам кунед."
+        },
+        "note": {
+          "ru": "-아/어 보세요 — «попробуйте» (урок 45)",
+          "en": "-아/어 보세요 = “try …” (lesson 45)",
+          "zh": "-아/어 보세요＝“试试”（第45课）",
+          "uz": "…ib koʻring",
+          "tg": "…карда бинед"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 빌었어요. 비밀이에요! 민준 씨는 어렸을 때 무슨 소원을 빌었어요?",
+        "rom": "Eum… bireosseoyo. Bimirieyo! Minjun ssineun eoryeosseul ttae museun sowoneul bireosseoyo?",
+        "tr": {
+          "ru": "Мм… загадал. Это секрет! А вы в детстве что загадывали?",
+          "en": "Hmm… done. It’s a secret! What did you wish for as a child?",
+          "zh": "嗯……许好了，是秘密！民俊你小时候许过什么愿？",
+          "uz": "Hmm… tiladim. Sir! Siz bolaligingizda nima tilagansiz?",
+          "tg": "Ҳм… кардам. Сир аст! Шумо дар кӯдакӣ чӣ орзу мекардед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "어렸을 때는 추석마다 \"키가 커지게 해 주세요!\"라고 빌었어요.",
+        "rom": "Eoryeosseul ttaeneun Chuseokmada \"kiga keojige hae juseyo!\"rago bireosseoyo.",
+        "tr": {
+          "ru": "В детстве каждый 추석 я просил: «Пусть я вырасту высоким!»",
+          "en": "As a child, every 추석 I wished, “Please let me grow tall!”",
+          "zh": "小时候每年中秋我都许愿：“让我长高吧！”",
+          "uz": "Bolaligimda har 추석da «Boʻyim oʻssin!» deb tilardim.",
+          "tg": "Дар кӯдакӣ ҳар 추석 мегуфтам: «Қадам баланд шавад!»"
+        },
+        "note": {
+          "ru": "-아/어지다 — «становиться» (урок 44)",
+          "en": "-아/어지다 = “become” (lesson 44)",
+          "zh": "-아/어지다＝变得（第44课）",
+          "uz": "…boʻlmoq",
+          "tg": "шудан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하, 소원이 이루어졌죠? 민준 씨가 제일 키가 크잖아요.",
+        "rom": "Haha, sowoni irueojyeotjyo? Minjun ssiga jeil kiga keujanayo.",
+        "tr": {
+          "ru": "Ха-ха, желание сбылось, да? Вы же выше всех.",
+          "en": "Ha ha, it came true, didn’t it? You’re the tallest of us all.",
+          "zh": "哈哈，愿望实现了吧？你是我们当中最高的嘛。",
+          "uz": "Ha-ha, tilagingiz amalga oshdi-ya? Siz eng baland boʻyli-ku.",
+          "tg": "Ҳа-ҳа, орзуятон амалӣ шуд-а? Шумо аз ҳама баландқадед-ку."
+        },
+        "note": {
+          "ru": "-잖아요 — «ведь же» (урок 46)",
+          "en": "-잖아요 = “you know” (lesson 46)",
+          "zh": "-잖아요＝“不是……嘛”（第46课）",
+          "uz": "…-ku",
+          "tg": "…-ку"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "맞아요. 그런데 수아는 어렸을 때 맛있는 음식을 빌었어요. 그래서 요리를 잘하죠!",
+        "rom": "Majayo. Geureonde Suaneun eoryeosseul ttae masinneun eumsigeul bireosseoyo. Geuraeseo yorireul jalhajyo!",
+        "tr": {
+          "ru": "Точно. А Суа в детстве загадывала вкусную еду. Поэтому она так хорошо готовит!",
+          "en": "Right. And 수아 used to wish for delicious food. That’s why she cooks so well!",
+          "zh": "没错。秀雅小时候许的是好吃的，所以她做饭特别好吃！",
+          "uz": "Toʻgʻri. Sua esa mazali taom tilagan. Shuning uchun yaxshi pishiradi!",
+          "tg": "Дуруст. Суа бошад хӯроки болаззат орзу мекард. Барои ҳамин хуб мепазад!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 저는 다음 추석에 \"한국어를 잘하게 해 주세요!\" 빌래요.",
+        "rom": "Geureom jeoneun daeum Chuseoke \"Hangukeoreul jalhage hae juseyo!\" billaeyo.",
+        "tr": {
+          "ru": "Тогда на следующий 추석 я загадаю: «Пусть я хорошо заговорю по-корейски!»",
+          "en": "Then next 추석 I’ll wish, “Let me speak Korean well!”",
+          "zh": "那下一个中秋我要许愿：“让我韩语说得好吧！”",
+          "uz": "Unda keyingi 추석da «Koreyschani yaxshi gapiray!» deb tilayman.",
+          "tg": "Пас дар 추석-и оянда орзу мекунам: «Кореягиро хуб гап занам!»"
+        },
+        "note": {
+          "ru": "-게 — «чтобы» (урок 39)",
+          "en": "-게 = “so that” (lesson 39)",
+          "zh": "-게＝“让……”（第39课）",
+          "uz": "…sin",
+          "tg": "…шавад"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "송편이 맛있죠?",
+    "fact": {
+      "ru": "추석 и 설날 — время великого переселения: за пару дней из Сеула уезжает почти половина жителей, а билеты на поезд раскупают за минуты. Пробки на скоростных дорогах тянутся на 8–10 часов. Зато Сеул в эти дни непривычно тихий и пустой — идеальное время для иностранцев погулять по городу. А популярный праздничный подарок 세뱃돈 сейчас часто переводят детям прямо на телефон.",
+      "en": "추석 and 설날 mean a mass migration: within a couple of days almost half of Seoul leaves, and train tickets sell out in minutes. Motorway traffic jams last 8–10 hours. But Seoul becomes unusually quiet and empty — a perfect time for foreigners to explore the city. And these days 세뱃돈 is often sent straight to children’s phones.",
+      "zh": "中秋和春节是大迁徙的时候：一两天内首尔几乎一半的人都离开，火车票几分钟就卖光，高速公路堵车长达8到10个小时。不过这几天首尔格外安静空旷，正适合外国人逛逛。如今压岁钱也常常直接转到孩子的手机上。",
+      "uz": "추석 va 설날da Seulning yarmi ketadi, poyezd chiptalari bir necha daqiqada sotiladi. Shahar bu kunlarda jim.",
+      "tg": "Дар 추석 ва 설날 нисфи Сеул мебарояд, чиптаҳои қатора дар чанд дақиқа фурӯхта мешаванд. Шаҳр ором мешавад."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о главном празднике в вашей стране. Шаблоны: {day} 때 {action} — 설날 때 가족이 모여요, на Новый год собирается семья; 어렸을 때 {day}마다 {action}-았/었어요 — 어렸을 때 설날마다 선물을 받았어요, в детстве на каждый Новый год получал подарки.",
+      "en": "Talk about the main holiday in your country. Patterns: {day} 때 {action} — 설날 때 가족이 모여요, at New Year the family gathers; 어렸을 때 {day}마다 {action}-았/었어요 — 어렸을 때 설날마다 선물을 받았어요, as a child I got presents every New Year.",
+      "zh": "介绍一下你们国家最重要的节日。句型：{day} 때 {action} —— 설날 때 가족이 모여요，春节时一家人团聚；어렸을 때 {day}마다 {action}-았/었어요 —— 어렸을 때 설날마다 선물을 받았어요，小时候每年春节都收到礼物。",
+      "uz": "Mamlakatingizdagi asosiy bayram haqida: {day} 때 {action}; 어렸을 때 {day}마다 {action}.",
+      "tg": "Дар бораи ҷашни асосии кишваратон: {day} 때 {action}; 어렸을 때 {day}마다 {action}."
+    },
+    "summary": [
+      {
+        "ru": "-(으)ㄹ 때 и N 때 — «когда»",
+        "en": "-(으)ㄹ 때 and N 때 — “when”",
+        "zh": "-(으)ㄹ 때 和 N 때 ——“……的时候”",
+        "uz": "-(으)ㄹ 때, N 때",
+        "tg": "-(으)ㄹ 때, N 때"
+      },
+      {
+        "ru": "-았/었을 때, 어렸을 때 — «когда» в прошлом",
+        "en": "-았/었을 때, 어렸을 때 — “when” in the past",
+        "zh": "-았/었을 때、어렸을 때 —— 过去“……的时候”",
+        "uz": "-았/었을 때",
+        "tg": "-았/었을 때"
+      },
+      {
+        "ru": "-지요? / -죠? — «правда ведь?»",
+        "en": "-지요? / -죠? — “…, right?”",
+        "zh": "-지요?／-죠? ——“……吧？”",
+        "uz": "-죠?",
+        "tg": "-죠?"
+      },
+      {
+        "ru": "N마다 — каждый; слова о 추석 и 설날",
+        "en": "N마다 — every; words about 추석 and 설날",
+        "zh": "N마다 —— 每；中秋和春节的词语",
+        "uz": "N마다",
+        "tg": "N마다"
+      }
+    ]
+  }
+}

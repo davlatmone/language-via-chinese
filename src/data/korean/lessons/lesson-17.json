@@ -1,0 +1,1384 @@
+{
+  "id": "lesson-17",
+  "slug": "lesson-17",
+  "number": 17,
+  "status": "ready",
+  "track": "learn",
+  "hz": "비교",
+  "title": {
+    "ru": "Урок 17. Друзья и сравнение",
+    "en": "Lesson 17. Friends and comparisons",
+    "zh": "第17课 · 朋友和比较",
+    "uz": "17-dars. Doʻstlar va taqqoslash",
+    "tg": "Дарси 17. Дӯстон ва муқоиса"
+  },
+  "subtitle": {
+    "ru": "Рассказать о характере друзей, сравнить «больше, чем» и «самый», сказать «как он» и удивиться: «надо же!». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Talk about your friends’ personalities, compare (“more than”, “the most”), say “like him” and react with surprise. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "谈朋友的性格，学会比较“比……更”“最”，说“像……一样”，还有表示惊讶的“哇，……啊！”。20个单词、4个语法、课文和对话。",
+    "uz": "Doʻstlar xarakteri, taqqoslash («…dan koʻra», «eng»), «…dek» va hayratlanish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи хислати дӯстон, муқоиса («аз … бештар», «аз ҳама»), «мисли…» ва тааҷҷуб. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 16",
+      "en": "Review of lesson 16",
+      "zh": "复习第16课",
+      "uz": "16-darsni takrorlash",
+      "tg": "Такрори дарси 16"
+    },
+    "gram": {
+      "ru": "Грамматика: N보다 더, 제일 / 가장, N처럼, -네요",
+      "en": "Grammar: N보다 더, 제일 / 가장, N처럼, -네요",
+      "zh": "语法：N보다 더、제일 / 가장、N처럼、-네요",
+      "uz": "Grammatika: N보다 더, 제일 / 가장, N처럼, -네요",
+      "tg": "Грамматика: N보다 더, 제일 / 가장, N처럼, -네요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 16: прилагательное перед существительным, глаголы «надеть» и исчезающая ㅡ.",
+      "en": "Recall lesson 16: adjectives before nouns, the “put on” verbs and the disappearing ㅡ.",
+      "zh": "复习第16课：形容词修饰名词、“穿戴”动词和消失的 ㅡ。",
+      "uz": "16-darsni eslang: sifat + ot, «kiymoq» fe’llari, ㅡ.",
+      "tg": "Дарси 16-ро ёд кунед: сифат + исм, феълҳои «пӯшидан», ㅡ."
+    },
+    "words": {
+      "ru": "20 слов о характере и людях: добрый, весёлый, тихий, умный, «похожий» и «другой».",
+      "en": "20 words about people and personality: kind, fun, quiet, smart, “similar” and “different”.",
+      "zh": "20个描述人和性格的词：善良、有趣、安静、聪明、“相似”和“不同”。",
+      "uz": "Xarakter haqida 20 soʻz: mehribon, quvnoq, jim, aqlli, «oʻxshash», «boshqacha».",
+      "tg": "20 калима дар бораи хислат: меҳрубон, хушҳол, ором, доно, «монанд», «дигар»."
+    },
+    "gram": {
+      "ru": "Как сравнивать: 보다 и 더, «самый» — 제일 и 가장, «как» — 처럼. И -네요 — живая реакция на новое.",
+      "en": "How to compare: 보다 and 더, “the most” — 제일 and 가장, “like” — 처럼. Plus -네요, a lively reaction to something new.",
+      "zh": "怎么比较：보다 和 더，“最”——제일 和 가장，“像……一样”——처럼。还有 -네요，对新发现的生动反应。",
+      "uz": "Taqqoslash: 보다 va 더, «eng» — 제일 / 가장, «…dek» — 처럼, hayrat — -네요.",
+      "tg": "Муқоиса: 보다 ва 더, «аз ҳама» — 제일 / 가장, «мисли» — 처럼, тааҷҷуб — -네요."
+    },
+    "text": {
+      "ru": "Ли Вэй сравнивает Минджуна и его сестру Суа. Найдите все 보다 и 제일.",
+      "en": "Li Wei compares Minjun and his sister Sua. Find every 보다 and 제일.",
+      "zh": "李伟比较民俊和他妹妹秀雅。找出所有的 보다 和 제일。",
+      "uz": "Li Vey Minjun va uning singlisi Suani taqqoslaydi.",
+      "tg": "Ли Вей Минҷун ва хоҳараш Суаро муқоиса мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун и Ли Вэй после встречи с Суа: кто на кого похож, кто старше и кто выше. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun and Li Wei after meeting Sua: who looks like whom, who is older and who is taller. Listen first, then pick a role.",
+      "zh": "民俊和李伟见过秀雅之后聊天：谁像谁、谁年纪大、谁更高。先听，再选一个角色。",
+      "uz": "Minjun va Li Vey Sua bilan uchrashuvdan keyin: kim kimga oʻxshaydi, kim katta.",
+      "tg": "Минҷун ва Ли Вей баъди вохӯрӣ бо Суа: кӣ ба кӣ монанд, кӣ калонтар."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«маленькая комната»",
+        "en": "“a small room”",
+        "zh": "“小房间”",
+        "uz": "«kichik xona»",
+        "tg": "«ҳуҷраи хурд»"
+      },
+      "options": [
+        "작는 방",
+        "작은 방",
+        "작ㄴ 방"
+      ],
+      "answer": "작은 방",
+      "why": {
+        "ru": "작 — согласная → 은",
+        "en": "작 ends in a consonant → 은",
+        "zh": "작 有收音 → 은",
+        "uz": "작 → 작은",
+        "tg": "작 → 작은"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«интересная книга»",
+        "en": "“an interesting book”",
+        "zh": "“有意思的书”",
+        "uz": "«qiziqarli kitob»",
+        "tg": "«китоби ҷолиб»"
+      },
+      "options": [
+        "재미있ㄴ 책",
+        "재미있는 책",
+        "재미있은 책"
+      ],
+      "answer": "재미있는 책",
+      "why": {
+        "ru": "있다 → 는",
+        "en": "있다 → 는",
+        "zh": "있다 → 는",
+        "uz": "있다 → 는",
+        "tg": "있다 → 는"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Надеваю кроссовки.»",
+        "en": "“I put on my trainers.”",
+        "zh": "“我穿运动鞋。”",
+        "uz": "«Krossovka kiyaman.»",
+        "tg": "«Кроссовка мепӯшам.»"
+      },
+      "options": [
+        "운동화를 입어요.",
+        "운동화를 써요.",
+        "운동화를 신어요."
+      ],
+      "answer": "운동화를 신어요.",
+      "why": {
+        "ru": "на ноги → 신다",
+        "en": "on the feet → 신다",
+        "zh": "穿在脚上 → 신다",
+        "uz": "oyoqqa → 신다",
+        "tg": "ба пой → 신다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я сегодня занят.»",
+        "en": "“I’m busy today.”",
+        "zh": "“我今天很忙。”",
+        "uz": "«Bugun bandman.»",
+        "tg": "«Имрӯз бандам.»"
+      },
+      "options": [
+        "오늘 바뻐요.",
+        "오늘 바빠요.",
+        "오늘 바쁘어요."
+      ],
+      "answer": "오늘 바빠요.",
+      "why": {
+        "ru": "ㅡ выпадает; перед ней ㅏ → 바빠요",
+        "en": "ㅡ drops; ㅏ before it → 바빠요",
+        "zh": "ㅡ 脱落；前面是 ㅏ → 바빠요",
+        "uz": "→ 바빠요",
+        "tg": "→ 바빠요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Вам очень идёт!»",
+        "en": "“It really suits you!”",
+        "zh": "“很适合你！”",
+        "uz": "«Sizga juda yarashdi!»",
+        "tg": "«Ба шумо хеле мезебад!»"
+      },
+      "options": [
+        "잘 벗어요!",
+        "잘 입어요!",
+        "잘 어울려요!"
+      ],
+      "answer": "잘 어울려요!",
+      "why": {
+        "ru": "어울리다 — идти, подходить",
+        "en": "어울리다 = to suit",
+        "zh": "어울리다＝适合",
+        "uz": "yarashmoq",
+        "tg": "мезебад"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "성격",
+      "rom": "seonggyeok",
+      "meaning": {
+        "ru": "характер",
+        "en": "personality",
+        "zh": "性格",
+        "uz": "xarakter",
+        "tg": "хислат"
+      },
+      "note": {
+        "ru": "성격이 좋아요 — хороший характер",
+        "en": "성격이 좋아요 = easy-going, nice",
+        "zh": "성격이 좋아요＝性格好",
+        "uz": "xarakteri yaxshi",
+        "tg": "хислаташ хуб"
+      }
+    },
+    {
+      "ko": "친절하다",
+      "rom": "chinjeolhada",
+      "meaning": {
+        "ru": "любезный, приветливый",
+        "en": "kind, friendly",
+        "zh": "亲切，热情",
+        "uz": "xushmuomala",
+        "tg": "хушмуомила"
+      },
+      "note": {
+        "ru": "→ 친절해요",
+        "en": "→ 친절해요",
+        "zh": "→ 친절해요",
+        "uz": "→ 친절해요",
+        "tg": "→ 친절해요"
+      }
+    },
+    {
+      "ko": "재미있다",
+      "rom": "jaemiitda",
+      "meaning": {
+        "ru": "интересный, весёлый",
+        "en": "fun, interesting",
+        "zh": "有意思，有趣",
+        "uz": "qiziqarli",
+        "tg": "ҷолиб, шавқовар"
+      },
+      "note": {
+        "ru": "→ 재미있어요; наоборот — 재미없어요",
+        "en": "→ 재미있어요; opposite: 재미없어요",
+        "zh": "→ 재미있어요；反义 재미없어요",
+        "uz": "→ 재미있어요",
+        "tg": "→ 재미있어요"
+      }
+    },
+    {
+      "ko": "조용하다",
+      "rom": "joyonghada",
+      "meaning": {
+        "ru": "тихий, спокойный",
+        "en": "quiet",
+        "zh": "安静",
+        "uz": "jim, sokin",
+        "tg": "ором"
+      },
+      "note": {
+        "ru": "→ 조용해요",
+        "en": "→ 조용해요",
+        "zh": "→ 조용해요",
+        "uz": "→ 조용해요",
+        "tg": "→ 조용해요"
+      }
+    },
+    {
+      "ko": "똑똑하다",
+      "rom": "ttokttokada",
+      "meaning": {
+        "ru": "умный, сообразительный",
+        "en": "smart, clever",
+        "zh": "聪明",
+        "uz": "aqlli",
+        "tg": "доно"
+      },
+      "note": {
+        "ru": "→ 똑똑해요",
+        "en": "→ 똑똑해요",
+        "zh": "→ 똑똑해요",
+        "uz": "→ 똑똑해요",
+        "tg": "→ 똑똑해요"
+      }
+    },
+    {
+      "ko": "착하다",
+      "rom": "chakada",
+      "meaning": {
+        "ru": "добрый, хороший (о человеке)",
+        "en": "good-natured, kind",
+        "zh": "善良",
+        "uz": "mehribon",
+        "tg": "некдил"
+      },
+      "note": {
+        "ru": "→ 착해요 [차캐요]",
+        "en": "→ 착해요 [차캐요]",
+        "zh": "→ 착해요 [차캐요]",
+        "uz": "→ 착해요",
+        "tg": "→ 착해요"
+      }
+    },
+    {
+      "ko": "친하다",
+      "rom": "chinhada",
+      "meaning": {
+        "ru": "близкий (о дружбе)",
+        "en": "close (friends)",
+        "zh": "亲近，要好",
+        "uz": "yaqin (doʻst)",
+        "tg": "наздик (дӯст)"
+      },
+      "note": {
+        "ru": "친한 친구 — близкий друг",
+        "en": "친한 친구 = close friend",
+        "zh": "친한 친구＝好朋友",
+        "uz": "yaqin doʻst",
+        "tg": "дӯсти наздик"
+      }
+    },
+    {
+      "ko": "비슷하다",
+      "rom": "biseuthada",
+      "meaning": {
+        "ru": "похожий",
+        "en": "similar",
+        "zh": "相似",
+        "uz": "oʻxshash",
+        "tg": "монанд"
+      },
+      "note": {
+        "ru": "A하고 B는 비슷해요 — A и B похожи",
+        "en": "A하고 B는 비슷해요 = A and B are similar",
+        "zh": "A하고 B는 비슷해요＝A和B很像",
+        "uz": "oʻxshash",
+        "tg": "монанд"
+      }
+    },
+    {
+      "ko": "같다",
+      "rom": "gatda",
+      "meaning": {
+        "ru": "одинаковый, такой же",
+        "en": "the same",
+        "zh": "一样",
+        "uz": "bir xil",
+        "tg": "якхела"
+      },
+      "note": {
+        "ru": "→ 같아요; 나이가 같아요 — одного возраста",
+        "en": "→ 같아요; 나이가 같아요 = we’re the same age",
+        "zh": "→ 같아요；나이가 같아요＝同岁",
+        "uz": "→ 같아요",
+        "tg": "→ 같아요"
+      }
+    },
+    {
+      "ko": "다르다",
+      "rom": "dareuda",
+      "meaning": {
+        "ru": "другой, отличаться",
+        "en": "different",
+        "zh": "不同",
+        "uz": "boshqacha",
+        "tg": "дигар, фарқ кардан"
+      },
+      "note": {
+        "ru": "→ 달라요 (르: урок 19)",
+        "en": "→ 달라요 (르: lesson 19)",
+        "zh": "→ 달라요（르 变化：第19课）",
+        "uz": "→ 달라요",
+        "tg": "→ 달라요"
+      }
+    },
+    {
+      "ko": "더",
+      "rom": "deo",
+      "meaning": {
+        "ru": "больше, ещё",
+        "en": "more",
+        "zh": "更",
+        "uz": "koʻproq",
+        "tg": "бештар"
+      },
+      "note": {
+        "ru": "더 커요 — больше, выше",
+        "en": "더 커요 = bigger, taller",
+        "zh": "더 커요＝更大，更高",
+        "uz": "koʻproq",
+        "tg": "бештар"
+      }
+    },
+    {
+      "ko": "가장",
+      "rom": "gajang",
+      "meaning": {
+        "ru": "самый",
+        "en": "most",
+        "zh": "最",
+        "uz": "eng",
+        "tg": "аз ҳама"
+      },
+      "note": {
+        "ru": "= 제일; 가장 чуть книжнее",
+        "en": "= 제일; 가장 is a bit more formal",
+        "zh": "= 제일；가장 稍书面",
+        "uz": "= 제일",
+        "tg": "= 제일"
+      }
+    },
+    {
+      "ko": "나이",
+      "rom": "nai",
+      "meaning": {
+        "ru": "возраст",
+        "en": "age",
+        "zh": "年龄",
+        "uz": "yosh",
+        "tg": "синну сол"
+      },
+      "note": {
+        "ru": "나이가 많아요 — старше, в возрасте",
+        "en": "나이가 많아요 = older",
+        "zh": "나이가 많아요＝年纪大",
+        "uz": "yoshi katta",
+        "tg": "калонсол"
+      }
+    },
+    {
+      "ko": "젊다",
+      "rom": "jeomda",
+      "meaning": {
+        "ru": "молодой",
+        "en": "young",
+        "zh": "年轻",
+        "uz": "yosh",
+        "tg": "ҷавон"
+      },
+      "note": {
+        "ru": "→ 젊어요 [절머요]",
+        "en": "→ 젊어요 [절머요]",
+        "zh": "→ 젊어요 [절머요]",
+        "uz": "→ 젊어요",
+        "tg": "→ 젊어요"
+      }
+    },
+    {
+      "ko": "유명하다",
+      "rom": "yumyeonghada",
+      "meaning": {
+        "ru": "знаменитый",
+        "en": "famous",
+        "zh": "有名",
+        "uz": "mashhur",
+        "tg": "машҳур"
+      },
+      "note": {
+        "ru": "→ 유명해요; 유명한 가수 — известный певец",
+        "en": "→ 유명해요; 유명한 가수 = a famous singer",
+        "zh": "→ 유명해요；유명한 가수＝有名的歌手",
+        "uz": "→ 유명해요",
+        "tg": "→ 유명해요"
+      }
+    },
+    {
+      "ko": "활발하다",
+      "rom": "hwalbalhada",
+      "meaning": {
+        "ru": "бойкий, энергичный",
+        "en": "outgoing, lively",
+        "zh": "活泼",
+        "uz": "gʻayratli, faol",
+        "tg": "фаъол, серҷунбиш"
+      },
+      "note": {
+        "ru": "→ 활발해요",
+        "en": "→ 활발해요",
+        "zh": "→ 활발해요",
+        "uz": "→ 활발해요",
+        "tg": "→ 활발해요"
+      }
+    },
+    {
+      "ko": "부지런하다",
+      "rom": "bujireonhada",
+      "meaning": {
+        "ru": "трудолюбивый",
+        "en": "hard-working",
+        "zh": "勤快，勤劳",
+        "uz": "mehnatkash",
+        "tg": "меҳнатдӯст"
+      },
+      "note": {
+        "ru": "→ 부지런해요",
+        "en": "→ 부지런해요",
+        "zh": "→ 부지런해요",
+        "uz": "→ 부지런해요",
+        "tg": "→ 부지런해요"
+      }
+    },
+    {
+      "ko": "웃다",
+      "rom": "utda",
+      "meaning": {
+        "ru": "смеяться, улыбаться",
+        "en": "to laugh, smile",
+        "zh": "笑",
+        "uz": "kulmoq",
+        "tg": "хандидан"
+      },
+      "note": {
+        "ru": "→ 웃어요; 잘 웃어요 — часто улыбается",
+        "en": "→ 웃어요; 잘 웃어요 = smiles a lot",
+        "zh": "→ 웃어요；잘 웃어요＝爱笑",
+        "uz": "→ 웃어요",
+        "tg": "→ 웃어요"
+      }
+    },
+    {
+      "ko": "별로",
+      "rom": "byeollo",
+      "meaning": {
+        "ru": "не очень (с отрицанием)",
+        "en": "not very (with a negative)",
+        "zh": "不太（与否定连用）",
+        "uz": "unchalik (inkor bilan)",
+        "tg": "чандон (бо инкор)"
+      },
+      "note": {
+        "ru": "별로 안 비싸요 — не очень дорого",
+        "en": "별로 안 비싸요 = not very expensive",
+        "zh": "별로 안 비싸요＝不怎么贵",
+        "uz": "unchalik qimmat emas",
+        "tg": "чандон гарон нест"
+      }
+    },
+    {
+      "ko": "얼굴",
+      "rom": "eolgul",
+      "meaning": {
+        "ru": "лицо",
+        "en": "face",
+        "zh": "脸",
+        "uz": "yuz",
+        "tg": "рӯй |"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. N보다 (더) — «больше, чем…»",
+          "en": "1. N보다 (더) — “more than…”",
+          "zh": "1. N보다 (더) —— “比……更”",
+          "uz": "1. N보다 (더) — «…dan koʻra»",
+          "tg": "1. N보다 (더) — «аз … бештар»"
+        },
+        "body": {
+          "ru": "С чем сравниваем, получает 보다: 민준 씨가 리웨이 씨보다 키가 커요 — Минджун выше Ли Вэя. 더 «больше» часто добавляют для ясности: 더 커요. Порядок свободный: 리웨이 씨보다 민준 씨가 더 커요 — то же самое. «Меньше» — 덜: 오늘은 어제보다 덜 추워요 — сегодня не так холодно, как вчера. Прилагательное само не меняется — никаких «-ее».",
+          "en": "What you compare against takes 보다: 민준 씨가 리웨이 씨보다 키가 커요 = Minjun is taller than Li Wei. 더 “more” is often added for clarity: 더 커요. Word order is free: 리웨이 씨보다 민준 씨가 더 커요 means the same. “Less” is 덜: 오늘은 어제보다 덜 추워요 = it’s less cold today than yesterday. The adjective itself never changes — no “-er”.",
+          "zh": "比较的对象加 보다：민준 씨가 리웨이 씨보다 키가 커요＝民俊比李伟高。常加 더“更”让意思更清楚：더 커요。语序灵活：리웨이 씨보다 민준 씨가 더 커요 意思一样。“没那么”用 덜：오늘은 어제보다 덜 추워요＝今天没昨天那么冷。形容词本身不变。",
+          "uz": "Taqqoslanadigan narsa + 보다: 리웨이 씨보다 키가 커요. 더 — koʻproq, 덜 — kamroq.",
+          "tg": "Чизи муқоисашаванда + 보다: 리웨이 씨보다 키가 커요. 더 — бештар, 덜 — камтар."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. 제일 / 가장 — «самый»",
+          "en": "2. 제일 / 가장 — “the most”",
+          "zh": "2. 제일 / 가장 —— “最”",
+          "uz": "2. 제일 / 가장 — «eng»",
+          "tg": "2. 제일 / 가장 — «аз ҳама»"
+        },
+        "body": {
+          "ru": "«Самый» — 제일 или 가장 перед прилагательным или глаголом: 제일 커요 — самый большой; 가을을 제일 좋아해요 — больше всего люблю осень. «Из, среди» — N 중에서: 가족 중에서 누가 제일 키가 커요? — кто в семье самый высокий? 제일 — разговорное, 가장 — чуть книжнее; значение одно.",
+          "en": "“The most” is 제일 or 가장 before an adjective or verb: 제일 커요 = the biggest; 가을을 제일 좋아해요 = I like autumn best. “Out of, among” is N 중에서: 가족 중에서 누가 제일 키가 커요? = who is the tallest in your family? 제일 is conversational, 가장 a bit more bookish; the meaning is the same.",
+          "zh": "“最”用 제일 或 가장，放在形容词或动词前：제일 커요＝最大；가을을 제일 좋아해요＝最喜欢秋天。“在……中”用 N 중에서：가족 중에서 누가 제일 키가 커요?＝家里谁最高？제일 偏口语，가장 稍书面，意思一样。",
+          "uz": "«Eng» — 제일 / 가장: 제일 커요. «…orasida» — 중에서.",
+          "tg": "«Аз ҳама» — 제일 / 가장: 제일 커요. «Аз байни» — 중에서."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. N처럼 — «как, будто»",
+          "en": "3. N처럼 — “like”",
+          "zh": "3. N처럼 —— “像……一样”",
+          "uz": "3. N처럼 — «…dek»",
+          "tg": "3. N처럼 — «мисли»"
+        },
+        "body": {
+          "ru": "처럼 сразу после существительного: 가수처럼 노래해요 — поёт как певец; 한국 사람처럼 말해요 — говорит как кореец; 가족처럼 친해요 — близки как семья. В разговоре так же 같이: 친구같이. А «одинаковый, похожий, другой» — отдельные слова: A하고 B는 같아요 / 비슷해요 / 달라요 — A и B одинаковые / похожи / разные.",
+          "en": "처럼 goes right after a noun: 가수처럼 노래해요 = sings like a singer; 한국 사람처럼 말해요 = speaks like a Korean; 가족처럼 친해요 = close like family. In speech 같이 works too: 친구같이. “The same, similar, different” are separate words: A하고 B는 같아요 / 비슷해요 / 달라요 = A and B are the same / similar / different.",
+          "zh": "처럼 紧跟在名词后：가수처럼 노래해요＝唱得像歌手；한국 사람처럼 말해요＝说得像韩国人；가족처럼 친해요＝亲得像一家人。口语也说 같이：친구같이。“一样、相似、不同”是单独的词：A하고 B는 같아요 / 비슷해요 / 달라요。",
+          "uz": "처럼 otdan keyin: 가수처럼 노래해요. Bir xil / oʻxshash / boshqa: 같아요 / 비슷해요 / 달라요.",
+          "tg": "처럼 баъди исм: 가수처럼 노래해요. Якхела / монанд / дигар: 같아요 / 비슷해요 / 달라요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -네요 — «надо же!»",
+          "en": "4. -네요 — “oh, …!”",
+          "zh": "4. -네요 —— “哇，……啊！”",
+          "uz": "4. -네요 — «voy, …ekan!»",
+          "tg": "4. -네요 — «во, …будааст!»"
+        },
+        "body": {
+          "ru": "Основа + 네요 — вы только что это заметили и удивлены или восхищены: 키가 크네요! — какой вы высокий!; 한국어를 잘하네요! — как хорошо вы говорите по-корейски!; 비가 오네요 — о, дождь пошёл. С прошедшим: 벌써 왔네요! — уже пришли! Капризная ㄹ снова исчезает: 멀다 → 머네요, 길다 → 기네요. На комплимент корейцы скромно отвечают 아니에요.",
+          "en": "Stem + 네요 means you’ve just noticed something and are surprised or impressed: 키가 크네요! = you’re so tall!; 한국어를 잘하네요! = your Korean is so good!; 비가 오네요 = oh, it’s raining. With the past: 벌써 왔네요! = you’re here already! The tricky ㄹ drops again: 멀다 → 머네요, 길다 → 기네요. Koreans modestly answer a compliment with 아니에요.",
+          "zh": "词干 + 네요 表示刚发现某事而感到惊讶或赞叹：키가 크네요!＝个子真高啊！；한국어를 잘하네요!＝韩语说得真好！；비가 오네요＝哦，下雨了。过去时：벌써 왔네요!＝已经来了啊！调皮的 ㄹ 又会脱落：멀다 → 머네요，길다 → 기네요。被夸奖时韩国人常谦虚地说 아니에요。",
+          "uz": "Asos + 네요 — hozirgina sezib hayratlanish: 키가 크네요!, 잘하네요! ㄹ tushadi: 머네요.",
+          "tg": "Асос + 네요 — ҳозир пай бурда ҳайрон шудан: 키가 크네요!, 잘하네요! ㄹ меафтад: 머네요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "A이/가 B보다 더 + A",
+          "examples": "민준 씨가 저보다 더 커요",
+          "label": {
+            "ru": "больше, чем",
+            "en": "more than",
+            "zh": "比……更",
+            "uz": "…dan koʻproq",
+            "tg": "аз … бештар"
+          }
+        },
+        {
+          "form": "A이/가 B보다 덜 + A",
+          "examples": "오늘이 어제보다 덜 추워요",
+          "label": {
+            "ru": "меньше, чем",
+            "en": "less than",
+            "zh": "没……那么",
+            "uz": "…dan kamroq",
+            "tg": "аз … камтар"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "제일 / 가장 + A/V",
+          "examples": "제일 좋아해요 · 가장 유명해요",
+          "label": {
+            "ru": "самый",
+            "en": "the most",
+            "zh": "最",
+            "uz": "eng",
+            "tg": "аз ҳама"
+          }
+        },
+        {
+          "form": "N 중에서 제일",
+          "examples": "가족 중에서 제일 키가 커요",
+          "label": {
+            "ru": "среди",
+            "en": "among",
+            "zh": "在……中",
+            "uz": "orasida",
+            "tg": "аз байни"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N처럼",
+          "examples": "가수처럼 · 가족처럼 · 한국 사람처럼",
+          "label": {
+            "ru": "как",
+            "en": "like",
+            "zh": "像",
+            "uz": "…dek",
+            "tg": "мисли"
+          }
+        },
+        {
+          "form": "A하고 B는 같아요 / 비슷해요 / 달라요",
+          "examples": "나이가 같아요 · 성격이 달라요",
+          "label": {
+            "ru": "сходство",
+            "en": "sameness",
+            "zh": "异同",
+            "uz": "oʻxshashlik",
+            "tg": "монандӣ"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "A/V-네요",
+          "examples": "크네요 · 잘하네요 · 맛있네요",
+          "label": {
+            "ru": "надо же",
+            "en": "oh, …!",
+            "zh": "哇，……啊",
+            "uz": "voy",
+            "tg": "во"
+          }
+        },
+        {
+          "form": "V-았/었네요",
+          "examples": "왔네요 · 많이 먹었네요",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        },
+        {
+          "form": "ㄹ выпадает¦ㄹ drops¦ㄹ 脱落¦ㄹ tushadi¦ㄹ меафтад",
+          "examples": "머네요 · 기네요 · 사네요",
+          "label": {
+            "ru": "на ㄹ",
+            "en": "stems in ㄹ",
+            "zh": "ㄹ 结尾",
+            "uz": "ㄹ li",
+            "tg": "ㄹ-дор"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "서울이 베이징보다 더 추워요?",
+        "rom": "Seouli Beijingboda deo chuwoyo?",
+        "tr": {
+          "ru": "В Сеуле холоднее, чем в Пекине?",
+          "en": "Is Seoul colder than Beijing?",
+          "zh": "首尔比北京更冷吗？",
+          "uz": "Seul Pekindan sovuqroqmi?",
+          "tg": "Сеул аз Пекин хунуктар аст?"
+        }
+      },
+      {
+        "ko": "지하철이 버스보다 빨라요.",
+        "rom": "Jihacheori beoseuboda ppallayo.",
+        "tr": {
+          "ru": "Метро быстрее автобуса.",
+          "en": "The metro is faster than the bus.",
+          "zh": "地铁比公交车快。",
+          "uz": "Metro avtobusdan tezroq.",
+          "tg": "Метро аз автобус тезтар аст."
+        },
+        "note": {
+          "ru": "빠르다 → 빨라요 (르: урок 19)",
+          "en": "빠르다 → 빨라요 (르: lesson 19)",
+          "zh": "빠르다 → 빨라요（第19课）",
+          "uz": "빠르다 → 빨라요",
+          "tg": "빠르다 → 빨라요"
+        }
+      },
+      {
+        "ko": "한국 음식 중에서 비빔밥을 제일 좋아해요.",
+        "rom": "Hanguk eumsik jungeseo bibimbabeul jeil joahaeyo.",
+        "tr": {
+          "ru": "Из корейских блюд больше всего люблю пибимпап.",
+          "en": "Of all Korean dishes I like bibimbap best.",
+          "zh": "韩国菜里我最喜欢拌饭。",
+          "uz": "Koreys taomlaridan eng koʻp bibimbapni yaxshi koʻraman.",
+          "tg": "Аз хӯрокҳои кореягӣ бибимбапро аз ҳама бештар дӯст медорам."
+        }
+      },
+      {
+        "ko": "리웨이 씨는 한국 사람처럼 말해요.",
+        "rom": "Riwei ssineun Hanguk saramcheoreom malhaeyo.",
+        "tr": {
+          "ru": "Ли Вэй говорит как кореец.",
+          "en": "Li Wei speaks like a Korean.",
+          "zh": "李伟说得像韩国人一样。",
+          "uz": "Li Vey koreysdek gapiradi.",
+          "tg": "Ли Вей мисли кореягӣ гап мезанад."
+        }
+      },
+      {
+        "ko": "우리는 성격이 많이 달라요.",
+        "rom": "Urineun seonggyeogi mani dallayo.",
+        "tr": {
+          "ru": "У нас очень разные характеры.",
+          "en": "We have very different personalities.",
+          "zh": "我们的性格很不一样。",
+          "uz": "Xarakterimiz juda boshqacha.",
+          "tg": "Хислатҳои мо хеле гуногунанд."
+        }
+      },
+      {
+        "ko": "와, 사진을 정말 잘 찍네요!",
+        "rom": "Wa, sajineul jeongmal jal jjingneyo!",
+        "tr": {
+          "ru": "Ого, как здорово вы фотографируете!",
+          "en": "Wow, you take really good photos!",
+          "zh": "哇，照片拍得真好！",
+          "uz": "Voy, juda yaxshi suratga olarkansiz!",
+          "tg": "Во, хеле хуб акс мегиред!"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "커피__ 차를 더 좋아해요.",
+        "options": [
+          "보다",
+          "처럼"
+        ],
+        "answer": "보다",
+        "why": {
+          "ru": "сравнение → 보다",
+          "en": "comparison → 보다",
+          "zh": "比较 → 보다",
+          "uz": "taqqoslash → 보다",
+          "tg": "муқоиса → 보다"
+        }
+      },
+      {
+        "question": "오늘은 어제보다 __ 따뜻해요.",
+        "options": [
+          "제일",
+          "더"
+        ],
+        "answer": "더",
+        "why": {
+          "ru": "двое (сегодня и вчера) → 더",
+          "en": "two things → 더",
+          "zh": "两者比较 → 더",
+          "uz": "ikkita → 더",
+          "tg": "дуто → 더"
+        }
+      },
+      {
+        "question": "우리 반에서 누가 __ 키가 커요?",
+        "options": [
+          "제일",
+          "보다"
+        ],
+        "answer": "제일",
+        "why": {
+          "ru": "«в классе, среди всех» → 제일",
+          "en": "“in the class” → 제일",
+          "zh": "“在班里” → 제일",
+          "uz": "hammadan → 제일",
+          "tg": "аз ҳама → 제일"
+        }
+      },
+      {
+        "question": "과일 __ 사과를 제일 좋아해요.",
+        "options": [
+          "중에서",
+          "보다"
+        ],
+        "answer": "중에서",
+        "why": {
+          "ru": "«среди фруктов» → 중에서",
+          "en": "“of all fruits” → 중에서",
+          "zh": "“水果中” → 중에서",
+          "uz": "orasida → 중에서",
+          "tg": "аз байни → 중에서"
+        }
+      },
+      {
+        "question": "민준 씨는 가수__ 노래를 잘해요.",
+        "options": [
+          "보다",
+          "처럼"
+        ],
+        "answer": "처럼",
+        "why": {
+          "ru": "«как певец» → 처럼",
+          "en": "“like a singer” → 처럼",
+          "zh": "“像歌手一样” → 처럼",
+          "uz": "…dek → 처럼",
+          "tg": "мисли → 처럼"
+        }
+      },
+      {
+        "question": "저하고 동생은 나이가 __. 쌍둥이예요.",
+        "options": [
+          "같아요",
+          "달라요"
+        ],
+        "answer": "같아요",
+        "why": {
+          "ru": "близнецы → возраст одинаковый",
+          "en": "twins → same age",
+          "zh": "双胞胎 → 同岁",
+          "uz": "egizak → 같아요",
+          "tg": "дугоник → 같아요"
+        }
+      },
+      {
+        "question": "와, 이 집 냉면 정말 __!",
+        "options": [
+          "맛있을게요",
+          "맛있네요"
+        ],
+        "answer": "맛있네요",
+        "why": {
+          "ru": "удивление → -네요",
+          "en": "surprise → -네요",
+          "zh": "惊讶 → -네요",
+          "uz": "hayrat → -네요",
+          "tg": "тааҷҷуб → -네요"
+        }
+      },
+      {
+        "question": "학교가 집에서 정말 __.",
+        "options": [
+          "멀네요",
+          "머네요"
+        ],
+        "answer": "머네요",
+        "why": {
+          "ru": "멀다: ㄹ выпадает перед ㄴ",
+          "en": "멀다: ㄹ drops before ㄴ",
+          "zh": "멀다：ㄹ 遇 ㄴ 脱落",
+          "uz": "ㄹ tushadi",
+          "tg": "ㄹ меафтад"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "민준 씨하고 수아 씨는 남매예요. 하지만 성격이 많이 달라요.",
+      "rom": "Minjun ssihago Sua ssineun nammaeyeyo. Hajiman seonggyeogi mani dallayo.",
+      "tr": {
+        "ru": "Минджун и Суа — брат и сестра. Но характеры у них очень разные.",
+        "en": "Minjun and Sua are brother and sister. But their personalities are very different.",
+        "zh": "民俊和秀雅是兄妹，但是性格很不一样。",
+        "uz": "Minjun va Sua aka-singil. Lekin xarakterlari juda boshqacha.",
+        "tg": "Минҷун ва Суа бародару хоҳаранд. Аммо хислаташон хеле гуногун."
+      },
+      "note": {
+        "ru": "남매 — брат и сестра",
+        "en": "남매 = brother and sister",
+        "zh": "남매＝兄妹，姐弟",
+        "uz": "aka-singil",
+        "tg": "бародару хоҳар"
+      }
+    },
+    {
+      "ko": "민준 씨는 조용하고 부지런해요. 매일 아침 여섯 시에 일어나요.",
+      "rom": "Minjun ssineun joyonghago bujireonhaeyo. Maeil achim yeoseot sie ireonayo.",
+      "tr": {
+        "ru": "Минджун тихий и трудолюбивый. Каждый день встаёт в шесть утра.",
+        "en": "Minjun is quiet and hard-working. He gets up at six every morning.",
+        "zh": "民俊安静又勤快，每天早上六点起床。",
+        "uz": "Minjun jim va mehnatkash. Har kuni soat oltida turadi.",
+        "tg": "Минҷун ором ва меҳнатдӯст. Ҳар рӯз соати шаш мехезад."
+      }
+    },
+    {
+      "ko": "수아 씨는 민준 씨보다 더 활발해요. 친구가 정말 많아요.",
+      "rom": "Sua ssineun Minjun ssiboda deo hwalbalhaeyo. Chinguga jeongmal manayo.",
+      "tr": {
+        "ru": "Суа бойчее Минджуна. У неё очень много друзей.",
+        "en": "Sua is livelier than Minjun. She has lots of friends.",
+        "zh": "秀雅比民俊更活泼，朋友特别多。",
+        "uz": "Sua Minjundan faolroq. Doʻstlari juda koʻp.",
+        "tg": "Суа аз Минҷун фаъолтар. Дӯстонаш хеле зиёданд."
+      }
+    },
+    {
+      "ko": "수아 씨는 잘 웃어요. 웃는 얼굴이 민준 씨하고 비슷해요.",
+      "rom": "Sua ssineun jal useoyo. Unneun eolguri Minjun ssihago biseuthaeyo.",
+      "tr": {
+        "ru": "Суа часто улыбается. Улыбка у неё как у Минджуна.",
+        "en": "Sua smiles a lot. Her smile looks like Minjun’s.",
+        "zh": "秀雅很爱笑，笑起来和民俊很像。",
+        "uz": "Sua koʻp kuladi. Kulgisi Minjunnikiga oʻxshaydi.",
+        "tg": "Суа бисёр механдад. Табассумаш ба Минҷун монанд."
+      }
+    },
+    {
+      "ko": "민준 씨는 요리를 못 해요. 하지만 수아 씨는 요리사처럼 요리해요.",
+      "rom": "Minjun ssineun yorireul mot haeyo. Hajiman Sua ssineun yorisacheoreom yorihaeyo.",
+      "tr": {
+        "ru": "Минджун не умеет готовить. А Суа готовит как повар.",
+        "en": "Minjun can’t cook. But Sua cooks like a chef.",
+        "zh": "民俊不会做饭，但是秀雅做饭像厨师一样。",
+        "uz": "Minjun ovqat pishira olmaydi. Sua esa oshpazdek pishiradi.",
+        "tg": "Минҷун хӯрок пухта наметавонад. Аммо Суа мисли ошпаз мепазад."
+      },
+      "note": {
+        "ru": "요리사 — повар",
+        "en": "요리사 = chef",
+        "zh": "요리사＝厨师",
+        "uz": "oshpaz",
+        "tg": "ошпаз"
+      }
+    },
+    {
+      "ko": "둘 다 착하고 친절해요.",
+      "rom": "Dul da chakago chinjeolhaeyo.",
+      "tr": {
+        "ru": "Оба добрые и приветливые.",
+        "en": "They’re both kind and friendly.",
+        "zh": "两个人都很善良、热情。",
+        "uz": "Ikkalasi ham mehribon va xushmuomala.",
+        "tg": "Ҳарду некдил ва хушмуомила."
+      },
+      "note": {
+        "ru": "둘 다 — оба",
+        "en": "둘 다 = both",
+        "zh": "둘 다＝两个都",
+        "uz": "ikkalasi ham",
+        "tg": "ҳарду"
+      }
+    },
+    {
+      "ko": "한국 친구 중에서 민준 씨가 제일 친한 친구예요.",
+      "rom": "Hanguk chingu jungeseo Minjun ssiga jeil chinhan chinguyeyo.",
+      "tr": {
+        "ru": "Из корейских друзей Минджун — самый близкий.",
+        "en": "Of all my Korean friends, Minjun is the closest.",
+        "zh": "在韩国朋友中，民俊是我最好的朋友。",
+        "uz": "Koreys doʻstlarim orasida Minjun eng yaqini.",
+        "tg": "Аз дӯстони кореягиам Минҷун аз ҳама наздиктар."
+      }
+    },
+    {
+      "ko": "민준 씨는 저한테 형처럼 도와줘요.",
+      "rom": "Minjun ssineun jeohante hyeongcheoreom dowajwoyo.",
+      "tr": {
+        "ru": "Минджун помогает мне как старший брат.",
+        "en": "Minjun helps me like a big brother.",
+        "zh": "民俊像哥哥一样帮我。",
+        "uz": "Minjun menga akamdek yordam beradi.",
+        "tg": "Минҷун ба ман мисли бародари калон ёрӣ медиҳад."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 수아 씨는 정말 활발하네요!",
+        "rom": "Minjun ssi, Sua ssineun jeongmal hwalbalhaneyo!",
+        "tr": {
+          "ru": "Минджун, какая Суа бойкая!",
+          "en": "Minjun, Sua is so lively!",
+          "zh": "民俊，秀雅真活泼啊！",
+          "uz": "Minjun, Sua juda faol ekan!",
+          "tg": "Минҷун, Суа хеле фаъол будааст!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 저보다 훨씬 활발해요. 저는 조용한 편이에요.",
+        "rom": "Ne, jeoboda hwolssin hwalbalhaeyo. Jeoneun joyonghan pyeonieyo.",
+        "tr": {
+          "ru": "Да, гораздо бойче меня. А я скорее тихий.",
+          "en": "Yes, much livelier than me. I’m the quiet type.",
+          "zh": "是啊，比我活泼多了。我比较安静。",
+          "uz": "Ha, mendan ancha faol. Men jimroqman.",
+          "tg": "Ҳа, аз ман хеле фаъолтар. Ман оромтарам."
+        },
+        "note": {
+          "ru": "훨씬 — гораздо; -는 편이에요 — «скорее» (урок 46)",
+          "en": "훨씬 = much; -는 편이에요 = “rather” (lesson 46)",
+          "zh": "훨씬＝……得多；-는 편이에요＝比较……（第46课）",
+          "uz": "ancha",
+          "tg": "хеле"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그런데 웃는 얼굴이 정말 비슷해요.",
+        "rom": "Geureonde unneun eolguri jeongmal biseuthaeyo.",
+        "tr": {
+          "ru": "Но улыбка у вас прямо одинаковая.",
+          "en": "But your smiles are really alike.",
+          "zh": "不过你们笑起来真像。",
+          "uz": "Lekin kulgingiz juda oʻxshash.",
+          "tg": "Аммо табассуматон хеле монанд."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 다들 그렇게 말해요. 리웨이 씨는 누나하고 비슷해요?",
+        "rom": "Haha, dadeul geureoke malhaeyo. Riwei ssineun nunahago biseuthaeyo?",
+        "tr": {
+          "ru": "Ха-ха, все так говорят. А вы похожи на сестру?",
+          "en": "Haha, everyone says that. Do you look like your sister?",
+          "zh": "哈哈，大家都这么说。你和你姐姐像吗？",
+          "uz": "Ha-ha, hamma shunday deydi. Siz opangizga oʻxshaysizmi?",
+          "tg": "Ҳа-ҳа, ҳама ҳамин хел мегӯянд. Шумо ба хоҳаратон монандед?"
+        },
+        "note": {
+          "ru": "다들 — все",
+          "en": "다들 = everyone",
+          "zh": "다들＝大家",
+          "uz": "hamma",
+          "tg": "ҳама"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "얼굴은 비슷하지만 성격은 달라요. 리나 누나가 저보다 더 똑똑해요.",
+        "rom": "Eolgureun biseuthajiman seonggyeogeun dallayo. Rina nunaga jeoboda deo ttokttokaeyo.",
+        "tr": {
+          "ru": "Лицом похожи, а характеры разные. Сестра Ли На умнее меня.",
+          "en": "We look alike, but our personalities differ. My sister Li Na is smarter than me.",
+          "zh": "长得像，但是性格不一样。李娜姐姐比我聪明。",
+          "uz": "Yuzimiz oʻxshash, xarakterimiz boshqa. Li Na opam mendan aqlliroq.",
+          "tg": "Рӯямон монанд, хислатамон дигар. Хоҳарам Ли На аз ман донотар."
+        },
+        "note": {
+          "ru": "리나 누나 — сестра Ли На (李娜)",
+          "en": "리나 누나 = my sister Li Na (李娜)",
+          "zh": "리나 누나＝李娜姐姐",
+          "uz": "Li Na opa",
+          "tg": "хоҳар Ли На"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "누나는 몇 살이에요? 저하고 나이가 비슷해요?",
+        "rom": "Nunaneun myeot sarieyo? Jeohago naiga biseuthaeyo?",
+        "tr": {
+          "ru": "Сколько ей лет? Мы с ней примерно ровесники?",
+          "en": "How old is she? About my age?",
+          "zh": "你姐姐多大？和我差不多大吗？",
+          "uz": "Opangiz necha yoshda? Men bilan tengmi?",
+          "tg": "Хоҳаратон чандсола? Бо ман ҳамсол аст?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "스물여섯 살이에요. 민준 씨보다 두 살 어려요.",
+        "rom": "Seumuryeoseot sarieyo. Minjun ssiboda du sal eoryeoyo.",
+        "tr": {
+          "ru": "Двадцать шесть. На два года младше вас.",
+          "en": "She’s twenty-six. Two years younger than you.",
+          "zh": "二十六岁，比你小两岁。",
+          "uz": "Yigirma olti yoshda. Sizdan ikki yosh kichik.",
+          "tg": "Бисту шаш сола. Аз шумо ду сол хурдтар."
+        },
+        "note": {
+          "ru": "어리다 — юный, младше",
+          "en": "어리다 = young, younger",
+          "zh": "어리다＝年纪小",
+          "uz": "yosh, kichik",
+          "tg": "хурдсол"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 그럼 우리 가족 중에서 제가 제일 나이가 많네요.",
+        "rom": "A, geureom uri gajok jungeseo jega jeil naiga manneyo.",
+        "tr": {
+          "ru": "А, тогда из всех нас старший — я.",
+          "en": "Oh, so I’m the oldest of us all.",
+          "zh": "啊，那我们当中我年纪最大啊。",
+          "uz": "A, unda hammamizdan men eng kattaman.",
+          "tg": "А, пас аз ҳамаи мо ман аз ҳама калонтарам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그리고 제일 키가 커요! 민준 씨는 모델처럼 키가 커요.",
+        "rom": "Geurigo jeil kiga keoyo! Minjun ssineun modelcheoreom kiga keoyo.",
+        "tr": {
+          "ru": "И самый высокий! Вы высокий, как модель.",
+          "en": "And the tallest! You’re as tall as a model.",
+          "zh": "而且个子最高！你像模特一样高。",
+          "uz": "Va eng baland! Siz modeldek baland boʻylisiz.",
+          "tg": "Ва аз ҳама қадбаланд! Шумо мисли модел қадбаландед."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 아니에요. 리웨이 씨는 칭찬을 정말 잘하네요.",
+        "rom": "Haha, anieyo. Riwei ssineun chingchaneul jeongmal jalhaneyo.",
+        "tr": {
+          "ru": "Ха-ха, да ну. Вы так умеете хвалить!",
+          "en": "Haha, come on. You’re really good at compliments!",
+          "zh": "哈哈，哪里哪里。你真会夸人。",
+          "uz": "Ha-ha, yoʻgʻ-e. Siz maqtashni juda yaxshi bilasiz!",
+          "tg": "Ҳа-ҳа, не. Шумо хуб таъриф карда метавонед!"
+        },
+        "note": {
+          "ru": "칭찬 — комплимент, похвала",
+          "en": "칭찬 = compliment",
+          "zh": "칭찬＝称赞",
+          "uz": "maqtov",
+          "tg": "таъриф"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "진짜예요! 다음에 넷이 같이 밥 먹어요.",
+        "rom": "Jinjjayeyo! Daeume nesi gachi bap meogeoyo.",
+        "tr": {
+          "ru": "Правда! В следующий раз давайте поедим вчетвером.",
+          "en": "I mean it! Next time let’s all four of us eat together.",
+          "zh": "是真的！下次我们四个人一起吃饭吧。",
+          "uz": "Rost! Keyingi safar toʻrttamiz birga ovqatlanaylik.",
+          "tg": "Рост! Дафъаи дигар чаҳорнафарӣ хӯрок хӯрем."
+        },
+        "note": {
+          "ru": "넷이 — вчетвером: Минджун, Суа, Ли Вэй и Ли На",
+          "en": "넷이 = the four of us",
+          "zh": "넷이＝四个人一起",
+          "uz": "toʻrttamiz",
+          "tg": "чаҳорнафарӣ"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 리나 씨가 서울에 오면 꼭 연락하세요.",
+        "rom": "Joayo. Rina ssiga Seoule omyeon kkok yeollakaseyo.",
+        "tr": {
+          "ru": "Отлично. Когда Ли На приедет в Сеул, обязательно напишите.",
+          "en": "Great. When Li Na comes to Seoul, be sure to get in touch.",
+          "zh": "好啊。李娜来首尔的话，一定联系我。",
+          "uz": "Yaxshi. Li Na Seulga kelsa, albatta xabar bering.",
+          "tg": "Хуб. Вақте Ли На ба Сеул ояд, ҳатман хабар диҳед."
+        },
+        "note": {
+          "ru": "-(으)면 — «если, когда» (урок 19)",
+          "en": "-(으)면 = “if, when” (lesson 19)",
+          "zh": "-(으)면＝如果（第19课）",
+          "uz": "…sa",
+          "tg": "агар"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "나이",
+    "fact": {
+      "ru": "При знакомстве корейцы часто спрашивают возраст — не из любопытства: от него зависит, как обращаться друг к другу. Кто старше хотя бы на год, тот 형, 오빠, 누나 или 언니, и с ним говорят вежливее. Сверстники могут быстро перейти на «ты». Поэтому вопрос 몇 살이에요? в Корее — нормальный.",
+      "en": "When meeting, Koreans often ask your age — not out of nosiness: it decides how you address each other. Anyone older, even by a year, becomes 형, 오빠, 누나 or 언니 and gets more polite speech. People of the same age can quickly switch to casual speech. So 몇 살이에요? is a perfectly normal question in Korea.",
+      "zh": "韩国人初次见面常问年龄，不是好奇，而是因为年龄决定彼此怎么称呼。哪怕只大一岁，也要叫 형、오빠、누나 或 언니，说话更客气。同龄人很快就能说平语。所以在韩国问 몇 살이에요? 很正常。",
+      "uz": "Koreyslar tanishganda yoshni soʻrashadi: murojaat shakli yoshga bogʻliq. Bir yosh katta ham — 형, 오빠, 누나, 언니.",
+      "tg": "Кореягиҳо ҳангоми шиносоӣ синну солро мепурсанд: шакли муроҷиат аз он вобаста аст. Як сол калонтар ҳам — 형, 오빠, 누나, 언니."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Сравните двух друзей или родственников. Шаблоны: {person}이/가 {person}보다 더 {action} — 동생이 저보다 더 커요, младший выше меня; {person} 중에서 {person}이/가 제일 {action} — 친구 중에서 민준 씨가 제일 착해요; {person}은/는 {person}처럼 {action} — 수아 씨는 요리사처럼 요리해요.",
+      "en": "Compare two friends or relatives. Patterns: {person}이/가 {person}보다 더 {action} — 동생이 저보다 더 커요, my sibling is taller than me; {person} 중에서 {person}이/가 제일 {action} — 친구 중에서 민준 씨가 제일 착해요; {person}은/는 {person}처럼 {action} — 수아 씨는 요리사처럼 요리해요.",
+      "zh": "比较两个朋友或家人。句型：{person}이/가 {person}보다 더 {action} —— 동생이 저보다 더 커요，弟弟比我高；{person} 중에서 {person}이/가 제일 {action} —— 친구 중에서 민준 씨가 제일 착해요；{person}은/는 {person}처럼 {action} —— 수아 씨는 요리사처럼 요리해요。",
+      "uz": "Ikki odamni taqqoslang: {person}이/가 {person}보다 더 {action}; 중에서 제일; 처럼.",
+      "tg": "Ду нафарро муқоиса кунед: {person}이/가 {person}보다 더 {action}; 중에서 제일; 처럼."
+    },
+    "summary": [
+      {
+        "ru": "Сравнивать: N보다 더 / 덜",
+        "en": "Compare: N보다 더 / 덜",
+        "zh": "比较：N보다 더／덜",
+        "uz": "N보다 더 / 덜",
+        "tg": "N보다 더 / 덜"
+      },
+      {
+        "ru": "«Самый»: 제일, 가장, N 중에서",
+        "en": "“The most”: 제일, 가장, N 중에서",
+        "zh": "“最”：제일、가장、N 중에서",
+        "uz": "제일, 가장",
+        "tg": "제일, 가장"
+      },
+      {
+        "ru": "«Как», «такой же», «другой»: 처럼, 같아요, 비슷해요, 달라요",
+        "en": "“Like”, “the same”, “different”: 처럼, 같아요, 비슷해요, 달라요",
+        "zh": "“像”“一样”“不同”：처럼、같아요、비슷해요、달라요",
+        "uz": "처럼, 같아요, 달라요",
+        "tg": "처럼, 같아요, 달라요"
+      },
+      {
+        "ru": "Удивляться и хвалить: -네요",
+        "en": "React and compliment: -네요",
+        "zh": "惊讶和称赞：-네요",
+        "uz": "-네요",
+        "tg": "-네요"
+      }
+    ]
+  }
+}

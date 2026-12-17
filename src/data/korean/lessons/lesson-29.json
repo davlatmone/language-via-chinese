@@ -1,0 +1,1336 @@
+{
+  "id": "lesson-29",
+  "slug": "lesson-29",
+  "number": 29,
+  "status": "ready",
+  "track": "learn",
+  "hz": "감정",
+  "title": {
+    "ru": "Урок 29. Чувства",
+    "en": "Lesson 29. Feelings",
+    "zh": "第29课 · 情感",
+    "uz": "29-dars. Hissiyotlar",
+    "tg": "Дарси 29. Эҳсосот"
+  },
+  "subtitle": {
+    "ru": "Говорить о своих и чужих чувствах, сочувствовать и делиться впечатлениями: -아/어하다, -아/어 보여요, -겠어요, неправильные глаголы на ㄷ (듣다, 걷다). 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Talk about your own and others’ feelings, show sympathy and share impressions: -아/어하다, -아/어 보여요, -겠어요, ㄷ-irregular verbs (듣다, 걷다). 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "谈论自己和别人的感受、表示同情、分享感想：-아/어하다、-아/어 보여요、-겠어요、ㄷ 不规则动词（듣다、걷다）。20个单词、4个语法、课文和对话。",
+    "uz": "Oʻz va boshqalar hissiyotlari, hamdardlik: -아/어하다, -아/어 보여요, -겠어요, ㄷ (듣다, 걷다). 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи эҳсосоти худ ва дигарон, ҳамдардӣ: -아/어하다, -아/어 보여요, -겠어요, ㄷ (듣다, 걷다). 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 28",
+      "en": "Review of lesson 28",
+      "zh": "复习第28课",
+      "uz": "28-darsni takrorlash",
+      "tg": "Такрори дарси 28"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어 보여요, -아/어하다, -겠어요, ㄷ → ㄹ (듣다, 걷다)",
+      "en": "Grammar: -아/어 보여요, -아/어하다, -겠어요, ㄷ → ㄹ (듣다, 걷다)",
+      "zh": "语法：-아/어 보여요、-아/어하다、-겠어요、ㄷ → ㄹ (듣다、걷다)",
+      "uz": "Grammatika: -아/어 보여요, -아/어하다, -겠어요, ㄷ → ㄹ (듣다, 걷다)",
+      "tg": "Грамматика: -아/어 보여요, -아/어하다, -겠어요, ㄷ → ㄹ (듣다, 걷다)"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним праздники: -(으)ㄹ 때, -았/었을 때, -죠?, N마다.",
+      "en": "Recall the holidays lesson: -(으)ㄹ 때, -았/었을 때, -죠?, N마다.",
+      "zh": "复习节日一课：-(으)ㄹ 때、-았/었을 때、-죠?、N마다。",
+      "uz": "Bayramlarni eslang: -(으)ㄹ 때, -았/었을 때, -죠?, N마다.",
+      "tg": "Ҷашнҳоро ёд кунед: -(으)ㄹ 때, -았/었을 때, -죠?, N마다."
+    },
+    "words": {
+      "ru": "20 слов о чувствах: «радостный», «грустный», «одинокий», «скучать по…», «волноваться перед…», «завидовать».",
+      "en": "20 words about feelings: “happy”, “sad”, “lonely”, “to miss”, “to be nervous”, “to be jealous”.",
+      "zh": "20个关于情感的词：“高兴”“难过”“孤单”“想念”“紧张”“羡慕”。",
+      "uz": "Hissiyot haqida 20 soʻz: «xursand», «gʻamgin», «yolgʻiz», «sogʻinmoq», «hayajonlanmoq».",
+      "tg": "20 калима дар бораи эҳсос: «хурсанд», «ғамгин», «танҳо», «соғинтан», «ҳаяҷон»."
+    },
+    "gram": {
+      "ru": "Сказать «мне грустно» легко. А как сказать «ему грустно» или «ты выглядишь усталым»? Учимся говорить о чувствах других и сочувствовать.",
+      "en": "Saying “I’m sad” is easy. But how do you say “he’s sad” or “you look tired”? We learn to talk about other people’s feelings and to show sympathy.",
+      "zh": "说“我难过”很简单。那怎么说“他难过”或“你看起来很累”呢？我们来学谈论别人的感受和表示同情。",
+      "uz": "«Men xafaman» oson. «U xafa» yoki «charchagan koʻrinasiz» qanday? Oʻrganamiz.",
+      "tg": "«Ман ғамгинам» осон. «Ӯ ғамгин» ё «хаста менамоед» чӣ тавр? Меомӯзем."
+    },
+    "text": {
+      "ru": "После 추석 Ли Вэй пишет в дневник о том, что скучает по дому. Найдите все слова о чувствах.",
+      "en": "After 추석 Li Wei writes in his diary that he misses home. Find all the feeling words.",
+      "zh": "中秋过后，李伟在日记里写自己想家了。找出所有表示情感的词。",
+      "uz": "추석dan keyin Li Vey kundaligiga uyini sogʻinganini yozadi.",
+      "tg": "Баъди 추석 Ли Вей дар рӯзнома менависад, ки хонаро соғинааст."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун замечает, что Ли Вэй грустный, и зовёт его прогуляться вдоль реки Хан. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun notices Li Wei looks sad and takes him for a walk along the Han River. Listen first, then pick a role.",
+      "zh": "民俊发现李伟看起来不开心，就约他去汉江边散步。先听，再选一个角色。",
+      "uz": "Minjun Li Veyning xafaligini sezib, Xan daryosi boʻyida sayrga chaqiradi.",
+      "tg": "Минҷун мебинад, ки Ли Вей ғамгин аст ва ӯро ба сайри соҳили дарёи Ҳан даъват мекунад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«На 추석 собирается вся семья.»",
+        "en": "“On 추석 the whole family gets together.”",
+        "zh": "“中秋的时候全家人团聚。”",
+        "uz": "«추석da butun oila yigʻiladi.»",
+        "tg": "«Дар 추석 тамоми оила ҷамъ мешавад.»"
+      },
+      "options": [
+        "추석을 때 온 가족이 모여요.",
+        "추석 때 온 가족이 모여요.",
+        "추석할 때 온 가족이 모여요."
+      ],
+      "answer": "추석 때 온 가족이 모여요.",
+      "why": {
+        "ru": "с существительным → N 때",
+        "en": "with a noun → N 때",
+        "zh": "名词 → N 때",
+        "uz": "→ 추석 때",
+        "tg": "→ 추석 때"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Когда я ем, я не смотрю телефон.»",
+        "en": "“When I eat, I don’t look at my phone.”",
+        "zh": "“吃饭的时候我不看手机。”",
+        "uz": "«Ovqatlanganda telefonga qaramayman.»",
+        "tg": "«Ҳангоми хӯрок ба телефон намебинам.»"
+      },
+      "options": [
+        "밥을 먹 때 휴대폰을 안 봐요.",
+        "밥을 먹을 때에 휴대폰을 안 봐요요.",
+        "밥을 먹을 때 휴대폰을 안 봐요."
+      ],
+      "answer": "밥을 먹을 때 휴대폰을 안 봐요.",
+      "why": {
+        "ru": "먹 — согласная → 을 때",
+        "en": "consonant → 을 때",
+        "zh": "有收音 → 을 때",
+        "uz": "→ 먹을 때",
+        "tg": "→ 먹을 때"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«В детстве я жил в деревне.»",
+        "en": "“As a child I lived in the countryside.”",
+        "zh": "“我小时候住在乡下。”",
+        "uz": "«Bolaligimda qishloqda yashaganman.»",
+        "tg": "«Дар кӯдакӣ дар деҳа зиндагӣ мекардам.»"
+      },
+      "options": [
+        "어렸을 때 시골에서 살아요었.",
+        "어렸을 때 시골에서 살았어요.",
+        "어리면 때 시골에서 살았어요."
+      ],
+      "answer": "어렸을 때 시골에서 살았어요.",
+      "why": {
+        "ru": "«в детстве» → 어렸을 때",
+        "en": "“as a child” → 어렸을 때",
+        "zh": "“小时候” → 어렸을 때",
+        "uz": "→ 어렸을 때",
+        "tg": "→ 어렸을 때"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сонпхён вкусные, правда?»",
+        "en": "“Songpyeon are tasty, aren’t they?”",
+        "zh": "“松饼好吃吧？”",
+        "uz": "«Songpyon mazali-ya?»",
+        "tg": "«Сонпён болаззат-а?»"
+      },
+      "options": [
+        "송편이 맛있을 때?",
+        "송편이 맛있을래요?",
+        "송편이 맛있죠?"
+      ],
+      "answer": "송편이 맛있죠?",
+      "why": {
+        "ru": "ждём согласия → -죠?",
+        "en": "expecting agreement → -죠?",
+        "zh": "期待认同 → -죠?",
+        "uz": "→ 맛있죠",
+        "tg": "→ 맛있죠"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Каждое утро я пью кофе.»",
+        "en": "“Every morning I drink coffee.”",
+        "zh": "“每天早上我喝咖啡。”",
+        "uz": "«Har tong qahva ichaman.»",
+        "tg": "«Ҳар субҳ қаҳва менӯшам.»"
+      },
+      "options": [
+        "아침에마다 커피를 마셔요.",
+        "마다 아침 커피를 마셔요.",
+        "아침마다 커피를 마셔요."
+      ],
+      "answer": "아침마다 커피를 마셔요.",
+      "why": {
+        "ru": "«каждый» → N마다",
+        "en": "“every” → N마다",
+        "zh": "“每” → N마다",
+        "uz": "→ 아침마다",
+        "tg": "→ 아침마다"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "기쁘다",
+      "rom": "gippeuda",
+      "meaning": {
+        "ru": "радостный",
+        "en": "glad, happy",
+        "zh": "高兴",
+        "uz": "xursand",
+        "tg": "хурсанд"
+      },
+      "note": {
+        "ru": "ㅡ выпадает: 기뻐요",
+        "en": "ㅡ drops: 기뻐요",
+        "zh": "ㅡ 脱落：기뻐요",
+        "uz": "→ 기뻐요",
+        "tg": "→ 기뻐요"
+      }
+    },
+    {
+      "ko": "슬프다",
+      "rom": "seulpeuda",
+      "meaning": {
+        "ru": "грустный",
+        "en": "sad",
+        "zh": "难过，伤心",
+        "uz": "gʻamgin",
+        "tg": "ғамгин"
+      },
+      "note": {
+        "ru": "ㅡ выпадает: 슬퍼요",
+        "en": "ㅡ drops: 슬퍼요",
+        "zh": "ㅡ 脱落：슬퍼요",
+        "uz": "→ 슬퍼요",
+        "tg": "→ 슬퍼요"
+      }
+    },
+    {
+      "ko": "행복하다",
+      "rom": "haengbokada",
+      "meaning": {
+        "ru": "счастливый",
+        "en": "happy (deeply)",
+        "zh": "幸福",
+        "uz": "baxtli",
+        "tg": "хушбахт"
+      }
+    },
+    {
+      "ko": "즐겁다",
+      "rom": "jeulgeopda",
+      "meaning": {
+        "ru": "весёлый, приятный",
+        "en": "fun, enjoyable",
+        "zh": "愉快，开心",
+        "uz": "quvnoq",
+        "tg": "шодмон"
+      },
+      "note": {
+        "ru": "ㅂ: 즐거워요",
+        "en": "ㅂ: 즐거워요",
+        "zh": "ㅂ：즐거워요",
+        "uz": "→ 즐거워요",
+        "tg": "→ 즐거워요"
+      }
+    },
+    {
+      "ko": "외롭다",
+      "rom": "oeropda",
+      "meaning": {
+        "ru": "одинокий",
+        "en": "lonely",
+        "zh": "孤单，寂寞",
+        "uz": "yolgʻiz",
+        "tg": "танҳо"
+      },
+      "note": {
+        "ru": "ㅂ: 외로워요",
+        "en": "ㅂ: 외로워요",
+        "zh": "ㅂ：외로워요",
+        "uz": "→ 외로워요",
+        "tg": "→ 외로워요"
+      }
+    },
+    {
+      "ko": "무섭다",
+      "rom": "museopda",
+      "meaning": {
+        "ru": "страшный",
+        "en": "scary",
+        "zh": "可怕",
+        "uz": "qoʻrqinchli",
+        "tg": "даҳшатнок"
+      },
+      "note": {
+        "ru": "무서워요 — мне страшно",
+        "en": "무서워요 = I’m scared",
+        "zh": "무서워요＝好害怕",
+        "uz": "qoʻrqaman",
+        "tg": "метарсам"
+      }
+    },
+    {
+      "ko": "놀라다",
+      "rom": "nollada",
+      "meaning": {
+        "ru": "удивляться, пугаться",
+        "en": "to be surprised",
+        "zh": "吃惊，吓一跳",
+        "uz": "hayron qolmoq",
+        "tg": "ҳайрон шудан"
+      },
+      "note": {
+        "ru": "깜짝 놀랐어요 — я так удивился",
+        "en": "깜짝 놀랐어요 = I was so surprised",
+        "zh": "깜짝 놀랐어요＝吓了一跳",
+        "uz": "hayron qoldim",
+        "tg": "ҳайрон шудам"
+      }
+    },
+    {
+      "ko": "부럽다",
+      "rom": "bureopda",
+      "meaning": {
+        "ru": "завидовать (по-доброму)",
+        "en": "to envy",
+        "zh": "羡慕",
+        "uz": "havas qilmoq",
+        "tg": "ҳавас кардан"
+      },
+      "note": {
+        "ru": "부러워요! — завидую!",
+        "en": "부러워요! = I’m jealous!",
+        "zh": "부러워요!＝好羡慕！",
+        "uz": "havasim keladi!",
+        "tg": "ҳавасам меояд!"
+      }
+    },
+    {
+      "ko": "심심하다",
+      "rom": "simsimhada",
+      "meaning": {
+        "ru": "скучно (нечего делать)",
+        "en": "bored",
+        "zh": "无聊",
+        "uz": "zerikarli",
+        "tg": "дилгир"
+      }
+    },
+    {
+      "ko": "답답하다",
+      "rom": "dapdaphada",
+      "meaning": {
+        "ru": "душно, тяжело на душе",
+        "en": "stuffy, frustrated",
+        "zh": "闷，郁闷",
+        "uz": "dimiqmoq, siqilmoq",
+        "tg": "дилтанг"
+      },
+      "note": {
+        "ru": "и о воздухе, и о чувствах",
+        "en": "both about air and feelings",
+        "zh": "既指空气闷，也指心里闷",
+        "uz": "havo va kayfiyat haqida",
+        "tg": "дар бораи ҳаво ва кайфият"
+      }
+    },
+    {
+      "ko": "그립다",
+      "rom": "geuripda",
+      "meaning": {
+        "ru": "скучать (по чему-то), тосковать",
+        "en": "to miss, long for",
+        "zh": "想念，怀念",
+        "uz": "sogʻinmoq",
+        "tg": "соғинтан"
+      },
+      "note": {
+        "ru": "고향이 그리워요 — скучаю по родине",
+        "en": "고향이 그리워요 = I miss home",
+        "zh": "고향이 그리워요＝想家",
+        "uz": "yurtni sogʻindim",
+        "tg": "ватанро соғинам"
+      }
+    },
+    {
+      "ko": "긴장하다",
+      "rom": "ginjanghada",
+      "meaning": {
+        "ru": "волноваться, нервничать",
+        "en": "to be nervous",
+        "zh": "紧张",
+        "uz": "hayajonlanmoq",
+        "tg": "ҳаяҷон кашидан"
+      },
+      "note": {
+        "ru": "시험 전에 긴장해요 — нервничаю перед экзаменом",
+        "en": "시험 전에 긴장해요 = I get nervous before exams",
+        "zh": "시험 전에 긴장해요＝考试前很紧张",
+        "uz": "imtihon oldidan hayajonlanaman",
+        "tg": "пеш аз имтиҳон ҳаяҷон мекашам"
+      }
+    },
+    {
+      "ko": "실망하다",
+      "rom": "silmanghada",
+      "meaning": {
+        "ru": "разочароваться",
+        "en": "to be disappointed",
+        "zh": "失望",
+        "uz": "hafsalasi pir boʻlmoq",
+        "tg": "ноумед шудан"
+      }
+    },
+    {
+      "ko": "감동하다",
+      "rom": "gamdonghada",
+      "meaning": {
+        "ru": "растрогаться",
+        "en": "to be moved",
+        "zh": "感动",
+        "uz": "taʼsirlanmoq",
+        "tg": "мутаассир шудан"
+      },
+      "note": {
+        "ru": "감동적인 영화 — трогательный фильм",
+        "en": "감동적인 영화 = a moving film",
+        "zh": "감동적인 영화＝感人的电影",
+        "uz": "taʼsirli film",
+        "tg": "филми таъсирбахш"
+      }
+    },
+    {
+      "ko": "울다",
+      "rom": "ulda",
+      "meaning": {
+        "ru": "плакать",
+        "en": "to cry",
+        "zh": "哭",
+        "uz": "yigʻlamoq",
+        "tg": "гиря кардан"
+      },
+      "note": {
+        "ru": "ㄹ: 우는, 웁니다",
+        "en": "ㄹ: 우는, 웁니다",
+        "zh": "ㄹ：우는、웁니다",
+        "uz": "→ 웁니다",
+        "tg": "→ 웁니다"
+      }
+    },
+    {
+      "ko": "눈물",
+      "rom": "nunmul",
+      "meaning": {
+        "ru": "слёзы",
+        "en": "tears",
+        "zh": "眼泪",
+        "uz": "koʻz yoshi",
+        "tg": "ашк"
+      },
+      "note": {
+        "ru": "눈물이 나요 — текут слёзы",
+        "en": "눈물이 나요 = tears come",
+        "zh": "눈물이 나요＝流眼泪",
+        "uz": "koʻz yoshi chiqdi",
+        "tg": "ашк мерезад"
+      }
+    },
+    {
+      "ko": "표정",
+      "rom": "pyojeong",
+      "meaning": {
+        "ru": "выражение лица",
+        "en": "facial expression",
+        "zh": "表情",
+        "uz": "yuz ifodasi",
+        "tg": "ифодаи чеҳра"
+      },
+      "note": {
+        "ru": "표정이 어두워요 — лицо мрачное",
+        "en": "표정이 어두워요 = you look gloomy",
+        "zh": "표정이 어두워요＝表情很阴沉",
+        "uz": "yuzi xira",
+        "tg": "чеҳра тира"
+      }
+    },
+    {
+      "ko": "듣다",
+      "rom": "deutda",
+      "meaning": {
+        "ru": "слушать, слышать",
+        "en": "to listen, hear",
+        "zh": "听",
+        "uz": "tinglamoq",
+        "tg": "гӯш кардан"
+      },
+      "note": {
+        "ru": "ㄷ → ㄹ: 들어요",
+        "en": "ㄷ → ㄹ: 들어요",
+        "zh": "ㄷ → ㄹ：들어요",
+        "uz": "→ 들어요",
+        "tg": "→ 들어요"
+      }
+    },
+    {
+      "ko": "걷다",
+      "rom": "geotda",
+      "meaning": {
+        "ru": "ходить пешком",
+        "en": "to walk",
+        "zh": "走路",
+        "uz": "piyoda yurmoq",
+        "tg": "пиёда рафтан"
+      },
+      "note": {
+        "ru": "ㄷ → ㄹ: 걸어요",
+        "en": "ㄷ → ㄹ: 걸어요",
+        "zh": "ㄷ → ㄹ：걸어요",
+        "uz": "→ 걸어요",
+        "tg": "→ 걸어요"
+      }
+    },
+    {
+      "ko": "묻다",
+      "rom": "mutda",
+      "meaning": {
+        "ru": "спрашивать",
+        "en": "to ask",
+        "zh": "问",
+        "uz": "soʻramoq",
+        "tg": "пурсидан"
+      },
+      "note": {
+        "ru": "ㄷ → ㄹ: 물어요",
+        "en": "ㄷ → ㄹ: 물어요",
+        "zh": "ㄷ → ㄹ：물어요",
+        "uz": "→ 물어요",
+        "tg": "→ 물어요"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어 보여요 — выглядит",
+          "en": "1. -아/어 보여요 — looks",
+          "zh": "1. -아/어 보여요 —— 看起来",
+          "uz": "1. -아/어 보여요 — koʻrinadi",
+          "tg": "1. -아/어 보여요 — менамояд"
+        },
+        "body": {
+          "ru": "С прилагательными: «выглядит (каким-то)». Основа + -아/어 보여요: 피곤하다 → 피곤해 보여요 — вы выглядите усталым; 맛있다 → 맛있어 보여요 — выглядит вкусно; 슬프다 → 슬퍼 보여요. Это вежливый способ сказать о чужом состоянии: вы не утверждаете, а говорите, что видите. В прошедшем — -아/어 보였어요: 기뻐 보였어요.",
+          "en": "With adjectives: “looks (some way)”. Stem + -아/어 보여요: 피곤하다 → 피곤해 보여요 = you look tired; 맛있다 → 맛있어 보여요 = it looks tasty; 슬프다 → 슬퍼 보여요. It’s a polite way to talk about someone else’s state: you don’t claim it, you say what you see. Past: -아/어 보였어요 — 기뻐 보였어요.",
+          "zh": "和形容词一起用：“看起来（怎么样）”。词干 + -아/어 보여요：피곤하다 → 피곤해 보여요＝你看起来很累；맛있다 → 맛있어 보여요＝看起来很好吃；슬프다 → 슬퍼 보여요。这是谈论别人状态的礼貌说法：不是断定，而是说自己看到的。过去时：-아/어 보였어요：기뻐 보였어요。",
+          "uz": "Sifat + -아/어 보여요 = …koʻrinadi: 피곤해 보여요, 맛있어 보여요.",
+          "tg": "Сифат + -아/어 보여요 = …менамояд: 피곤해 보여요, 맛있어 보여요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어하다 — чувства другого человека",
+          "en": "2. -아/어하다 — another person’s feelings",
+          "zh": "2. -아/어하다 —— 别人的感受",
+          "uz": "2. -아/어하다 — boshqaning hissi",
+          "tg": "2. -아/어하다 — эҳсоси каси дигар"
+        },
+        "body": {
+          "ru": "По-корейски «мне грустно» — 저는 슬퍼요, но о другом человеке так не говорят: мы не можем знать его чувства изнутри. Поэтому о других добавляют -아/어하다, и прилагательное становится глаголом «проявлять чувство»: 슬프다 → 동생이 슬퍼해요; 외롭다 → 할머니가 외로워하세요; 좋다 → 좋아하다 — вот откуда «любить»! И с объектом: 리웨이 씨가 고향을 그리워해요.",
+          "en": "In Korean “I’m sad” is 저는 슬퍼요, but you can’t say that about someone else — you can’t know their feelings from the inside. So for others you add -아/어하다, turning the adjective into a verb, “to show the feeling”: 슬프다 → 동생이 슬퍼해요; 외롭다 → 할머니가 외로워하세요; 좋다 → 좋아하다 — that’s where “to like” comes from! It can take an object: 리웨이 씨가 고향을 그리워해요.",
+          "zh": "韩语里“我难过”是 저는 슬퍼요，但说别人不能这样说——我们无法从内心知道别人的感受。所以说别人时加 -아/어하다，把形容词变成“表现出某种感情”的动词：슬프다 → 동생이 슬퍼해요；외롭다 → 할머니가 외로워하세요；좋다 → 좋아하다——“喜欢”就是这么来的！还可以带宾语：리웨이 씨가 고향을 그리워해요。",
+          "uz": "Oʻzim: 슬퍼요; boshqa odam: 슬퍼해요. 좋다 → 좋아하다.",
+          "tg": "Худам: 슬퍼요; каси дигар: 슬퍼해요. 좋다 → 좋아하다."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -겠어요 — «наверное», сочувствие",
+          "en": "3. -겠어요 — “must be”, sympathy",
+          "zh": "3. -겠어요 ——“一定很……”，表示同情",
+          "uz": "3. -겠어요 — «…boʻlsa kerak», hamdardlik",
+          "tg": "3. -겠어요 — «бояд…», ҳамдардӣ"
+        },
+        "body": {
+          "ru": "Когда друг рассказывает новость, корейцы отвечают догадкой о его чувствах: -겠어요 — «наверное, …», «должно быть, …». 밤새 일했어요. — 피곤하겠어요! (Работал всю ночь. — Устали, наверное!); 내일 여행 가요. — 좋겠어요! (Завтра еду путешествовать. — Как здорово!). В прошлом: -았/었겠어요: 힘들었겠어요 — тяжело вам пришлось. -겠습니다 из объявлений (урок 25) — его официальный родственник.",
+          "en": "When a friend shares news, Koreans reply with a guess about their feelings: -겠어요 — “you must be…”. 밤새 일했어요. — 피곤하겠어요! (I worked all night. — You must be tired!); 내일 여행 가요. — 좋겠어요! (I’m going travelling tomorrow. — How nice!). Past: -았/었겠어요: 힘들었겠어요 = that must have been hard. The -겠습니다 from announcements (lesson 25) is its formal relative.",
+          "zh": "朋友说起一件事时，韩国人常用猜测对方心情的方式回应：-겠어요——“一定很……吧”。밤새 일했어요. — 피곤하겠어요!（我熬夜工作了。——你一定很累吧！）；내일 여행 가요. — 좋겠어요!（明天去旅行。——真好啊！）。过去：-았/었겠어요：힘들었겠어요＝那一定很辛苦。广播里的 -겠습니다（第25课）是它的正式亲戚。",
+          "uz": "Hamdardlik: 피곤하겠어요! — charchagan boʻlsangiz kerak; 좋겠어요! — zoʻr-ku!",
+          "tg": "Ҳамдардӣ: 피곤하겠어요! — бояд хаста бошед; 좋겠어요! — олӣ!"
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. ㄷ → ㄹ: 듣다, 걷다, 묻다",
+          "en": "4. ㄷ → ㄹ: 듣다, 걷다, 묻다",
+          "zh": "4. ㄷ → ㄹ：듣다、걷다、묻다",
+          "uz": "4. ㄷ → ㄹ: 듣다, 걷다, 묻다",
+          "tg": "4. ㄷ → ㄹ: 듣다, 걷다, 묻다"
+        },
+        "body": {
+          "ru": "У нескольких глаголов на ㄷ эта буква перед гласной превращается в ㄹ: 듣다 → 들어요, 들으면, 들은; 걷다 → 걸어요, 걸을 때; 묻다 → 물어봐요. Перед согласной ㄷ остаётся: 듣고, 걷지 마세요, 듣습니다. Но не все глаголы на ㄷ такие: 닫다 → 닫아요, 받다 → 받아요, 믿다 → 믿어요 — правильные. Запомните главную тройку: 듣다, 걷다, 묻다.",
+          "en": "In some verbs ending in ㄷ, the ㄷ turns into ㄹ before a vowel: 듣다 → 들어요, 들으면, 들은; 걷다 → 걸어요, 걸을 때; 묻다 → 물어봐요. Before a consonant the ㄷ stays: 듣고, 걷지 마세요, 듣습니다. But not every ㄷ verb does this: 닫다 → 닫아요, 받다 → 받아요, 믿다 → 믿어요 are regular. Remember the main three: 듣다, 걷다, 묻다.",
+          "zh": "有几个以 ㄷ 结尾的动词，在元音前 ㄷ 变成 ㄹ：듣다 → 들어요、들으면、들은；걷다 → 걸어요、걸을 때；묻다 → 물어봐요。在辅音前 ㄷ 不变：듣고、걷지 마세요、듣습니다。但并不是所有 ㄷ 结尾的动词都这样：닫다 → 닫아요，받다 → 받아요，믿다 → 믿어요 都是规则的。记住最主要的三个：듣다、걷다、묻다。",
+          "uz": "Unli oldidan ㄷ → ㄹ: 들어요, 걸어요, 물어요. Lekin 닫아요, 받아요 — toʻgʻri.",
+          "tg": "Пеш аз садонок ㄷ → ㄹ: 들어요, 걸어요, 물어요. Аммо 닫아요, 받아요 — дуруст."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-아/어 보여요",
+          "examples": "피곤해 보여요 · 맛있어 보여요",
+          "label": {
+            "ru": "настоящее",
+            "en": "present",
+            "zh": "现在",
+            "uz": "hozirgi",
+            "tg": "ҳозира"
+          }
+        },
+        {
+          "form": "-아/어 보였어요",
+          "examples": "기뻐 보였어요",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "슬퍼요 · 외로워요",
+          "examples": "저는 고향이 그리워요",
+          "label": {
+            "ru": "я",
+            "en": "I",
+            "zh": "我",
+            "uz": "men",
+            "tg": "ман"
+          }
+        },
+        {
+          "form": "-아/어해요",
+          "examples": "동생이 슬퍼해요 · 고향을 그리워해요",
+          "label": {
+            "ru": "другой",
+            "en": "someone else",
+            "zh": "别人",
+            "uz": "boshqa odam",
+            "tg": "каси дигар"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-겠어요",
+          "examples": "피곤하겠어요 · 좋겠어요",
+          "label": {
+            "ru": "сейчас",
+            "en": "now",
+            "zh": "现在",
+            "uz": "hozir",
+            "tg": "ҳозир"
+          }
+        },
+        {
+          "form": "-았/었겠어요",
+          "examples": "힘들었겠어요 · 놀랐겠어요",
+          "label": {
+            "ru": "в прошлом",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "ㄷ → ㄹ",
+          "examples": "들어요 · 걸어요 · 물어요",
+          "label": {
+            "ru": "перед гласной",
+            "en": "before a vowel",
+            "zh": "元音前",
+            "uz": "unli oldidan",
+            "tg": "пеш аз садонок"
+          }
+        },
+        {
+          "form": "ㄷ",
+          "examples": "듣고 · 걷지 마세요",
+          "label": {
+            "ru": "перед согласной",
+            "en": "before a consonant",
+            "zh": "辅音前",
+            "uz": "undosh oldidan",
+            "tg": "пеш аз ҳамсадо"
+          }
+        },
+        {
+          "form": "닫다, 받다",
+          "examples": "닫아요 · 받아요",
+          "label": {
+            "ru": "правильные",
+            "en": "regular",
+            "zh": "规则",
+            "uz": "toʻgʻri",
+            "tg": "дуруст"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "오늘 표정이 안 좋아 보여요. 무슨 일 있어요?",
+        "rom": "Oneul pyojeongi an joa boyeoyo. Museun il isseoyo?",
+        "tr": {
+          "ru": "Вы сегодня выглядите невесело. Что-то случилось?",
+          "en": "You don’t look too happy today. Is something wrong?",
+          "zh": "你今天看起来脸色不太好，有什么事吗？",
+          "uz": "Bugun kayfiyatingiz yoʻq koʻrinadi. Nima boʻldi?",
+          "tg": "Имрӯз кайфиятатон бад менамояд. Чӣ шуд?"
+        }
+      },
+      {
+        "ko": "동생이 시험에 떨어져서 많이 슬퍼해요.",
+        "rom": "Dongsaengi siheome tteoreojyeoseo mani seulpeohaeyo.",
+        "tr": {
+          "ru": "Младший брат не сдал экзамен и очень расстроен.",
+          "en": "My younger brother failed the exam and is really upset.",
+          "zh": "弟弟考试没通过，很难过。",
+          "uz": "Ukam imtihondan oʻtolmay juda xafa.",
+          "tg": "Додарам аз имтиҳон нагузашта, хеле ғамгин аст."
+        },
+        "note": {
+          "ru": "떨어지다 — провалиться (на экзамене)",
+          "en": "떨어지다 = to fail (an exam)",
+          "zh": "떨어지다＝落榜",
+          "uz": "yiqilmoq",
+          "tg": "наафтидан"
+        }
+      },
+      {
+        "ko": "우리 아이는 강아지를 무서워해요.",
+        "rom": "Uri aineun gangajireul museowohaeyo.",
+        "tr": {
+          "ru": "Наш ребёнок боится собак.",
+          "en": "Our child is scared of dogs.",
+          "zh": "我们家孩子怕小狗。",
+          "uz": "Farzandimiz itdan qoʻrqadi.",
+          "tg": "Фарзанди мо аз саг метарсад."
+        },
+        "note": {
+          "ru": "무섭다 → 무서워하다 «бояться»",
+          "en": "무섭다 → 무서워하다 “to fear”",
+          "zh": "무섭다 → 무서워하다“害怕”",
+          "uz": "qoʻrqmoq",
+          "tg": "тарсидан"
+        }
+      },
+      {
+        "ko": "어제 열두 시간 일했어요. — 와, 정말 피곤하겠어요.",
+        "rom": "Eoje yeoldu sigan ilhaesseoyo. — wa, jeongmal pigonhagesseoyo.",
+        "tr": {
+          "ru": "Вчера я работал двенадцать часов. — Ого, вы, наверное, страшно устали.",
+          "en": "I worked twelve hours yesterday. — Wow, you must be really tired.",
+          "zh": "我昨天工作了十二个小时。——哇，你一定很累吧。",
+          "uz": "Kecha oʻn ikki soat ishladim. — Voy, charchagan boʻlsangiz kerak.",
+          "tg": "Дирӯз дувоздаҳ соат кор кардам. — Во, бояд хеле хаста бошед."
+        }
+      },
+      {
+        "ko": "저는 슬플 때 음악을 들어요.",
+        "rom": "Jeoneun seulpeul ttae eumageul deureoyo.",
+        "tr": {
+          "ru": "Когда мне грустно, я слушаю музыку.",
+          "en": "When I’m sad, I listen to music.",
+          "zh": "我难过的时候听音乐。",
+          "uz": "Xafa boʻlganimda musiqa tinglayman.",
+          "tg": "Вақте ғамгинам, мусиқӣ гӯш мекунам."
+        }
+      },
+      {
+        "ko": "기분이 답답할 때는 한강을 따라 걸어요.",
+        "rom": "Gibuni dapdaphal ttaeneun hangangeul ttara georeoyo.",
+        "tr": {
+          "ru": "Когда на душе тяжело, я гуляю вдоль реки Хан.",
+          "en": "When I feel down, I walk along the Han River.",
+          "zh": "心里闷的时候，我沿着汉江散步。",
+          "uz": "Dilim siqilganda Xan daryosi boʻylab yuraman.",
+          "tg": "Вақте дилгирам, дар соҳили Ҳан пиёда мегардам."
+        },
+        "note": {
+          "ru": "따라 — вдоль",
+          "en": "따라 = along",
+          "zh": "따라＝沿着",
+          "uz": "boʻylab",
+          "tg": "дар қад"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "민준 씨, 오늘 피곤__ 보여요.",
+        "options": [
+          "하게",
+          "해"
+        ],
+        "answer": "해",
+        "why": {
+          "ru": "피곤하다 → 피곤해 보여요",
+          "en": "→ 피곤해 보여요",
+          "zh": "→ 피곤해 보여요",
+          "uz": "→ 피곤해",
+          "tg": "→ 피곤해"
+        }
+      },
+      {
+        "question": "이 케이크 정말 맛있__ 보여요!",
+        "options": [
+          "어",
+          "아"
+        ],
+        "answer": "어",
+        "why": {
+          "ru": "맛있 → 어 보여요",
+          "en": "→ 맛있어 보여요",
+          "zh": "→ 맛있어 보여요",
+          "uz": "→ 맛있어",
+          "tg": "→ 맛있어"
+        }
+      },
+      {
+        "question": "수아가 강아지를 정말 __.",
+        "options": [
+          "좋아요",
+          "좋아해요"
+        ],
+        "answer": "좋아해요",
+        "why": {
+          "ru": "о другом человеке → -아/어하다",
+          "en": "about someone else → -아/어하다",
+          "zh": "说别人 → -아/어하다",
+          "uz": "→ 좋아해요",
+          "tg": "→ 좋아해요"
+        }
+      },
+      {
+        "question": "리웨이 씨가 가족을 많이 __.",
+        "options": [
+          "그리워요",
+          "그리워해요"
+        ],
+        "answer": "그리워해요",
+        "why": {
+          "ru": "о другом + объект → 그리워하다",
+          "en": "someone else + object → 그리워하다",
+          "zh": "说别人 + 宾语 → 그리워하다",
+          "uz": "→ 그리워해요",
+          "tg": "→ 그리워해요"
+        }
+      },
+      {
+        "question": "내일부터 방학이에요. — 와, __!",
+        "options": [
+          "좋겠어요",
+          "좋아해요"
+        ],
+        "answer": "좋겠어요",
+        "why": {
+          "ru": "реакция-догадка → -겠어요",
+          "en": "reaction/guess → -겠어요",
+          "zh": "猜测、回应 → -겠어요",
+          "uz": "→ 좋겠어요",
+          "tg": "→ 좋겠어요"
+        }
+      },
+      {
+        "question": "지갑을 잃어버렸어요. — 정말 __.",
+        "options": [
+          "속상하겠어요",
+          "속상할래요"
+        ],
+        "answer": "속상하겠어요",
+        "why": {
+          "ru": "сочувствие → -겠어요",
+          "en": "sympathy → -겠어요",
+          "zh": "同情 → -겠어요",
+          "uz": "→ 속상하겠어요",
+          "tg": "→ 속상하겠어요"
+        }
+      },
+      {
+        "question": "저는 매일 아침 음악을 __.",
+        "options": [
+          "듣어요",
+          "들어요"
+        ],
+        "answer": "들어요",
+        "why": {
+          "ru": "듣다: ㄷ → ㄹ перед гласной",
+          "en": "듣다: ㄷ → ㄹ before a vowel",
+          "zh": "듣다：元音前 ㄷ → ㄹ",
+          "uz": "→ 들어요",
+          "tg": "→ 들어요"
+        }
+      },
+      {
+        "question": "지하철역까지 __ 가요.",
+        "options": [
+          "걷어서",
+          "걸어서"
+        ],
+        "answer": "걸어서",
+        "why": {
+          "ru": "걷다: ㄷ → ㄹ",
+          "en": "걷다: ㄷ → ㄹ",
+          "zh": "걷다：ㄷ → ㄹ",
+          "uz": "→ 걸어서",
+          "tg": "→ 걸어서"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "추석이 끝났어요. 민준 씨 가족은 정말 따뜻했어요. 그런데 이상하게 기분이 좀 슬퍼요.",
+      "rom": "Chuseoki kkeunnasseoyo. Minjun ssi gajogeun jeongmal ttatteuthaesseoyo. Geureonde isanghage gibuni jom seulpeoyo.",
+      "tr": {
+        "ru": "추석 закончился. Семья Минджуна была очень тёплой. Но мне почему-то немного грустно.",
+        "en": "추석 is over. Minjun’s family was really warm. But somehow I feel a bit sad.",
+        "zh": "中秋结束了。民俊的家人对我非常温暖。可是不知为什么，我有点难过。",
+        "uz": "추석 tugadi. Minjunning oilasi juda iliq edi. Lekin negadir xafaman.",
+        "tg": "추석 тамом шуд. Оилаи Минҷун хеле гарм буд. Аммо чаро ки бошад, каме ғамгинам."
+      },
+      "note": {
+        "ru": "이상하게 — почему-то, странно",
+        "en": "이상하게 = strangely, somehow",
+        "zh": "이상하게＝不知怎么的",
+        "uz": "negadir",
+        "tg": "чаро ки бошад"
+      }
+    },
+    {
+      "ko": "민준 씨 할머니를 봤을 때 우리 할머니가 생각났어요.",
+      "rom": "Minjun ssi halmeonireul bwasseul ttae uri halmeoniga saenggangnasseoyo.",
+      "tr": {
+        "ru": "Когда я увидел бабушку Минджуна, вспомнил свою бабушку.",
+        "en": "When I saw Minjun’s grandma, I thought of my own grandma.",
+        "zh": "看到民俊的奶奶时，我想起了我的奶奶。",
+        "uz": "Minjunning buvisini koʻrganimda oʻz buvimni esladim.",
+        "tg": "Бибии Минҷунро дида, бибии худамро ёд кардам."
+      },
+      "note": {
+        "ru": "생각나다 — вспомниться",
+        "en": "생각나다 = to come to mind",
+        "zh": "생각나다＝想起",
+        "uz": "esga tushmoq",
+        "tg": "ба ёд омадан"
+      }
+    },
+    {
+      "ko": "고향이 그립고 가족이 보고 싶어요. 혼자 기숙사에 있으면 좀 외로워요.",
+      "rom": "Gohyangi geuripgo gajogi bogo sipeoyo. Honja gisuksae isseumyeon jom oerowoyo.",
+      "tr": {
+        "ru": "Скучаю по дому и хочу увидеть семью. Когда я один в общежитии, бывает одиноко.",
+        "en": "I miss home and want to see my family. When I’m alone in the dorm, I feel a bit lonely.",
+        "zh": "我想家，想见家人。一个人待在宿舍的时候有点孤单。",
+        "uz": "Yurtni sogʻindim, oilamni koʻrgim keladi. Yotoqxonada yolgʻiz boʻlsam, zerikaman.",
+        "tg": "Ватанро соғинам, оилаамро дидан мехоҳам. Дар хобгоҳ танҳо бошам, дилгир мешавам."
+      }
+    },
+    {
+      "ko": "어제 엄마하고 영상 통화를 했어요. 엄마도 저를 많이 보고 싶어 하셨어요.",
+      "rom": "Eoje eommahago yeongsang tonghwareul haesseoyo. Eommado jeoreul mani bogo sipeo hasyeosseoyo.",
+      "tr": {
+        "ru": "Вчера я говорил с мамой по видео. Мама тоже очень по мне скучает.",
+        "en": "Yesterday I video-called my mum. She misses me a lot too.",
+        "zh": "昨天我和妈妈视频通话了。妈妈也很想我。",
+        "uz": "Kecha onam bilan video qoʻngʻiroq qildim. Onam ham meni sogʻinibdi.",
+        "tg": "Дирӯз бо модарам видео-занг задам. Модарам ҳам маро соғинааст."
+      },
+      "note": {
+        "ru": "영상 통화 — видеозвонок",
+        "en": "영상 통화 = video call",
+        "zh": "영상 통화＝视频通话",
+        "uz": "video qoʻngʻiroq",
+        "tg": "видео-занг"
+      }
+    },
+    {
+      "ko": "엄마 목소리를 들었을 때 눈물이 조금 났어요.",
+      "rom": "Eomma moksorireul deureosseul ttae nunmuri jogeum nasseoyo.",
+      "tr": {
+        "ru": "Когда услышал мамин голос, у меня немного выступили слёзы.",
+        "en": "When I heard Mum’s voice, a few tears came.",
+        "zh": "听到妈妈声音的时候，我流了一点眼泪。",
+        "uz": "Onamning ovozini eshitganimda koʻzimga yosh keldi.",
+        "tg": "Овози модарамро шунида, каме ашк рехтам."
+      },
+      "note": {
+        "ru": "목소리 — голос",
+        "en": "목소리 = voice",
+        "zh": "목소리＝声音",
+        "uz": "ovoz",
+        "tg": "овоз"
+      }
+    },
+    {
+      "ko": "오늘 민준 씨가 \"표정이 안 좋아 보여요.\" 하고 한강에 같이 가자고 했어요.",
+      "rom": "Oneul Minjun ssiga \"pyojeongi an joa boyeoyo.\" hago hangange gachi gajago haesseoyo.",
+      "tr": {
+        "ru": "Сегодня Минджун сказал: «Вы выглядите невесело» — и позвал меня на реку Хан.",
+        "en": "Today Minjun said, “You don’t look very happy,” and asked me to go to the Han River with him.",
+        "zh": "今天民俊说“你看起来不太开心”，约我一起去汉江。",
+        "uz": "Bugun Minjun «Kayfiyatingiz yoʻq koʻrinadi» deb, Xan daryosiga chaqirdi.",
+        "tg": "Имрӯз Минҷун гуфт: «Кайфиятатон бад менамояд» ва маро ба дарёи Ҳан даъват кард."
+      },
+      "note": {
+        "ru": "-자고 했어요 — «предложил» (урок 47)",
+        "en": "-자고 했어요 = “suggested” (lesson 47)",
+        "zh": "-자고 했어요＝提议（第47课）",
+        "uz": "taklif qildi",
+        "tg": "пешниҳод кард"
+      }
+    },
+    {
+      "ko": "강을 따라 한 시간 동안 걸었어요. 같이 걸으면서 이야기하니까 마음이 편해졌어요.",
+      "rom": "Gangeul ttara han sigan dongan georeosseoyo. Gachi georeumyeonseo iyagihanikka maeumi pyeonhaejyeosseoyo.",
+      "tr": {
+        "ru": "Мы час гуляли вдоль реки. Пока мы шли и разговаривали, мне стало легче.",
+        "en": "We walked along the river for an hour. Walking and talking together, I felt better.",
+        "zh": "我们沿着江走了一个小时。边走边聊，心里舒服多了。",
+        "uz": "Bir soat daryo boʻylab yurdik. Gaplashib yurib, yengil tortdim.",
+        "tg": "Як соат дар соҳил пиёда гаштем. Гап зада гаштан дилро сабук кард."
+      },
+      "note": {
+        "ru": "-(으)면서 — «одновременно» (урок 37)",
+        "en": "-(으)면서 = “while” (lesson 37)",
+        "zh": "-(으)면서＝一边……一边（第37课）",
+        "uz": "…ib turib",
+        "tg": "…ҳамзамон"
+      }
+    },
+    {
+      "ko": "좋은 친구가 있어서 정말 행복해요.",
+      "rom": "Joeun chinguga isseoseo jeongmal haengbokaeyo.",
+      "tr": {
+        "ru": "Я очень счастлив, что у меня есть хороший друг.",
+        "en": "I’m really happy to have a good friend.",
+        "zh": "有好朋友，我真幸福。",
+        "uz": "Yaxshi doʻstim borligidan baxtliman.",
+        "tg": "Аз доштани дӯсти хуб хеле хушбахтам."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 오늘 좀 피곤해 보여요. 괜찮아요?",
+        "rom": "Riwei ssi, oneul jom pigonhae boyeoyo. Gwaenchanayo?",
+        "tr": {
+          "ru": "Ли Вэй, вы сегодня какой-то усталый. Всё в порядке?",
+          "en": "Li Wei, you look a bit tired today. Are you okay?",
+          "zh": "李伟，你今天看起来有点累，没事吧？",
+          "uz": "Li Vey, bugun charchagan koʻrinasiz. Yaxshimisiz?",
+          "tg": "Ли Вей, имрӯз каме хаста менамоед. Хубед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "괜찮아요. 그냥… 추석이 끝나서 좀 외로워요. 가족이 보고 싶어요.",
+        "rom": "Gwaenchanayo. Geunyang… Chuseoki kkeunnaseo jom oerowoyo. Gajogi bogo sipeoyo.",
+        "tr": {
+          "ru": "Нормально. Просто… 추석 закончился, и мне одиноко. Скучаю по семье.",
+          "en": "I’m fine. It’s just… 추석 is over and I feel lonely. I miss my family.",
+          "zh": "没事。就是……中秋结束了，有点孤单。想家人了。",
+          "uz": "Yaxshiman. Shunchaki… 추석 tugadi, yolgʻizman. Oilamni sogʻindim.",
+          "tg": "Хубам. Фақат… 추석 тамом шуд, танҳоям. Оиларо соғинам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 그렇겠어요. 혼자 외국에 살면 많이 그립겠어요.",
+        "rom": "A, geureokesseoyo. Honja oeguge salmyeon mani geuripgesseoyo.",
+        "tr": {
+          "ru": "А, понимаю. Когда живёшь один за границей, наверное, очень тоскуешь.",
+          "en": "Ah, I can imagine. Living alone abroad, you must miss them a lot.",
+          "zh": "啊，可以理解。一个人在国外生活，一定很想家吧。",
+          "uz": "Ha, tushunarli. Chet elda yolgʻiz yashasangiz, sogʻinasiz-da.",
+          "tg": "Ҳа, фаҳмост. Дар хориҷа танҳо зиндагӣ кунед, бояд хеле соғинед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네. 어제 엄마하고 통화했는데 엄마도 많이 슬퍼하셨어요.",
+        "rom": "Ne. Eoje eommahago tonghwahaenneunde eommado mani seulpeohasyeosseoyo.",
+        "tr": {
+          "ru": "Да. Вчера говорил с мамой — ей тоже было грустно.",
+          "en": "Yes. I talked to my mum yesterday, and she was sad too.",
+          "zh": "是啊。昨天和妈妈通电话，妈妈也很难过。",
+          "uz": "Ha. Kecha onam bilan gaplashdim, u ham xafa boʻldi.",
+          "tg": "Ҳа. Дирӯз бо модарам гап задам, ӯ ҳам ғамгин шуд."
+        },
+        "note": {
+          "ru": "о маме → 슬퍼하셨어요",
+          "en": "about Mum → 슬퍼하셨어요",
+          "zh": "说妈妈 → 슬퍼하셨어요",
+          "uz": "onam → 슬퍼하셨어요",
+          "tg": "модарам → 슬퍼하셨어요"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 우리 한강에 가서 좀 걸을래요? 걸으면 기분이 좋아져요.",
+        "rom": "Geureom uri hangange gaseo jom georeullaeyo? Georeumyeon gibuni joajyeoyo.",
+        "tr": {
+          "ru": "Тогда, может, пойдём на реку Хан, прогуляемся? Когда гуляешь, настроение поднимается.",
+          "en": "Then shall we go to the Han River for a walk? Walking always cheers you up.",
+          "zh": "那我们去汉江走走吧？走一走心情会变好。",
+          "uz": "Unda Xanga borib yuramizmi? Yursangiz kayfiyat koʻtariladi.",
+          "tg": "Пас ба Ҳан рафта пиёда гардем? Гардиш кайфиятро беҳ мекунад."
+        },
+        "note": {
+          "ru": "걷다 → 걸을래요, 걸으면",
+          "en": "걷다 → 걸을래요, 걸으면",
+          "zh": "걷다 → 걸을래요、걸으면",
+          "uz": "→ 걸을래요",
+          "tg": "→ 걸을래요"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 그리고 노래도 들을래요. 이 노래 들어 봤어요? 정말 감동적이에요.",
+        "rom": "Joayo. Geurigo noraedo deureullaeyo. I norae deureo bwasseoyo? Jeongmal gamdongjeogieyo.",
+        "tr": {
+          "ru": "Давайте. И музыку послушаем. Слышали эту песню? Очень трогательная.",
+          "en": "Sure. And let’s listen to music too. Have you heard this song? It’s really moving.",
+          "zh": "好啊。还要听歌。你听过这首歌吗？特别感人。",
+          "uz": "Mayli. Qoʻshiq ham tinglaymiz. Bu qoʻshiqni eshitganmisiz? Juda taʼsirli.",
+          "tg": "Хуб. Суруд ҳам гӯш кунем. Ин сурудро шунидаед? Хеле таъсирбахш."
+        },
+        "note": {
+          "ru": "듣다 → 들을래요, 들어 봤어요",
+          "en": "듣다 → 들을래요, 들어 봤어요",
+          "zh": "듣다 → 들을래요、들어 봤어요",
+          "uz": "→ 들어 봤어요",
+          "tg": "→ 들어 봤어요"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 이 노래 알아요! 어렸을 때 많이 들었어요. 와, 리웨이 씨 표정이 벌써 밝아 보여요.",
+        "rom": "A, i norae arayo! Eoryeosseul ttae mani deureosseoyo. Wa, Riwei ssi pyojeongi beolsseo balga boyeoyo.",
+        "tr": {
+          "ru": "О, я знаю эту песню! В детстве много слушал. О, вы уже выглядите веселее.",
+          "en": "Oh, I know this song! I listened to it a lot as a kid. Wow, you already look brighter.",
+          "zh": "啊，我知道这首歌！小时候常听。哇，你的表情已经开朗多了。",
+          "uz": "Bu qoʻshiqni bilaman! Bolaligimda koʻp tinglaganman. Voy, chehrangiz yorishdi.",
+          "tg": "Ин сурудро медонам! Дар кӯдакӣ бисёр гӯш мекардам. Во, чеҳраатон кушода шуд."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨 덕분이에요. 정말 고마워요.",
+        "rom": "Minjun ssi deokbunieyo. Jeongmal gomawoyo.",
+        "tr": {
+          "ru": "Это благодаря вам, Минджун. Большое спасибо.",
+          "en": "It’s thanks to you, Minjun. Thank you so much.",
+          "zh": "都是托你的福。真谢谢你。",
+          "uz": "Sizning tufayli, Minjun. Katta rahmat.",
+          "tg": "Ба шарофати шумо, Минҷун. Ташаккури зиёд."
+        },
+        "note": {
+          "ru": "덕분 — благодаря",
+          "en": "덕분 = thanks to",
+          "zh": "덕분＝托……的福",
+          "uz": "tufayli",
+          "tg": "ба шарофати"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "힘들었겠어요",
+    "fact": {
+      "ru": "Корейцы редко прямо говорят «мне грустно» или «я злюсь» — чувства принято угадывать. Для этого есть даже слово 눈치 — «чутьё на чужое настроение». Человека, который сразу понимает, что вы устали или расстроены, хвалят: 눈치가 빠르다. А ещё в корейском есть особое чувство 정 — тёплая привязанность к людям и местам, которая растёт со временем. Именно 정 Ли Вэй почувствовал в семье Минджуна.",
+      "en": "Koreans rarely say outright “I’m sad” or “I’m angry” — feelings are meant to be sensed. There’s even a word for it: 눈치, “a feel for other people’s mood”. Someone who quickly notices you’re tired or upset is praised: 눈치가 빠르다. Korean also has a special feeling, 정 — a warm attachment to people and places that grows over time. That’s the 정 Li Wei felt in Minjun’s family.",
+      "zh": "韩国人很少直接说“我难过”“我生气”——感受要靠对方去体会。为此甚至有个词叫 눈치，意思是“察言观色的能力”。能马上看出你累了或不开心的人会被夸 눈치가 빠르다。韩语里还有一种特别的感情叫 정——对人和地方随时间增长的温暖依恋。李伟在民俊家感受到的正是 정。",
+      "uz": "Koreyslar his-tuygʻuni toʻgʻridan-toʻgʻri aytishmaydi — 눈치 kerak. 정 — odamlar va joylarga iliq bogʻlanish.",
+      "tg": "Кореягиҳо эҳсосро рост намегӯянд — 눈치 лозим. 정 — меҳри гарм ба одамон ва ҷойҳо."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своих чувствах и о чувствах близкого человека. Шаблоны: 저는 {action}-(으)ㄹ 때 행복해요 — 저는 음악을 들을 때 행복해요, я счастлив, когда слушаю музыку; {person}은/는 {thing}을/를 좋아해요 / 무서워해요 — 동생은 강아지를 무서워해요, младший брат боится собак.",
+      "en": "Talk about your own feelings and those of someone close to you. Patterns: 저는 {action}-(으)ㄹ 때 행복해요 — 저는 음악을 들을 때 행복해요, I’m happy when I listen to music; {person}은/는 {thing}을/를 좋아해요 / 무서워해요 — 동생은 강아지를 무서워해요, my younger brother is scared of dogs.",
+      "zh": "说说你自己和一位亲近的人的感受。句型：저는 {action}-(으)ㄹ 때 행복해요 —— 저는 음악을 들을 때 행복해요，我听音乐的时候很幸福；{person}은/는 {thing}을/를 좋아해요／무서워해요 —— 동생은 강아지를 무서워해요，弟弟怕小狗。",
+      "uz": "Oʻz va yaqiningiz hissi: 저는 {action}-(으)ㄹ 때 행복해요; {person}은/는 {thing}을/를 무서워해요.",
+      "tg": "Эҳсоси худ ва наздикатон: 저는 {action}-(으)ㄹ 때 행복해요; {person}은/는 {thing}을/를 무서워해요."
+    },
+    "summary": [
+      {
+        "ru": "-아/어 보여요 — выглядит",
+        "en": "-아/어 보여요 — looks",
+        "zh": "-아/어 보여요 —— 看起来",
+        "uz": "-아/어 보여요",
+        "tg": "-아/어 보여요"
+      },
+      {
+        "ru": "-아/어하다 — чувства другого: 슬퍼해요, 그리워해요",
+        "en": "-아/어하다 — another’s feelings: 슬퍼해요, 그리워해요",
+        "zh": "-아/어하다 —— 别人的感受：슬퍼해요、그리워해요",
+        "uz": "-아/어하다",
+        "tg": "-아/어하다"
+      },
+      {
+        "ru": "-겠어요 — «наверное», сочувствие",
+        "en": "-겠어요 — “must be”, sympathy",
+        "zh": "-겠어요 ——“一定很……”，同情",
+        "uz": "-겠어요",
+        "tg": "-겠어요"
+      },
+      {
+        "ru": "ㄷ → ㄹ: 듣다 → 들어요, 걷다 → 걸어요, 묻다 → 물어요",
+        "en": "ㄷ → ㄹ: 듣다 → 들어요, 걷다 → 걸어요, 묻다 → 물어요",
+        "zh": "ㄷ → ㄹ：듣다 → 들어요、걷다 → 걸어요、묻다 → 물어요",
+        "uz": "ㄷ → ㄹ",
+        "tg": "ㄷ → ㄹ"
+      }
+    ]
+  }
+}

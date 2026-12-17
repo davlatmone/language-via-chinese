@@ -1,0 +1,1346 @@
+{
+  "id": "lesson-22",
+  "slug": "lesson-22",
+  "number": 22,
+  "status": "ready",
+  "track": "learn",
+  "hz": "직장",
+  "title": {
+    "ru": "Урок 22. Работа и подработка",
+    "en": "Lesson 22. Work and part-time jobs",
+    "zh": "第22课 · 工作和打工",
+    "uz": "22-dars. Ish va yarim kunlik ish",
+    "tg": "Дарси 22. Кор ва кори нимрӯза"
+  },
+  "subtitle": {
+    "ru": "Рассказать о рабочем дне, сказать «до того как», «после того как» и «собираюсь», подготовиться к собеседованию. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Describe your working day, say “before”, “after” and “I’m planning to”, and get ready for a job interview. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "介绍一天的工作，说“……之前”“……之后”“打算……”，准备面试。20个单词、4个语法、课文和对话。",
+    "uz": "Ish kuni haqida, «…dan oldin», «…dan keyin», «…moqchiman», suhbatga tayyorlanish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи рӯзи корӣ, «пеш аз», «баъд аз», «мехоҳам», тайёрӣ ба мусоҳиба. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 21",
+      "en": "Review of lesson 21",
+      "zh": "复习第21课",
+      "uz": "21-darsni takrorlash",
+      "tg": "Такрори дарси 21"
+    },
+    "gram": {
+      "ru": "Грамматика: -기 전에, -(으)ㄴ 후에, -고 나서, -(으)려고 해요",
+      "en": "Grammar: -기 전에, -(으)ㄴ 후에, -고 나서, -(으)려고 해요",
+      "zh": "语法：-기 전에、-(으)ㄴ 후에、-고 나서、-(으)려고 해요",
+      "uz": "Grammatika: -기 전에, -(으)ㄴ 후에, -고 나서, -(으)려고 해요",
+      "tg": "Грамматика: -기 전에, -(으)ㄴ 후에, -고 나서, -(으)려고 해요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 21: три «потому что» и как извиниться.",
+      "en": "Recall lesson 21: three “because”s and how to apologise.",
+      "zh": "复习第21课：三个“因为”和怎么道歉。",
+      "uz": "21-darsni eslang: uchta «chunki» va uzr.",
+      "tg": "Дарси 21-ро ёд кунед: се «чунки» ва узр."
+    },
+    "words": {
+      "ru": "20 слов о работе: подработка, коллега, совещание, зарплата, отпуск, командировка, собеседование, «уволиться».",
+      "en": "20 work words: part-time job, colleague, meeting, salary, holiday, business trip, interview, “to quit”.",
+      "zh": "20个工作用词：打工、同事、会议、工资、休假、出差、面试、“辞职”。",
+      "uz": "Ish haqida 20 soʻz: yarim kunlik ish, hamkasb, majlis, maosh.",
+      "tg": "20 калима дар бораи кор: кори нимрӯза, ҳамкор, ҷаласа, маош."
+    },
+    "gram": {
+      "ru": "Как выстроить события по порядку: «до», «после», «сделав» — и как сказать о намерении.",
+      "en": "How to put events in order: “before”, “after”, “having done” — and how to talk about your intentions.",
+      "zh": "怎么按顺序讲事情：“之前”“之后”“做完……再”，以及怎么说打算。",
+      "uz": "Voqealar tartibi: «oldin», «keyin», «qilib boʻlib» va niyat.",
+      "tg": "Тартиби воқеаҳо: «пеш», «баъд», «карда» ва ният."
+    },
+    "text": {
+      "ru": "Минджун рассказывает о своём рабочем дне. Найдите все 전에, 후에 и -고 나서.",
+      "en": "Minjun describes his working day. Find every 전에, 후에 and -고 나서.",
+      "zh": "民俊介绍他的一天工作。找出所有的 전에、후에 和 -고 나서。",
+      "uz": "Minjun ish kuni haqida gapiradi.",
+      "tg": "Минҷун дар бораи рӯзи кориаш нақл мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй идёт на собеседование в кафе, Минджун даёт советы. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei has a job interview at a café, and Minjun gives him advice. Listen first, then pick a role.",
+      "zh": "李伟要去咖啡店面试，民俊给他出主意。先听，再选一个角色。",
+      "uz": "Li Vey kafega ish suhbatiga boradi, Minjun maslahat beradi.",
+      "tg": "Ли Вей ба мусоҳибаи корӣ дар қаҳвахона меравад, Минҷун маслиҳат медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Голова болела, поэтому пошёл в больницу.»",
+        "en": "“I had a headache, so I went to the hospital.”",
+        "zh": "“头疼，所以去了医院。”",
+        "uz": "«Boshim ogʻridi, kasalxonaga bordim.»",
+        "tg": "«Сарам дард кард, ба беморхона рафтам.»"
+      },
+      "options": [
+        "머리가 아프니까 병원에 갔어서요.",
+        "머리가 아팠어서 병원에 갔어요.",
+        "머리가 아파서 병원에 갔어요."
+      ],
+      "answer": "머리가 아파서 병원에 갔어요.",
+      "why": {
+        "ru": "время только в конце: 아파서",
+        "en": "tense only at the end: 아파서",
+        "zh": "时态只在句末：아파서",
+        "uz": "→ 아파서",
+        "tg": "→ 아파서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Идёт дождь — возьмите зонт.»",
+        "en": "“It’s raining — take an umbrella.”",
+        "zh": "“下雨了，带上伞吧。”",
+        "uz": "«Yomgʻir yogʻyapti — soyabon oling.»",
+        "tg": "«Борон меборад — чатр гиред.»"
+      },
+      "options": [
+        "비가 오기 때문에 우산을 가져가세요요.",
+        "비가 오니까 우산을 가져가세요.",
+        "비가 와서 우산을 가져가세요."
+      ],
+      "answer": "비가 오니까 우산을 가져가세요.",
+      "why": {
+        "ru": "дальше совет → -(으)니까",
+        "en": "advice follows → -(으)니까",
+        "zh": "后面是建议 → -(으)니까",
+        "uz": "→ 니까",
+        "tg": "→ 니까"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Простите, что опоздал.»",
+        "en": "“Sorry I’m late.”",
+        "zh": "“对不起，我来晚了。”",
+        "uz": "«Kechikkanim uchun kechiring.»",
+        "tg": "«Бубахшед, ки дер мондам.»"
+      },
+      "options": [
+        "늦기 때문에 죄송해요.",
+        "늦어서 죄송해요.",
+        "늦었으니까 죄송해요."
+      ],
+      "answer": "늦어서 죄송해요.",
+      "why": {
+        "ru": "извинение → -아/어서 + 죄송해요",
+        "en": "apology → -아/어서 + 죄송해요",
+        "zh": "道歉 → -아/어서 + 죄송해요",
+        "uz": "→ 늦어서",
+        "tg": "→ 늦어서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«из-за экзамена»",
+        "en": "“because of the exam”",
+        "zh": "“因为考试”",
+        "uz": "«imtihon sababli»",
+        "tg": "«аз сабаби имтиҳон»"
+      },
+      "options": [
+        "시험 때문에",
+        "시험이라서 때문에",
+        "시험 때문이"
+      ],
+      "answer": "시험 때문에",
+      "why": {
+        "ru": "существительное + 때문에",
+        "en": "noun + 때문에",
+        "zh": "名词 + 때문에",
+        "uz": "ot + 때문에",
+        "tg": "исм + 때문에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«проспать»",
+        "en": "“to oversleep”",
+        "zh": "“睡过头”",
+        "uz": "«uxlab qolmoq»",
+        "tg": "«хоб мондан»"
+      },
+      "options": [
+        "늦게 일어나다요",
+        "늦잠을 자다",
+        "잠을 놓치다"
+      ],
+      "answer": "늦잠을 자다",
+      "why": {
+        "ru": "늦잠 — долгий утренний сон",
+        "en": "늦잠 = sleeping in",
+        "zh": "늦잠＝睡懒觉",
+        "uz": "uxlab qolish",
+        "tg": "хоби дароз"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "아르바이트",
+      "rom": "areubaiteu",
+      "meaning": {
+        "ru": "подработка",
+        "en": "part-time job",
+        "zh": "打工，兼职",
+        "uz": "yarim kunlik ish",
+        "tg": "кори нимрӯза"
+      },
+      "note": {
+        "ru": "коротко 알바; 아르바이트를 해요",
+        "en": "short: 알바; 아르바이트를 해요",
+        "zh": "简称 알바；아르바이트를 해요＝打工",
+        "uz": "알바",
+        "tg": "알바"
+      }
+    },
+    {
+      "ko": "사장님",
+      "rom": "sajangnim",
+      "meaning": {
+        "ru": "хозяин, директор",
+        "en": "boss, owner",
+        "zh": "老板，社长",
+        "uz": "xoʻjayin",
+        "tg": "соҳиб, директор"
+      },
+      "note": {
+        "ru": "так обращаются к владельцу кафе или магазина",
+        "en": "how you address the owner of a café or shop",
+        "zh": "称呼店主、老板",
+        "uz": "doʻkon egasiga murojaat",
+        "tg": "муроҷиат ба соҳиби мағоза"
+      }
+    },
+    {
+      "ko": "동료",
+      "rom": "dongryo",
+      "meaning": {
+        "ru": "коллега",
+        "en": "colleague",
+        "zh": "同事",
+        "uz": "hamkasb",
+        "tg": "ҳамкор"
+      },
+      "note": {
+        "ru": "читается [동뇨]",
+        "en": "pronounced [동뇨]",
+        "zh": "读作 [동뇨]",
+        "uz": "[동뇨]",
+        "tg": "[동뇨]"
+      }
+    },
+    {
+      "ko": "회의",
+      "rom": "hoeui",
+      "meaning": {
+        "ru": "совещание",
+        "en": "meeting",
+        "zh": "会议",
+        "uz": "majlis",
+        "tg": "ҷаласа"
+      },
+      "note": {
+        "ru": "회의 중이에요 — на совещании",
+        "en": "회의 중이에요 = in a meeting",
+        "zh": "회의 중이에요＝在开会",
+        "uz": "majlisda",
+        "tg": "дар ҷаласа"
+      }
+    },
+    {
+      "ko": "월급",
+      "rom": "wolgeup",
+      "meaning": {
+        "ru": "зарплата (месячная)",
+        "en": "monthly salary",
+        "zh": "月薪，工资",
+        "uz": "oylik maosh",
+        "tg": "маоши моҳона"
+      },
+      "note": {
+        "ru": "월 «месяц» + 급 «плата»",
+        "en": "월 “month” + 급 “pay”",
+        "zh": "월“月”＋급“薪”",
+        "uz": "월 + 급",
+        "tg": "월 + 급"
+      }
+    },
+    {
+      "ko": "휴가",
+      "rom": "hyuga",
+      "meaning": {
+        "ru": "отпуск",
+        "en": "holiday, leave",
+        "zh": "休假",
+        "uz": "taʼtil",
+        "tg": "рухсатӣ"
+      },
+      "note": {
+        "ru": "휴가를 가요 — еду в отпуск",
+        "en": "휴가를 가요 = I go on holiday",
+        "zh": "휴가를 가요＝去休假",
+        "uz": "taʼtilga boraman",
+        "tg": "ба рухсатӣ меравам"
+      }
+    },
+    {
+      "ko": "시작하다",
+      "rom": "sijakada",
+      "meaning": {
+        "ru": "начинать(ся)",
+        "en": "to start",
+        "zh": "开始",
+        "uz": "boshlamoq",
+        "tg": "сар кардан"
+      },
+      "note": {
+        "ru": "→ 시작해요",
+        "en": "→ 시작해요",
+        "zh": "→ 시작해요",
+        "uz": "→ 시작해요",
+        "tg": "→ 시작해요"
+      }
+    },
+    {
+      "ko": "끝나다",
+      "rom": "kkeunnada",
+      "meaning": {
+        "ru": "заканчиваться",
+        "en": "to end, finish",
+        "zh": "结束",
+        "uz": "tugamoq",
+        "tg": "тамом шудан"
+      },
+      "note": {
+        "ru": "회의가 끝났어요 — совещание закончилось",
+        "en": "회의가 끝났어요 = the meeting is over",
+        "zh": "회의가 끝났어요＝会议结束了",
+        "uz": "majlis tugadi",
+        "tg": "ҷаласа тамом шуд"
+      }
+    },
+    {
+      "ko": "준비하다",
+      "rom": "junbihada",
+      "meaning": {
+        "ru": "готовить(ся)",
+        "en": "to prepare",
+        "zh": "准备",
+        "uz": "tayyorlamoq",
+        "tg": "тайёр кардан"
+      },
+      "note": {
+        "ru": "→ 준비해요",
+        "en": "→ 준비해요",
+        "zh": "→ 준비해요",
+        "uz": "→ 준비해요",
+        "tg": "→ 준비해요"
+      }
+    },
+    {
+      "ko": "손님",
+      "rom": "sonnim",
+      "meaning": {
+        "ru": "гость, клиент",
+        "en": "guest, customer",
+        "zh": "客人，顾客",
+        "uz": "mehmon, mijoz",
+        "tg": "меҳмон, мизоҷ"
+      },
+      "note": {
+        "ru": "손님, 뭐 드릴까요? — что вам подать?",
+        "en": "손님, 뭐 드릴까요? = what can I get you?",
+        "zh": "손님, 뭐 드릴까요?＝您要点什么？",
+        "uz": "nima beraylik?",
+        "tg": "чӣ диҳем?"
+      }
+    },
+    {
+      "ko": "서류",
+      "rom": "seoryu",
+      "meaning": {
+        "ru": "документы, бумаги",
+        "en": "documents, papers",
+        "zh": "文件",
+        "uz": "hujjatlar",
+        "tg": "ҳуҷҷатҳо |"
+      }
+    },
+    {
+      "ko": "출장",
+      "rom": "chuljang",
+      "meaning": {
+        "ru": "командировка",
+        "en": "business trip",
+        "zh": "出差",
+        "uz": "xizmat safari",
+        "tg": "сафари хизматӣ"
+      },
+      "note": {
+        "ru": "출장을 가요 — еду в командировку",
+        "en": "출장을 가요 = I go on a business trip",
+        "zh": "출장을 가요＝去出差",
+        "uz": "safarga boraman",
+        "tg": "ба сафар меравам"
+      }
+    },
+    {
+      "ko": "면접",
+      "rom": "myeonjeop",
+      "meaning": {
+        "ru": "собеседование",
+        "en": "job interview",
+        "zh": "面试",
+        "uz": "ish suhbati",
+        "tg": "мусоҳибаи корӣ"
+      },
+      "note": {
+        "ru": "면접을 봐요 — прохожу собеседование",
+        "en": "면접을 봐요 = I have an interview",
+        "zh": "면접을 봐요＝参加面试",
+        "uz": "suhbatdan oʻtaman",
+        "tg": "мусоҳиба мегузарам"
+      }
+    },
+    {
+      "ko": "계획",
+      "rom": "gyehoek",
+      "meaning": {
+        "ru": "план",
+        "en": "plan",
+        "zh": "计划",
+        "uz": "reja",
+        "tg": "нақша"
+      },
+      "note": {
+        "ru": "читается [계획/게훽]; 계획을 세워요 — составляю план",
+        "en": "계획을 세워요 = I make a plan",
+        "zh": "계획을 세워요＝制定计划",
+        "uz": "reja tuzaman",
+        "tg": "нақша мекашам"
+      }
+    },
+    {
+      "ko": "부장님",
+      "rom": "bujangnim",
+      "meaning": {
+        "ru": "начальник отдела",
+        "en": "head of department",
+        "zh": "部长",
+        "uz": "boʻlim boshligʻi",
+        "tg": "сардори шӯъба"
+      },
+      "note": {
+        "ru": "님 — уважительное окончание",
+        "en": "님 is an honorific suffix",
+        "zh": "님＝尊称",
+        "uz": "님 — hurmat",
+        "tg": "님 — эҳтиром"
+      }
+    },
+    {
+      "ko": "직장",
+      "rom": "jikjang",
+      "meaning": {
+        "ru": "место работы",
+        "en": "workplace",
+        "zh": "工作单位",
+        "uz": "ish joyi",
+        "tg": "ҷойи кор"
+      },
+      "note": {
+        "ru": "직장인 — работающий человек",
+        "en": "직장인 = office worker",
+        "zh": "직장인＝上班族",
+        "uz": "ishchi",
+        "tg": "коргар"
+      }
+    },
+    {
+      "ko": "바꾸다",
+      "rom": "bakkuda",
+      "meaning": {
+        "ru": "менять",
+        "en": "to change",
+        "zh": "换，改",
+        "uz": "almashtirmoq",
+        "tg": "иваз кардан"
+      },
+      "note": {
+        "ru": "→ 바꿔요",
+        "en": "→ 바꿔요",
+        "zh": "→ 바꿔요",
+        "uz": "→ 바꿔요",
+        "tg": "→ 바꿔요"
+      }
+    },
+    {
+      "ko": "그만두다",
+      "rom": "geumanduda",
+      "meaning": {
+        "ru": "бросить, уволиться",
+        "en": "to quit",
+        "zh": "辞职，放弃",
+        "uz": "tashlab ketmoq",
+        "tg": "тарк кардан"
+      },
+      "note": {
+        "ru": "회사를 그만뒀어요 — уволился",
+        "en": "회사를 그만뒀어요 = I quit my job",
+        "zh": "회사를 그만뒀어요＝辞职了",
+        "uz": "ishdan ketdim",
+        "tg": "аз кор рафтам"
+      }
+    },
+    {
+      "ko": "늦게",
+      "rom": "neutge",
+      "meaning": {
+        "ru": "поздно",
+        "en": "late",
+        "zh": "晚",
+        "uz": "kech",
+        "tg": "дер"
+      },
+      "note": {
+        "ru": "늦게까지 일해요 — работаю допоздна",
+        "en": "늦게까지 일해요 = I work late",
+        "zh": "늦게까지 일해요＝工作到很晚",
+        "uz": "kechgacha ishlayman",
+        "tg": "то дер кор мекунам"
+      }
+    },
+    {
+      "ko": "하루",
+      "rom": "haru",
+      "meaning": {
+        "ru": "один день, сутки",
+        "en": "one day",
+        "zh": "一天",
+        "uz": "bir kun",
+        "tg": "як рӯз"
+      },
+      "note": {
+        "ru": "하루 종일 — весь день",
+        "en": "하루 종일 = all day",
+        "zh": "하루 종일＝一整天",
+        "uz": "kun boʻyi",
+        "tg": "тамоми рӯз"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -기 전에 — «перед тем как»",
+          "en": "1. -기 전에 — “before”",
+          "zh": "1. -기 전에 —— “……之前”",
+          "uz": "1. -기 전에 — «…dan oldin»",
+          "tg": "1. -기 전에 — «пеш аз»"
+        },
+        "body": {
+          "ru": "Основа + 기 전에 — для любой основы, без исключений: 자기 전에 — перед сном; 회의하기 전에 — перед совещанием; 먹기 전에 손을 씻어요 — перед едой мою руки. С существительным — просто 전에: 회의 전에, 수업 전에. Со временем «назад»: 삼 년 전에 — три года назад.",
+          "en": "Stem + 기 전에 — works for every stem, no exceptions: 자기 전에 = before going to bed; 회의하기 전에 = before the meeting; 먹기 전에 손을 씻어요 = I wash my hands before eating. With a noun just 전에: 회의 전에, 수업 전에. With time it means “ago”: 삼 년 전에 = three years ago.",
+          "zh": "词干 + 기 전에，所有词干都一样，没有例外：자기 전에＝睡觉前；회의하기 전에＝开会前；먹기 전에 손을 씻어요＝吃饭前洗手。名词后直接加 전에：회의 전에，수업 전에。和时间连用表示“……前”：삼 년 전에＝三年前。",
+          "uz": "Asos + 기 전에: 자기 전에, 먹기 전에. Ot + 전에: 회의 전에. 삼 년 전에 — uch yil oldin.",
+          "tg": "Асос + 기 전에: 자기 전에, 먹기 전에. Исм + 전에: 회의 전에. 삼 년 전에 — се сол пеш."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)ㄴ 후에 — «после того как»",
+          "en": "2. -(으)ㄴ 후에 — “after”",
+          "zh": "2. -(으)ㄴ 후에 —— “……之后”",
+          "uz": "2. -(으)ㄴ 후에 — «…dan keyin»",
+          "tg": "2. -(으)ㄴ 후에 — «баъд аз»"
+        },
+        "body": {
+          "ru": "Основа на гласную + ㄴ 후에, на согласную + 은 후에: 퇴근한 후에 — после работы; 먹은 후에 — после еды. ㄹ выпадает: 만들다 → 만든 후에. Вместо 후에 часто говорят 다음에 или 뒤에 — смысл тот же. С существительным: 수업 후에, 점심 후에. Со временем: 한 시간 후에 — через час.",
+          "en": "Stem ending in a vowel + ㄴ 후에, in a consonant + 은 후에: 퇴근한 후에 = after work; 먹은 후에 = after eating. ㄹ drops: 만들다 → 만든 후에. Instead of 후에 people often say 다음에 or 뒤에 — same meaning. With a noun: 수업 후에, 점심 후에. With time: 한 시간 후에 = in an hour.",
+          "zh": "元音结尾的词干 + ㄴ 후에，辅音结尾 + 은 후에：퇴근한 후에＝下班后；먹은 후에＝吃完饭后。ㄹ 脱落：만들다 → 만든 후에。후에 也常说成 다음에 或 뒤에，意思一样。名词后：수업 후에，점심 후에。和时间连用：한 시간 후에＝一个小时后。",
+          "uz": "Unlidan keyin ㄴ 후에, undoshdan keyin 은 후에: 퇴근한 후에, 먹은 후에. Ot + 후에. 한 시간 후에 — bir soatdan keyin.",
+          "tg": "Баъди садонок ㄴ 후에, баъди ҳамсадо 은 후에: 퇴근한 후에, 먹은 후에. Исм + 후에. 한 시간 후에 — баъд аз як соат."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -고 나서 — «сделав, а потом»",
+          "en": "3. -고 나서 — “after finishing …, then”",
+          "zh": "3. -고 나서 —— “做完……然后”",
+          "uz": "3. -고 나서 — «…ib boʻlgach»",
+          "tg": "3. -고 나서 — «карда, баъд»"
+        },
+        "body": {
+          "ru": "Основа + 고 나서 подчёркивает, что первое действие полностью закончено, и только потом началось второе: 숙제를 하고 나서 게임을 해요 — сначала доделываю домашку, потом играю. Похоже на -(으)ㄴ 후에, но разговорнее и проще: одна форма для всех основ. Сравните с -고 (урок 7): 씻고 자요 — просто «и», а 씻고 나서 자요 — «вымоюсь, а уже потом спать».",
+          "en": "Stem + 고 나서 stresses that the first action is completely finished before the second begins: 숙제를 하고 나서 게임을 해요 = I finish my homework and then play games. It’s close to -(으)ㄴ 후에 but more conversational and simpler: one form for all stems. Compare -고 (lesson 7): 씻고 자요 is just “and”, while 씻고 나서 자요 is “I’ll wash, and only then go to bed”.",
+          "zh": "词干 + 고 나서 强调前一个动作完全结束后才开始下一个：숙제를 하고 나서 게임을 해요＝写完作业再玩游戏。和 -(으)ㄴ 후에 相近，但更口语、更简单：所有词干都一样。和 -고（第7课）比较：씻고 자요 只是“然后”，씻고 나서 자요 是“洗完了再睡”。",
+          "uz": "Asos + 고 나서 — birinchi ish tugagach: 숙제를 하고 나서 게임을 해요.",
+          "tg": "Асос + 고 나서 — баъди тамом шудани кори аввал: 숙제를 하고 나서 게임을 해요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)려고 해요 — «собираюсь»",
+          "en": "4. -(으)려고 해요 — “I’m planning to”",
+          "zh": "4. -(으)려고 해요 —— “打算……”",
+          "uz": "4. -(으)려고 해요 — «…moqchiman»",
+          "tg": "4. -(으)려고 해요 — «мехоҳам, қасд дорам»"
+        },
+        "body": {
+          "ru": "Основа на гласную или ㄹ + 려고 해요, на согласную + 으려고 해요: 회사를 바꾸려고 해요 — собираюсь сменить работу; 내일부터 운동하려고 해요; 김치찌개를 만들려고 해요. Это намерение, ещё не твёрдый план (для плана — -(으)ㄹ 거예요). Без 해요 -(으)려고 значит «чтобы»: 돈을 모으려고 아르바이트를 해요 — подрабатываю, чтобы накопить денег.",
+          "en": "Stem ending in a vowel or ㄹ + 려고 해요, in a consonant + 으려고 해요: 회사를 바꾸려고 해요 = I’m planning to change jobs; 내일부터 운동하려고 해요; 김치찌개를 만들려고 해요. It’s an intention, not yet a firm plan (for a plan use -(으)ㄹ 거예요). Without 해요, -(으)려고 means “in order to”: 돈을 모으려고 아르바이트를 해요 = I work part-time to save money.",
+          "zh": "元音或 ㄹ 结尾的词干 + 려고 해요，辅音结尾 + 으려고 해요：회사를 바꾸려고 해요＝打算换工作；내일부터 운동하려고 해요；김치찌개를 만들려고 해요。这是打算，还不是确定的计划（计划用 -(으)ㄹ 거예요）。去掉 해요，-(으)려고 表示“为了”：돈을 모으려고 아르바이트를 해요＝为了攒钱打工。",
+          "uz": "Unli va ㄹ dan keyin 려고 해요, undoshdan keyin 으려고 해요: 바꾸려고 해요. -(으)려고 — «…ish uchun».",
+          "tg": "Баъди садонок ва ㄹ 려고 해요, баъди ҳамсадо 으려고 해요: 바꾸려고 해요. -(으)려고 — «барои»."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-기 전에",
+          "examples": "자기 전에 · 먹기 전에 · 출근하기 전에",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "fe’l",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "N 전에",
+          "examples": "회의 전에 · 삼 년 전에",
+          "label": {
+            "ru": "существительное, время",
+            "en": "noun, time",
+            "zh": "名词、时间",
+            "uz": "ot, vaqt",
+            "tg": "исм, вақт"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-ㄴ 후에",
+          "examples": "퇴근한 후에 · 끝난 후에 · 만든 후에",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "V-은 후에",
+          "examples": "먹은 후에 · 읽은 후에",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "N 후에",
+          "examples": "수업 후에 · 한 시간 후에",
+          "label": {
+            "ru": "существительное, время",
+            "en": "noun, time",
+            "zh": "名词、时间",
+            "uz": "ot, vaqt",
+            "tg": "исм, вақт"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-고 나서",
+          "examples": "하고 나서 · 먹고 나서 · 끝나고 나서",
+          "label": {
+            "ru": "сделав",
+            "en": "having done",
+            "zh": "做完",
+            "uz": "…ib boʻlgach",
+            "tg": "карда"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-려고 해요",
+          "examples": "바꾸려고 해요 · 만들려고 해요",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "V-으려고 해요",
+          "examples": "먹으려고 해요 · 찾으려고 해요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "V-(으)려고 V",
+          "examples": "돈을 모으려고 일해요",
+          "label": {
+            "ru": "«чтобы»",
+            "en": "“in order to”",
+            "zh": "“为了”",
+            "uz": "«…ish uchun»",
+            "tg": "«барои»"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "출근하기 전에 커피를 마셔요.",
+        "rom": "Chulgeunhagi jeone keopireul masyeoyo.",
+        "tr": {
+          "ru": "Перед работой пью кофе.",
+          "en": "I drink coffee before work.",
+          "zh": "上班前我喝咖啡。",
+          "uz": "Ishga borishdan oldin qahva ichaman.",
+          "tg": "Пеш аз кор қаҳва менӯшам."
+        }
+      },
+      {
+        "ko": "퇴근한 후에 동료들하고 저녁을 먹었어요.",
+        "rom": "Toegeunhan hue dongryodeulhago jeonyeogeul meogeosseoyo.",
+        "tr": {
+          "ru": "После работы поужинал с коллегами.",
+          "en": "After work I had dinner with my colleagues.",
+          "zh": "下班后和同事们一起吃了晚饭。",
+          "uz": "Ishdan keyin hamkasblar bilan kechki ovqat yedim.",
+          "tg": "Баъди кор бо ҳамкорон шом хӯрдам."
+        },
+        "note": {
+          "ru": "들 — множественное число: 동료들",
+          "en": "들 = plural marker: 동료들",
+          "zh": "들＝复数：동료들",
+          "uz": "koʻplik",
+          "tg": "ҷамъ"
+        }
+      },
+      {
+        "ko": "회의가 끝나고 나서 서류를 정리했어요.",
+        "rom": "Hoeuiga kkeunnago naseo seoryureul jeongrihaesseoyo.",
+        "tr": {
+          "ru": "Когда совещание закончилось, разобрал документы.",
+          "en": "After the meeting was over, I sorted out the papers.",
+          "zh": "会议结束后我整理了文件。",
+          "uz": "Majlis tugagach, hujjatlarni tartibga keltirdim.",
+          "tg": "Баъди анҷоми ҷаласа ҳуҷҷатҳоро ба тартиб овардам."
+        },
+        "note": {
+          "ru": "정리하다 — приводить в порядок",
+          "en": "정리하다 = to sort out",
+          "zh": "정리하다＝整理",
+          "uz": "tartibga keltirmoq",
+          "tg": "ба тартиб овардан"
+        }
+      },
+      {
+        "ko": "다음 달에 회사를 바꾸려고 해요.",
+        "rom": "Daeum dare hoesareul bakkuryeogo haeyo.",
+        "tr": {
+          "ru": "В следующем месяце собираюсь сменить работу.",
+          "en": "I’m planning to change jobs next month.",
+          "zh": "下个月我打算换工作。",
+          "uz": "Keyingi oy ish joyimni almashtirmoqchiman.",
+          "tg": "Моҳи оянда мехоҳам ҷойи корамро иваз кунам."
+        }
+      },
+      {
+        "ko": "여행을 가려고 돈을 모으고 있어요.",
+        "rom": "Yeohaengeul garyeogo doneul moeugo isseoyo.",
+        "tr": {
+          "ru": "Коплю деньги, чтобы поехать в путешествие.",
+          "en": "I’m saving money to go travelling.",
+          "zh": "为了去旅行，我正在攒钱。",
+          "uz": "Sayohatga borish uchun pul yigʻyapman.",
+          "tg": "Барои сафар пул ҷамъ мекунам."
+        },
+        "note": {
+          "ru": "모으다 — копить, собирать",
+          "en": "모으다 = to save, collect",
+          "zh": "모으다＝攒，收集",
+          "uz": "yigʻmoq",
+          "tg": "ҷамъ кардан"
+        }
+      },
+      {
+        "ko": "면접 보기 전에 준비를 많이 해야 해요.",
+        "rom": "Myeonjeop bogi jeone junbireul mani haeya haeyo.",
+        "tr": {
+          "ru": "Перед собеседованием нужно хорошо подготовиться.",
+          "en": "You need to prepare a lot before an interview.",
+          "zh": "面试前要好好准备。",
+          "uz": "Suhbatdan oldin yaxshi tayyorlanish kerak.",
+          "tg": "Пеш аз мусоҳиба бояд хуб тайёр шуд."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "밥을 __ 전에 손을 씻으세요.",
+        "options": [
+          "먹은",
+          "먹기"
+        ],
+        "answer": "먹기",
+        "why": {
+          "ru": "«перед» → -기 전에",
+          "en": "“before” → -기 전에",
+          "zh": "“之前” → -기 전에",
+          "uz": "→ 먹기",
+          "tg": "→ 먹기"
+        }
+      },
+      {
+        "question": "수업이 __ 후에 도서관에 가요.",
+        "options": [
+          "끝난",
+          "끝나기"
+        ],
+        "answer": "끝난",
+        "why": {
+          "ru": "«после» → -(으)ㄴ 후에",
+          "en": "“after” → -(으)ㄴ 후에",
+          "zh": "“之后” → -(으)ㄴ 후에",
+          "uz": "→ 끝난",
+          "tg": "→ 끝난"
+        }
+      },
+      {
+        "question": "점심을 __ 후에 산책해요.",
+        "options": [
+          "먹은",
+          "먹ㄴ"
+        ],
+        "answer": "먹은",
+        "why": {
+          "ru": "먹 — согласная → 은 후에",
+          "en": "consonant → 은 후에",
+          "zh": "有收音 → 은 후에",
+          "uz": "→ 먹은",
+          "tg": "→ 먹은"
+        }
+      },
+      {
+        "question": "케이크를 __ 후에 사진을 찍었어요.",
+        "options": [
+          "만들은",
+          "만든"
+        ],
+        "answer": "만든",
+        "why": {
+          "ru": "만들다: ㄹ выпадает → 만든",
+          "en": "만들다: ㄹ drops → 만든",
+          "zh": "만들다：ㄹ 脱落 → 만든",
+          "uz": "ㄹ tushadi",
+          "tg": "ㄹ меафтад"
+        }
+      },
+      {
+        "question": "숙제를 다 하고 __ 텔레비전을 봐요.",
+        "options": [
+          "나서",
+          "전에"
+        ],
+        "answer": "나서",
+        "why": {
+          "ru": "«сделав, потом» → -고 나서",
+          "en": "“after finishing” → -고 나서",
+          "zh": "“做完再” → -고 나서",
+          "uz": "→ 나서",
+          "tg": "→ 나서"
+        }
+      },
+      {
+        "question": "주말에 한국 요리를 __ 해요.",
+        "options": [
+          "배우으려고",
+          "배우려고"
+        ],
+        "answer": "배우려고",
+        "why": {
+          "ru": "배우 — гласная → 려고",
+          "en": "vowel → 려고",
+          "zh": "元音 → 려고",
+          "uz": "→ 려고",
+          "tg": "→ 려고"
+        }
+      },
+      {
+        "question": "저는 오늘 일찍 __ 해요.",
+        "options": [
+          "잘려고",
+          "자려고"
+        ],
+        "answer": "자려고",
+        "why": {
+          "ru": "자 — гласная → 려고 (без лишней ㄹ)",
+          "en": "vowel → 려고 (no extra ㄹ)",
+          "zh": "元音 → 려고（不加 ㄹ）",
+          "uz": "→ 자려고",
+          "tg": "→ 자려고"
+        }
+      },
+      {
+        "question": "한국 회사에 __ 한국어를 공부해요.",
+        "options": [
+          "들어가려고 해요",
+          "들어가려고"
+        ],
+        "answer": "들어가려고",
+        "why": {
+          "ru": "«чтобы» → -(으)려고 без 해요",
+          "en": "“in order to” → -(으)려고 without 해요",
+          "zh": "“为了” → -(으)려고，不加 해요",
+          "uz": "→ 려고",
+          "tg": "→ 려고"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "저는 보통 아침 여덟 시 반에 회사에 도착해요.",
+      "rom": "Jeoneun botong achim yeodeol si bane hoesae dochakaeyo.",
+      "tr": {
+        "ru": "Обычно я прихожу в офис в половине девятого.",
+        "en": "I usually get to the office at half past eight.",
+        "zh": "我一般八点半到公司。",
+        "uz": "Odatda soat sakkiz yarimda ofisga yetaman.",
+        "tg": "Одатан соати ҳашту ним ба идора мерасам."
+      }
+    },
+    {
+      "ko": "일을 시작하기 전에 이메일을 확인해요.",
+      "rom": "Ireul sijakagi jeone imeireul hwaginhaeyo.",
+      "tr": {
+        "ru": "Перед началом работы проверяю почту.",
+        "en": "Before starting work I check my email.",
+        "zh": "开始工作前我先查看邮件。",
+        "uz": "Ishni boshlashdan oldin pochtani tekshiraman.",
+        "tg": "Пеш аз оғози кор почтаро месанҷам."
+      },
+      "note": {
+        "ru": "확인하다 — проверять",
+        "en": "확인하다 = to check",
+        "zh": "확인하다＝确认，查看",
+        "uz": "tekshirmoq",
+        "tg": "санҷидан"
+      }
+    },
+    {
+      "ko": "열 시에 부장님하고 회의가 있어요. 회의 전에 서류를 준비해야 해요.",
+      "rom": "Yeol sie bujangnimhago hoeuiga isseoyo. Hoeui jeone seoryureul junbihaeya haeyo.",
+      "tr": {
+        "ru": "В десять совещание с начальником отдела. Перед ним нужно подготовить документы.",
+        "en": "At ten there’s a meeting with the head of department. Before it I have to prepare the documents.",
+        "zh": "十点和部长开会。开会前要准备好文件。",
+        "uz": "Soat oʻnda boʻlim boshligʻi bilan majlis. Undan oldin hujjat tayyorlash kerak.",
+        "tg": "Соати даҳ бо сардори шӯъба ҷаласа. Пеш аз он бояд ҳуҷҷат тайёр кард."
+      }
+    },
+    {
+      "ko": "점심을 먹은 후에 동료들하고 커피를 마셔요.",
+      "rom": "Jeomsimeul meogeun hue dongryodeulhago keopireul masyeoyo.",
+      "tr": {
+        "ru": "После обеда пьём кофе с коллегами.",
+        "en": "After lunch I have coffee with my colleagues.",
+        "zh": "吃完午饭后和同事们喝咖啡。",
+        "uz": "Tushlikdan keyin hamkasblar bilan qahva ichamiz.",
+        "tg": "Баъди хӯроки нисфирӯзӣ бо ҳамкорон қаҳва менӯшем."
+      }
+    },
+    {
+      "ko": "오후에는 손님을 만나거나 출장을 가요.",
+      "rom": "Ohueneun sonnimeul mannageona chuljangeul gayo.",
+      "tr": {
+        "ru": "Днём встречаюсь с клиентами или езжу в командировки.",
+        "en": "In the afternoon I meet clients or go on business trips.",
+        "zh": "下午见客户或者出差。",
+        "uz": "Tushdan keyin mijozlar bilan uchrashaman yoki safarga boraman.",
+        "tg": "Баъди нисфирӯзӣ бо мизоҷон вомехӯрам ё ба сафар меравам."
+      }
+    },
+    {
+      "ko": "일이 많으면 늦게까지 일해요. 하루가 정말 길어요.",
+      "rom": "Iri maneumyeon neutgekkaji ilhaeyo. Haruga jeongmal gireoyo.",
+      "tr": {
+        "ru": "Если работы много, сижу допоздна. День очень длинный.",
+        "en": "If there’s a lot to do, I work late. The days are really long.",
+        "zh": "工作多的话就加班到很晚。一天真长。",
+        "uz": "Ish koʻp boʻlsa, kechgacha ishlayman. Kun juda uzun.",
+        "tg": "Агар кор зиёд бошад, то дер кор мекунам. Рӯз хеле дароз."
+      }
+    },
+    {
+      "ko": "퇴근하고 나서 헬스장에서 운동해요.",
+      "rom": "Toegeunhago naseo helseujangeseo undonghaeyo.",
+      "tr": {
+        "ru": "После работы занимаюсь в спортзале.",
+        "en": "After work I exercise at the gym.",
+        "zh": "下班后去健身房运动。",
+        "uz": "Ishdan keyin sport zalida shugʻullanaman.",
+        "tg": "Баъди кор дар толори варзиш машқ мекунам."
+      },
+      "note": {
+        "ru": "헬스장 — тренажёрный зал",
+        "en": "헬스장 = gym",
+        "zh": "헬스장＝健身房",
+        "uz": "sport zali",
+        "tg": "толори варзиш"
+      }
+    },
+    {
+      "ko": "다음 달에 휴가를 받으면 부산에 가려고 해요.",
+      "rom": "Daeum dare hyugareul badeumyeon Busane garyeogo haeyo.",
+      "tr": {
+        "ru": "Если в следующем месяце дадут отпуск, собираюсь поехать в Пусан.",
+        "en": "If I get some leave next month, I’m planning to go to Busan.",
+        "zh": "如果下个月能休假，我打算去釜山。",
+        "uz": "Keyingi oy taʼtil olsam, Pusanga bormoqchiman.",
+        "tg": "Агар моҳи оянда рухсатӣ гирам, мехоҳам ба Пусан равам."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 내일 카페 아르바이트 면접이 있어요. 너무 떨려요.",
+        "rom": "Minjun ssi, naeil kape areubaiteu myeonjeobi isseoyo. Neomu tteollyeoyo.",
+        "tr": {
+          "ru": "Минджун, завтра у меня собеседование на подработку в кафе. Так волнуюсь.",
+          "en": "Minjun, tomorrow I have an interview for a café job. I’m so nervous.",
+          "zh": "民俊，我明天要去咖啡店面试打工，好紧张。",
+          "uz": "Minjun, ertaga kafe ishiga suhbatim bor. Juda hayajondaman.",
+          "tg": "Минҷун, фардо дар қаҳвахона мусоҳибаи корӣ дорам. Хеле ҳаяҷон дорам."
+        },
+        "note": {
+          "ru": "떨리다 — дрожать, волноваться",
+          "en": "떨리다 = to be nervous",
+          "zh": "떨리다＝紧张，发抖",
+          "uz": "hayajonlanmoq",
+          "tg": "ҳаяҷон доштан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 축하해요! 왜 아르바이트를 하려고 해요?",
+        "rom": "Wa, chukahaeyo! Wae areubaiteureul haryeogo haeyo?",
+        "tr": {
+          "ru": "Ого, поздравляю! А почему решили подрабатывать?",
+          "en": "Wow, congratulations! Why do you want a part-time job?",
+          "zh": "哇，恭喜！为什么想打工？",
+          "uz": "Voy, tabriklayman! Nega ishlamoqchisiz?",
+          "tg": "Во, табрик! Чаро мехоҳед кор кунед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "여름 방학에 여행을 가려고 돈을 모으고 있어요.",
+        "rom": "Yeoreum banghage yeohaengeul garyeogo doneul moeugo isseoyo.",
+        "tr": {
+          "ru": "Коплю деньги на поездку в летние каникулы.",
+          "en": "I’m saving up to travel during the summer break.",
+          "zh": "为了暑假去旅行，我在攒钱。",
+          "uz": "Yozgi taʼtilda sayohatga borish uchun pul yigʻyapman.",
+          "tg": "Барои сафар дар таътили тобистона пул ҷамъ мекунам."
+        },
+        "note": {
+          "ru": "방학 — каникулы",
+          "en": "방학 = school holidays",
+          "zh": "방학＝放假",
+          "uz": "taʼtil",
+          "tg": "таътил"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋네요. 면접 보기 전에 카페에 한번 가 보세요.",
+        "rom": "Jonneyo. Myeonjeop bogi jeone kapee hanbeon ga boseyo.",
+        "tr": {
+          "ru": "Хорошо. Перед собеседованием сходите разок в это кафе.",
+          "en": "Good idea. Go to the café once before the interview.",
+          "zh": "不错。面试前先去那家咖啡店看看。",
+          "uz": "Yaxshi. Suhbatdan oldin kafega bir borib koʻring.",
+          "tg": "Хуб. Пеш аз мусоҳиба як бор ба қаҳвахона равед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "왜요?",
+        "rom": "Waeyo?",
+        "tr": {
+          "ru": "Зачем?",
+          "en": "Why?",
+          "zh": "为什么？",
+          "uz": "Nega?",
+          "tg": "Чаро?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "메뉴를 알면 면접에서 대답하기 쉬워요.",
+        "rom": "Menyureul almyeon myeonjeobeseo daedaphagi swiwoyo.",
+        "tr": {
+          "ru": "Если знаете меню, на собеседовании легче отвечать.",
+          "en": "If you know the menu, it’s easier to answer at the interview.",
+          "zh": "知道菜单的话，面试时容易回答。",
+          "uz": "Menyuni bilsangiz, javob berish oson.",
+          "tg": "Агар менюро донед, ҷавоб додан осон."
+        },
+        "note": {
+          "ru": "-기 쉬워요 — легко (сделать)",
+          "en": "-기 쉬워요 = easy to (do)",
+          "zh": "-기 쉬워요＝容易……",
+          "uz": "…ish oson",
+          "tg": "… осон"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그렇네요! 사장님한테 무슨 질문을 할까요?",
+        "rom": "A, geureonneyo! Sajangnimhante museun jilmuneul halkkayo?",
+        "tr": {
+          "ru": "А, точно! А что спросить у хозяина?",
+          "en": "Oh, that’s true! What should I ask the owner?",
+          "zh": "啊，对哦！我该问老板什么问题？",
+          "uz": "A, toʻgʻri! Xoʻjayindan nima soʻrayman?",
+          "tg": "А, дуруст! Аз соҳиб чӣ пурсам?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "\"언제 시작해요?\"하고 \"몇 시에 끝나요?\"를 물어보세요.",
+        "rom": "\"eonje sijakaeyo?\"hago \"myeot sie kkeunnayo?\"reul mureoboseyo.",
+        "tr": {
+          "ru": "Спросите «Когда начинать?» и «Во сколько заканчивается смена?».",
+          "en": "Ask “When do I start?” and “What time does the shift finish?”.",
+          "zh": "问“什么时候开始？”和“几点下班？”。",
+          "uz": "«Qachon boshlayman?» va «Soat nechada tugaydi?» deb soʻrang.",
+          "tg": "Пурсед: «Кай сар кунам?» ва «Соати чанд тамом мешавад?»."
+        },
+        "note": {
+          "ru": "물어보다 — спросить",
+          "en": "물어보다 = to ask",
+          "zh": "물어보다＝问问",
+          "uz": "soʻramoq",
+          "tg": "пурсидан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네. 그리고 면접이 끝난 후에 전화할게요!",
+        "rom": "Ne. Geurigo myeonjeobi kkeunnan hue jeonhwahalgeyo!",
+        "tr": {
+          "ru": "Хорошо. И после собеседования позвоню!",
+          "en": "OK. And I’ll call you after the interview!",
+          "zh": "好的。面试结束后我给你打电话！",
+          "uz": "Xoʻp. Suhbatdan keyin qoʻngʻiroq qilaman!",
+          "tg": "Хуб. Баъди мусоҳиба занг мезанам!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 자기 전에 많이 연습하세요. 화이팅!",
+        "rom": "Joayo. Jagi jeone mani yeonseuphaseyo. Hwaiting!",
+        "tr": {
+          "ru": "Хорошо. Перед сном потренируйтесь как следует. Удачи!",
+          "en": "Great. Practise a lot before bed. Good luck!",
+          "zh": "好。睡前多练习。加油！",
+          "uz": "Yaxshi. Uxlashdan oldin koʻp mashq qiling. Omad!",
+          "tg": "Хуб. Пеш аз хоб бисёр машқ кунед. Барор!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "회식",
+    "fact": {
+      "ru": "회식 — ужин всей командой после работы, часть корейской офисной культуры. Начальник платит, коллеги наливают друг другу, младшие поворачиваются в сторону, когда пьют при старших. Раньше отказаться было почти нельзя, но сегодня молодые сотрудники всё чаще говорят «нет» — и компании переходят на обеды вместо ужинов.",
+      "en": "회식 — a team dinner after work — is part of Korean office culture. The boss pays, colleagues pour drinks for each other, and juniors turn their heads away when drinking in front of seniors. It used to be almost impossible to say no, but today young employees decline more and more, and companies switch to team lunches instead.",
+      "zh": "회식——下班后的部门聚餐——是韩国职场文化的一部分。领导买单，同事之间互相倒酒，晚辈在长辈面前喝酒时要侧过身。以前几乎不能拒绝，但现在年轻员工越来越常说“不”，很多公司改成了午餐聚会。",
+      "uz": "회식 — ishdan keyingi jamoaviy kechki ovqat. Hozir yoshlar koʻproq rad etadi.",
+      "tg": "회식 — шоми дастаҷамъӣ баъди кор. Ҳоло ҷавонон бештар рад мекунанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своём дне или планах. Шаблоны: {action}기 전에 {action} — 출근하기 전에 커피를 마셔요; {action}(으)ㄴ 후에 {action} — 퇴근한 후에 운동해요; {action}(으)려고 해요 — 회사를 바꾸려고 해요, собираюсь сменить работу.",
+      "en": "Describe your day or your plans. Patterns: {action}기 전에 {action} — 출근하기 전에 커피를 마셔요; {action}(으)ㄴ 후에 {action} — 퇴근한 후에 운동해요; {action}(으)려고 해요 — 회사를 바꾸려고 해요, I’m planning to change jobs.",
+      "zh": "谈谈你的一天或计划。句型：{action}기 전에 {action} —— 출근하기 전에 커피를 마셔요；{action}(으)ㄴ 후에 {action} —— 퇴근한 후에 운동해요；{action}(으)려고 해요 —— 회사를 바꾸려고 해요，打算换工作。",
+      "uz": "Kuningiz haqida: {action}기 전에; {action}(으)ㄴ 후에; {action}(으)려고 해요.",
+      "tg": "Дар бораи рӯзатон: {action}기 전에; {action}(으)ㄴ 후에; {action}(으)려고 해요."
+    },
+    "summary": [
+      {
+        "ru": "«До»: -기 전에, N 전에",
+        "en": "“Before”: -기 전에, N 전에",
+        "zh": "“之前”：-기 전에、N 전에",
+        "uz": "-기 전에",
+        "tg": "-기 전에"
+      },
+      {
+        "ru": "«После»: -(으)ㄴ 후에, N 후에, -고 나서",
+        "en": "“After”: -(으)ㄴ 후에, N 후에, -고 나서",
+        "zh": "“之后”：-(으)ㄴ 후에、N 후에、-고 나서",
+        "uz": "-(으)ㄴ 후에, -고 나서",
+        "tg": "-(으)ㄴ 후에, -고 나서"
+      },
+      {
+        "ru": "Намерение: -(으)려고 해요; цель: -(으)려고",
+        "en": "Intention: -(으)려고 해요; purpose: -(으)려고",
+        "zh": "打算：-(으)려고 해요；目的：-(으)려고",
+        "uz": "-(으)려고 해요",
+        "tg": "-(으)려고 해요"
+      },
+      {
+        "ru": "Говорить о работе: 회의, 출장, 월급, 휴가",
+        "en": "Talk about work: 회의, 출장, 월급, 휴가",
+        "zh": "谈工作：회의、출장、월급、휴가",
+        "uz": "회의, 출장, 휴가",
+        "tg": "회의, 출장, 휴가"
+      }
+    ]
+  }
+}

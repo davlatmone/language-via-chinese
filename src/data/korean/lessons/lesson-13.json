@@ -1,0 +1,1391 @@
+{
+  "id": "lesson-13",
+  "slug": "lesson-13",
+  "number": 13,
+  "status": "ready",
+  "track": "learn",
+  "hz": "약속",
+  "title": {
+    "ru": "Урок 13. Договариваемся о встрече",
+    "en": "Lesson 13. Making plans",
+    "zh": "第13课 · 约好见面",
+    "uz": "13-dars. Uchrashuvga kelishish",
+    "tg": "Дарси 13. Вохӯрӣ таъин кардан"
+  },
+  "subtitle": {
+    "ru": "Предложить встречу, выбрать время и место, сказать «давайте» и «иду, чтобы…». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Suggest meeting up, choose a time and place, say “let’s…” and “I’m going to…”. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "约人见面，商量时间和地点，学会说“我们……吧”和“去做……”。20个单词、4个语法、课文和对话。",
+    "uz": "Uchrashuv taklif qilish, vaqt va joy tanlash, «qani…» va «…gani boraman» deyish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Вохӯрӣ пешниҳод кардан, вақт ва ҷой интихоб кардан, «биёед…» ва «…рафтан мехоҳам» гуфтан. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 2",
+      "en": "Review of unit 2",
+      "zh": "复习第2单元",
+      "uz": "2-blokni takrorlash",
+      "tg": "Такрори блоки 2"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㅂ시다, -(으)러 가다, (이)나, 도 / 만",
+      "en": "Grammar: -(으)ㅂ시다, -(으)러 가다, (이)나, 도 / 만",
+      "zh": "语法：-(으)ㅂ시다、-(으)러 가다、(이)나、도 / 만",
+      "uz": "Grammatika: -(으)ㅂ시다, -(으)러 가다, (이)나, 도 / 만",
+      "tg": "Грамматика: -(으)ㅂ시다, -(으)러 가다, (이)나, 도 / 만"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 2: прошедшее и будущее время, «люблю делать» и «но». Пять вопросов — без подсказок.",
+      "en": "Recall unit 2: the past and future tenses, “I like doing” and “but”. Five questions, no hints.",
+      "zh": "复习第2单元：过去时、将来时、“喜欢做……”和“但是”。五道题，不看提示。",
+      "uz": "2-blokni eslang: oʻtgan va kelasi zamon, «…ni yoqtiraman» va «lekin». Besh savol.",
+      "tg": "Блоки 2-ро ёд кунед: замони гузашта ва оянда, «дӯст медорам» ва «аммо». Панҷ савол."
+    },
+    "words": {
+      "ru": "20 слов для встреч: договориться, ждать, опоздать, «в этот раз», «в следующий раз», куда пойти вместе.",
+      "en": "20 words for meeting up: an appointment, waiting, being late, “this time”, “next time” and places to go together.",
+      "zh": "20个约见面的词：约定、等、迟到、“这次”“下次”，还有可以一起去的地方。",
+      "uz": "Uchrashuv uchun 20 soʻz: kelishuv, kutish, kechikish, «bu safar», «keyingi safar», birga boriladigan joylar.",
+      "tg": "20 калима барои вохӯрӣ: ваъда, интизор шудан, дер мондан, «ин дафъа», «дафъаи дигар», ҷойҳо барои якҷоя рафтан."
+    },
+    "gram": {
+      "ru": "Четыре коротких инструмента: «давайте», «иду, чтобы…», «или» и пара «тоже / только». С ними можно назначить любую встречу.",
+      "en": "Four short tools: “let’s”, “I’m going (somewhere) to…”, “or” and the pair “too / only”. With them you can arrange any meeting.",
+      "zh": "四个小工具：“……吧”、“去做……”、“或者”，以及“也/只”。有了它们，就能约任何人见面。",
+      "uz": "Toʻrtta qisqa vosita: «qani», «…gani boraman», «yoki» va «ham / faqat».",
+      "tg": "Чор абзори кӯтоҳ: «биёед», «барои … меравам», «ё» ва «ҳам / танҳо»."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о планах на субботу. Найдите все -(으)러 и (이)나.",
+      "en": "Li Wei talks about his plans for Saturday. Find every -(으)러 and (이)나.",
+      "zh": "李伟说说星期六的安排。找出所有的 -(으)러 和 (이)나。",
+      "uz": "Li Vey shanba rejalari haqida gapiradi. Hamma -(으)러 va (이)나 ni toping.",
+      "tg": "Ли Вей дар бораи нақшаҳои шанбе нақл мекунад. Ҳамаи -(으)러 ва (이)나-ро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун звонит Ли Вэю: куда пойти в субботу, во сколько и где встретиться. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun calls Li Wei: where to go on Saturday, and when and where to meet. Listen first, then pick a role.",
+      "zh": "民俊给李伟打电话：星期六去哪儿，几点在哪儿见面。先听，再选一个角色。",
+      "uz": "Minjun Li Veyga qoʻngʻiroq qiladi: shanba kuni qayerga borish, qachon va qayerda uchrashish.",
+      "tg": "Минҷун ба Ли Вей занг мезанад: шанбе ба куҷо рафтан, кай ва дар куҷо вохӯрдан."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Завтра, наверное, будет снег.»",
+        "en": "“It will probably snow tomorrow.”",
+        "zh": "“明天可能会下雪。”",
+        "uz": "«Ertaga qor yogʻsa kerak.»",
+        "tg": "«Фардо шояд барф борад.»"
+      },
+      "options": [
+        "내일 눈이 오을 거예요.",
+        "내일 눈이 왔어요.",
+        "내일 눈이 올 거예요."
+      ],
+      "answer": "내일 눈이 올 거예요.",
+      "why": {
+        "ru": "오 — гласная → ㄹ 거예요",
+        "en": "오 ends in a vowel → ㄹ 거예요",
+        "zh": "오 无收音 → ㄹ 거예요",
+        "uz": "오 → ㄹ 거예요",
+        "tg": "오 → ㄹ 거예요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сегодня холодно.»",
+        "en": "“It’s cold today.”",
+        "zh": "“今天很冷。”",
+        "uz": "«Bugun sovuq.»",
+        "tg": "«Имрӯз хунук аст.»"
+      },
+      "options": [
+        "오늘은 추어요.",
+        "오늘은 추워요.",
+        "오늘은 춥어요."
+      ],
+      "answer": "오늘은 추워요.",
+      "why": {
+        "ru": "춥다: ㅂ → 워 → 추워요",
+        "en": "춥다: ㅂ → 워 → 추워요",
+        "zh": "춥다：ㅂ → 워 → 추워요",
+        "uz": "춥다: ㅂ → 워",
+        "tg": "춥다: ㅂ → 워"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я люблю слушать музыку.»",
+        "en": "“I like listening to music.”",
+        "zh": "“我喜欢听音乐。”",
+        "uz": "«Musiqa tinglashni yaxshi koʻraman.»",
+        "tg": "«Ман мусиқӣ гӯш карданро дӯст медорам.»"
+      },
+      "options": [
+        "음악을 좋아해요 듣는 것.",
+        "음악 듣다를 좋아해요.",
+        "음악 듣는 것을 좋아해요."
+      ],
+      "answer": "음악 듣는 것을 좋아해요.",
+      "why": {
+        "ru": "действие → основа + 는 것",
+        "en": "an action → stem + 는 것",
+        "zh": "动作 → 词干 + 는 것",
+        "uz": "harakat → 는 것",
+        "tg": "амал → 는 것"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Дорого, но вкусно.»",
+        "en": "“It’s expensive but tasty.”",
+        "zh": "“虽然贵，但是好吃。”",
+        "uz": "«Qimmat, lekin mazali.»",
+        "tg": "«Гарон аст, аммо болаззат.»"
+      },
+      "options": [
+        "비싸요지만 맛있어요.",
+        "비싸지만 맛있어요.",
+        "비싸고 맛있어요."
+      ],
+      "answer": "비싸지만 맛있어요.",
+      "why": {
+        "ru": "«но» → -지만 у первой основы",
+        "en": "“but” → -지만 on the first stem",
+        "zh": "“但是” → 第一个词干 + 지만",
+        "uz": "«lekin» → -지만",
+        "tg": "«аммо» → -지만"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Вчера я ходил в горы.»",
+        "en": "“I went hiking yesterday.”",
+        "zh": "“我昨天去爬山了。”",
+        "uz": "«Kecha toqqa chiqdim.»",
+        "tg": "«Дирӯз ба кӯҳ рафтам.»"
+      },
+      "options": [
+        "어제 등산했어요.",
+        "어제 등산할 거예요.",
+        "어제 등산해요."
+      ],
+      "answer": "어제 등산했어요.",
+      "why": {
+        "ru": "вчера → прошедшее: 했어요",
+        "en": "yesterday → past: 했어요",
+        "zh": "昨天 → 过去时 했어요",
+        "uz": "kecha → 했어요",
+        "tg": "дирӯз → 했어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "약속",
+      "rom": "yaksok",
+      "meaning": {
+        "ru": "встреча (договорённость); обещание",
+        "en": "appointment, plans; promise",
+        "zh": "约会，约定；承诺",
+        "uz": "kelishuv, uchrashuv; vaʼda",
+        "tg": "ваъда, вохӯрии таъиншуда"
+      },
+      "note": {
+        "ru": "약속이 있어요 — у меня встреча, я занят",
+        "en": "약속이 있어요 = I have plans",
+        "zh": "약속이 있어요＝我有约了",
+        "uz": "약속이 있어요 — band qilib qoʻyilgan uchrashuvim bor",
+        "tg": "약속이 있어요 — вохӯрӣ дорам"
+      }
+    },
+    {
+      "ko": "만나다",
+      "rom": "mannada",
+      "meaning": {
+        "ru": "встречаться, видеться",
+        "en": "to meet",
+        "zh": "见面",
+        "uz": "uchrashmoq",
+        "tg": "вохӯрдан"
+      },
+      "note": {
+        "ru": "→ 만나요; 친구를 만나요 — встречаюсь с другом (을/를!)",
+        "en": "→ 만나요; 친구를 만나요 = I meet a friend (takes 을/를)",
+        "zh": "→ 만나요；친구를 만나요＝见朋友（用 을/를）",
+        "uz": "→ 만나요; 친구를 만나요",
+        "tg": "→ 만나요; 친구를 만나요"
+      }
+    },
+    {
+      "ko": "기다리다",
+      "rom": "gidarida",
+      "meaning": {
+        "ru": "ждать",
+        "en": "to wait",
+        "zh": "等",
+        "uz": "kutmoq",
+        "tg": "интизор шудан"
+      },
+      "note": {
+        "ru": "→ 기다려요; 잠깐만 기다리세요 — подождите минутку",
+        "en": "→ 기다려요; 잠깐만 기다리세요 = wait a moment",
+        "zh": "→ 기다려요；잠깐만 기다리세요＝请稍等",
+        "uz": "→ 기다려요",
+        "tg": "→ 기다려요"
+      }
+    },
+    {
+      "ko": "늦다",
+      "rom": "neutda",
+      "meaning": {
+        "ru": "опаздывать; поздний",
+        "en": "to be late; late",
+        "zh": "迟到；晚",
+        "uz": "kechikmoq; kech",
+        "tg": "дер мондан; дер"
+      },
+      "note": {
+        "ru": "→ 늦어요; 늦어서 미안해요 — простите, что опоздал",
+        "en": "→ 늦어요; 늦어서 미안해요 = sorry I’m late",
+        "zh": "→ 늦어요；늦어서 미안해요＝对不起，我来晚了",
+        "uz": "→ 늦어요",
+        "tg": "→ 늦어요"
+      }
+    },
+    {
+      "ko": "일찍",
+      "rom": "iljjik",
+      "meaning": {
+        "ru": "рано",
+        "en": "early",
+        "zh": "早",
+        "uz": "erta",
+        "tg": "барвақт"
+      },
+      "note": {
+        "ru": "일찍 와요 — приходите пораньше",
+        "en": "일찍 와요 = come early",
+        "zh": "일찍 와요＝早点来",
+        "uz": "일찍 와요 — erta keling",
+        "tg": "일찍 와요 — барвақт биёед"
+      }
+    },
+    {
+      "ko": "다음",
+      "rom": "daeum",
+      "meaning": {
+        "ru": "следующий",
+        "en": "next",
+        "zh": "下一个",
+        "uz": "keyingi",
+        "tg": "навбатӣ"
+      },
+      "note": {
+        "ru": "다음 주 — на следующей неделе; 다음에 — в следующий раз",
+        "en": "다음 주 = next week; 다음에 = next time",
+        "zh": "다음 주＝下周；다음에＝下次",
+        "uz": "다음 주 — keyingi hafta",
+        "tg": "다음 주 — ҳафтаи оянда"
+      }
+    },
+    {
+      "ko": "이번",
+      "rom": "ibeon",
+      "meaning": {
+        "ru": "этот (раз), ближайший",
+        "en": "this (time), this coming",
+        "zh": "这次，这个",
+        "uz": "bu (safar)",
+        "tg": "ин (дафъа)"
+      },
+      "note": {
+        "ru": "이번 주말 — в эти выходные",
+        "en": "이번 주말 = this weekend",
+        "zh": "이번 주말＝这个周末",
+        "uz": "이번 주말 — shu dam olish kunlari",
+        "tg": "이번 주말 — ин рӯзҳои истироҳат"
+      }
+    },
+    {
+      "ko": "같이",
+      "rom": "gachi",
+      "meaning": {
+        "ru": "вместе",
+        "en": "together",
+        "zh": "一起",
+        "uz": "birga",
+        "tg": "якҷоя"
+      },
+      "note": {
+        "ru": "같이 가요! — пойдём вместе! Читается [가치]",
+        "en": "같이 가요! = let’s go together! Pronounced [가치]",
+        "zh": "같이 가요!＝一起去吧！读作 [가치]",
+        "uz": "[가치] deb oʻqiladi",
+        "tg": "[가치] хонда мешавад"
+      }
+    },
+    {
+      "ko": "혼자",
+      "rom": "honja",
+      "meaning": {
+        "ru": "один, в одиночку",
+        "en": "alone",
+        "zh": "一个人，独自",
+        "uz": "yolgʻiz",
+        "tg": "танҳо"
+      },
+      "note": {
+        "ru": "혼자 영화를 봐요 — смотрю кино один",
+        "en": "혼자 영화를 봐요 = I watch films alone",
+        "zh": "혼자 영화를 봐요＝一个人看电影",
+        "uz": "혼자 — yolgʻiz",
+        "tg": "혼자 — танҳо"
+      }
+    },
+    {
+      "ko": "한가하다",
+      "rom": "hangahada",
+      "meaning": {
+        "ru": "свободный, не занятый",
+        "en": "free, not busy",
+        "zh": "有空，清闲",
+        "uz": "boʻsh (vaqti bor)",
+        "tg": "фориғ"
+      },
+      "note": {
+        "ru": "→ 한가해요; 주말에 한가해요? — вы свободны в выходные?",
+        "en": "→ 한가해요; 주말에 한가해요? = are you free at the weekend?",
+        "zh": "→ 한가해요；주말에 한가해요?＝周末有空吗？",
+        "uz": "→ 한가해요",
+        "tg": "→ 한가해요"
+      }
+    },
+    {
+      "ko": "영화관",
+      "rom": "yeonghwagwan",
+      "meaning": {
+        "ru": "кинотеатр",
+        "en": "cinema",
+        "zh": "电影院",
+        "uz": "kinoteatr",
+        "tg": "кинотеатр"
+      },
+      "note": {
+        "ru": "영화 + 관 «здание»; в разговоре и 극장",
+        "en": "영화 + 관 “hall”; people also say 극장",
+        "zh": "영화 + 관“馆”；口语也说 극장",
+        "uz": "영화 + 관",
+        "tg": "영화 + 관"
+      }
+    },
+    {
+      "ko": "전시회",
+      "rom": "jeonsihoe",
+      "meaning": {
+        "ru": "выставка",
+        "en": "exhibition",
+        "zh": "展览会",
+        "uz": "koʻrgazma",
+        "tg": "намоишгоҳ"
+      },
+      "note": {
+        "ru": "사진 전시회 — фотовыставка",
+        "en": "사진 전시회 = photo exhibition",
+        "zh": "사진 전시회＝摄影展",
+        "uz": "사진 전시회 — foto koʻrgazma",
+        "tg": "사진 전시회 — намоишгоҳи акс"
+      }
+    },
+    {
+      "ko": "구경하다",
+      "rom": "gugyeonghada",
+      "meaning": {
+        "ru": "смотреть, осматривать (город, выставку)",
+        "en": "to look around, go sightseeing",
+        "zh": "参观，逛，看热闹",
+        "uz": "tomosha qilmoq, aylanmoq",
+        "tg": "тамошо кардан"
+      },
+      "note": {
+        "ru": "→ 구경해요; 시장 구경 — прогулка по рынку",
+        "en": "→ 구경해요; 시장 구경 = looking around a market",
+        "zh": "→ 구경해요；시장 구경＝逛市场",
+        "uz": "→ 구경해요",
+        "tg": "→ 구경해요"
+      }
+    },
+    {
+      "ko": "산책하다",
+      "rom": "sanchaekada",
+      "meaning": {
+        "ru": "гулять, прогуливаться",
+        "en": "to take a walk",
+        "zh": "散步",
+        "uz": "sayr qilmoq",
+        "tg": "сайр кардан"
+      },
+      "note": {
+        "ru": "→ 산책해요; 공원에서 산책해요",
+        "en": "→ 산책해요; 공원에서 산책해요 = I walk in the park",
+        "zh": "→ 산책해요；공원에서 산책해요＝在公园散步",
+        "uz": "→ 산책해요",
+        "tg": "→ 산책해요"
+      }
+    },
+    {
+      "ko": "놀다",
+      "rom": "nolda",
+      "meaning": {
+        "ru": "играть; отдыхать, веселиться",
+        "en": "to play; hang out",
+        "zh": "玩",
+        "uz": "oʻynamoq; dam olmoq",
+        "tg": "бозӣ кардан; хурсандӣ кардан"
+      },
+      "note": {
+        "ru": "→ 놀아요; 친구 집에 놀러 가요 — иду в гости к другу",
+        "en": "→ 놀아요; 친구 집에 놀러 가요 = I’m going over to a friend’s",
+        "zh": "→ 놀아요；친구 집에 놀러 가요＝去朋友家玩",
+        "uz": "→ 놀아요",
+        "tg": "→ 놀아요"
+      }
+    },
+    {
+      "ko": "언제",
+      "rom": "eonje",
+      "meaning": {
+        "ru": "когда",
+        "en": "when",
+        "zh": "什么时候",
+        "uz": "qachon",
+        "tg": "кай"
+      },
+      "note": {
+        "ru": "언제 만날까요? — когда встретимся?",
+        "en": "언제 만날까요? = when shall we meet?",
+        "zh": "언제 만날까요?＝什么时候见面？",
+        "uz": "언제 만날까요? — qachon uchrashamiz?",
+        "tg": "언제 만날까요? — кай вохӯрем?"
+      }
+    },
+    {
+      "ko": "어떻다",
+      "rom": "eotteota",
+      "meaning": {
+        "ru": "какой, каков",
+        "en": "how, what … like",
+        "zh": "怎么样",
+        "uz": "qanday",
+        "tg": "чӣ гуна"
+      },
+      "note": {
+        "ru": "→ 어때요? — как? как насчёт?; 토요일 어때요? — как насчёт субботы?",
+        "en": "→ 어때요? = how is it? how about?; 토요일 어때요? = how about Saturday?",
+        "zh": "→ 어때요?＝怎么样？；토요일 어때요?＝星期六怎么样？",
+        "uz": "→ 어때요?",
+        "tg": "→ 어때요?"
+      }
+    },
+    {
+      "ko": "그럼",
+      "rom": "geureom",
+      "meaning": {
+        "ru": "тогда, ну тогда",
+        "en": "then, in that case",
+        "zh": "那么，那",
+        "uz": "unda, u holda",
+        "tg": "пас, дар он сурат"
+      },
+      "note": {
+        "ru": "그럼 세 시에 만나요 — тогда встретимся в три",
+        "en": "그럼 세 시에 만나요 = then let’s meet at three",
+        "zh": "그럼 세 시에 만나요＝那三点见",
+        "uz": "그럼 — unda",
+        "tg": "그럼 — пас"
+      }
+    },
+    {
+      "ko": "미안하다",
+      "rom": "mianhada",
+      "meaning": {
+        "ru": "сожалеть, извиняться",
+        "en": "to be sorry",
+        "zh": "对不起，抱歉",
+        "uz": "kechirasiz, uzr",
+        "tg": "бубахшед"
+      },
+      "note": {
+        "ru": "→ 미안해요 — простите (другу); вежливее 죄송해요",
+        "en": "→ 미안해요 = sorry (to a friend); more polite: 죄송해요",
+        "zh": "→ 미안해요＝对不起（对朋友）；更客气：죄송해요",
+        "uz": "→ 미안해요; xushmuomala: 죄송해요",
+        "tg": "→ 미안해요; боодобона: 죄송해요"
+      }
+    },
+    {
+      "ko": "입구",
+      "rom": "ipgu",
+      "meaning": {
+        "ru": "вход",
+        "en": "entrance",
+        "zh": "入口",
+        "uz": "kirish (eshigi)",
+        "tg": "даромадгоҳ"
+      },
+      "note": {
+        "ru": "역 입구 — вход в метро; 출구 — выход",
+        "en": "역 입구 = station entrance; 출구 = exit",
+        "zh": "역 입구＝车站入口；출구＝出口",
+        "uz": "출구 — chiqish",
+        "tg": "출구 — баромадгоҳ"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㅂ시다 — «давайте»",
+          "en": "1. -(으)ㅂ시다 — “let’s”",
+          "zh": "1. -(으)ㅂ시다 —— “我们……吧”",
+          "uz": "1. -(으)ㅂ시다 — «qani …aylik»",
+          "tg": "1. -(으)ㅂ시다 — «биёед …»"
+        },
+        "body": {
+          "ru": "Основа на гласную + ㅂ시다: 가다 → 갑시다, 만나다 → 만납시다. На согласную + 읍시다: 먹다 → 먹읍시다, 찍다 → 찍읍시다. «Давайте не…» — -지 맙시다: 늦지 맙시다. Это немного официально: так говорят группе или на равных. Старшему лучше сказать -(으)ㄹ까요? (урок 9): 같이 갈까요? А другу — просто -아/어요 с интонацией: 같이 가요!",
+          "en": "Stem ending in a vowel + ㅂ시다: 가다 → 갑시다, 만나다 → 만납시다. Ending in a consonant + 읍시다: 먹다 → 먹읍시다, 찍다 → 찍읍시다. “Let’s not…” is -지 맙시다: 늦지 맙시다. It sounds a bit formal: use it with a group or with equals. To an older person say -(으)ㄹ까요? (lesson 9): 같이 갈까요? To a friend just use -아/어요 with a “let’s” tone: 같이 가요!",
+          "zh": "元音结尾的词干 + ㅂ시다：가다 → 갑시다，만나다 → 만납시다。辅音结尾 + 읍시다：먹다 → 먹읍시다，찍다 → 찍읍시다。“我们别……”用 -지 맙시다：늦지 맙시다。这个说法稍正式，用于对一群人或平辈。对长辈最好说 -(으)ㄹ까요?（第9课）：같이 갈까요? 对朋友直接用 -아/어요 的语气：같이 가요!",
+          "uz": "Unlidan keyin ㅂ시다 (갑시다), undoshdan keyin 읍시다 (먹읍시다). «…maylik» — -지 맙시다. Kattalarga -(으)ㄹ까요?, doʻstga 같이 가요! deyish qulayroq.",
+          "tg": "Баъди садонок ㅂ시다 (갑시다), баъди ҳамсадо 읍시다 (먹읍시다). «набошад…» — -지 맙시다. Ба калонсолон -(으)ㄹ까요?, ба дӯст 같이 가요! гуфтан беҳтар аст."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)러 가다 / 오다 — «иду, чтобы…»",
+          "en": "2. -(으)러 가다 / 오다 — “go / come to do”",
+          "zh": "2. -(으)러 가다 / 오다 —— “去／来做……”",
+          "uz": "2. -(으)러 가다 / 오다 — «…gani bormoq»",
+          "tg": "2. -(으)러 가다 / 오다 — «барои … рафтан»"
+        },
+        "body": {
+          "ru": "Цель движения: основа + 러 (после гласной и ㄹ) или + 으러 (после согласной), а дальше 가다, 오다 или 다니다. 영화를 보러 가요 — иду смотреть кино; 밥을 먹으러 와요 — приходите поесть; 놀러 가요 — иду погулять (ㄹ + 러). С другими глаголами это окончание не работает: только «идти / приходить / ходить (регулярно)». Куда — как обычно с 에: 영화관에 영화 보러 가요.",
+          "en": "The purpose of going somewhere: stem + 러 (after a vowel or ㄹ) or + 으러 (after a consonant), then 가다, 오다 or 다니다. 영화를 보러 가요 = I’m going to see a film; 밥을 먹으러 와요 = come over to eat; 놀러 가요 = I’m going out to have fun (ㄹ + 러). It only works with verbs of movement: go, come, attend. Where to still takes 에: 영화관에 영화 보러 가요.",
+          "zh": "表示去某处的目的：元音或 ㄹ 结尾的词干 + 러，辅音结尾 + 으러，后面接 가다、오다 或 다니다。영화를 보러 가요＝去看电影；밥을 먹으러 와요＝来吃饭吧；놀러 가요＝去玩（ㄹ + 러）。只能和“去、来、上（学）”这类移动动词一起用。去哪儿照样用 에：영화관에 영화 보러 가요。",
+          "uz": "Harakat maqsadi: unli va ㄹ dan keyin 러, undoshdan keyin 으러, soʻng 가다 / 오다: 영화 보러 가요, 밥 먹으러 와요, 놀러 가요.",
+          "tg": "Мақсади ҳаракат: баъди садонок ва ㄹ — 러, баъди ҳамсадо — 으러, сипас 가다 / 오다: 영화 보러 가요, 밥 먹으러 와요, 놀러 가요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. N(이)나 — «или»",
+          "en": "3. N(이)나 — “or”",
+          "zh": "3. N(이)나 —— “或者”",
+          "uz": "3. N(이)나 — «yoki»",
+          "tg": "3. N(이)나 — «ё»"
+        },
+        "body": {
+          "ru": "Между двумя существительными: после гласной 나, после согласной 이나. 커피나 차 — кофе или чай; 토요일이나 일요일 — в субботу или в воскресенье; 영화관이나 공원에 가요 — пойдём в кино или в парк. Частица ставится после первого слова, второе получает обычную частицу: 커피나 차를 마셔요. Для вопроса «или?» в конце фраз говорят просто: 커피 마실까요? 차 마실까요?",
+          "en": "Between two nouns: 나 after a vowel, 이나 after a consonant. 커피나 차 = coffee or tea; 토요일이나 일요일 = on Saturday or Sunday; 영화관이나 공원에 가요 = let’s go to the cinema or the park. It goes after the first noun; the second keeps its usual particle: 커피나 차를 마셔요. For an either-or question just ask twice: 커피 마실까요? 차 마실까요?",
+          "zh": "用在两个名词之间：元音后 나，辅音后 이나。커피나 차＝咖啡或者茶；토요일이나 일요일＝星期六或者星期天；영화관이나 공원에 가요＝去电影院或者公园。助词放在第一个名词后，第二个名词照常加助词：커피나 차를 마셔요。问“还是”时，直接问两次：커피 마실까요? 차 마실까요?",
+          "uz": "Ikki ot orasida: unlidan keyin 나, undoshdan keyin 이나: 커피나 차, 토요일이나 일요일.",
+          "tg": "Байни ду исм: баъди садонок 나, баъди ҳамсадо 이나: 커피나 차, 토요일이나 일요일."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 도 и 만 — «тоже» и «только»",
+          "en": "4. 도 and 만 — “too” and “only”",
+          "zh": "4. 도 和 만 —— “也”和“只”",
+          "uz": "4. 도 va 만 — «ham» va «faqat»",
+          "tg": "4. 도 ва 만 — «ҳам» ва «танҳо»"
+        },
+        "body": {
+          "ru": "도 и 만 встают на место 은/는, 이/가 и 을/를: 저도 가요 — я тоже иду; 커피도 마셔요 — и кофе пью; 커피만 마셔요 — пью только кофе; 오늘만 시간이 있어요 — время есть только сегодня. С 에 и 에서 они добавляются сзади: 주말에도 일해요 — работаю и в выходные; 집에서만 공부해요 — учусь только дома.",
+          "en": "도 and 만 replace 은/는, 이/가 and 을/를: 저도 가요 = I’m going too; 커피도 마셔요 = I drink coffee too; 커피만 마셔요 = I only drink coffee; 오늘만 시간이 있어요 = I’m only free today. After 에 and 에서 they are added on: 주말에도 일해요 = I work at weekends too; 집에서만 공부해요 = I study only at home.",
+          "zh": "도 和 만 取代 은/는、이/가、을/를：저도 가요＝我也去；커피도 마셔요＝咖啡也喝；커피만 마셔요＝只喝咖啡；오늘만 시간이 있어요＝只有今天有空。遇到 에、에서 时加在后面：주말에도 일해요＝周末也工作；집에서만 공부해요＝只在家学习。",
+          "uz": "도 va 만 은/는, 이/가, 을/를 oʻrniga keladi: 저도 가요, 커피만 마셔요. 에 dan keyin qoʻshiladi: 주말에도.",
+          "tg": "도 ва 만 ба ҷои 은/는, 이/가, 을/를 меоянд: 저도 가요, 커피만 마셔요. Баъди 에 илова мешаванд: 주말에도."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-ㅂ시다",
+          "examples": "갑시다 · 만납시다 · 봅시다",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-읍시다",
+          "examples": "먹읍시다 · 찍읍시다 · 앉읍시다",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "-지 맙시다",
+          "examples": "늦지 맙시다 · 싸우지 맙시다",
+          "label": {
+            "ru": "«давайте не»",
+            "en": "“let’s not”",
+            "zh": "“我们别”",
+            "uz": "«…maylik»",
+            "tg": "«набошад»"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-러 가요",
+          "examples": "보러 가요 · 사러 가요 · 놀러 와요",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "V-으러 가요",
+          "examples": "먹으러 가요 · 찍으러 가요 · 읽으러 와요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N나",
+          "examples": "커피나 차 · 버스나 지하철",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "N이나",
+          "examples": "토요일이나 일요일 · 공원이나 시장",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N도",
+          "examples": "저도 · 커피도 · 주말에도",
+          "label": {
+            "ru": "тоже, и",
+            "en": "too, also",
+            "zh": "也",
+            "uz": "ham",
+            "tg": "ҳам"
+          }
+        },
+        {
+          "form": "N만",
+          "examples": "커피만 · 오늘만 · 집에서만",
+          "label": {
+            "ru": "только",
+            "en": "only",
+            "zh": "只",
+            "uz": "faqat",
+            "tg": "танҳо"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "토요일에 같이 영화를 봅시다.",
+        "rom": "Toyoire gachi yeonghwareul bopsida.",
+        "tr": {
+          "ru": "Давайте в субботу вместе посмотрим кино.",
+          "en": "Let’s watch a film together on Saturday.",
+          "zh": "星期六我们一起看电影吧。",
+          "uz": "Shanba kuni birga kino koʻraylik.",
+          "tg": "Шанбе якҷоя кино тамошо кунем."
+        }
+      },
+      {
+        "ko": "늦지 맙시다!",
+        "rom": "Neutji mapsida!",
+        "tr": {
+          "ru": "Давайте не опаздывать!",
+          "en": "Let’s not be late!",
+          "zh": "我们别迟到！",
+          "uz": "Kechikmaylik!",
+          "tg": "Дер накунем!"
+        }
+      },
+      {
+        "ko": "내일 사진 전시회를 보러 갈 거예요.",
+        "rom": "Naeil sajin jeonsihoereul boreo gal geoyeyo.",
+        "tr": {
+          "ru": "Завтра пойду смотреть фотовыставку.",
+          "en": "Tomorrow I’m going to see a photo exhibition.",
+          "zh": "明天我要去看摄影展。",
+          "uz": "Ertaga foto koʻrgazmani koʻrgani boraman.",
+          "tg": "Фардо ба тамошои намоишгоҳи акс меравам."
+        }
+      },
+      {
+        "ko": "우리 집에 놀러 오세요.",
+        "rom": "Uri jibe nolleo oseyo.",
+        "tr": {
+          "ru": "Приходите ко мне в гости.",
+          "en": "Come over to my place.",
+          "zh": "来我家玩吧。",
+          "uz": "Uyimizga mehmonga keling.",
+          "tg": "Ба хонаи мо меҳмон биёед."
+        }
+      },
+      {
+        "ko": "토요일이나 일요일에 만날까요?",
+        "rom": "Toyoirina iryoire mannalkkayo?",
+        "tr": {
+          "ru": "Встретимся в субботу или в воскресенье?",
+          "en": "Shall we meet on Saturday or Sunday?",
+          "zh": "星期六或者星期天见面怎么样？",
+          "uz": "Shanba yoki yakshanba uchrashamizmi?",
+          "tg": "Шанбе ё якшанбе вохӯрем?"
+        }
+      },
+      {
+        "ko": "저는 주말에만 시간이 있어요.",
+        "rom": "Jeoneun jumareman sigani isseoyo.",
+        "tr": {
+          "ru": "У меня есть время только в выходные.",
+          "en": "I’m only free at weekends.",
+          "zh": "我只有周末有空。",
+          "uz": "Mening faqat dam olish kunlari vaqtim bor.",
+          "tg": "Ман танҳо рӯзҳои истироҳат вақт дорам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "다음 주에 같이 __.",
+        "options": [
+          "만납시다",
+          "만나읍시다"
+        ],
+        "answer": "만납시다",
+        "why": {
+          "ru": "만나 — гласная → ㅂ시다",
+          "en": "만나 ends in a vowel → ㅂ시다",
+          "zh": "만나 无收音 → ㅂ시다",
+          "uz": "만나 → ㅂ시다",
+          "tg": "만나 → ㅂ시다"
+        }
+      },
+      {
+        "question": "맛있는 냉면을 __!",
+        "options": [
+          "먹읍시다",
+          "먹ㅂ시다"
+        ],
+        "answer": "먹읍시다",
+        "why": {
+          "ru": "먹 — согласная → 읍시다",
+          "en": "먹 ends in a consonant → 읍시다",
+          "zh": "먹 有收音 → 읍시다",
+          "uz": "먹 → 읍시다",
+          "tg": "먹 → 읍시다"
+        }
+      },
+      {
+        "question": "시장에 과일을 __ 가요.",
+        "options": [
+          "사러",
+          "사으러"
+        ],
+        "answer": "사러",
+        "why": {
+          "ru": "사 — гласная → 러",
+          "en": "사 ends in a vowel → 러",
+          "zh": "사 无收音 → 러",
+          "uz": "사 → 러",
+          "tg": "사 → 러"
+        }
+      },
+      {
+        "question": "식당에 점심을 __ 가요.",
+        "options": [
+          "먹으러",
+          "먹러"
+        ],
+        "answer": "먹으러",
+        "why": {
+          "ru": "먹 — согласная → 으러",
+          "en": "먹 ends in a consonant → 으러",
+          "zh": "먹 有收音 → 으러",
+          "uz": "먹 → 으러",
+          "tg": "먹 → 으러"
+        }
+      },
+      {
+        "question": "주말에 친구 집에 __ 가요.",
+        "options": [
+          "놀으러",
+          "놀러"
+        ],
+        "answer": "놀러",
+        "why": {
+          "ru": "основа на ㄹ → просто 러",
+          "en": "a stem in ㄹ → just 러",
+          "zh": "ㄹ 结尾 → 直接加 러",
+          "uz": "ㄹ → 러",
+          "tg": "ㄹ → 러"
+        }
+      },
+      {
+        "question": "버스__ 지하철로 가요.",
+        "options": [
+          "이나",
+          "나"
+        ],
+        "answer": "나",
+        "why": {
+          "ru": "버스 — гласная → 나",
+          "en": "버스 ends in a vowel → 나",
+          "zh": "버스 无收音 → 나",
+          "uz": "버스 → 나",
+          "tg": "버스 → 나"
+        }
+      },
+      {
+        "question": "리웨이 씨는 사진을 좋아해요. 민준 씨__ 사진을 좋아해요.",
+        "options": [
+          "도",
+          "만"
+        ],
+        "answer": "도",
+        "why": {
+          "ru": "у обоих одно хобби → «тоже»",
+          "en": "both like it → “too”",
+          "zh": "两个人都喜欢 → “也”",
+          "uz": "ikkalasi ham → 도",
+          "tg": "ҳарду → 도"
+        }
+      },
+      {
+        "question": "저는 고기를 안 먹어요. 채소__ 먹어요.",
+        "options": [
+          "도",
+          "만"
+        ],
+        "answer": "만",
+        "why": {
+          "ru": "мяса не ест → ест «только» овощи",
+          "en": "no meat → “only” vegetables",
+          "zh": "不吃肉 → “只”吃蔬菜",
+          "uz": "faqat sabzavot → 만",
+          "tg": "танҳо сабзавот → 만"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "이번 토요일에 민준 씨하고 약속이 있어요.",
+      "rom": "Ibeon toyoire Minjun ssihago yaksogi isseoyo.",
+      "tr": {
+        "ru": "В эту субботу у меня встреча с Минджуном.",
+        "en": "This Saturday I have plans with Minjun.",
+        "zh": "这个星期六我和民俊有约。",
+        "uz": "Bu shanba Minjun bilan uchrashuvim bor.",
+        "tg": "Ин шанбе бо Минҷун вохӯрӣ дорам."
+      }
+    },
+    {
+      "ko": "우리는 시청 근처에 사진 전시회를 보러 갈 거예요.",
+      "rom": "Urineun sicheong geuncheoe sajin jeonsihoereul boreo gal geoyeyo.",
+      "tr": {
+        "ru": "Мы пойдём на фотовыставку возле мэрии.",
+        "en": "We’re going to see a photo exhibition near City Hall.",
+        "zh": "我们要去市政厅附近看摄影展。",
+        "uz": "Biz shahar hokimiyati yonidagi foto koʻrgazmaga boramiz.",
+        "tg": "Мо ба намоишгоҳи акс дар наздикии мэрия меравем."
+      },
+      "note": {
+        "ru": "시청 — мэрия (и станция метро)",
+        "en": "시청 = City Hall (also a metro station)",
+        "zh": "시청＝市政厅（也是地铁站名）",
+        "uz": "시청 — shahar hokimiyati",
+        "tg": "시청 — мэрия"
+      }
+    },
+    {
+      "ko": "저는 사진을 좋아해요. 민준 씨도 사진을 좋아해요.",
+      "rom": "Jeoneun sajineul joahaeyo. Minjun ssido sajineul joahaeyo.",
+      "tr": {
+        "ru": "Я люблю фотографию. Минджун тоже любит.",
+        "en": "I love photography. Minjun does too.",
+        "zh": "我喜欢摄影。民俊也喜欢。",
+        "uz": "Men suratni yaxshi koʻraman. Minjun ham.",
+        "tg": "Ман аксро дӯст медорам. Минҷун ҳам."
+      }
+    },
+    {
+      "ko": "전시회는 토요일하고 일요일에만 해요.",
+      "rom": "Jeonsihoeneun toyoilhago iryoireman haeyo.",
+      "tr": {
+        "ru": "Выставка работает только в субботу и воскресенье.",
+        "en": "The exhibition is only on Saturday and Sunday.",
+        "zh": "展览只在星期六和星期天开放。",
+        "uz": "Koʻrgazma faqat shanba va yakshanba ochiq.",
+        "tg": "Намоишгоҳ танҳо шанбе ва якшанбе кор мекунад."
+      },
+      "note": {
+        "ru": "해요 — здесь «идёт, работает»",
+        "en": "해요 here means “is on, is open”",
+        "zh": "해요 这里是“举办、开放”",
+        "uz": "해요 — «ochiq»",
+        "tg": "해요 — «кор мекунад»"
+      }
+    },
+    {
+      "ko": "우리는 두 시에 시청역 입구에서 만날 거예요.",
+      "rom": "Urineun du sie sicheongyeok ipgueseo mannal geoyeyo.",
+      "tr": {
+        "ru": "Встречаемся в два у входа на станцию «Мэрия» (시청).",
+        "en": "We’ll meet at two at the entrance to City Hall station.",
+        "zh": "我们两点在市政厅站入口见面。",
+        "uz": "Soat ikkida Shahar hokimiyati (시청) bekati kirishida uchrashamiz.",
+        "tg": "Соати ду дар даромадгоҳи истгоҳи Мэрия (시청) вомехӯрем."
+      }
+    },
+    {
+      "ko": "전시회를 보고 근처에서 산책하거나 차를 마실 거예요.",
+      "rom": "Jeonsihoereul bogo geuncheoeseo sanchaekageona chareul masil geoyeyo.",
+      "tr": {
+        "ru": "После выставки погуляем рядом или попьём чаю.",
+        "en": "After the exhibition we’ll take a walk nearby or have some tea.",
+        "zh": "看完展览，我们在附近散散步或者喝杯茶。",
+        "uz": "Koʻrgazmadan soʻng yaqinida sayr qilamiz yoki choy ichamiz.",
+        "tg": "Баъди намоишгоҳ дар наздикӣ сайр мекунем ё чой менӯшем."
+      },
+      "note": {
+        "ru": "-거나 — «или» между глаголами (подробно позже)",
+        "en": "-거나 = “or” between verbs (more on it later)",
+        "zh": "-거나＝动词之间的“或者”（以后细讲）",
+        "uz": "-거나 — fe’llar orasida «yoki»",
+        "tg": "-거나 — «ё» байни феълҳо"
+      }
+    },
+    {
+      "ko": "민준 씨는 늦지 않아요. 저는 가끔 늦어요.",
+      "rom": "Minjun ssineun neutji anayo. Jeoneun gakkeum neujeoyo.",
+      "tr": {
+        "ru": "Минджун не опаздывает. А я иногда опаздываю.",
+        "en": "Minjun is never late. I sometimes am.",
+        "zh": "民俊从不迟到。我有时候会迟到。",
+        "uz": "Minjun kechikmaydi. Men ba’zan kechikaman.",
+        "tg": "Минҷун дер намекунад. Ман баъзан дер мекунам."
+      },
+      "note": {
+        "ru": "늦지 않아요 = 안 늦어요 (подробно в уроке 20)",
+        "en": "늦지 않아요 = 안 늦어요 (see lesson 20)",
+        "zh": "늦지 않아요＝안 늦어요（第20课细讲）",
+        "uz": "= 안 늦어요",
+        "tg": "= 안 늦어요"
+      }
+    },
+    {
+      "ko": "이번에는 일찍 갑시다!",
+      "rom": "Ibeoneneun iljjik gapsida!",
+      "tr": {
+        "ru": "В этот раз пойду пораньше!",
+        "en": "This time — let’s get there early!",
+        "zh": "这次早点去吧！",
+        "uz": "Bu safar erta boraylik!",
+        "tg": "Ин дафъа барвақт равем!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "여보세요?",
+        "rom": "Yeoboseyo?",
+        "tr": {
+          "ru": "Алло?",
+          "en": "Hello?",
+          "zh": "喂？",
+          "uz": "Allo?",
+          "tg": "Алло?"
+        },
+        "note": {
+          "ru": "так отвечают по телефону",
+          "en": "said when answering the phone",
+          "zh": "接电话时说",
+          "uz": "telefonda",
+          "tg": "дар телефон"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 저 민준이에요. 이번 주말에 한가해요?",
+        "rom": "Riwei ssi, jeo Minjunieyo. Ibeon jumare hangahaeyo?",
+        "tr": {
+          "ru": "Ли Вэй, это Минджун. Вы в эти выходные свободны?",
+          "en": "Li Wei, it’s Minjun. Are you free this weekend?",
+          "zh": "李伟，我是民俊。这个周末你有空吗？",
+          "uz": "Li Vey, bu Minjun. Shu dam olish kunlari boʻshmisiz?",
+          "tg": "Ли Вей, ин Минҷун. Ин рӯзҳои истироҳат фориғед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "토요일에는 한가해요. 일요일에는 약속이 있어요.",
+        "rom": "Toyoireneun hangahaeyo. Iryoireneun yaksogi isseoyo.",
+        "tr": {
+          "ru": "В субботу свободен. В воскресенье у меня встреча.",
+          "en": "I’m free on Saturday. On Sunday I have plans.",
+          "zh": "星期六有空，星期天有约了。",
+          "uz": "Shanba boʻshman. Yakshanba uchrashuvim bor.",
+          "tg": "Шанбе фориғам. Якшанбе вохӯрӣ дорам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 토요일에 같이 사진 전시회를 보러 갈까요?",
+        "rom": "Geureom toyoire gachi sajin jeonsihoereul boreo galkkayo?",
+        "tr": {
+          "ru": "Тогда, может, в субботу вместе сходим на фотовыставку?",
+          "en": "Then shall we go and see a photo exhibition together on Saturday?",
+          "zh": "那星期六一起去看摄影展怎么样？",
+          "uz": "Unda shanba kuni birga foto koʻrgazmaga boramizmi?",
+          "tg": "Пас шанбе якҷоя ба намоишгоҳи акс меравем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 좋아요! 저도 그 전시회를 보고 싶었어요.",
+        "rom": "Wa, joayo! Jeodo geu jeonsihoereul bogo sipeosseoyo.",
+        "tr": {
+          "ru": "О, отлично! Я тоже хотел на эту выставку.",
+          "en": "Oh, great! I wanted to see that exhibition too.",
+          "zh": "哇，太好了！我也一直想看那个展览。",
+          "uz": "Voy, zoʻr! Men ham oʻsha koʻrgazmani koʻrmoqchi edim.",
+          "tg": "Во, олӣ! Ман ҳам он намоишгоҳро дидан мехостам."
+        },
+        "note": {
+          "ru": "보고 싶었어요 — хотел (прошедшее от -고 싶어요)",
+          "en": "보고 싶었어요 = I wanted to see it (past of -고 싶어요)",
+          "zh": "보고 싶었어요＝一直想看（-고 싶어요 的过去时）",
+          "uz": "보고 싶었어요 — koʻrmoqchi edim",
+          "tg": "보고 싶었어요 — дидан мехостам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "몇 시에 만날까요? 한 시나 두 시 어때요?",
+        "rom": "Myeot sie mannalkkayo? Han sina du si eottaeyo?",
+        "tr": {
+          "ru": "Во сколько встретимся? Как насчёт часа или двух?",
+          "en": "What time shall we meet? How about one or two?",
+          "zh": "几点见面？一点或者两点怎么样？",
+          "uz": "Soat nechada uchrashamiz? Bir yoki ikkida qanday?",
+          "tg": "Соати чанд вохӯрем? Соати як ё ду чӣ?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "오전에 수업이 있어요. 두 시에 만납시다.",
+        "rom": "Ojeone sueobi isseoyo. Du sie mannapsida.",
+        "tr": {
+          "ru": "Утром у меня занятия. Давайте в два.",
+          "en": "I have a class in the morning. Let’s meet at two.",
+          "zh": "上午我有课。两点见吧。",
+          "uz": "Ertalab darsim bor. Ikkida uchrashaylik.",
+          "tg": "Субҳ дарс дорам. Соати ду вохӯрем."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 시청역 3번 출구 앞에서 만나요.",
+        "rom": "Sicheongyeok sambeon chulgu apeseo mannayo.",
+        "tr": {
+          "ru": "Хорошо. Встречаемся у выхода № 3 станции «Мэрия» (시청).",
+          "en": "OK. Let’s meet in front of exit 3 at City Hall station.",
+          "zh": "好。在市政厅站3号出口前见。",
+          "uz": "Mayli. Shahar hokimiyati (시청) bekati 3-chiqish oldida uchrashamiz.",
+          "tg": "Хуб. Дар назди баромадгоҳи 3-юми истгоҳи Мэрия (시청) вомехӯрем."
+        },
+        "note": {
+          "ru": "3번 출구 [삼번 출구] — выход № 3; в Корее встречаются у номеров выходов",
+          "en": "3번 출구 [삼번 출구] = exit 3; Koreans often meet by exit numbers",
+          "zh": "3번 출구 [삼번 출구]＝3号出口；韩国人常约在几号出口见",
+          "uz": "3번 출구 — 3-chiqish",
+          "tg": "3번 출구 — баромадгоҳи 3"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 알겠어요. 이번에는 늦지 않을게요!",
+        "rom": "Ne, algesseoyo. Ibeoneneun neutji aneulgeyo!",
+        "tr": {
+          "ru": "Понял. В этот раз не опоздаю!",
+          "en": "Got it. I won’t be late this time!",
+          "zh": "好的，知道了。这次我不会迟到的！",
+          "uz": "Xoʻp. Bu safar kechikmayman!",
+          "tg": "Хуб. Ин дафъа дер намекунам!"
+        },
+        "note": {
+          "ru": "-(으)ㄹ게요 — «обещаю» (урок 14)",
+          "en": "-(으)ㄹ게요 = “I promise” (lesson 14)",
+          "zh": "-(으)ㄹ게요＝“我会……”（第14课）",
+          "uz": "-(으)ㄹ게요 — vaʼda (14-dars)",
+          "tg": "-(으)ㄹ게요 — ваъда (дарси 14)"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 지난번에 삼십 분 기다렸어요.",
+        "rom": "Haha, jinanbeone samsip bun gidaryeosseoyo.",
+        "tr": {
+          "ru": "Ха-ха, в прошлый раз я ждал тридцать минут.",
+          "en": "Haha, last time I waited thirty minutes.",
+          "zh": "哈哈，上次我等了三十分钟。",
+          "uz": "Ha-ha, oʻtgan safar oʻttiz daqiqa kutdim.",
+          "tg": "Ҳа-ҳа, дафъаи гузашта сӣ дақиқа интизор шудам."
+        },
+        "note": {
+          "ru": "지난번 — прошлый раз",
+          "en": "지난번 = last time",
+          "zh": "지난번＝上次",
+          "uz": "지난번 — oʻtgan safar",
+          "tg": "지난번 — дафъаи гузашта"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "미안해요. 전시회 보고 제가 커피 살게요.",
+        "rom": "Mianhaeyo. Jeonsihoe bogo jega keopi salgeyo.",
+        "tr": {
+          "ru": "Простите. После выставки угощаю кофе.",
+          "en": "Sorry. After the exhibition the coffee’s on me.",
+          "zh": "对不起。看完展览我请你喝咖啡。",
+          "uz": "Kechirasiz. Koʻrgazmadan keyin qahvani men olaman.",
+          "tg": "Бубахшед. Баъди намоишгоҳ қаҳваро ман мегирам."
+        },
+        "note": {
+          "ru": "커피 살게요 — «куплю кофе» = угощаю",
+          "en": "커피 살게요 = “I’ll buy the coffee” = my treat",
+          "zh": "커피 살게요＝我请咖啡",
+          "uz": "커피 살게요 — men mehmon qilaman",
+          "tg": "커피 살게요 — ман зиёфат мекунам"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요! 그럼 토요일에 봐요.",
+        "rom": "Joayo! Geureom toyoire bwayo.",
+        "tr": {
+          "ru": "Отлично! Тогда до субботы.",
+          "en": "Great! See you on Saturday then.",
+          "zh": "好！那星期六见。",
+          "uz": "Zoʻr! Unda shanbada koʻrishamiz.",
+          "tg": "Олӣ! Пас то шанбе."
+        },
+        "note": {
+          "ru": "토요일에 봐요 — «увидимся в субботу»",
+          "en": "토요일에 봐요 = see you Saturday",
+          "zh": "토요일에 봐요＝星期六见",
+          "uz": "koʻrishguncha",
+          "tg": "то дидор"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "언제 밥 한번 먹어요",
+    "fact": {
+      "ru": "«Давай как-нибудь поедим вместе» — 언제 밥 한번 먹어요 — корейцы говорят при прощании очень часто. Это вежливая фраза, а не настоящее приглашение: дата не названа. Настоящее приглашение звучит конкретно: 토요일 두 시에 만날까요? Если хотите встречи всерьёз, назовите день — так делает Минджун.",
+      "en": "“Let’s grab a meal sometime” — 언제 밥 한번 먹어요 — is something Koreans say all the time when parting. It is a polite phrase rather than a real invitation: no date is given. A real invitation is specific: 토요일 두 시에 만날까요? If you really want to meet, name the day, as Minjun does.",
+      "zh": "“改天一起吃饭吧”——언제 밥 한번 먹어요——韩国人告别时常这么说。这是客气话，不是真正的邀请，因为没有说具体时间。真正的邀请会很具体：토요일 두 시에 만날까요? 想真的见面，就像民俊那样说出日子。",
+      "uz": "«Qachondir birga ovqatlanaylik» — 언제 밥 한번 먹어요 — xayrlashuvdagi odob iborasi, haqiqiy taklif emas. Haqiqiy taklifda kun aytiladi.",
+      "tg": "«Ягон вақт якҷоя хӯрок хӯрем» — 언제 밥 한번 먹어요 — ибораи хушмуомилагӣ ҳангоми хайрбод аст, на даъвати ҳақиқӣ. Дар даъвати ҳақиқӣ рӯз гуфта мешавад."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Пригласите друга. Шаблоны: 같이 {place}에 {action}러 갈까요? — 같이 영화관에 영화 보러 갈까요?, сходим в кино?; {day}이나 {day}에 만납시다 — 토요일이나 일요일에 만납시다, встретимся в субботу или воскресенье; 저도 {action} — 저도 가요, я тоже иду.",
+      "en": "Invite a friend. Patterns: 같이 {place}에 {action}러 갈까요? — 같이 영화관에 영화 보러 갈까요?, shall we go to the cinema?; {day}이나 {day}에 만납시다 — 토요일이나 일요일에 만납시다, let’s meet on Saturday or Sunday; 저도 {action} — 저도 가요, I’m going too.",
+      "zh": "邀请朋友。句型：같이 {place}에 {action}러 갈까요? —— 같이 영화관에 영화 보러 갈까요?，一起去看电影吗？；{day}이나 {day}에 만납시다 —— 토요일이나 일요일에 만납시다，星期六或星期天见吧；저도 {action} —— 저도 가요，我也去。",
+      "uz": "Doʻstni taklif qiling. Andozalar: 같이 {place}에 {action}러 갈까요? — 같이 영화관에 영화 보러 갈까요?; {day}이나 {day}에 만납시다; 저도 가요.",
+      "tg": "Дӯстро даъват кунед. Қолибҳо: 같이 {place}에 {action}러 갈까요? — 같이 영화관에 영화 보러 갈까요?; {day}이나 {day}에 만납시다; 저도 가요."
+    },
+    "summary": [
+      {
+        "ru": "Предлагать: -(으)ㅂ시다, -(으)ㄹ까요?, 같이 -아/어요!",
+        "en": "Make suggestions: -(으)ㅂ시다, -(으)ㄹ까요?, 같이 -아/어요!",
+        "zh": "提议：-(으)ㅂ시다、-(으)ㄹ까요?、같이 -아/어요!",
+        "uz": "Taklif: -(으)ㅂ시다, -(으)ㄹ까요?",
+        "tg": "Пешниҳод: -(으)ㅂ시다, -(으)ㄹ까요?"
+      },
+      {
+        "ru": "Говорить о цели: 영화 보러 가요, 밥 먹으러 와요",
+        "en": "Say why you go: 영화 보러 가요, 밥 먹으러 와요",
+        "zh": "说目的：영화 보러 가요、밥 먹으러 와요",
+        "uz": "Maqsad: 영화 보러 가요",
+        "tg": "Мақсад: 영화 보러 가요"
+      },
+      {
+        "ru": "Выбирать: 토요일이나 일요일, 커피나 차",
+        "en": "Give choices: 토요일이나 일요일, 커피나 차",
+        "zh": "给出选择：토요일이나 일요일、커피나 차",
+        "uz": "Tanlov: 커피나 차",
+        "tg": "Интихоб: 커피나 차"
+      },
+      {
+        "ru": "«Тоже» и «только»: 저도, 주말에만",
+        "en": "“Too” and “only”: 저도, 주말에만",
+        "zh": "“也”和“只”：저도、주말에만",
+        "uz": "«ham» va «faqat»: 저도, 주말에만",
+        "tg": "«ҳам» ва «танҳо»: 저도, 주말에만"
+      }
+    ]
+  }
+}
