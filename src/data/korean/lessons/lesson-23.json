@@ -1,0 +1,1339 @@
+{
+  "id": "lesson-23",
+  "slug": "lesson-23",
+  "number": 23,
+  "status": "ready",
+  "track": "learn",
+  "hz": "은행",
+  "title": {
+    "ru": "Урок 23. Банк, почта, услуги",
+    "en": "Lesson 23. Bank, post office, services",
+    "zh": "第23课 · 银行、邮局和服务",
+    "uz": "23-dars. Bank, pochta, xizmatlar",
+    "tg": "Дарси 23. Бонк, почта, хизматҳо"
+  },
+  "subtitle": {
+    "ru": "Открыть счёт, обменять деньги и отправить посылку: вежливо начать разговор, попросить «не могли бы вы» и узнать, что нужно. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Open an account, change money and send a parcel: start politely, ask “could you…” and find out what you need. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "开户、换钱、寄包裹：礼貌地开口，说“能不能请您……”，问清楚需要什么。20个单词、4个语法、课文和对话。",
+    "uz": "Hisob ochish, pul almashtirish, posilka yuborish: xushmuomala soʻrash. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Кушодани ҳисоб, иваз кардани пул, фиристодани баста: боодобона пурсидан. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 22",
+      "en": "Review of lesson 22",
+      "zh": "复习第22课",
+      "uz": "22-darsni takrorlash",
+      "tg": "Такрори дарси 22"
+    },
+    "gram": {
+      "ru": "Грамматика: -는데요, -아/어 주시겠어요?, -(으)려면, 필요해요",
+      "en": "Grammar: -는데요, -아/어 주시겠어요?, -(으)려면, 필요해요",
+      "zh": "语法：-는데요、-아/어 주시겠어요?、-(으)려면、필요해요",
+      "uz": "Grammatika: -는데요, -아/어 주시겠어요?, -(으)려면, 필요해요",
+      "tg": "Грамматика: -는데요, -아/어 주시겠어요?, -(으)려면, 필요해요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 22: «до», «после», «сделав» и «собираюсь».",
+      "en": "Recall lesson 22: “before”, “after”, “having done” and “I’m planning to”.",
+      "zh": "复习第22课：“之前”“之后”“做完”和“打算”。",
+      "uz": "22-darsni eslang: oldin, keyin, -고 나서, -(으)려고.",
+      "tg": "Дарси 22-ро ёд кунед: пеш, баъд, -고 나서, -(으)려고."
+    },
+    "words": {
+      "ru": "20 слов для банка и почты: счёт, сберкнижка, обмен, посылка, паспорт, бланк, подпись, комиссия, окошко и талон.",
+      "en": "20 words for the bank and post office: account, bankbook, exchange, parcel, passport, form, signature, fee, counter and queue ticket.",
+      "zh": "20个银行和邮局用词：账户、存折、换钱、包裹、护照、申请表、签名、手续费、窗口和号码牌。",
+      "uz": "Bank va pochta uchun 20 soʻz: hisob, daftarcha, almashtirish, posilka.",
+      "tg": "20 калима барои бонк ва почта: ҳисоб, дафтарча, иваз, баста."
+    },
+    "gram": {
+      "ru": "Четыре вежливых инструмента для любой стойки: мягкое начало -는데요, «не могли бы вы…», «чтобы…, нужно…» и «мне нужно».",
+      "en": "Four polite tools for any counter: the soft opener -는데요, “could you…”, “to…, you need…” and “I need”.",
+      "zh": "在任何柜台都用得上的四个礼貌工具：委婉开头 -는데요、“能不能请您……”、“要……的话，需要……”和“我需要”。",
+      "uz": "Har qanday peshtaxta uchun 4 vosita: -는데요, «…bera olasizmi», -(으)려면, 필요해요.",
+      "tg": "Чор абзор барои ҳар пештахта: -는데요, «…карда метавонед», -(으)려면, 필요해요."
+    },
+    "text": {
+      "ru": "Ли Вэй открывает счёт в банке для зарплаты. Найдите все -는데요 и -(으)려면.",
+      "en": "Li Wei opens a bank account for his wages. Find every -는데요 and -(으)려면.",
+      "zh": "李伟去银行开户领工资。找出所有的 -는데요 和 -(으)려면。",
+      "uz": "Li Vey maosh uchun bankda hisob ochadi.",
+      "tg": "Ли Вей барои маош дар бонк ҳисоб мекушояд."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья на почте: Ли Вэй отправляет маме в Пекин посылку. Сначала послушайте, потом выберите роль.",
+      "en": "The friends at the post office: Li Wei sends a parcel to his mum in Beijing. Listen first, then pick a role.",
+      "zh": "两人在邮局：李伟给北京的妈妈寄包裹。先听，再选一个角色。",
+      "uz": "Doʻstlar pochtada: Li Vey oyisiga posilka yuboradi.",
+      "tg": "Дӯстон дар почта: Ли Вей ба модараш баста мефиристад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Перед сном читаю книгу.»",
+        "en": "“I read a book before bed.”",
+        "zh": "“睡觉前我看书。”",
+        "uz": "«Uxlashdan oldin kitob oʻqiyman.»",
+        "tg": "«Пеш аз хоб китоб мехонам.»"
+      },
+      "options": [
+        "잔 전에 책을 읽어요.",
+        "자기 전에 책을 읽어요.",
+        "자기 후에 책을 읽어요."
+      ],
+      "answer": "자기 전에 책을 읽어요.",
+      "why": {
+        "ru": "«перед» → -기 전에",
+        "en": "“before” → -기 전에",
+        "zh": "“之前” → -기 전에",
+        "uz": "→ 자기 전에",
+        "tg": "→ 자기 전에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«После обеда пьём кофе.»",
+        "en": "“After lunch we drink coffee.”",
+        "zh": "“吃完午饭喝咖啡。”",
+        "uz": "«Tushlikdan keyin qahva ichamiz.»",
+        "tg": "«Баъди нисфирӯзӣ қаҳва менӯшем.»"
+      },
+      "options": [
+        "점심을 먹은 후에 커피를 마셔요.",
+        "점심을 먹은 전에 커피를 마셔요.",
+        "점심을 먹기 후에 커피를 마셔요."
+      ],
+      "answer": "점심을 먹은 후에 커피를 마셔요.",
+      "why": {
+        "ru": "«после» → -(으)ㄴ 후에",
+        "en": "“after” → -(으)ㄴ 후에",
+        "zh": "“之后” → -(으)ㄴ 후에",
+        "uz": "→ 먹은 후에",
+        "tg": "→ 먹은 후에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сначала доделаю работу, потом пойду домой.»",
+        "en": "“I’ll finish my work and then go home.”",
+        "zh": "“做完工作再回家。”",
+        "uz": "«Ishni tugatib, uyga boraman.»",
+        "tg": "«Корро тамом карда, ба хона меравам.»"
+      },
+      "options": [
+        "일을 끝내 나서 집에 갈게요.",
+        "일을 끝내고 나서 집에 갈게요.",
+        "일을 끝내기 나서 집에 갈게요."
+      ],
+      "answer": "일을 끝내고 나서 집에 갈게요.",
+      "why": {
+        "ru": "«сделав» → -고 나서",
+        "en": "“having done” → -고 나서",
+        "zh": "“做完” → -고 나서",
+        "uz": "→ 고 나서",
+        "tg": "→ 고 나서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Собираюсь сменить работу.»",
+        "en": "“I’m planning to change jobs.”",
+        "zh": "“我打算换工作。”",
+        "uz": "«Ish joyimni almashtirmoqchiman.»",
+        "tg": "«Мехоҳам ҷойи корро иваз кунам.»"
+      },
+      "options": [
+        "회사를 바꾸으려고 해요.",
+        "회사를 바꿔려고 해요.",
+        "회사를 바꾸려고 해요."
+      ],
+      "answer": "회사를 바꾸려고 해요.",
+      "why": {
+        "ru": "바꾸 — гласная → 려고 해요",
+        "en": "vowel → 려고 해요",
+        "zh": "元音 → 려고 해요",
+        "uz": "→ 려고",
+        "tg": "→ 려고"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«командировка»",
+        "en": "“business trip”",
+        "zh": "“出差”",
+        "uz": "«xizmat safari»",
+        "tg": "«сафари хизматӣ»"
+      },
+      "options": [
+        "휴가",
+        "면접",
+        "출장"
+      ],
+      "answer": "출장",
+      "why": {
+        "ru": "휴가 — отпуск, 면접 — собеседование",
+        "en": "휴가 = holiday, 면접 = interview",
+        "zh": "휴가＝休假，면접＝面试",
+        "uz": "휴가 — taʼtil",
+        "tg": "휴가 — рухсатӣ"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "우체국",
+      "rom": "ucheguk",
+      "meaning": {
+        "ru": "почта",
+        "en": "post office",
+        "zh": "邮局",
+        "uz": "pochta",
+        "tg": "почта |"
+      }
+    },
+    {
+      "ko": "통장",
+      "rom": "tongjang",
+      "meaning": {
+        "ru": "сберкнижка, банковский счёт",
+        "en": "bankbook, bank account",
+        "zh": "存折，账户",
+        "uz": "bank daftarchasi",
+        "tg": "дафтарчаи бонкӣ"
+      },
+      "note": {
+        "ru": "통장을 만들어요 — открываю счёт",
+        "en": "통장을 만들어요 = I open an account",
+        "zh": "통장을 만들어요＝开户",
+        "uz": "hisob ochaman",
+        "tg": "ҳисоб мекушоям"
+      }
+    },
+    {
+      "ko": "계좌",
+      "rom": "gyejwa",
+      "meaning": {
+        "ru": "счёт (номер счёта)",
+        "en": "account (number)",
+        "zh": "账户",
+        "uz": "hisob raqami",
+        "tg": "рақами ҳисоб"
+      },
+      "note": {
+        "ru": "계좌 번호 — номер счёта; 계좌 이체 — перевод",
+        "en": "계좌 번호 = account number; 계좌 이체 = bank transfer",
+        "zh": "계좌 번호＝账号；계좌 이체＝转账",
+        "uz": "hisob raqami",
+        "tg": "рақами ҳисоб"
+      }
+    },
+    {
+      "ko": "환전하다",
+      "rom": "hwanjeonhada",
+      "meaning": {
+        "ru": "обменивать валюту",
+        "en": "to exchange currency",
+        "zh": "换钱，兑换",
+        "uz": "valyuta almashtirmoq",
+        "tg": "асъор иваз кардан"
+      },
+      "note": {
+        "ru": "→ 환전해요",
+        "en": "→ 환전해요",
+        "zh": "→ 환전해요",
+        "uz": "→ 환전해요",
+        "tg": "→ 환전해요"
+      }
+    },
+    {
+      "ko": "돈",
+      "rom": "don",
+      "meaning": {
+        "ru": "деньги",
+        "en": "money",
+        "zh": "钱",
+        "uz": "pul",
+        "tg": "пул"
+      },
+      "note": {
+        "ru": "돈을 찾아요 — снимаю деньги",
+        "en": "돈을 찾아요 = I withdraw money",
+        "zh": "돈을 찾아요＝取钱",
+        "uz": "pul yechaman",
+        "tg": "пул мегирам"
+      }
+    },
+    {
+      "ko": "필요하다",
+      "rom": "piryohada",
+      "meaning": {
+        "ru": "быть нужным",
+        "en": "to be needed",
+        "zh": "需要",
+        "uz": "kerak boʻlmoq",
+        "tg": "лозим будан"
+      },
+      "note": {
+        "ru": "N이/가 필요해요 — нужен N",
+        "en": "N이/가 필요해요 = I need N",
+        "zh": "N이/가 필요해요＝需要N",
+        "uz": "… kerak",
+        "tg": "… лозим"
+      }
+    },
+    {
+      "ko": "소포",
+      "rom": "sopo",
+      "meaning": {
+        "ru": "посылка",
+        "en": "parcel",
+        "zh": "包裹",
+        "uz": "posilka",
+        "tg": "баста"
+      },
+      "note": {
+        "ru": "소포를 보내요",
+        "en": "소포를 보내요 = I send a parcel",
+        "zh": "소포를 보내요＝寄包裹",
+        "uz": "posilka yuboraman",
+        "tg": "баста мефиристам"
+      }
+    },
+    {
+      "ko": "부치다",
+      "rom": "buchida",
+      "meaning": {
+        "ru": "отправлять (по почте)",
+        "en": "to post, mail",
+        "zh": "寄",
+        "uz": "joʻnatmoq",
+        "tg": "фиристодан"
+      },
+      "note": {
+        "ru": "→ 부쳐요",
+        "en": "→ 부쳐요",
+        "zh": "→ 부쳐요",
+        "uz": "→ 부쳐요",
+        "tg": "→ 부쳐요"
+      }
+    },
+    {
+      "ko": "신청하다",
+      "rom": "sincheonghada",
+      "meaning": {
+        "ru": "подавать заявку, оформлять",
+        "en": "to apply (for)",
+        "zh": "申请",
+        "uz": "ariza bermoq",
+        "tg": "дархост додан"
+      },
+      "note": {
+        "ru": "→ 신청해요; 카드를 신청해요",
+        "en": "→ 신청해요; 카드를 신청해요 = I apply for a card",
+        "zh": "→ 신청해요；카드를 신청해요＝申请卡",
+        "uz": "→ 신청해요",
+        "tg": "→ 신청해요"
+      }
+    },
+    {
+      "ko": "신청서",
+      "rom": "sincheongseo",
+      "meaning": {
+        "ru": "заявление, бланк",
+        "en": "application form",
+        "zh": "申请表",
+        "uz": "ariza blankasi",
+        "tg": "бланки ариза"
+      },
+      "note": {
+        "ru": "신청서를 써요 — заполняю бланк",
+        "en": "신청서를 써요 = I fill in the form",
+        "zh": "신청서를 써요＝填申请表",
+        "uz": "ariza toʻldiraman",
+        "tg": "бланк пур мекунам"
+      }
+    },
+    {
+      "ko": "여권",
+      "rom": "yeogwon",
+      "meaning": {
+        "ru": "паспорт (заграничный)",
+        "en": "passport",
+        "zh": "护照",
+        "uz": "pasport",
+        "tg": "шиноснома"
+      },
+      "note": {
+        "ru": "여권을 보여 주세요 — покажите паспорт",
+        "en": "여권을 보여 주세요 = please show your passport",
+        "zh": "여권을 보여 주세요＝请出示护照",
+        "uz": "pasportni koʻrsating",
+        "tg": "шиносномаро нишон диҳед"
+      }
+    },
+    {
+      "ko": "외국인",
+      "rom": "oegugin",
+      "meaning": {
+        "ru": "иностранец",
+        "en": "foreigner",
+        "zh": "外国人",
+        "uz": "chet ellik",
+        "tg": "хориҷӣ"
+      },
+      "note": {
+        "ru": "외국인 등록증 — карта иностранца (ID)",
+        "en": "외국인 등록증 = residence card",
+        "zh": "외국인 등록증＝外国人登录证",
+        "uz": "chet ellik kartasi",
+        "tg": "корти хориҷӣ"
+      }
+    },
+    {
+      "ko": "서명",
+      "rom": "seomyeong",
+      "meaning": {
+        "ru": "подпись",
+        "en": "signature",
+        "zh": "签名",
+        "uz": "imzo",
+        "tg": "имзо"
+      },
+      "note": {
+        "ru": "여기에 서명해 주세요 — распишитесь здесь",
+        "en": "여기에 서명해 주세요 = please sign here",
+        "zh": "여기에 서명해 주세요＝请在这里签名",
+        "uz": "shu yerga imzo qoʻying",
+        "tg": "ин ҷо имзо кунед"
+      }
+    },
+    {
+      "ko": "수수료",
+      "rom": "susuryo",
+      "meaning": {
+        "ru": "комиссия, сбор",
+        "en": "fee, commission",
+        "zh": "手续费",
+        "uz": "komissiya",
+        "tg": "комиссия"
+      },
+      "note": {
+        "ru": "수수료가 있어요? — есть комиссия?",
+        "en": "수수료가 있어요? = is there a fee?",
+        "zh": "수수료가 있어요?＝有手续费吗？",
+        "uz": "komissiya bormi?",
+        "tg": "комиссия ҳаст?"
+      }
+    },
+    {
+      "ko": "창구",
+      "rom": "changgu",
+      "meaning": {
+        "ru": "окошко (кассы)",
+        "en": "counter, window",
+        "zh": "窗口",
+        "uz": "kassa darchasi",
+        "tg": "тирезаи касса"
+      },
+      "note": {
+        "ru": "3번 창구로 오세요 — подойдите к окну № 3",
+        "en": "3번 창구로 오세요 = please come to counter 3",
+        "zh": "3번 창구로 오세요＝请到3号窗口",
+        "uz": "3-darchaga keling",
+        "tg": "ба тирезаи 3 биёед"
+      }
+    },
+    {
+      "ko": "번호표",
+      "rom": "beonhopyo",
+      "meaning": {
+        "ru": "талон с номером очереди",
+        "en": "queue ticket",
+        "zh": "号码牌",
+        "uz": "navbat raqami",
+        "tg": "рақами навбат"
+      },
+      "note": {
+        "ru": "번호표를 뽑아요 — беру талон",
+        "en": "번호표를 뽑아요 = I take a queue ticket",
+        "zh": "번호표를 뽑아요＝取号",
+        "uz": "raqam olaman",
+        "tg": "рақам мегирам"
+      }
+    },
+    {
+      "ko": "비밀번호",
+      "rom": "bimilbeonho",
+      "meaning": {
+        "ru": "пароль, ПИН-код",
+        "en": "password, PIN",
+        "zh": "密码",
+        "uz": "parol",
+        "tg": "рамз"
+      },
+      "note": {
+        "ru": "비밀 «секрет» + 번호 «номер»",
+        "en": "비밀 “secret” + 번호 “number”",
+        "zh": "비밀“秘密”＋번호“号码”",
+        "uz": "maxfiy raqam",
+        "tg": "рақами махфӣ"
+      }
+    },
+    {
+      "ko": "찾다",
+      "rom": "chatda",
+      "meaning": {
+        "ru": "искать, находить; снимать (деньги)",
+        "en": "to look for, find; withdraw (money)",
+        "zh": "找；取（钱）",
+        "uz": "qidirmoq; yechmoq (pul)",
+        "tg": "ҷустан; гирифтан (пул)"
+      },
+      "note": {
+        "ru": "→ 찾아요",
+        "en": "→ 찾아요",
+        "zh": "→ 찾아요",
+        "uz": "→ 찾아요",
+        "tg": "→ 찾아요"
+      }
+    },
+    {
+      "ko": "넣다",
+      "rom": "neota",
+      "meaning": {
+        "ru": "класть; вносить (деньги)",
+        "en": "to put in; deposit",
+        "zh": "放进；存（钱）",
+        "uz": "solmoq; qoʻymoq (pul)",
+        "tg": "гузоштан (пул)"
+      },
+      "note": {
+        "ru": "→ 넣어요 [너어요]",
+        "en": "→ 넣어요 [너어요]",
+        "zh": "→ 넣어요 [너어요]",
+        "uz": "→ 넣어요",
+        "tg": "→ 넣어요"
+      }
+    },
+    {
+      "ko": "주소",
+      "rom": "juso",
+      "meaning": {
+        "ru": "адрес",
+        "en": "address",
+        "zh": "地址",
+        "uz": "manzil",
+        "tg": "суроға"
+      },
+      "note": {
+        "ru": "주소를 써 주세요 — напишите адрес",
+        "en": "주소를 써 주세요 = please write the address",
+        "zh": "주소를 써 주세요＝请写地址",
+        "uz": "manzilni yozing",
+        "tg": "суроғаро нависед"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -는데요 / -(으)ㄴ데요 — «я вот по какому делу…»",
+          "en": "1. -는데요 / -(으)ㄴ데요 — “I’d like to…, you see”",
+          "zh": "1. -는데요／-(으)ㄴ데요 —— “我想……（委婉开头）”",
+          "uz": "1. -는데요 — yumshoq boshlash",
+          "tg": "1. -는데요 — оғози мулоим"
+        },
+        "body": {
+          "ru": "Корейцы редко говорят в лоб «Хочу открыть счёт». Они дают фон и ждут реакции: 통장을 만들고 싶은데요… — «я хотел бы открыть счёт…» (и что вы скажете?). Глагол + 는데요: 소포를 보내려고 하는데요; прилагательное + (으)ㄴ데요: 좀 비싼데요; 있다 / 없다 + 는데요: 여권이 없는데요. Прошедшее: 왔는데요. Так звучит мягко и вежливо, особенно у стойки, по телефону и когда что-то не так.",
+          "en": "Koreans rarely say bluntly “I want to open an account”. They set the scene and wait for a reaction: 통장을 만들고 싶은데요… = “I’d like to open an account…” (what do you say?). Verb + 는데요: 소포를 보내려고 하는데요; adjective + (으)ㄴ데요: 좀 비싼데요; 있다 / 없다 + 는데요: 여권이 없는데요. Past: 왔는데요. It sounds soft and polite — perfect at a counter, on the phone and when something is wrong.",
+          "zh": "韩国人很少直接说“我要开户”，而是先说背景，等对方反应：통장을 만들고 싶은데요……＝“我想开个户……”（您看呢？）。动词 + 는데요：소포를 보내려고 하는데요；形容词 + (으)ㄴ데요：좀 비싼데요；있다／없다 + 는데요：여권이 없는데요。过去时：왔는데요。听起来委婉礼貌，在柜台、打电话、遇到问题时特别好用。",
+          "uz": "Toʻgʻridan-toʻgʻri emas, fon bilan: 통장을 만들고 싶은데요… Fe’l + 는데요, sifat + (으)ㄴ데요.",
+          "tg": "На рост, балки бо замина: 통장을 만들고 싶은데요… Феъл + 는데요, сифат + (으)ㄴ데요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어 주시겠어요? — «не могли бы вы…»",
+          "en": "2. -아/어 주시겠어요? — “could you please…?”",
+          "zh": "2. -아/어 주시겠어요? —— “能不能请您……？”",
+          "uz": "2. -아/어 주시겠어요? — «…bera olasizmi?»",
+          "tg": "2. -아/어 주시겠어요? — «… карда метавонед?»"
+        },
+        "body": {
+          "ru": "Самая вежливая просьба из -아/어 주세요 (урок 8): -아/어 주시겠어요? Дословно «не соизволите ли сделать для меня». 다시 한번 말해 주시겠어요? — не могли бы вы повторить?; 천천히 설명해 주시겠어요?; 여기에 써 주시겠어요? Говорят с сотрудниками банка, врачами, старшими. Между друзьями достаточно -아/어 줄래요? или -아/어 주세요.",
+          "en": "The most polite version of -아/어 주세요 (lesson 8): -아/어 주시겠어요? Literally “would you kindly do it for me?”. 다시 한번 말해 주시겠어요? = could you say that again?; 천천히 설명해 주시겠어요?; 여기에 써 주시겠어요? Use it with bank staff, doctors and older people. Among friends -아/어 줄래요? or -아/어 주세요 is enough.",
+          "zh": "-아/어 주세요（第8课）最客气的说法是 -아/어 주시겠어요?，字面意思是“您能为我做……吗？”。다시 한번 말해 주시겠어요?＝能再说一遍吗？；천천히 설명해 주시겠어요?；여기에 써 주시겠어요? 用于银行职员、医生、长辈。朋友之间说 -아/어 줄래요? 或 -아/어 주세요 就够了。",
+          "uz": "-아/어 주세요ning eng hurmatli shakli: 다시 말해 주시겠어요?",
+          "tg": "Шакли боэҳтиромтарини -아/어 주세요: 다시 말해 주시겠어요?"
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -(으)려면 — «чтобы…, (нужно)»",
+          "en": "3. -(으)려면 — “to…, (you need)”",
+          "zh": "3. -(으)려면 —— “要……的话”",
+          "uz": "3. -(으)려면 — «…ish uchun»",
+          "tg": "3. -(으)려면 — «барои…»"
+        },
+        "body": {
+          "ru": "Это -(으)려고 (намерение, урок 22) + -(으)면 (если): «если собираетесь…». Основа на гласную или ㄹ + 려면, на согласную + 으려면: 통장을 만들려면 여권이 필요해요 — чтобы открыть счёт, нужен паспорт; 시청에 가려면 어떻게 가야 해요? — как доехать до мэрии?; 돈을 찾으려면 비밀번호를 누르세요. Вторая часть обычно говорит, что нужно или что сделать.",
+          "en": "It’s -(으)려고 (intention, lesson 22) + -(으)면 (if): “if you intend to…”. Stem ending in a vowel or ㄹ + 려면, in a consonant + 으려면: 통장을 만들려면 여권이 필요해요 = to open an account you need a passport; 시청에 가려면 어떻게 가야 해요? = how do I get to City Hall?; 돈을 찾으려면 비밀번호를 누르세요. The second part usually says what’s needed or what to do.",
+          "zh": "这是 -(으)려고（打算，第22课）+ -(으)면（如果）：“如果打算……的话”。元音或 ㄹ 结尾的词干 + 려면，辅音结尾 + 으려면：통장을 만들려면 여권이 필요해요＝开户需要护照；시청에 가려면 어떻게 가야 해요?＝去市政厅怎么走？；돈을 찾으려면 비밀번호를 누르세요。后半句通常说需要什么或要做什么。",
+          "uz": "-(으)려고 + -(으)면: 만들려면 여권이 필요해요.",
+          "tg": "-(으)려고 + -(으)면: 만들려면 여권이 필요해요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. N이/가 필요해요 — «нужен»",
+          "en": "4. N이/가 필요해요 — “I need”",
+          "zh": "4. N이/가 필요해요 —— “需要”",
+          "uz": "4. N이/가 필요해요 — «kerak»",
+          "tg": "4. N이/가 필요해요 — «лозим»"
+        },
+        "body": {
+          "ru": "То, что нужно, получает 이/가 (а не 을/를!): 여권이 필요해요 — нужен паспорт; 시간이 필요해요 — нужно время. Спросить: 뭐가 필요해요? — что нужно? Не нужно — 필요 없어요. С глаголом «нужно сделать» — это -아/어야 해요 из урока 19: 서명해야 해요.",
+          "en": "What you need takes 이/가 (not 을/를!): 여권이 필요해요 = I need a passport; 시간이 필요해요 = I need time. To ask: 뭐가 필요해요? = what do I need? Not needed — 필요 없어요. For “need to do” use -아/어야 해요 from lesson 19: 서명해야 해요.",
+          "zh": "需要的东西用 이/가（不是 을/를！）：여권이 필요해요＝需要护照；시간이 필요해요＝需要时间。问：뭐가 필요해요?＝需要什么？不需要：필요 없어요。“需要做……”用第19课的 -아/어야 해요：서명해야 해요。",
+          "uz": "Kerakli narsa + 이/가: 여권이 필요해요. Kerak emas — 필요 없어요.",
+          "tg": "Чизи лозим + 이/가: 여권이 필요해요. Лозим нест — 필요 없어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-는데요",
+          "examples": "보내려고 하는데요 · 여권이 없는데요",
+          "label": {
+            "ru": "глагол, 있다 / 없다",
+            "en": "verb, 있다 / 없다",
+            "zh": "动词、있다／없다",
+            "uz": "fe’l, 있다 / 없다",
+            "tg": "феъл, 있다 / 없다"
+          }
+        },
+        {
+          "form": "A-(으)ㄴ데요",
+          "examples": "비싼데요 · 좋은데요 · 작은데요",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        },
+        {
+          "form": "V-고 싶은데요",
+          "examples": "통장을 만들고 싶은데요",
+          "label": {
+            "ru": "хочу (мягко)",
+            "en": "I’d like (softly)",
+            "zh": "我想（委婉）",
+            "uz": "xohlayman (yumshoq)",
+            "tg": "мехоҳам (мулоим)"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-아/어 주세요",
+          "examples": "써 주세요 · 바꿔 주세요",
+          "label": {
+            "ru": "вежливо",
+            "en": "polite",
+            "zh": "客气",
+            "uz": "hurmat bilan",
+            "tg": "боэҳтиром"
+          }
+        },
+        {
+          "form": "V-아/어 주시겠어요?",
+          "examples": "말해 주시겠어요? · 기다려 주시겠어요?",
+          "label": {
+            "ru": "очень вежливо",
+            "en": "very polite",
+            "zh": "非常客气",
+            "uz": "juda hurmat bilan",
+            "tg": "хеле боэҳтиром"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-려면",
+          "examples": "가려면 · 보내려면 · 만들려면",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "V-으려면",
+          "examples": "찾으려면 · 받으려면",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N이/가 필요해요",
+          "examples": "여권이 필요해요 · 돈이 필요해요",
+          "label": {
+            "ru": "нужно",
+            "en": "need",
+            "zh": "需要",
+            "uz": "kerak",
+            "tg": "лозим"
+          }
+        },
+        {
+          "form": "N은/는 필요 없어요",
+          "examples": "도장은 필요 없어요",
+          "label": {
+            "ru": "не нужно",
+            "en": "not needed",
+            "zh": "不需要",
+            "uz": "kerak emas",
+            "tg": "лозим нест"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "저기요, 소포를 보내려고 하는데요.",
+        "rom": "Jeogiyo, soporeul bonaeryeogo haneundeyo.",
+        "tr": {
+          "ru": "Извините, я хотел бы отправить посылку.",
+          "en": "Excuse me, I’d like to send a parcel.",
+          "zh": "您好，我想寄个包裹。",
+          "uz": "Kechirasiz, posilka yubormoqchi edim.",
+          "tg": "Бубахшед, мехостам баста фиристам."
+        },
+        "note": {
+          "ru": "저기요 — «извините» (чтобы привлечь внимание)",
+          "en": "저기요 = “excuse me” (to get attention)",
+          "zh": "저기요＝“打扰一下”（引起注意）",
+          "uz": "kechirasiz",
+          "tg": "бубахшед"
+        }
+      },
+      {
+        "ko": "죄송하지만 다시 한번 말해 주시겠어요?",
+        "rom": "Joesonghajiman dasi hanbeon malhae jusigesseoyo?",
+        "tr": {
+          "ru": "Простите, не могли бы вы повторить?",
+          "en": "Sorry, could you say that again?",
+          "zh": "不好意思，能再说一遍吗？",
+          "uz": "Kechirasiz, yana bir marta ayta olasizmi?",
+          "tg": "Бубахшед, боз як бор гуфта метавонед?"
+        }
+      },
+      {
+        "ko": "통장을 만들려면 뭐가 필요해요?",
+        "rom": "Tongjangeul mandeullyeomyeon mwoga piryohaeyo?",
+        "tr": {
+          "ru": "Что нужно, чтобы открыть счёт?",
+          "en": "What do I need to open an account?",
+          "zh": "开户需要什么？",
+          "uz": "Hisob ochish uchun nima kerak?",
+          "tg": "Барои кушодани ҳисоб чӣ лозим?"
+        }
+      },
+      {
+        "ko": "여권하고 외국인 등록증이 필요해요.",
+        "rom": "Yeogwonhago oegugin deungrokjeungi piryohaeyo.",
+        "tr": {
+          "ru": "Нужны паспорт и карта иностранца.",
+          "en": "You need your passport and residence card.",
+          "zh": "需要护照和外国人登录证。",
+          "uz": "Pasport va chet ellik kartasi kerak.",
+          "tg": "Шиноснома ва корти хориҷӣ лозим."
+        }
+      },
+      {
+        "ko": "달러를 원으로 환전하고 싶은데요.",
+        "rom": "Dalleoreul woneuro hwanjeonhago sipeundeyo.",
+        "tr": {
+          "ru": "Я бы хотел поменять доллары на воны.",
+          "en": "I’d like to change dollars into won.",
+          "zh": "我想把美元换成韩元。",
+          "uz": "Dollarni vonga almashtirmoqchi edim.",
+          "tg": "Мехостам долларро ба вон иваз кунам."
+        },
+        "note": {
+          "ru": "달러 — доллар",
+          "en": "달러 = dollar",
+          "zh": "달러＝美元",
+          "uz": "dollar",
+          "tg": "доллар"
+        }
+      },
+      {
+        "ko": "여기에 이름을 쓰고 서명해 주시겠어요?",
+        "rom": "Yeogie ireumeul sseugo seomyeonghae jusigesseoyo?",
+        "tr": {
+          "ru": "Не могли бы вы написать здесь имя и расписаться?",
+          "en": "Could you write your name and sign here?",
+          "zh": "请在这里写上名字并签名，好吗？",
+          "uz": "Shu yerga ism yozib, imzo qoʻya olasizmi?",
+          "tg": "Дар ин ҷо ном навишта, имзо карда метавонед?"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "은행 직원: 어떻게 오셨어요? 리웨이: 통장을 __.",
+        "options": [
+          "만들고 싶은데요",
+          "만들고 싶는데요"
+        ],
+        "answer": "만들고 싶은데요",
+        "why": {
+          "ru": "싶다 ведёт себя как прилагательное → 싶은데요",
+          "en": "싶다 behaves like an adjective → 싶은데요",
+          "zh": "싶다 按形容词变化 → 싶은데요",
+          "uz": "싶다 → 싶은데요",
+          "tg": "싶다 → 싶은데요"
+        }
+      },
+      {
+        "question": "이 가방은 좀 __. 더 싼 거 있어요?",
+        "options": [
+          "비싼데요",
+          "비싸는데요"
+        ],
+        "answer": "비싼데요",
+        "why": {
+          "ru": "прилагательное → (으)ㄴ데요",
+          "en": "adjective → (으)ㄴ데요",
+          "zh": "形容词 → (으)ㄴ데요",
+          "uz": "sifat → ㄴ데요",
+          "tg": "сифат → ㄴ데요"
+        }
+      },
+      {
+        "question": "죄송해요. 지금 여권이 __.",
+        "options": [
+          "없는데요",
+          "없은데요"
+        ],
+        "answer": "없는데요",
+        "why": {
+          "ru": "없다 → 는데요",
+          "en": "없다 → 는데요",
+          "zh": "없다 → 는데요",
+          "uz": "→ 는데요",
+          "tg": "→ 는데요"
+        }
+      },
+      {
+        "question": "잘 못 들었어요. 천천히 __?",
+        "options": [
+          "말해 주시겠어요",
+          "말하 주시겠어요"
+        ],
+        "answer": "말해 주시겠어요",
+        "why": {
+          "ru": "очень вежливая просьба → -아/어 주시겠어요?",
+          "en": "very polite request → -아/어 주시겠어요?",
+          "zh": "非常客气的请求 → -아/어 주시겠어요?",
+          "uz": "→ 주시겠어요?",
+          "tg": "→ 주시겠어요?"
+        }
+      },
+      {
+        "question": "공항에 __ 몇 번 버스를 타야 해요?",
+        "options": [
+          "가려면",
+          "가으려면"
+        ],
+        "answer": "가려면",
+        "why": {
+          "ru": "가 — гласная → 려면",
+          "en": "vowel → 려면",
+          "zh": "元音 → 려면",
+          "uz": "→ 가려면",
+          "tg": "→ 가려면"
+        }
+      },
+      {
+        "question": "돈을 __ 비밀번호를 누르세요.",
+        "options": [
+          "찾으려면",
+          "찾려면"
+        ],
+        "answer": "찾으려면",
+        "why": {
+          "ru": "찾 — согласная → 으려면",
+          "en": "consonant → 으려면",
+          "zh": "有收音 → 으려면",
+          "uz": "→ 찾으려면",
+          "tg": "→ 찾으려면"
+        }
+      },
+      {
+        "question": "이 서류에는 서명__ 필요해요.",
+        "options": [
+          "을",
+          "이"
+        ],
+        "answer": "이",
+        "why": {
+          "ru": "что нужно → 이/가",
+          "en": "what is needed → 이/가",
+          "zh": "需要的东西 → 이/가",
+          "uz": "→ 이",
+          "tg": "→ 이"
+        }
+      },
+      {
+        "question": "도장은 __. 서명하면 돼요.",
+        "options": [
+          "필요 없어요",
+          "필요해요"
+        ],
+        "answer": "필요 없어요",
+        "why": {
+          "ru": "«не нужно» → 필요 없어요",
+          "en": "“not needed” → 필요 없어요",
+          "zh": "“不需要” → 필요 없어요",
+          "uz": "→ 필요 없어요",
+          "tg": "→ 필요 없어요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "카페 아르바이트를 시작해서 월급을 받으려면 통장이 필요해요.",
+      "rom": "Kape areubaiteureul sijakaeseo wolgeubeul badeuryeomyeon tongjangi piryohaeyo.",
+      "tr": {
+        "ru": "Я начал подрабатывать в кафе, и чтобы получать зарплату, нужен счёт.",
+        "en": "I’ve started working at the café, and to get paid I need a bank account.",
+        "zh": "我开始在咖啡店打工了，要领工资就得有银行账户。",
+        "uz": "Kafeda ishlay boshladim, maosh olish uchun hisob kerak.",
+        "tg": "Дар қаҳвахона кор сар кардам, барои маош ҳисоб лозим."
+      }
+    },
+    {
+      "ko": "그래서 오늘 학교 근처 은행에 갔어요.",
+      "rom": "Geuraeseo oneul hakgyo geuncheo eunhaenge gasseoyo.",
+      "tr": {
+        "ru": "Поэтому сегодня пошёл в банк возле школы.",
+        "en": "So today I went to the bank near my school.",
+        "zh": "所以今天去了学校附近的银行。",
+        "uz": "Shuning uchun bugun maktab yonidagi bankka bordim.",
+        "tg": "Барои ҳамин имрӯз ба бонки назди мактаб рафтам."
+      }
+    },
+    {
+      "ko": "먼저 번호표를 뽑고 십 분쯤 기다렸어요.",
+      "rom": "Meonjeo beonhopyoreul ppopgo sip bunjjeum gidaryeosseoyo.",
+      "tr": {
+        "ru": "Сначала взял талон и подождал минут десять.",
+        "en": "First I took a queue ticket and waited about ten minutes.",
+        "zh": "先取了号，等了大约十分钟。",
+        "uz": "Avval raqam olib, oʻn daqiqacha kutdim.",
+        "tg": "Аввал рақам гирифта, даҳ дақиқа интизор шудам."
+      },
+      "note": {
+        "ru": "먼저 — сначала; 쯤 — примерно (урок 31)",
+        "en": "먼저 = first; 쯤 = about (lesson 31)",
+        "zh": "먼저＝先；쯤＝大约（第31课）",
+        "uz": "avval; taxminan",
+        "tg": "аввал; тақрибан"
+      }
+    },
+    {
+      "ko": "직원한테 \"통장을 만들고 싶은데요.\"라고 말했어요.",
+      "rom": "Jigwonhante \"tongjangeul mandeulgo sipeundeyo.\"rago malhaesseoyo.",
+      "tr": {
+        "ru": "Сказал сотруднице: «Я хотел бы открыть счёт».",
+        "en": "I told the clerk, “I’d like to open an account.”",
+        "zh": "我对职员说：“我想开个户。”",
+        "uz": "Xodimga «Hisob ochmoqchi edim» dedim.",
+        "tg": "Ба корманд гуфтам: «Мехостам ҳисоб кушоям»."
+      }
+    },
+    {
+      "ko": "직원은 여권하고 외국인 등록증이 필요하다고 했어요.",
+      "rom": "Jigwoneun yeogwonhago oegugin deungrokjeungi piryohadago haesseoyo.",
+      "tr": {
+        "ru": "Она сказала, что нужны паспорт и карта иностранца.",
+        "en": "She said I needed my passport and residence card.",
+        "zh": "职员说需要护照和外国人登录证。",
+        "uz": "U pasport va chet ellik kartasi kerakligini aytdi.",
+        "tg": "Ӯ гуфт, ки шиноснома ва корти хориҷӣ лозим."
+      },
+      "note": {
+        "ru": "-다고 했어요 — «сказал, что…» (урок 47)",
+        "en": "-다고 했어요 = “said that…” (lesson 47)",
+        "zh": "-다고 했어요＝“说……”（第47课）",
+        "uz": "…dedi",
+        "tg": "гуфт, ки…"
+      }
+    },
+    {
+      "ko": "신청서를 쓰고 비밀번호를 두 번 눌렀어요.",
+      "rom": "Sincheongseoreul sseugo bimilbeonhoreul du beon nulleosseoyo.",
+      "tr": {
+        "ru": "Заполнил бланк и дважды ввёл ПИН-код.",
+        "en": "I filled in the form and entered my PIN twice.",
+        "zh": "填了申请表，输了两遍密码。",
+        "uz": "Arizani toʻldirib, parolni ikki marta kiritdim.",
+        "tg": "Бланкро пур карда, рамзро ду бор ворид кардам."
+      },
+      "note": {
+        "ru": "누르다 — нажимать (르: 눌러요)",
+        "en": "누르다 = to press (르: 눌러요)",
+        "zh": "누르다＝按（르：눌러요）",
+        "uz": "bosmoq",
+        "tg": "пахш кардан"
+      }
+    },
+    {
+      "ko": "말이 빨라서 \"천천히 말해 주시겠어요?\"라고 부탁했어요.",
+      "rom": "Mari ppallaseo \"cheoncheonhi malhae jusigesseoyo?\"rago butakaesseoyo.",
+      "tr": {
+        "ru": "Говорили быстро, поэтому я попросил: «Не могли бы вы говорить медленнее?»",
+        "en": "She spoke fast, so I asked, “Could you speak more slowly?”",
+        "zh": "她说得很快，我就请她：“能说慢一点吗？”",
+        "uz": "Tez gapirdi, «Sekinroq gapira olasizmi?» deb soʻradim.",
+        "tg": "Тез гап зад, ман хоҳиш кардам: «Оҳистатар гуфта метавонед?»"
+      },
+      "note": {
+        "ru": "부탁하다 — просить",
+        "en": "부탁하다 = to ask a favour",
+        "zh": "부탁하다＝拜托",
+        "uz": "iltimos qilmoq",
+        "tg": "хоҳиш кардан"
+      }
+    },
+    {
+      "ko": "이십 분 후에 새 통장하고 카드를 받았어요!",
+      "rom": "Isip bun hue sae tongjanghago kadeureul badasseoyo!",
+      "tr": {
+        "ru": "Через двадцать минут получил новую сберкнижку и карту!",
+        "en": "Twenty minutes later I got my new bankbook and card!",
+        "zh": "二十分钟后拿到了新存折和银行卡！",
+        "uz": "Yigirma daqiqadan keyin yangi daftarcha va karta oldim!",
+        "tg": "Баъди бист дақиқа дафтарча ва корти нав гирифтам!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 소포를 보내려면 어디로 가야 해요?",
+        "rom": "Minjun ssi, soporeul bonaeryeomyeon eodiro gaya haeyo?",
+        "tr": {
+          "ru": "Минджун, куда идти, чтобы отправить посылку?",
+          "en": "Minjun, where do I go to send a parcel?",
+          "zh": "民俊，寄包裹要去哪儿？",
+          "uz": "Minjun, posilka yuborish uchun qayerga borish kerak?",
+          "tg": "Минҷун, барои фиристодани баста ба куҷо равам?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "우체국이요. 제가 같이 가 줄게요. 무엇을 보내려고 해요?",
+        "rom": "Uchegugiyo. Jega gachi ga julgeyo. Mueoseul bonaeryeogo haeyo?",
+        "tr": {
+          "ru": "На почту. Я схожу с вами. А что хотите отправить?",
+          "en": "To the post office. I’ll come with you. What are you sending?",
+          "zh": "去邮局。我陪你去。你要寄什么？",
+          "uz": "Pochtaga. Birga boraman. Nima yubormoqchisiz?",
+          "tg": "Ба почта. Бо шумо меравам. Чӣ мефиристед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "엄마 생일 선물이에요. 한국 화장품하고 김이에요.",
+        "rom": "Eomma saengil seonmurieyo. Hanguk hwajangpumhago gimieyo.",
+        "tr": {
+          "ru": "Подарок маме на день рождения. Корейская косметика и сушёные водоросли.",
+          "en": "A birthday present for my mum. Korean cosmetics and laver.",
+          "zh": "给妈妈的生日礼物。韩国化妆品和海苔。",
+          "uz": "Oyimga tugʻilgan kun sovgʻasi. Koreys kosmetikasi va dengiz oʻti.",
+          "tg": "Тӯҳфаи зодрӯзи модарам. Косметикаи кореягӣ ва алафи баҳрӣ."
+        },
+        "note": {
+          "ru": "화장품 — косметика; 김 — сушёные водоросли",
+          "en": "화장품 = cosmetics; 김 = dried laver",
+          "zh": "화장품＝化妆品；김＝海苔",
+          "uz": "kosmetika; dengiz oʻti",
+          "tg": "косметика; алафи баҳрӣ"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋네요. 중국에 보내려면 상자에 주소를 영어로 써야 해요.",
+        "rom": "Jonneyo. Jungguke bonaeryeomyeon sangjae jusoreul yeongeoro sseoya haeyo.",
+        "tr": {
+          "ru": "Отлично. Чтобы отправить в Китай, адрес на коробке надо написать по-английски.",
+          "en": "Nice. To send it to China, you have to write the address on the box in English.",
+          "zh": "不错。寄到中国的话，箱子上的地址要用英文写。",
+          "uz": "Yaxshi. Xitoyga yuborish uchun manzilni inglizcha yozish kerak.",
+          "tg": "Хуб. Барои фиристодан ба Чин суроғаро бояд ба англисӣ навишт."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그래요? 영어 주소는 잘 모르는데요…",
+        "rom": "A, geuraeyo? Yeongeo jusoneun jal moreuneundeyo…",
+        "tr": {
+          "ru": "А, правда? Я не очень знаю адрес по-английски…",
+          "en": "Oh, really? I don’t really know the address in English…",
+          "zh": "啊，是吗？英文地址我不太清楚……",
+          "uz": "Shundaymi? Inglizcha manzilni yaxshi bilmayman…",
+          "tg": "Ҳа? Суроғаро ба англисӣ хуб намедонам…"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "걱정하지 마세요. 중국어로 쓰고 나라 이름만 영어로 쓰면 돼요.",
+        "rom": "Geokjeonghaji maseyo. Junggukeoro sseugo nara ireumman yeongeoro sseumyeon dwaeyo.",
+        "tr": {
+          "ru": "Не волнуйтесь. Можно написать по-китайски, а только страну — по-английски.",
+          "en": "Don’t worry. You can write it in Chinese and just the country name in English.",
+          "zh": "别担心。用中文写，只要国家名用英文写就行。",
+          "uz": "Xavotir olmang. Xitoycha yozib, faqat mamlakat nomini inglizcha yozsangiz boʻladi.",
+          "tg": "Хавотир нашавед. Бо чинӣ навишта, танҳо номи кишварро ба англисӣ нависед."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저기요, 이 소포를 중국으로 보내려고 하는데요.",
+        "rom": "Jeogiyo, i soporeul Junggukeuro bonaeryeogo haneundeyo.",
+        "tr": {
+          "ru": "(сотруднику) Извините, мы хотели бы отправить эту посылку в Китай.",
+          "en": "(to the clerk) Excuse me, we’d like to send this parcel to China.",
+          "zh": "（对职员）您好，我们想把这个包裹寄到中国。",
+          "uz": "(xodimga) Kechirasiz, bu posilkani Xitoyga yubormoqchi edik.",
+          "tg": "(ба корманд) Бубахшед, мехостем ин бастаро ба Чин фиристем."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "비행기로 보내면 며칠 걸려요? 수수료는 얼마예요?",
+        "rom": "Bihaenggiro bonaemyeon myeochil geollyeoyo? Susuryoneun eolmayeyo?",
+        "tr": {
+          "ru": "Если самолётом, сколько дней идёт? И сколько стоит?",
+          "en": "How many days does it take by air? And how much is it?",
+          "zh": "航空寄的话要几天？费用多少？",
+          "uz": "Samolyotda necha kun ketadi? Narxi qancha?",
+          "tg": "Бо ҳавопаймо чанд рӯз мегирад? Нархаш чанд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "일주일쯤 걸리고 삼만 원이래요. 배로 보내면 더 싸지만 한 달 걸려요.",
+        "rom": "Iljuiljjeum geolligo samman woniraeyo. Baero bonaemyeon deo ssajiman han dal geollyeoyo.",
+        "tr": {
+          "ru": "Говорят, около недели и тридцать тысяч вон. Морем дешевле, но идёт месяц.",
+          "en": "They say it takes about a week and costs thirty thousand won. By sea it’s cheaper, but takes a month.",
+          "zh": "说要一个星期左右，三万韩元。海运更便宜，但要一个月。",
+          "uz": "Bir haftacha va oʻttiz ming von deyapti. Dengizda arzon, lekin bir oy.",
+          "tg": "Мегӯянд, як ҳафта ва сӣ ҳазор вон. Бо баҳр арзонтар, аммо як моҳ."
+        },
+        "note": {
+          "ru": "-이래요 — «говорят, что» (урок 47)",
+          "en": "-이래요 = “they say” (lesson 47)",
+          "zh": "-이래요＝“据说”（第47课）",
+          "uz": "deyapti",
+          "tg": "мегӯянд"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "엄마 생일이 다음 주니까 비행기로 보낼게요. 감사합니다!",
+        "rom": "Eomma saengiri daeum junikka bihaenggiro bonaelgeyo. Gamsahamnida!",
+        "tr": {
+          "ru": "День рождения мамы на следующей неделе, так что отправлю самолётом. Спасибо!",
+          "en": "Mum’s birthday is next week, so I’ll send it by air. Thank you!",
+          "zh": "妈妈的生日在下周，我寄航空的。谢谢！",
+          "uz": "Oyimning tugʻilgan kuni keyingi hafta, samolyotda yuboraman. Rahmat!",
+          "tg": "Зодрӯзи модарам ҳафтаи оянда, бо ҳавопаймо мефиристам. Ташаккур!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "택배",
+    "fact": {
+      "ru": "В Корее одна из самых быстрых доставок в мире — 택배. Заказали вечером — посылка у двери утром, а холодильник с продуктами привозят на рассвете («새벽 배송»). Посылки оставляют прямо у двери, и их почти никто не берёт. На почте 우체국 можно не только отправить посылку, но и открыть счёт: у неё есть свой банк.",
+      "en": "Korea has some of the fastest delivery in the world — 택배. Order in the evening and the parcel is at your door by morning; groceries even arrive before dawn (“새벽 배송”). Parcels are left right outside the door and hardly anyone takes them. At the post office (우체국) you can not only send parcels but also open an account — it has its own bank.",
+      "zh": "韩国的快递（택배）是世界上最快的之一。晚上下单，第二天早上包裹就到门口了，生鲜食品甚至凌晨就送到（“새벽 배송”）。包裹直接放在门口，几乎没人会拿走。在邮局（우체국）不仅能寄包裹，还能开户，因为邮局有自己的银行。",
+      "uz": "Koreyada yetkazib berish (택배) juda tez: kechqurun buyurtma — ertalab eshik oldida.",
+      "tg": "Дар Корея расондан (택배) хеле тез аст: бегоҳ фармоиш — субҳ дар назди дар."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Разыграйте разговор у стойки. Шаблоны: {thing}을/를 {action}고 싶은데요 — 통장을 만들고 싶은데요, хотел бы открыть счёт; {action}(으)려면 뭐가 필요해요? — 환전하려면 뭐가 필요해요?; 다시 한번 말해 주시겠어요? — не могли бы вы повторить?",
+      "en": "Act out a conversation at a counter. Patterns: {thing}을/를 {action}고 싶은데요 — 통장을 만들고 싶은데요, I’d like to open an account; {action}(으)려면 뭐가 필요해요? — 환전하려면 뭐가 필요해요?; 다시 한번 말해 주시겠어요? — could you say that again?",
+      "zh": "模拟柜台对话。句型：{thing}을/를 {action}고 싶은데요 —— 통장을 만들고 싶은데요，我想开个户；{action}(으)려면 뭐가 필요해요? —— 환전하려면 뭐가 필요해요?；다시 한번 말해 주시겠어요? —— 能再说一遍吗？",
+      "uz": "Peshtaxtadagi suhbat: 고 싶은데요; (으)려면 뭐가 필요해요?; 말해 주시겠어요?",
+      "tg": "Сӯҳбат дар пештахта: 고 싶은데요; (으)려면 뭐가 필요해요?; 말해 주시겠어요?"
+    },
+    "summary": [
+      {
+        "ru": "Мягко начать: -고 싶은데요, -(으)려고 하는데요",
+        "en": "Start softly: -고 싶은데요, -(으)려고 하는데요",
+        "zh": "委婉开头：-고 싶은데요、-(으)려고 하는데요",
+        "uz": "-고 싶은데요",
+        "tg": "-고 싶은데요"
+      },
+      {
+        "ru": "Очень вежливо попросить: -아/어 주시겠어요?",
+        "en": "Ask very politely: -아/어 주시겠어요?",
+        "zh": "非常客气地请求：-아/어 주시겠어요?",
+        "uz": "-아/어 주시겠어요?",
+        "tg": "-아/어 주시겠어요?"
+      },
+      {
+        "ru": "«Чтобы…, нужно»: -(으)려면",
+        "en": "“To…, you need”: -(으)려면",
+        "zh": "“要……的话”：-(으)려면",
+        "uz": "-(으)려면",
+        "tg": "-(으)려면"
+      },
+      {
+        "ru": "Что нужно: N이/가 필요해요 / 필요 없어요",
+        "en": "What’s needed: N이/가 필요해요 / 필요 없어요",
+        "zh": "需要什么：N이/가 필요해요／필요 없어요",
+        "uz": "필요해요",
+        "tg": "필요해요"
+      }
+    ]
+  }
+}
