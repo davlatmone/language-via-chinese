@@ -1,0 +1,1301 @@
+{
+  "id": "lesson-27",
+  "slug": "lesson-27",
+  "number": 27,
+  "status": "ready",
+  "track": "learn",
+  "hz": "선물",
+  "title": {
+    "ru": "Урок 27. Подарки",
+    "en": "Lesson 27. Gifts",
+    "zh": "第27课 · 礼物",
+    "uz": "27-dars. Sovgʻalar",
+    "tg": "Дарси 27. Тӯҳфаҳо"
+  },
+  "subtitle": {
+    "ru": "Выбрать и вручить подарок, предложить помощь и спросить о желании: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요? 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Choose and give a gift, offer help and ask what someone wants: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요? 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "挑选和送礼物、主动帮忙、询问对方意愿：주다／드리다、-아/어 주다／드리다、-아/어 드릴까요?、-(으)ㄹ래요? 20个单词、4个语法、课文和对话。",
+    "uz": "Sovgʻa tanlash va berish, yordam taklif qilish: 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요? 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Интихоб ва додани тӯҳфа, пешниҳоди кӯмак: 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요? 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 26",
+      "en": "Review of lesson 26",
+      "zh": "复习第26课",
+      "uz": "26-darsni takrorlash",
+      "tg": "Такрори дарси 26"
+    },
+    "gram": {
+      "ru": "Грамматика: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요?",
+      "en": "Grammar: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요?",
+      "zh": "语法：주다 / 드리다、-아/어 주다 / 드리다、-아/어 드릴까요?、-(으)ㄹ래요?",
+      "uz": "Grammatika: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요?",
+      "tg": "Грамматика: 주다 / 드리다, -아/어 주다 / 드리다, -아/어 드릴까요?, -(으)ㄹ래요?"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним вежливую речь о старших: -(으)시-, 께서, 계시다, 드시다.",
+      "en": "Recall honorific speech about elders: -(으)시-, 께서, 계시다, 드시다.",
+      "zh": "复习对长辈的敬语：-(으)시-、께서、계시다、드시다。",
+      "uz": "Hurmat nutqini eslang: -(으)시-, 께서, 계시다, 드시다.",
+      "tg": "Нутқи эҳтиромиро ёд кунед: -(으)시-, 께서, 계시다, 드시다."
+    },
+    "words": {
+      "ru": "20 слов для подарков: «выбирать», «упаковывать», «понравиться», «кошелёк», «духи», «набор».",
+      "en": "20 words for gifts: “to choose”, “to wrap”, “to like”, “wallet”, “perfume”, “gift set”.",
+      "zh": "20个送礼用的词：“挑选”“包装”“喜欢”“钱包”“香水”“礼盒”。",
+      "uz": "Sovgʻa uchun 20 soʻz: «tanlamoq», «oʻramoq», «yoqmoq», «hamyon», «atir».",
+      "tg": "20 калима барои тӯҳфа: «интихоб кардан», «печондан», «писанд омадан», «ҳамён», «атр»."
+    },
+    "gram": {
+      "ru": "«Дать» по-корейски бывает двух видов: обычное 주다 и вежливое 드리다 для старших. Учимся дарить, делать что-то для других и предлагать.",
+      "en": "In Korean “to give” comes in two kinds: ordinary 주다 and polite 드리다 for elders. We learn to give, to do things for others and to make offers.",
+      "zh": "韩语的“给”有两种：普通的 주다 和给长辈用的 드리다。我们来学送东西、为别人做事和提出建议。",
+      "uz": "Koreyschada «bermoq» ikki xil: 주다 va kattalarga 드리다. Sovgʻa berish va taklif qilishni oʻrganamiz.",
+      "tg": "Дар кореягӣ «додан» ду хел аст: 주다 ва барои калонсолон 드리다. Тӯҳфа додан ва пешниҳод карданро меомӯзем."
+    },
+    "text": {
+      "ru": "Ли Вэй выбирает подарки семье Минджуна к 추석. Найдите все 주다 и 드리다.",
+      "en": "Li Wei chooses 추석 gifts for Minjun’s family. Find every 주다 and 드리다.",
+      "zh": "李伟给民俊家人挑中秋礼物。找出所有的 주다 和 드리다。",
+      "uz": "Li Vey Minjun oilasiga 추석 sovgʻasini tanlaydi.",
+      "tg": "Ли Вей барои оилаи Минҷун тӯҳфаи 추석 интихоб мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья в универмаге выбирают подарок бабушке. Сначала послушайте, потом выберите роль.",
+      "en": "The friends are at a department store choosing a gift for grandma. Listen first, then pick a role.",
+      "zh": "两人在百货商店给奶奶挑礼物。先听，再选一个角色。",
+      "uz": "Doʻstlar univermagda buviga sovgʻa tanlaydi. Avval tinglang, keyin rol tanlang.",
+      "tg": "Дӯстон дар универмаг барои бибӣ тӯҳфа интихоб мекунанд. Аввал гӯш кунед, баъд нақш интихоб кунед."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Папа работает в банке.»",
+        "en": "“My dad works at a bank.”",
+        "zh": "“我爸爸在银行工作。”",
+        "uz": "«Otam bankda ishlaydi.»",
+        "tg": "«Падарам дар бонк кор мекунад.»"
+      },
+      "options": [
+        "아버지께서는 은행에서 일해요.",
+        "아버지께는 은행에서 일하세요.",
+        "아버지께서는 은행에서 일하세요."
+      ],
+      "answer": "아버지께서는 은행에서 일하세요.",
+      "why": {
+        "ru": "о папе → 께서는 + -(으)세요",
+        "en": "about Dad → 께서는 + -(으)세요",
+        "zh": "说爸爸 → 께서는 + -(으)세요",
+        "uz": "→ 께서는 … 일하세요",
+        "tg": "→ 께서는 … 일하세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Бабушка сейчас спит.»",
+        "en": "“Grandma is sleeping now.”",
+        "zh": "“奶奶现在在睡觉。”",
+        "uz": "«Buvim hozir uxlayapti.»",
+        "tg": "«Бибиам ҳоло хобанд.»"
+      },
+      "options": [
+        "할머니께서 지금 주무세요.",
+        "할머니께서 지금 자세요.",
+        "할머니께서 지금 주무셔요해요."
+      ],
+      "answer": "할머니께서 지금 주무세요.",
+      "why": {
+        "ru": "자다 → 주무시다",
+        "en": "자다 → 주무시다",
+        "zh": "자다 → 주무시다",
+        "uz": "→ 주무세요",
+        "tg": "→ 주무세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Учитель сейчас в кабинете.»",
+        "en": "“The teacher is in the office now.”",
+        "zh": "“老师现在在办公室。”",
+        "uz": "«Ustoz hozir xonada.»",
+        "tg": "«Муаллим ҳоло дар утоқ.»"
+      },
+      "options": [
+        "선생님께서 지금 사무실에 계셔요세요.",
+        "선생님께서 지금 사무실에 계세요.",
+        "선생님께서 지금 사무실에 있으세요."
+      ],
+      "answer": "선생님께서 지금 사무실에 계세요.",
+      "why": {
+        "ru": "человек находится → 계시다",
+        "en": "a person is somewhere → 계시다",
+        "zh": "人在 → 계시다",
+        "uz": "→ 계세요",
+        "tg": "→ 계세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Бабушка, сколько вам лет?»",
+        "en": "“Grandma, how old are you?”",
+        "zh": "“奶奶，您多大年纪了？”",
+        "uz": "«Buvi, yoshingiz nechada?»",
+        "tg": "«Бибӣ, синну солатон чанд?»"
+      },
+      "options": [
+        "할머니, 연세가 어떻게 되세요?",
+        "할머니, 연세가 몇 살이에요?",
+        "할머니, 나이가 어떻게 돼요?"
+      ],
+      "answer": "할머니, 연세가 어떻게 되세요?",
+      "why": {
+        "ru": "возраст старшего → 연세",
+        "en": "an elder’s age → 연세",
+        "zh": "长辈的年龄 → 연세",
+        "uz": "→ 연세",
+        "tg": "→ 연세"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я позвонил родителям.»",
+        "en": "“I called my parents.”",
+        "zh": "“我给父母打了电话。”",
+        "uz": "«Ota-onamga qoʻngʻiroq qildim.»",
+        "tg": "«Ба падару модарам занг задам.»"
+      },
+      "options": [
+        "부모님께 전화했어요.",
+        "부모님께서 전화하셨어요.",
+        "부모님께 전화하셨어요."
+      ],
+      "answer": "부모님께 전화했어요.",
+      "why": {
+        "ru": "«кому» → 께; звоню я → без -시-",
+        "en": "“to” → 께; I’m calling → no -시-",
+        "zh": "“给” → 께；我打电话 → 不用 -시-",
+        "uz": "→ 께 … 했어요",
+        "tg": "→ 께 … 했어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "드리다",
+      "rom": "deurida",
+      "meaning": {
+        "ru": "давать, дарить (старшему)",
+        "en": "to give (to an elder)",
+        "zh": "给，送（给长辈）",
+        "uz": "bermoq (kattaga)",
+        "tg": "додан (ба калонсол)"
+      },
+      "note": {
+        "ru": "вежливое 주다",
+        "en": "polite 주다",
+        "zh": "주다 的敬语",
+        "uz": "주다ning hurmat shakli",
+        "tg": "шакли эҳтиромии 주다"
+      }
+    },
+    {
+      "ko": "고르다",
+      "rom": "goreuda",
+      "meaning": {
+        "ru": "выбирать",
+        "en": "to choose",
+        "zh": "挑选，选",
+        "uz": "tanlamoq",
+        "tg": "интихоб кардан"
+      },
+      "note": {
+        "ru": "르: 골라요",
+        "en": "르: 골라요",
+        "zh": "르：골라요",
+        "uz": "→ 골라요",
+        "tg": "→ 골라요"
+      }
+    },
+    {
+      "ko": "포장하다",
+      "rom": "pojanghada",
+      "meaning": {
+        "ru": "упаковывать, заворачивать",
+        "en": "to wrap, pack",
+        "zh": "包装，打包",
+        "uz": "oʻramoq",
+        "tg": "печондан"
+      },
+      "note": {
+        "ru": "포장해 주세요 — заверните, пожалуйста",
+        "en": "포장해 주세요 = please wrap it",
+        "zh": "포장해 주세요＝请帮我包装",
+        "uz": "oʻrab bering",
+        "tg": "печонда диҳед"
+      }
+    },
+    {
+      "ko": "마음에 들다",
+      "rom": "maeume deulda",
+      "meaning": {
+        "ru": "нравиться",
+        "en": "to like (something)",
+        "zh": "喜欢，满意",
+        "uz": "yoqmoq",
+        "tg": "писанд омадан"
+      },
+      "note": {
+        "ru": "마음에 들어요? — нравится?",
+        "en": "마음에 들어요? = do you like it?",
+        "zh": "마음에 들어요?＝喜欢吗？",
+        "uz": "yoqdimi?",
+        "tg": "писанд омад?"
+      }
+    },
+    {
+      "ko": "마음",
+      "rom": "maeum",
+      "meaning": {
+        "ru": "душа, сердце, чувства",
+        "en": "heart, feelings",
+        "zh": "心，心意",
+        "uz": "qalb",
+        "tg": "дил"
+      },
+      "note": {
+        "ru": "제 마음이에요 — это от всего сердца",
+        "en": "제 마음이에요 = it’s from my heart",
+        "zh": "제 마음이에요＝一点心意",
+        "uz": "chin dildan",
+        "tg": "аз дил"
+      }
+    },
+    {
+      "ko": "정성",
+      "rom": "jeongseong",
+      "meaning": {
+        "ru": "старание, забота",
+        "en": "care, sincerity",
+        "zh": "诚意，心血",
+        "uz": "mehr, gʻamxoʻrlik",
+        "tg": "меҳр, ғамхорӣ"
+      },
+      "note": {
+        "ru": "정성이 담긴 선물 — подарок с душой",
+        "en": "정성이 담긴 선물 = a gift made with care",
+        "zh": "정성이 담긴 선물＝用心的礼物",
+        "uz": "mehr bilan sovgʻa",
+        "tg": "тӯҳфа бо меҳр"
+      }
+    },
+    {
+      "ko": "향수",
+      "rom": "hyangsu",
+      "meaning": {
+        "ru": "духи",
+        "en": "perfume",
+        "zh": "香水",
+        "uz": "atir",
+        "tg": "атр"
+      }
+    },
+    {
+      "ko": "지갑",
+      "rom": "jigap",
+      "meaning": {
+        "ru": "кошелёк",
+        "en": "wallet",
+        "zh": "钱包",
+        "uz": "hamyon",
+        "tg": "ҳамён"
+      }
+    },
+    {
+      "ko": "넥타이",
+      "rom": "nektai",
+      "meaning": {
+        "ru": "галстук",
+        "en": "tie",
+        "zh": "领带",
+        "uz": "boʻyinbogʻ",
+        "tg": "галстук"
+      }
+    },
+    {
+      "ko": "화장품",
+      "rom": "hwajangpum",
+      "meaning": {
+        "ru": "косметика",
+        "en": "cosmetics",
+        "zh": "化妆品",
+        "uz": "kosmetika",
+        "tg": "косметика"
+      }
+    },
+    {
+      "ko": "양말",
+      "rom": "yangmal",
+      "meaning": {
+        "ru": "носки",
+        "en": "socks",
+        "zh": "袜子",
+        "uz": "paypoq",
+        "tg": "ҷӯроб"
+      }
+    },
+    {
+      "ko": "건강식품",
+      "rom": "geongangsikpum",
+      "meaning": {
+        "ru": "товары для здоровья",
+        "en": "health food",
+        "zh": "保健品",
+        "uz": "sogʻlomlik mahsuloti",
+        "tg": "маҳсулоти саломатӣ"
+      },
+      "note": {
+        "ru": "популярный подарок старшим",
+        "en": "a popular gift for elders",
+        "zh": "送长辈很受欢迎",
+        "uz": "kattalarga mashhur sovgʻa",
+        "tg": "тӯҳфаи маъмул ба калонсолон"
+      }
+    },
+    {
+      "ko": "세트",
+      "rom": "seteu",
+      "meaning": {
+        "ru": "набор",
+        "en": "set",
+        "zh": "套装，礼盒",
+        "uz": "toʻplam",
+        "tg": "маҷмӯа"
+      },
+      "note": {
+        "ru": "선물 세트 — подарочный набор",
+        "en": "선물 세트 = gift set",
+        "zh": "선물 세트＝礼盒",
+        "uz": "sovgʻa toʻplami",
+        "tg": "маҷмӯаи тӯҳфа"
+      }
+    },
+    {
+      "ko": "상자",
+      "rom": "sangja",
+      "meaning": {
+        "ru": "коробка",
+        "en": "box",
+        "zh": "盒子，箱子",
+        "uz": "quti",
+        "tg": "қуттӣ"
+      }
+    },
+    {
+      "ko": "꽃다발",
+      "rom": "kkotdabal",
+      "meaning": {
+        "ru": "букет",
+        "en": "bouquet",
+        "zh": "花束",
+        "uz": "guldasta",
+        "tg": "дастаи гул"
+      }
+    },
+    {
+      "ko": "기념품",
+      "rom": "ginyeompum",
+      "meaning": {
+        "ru": "сувенир",
+        "en": "souvenir",
+        "zh": "纪念品",
+        "uz": "esdalik sovgʻa",
+        "tg": "armugon"
+      },
+      "note": {
+        "ru": "기념품 가게 — сувенирный магазин",
+        "en": "기념품 가게 = souvenir shop",
+        "zh": "기념품 가게＝纪念品店",
+        "uz": "suvenir doʻkoni",
+        "tg": "мағозаи армугон"
+      }
+    },
+    {
+      "ko": "교환하다",
+      "rom": "gyohwanhada",
+      "meaning": {
+        "ru": "обменять",
+        "en": "to exchange",
+        "zh": "换，交换",
+        "uz": "almashtirmoq",
+        "tg": "иваз кардан"
+      },
+      "note": {
+        "ru": "교환할 수 있어요? — можно обменять?",
+        "en": "교환할 수 있어요? = can I exchange it?",
+        "zh": "교환할 수 있어요?＝可以换吗？",
+        "uz": "almashtirsa boʻladimi?",
+        "tg": "иваз кардан мумкин?"
+      }
+    },
+    {
+      "ko": "축하하다",
+      "rom": "chukahada",
+      "meaning": {
+        "ru": "поздравлять",
+        "en": "to congratulate",
+        "zh": "祝贺",
+        "uz": "tabriklamoq",
+        "tg": "табрик кардан"
+      },
+      "note": {
+        "ru": "생일 축하해요! — с днём рождения!",
+        "en": "생일 축하해요! = happy birthday!",
+        "zh": "생일 축하해요!＝生日快乐！",
+        "uz": "tugʻilgan kuning bilan!",
+        "tg": "зодрӯз муборак!"
+      }
+    },
+    {
+      "ko": "결혼",
+      "rom": "gyeolhon",
+      "meaning": {
+        "ru": "свадьба, брак",
+        "en": "wedding, marriage",
+        "zh": "结婚",
+        "uz": "toʻy, nikoh",
+        "tg": "тӯй, издивоҷ"
+      },
+      "note": {
+        "ru": "결혼 축하합니다 — поздравляю со свадьбой",
+        "en": "결혼 축하합니다 = congratulations on your wedding",
+        "zh": "결혼 축하합니다＝新婚快乐",
+        "uz": "toʻyingiz muborak",
+        "tg": "тӯй муборак"
+      }
+    },
+    {
+      "ko": "집들이",
+      "rom": "jipdeuri",
+      "meaning": {
+        "ru": "новоселье",
+        "en": "housewarming party",
+        "zh": "乔迁宴",
+        "uz": "yangi uy ziyofati",
+        "tg": "зиёфати хонаи нав"
+      },
+      "note": {
+        "ru": "на 집들이 дарят туалетную бумагу или моющее средство",
+        "en": "people bring toilet paper or detergent to a 집들이",
+        "zh": "乔迁宴常送卫生纸或洗衣液",
+        "uz": "hojatxona qogʻozi sovgʻa qilinadi",
+        "tg": "қоғази ҳоҷатхона тӯҳфа мекунанд"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 주다 и 드리다 — «давать»",
+          "en": "1. 주다 and 드리다 — “to give”",
+          "zh": "1. 주다 和 드리다 ——“给”",
+          "uz": "1. 주다 va 드리다 — «bermoq»",
+          "tg": "1. 주다 ва 드리다 — «додан»"
+        },
+        "body": {
+          "ru": "Кому даём — тому и частица: 친구한테 줘요, но 할머니께 드려요. 드리다 — «давать снизу вверх», старшему; 주다 — равному или младшему. Если старший даёт вам, то вежливость идёт к нему, а не к вам: 할머니께서 저한테 용돈을 주셨어요 — бабушка дала мне карманные деньги. «Получать» — 받다: 선물을 받았어요.",
+          "en": "The particle follows the receiver: 친구한테 줘요, but 할머니께 드려요. 드리다 is “giving upwards”, to an elder; 주다 is to an equal or someone younger. When an elder gives to you, the honorific goes to them, not to you: 할머니께서 저한테 용돈을 주셨어요 = grandma gave me pocket money. “To receive” is 받다: 선물을 받았어요.",
+          "zh": "给谁就用谁的助词：친구한테 줘요，但 할머니께 드려요。드리다 是“往上给”，给长辈；주다 是给平辈或晚辈。长辈给你东西时，敬语用在长辈身上：할머니께서 저한테 용돈을 주셨어요＝奶奶给了我零花钱。“收到”是 받다：선물을 받았어요。",
+          "uz": "Tengdoshga 주다, kattaga 드리다: 친구한테 줘요, 할머니께 드려요. Katta bersa: 주셨어요.",
+          "tg": "Ба ҳамсол 주다, ба калонсол 드리다: 친구한테 줘요, 할머니께 드려요. Калонсол диҳад: 주셨어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어 주다 / 드리다 — сделать для кого-то",
+          "en": "2. -아/어 주다 / 드리다 — doing something for someone",
+          "zh": "2. -아/어 주다／드리다 —— 为别人做",
+          "uz": "2. -아/어 주다 / 드리다 — kimgadir qilib bermoq",
+          "tg": "2. -아/어 주다 / 드리다 — барои касе кардан"
+        },
+        "body": {
+          "ru": "Тот же глагол «давать» после другого глагола значит «сделать для кого-то»: 친구를 도와줘요 — помогаю другу; 사진을 찍어 줄게요 — я вас сфотографирую. Для старшего — -아/어 드리다: 할머니께 편지를 읽어 드렸어요 — прочитал бабушке письмо. Просьбу -아/어 주세요 вы уже знаете (урок 8): это тот же оборот.",
+          "en": "The same verb “to give” after another verb means “to do it for someone”: 친구를 도와줘요 = I help my friend; 사진을 찍어 줄게요 = I’ll take a photo for you. For an elder use -아/어 드리다: 할머니께 편지를 읽어 드렸어요 = I read the letter to grandma. You already know the request -아/어 주세요 (lesson 8) — it’s the same construction.",
+          "zh": "“给”放在另一个动词后面表示“为别人做”：친구를 도와줘요＝我帮朋友；사진을 찍어 줄게요＝我给你拍照。为长辈做用 -아/어 드리다：할머니께 편지를 읽어 드렸어요＝我给奶奶读了信。请求句 -아/어 주세요（第8课）就是这个结构。",
+          "uz": "-아/어 주다 — kimgadir qilib bermoq: 도와줘요. Kattaga — -아/어 드리다: 읽어 드렸어요.",
+          "tg": "-아/어 주다 — барои касе кардан: 도와줘요. Ба калонсол — -아/어 드리다: 읽어 드렸어요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -아/어 드릴게요 / 드릴까요? — предлагаем помощь",
+          "en": "3. -아/어 드릴게요 / 드릴까요? — offering help",
+          "zh": "3. -아/어 드릴게요／드릴까요? —— 主动帮忙",
+          "uz": "3. -아/어 드릴게요 / 드릴까요? — yordam taklifi",
+          "tg": "3. -아/어 드릴게요 / 드릴까요? — пешниҳоди кӯмак"
+        },
+        "body": {
+          "ru": "Соединяем -아/어 드리다 с -(으)ㄹ게요 (урок 14) и -(으)ㄹ까요 (урок 13). -아/어 드릴게요 — «я вам сделаю» (обещание): 제가 들어 드릴게요 — я понесу. -아/어 드릴까요? — «вам сделать?»: 포장해 드릴까요? — завернуть вам? Эти фразы постоянно слышно в магазинах и кафе. Для друга — 줄게요 / 줄까요?: 내가 사 줄게! (반말).",
+          "en": "We combine -아/어 드리다 with -(으)ㄹ게요 (lesson 14) and -(으)ㄹ까요 (lesson 13). -아/어 드릴게요 = “I’ll do it for you” (a promise): 제가 들어 드릴게요 = I’ll carry it. -아/어 드릴까요? = “shall I do it for you?”: 포장해 드릴까요? = shall I wrap it? You hear these all the time in shops and cafés. With a friend: 줄게요 / 줄까요?",
+          "zh": "把 -아/어 드리다 和 -(으)ㄹ게요（第14课）、-(으)ㄹ까요（第13课）结合起来。-아/어 드릴게요＝“我来为您做”（承诺）：제가 들어 드릴게요＝我来拿。-아/어 드릴까요?＝“要我帮您……吗？”：포장해 드릴까요?＝要帮您包装吗？商店和咖啡馆里经常听到。对朋友说 줄게요／줄까요?。",
+          "uz": "드릴게요 — qilib beraman; 드릴까요? — qilib beraymi?: 포장해 드릴까요?",
+          "tg": "드릴게요 — карда медиҳам; 드릴까요? — карда диҳам?: 포장해 드릴까요?"
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)ㄹ래요? — хотите? / я буду",
+          "en": "4. -(으)ㄹ래요? — “do you want to?” / “I’ll have”",
+          "zh": "4. -(으)ㄹ래요? ——“你要……吗？”／“我要”",
+          "uz": "4. -(으)ㄹ래요? — xohlaysizmi?",
+          "tg": "4. -(으)ㄹ래요? — мехоҳед?"
+        },
+        "body": {
+          "ru": "-(으)ㄹ래요 выражает желание «прямо сейчас». В вопросе — мягкое предложение другу: 커피 마실래요? — будете кофе?; 같이 갈래요? — пойдёте со мной? В ответе — ваш выбор: 저는 이걸로 할래요 — я возьму вот это. Гласная + ㄹ래요, согласная + 을래요: 먹을래요, 앉을래요. Звучит дружески; старшему лучше -(으)시겠어요? (드시겠어요?).",
+          "en": "-(으)ㄹ래요 expresses what you want “right now”. As a question it’s a soft offer to a friend: 커피 마실래요? = would you like a coffee?; 같이 갈래요? = want to come along? As an answer it’s your choice: 저는 이걸로 할래요 = I’ll have this one. Vowel + ㄹ래요, consonant + 을래요: 먹을래요, 앉을래요. It sounds friendly; to an elder say -(으)시겠어요? (드시겠어요?).",
+          "zh": "-(으)ㄹ래요 表示“现在就想”。疑问句是对朋友的温和建议：커피 마실래요?＝要喝咖啡吗？；같이 갈래요?＝一起去吗？回答时表示自己的选择：저는 이걸로 할래요＝我要这个。元音 + ㄹ래요，辅音 + 을래요：먹을래요、앉을래요。语气比较亲切；对长辈用 -(으)시겠어요?（드시겠어요?）。",
+          "uz": "-(으)ㄹ래요? — taklif: 마실래요?; javob: 이걸로 할래요.",
+          "tg": "-(으)ㄹ래요? — пешниҳод: 마실래요?; ҷавоб: 이걸로 할래요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "N한테 주다",
+          "examples": "동생한테 책을 줬어요",
+          "label": {
+            "ru": "равному, младшему",
+            "en": "to an equal, younger",
+            "zh": "给平辈、晚辈",
+            "uz": "tengdoshga",
+            "tg": "ба ҳамсол"
+          }
+        },
+        {
+          "form": "N께 드리다",
+          "examples": "어머니께 꽃을 드렸어요",
+          "label": {
+            "ru": "старшему",
+            "en": "to an elder",
+            "zh": "给长辈",
+            "uz": "kattaga",
+            "tg": "ба калонсол"
+          }
+        },
+        {
+          "form": "주시다",
+          "examples": "할머니께서 용돈을 주셨어요",
+          "label": {
+            "ru": "старший даёт",
+            "en": "an elder gives",
+            "zh": "长辈给",
+            "uz": "katta beradi",
+            "tg": "калонсол медиҳад"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-아/어 주다",
+          "examples": "도와줘요 · 찍어 줄게요",
+          "label": {
+            "ru": "для равного",
+            "en": "for an equal",
+            "zh": "为平辈",
+            "uz": "tengdoshga",
+            "tg": "барои ҳамсол"
+          }
+        },
+        {
+          "form": "-아/어 드리다",
+          "examples": "읽어 드렸어요",
+          "label": {
+            "ru": "для старшего",
+            "en": "for an elder",
+            "zh": "为长辈",
+            "uz": "kattaga",
+            "tg": "барои калонсол"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-아/어 드릴게요",
+          "examples": "들어 드릴게요 · 도와 드릴게요",
+          "label": {
+            "ru": "обещаю",
+            "en": "I promise",
+            "zh": "我来",
+            "uz": "vaʼda",
+            "tg": "ваъда"
+          }
+        },
+        {
+          "form": "-아/어 드릴까요?",
+          "examples": "포장해 드릴까요?",
+          "label": {
+            "ru": "предлагаю",
+            "en": "I offer",
+            "zh": "要我……吗",
+            "uz": "taklif",
+            "tg": "пешниҳод"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-(으)ㄹ래요?",
+          "examples": "마실래요? · 먹을래요?",
+          "label": {
+            "ru": "предложение",
+            "en": "offer",
+            "zh": "建议",
+            "uz": "taklif",
+            "tg": "пешниҳод"
+          }
+        },
+        {
+          "form": "-(으)ㄹ래요",
+          "examples": "이걸로 할래요",
+          "label": {
+            "ru": "мой выбор",
+            "en": "my choice",
+            "zh": "我的选择",
+            "uz": "tanlovim",
+            "tg": "интихобам"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "어머니께 화장품을 드렸어요.",
+        "rom": "Eomeonikke hwajangpumeul deuryeosseoyo.",
+        "tr": {
+          "ru": "Я подарил маме косметику.",
+          "en": "I gave my mother cosmetics.",
+          "zh": "我送了妈妈化妆品。",
+          "uz": "Onamga kosmetika sovgʻa qildim.",
+          "tg": "Ба модарам косметика тӯҳфа кардам."
+        }
+      },
+      {
+        "ko": "동생한테 지갑을 줬어요.",
+        "rom": "Dongsaenghante jigabeul jwosseoyo.",
+        "tr": {
+          "ru": "Я подарил младшему брату кошелёк.",
+          "en": "I gave my younger brother a wallet.",
+          "zh": "我送了弟弟一个钱包。",
+          "uz": "Ukamga hamyon berdim.",
+          "tg": "Ба додарам ҳамён додам."
+        },
+        "note": {
+          "ru": "줬어요 — от 주다",
+          "en": "줬어요 from 주다",
+          "zh": "줬어요 来自 주다",
+          "uz": "주다 → 줬어요",
+          "tg": "주다 → 줬어요"
+        }
+      },
+      {
+        "ko": "할아버지께서 저한테 책을 주셨어요.",
+        "rom": "Harabeojikkeseo jeohante chaegeul jusyeosseoyo.",
+        "tr": {
+          "ru": "Дедушка подарил мне книгу.",
+          "en": "Grandpa gave me a book.",
+          "zh": "爷爷送了我一本书。",
+          "uz": "Bobom menga kitob berdi.",
+          "tg": "Бобоям ба ман китоб доданд."
+        }
+      },
+      {
+        "ko": "무거워요? 제가 들어 드릴게요.",
+        "rom": "Mugeowoyo? Jega deureo deurilgeyo.",
+        "tr": {
+          "ru": "Тяжело? Давайте я понесу.",
+          "en": "Is it heavy? Let me carry it for you.",
+          "zh": "重吗？我来帮您拿。",
+          "uz": "Ogʻirmi? Men koʻtarib beraman.",
+          "tg": "Вазнин? Ман бардошта медиҳам."
+        },
+        "note": {
+          "ru": "들다 — держать, нести",
+          "en": "들다 = to hold, carry",
+          "zh": "들다＝拿，提",
+          "uz": "koʻtarmoq",
+          "tg": "бардоштан"
+        }
+      },
+      {
+        "ko": "선물이에요? 포장해 드릴까요?",
+        "rom": "Seonmurieyo? Pojanghae deurilkkayo?",
+        "tr": {
+          "ru": "Это подарок? Завернуть вам?",
+          "en": "Is it a gift? Shall I wrap it for you?",
+          "zh": "是礼物吗？要帮您包装吗？",
+          "uz": "Sovgʻami? Oʻrab beraymi?",
+          "tg": "Тӯҳфа аст? Печонда диҳам?"
+        }
+      },
+      {
+        "ko": "우리 이따가 같이 영화 볼래요?",
+        "rom": "Uri ittaga gachi yeonghwa bollaeyo?",
+        "tr": {
+          "ru": "Хотите потом вместе сходить в кино?",
+          "en": "Shall we watch a film together later?",
+          "zh": "我们待会儿一起看电影吗？",
+          "uz": "Keyin birga kino koʻramizmi?",
+          "tg": "Баъд якҷоя кино мебинем?"
+        },
+        "note": {
+          "ru": "이따가 — попозже",
+          "en": "이따가 = later (today)",
+          "zh": "이따가＝待会儿",
+          "uz": "keyinroq",
+          "tg": "дертар"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "선생님__ 꽃을 드렸어요.",
+        "options": [
+          "께",
+          "한테서"
+        ],
+        "answer": "께",
+        "why": {
+          "ru": "старшему → 께 드리다",
+          "en": "to an elder → 께 드리다",
+          "zh": "给长辈 → 께 드리다",
+          "uz": "→ 께",
+          "tg": "→ 께"
+        }
+      },
+      {
+        "question": "친구한테 생일 선물을 __.",
+        "options": [
+          "줬어요",
+          "드렸어요"
+        ],
+        "answer": "줬어요",
+        "why": {
+          "ru": "другу → 주다",
+          "en": "to a friend → 주다",
+          "zh": "给朋友 → 주다",
+          "uz": "doʻstga → 줬어요",
+          "tg": "дӯст → 줬어요"
+        }
+      },
+      {
+        "question": "할머니께 편지를 읽어 __.",
+        "options": [
+          "드렸어요",
+          "주셨어요"
+        ],
+        "answer": "드렸어요",
+        "why": {
+          "ru": "для старшего делаю я → 드리다",
+          "en": "I do it for an elder → 드리다",
+          "zh": "我为长辈做 → 드리다",
+          "uz": "→ 드렸어요",
+          "tg": "→ 드렸어요"
+        }
+      },
+      {
+        "question": "짐이 많아요? 제가 도와 __.",
+        "options": [
+          "드릴래요",
+          "드릴게요"
+        ],
+        "answer": "드릴게요",
+        "why": {
+          "ru": "обещание помощи → 드릴게요",
+          "en": "promise to help → 드릴게요",
+          "zh": "承诺帮忙 → 드릴게요",
+          "uz": "→ 드릴게요",
+          "tg": "→ 드릴게요"
+        }
+      },
+      {
+        "question": "손님, 선물 포장해 __?",
+        "options": [
+          "드릴게요",
+          "드릴까요"
+        ],
+        "answer": "드릴까요",
+        "why": {
+          "ru": "предложение-вопрос → 드릴까요?",
+          "en": "offer as a question → 드릴까요?",
+          "zh": "询问 → 드릴까요?",
+          "uz": "→ 드릴까요",
+          "tg": "→ 드릴까요"
+        }
+      },
+      {
+        "question": "배고파요? 같이 비빔밥 __?",
+        "options": [
+          "먹을래요",
+          "먹래요"
+        ],
+        "answer": "먹을래요",
+        "why": {
+          "ru": "먹 — согласная → 을래요",
+          "en": "consonant → 을래요",
+          "zh": "有收音 → 을래요",
+          "uz": "→ 먹을래요",
+          "tg": "→ 먹을래요"
+        }
+      },
+      {
+        "question": "저는 이 파란색 넥타이로 __.",
+        "options": [
+          "할까요",
+          "할래요"
+        ],
+        "answer": "할래요",
+        "why": {
+          "ru": "мой выбор → 할래요",
+          "en": "my choice → 할래요",
+          "zh": "我的选择 → 할래요",
+          "uz": "→ 할래요",
+          "tg": "→ 할래요"
+        }
+      },
+      {
+        "question": "이 지갑이 정말 마음에 __.",
+        "options": [
+          "들어요",
+          "좋아요"
+        ],
+        "answer": "들어요",
+        "why": {
+          "ru": "нравится → 마음에 들어요",
+          "en": "“I like it” → 마음에 들어요",
+          "zh": "喜欢 → 마음에 들어요",
+          "uz": "→ 들어요",
+          "tg": "→ 들어요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "다음 주가 추석이에요. 민준 씨 부모님 댁에 처음 가요.",
+      "rom": "Daeum juga Chuseokieyo. Minjun ssi bumonim daege cheoeum gayo.",
+      "tr": {
+        "ru": "На следующей неделе 추석. Я впервые еду к родителям Минджуна.",
+        "en": "추석 is next week. I’m going to Minjun’s parents’ home for the first time.",
+        "zh": "下周就是中秋了。我第一次去民俊父母家。",
+        "uz": "Kelasi hafta 추석. Minjunning ota-onasinikiga birinchi marta boraman.",
+        "tg": "Ҳафтаи оянда 추석. Бори аввал ба хонаи падару модари Минҷун меравам."
+      }
+    },
+    {
+      "ko": "빈손으로 가면 안 돼요. 그래서 선물을 사러 백화점에 왔어요.",
+      "rom": "Binsoneuro gamyeon an dwaeyo. Geuraeseo seonmureul sareo baekwajeome wasseoyo.",
+      "tr": {
+        "ru": "Нельзя идти с пустыми руками. Поэтому я пришёл в универмаг за подарками.",
+        "en": "You can’t go empty-handed, so I came to the department store to buy gifts.",
+        "zh": "不能空着手去，所以我来百货商店买礼物。",
+        "uz": "Quruq qoʻl bilan borib boʻlmaydi. Shuning uchun univermagga keldim.",
+        "tg": "Бо дасти холӣ рафтан мумкин нест. Барои ҳамин ба универмаг омадам."
+      },
+      "note": {
+        "ru": "빈손 — пустые руки",
+        "en": "빈손 = empty hands",
+        "zh": "빈손＝空手",
+        "uz": "quruq qoʻl",
+        "tg": "дасти холӣ"
+      }
+    },
+    {
+      "ko": "할머니께는 건강식품을 드릴 거예요.",
+      "rom": "Halmeonikkeneun geongangsikpumeul deuril geoyeyo.",
+      "tr": {
+        "ru": "Бабушке я подарю что-нибудь для здоровья.",
+        "en": "I’ll give grandma a health product.",
+        "zh": "我要送奶奶保健品。",
+        "uz": "Buviga sogʻlomlik mahsuloti beraman.",
+        "tg": "Ба бибӣ маҳсулоти саломатӣ медиҳам."
+      }
+    },
+    {
+      "ko": "어머니께는 화장품 세트를, 아버지께는 넥타이를 골랐어요.",
+      "rom": "Eomeonikkeneun hwajangpum seteureul, abeojikkeneun nektaireul gollasseoyo.",
+      "tr": {
+        "ru": "Маме я выбрал набор косметики, папе — галстук.",
+        "en": "I picked a cosmetics set for his mother and a tie for his father.",
+        "zh": "给妈妈挑了化妆品套装，给爸爸挑了领带。",
+        "uz": "Onasiga kosmetika toʻplami, otasiga boʻyinbogʻ tanladim.",
+        "tg": "Барои модараш маҷмӯаи косметика, барои падараш галстук интихоб кардам."
+      }
+    },
+    {
+      "ko": "수아 씨한테는 베이징에서 가져온 기념품을 줄 거예요.",
+      "rom": "Sua ssihanteneun Beijingeseo gajyeoon ginyeompumeul jul geoyeyo.",
+      "tr": {
+        "ru": "А Суа я отдам сувенир, который привёз из Пекина.",
+        "en": "And I’ll give 수아 a souvenir I brought from Beijing.",
+        "zh": "给秀雅的是我从北京带来的纪念品。",
+        "uz": "Suaga Pekindan olib kelgan esdalikni beraman.",
+        "tg": "Ба Суа армугони аз Пекин овардаамро медиҳам."
+      },
+      "note": {
+        "ru": "가져온 — «привезённый» (урок 33)",
+        "en": "가져온 = “brought” (lesson 33)",
+        "zh": "가져온＝带来的（第33课）",
+        "uz": "olib kelgan",
+        "tg": "оварда"
+      }
+    },
+    {
+      "ko": "직원이 \"선물이세요? 예쁘게 포장해 드릴까요?\" 하고 물었어요.",
+      "rom": "Jigwoni \"seonmuriseyo? Yeppeuge pojanghae deurilkkayo?\" hago mureosseoyo.",
+      "tr": {
+        "ru": "Продавщица спросила: «Это подарок? Красиво упаковать?»",
+        "en": "The shop assistant asked, “Is it a gift? Shall I wrap it nicely?”",
+        "zh": "店员问：“是送人的吗？要帮您包得漂亮一点吗？”",
+        "uz": "Sotuvchi: «Sovgʻami? Chiroyli oʻrab beraymi?» deb soʻradi.",
+        "tg": "Фурӯшанда пурсид: «Тӯҳфа аст? Зебо печонда диҳам?»"
+      }
+    },
+    {
+      "ko": "비싼 선물은 아니에요. 하지만 정성을 다해서 골랐어요.",
+      "rom": "Bissan seonmureun anieyo. Hajiman jeongseongeul dahaeseo gollasseoyo.",
+      "tr": {
+        "ru": "Подарки недорогие. Но я выбирал их от души.",
+        "en": "They aren’t expensive gifts, but I chose them with care.",
+        "zh": "礼物不贵，但是我很用心地挑选了。",
+        "uz": "Qimmat emas, lekin mehr bilan tanladim.",
+        "tg": "Гарон нестанд, аммо бо меҳр интихоб кардам."
+      },
+      "note": {
+        "ru": "정성을 다하다 — вкладывать всю душу",
+        "en": "정성을 다하다 = to put your heart into it",
+        "zh": "정성을 다하다＝尽心尽力",
+        "uz": "butun mehr bilan",
+        "tg": "бо тамоми меҳр"
+      }
+    },
+    {
+      "ko": "다들 마음에 들어 하시면 좋겠어요.",
+      "rom": "Dadeul maeume deureo hasimyeon jokesseoyo.",
+      "tr": {
+        "ru": "Надеюсь, всем понравится.",
+        "en": "I hope everyone likes them.",
+        "zh": "希望大家都喜欢。",
+        "uz": "Hammaga yoqsa edi.",
+        "tg": "Кошки ба ҳама писанд ояд."
+      },
+      "note": {
+        "ru": "-(으)면 좋겠어요 — «хорошо бы» (урок 43)",
+        "en": "-(으)면 좋겠어요 = “I hope” (lesson 43)",
+        "zh": "-(으)면 좋겠어요＝“希望”（第43课）",
+        "uz": "…sa edi",
+        "tg": "кошки"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 할머니께 뭘 드리면 좋을까요?",
+        "rom": "Minjun ssi, halmeonikke mwol deurimyeon joeulkkayo?",
+        "tr": {
+          "ru": "Минджун, что подарить бабушке?",
+          "en": "Minjun, what should I give your grandma?",
+          "zh": "民俊，送奶奶什么好呢？",
+          "uz": "Minjun, buviga nima bersam boʻladi?",
+          "tg": "Минҷун, ба бибӣ чӣ диҳам?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "할머니께서는 단 걸 좋아하세요. 떡이나 과일은 어때요?",
+        "rom": "Halmeonikkeseoneun dan geol joahaseyo. Tteogina gwaireun eottaeyo?",
+        "tr": {
+          "ru": "Бабушка любит сладкое. Как насчёт рисовых пирожков или фруктов?",
+          "en": "Grandma likes sweet things. How about rice cakes or fruit?",
+          "zh": "奶奶喜欢吃甜的。年糕或者水果怎么样？",
+          "uz": "Buvim shirinlikni yaxshi koʻradi. Tteok yoki meva-chi?",
+          "tg": "Бибиам ширинӣ дӯст медоранд. Тток ё мева чӣ?"
+        },
+        "note": {
+          "ru": "떡 — рисовые пирожки",
+          "en": "떡 = rice cake",
+          "zh": "떡＝年糕",
+          "uz": "tteok",
+          "tg": "тток"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 이 과일 세트 어때요? 예쁘고 맛있어 보여요.",
+        "rom": "Joayo. I gwail seteu eottaeyo? Yeppeugo masisseo boyeoyo.",
+        "tr": {
+          "ru": "Отлично. Как вам этот фруктовый набор? Выглядит красиво и вкусно.",
+          "en": "Great. How about this fruit set? It looks pretty and tasty.",
+          "zh": "好啊。这个水果礼盒怎么样？看起来又好看又好吃。",
+          "uz": "Yaxshi. Bu meva toʻplami-chi? Chiroyli va mazali koʻrinadi.",
+          "tg": "Хуб. Ин маҷмӯаи мева чӣ? Зебо ва болаззат менамояд."
+        },
+        "note": {
+          "ru": "-아/어 보여요 — «выглядит» (урок 29)",
+          "en": "-아/어 보여요 = “looks” (lesson 29)",
+          "zh": "-아/어 보여요＝“看起来”（第29课）",
+          "uz": "koʻrinadi",
+          "tg": "менамояд"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋네요! 할머니께서 분명히 좋아하실 거예요.",
+        "rom": "Jonneyo! Halmeonikkeseo bunmyeonghi joahasil geoyeyo.",
+        "tr": {
+          "ru": "Отлично! Бабушке точно понравится.",
+          "en": "Nice! Grandma will definitely like it.",
+          "zh": "不错！奶奶一定会喜欢的。",
+          "uz": "Zoʻr! Buvimga albatta yoqadi.",
+          "tg": "Олӣ! Бибиам ҳатман хуш мекунанд."
+        },
+        "note": {
+          "ru": "분명히 — точно",
+          "en": "분명히 = definitely",
+          "zh": "분명히＝一定",
+          "uz": "albatta",
+          "tg": "ҳатман"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 포장은 어디에서 해요?",
+        "rom": "Minjun ssi, pojangeun eodieseo haeyo?",
+        "tr": {
+          "ru": "Минджун, а где здесь упаковывают?",
+          "en": "Minjun, where do they wrap gifts here?",
+          "zh": "民俊，在哪里包装？",
+          "uz": "Minjun, qayerda oʻrashadi?",
+          "tg": "Минҷун, дар куҷо мепечонанд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저기 포장 코너에서 해 줘요. 제가 같이 가 줄게요. 리본은 무슨 색으로 할래요?",
+        "rom": "Jeogi pojang koneoeseo hae jwoyo. Jega gachi ga julgeyo. Riboneun museun saegeuro hallaeyo?",
+        "tr": {
+          "ru": "Вон там, в отделе упаковки. Я схожу с вами. Ленту какого цвета хотите?",
+          "en": "Over there at the wrapping counter. I’ll go with you. What colour ribbon do you want?",
+          "zh": "那边的包装区可以包。我陪你去。丝带要什么颜色的？",
+          "uz": "Ana u yerda, oʻrash burchagida. Birga boraman. Lenta qanday rangda?",
+          "tg": "Он ҷо, дар бахши печондан. Ҳамроҳатон меравам. Лента чӣ ранг?"
+        },
+        "note": {
+          "ru": "코너 — отдел, уголок",
+          "en": "코너 = counter, corner",
+          "zh": "코너＝专区",
+          "uz": "burchak",
+          "tg": "кунҷ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하, 빨간색으로 할래요. 민준 씨는 뭐 살래요?",
+        "rom": "Haha, ppalgansaegeuro hallaeyo. Minjun ssineun mwo sallaeyo?",
+        "tr": {
+          "ru": "Ха-ха, давайте красную. Минджун, а вы что купите?",
+          "en": "Ha ha, I’ll have red. Minjun, what are you going to buy?",
+          "zh": "哈哈，要红色的。民俊你买什么？",
+          "uz": "Ha-ha, qizil. Minjun, siz nima olasiz?",
+          "tg": "Ҳа-ҳа, сурх. Минҷун, шумо чӣ мехаред?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "저는 아버지께 드릴 양말하고 수아한테 줄 향수를 살래요.",
+        "rom": "Jeoneun abeojikke deuril yangmalhago Suahante jul hyangsureul sallaeyo.",
+        "tr": {
+          "ru": "Я куплю носки для папы и духи для Суа.",
+          "en": "I’ll buy socks for my dad and perfume for 수아.",
+          "zh": "我要买给爸爸的袜子和给秀雅的香水。",
+          "uz": "Men otamga paypoq, Suaga atir olaman.",
+          "tg": "Ман барои падарам ҷӯроб ва барои Суа атр мехарам."
+        },
+        "note": {
+          "ru": "드릴 / 줄 — «чтобы подарить» (урок 33)",
+          "en": "드릴 / 줄 = “to give” (lesson 33)",
+          "zh": "드릴／줄＝要送的（第33课）",
+          "uz": "beradigan",
+          "tg": "медодагӣ"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "마음에 들어요?",
+    "fact": {
+      "ru": "В Корее подарки вручают и принимают двумя руками — так показывают уважение. Подарок обычно не открывают при дарителе. На 추석 и 설날 в магазинах появляются горы подарочных наборов: фрукты, мясо, масло, спам и шампуни в красивых коробках. А деньги в конверте — самый частый подарок на свадьбу.",
+      "en": "In Korea gifts are given and received with both hands to show respect. People usually don’t open a gift in front of the giver. Before 추석 and 설날 shops fill with gift sets: fruit, meat, oil, Spam and shampoo in pretty boxes. And cash in an envelope is the most common wedding gift.",
+      "zh": "在韩国，送礼和收礼都要用双手，表示尊重。一般不当着送礼人的面打开礼物。中秋和春节前，商店里堆满了礼盒：水果、肉、食用油、午餐肉和洗发水，都装在漂亮的盒子里。婚礼上最常见的礼物是装在信封里的现金。",
+      "uz": "Koreyada sovgʻa ikki qoʻl bilan beriladi va olinadi. 추석 oldidan doʻkonlar sovgʻa toʻplamlariga toʻladi.",
+      "tg": "Дар Корея тӯҳфаро бо ду даст медиҳанд ва мегиранд. Пеш аз 추석 мағозаҳо пур аз маҷмӯаҳои тӯҳфа мешаванд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, что вы подарите близким на праздник. Шаблоны: {person}께 {thing}을/를 드릴 거예요 — 어머니께 꽃을 드릴 거예요, подарю маме цветы; {person}한테 {thing}을/를 줄 거예요 — 친구한테 책을 줄 거예요, подарю другу книгу.",
+      "en": "Say what you’ll give your loved ones for a holiday. Patterns: {person}께 {thing}을/를 드릴 거예요 — 어머니께 꽃을 드릴 거예요, I’ll give my mother flowers; {person}한테 {thing}을/를 줄 거예요 — 친구한테 책을 줄 거예요, I’ll give my friend a book.",
+      "zh": "说说节日要送亲友什么礼物。句型：{person}께 {thing}을/를 드릴 거예요 —— 어머니께 꽃을 드릴 거예요，我要送妈妈花；{person}한테 {thing}을/를 줄 거예요 —— 친구한테 책을 줄 거예요，我要送朋友一本书。",
+      "uz": "Yaqinlaringizga nima sovgʻa qilasiz: {person}께 {thing}을/를 드릴 거예요; {person}한테 {thing}을/를 줄 거예요.",
+      "tg": "Ба наздикон чӣ тӯҳфа мекунед: {person}께 {thing}을/를 드릴 거예요; {person}한테 {thing}을/를 줄 거예요."
+    },
+    "summary": [
+      {
+        "ru": "주다 и 드리다, 받다; 께 드리다 / 한테 주다",
+        "en": "주다 and 드리다, 받다; 께 드리다 / 한테 주다",
+        "zh": "주다 和 드리다、받다；께 드리다／한테 주다",
+        "uz": "주다 / 드리다",
+        "tg": "주다 / 드리다"
+      },
+      {
+        "ru": "-아/어 주다 / -아/어 드리다 — сделать для кого-то",
+        "en": "-아/어 주다 / -아/어 드리다 — doing for someone",
+        "zh": "-아/어 주다／-아/어 드리다 —— 为别人做",
+        "uz": "-아/어 드리다",
+        "tg": "-아/어 드리다"
+      },
+      {
+        "ru": "Предложения: -아/어 드릴게요, -아/어 드릴까요?",
+        "en": "Offers: -아/어 드릴게요, -아/어 드릴까요?",
+        "zh": "主动帮忙：-아/어 드릴게요、-아/어 드릴까요?",
+        "uz": "드릴게요, 드릴까요?",
+        "tg": "드릴게요, 드릴까요?"
+      },
+      {
+        "ru": "-(으)ㄹ래요? — хотите?; -(으)ㄹ래요 — мой выбор",
+        "en": "-(으)ㄹ래요? — want to?; -(으)ㄹ래요 — my choice",
+        "zh": "-(으)ㄹ래요? —— 要……吗？；-(으)ㄹ래요 —— 我的选择",
+        "uz": "-(으)ㄹ래요",
+        "tg": "-(으)ㄹ래요"
+      }
+    ]
+  }
+}
