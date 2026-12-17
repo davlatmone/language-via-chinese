@@ -258,7 +258,7 @@
     {
       "number": 1,
       "hz": "はじめまして",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Знакомство",
         "en": "Introductions",
@@ -267,12 +267,13 @@
         "tg": "Шиносоӣ"
       },
       "ko": "はじめまして",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-1"
     },
     {
       "number": 2,
       "hz": "これ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Это что?",
         "en": "What is this?",
@@ -281,12 +282,13 @@
         "tg": "Ин чист?"
       },
       "ko": "これ",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-2"
     },
     {
       "number": 3,
       "hz": "いくら",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Числа, время, цены",
         "en": "Numbers, time, prices",
@@ -295,12 +297,13 @@
         "tg": "Рақамҳо, вақт, нархҳо"
       },
       "ko": "いくら",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-3"
     },
     {
       "number": 4,
       "hz": "どこ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Где это?",
         "en": "Where is it?",
@@ -309,12 +312,13 @@
         "tg": "Дар куҷо?"
       },
       "ko": "どこ",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-4"
     },
     {
       "number": 5,
       "hz": "たべもの",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Еда и кафе",
         "en": "Food and cafés",
@@ -323,12 +327,13 @@
         "tg": "Хӯрок ва қаҳвахона"
       },
       "ko": "たべもの",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-5"
     },
     {
       "number": 6,
       "hz": "ふくしゅう",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Повторение и тест",
         "en": "Review and test",
@@ -338,7 +343,8 @@
       },
       "ko": "ふくしゅう",
       "track": "learn",
-      "kind": "review"
+      "kind": "review",
+      "lesson": "lesson-6"
     },
     {
       "number": 7,

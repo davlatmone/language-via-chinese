@@ -1,0 +1,1165 @@
+{
+  "id": "ja-lesson-1",
+  "slug": "lesson-1",
+  "number": 1,
+  "status": "ready",
+  "track": "learn",
+  "hz": "はじめまして",
+  "title": {
+    "ru": "Урок 1. Знакомство",
+    "en": "Lesson 1. Introductions",
+    "zh": "第1课 · 自我介绍",
+    "uz": "1-dars. Tanishuv",
+    "tg": "Дарси 1. Шиносоӣ"
+  },
+  "subtitle": {
+    "ru": "Представиться, назвать страну, учёбу и работу, спросить и ответить «да / нет». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Introduce yourself, say where you’re from and what you do, ask and answer yes / no. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "自我介绍，说出国籍、学业和工作，会问会答“是/不是”。20个单词、4个语法点、课文和对话。",
+    "uz": "Tanishish, savol va javob. 20 soʻz, 4 grammatika.",
+    "tg": "Шиносоӣ, савол ва ҷавоб. 20 калима, 4 грамматика."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 0",
+      "en": "Review of unit 0",
+      "zh": "复习第0单元",
+      "uz": "0-blokni takrorlash",
+      "tg": "Такрори блоки 0"
+    },
+    "gram": {
+      "ru": "Грамматика: は … です, じゃありません, か, の",
+      "en": "Grammar: は … です, じゃありません, か, の",
+      "zh": "语法：は … です、じゃありません、か、の",
+      "uz": "Grammatika: は … です, じゃありません, か, の",
+      "tg": "Грамматика: は … です, じゃありません, か, の"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 0: кана, частица は и первые кандзи. Пять вопросов без подсказок.",
+      "en": "Recall unit 0: kana, the particle は and the first kanji. Five questions, no hints.",
+      "zh": "复习第0单元：假名、助词 は 和最初的汉字。五道题，不看提示。",
+      "uz": "0-blokni eslang: kana, は va ilk kandzi. Besh savol.",
+      "tg": "Блоки 0-ро ёд кунед: кана, は ва канҷии аввал. Панҷ савол."
+    },
+    "words": {
+      "ru": "20 слов для знакомства: имя, учёба, работа, страна и возраст. Кандзи урока — 私, 名, 前.",
+      "en": "20 words for introductions: name, studies, work, country and age. Lesson kanji: 私, 名, 前.",
+      "zh": "20个自我介绍用词：名字、学业、工作、国家和年龄。本课汉字：私、名、前。",
+      "uz": "Tanishuv uchun 20 soʻz. Kandzi: 私, 名, 前.",
+      "tg": "20 калима барои шиносоӣ. Канҷӣ: 私, 名, 前."
+    },
+    "gram": {
+      "ru": "Четыре инструмента: шаблон знакомства, «это — …» и «это не …», вопрос с か и связка の.",
+      "en": "Four tools: the introduction pattern, “X is Y” and “X isn’t Y”, questions with か and the linker の.",
+      "zh": "四个工具：自我介绍套路、“是/不是”、用 か 提问、连接词 の。",
+      "uz": "Toʻrt vosita: tanishuv, です/じゃありません, か, の.",
+      "tg": "Чор абзор: шиносоӣ, です/じゃありません, か, の."
+    },
+    "text": {
+      "ru": "Эмили рассказывает о себе. Найдите все です и все の.",
+      "en": "Emily introduces herself. Find every です and every の.",
+      "zh": "艾米莉介绍自己。找出所有的 です 和 の。",
+      "uz": "Emili oʻzi haqida. Hamma です va の ni toping.",
+      "tg": "Эмилӣ дар бораи худ. Ҳамаи です ва の-ро ёбед."
+    },
+    "rep": {
+      "ru": "Соберите слова из каны и пройдите короткий тест без подсказок.",
+      "en": "Build words from kana and take a short quiz without hints.",
+      "zh": "用假名拼词，再做一个不看提示的小测验。",
+      "uz": "Soʻzlarni kanadan yigʻing va qisqa test.",
+      "tg": "Калимаҳоро аз кана созед ва санҷиши кӯтоҳ."
+    },
+    "dlg": {
+      "ru": "Эмили приходит в раменную Рэна на собеседование — и знакомится с ним заново, по всем правилам.",
+      "en": "Emily comes to Ren’s ramen shop for a job interview and introduces herself again, properly this time.",
+      "zh": "艾米莉来莲的拉面店面试打工，这次按规矩重新自我介绍。",
+      "uz": "Emili Renning doʻkoniga ish soʻrab keladi.",
+      "tg": "Эмилӣ ба дӯкони Рэн барои кор меояд."
+    },
+    "wrap": {
+      "ru": "Представьтесь вслух по шаблону урока. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Introduce yourself aloud using the lesson pattern. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "按本课的套路大声做自我介绍。第1、3、7、14、30天复习。",
+      "uz": "Oʻzingizni tanishtiring. 1, 3, 7, 14, 30 kundan keyin takrorlang.",
+      "tg": "Худро муаррифӣ кунед. Баъди 1, 3, 7, 14, 30 рӯз такрор кунед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается 日本人?",
+        "en": "How do you read 日本人?",
+        "zh": "日本人 怎么读？",
+        "uz": "日本人?",
+        "tg": "日本人?"
+      },
+      "options": [
+        "にほんじん",
+        "にほんひと",
+        "ひのもと"
+      ],
+      "answer": "にほんじん",
+      "why": {
+        "ru": "В составном слове 人 — «дзин».",
+        "en": "In compounds 人 is jin.",
+        "zh": "复合词中 人 读 じん。",
+        "uz": "じん",
+        "tg": "じん"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается は в 私 は?",
+        "en": "How is は read in 私 は?",
+        "zh": "私 は 的 は 怎么读？",
+        "uz": "私 は dagi は?",
+        "tg": "は дар 私 は?"
+      },
+      "options": [
+        "wa",
+        "ha",
+        "ba"
+      ],
+      "answer": "wa",
+      "why": {
+        "ru": "Частица は — «ва».",
+        "en": "The particle は is wa.",
+        "zh": "助词 は 读 wa。",
+        "uz": "wa",
+        "tg": "wa"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Что значит 山?",
+        "en": "What does 山 mean?",
+        "zh": "山 是什么意思？",
+        "uz": "山 nima?",
+        "tg": "山 чист?"
+      },
+      "options": [
+        "やま",
+        "かわ",
+        "くち"
+      ],
+      "answer": "やま",
+      "why": {
+        "ru": "山 — гора, やま.",
+        "en": "山 is mountain, やま.",
+        "zh": "山 读 やま。",
+        "uz": "やま — togʻ",
+        "tg": "やま — кӯҳ"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Где долгий гласный?",
+        "en": "Which has a long vowel?",
+        "zh": "哪个有长音？",
+        "uz": "Qaysida choʻziq unli?",
+        "tg": "Дар кадомаш садоноки дароз?"
+      },
+      "options": [
+        "コーヒー",
+        "コヒ",
+        "コッヒ"
+      ],
+      "answer": "コーヒー",
+      "why": {
+        "ru": "ー удлиняет гласный.",
+        "en": "ー lengthens the vowel.",
+        "zh": "ー 表示长音。",
+        "uz": "ー",
+        "tg": "ー"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как сказать «я из Канады»?",
+        "en": "How do you say “I’m Canadian”?",
+        "zh": "“我是加拿大人”怎么说？",
+        "uz": "«Men kanadalikman»?",
+        "tg": "«Ман канадагӣ»?"
+      },
+      "options": [
+        "カナダ人 です",
+        "カナダ です",
+        "カナダ の です"
+      ],
+      "answer": "カナダ人 です",
+      "why": {
+        "ru": "〜人 です — «я из (страны)».",
+        "en": "〜人 です “I’m from (country)”.",
+        "zh": "〜人 です。",
+        "uz": "〜人 です",
+        "tg": "〜人 です"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "はじめまして",
+      "rom": "hajimemashite",
+      "meaning": {
+        "ru": "очень приятно (при первой встрече)",
+        "en": "nice to meet you",
+        "zh": "初次见面",
+        "uz": "tanishganimdan xursandman",
+        "tg": "аз шиносоӣ шодам"
+      },
+      "note": {
+        "ru": "Говорят только один раз, при знакомстве.",
+        "en": "Said only once, when you first meet.",
+        "zh": "只在第一次见面时说。",
+        "uz": "Faqat birinchi uchrashuvda",
+        "tg": "Танҳо бори аввал"
+      }
+    },
+    {
+      "ko": "よろしく おねがいします",
+      "rom": "yoroshiku onegai shimasu",
+      "meaning": {
+        "ru": "прошу любить и жаловать",
+        "en": "please treat me kindly",
+        "zh": "请多关照",
+        "uz": "sizga ishonaman (tanishuvda)",
+        "tg": "бо умеди ҳамкорӣ"
+      },
+      "note": {
+        "ru": "Конец любого знакомства; с поклоном.",
+        "en": "Closes every introduction, with a bow.",
+        "zh": "自我介绍的结尾，同时鞠躬。",
+        "uz": "Tanishuv oxirida, taʼzim bilan",
+        "tg": "Дар охири шиносоӣ, бо таъзим"
+      }
+    },
+    {
+      "ko": "私",
+      "rom": "わたし · watashi",
+      "meaning": {
+        "ru": "я",
+        "en": "I",
+        "zh": "我",
+        "uz": "men",
+        "tg": "ман"
+      },
+      "note": {
+        "ru": "Кандзи урока. Подходит всем, в любой ситуации.",
+        "en": "Lesson kanji. Works for anyone, anywhere.",
+        "zh": "本课汉字，谁都能用，什么场合都行。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "名前",
+      "rom": "なまえ · namae",
+      "meaning": {
+        "ru": "имя",
+        "en": "name",
+        "zh": "名字",
+        "uz": "ism",
+        "tg": "ном"
+      },
+      "note": {
+        "ru": "Кандзи урока: 名 «имя» + 前 «перед».",
+        "en": "Lesson kanji: 名 “name” + 前 “before”.",
+        "zh": "本课汉字：名 + 前。",
+        "uz": "名 + 前",
+        "tg": "名 + 前"
+      }
+    },
+    {
+      "ko": "がくせい",
+      "rom": "gakusei",
+      "meaning": {
+        "ru": "студент, учащийся",
+        "en": "student",
+        "zh": "学生",
+        "uz": "talaba",
+        "tg": "донишҷӯ"
+      }
+    },
+    {
+      "ko": "りゅうがくせい",
+      "rom": "ryūgakusei",
+      "meaning": {
+        "ru": "иностранный студент",
+        "en": "international student",
+        "zh": "留学生",
+        "uz": "chet ellik talaba",
+        "tg": "донишҷӯи хориҷӣ"
+      }
+    },
+    {
+      "ko": "だいがく",
+      "rom": "daigaku",
+      "meaning": {
+        "ru": "университет",
+        "en": "university",
+        "zh": "大学",
+        "uz": "universitet",
+        "tg": "донишгоҳ"
+      }
+    },
+    {
+      "ko": "かいしゃいん",
+      "rom": "kaishain",
+      "meaning": {
+        "ru": "служащий фирмы",
+        "en": "company employee",
+        "zh": "公司职员",
+        "uz": "xizmatchi",
+        "tg": "корманди ширкат"
+      }
+    },
+    {
+      "ko": "りょうりにん",
+      "rom": "ryōrinin",
+      "meaning": {
+        "ru": "повар",
+        "en": "cook",
+        "zh": "厨师",
+        "uz": "oshpaz",
+        "tg": "ошпаз"
+      }
+    },
+    {
+      "ko": "いしゃ",
+      "rom": "isha",
+      "meaning": {
+        "ru": "врач",
+        "en": "doctor",
+        "zh": "医生",
+        "uz": "shifokor",
+        "tg": "духтур"
+      }
+    },
+    {
+      "ko": "しごと",
+      "rom": "shigoto",
+      "meaning": {
+        "ru": "работа",
+        "en": "work, job",
+        "zh": "工作",
+        "uz": "ish",
+        "tg": "кор"
+      }
+    },
+    {
+      "ko": "ともだち",
+      "rom": "tomodachi",
+      "meaning": {
+        "ru": "друг, подруга",
+        "en": "friend",
+        "zh": "朋友",
+        "uz": "doʻst",
+        "tg": "дӯст"
+      }
+    },
+    {
+      "ko": "くに",
+      "rom": "kuni",
+      "meaning": {
+        "ru": "страна; родина",
+        "en": "country; home country",
+        "zh": "国家；祖国",
+        "uz": "mamlakat; vatan",
+        "tg": "кишвар; ватан"
+      }
+    },
+    {
+      "ko": "えいご",
+      "rom": "eigo",
+      "meaning": {
+        "ru": "английский язык",
+        "en": "English (language)",
+        "zh": "英语",
+        "uz": "ingliz tili",
+        "tg": "забони англисӣ"
+      },
+      "note": {
+        "ru": "〜ご — язык: にほんご, ロシアご",
+        "en": "〜ご means language: にほんご",
+        "zh": "〜ご 表示语言：にほんご",
+        "uz": "〜ご — til",
+        "tg": "〜ご — забон"
+      }
+    },
+    {
+      "ko": "はい",
+      "rom": "hai",
+      "meaning": {
+        "ru": "да",
+        "en": "yes",
+        "zh": "是",
+        "uz": "ha",
+        "tg": "ҳа"
+      }
+    },
+    {
+      "ko": "いいえ",
+      "rom": "iie",
+      "meaning": {
+        "ru": "нет",
+        "en": "no",
+        "zh": "不",
+        "uz": "yoʻq",
+        "tg": "не"
+      }
+    },
+    {
+      "ko": "そうです",
+      "rom": "sō desu",
+      "meaning": {
+        "ru": "да, так и есть",
+        "en": "that’s right",
+        "zh": "是的，对",
+        "uz": "ha, shunday",
+        "tg": "ҳа, ҳамин тавр"
+      }
+    },
+    {
+      "ko": "ちがいます",
+      "rom": "chigaimasu",
+      "meaning": {
+        "ru": "нет, это не так",
+        "en": "that’s not right",
+        "zh": "不对",
+        "uz": "yoʻq, unday emas",
+        "tg": "не, ин тавр нест"
+      }
+    },
+    {
+      "ko": "〜さい",
+      "rom": "-sai",
+      "meaning": {
+        "ru": "…лет (возраст)",
+        "en": "… years old",
+        "zh": "……岁",
+        "uz": "… yosh",
+        "tg": "… сола"
+      },
+      "note": {
+        "ru": "にじゅうさい — 20 лет; なんさい — сколько лет",
+        "en": "にじゅうさい 20 years old; なんさい how old",
+        "zh": "にじゅうさい 二十岁；なんさい 几岁",
+        "uz": "nechchi yosh — なんさい",
+        "tg": "чандсола — なんさい"
+      }
+    },
+    {
+      "ko": "アルバイト",
+      "rom": "arubaito",
+      "meaning": {
+        "ru": "подработка",
+        "en": "part-time job",
+        "zh": "打工",
+        "uz": "qoʻshimcha ish",
+        "tg": "кори иловагӣ"
+      },
+      "note": {
+        "ru": "Повтор из урока 0.6; в разговоре バイト.",
+        "en": "From lesson 0.6; casually バイト.",
+        "zh": "0.6课学过，口语说 バイト。",
+        "uz": "バイト",
+        "tg": "バイト"
+      },
+      "loan": true
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. はじめまして — знакомство по шаблону",
+          "en": "1. はじめまして: the introduction formula",
+          "zh": "1. はじめまして——自我介绍的固定说法",
+          "uz": "1. はじめまして — tanishuv qolipi",
+          "tg": "1. はじめまして — қолиби шиносоӣ"
+        },
+        "body": {
+          "ru": "Японское знакомство почти всегда звучит одинаково: <b>はじめまして。</b> → <b>私 は [имя] です。</b> → что-то о себе → <b>よろしく おねがいします。</b> и поклон. «Приятно познакомиться» стоит в начале, а не в конце. К своему имени <b>〜さん</b> не добавляют никогда, к чужому — почти всегда: エミリーさん, 山田さん. Слово あなた «ты/вы» японцы избегают: к собеседнику обращаются по имени.",
+          "en": "A Japanese self-introduction almost always follows one pattern: <b>はじめまして。</b> → <b>私 は [name] です。</b> → something about you → <b>よろしく おねがいします。</b> with a bow. “Nice to meet you” comes first, not last. Never add <b>〜さん</b> to your own name, but almost always to someone else’s: エミリーさん, 山田さん. Japanese people avoid あなた “you”; they use the person’s name instead.",
+          "zh": "日本人自我介绍几乎都是同一个套路：<b>はじめまして。</b> → <b>私 は [名字] です。</b> → 说点自己的情况 → <b>よろしく おねがいします。</b> 再鞠躬。“初次见面”放在开头，不放结尾。自己的名字后面绝不加 <b>〜さん</b>，别人的名字后面几乎都要加：エミリーさん、山田さん。日本人很少用 あなた“你”，一般直接叫对方的名字。",
+          "uz": "Tanishuv qolipi: はじめまして → 私 は [ism] です → oʻzingiz haqida → よろしく おねがいします va taʼzim. Oʻz ismingizga 〜さん qoʻshilmaydi.",
+          "tg": "Қолиби шиносоӣ: はじめまして → 私 は [ном] です → дар бораи худ → よろしく おねがいします ва таъзим. Ба номи худ 〜さん илова намешавад."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. N は N です / じゃありません",
+          "en": "2. N は N です / じゃありません",
+          "zh": "2. N は N です / じゃありません",
+          "uz": "2. N は N です / じゃありません",
+          "tg": "2. N は N です / じゃありません"
+        },
+        "body": {
+          "ru": "<b>は</b> (читается «ва») отмечает тему: «что касается…». <b>です</b> в конце — вежливое «есть, является». Форма не меняется ни по лицам, ни по числу: 私 は がくせい です, 山田さん は りょうりにん です. Отрицание — <b>じゃありません</b> «не является»: 私 は かいしゃいん じゃありません. На письме и в официальной речи — <b>ではありません</b>, смысл тот же.",
+          "en": "<b>は</b> (read wa) marks the topic: “as for…”. <b>です</b> at the end is a polite “is / am / are”. It never changes for person or number: 私 は がくせい です, 山田さん は りょうりにん です. The negative is <b>じゃありません</b> “is not”: 私 は かいしゃいん じゃありません. In writing and formal speech it’s <b>ではありません</b>, same meaning.",
+          "zh": "<b>は</b>（读 wa）标出话题：“说到……”。句尾的 <b>です</b> 是礼貌的“是”，不随人称和单复数变化：私 は がくせい です，山田さん は りょうりにん です。否定是 <b>じゃありません</b>“不是”：私 は かいしゃいん じゃありません。书面和正式场合说 <b>ではありません</b>，意思一样。",
+          "uz": "は (wa) — mavzu, です — «…dir». Inkor: じゃありません (yozuvda ではありません).",
+          "tg": "は (wa) — мавзӯъ, です — «аст». Инкор: じゃありません (дар навишт ではありません)."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Вопрос с か",
+          "en": "3. Questions with か",
+          "zh": "3. 用 か 提问",
+          "uz": "3. か bilan savol",
+          "tg": "3. Савол бо か"
+        },
+        "body": {
+          "ru": "Чтобы спросить, добавьте <b>か</b> в конец: エミリーさん は がくせい です<b>か</b>。 Порядок слов не меняется, знак вопроса не обязателен, голос в конце чуть поднимается. Ответ «да» — <b>はい、そうです</b>, «нет» — <b>いいえ、ちがいます</b> или полностью: いいえ、がくせい じゃありません. Вопросительное слово стоит там, где будет ответ: お名前 は <b>なん</b> です か — «как вас зовут?» (お — вежливая приставка).",
+          "en": "To ask a question, add <b>か</b> at the end: エミリーさん は がくせい です<b>か</b>。 Word order doesn’t change, the question mark is optional, and your voice rises slightly. “Yes” is <b>はい、そうです</b>, “no” is <b>いいえ、ちがいます</b> or the full いいえ、がくせい じゃありません. A question word goes where the answer will be: お名前 は <b>なん</b> です か “What’s your name?” (お is a polite prefix).",
+          "zh": "句尾加 <b>か</b> 就是疑问句：エミリーさん は がくせい です<b>か</b>。语序不变，问号可加可不加，句尾语调稍微上扬。肯定回答 <b>はい、そうです</b>，否定回答 <b>いいえ、ちがいます</b>，或者说全：いいえ、がくせい じゃありません。疑问词放在答案的位置上：お名前 は <b>なん</b> です か“您叫什么名字？”（お 是礼貌前缀）。",
+          "uz": "Oxiriga か qoʻshing. Javob: はい、そうです / いいえ、ちがいます. お名前 は なん です か — ismingiz nima?",
+          "tg": "Ба охир か илова кунед. Ҷавоб: はい、そうです / いいえ、ちがいます. お名前 は なん です か — номатон чист?"
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. の — «чей, какой, откуда»",
+          "en": "4. の: “whose, which, from where”",
+          "zh": "4. の——“的”",
+          "uz": "4. の — «…ning»",
+          "tg": "4. の — «…и»"
+        },
+        "body": {
+          "ru": "<b>の</b> связывает два существительных, главное слово — второе: 私 <b>の</b> 名前 «моё имя», 山田さん <b>の</b> みせ «заведение Ямады». Так же говорят о месте учёбы или работы: おおさか だいがく <b>の</b> がくせい «студентка Осакского университета», и о языке или стране: えいご <b>の</b> せんせい «учитель английского», カナダ <b>の</b> ともだち «друг из Канады».",
+          "en": "<b>の</b> links two nouns, and the second is the main one: 私 <b>の</b> 名前 “my name”, 山田さん <b>の</b> みせ “Yamada’s shop”. It also shows where you study or work: おおさか だいがく <b>の</b> がくせい “a student at Osaka University”, and topic or origin: えいご <b>の</b> せんせい “an English teacher”, カナダ <b>の</b> ともだち “a friend from Canada”.",
+          "zh": "<b>の</b> 连接两个名词，中心词在后面：私 <b>の</b> 名前“我的名字”，山田さん <b>の</b> みせ“山田的店”。也用来说在哪儿上学、上班：おおさか だいがく <b>の</b> がくせい“大阪大学的学生”，以及内容或来源：えいご <b>の</b> せんせい“英语老师”，カナダ <b>の</b> ともだち“加拿大的朋友”。",
+          "uz": "の ikki otni bogʻlaydi: 私 の 名前 — mening ismim, だいがく の がくせい.",
+          "tg": "の ду исмро мепайвандад: 私 の 名前 — номи ман, だいがく の がくせい."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "はじめまして。私 は エミリー です。",
+        "rom": "Hajimemashite. Watashi wa Emirī desu.",
+        "tr": {
+          "ru": "Здравствуйте, я Эмили.",
+          "en": "Nice to meet you. I’m Emily.",
+          "zh": "初次见面，我是艾米莉。",
+          "uz": "Tanishganimdan xursandman. Men Emili.",
+          "tg": "Шодам. Ман Эмилӣ."
+        }
+      },
+      {
+        "ko": "山田さん は りょうりにん です。",
+        "rom": "Yamada-san wa ryōrinin desu.",
+        "tr": {
+          "ru": "Ямада — повар.",
+          "en": "Mr Yamada is a cook.",
+          "zh": "山田是厨师。",
+          "uz": "Yamada — oshpaz.",
+          "tg": "Ямада ошпаз аст."
+        }
+      },
+      {
+        "ko": "私 は かいしゃいん じゃありません。",
+        "rom": "Watashi wa kaishain ja arimasen.",
+        "tr": {
+          "ru": "Я не служащий фирмы.",
+          "en": "I’m not an office worker.",
+          "zh": "我不是公司职员。",
+          "uz": "Men xizmatchi emasman.",
+          "tg": "Ман корманди ширкат нестам."
+        }
+      },
+      {
+        "ko": "エミリーさん は りゅうがくせい です か。",
+        "rom": "Emirī-san wa ryūgakusei desu ka.",
+        "tr": {
+          "ru": "Эмили, вы иностранная студентка?",
+          "en": "Emily, are you an international student?",
+          "zh": "艾米莉是留学生吗？",
+          "uz": "Emili, siz chet ellik talabamisiz?",
+          "tg": "Эмилӣ, шумо донишҷӯи хориҷӣ ҳастед?"
+        }
+      },
+      {
+        "ko": "いいえ、ちがいます。",
+        "rom": "Iie, chigaimasu.",
+        "tr": {
+          "ru": "Нет, не так.",
+          "en": "No, that’s not right.",
+          "zh": "不，不是。",
+          "uz": "Yoʻq, unday emas.",
+          "tg": "Не, ин тавр нест."
+        }
+      },
+      {
+        "ko": "私 の 名前 は エミリー・ブラウン です。",
+        "rom": "Watashi no namae wa Emirī Buraun desu.",
+        "tr": {
+          "ru": "Меня зовут Эмили Браун.",
+          "en": "My name is Emily Brown.",
+          "zh": "我叫艾米莉·布朗。",
+          "uz": "Mening ismim Emili Braun.",
+          "tg": "Номи ман Эмилӣ Браун."
+        },
+        "note": {
+          "ru": "Японцы называют сначала фамилию: 山田 蓮. Иностранцы обычно — в своём порядке.",
+          "en": "Japanese say the surname first: 山田 蓮. Foreigners usually keep their own order.",
+          "zh": "日本人先说姓：山田 蓮。外国人一般保持自己的顺序。",
+          "uz": "Yaponlar avval familiya aytadi",
+          "tg": "Японҳо аввал насабро мегӯянд"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "私 __ エミリー です。",
+        "options": [
+          "は",
+          "の",
+          "か"
+        ],
+        "answer": "は",
+        "why": {
+          "ru": "は отмечает тему: «я — Эмили».",
+          "en": "は marks the topic.",
+          "zh": "は 标出话题。",
+          "uz": "は — mavzu",
+          "tg": "は — мавзӯъ"
+        }
+      },
+      {
+        "question": "山田さん __ みせ",
+        "options": [
+          "の",
+          "は",
+          "か"
+        ],
+        "answer": "の",
+        "why": {
+          "ru": "の — «чей»: заведение Ямады.",
+          "en": "の: Yamada’s shop.",
+          "zh": "の 表示所属。",
+          "uz": "の — …ning",
+          "tg": "の — …и"
+        }
+      },
+      {
+        "question": "がくせい です __。",
+        "options": [
+          "か",
+          "の",
+          "は"
+        ],
+        "answer": "か",
+        "why": {
+          "ru": "か в конце делает вопрос.",
+          "en": "か at the end makes a question.",
+          "zh": "句尾 か 构成疑问。",
+          "uz": "か — savol",
+          "tg": "か — савол"
+        }
+      },
+      {
+        "question": "私 は いしゃ __。",
+        "options": [
+          "じゃありません",
+          "じゃです",
+          "ありません"
+        ],
+        "answer": "じゃありません",
+        "why": {
+          "ru": "Отрицание существительного: じゃありません.",
+          "en": "Negative of a noun: じゃありません.",
+          "zh": "名词否定：じゃありません。",
+          "uz": "Inkor: じゃありません",
+          "tg": "Инкор: じゃありません"
+        }
+      },
+      {
+        "question": "お名前 は __ です か。",
+        "options": [
+          "なん",
+          "はい",
+          "どこ"
+        ],
+        "answer": "なん",
+        "why": {
+          "ru": "なん — «что»: как вас зовут?",
+          "en": "なん “what”: what’s your name?",
+          "zh": "なん“什么”。",
+          "uz": "なん — nima",
+          "tg": "なん — чӣ"
+        }
+      },
+      {
+        "question": "いいえ、__。",
+        "options": [
+          "ちがいます",
+          "そうです",
+          "はい"
+        ],
+        "answer": "ちがいます",
+        "why": {
+          "ru": "После いいえ — ちがいます.",
+          "en": "After いいえ: ちがいます.",
+          "zh": "いいえ 后接 ちがいます。",
+          "uz": "いいえ → ちがいます",
+          "tg": "いいえ → ちがいます"
+        }
+      },
+      {
+        "question": "おおさか だいがく __ がくせい",
+        "options": [
+          "の",
+          "は",
+          "か"
+        ],
+        "answer": "の",
+        "why": {
+          "ru": "Место учёбы через の.",
+          "en": "Where you study: の.",
+          "zh": "在哪儿上学用 の。",
+          "uz": "の",
+          "tg": "の"
+        }
+      },
+      {
+        "question": "__。私 は レン です。",
+        "options": [
+          "はじめまして",
+          "よろしく",
+          "ちがいます"
+        ],
+        "answer": "はじめまして",
+        "why": {
+          "ru": "Знакомство начинается с はじめまして.",
+          "en": "An introduction starts with はじめまして.",
+          "zh": "自我介绍以 はじめまして 开头。",
+          "uz": "はじめまして bilan boshlanadi",
+          "tg": "Бо はじめまして оғоз мешавад"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "はじめまして。",
+      "rom": "Hajimemashite.",
+      "tr": {
+        "ru": "Здравствуйте, приятно познакомиться.",
+        "en": "Nice to meet you.",
+        "zh": "初次见面。",
+        "uz": "Tanishganimdan xursandman.",
+        "tg": "Аз шиносоӣ шодам."
+      }
+    },
+    {
+      "ko": "私 の 名前 は エミリー です。",
+      "rom": "Watashi no namae wa Emirī desu.",
+      "tr": {
+        "ru": "Меня зовут Эмили.",
+        "en": "My name is Emily.",
+        "zh": "我叫艾米莉。",
+        "uz": "Mening ismim Emili.",
+        "tg": "Номи ман Эмилӣ."
+      }
+    },
+    {
+      "ko": "カナダ人 です。にじゅうさん さい です。",
+      "rom": "Kanadajin desu. Nijūsan sai desu.",
+      "tr": {
+        "ru": "Я из Канады. Мне 23 года.",
+        "en": "I’m Canadian. I’m 23.",
+        "zh": "我是加拿大人，二十三岁。",
+        "uz": "Kanadalikman. 23 yoshdaman.",
+        "tg": "Канадагӣ. 23-солаам."
+      }
+    },
+    {
+      "ko": "おおさか だいがく の りゅうがくせい です。",
+      "rom": "Ōsaka daigaku no ryūgakusei desu.",
+      "tr": {
+        "ru": "Я иностранная студентка Осакского университета.",
+        "en": "I’m an international student at Osaka University.",
+        "zh": "我是大阪大学的留学生。",
+        "uz": "Osaka universitetining chet ellik talabasiman.",
+        "tg": "Донишҷӯи хориҷии донишгоҳи Осака."
+      }
+    },
+    {
+      "ko": "せんこう は にほんご です。",
+      "rom": "Senkō wa nihongo desu.",
+      "tr": {
+        "ru": "Моя специальность — японский язык.",
+        "en": "My major is Japanese.",
+        "zh": "我的专业是日语。",
+        "uz": "Mutaxassisligim — yapon tili.",
+        "tg": "Ихтисосам — забони японӣ."
+      },
+      "note": {
+        "ru": "せんこう — специальность",
+        "en": "せんこう: major",
+        "zh": "せんこう：专业",
+        "uz": "せんこう — mutaxassislik",
+        "tg": "せんこう — ихтисос"
+      }
+    },
+    {
+      "ko": "ともだち は 山田さん です。",
+      "rom": "Tomodachi wa Yamada-san desu.",
+      "tr": {
+        "ru": "Мой друг — господин Ямада.",
+        "en": "My friend is Mr Yamada.",
+        "zh": "我的朋友是山田先生。",
+        "uz": "Doʻstim — Yamada.",
+        "tg": "Дӯстам — Ямада."
+      }
+    },
+    {
+      "ko": "山田さん は がくせい じゃありません。りょうりにん です。",
+      "rom": "Yamada-san wa gakusei ja arimasen. Ryōrinin desu.",
+      "tr": {
+        "ru": "Ямада не студент. Он повар.",
+        "en": "Mr Yamada isn’t a student. He’s a cook.",
+        "zh": "山田不是学生，是厨师。",
+        "uz": "Yamada talaba emas. U oshpaz.",
+        "tg": "Ямада донишҷӯ нест. Ӯ ошпаз аст."
+      }
+    },
+    {
+      "ko": "よろしく おねがいします。",
+      "rom": "Yoroshiku onegai shimasu.",
+      "tr": {
+        "ru": "Прошу любить и жаловать.",
+        "en": "Pleased to meet you.",
+        "zh": "请多关照。",
+        "uz": "Tanishganimdan xursandman.",
+        "tg": "Бо умеди дӯстӣ."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "すみません。アルバイト の めんせつ です。",
+        "rom": "Sumimasen. Arubaito no mensetsu desu.",
+        "tr": {
+          "ru": "Извините. Я на собеседование, на подработку.",
+          "en": "Excuse me. I’m here for the part-time job interview.",
+          "zh": "打扰了，我是来面试打工的。",
+          "uz": "Kechirasiz, ish suhbatiga keldim.",
+          "tg": "Бубахшед, ба мусоҳибаи кор омадам."
+        },
+        "note": {
+          "ru": "めんせつ — собеседование",
+          "en": "めんせつ: interview",
+          "zh": "めんせつ：面试",
+          "uz": "めんせつ — suhbat",
+          "tg": "めんせつ — мусоҳиба"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "あ、エミリーさん！",
+        "rom": "A, Emirī-san!",
+        "tr": {
+          "ru": "О, Эмили!",
+          "en": "Oh, Emily!",
+          "zh": "啊，艾米莉！",
+          "uz": "E, Emili!",
+          "tg": "О, Эмилӣ!"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい。でも、きょう は きちんと。はじめまして。",
+        "rom": "Hai. Demo, kyō wa kichinto. Hajimemashite.",
+        "tr": {
+          "ru": "Да. Но сегодня — как положено. Здравствуйте.",
+          "en": "Yes. But today, properly. Nice to meet you.",
+          "zh": "对。不过今天要正式一点。初次见面。",
+          "uz": "Ha. Lekin bugun rasmiy. Tanishganimdan xursandman.",
+          "tg": "Ҳа. Вале имрӯз расмӣ. Аз шиносоӣ шодам."
+        },
+        "note": {
+          "ru": "きちんと — как следует, аккуратно",
+          "en": "きちんと: properly",
+          "zh": "きちんと：好好地",
+          "uz": "きちんと — tartib bilan",
+          "tg": "きちんと — бо тартиб"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "はじめまして。山田 です。",
+        "rom": "Hajimemashite. Yamada desu.",
+        "tr": {
+          "ru": "Здравствуйте. Ямада.",
+          "en": "Nice to meet you. I’m Yamada.",
+          "zh": "初次见面，我姓山田。",
+          "uz": "Tanishganimdan xursandman. Yamada.",
+          "tg": "Шодам. Ямада."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "お名前 は？",
+        "rom": "O-namae wa?",
+        "tr": {
+          "ru": "Ваше имя?",
+          "en": "Your name?",
+          "zh": "您叫什么名字？",
+          "uz": "Ismingiz?",
+          "tg": "Номатон?"
+        },
+        "note": {
+          "ru": "В разговоре です か часто опускают.",
+          "en": "In speech です か is often dropped.",
+          "zh": "口语里常省略 です か。",
+          "uz": "です か tushib qoladi",
+          "tg": "です か меафтад"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "エミリー・ブラウン です。カナダ人 です。",
+        "rom": "Emirī Buraun desu. Kanadajin desu.",
+        "tr": {
+          "ru": "Эмили Браун. Я из Канады.",
+          "en": "Emily Brown. I’m Canadian.",
+          "zh": "艾米莉·布朗，加拿大人。",
+          "uz": "Emili Braun. Kanadalikman.",
+          "tg": "Эмилӣ Браун. Канадагӣ."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "がくせい です か。",
+        "rom": "Gakusei desu ka.",
+        "tr": {
+          "ru": "Вы студентка?",
+          "en": "Are you a student?",
+          "zh": "您是学生吗？",
+          "uz": "Talabamisiz?",
+          "tg": "Донишҷӯед?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい、おおさか だいがく の りゅうがくせい です。",
+        "rom": "Hai, Ōsaka daigaku no ryūgakusei desu.",
+        "tr": {
+          "ru": "Да, иностранная студентка Осакского университета.",
+          "en": "Yes, an international student at Osaka University.",
+          "zh": "是的，我是大阪大学的留学生。",
+          "uz": "Ha, Osaka universitetida oʻqiyman.",
+          "tg": "Ҳа, дар донишгоҳи Осака мехонам."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "にほんご の がくせい です か。",
+        "rom": "Nihongo no gakusei desu ka.",
+        "tr": {
+          "ru": "Изучаете японский?",
+          "en": "Do you study Japanese?",
+          "zh": "是学日语的吗？",
+          "uz": "Yapon tili talabasimisiz?",
+          "tg": "Донишҷӯи забони японӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい。でも、まだ へた です。",
+        "rom": "Hai. Demo, mada heta desu.",
+        "tr": {
+          "ru": "Да. Но пока плохо говорю.",
+          "en": "Yes. But I’m still bad at it.",
+          "zh": "是的，不过还说得不好。",
+          "uz": "Ha, lekin hali yomon.",
+          "tg": "Ҳа, вале ҳоло бад."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "だいじょうぶ です。ごうかく！",
+        "rom": "Daijōbu desu. Gōkaku!",
+        "tr": {
+          "ru": "Ничего страшного. Вы приняты!",
+          "en": "That’s fine. You’re hired!",
+          "zh": "没关系，录取了！",
+          "uz": "Hechqisi yoʻq. Qabul qilindingiz!",
+          "tg": "Ҳеҷ гап не. Қабул шудед!"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ほんとう です か！ よろしく おねがいします！",
+        "rom": "Hontō desu ka! Yoroshiku onegai shimasu!",
+        "tr": {
+          "ru": "Правда?! Буду стараться!",
+          "en": "Really?! I’ll do my best!",
+          "zh": "真的吗！请多关照！",
+          "uz": "Rostdanmi! Rahmat!",
+          "tg": "Ростӣ! Ташаккур!"
+        },
+        "note": {
+          "ru": "Эмили низко кланяется.",
+          "en": "Emily bows deeply.",
+          "zh": "艾米莉深深鞠了一躬。",
+          "uz": "Emili taʼzim qiladi",
+          "tg": "Эмилӣ таъзим мекунад"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "めいし",
+    "fact": {
+      "ru": "При знакомстве по работе японцы обмениваются визитками — めいし. Визитку подают двумя руками, текстом к собеседнику, и с поклоном. Полученную карточку не убирают сразу в карман: её кладут на стол перед собой до конца встречи. Писать на чужой визитке при владельце невежливо.",
+      "en": "At work meetings Japanese people exchange business cards, めいし. You offer a card with both hands, text facing the other person, with a bow. Don’t pocket a card straight away: keep it on the table in front of you until the meeting ends. Writing on someone’s card in front of them is rude.",
+      "zh": "工作场合初次见面，日本人会交换名片（めいし）。递名片要用双手，文字朝向对方，同时鞠躬。收到的名片不要马上放进口袋，要放在面前的桌上直到会面结束。当着对方的面在名片上写字很失礼。",
+      "uz": "Yaponlar tashrif qogʻozi (めいし) almashadi: ikki qoʻl bilan, taʼzim bilan beriladi.",
+      "tg": "Японҳо корти ташриф (めいし) иваз мекунанд: бо ду даст ва таъзим."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Представьтесь вслух: はじめまして → 私 は … です → кто вы и откуда → よろしく おねがいします. Запишите это катаканой и хираганой.",
+      "en": "Introduce yourself aloud: はじめまして → 私 は … です → who you are and where from → よろしく おねがいします. Write it down in kana.",
+      "zh": "大声自我介绍：はじめまして → 私 は … です → 身份和国籍 → よろしく おねがいします。用假名写下来。",
+      "uz": "Oʻzingizni tanishtiring va kanada yozing.",
+      "tg": "Худро муаррифӣ кунед ва бо кана нависед."
+    },
+    "summary": [
+      {
+        "ru": "Представляюсь: はじめまして … よろしく おねがいします",
+        "en": "I can introduce myself: はじめまして … よろしく おねがいします",
+        "zh": "会自我介绍",
+        "uz": "Oʻzimni tanishtiraman",
+        "tg": "Худро муаррифӣ мекунам"
+      },
+      {
+        "ru": "Говорю «это — …» и «это не …»: です / じゃありません",
+        "en": "I can say “is” and “isn’t”: です / じゃありません",
+        "zh": "会说 です / じゃありません",
+        "uz": "です / じゃありません",
+        "tg": "です / じゃありません"
+      },
+      {
+        "ru": "Задаю вопрос с か и отвечаю はい / いいえ",
+        "en": "I can ask with か and answer はい / いいえ",
+        "zh": "会用 か 提问并回答",
+        "uz": "か bilan soʻrayman",
+        "tg": "Бо か мепурсам"
+      },
+      {
+        "ru": "Связываю слова через の: 私 の 名前",
+        "en": "I can link nouns with の: 私 の 名前",
+        "zh": "会用 の 连接名词",
+        "uz": "の: 私 の 名前",
+        "tg": "の: 私 の 名前"
+      },
+      {
+        "ru": "Знаю кандзи 私, 名, 前",
+        "en": "I know the kanji 私, 名, 前",
+        "zh": "认识 私、名、前",
+        "uz": "私, 名, 前",
+        "tg": "私, 名, 前"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1158 @@
+{
+  "id": "ja-lesson-2",
+  "slug": "lesson-2",
+  "number": 2,
+  "status": "ready",
+  "track": "learn",
+  "hz": "これ",
+  "title": {
+    "ru": "Урок 2. Это что?",
+    "en": "Lesson 2. What is this?",
+    "zh": "第2课 · 这是什么？",
+    "uz": "2-dars. Bu nima?",
+    "tg": "Дарси 2. Ин чист?"
+  },
+  "subtitle": {
+    "ru": "Показать на вещь, спросить «что это?» и «чьё?», сказать «тоже». 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Point at things, ask “what is it?” and “whose?”, and say “too”. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "指着东西问“这是什么”“是谁的”，会说“也”。20个单词、4个语法点、课文和对话。",
+    "uz": "Narsani koʻrsatish, «bu nima?», «kimniki?». 20 soʻz.",
+    "tg": "Ишора ба чиз, «ин чист?», «аз кист?». 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 1",
+      "en": "Review of lesson 1",
+      "zh": "复习第1课",
+      "uz": "1-darsni takrorlash",
+      "tg": "Такрори дарси 1"
+    },
+    "gram": {
+      "ru": "Грамматика: これ / この, だれ の, も",
+      "en": "Grammar: これ / この, だれ の, も",
+      "zh": "语法：これ / この、だれ の、も",
+      "uz": "Grammatika: これ / この, だれ の, も",
+      "tg": "Грамматика: これ / この, だれ の, も"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Пять вопросов по уроку 1: знакомство, です, か и の.",
+      "en": "Five questions on lesson 1: introductions, です, か and の.",
+      "zh": "第1课的五道题：自我介绍、です、か 和 の。",
+      "uz": "1-dars boʻyicha besh savol.",
+      "tg": "Панҷ савол аз дарси 1."
+    },
+    "words": {
+      "ru": "20 слов: вещи вокруг и указательные слова. Кандзи урока — 何 и 車.",
+      "en": "20 words: everyday things and pointing words. Lesson kanji: 何 and 車.",
+      "zh": "20个词：身边的东西和指示词。本课汉字：何、車。",
+      "uz": "20 soʻz: narsalar. Kandzi: 何, 車.",
+      "tg": "20 калима: ашё. Канҷӣ: 何, 車."
+    },
+    "gram": {
+      "ru": "Как показать на вещь: これ / この, спросить «чьё?» и сказать «тоже».",
+      "en": "How to point at things with これ / この, ask “whose?” and say “too”.",
+      "zh": "怎样指东西（これ/この）、问“谁的”、说“也”。",
+      "uz": "これ/この, だれ の, も.",
+      "tg": "これ/この, だれ の, も."
+    },
+    "text": {
+      "ru": "Короткая экскурсия по раменной. Найдите все これ / それ / あれ и все も.",
+      "en": "A short tour of the ramen shop. Find every これ / それ / あれ and every も.",
+      "zh": "拉面店小参观。找出所有的 これ/それ/あれ 和 も。",
+      "uz": "Ramen doʻkoni boʻylab sayohat.",
+      "tg": "Сайр дар дӯкони рамен."
+    },
+    "rep": {
+      "ru": "Соберите слова из каны и пройдите короткий тест без подсказок.",
+      "en": "Build words from kana and take a short quiz without hints.",
+      "zh": "用假名拼词，再做一个不看提示的小测验。",
+      "uz": "Soʻzlarni kanadan yigʻing va qisqa test.",
+      "tg": "Калимаҳоро аз кана созед ва санҷиши кӯтоҳ."
+    },
+    "dlg": {
+      "ru": "Первый рабочий день Эмили: всё вокруг новое, а её вещи разбросаны по всей раменной.",
+      "en": "Emily’s first day at work: everything is new, and her things are all over the shop.",
+      "zh": "艾米莉上班第一天：什么都新鲜，她的东西却丢得满店都是。",
+      "uz": "Emilining birinchi ish kuni.",
+      "tg": "Рӯзи аввали кори Эмилӣ."
+    },
+    "wrap": {
+      "ru": "Покажите на 5 вещей вокруг и назовите их с これ / それ / あれ. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Point at 5 things around you and name them with これ / それ / あれ. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "指着身边5样东西，用 これ/それ/あれ 说出来。第1、3、7、14、30天复习。",
+      "uz": "5 narsani これ/それ/あれ bilan ayting.",
+      "tg": "5 чизро бо これ/それ/あれ гӯед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Меня зовут Эмили.»",
+        "en": "“My name is Emily.”",
+        "zh": "“我叫艾米莉。”",
+        "uz": "«Ismim Emili.»",
+        "tg": "«Номам Эмилӣ.»"
+      },
+      "options": [
+        "私 の 名前 は エミリー です。",
+        "私 は 名前 の エミリー です。",
+        "私 の エミリー は 名前 です。"
+      ],
+      "answer": "私 の 名前 は エミリー です。",
+      "why": {
+        "ru": "私 の 名前 — «моё имя».",
+        "en": "私 の 名前 “my name”.",
+        "zh": "私 の 名前“我的名字”。",
+        "uz": "私 の 名前",
+        "tg": "私 の 名前"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как спросить «вы студент?»",
+        "en": "How do you ask “Are you a student?”",
+        "zh": "“你是学生吗？”怎么说？",
+        "uz": "«Talabamisiz?»",
+        "tg": "«Донишҷӯед?»"
+      },
+      "options": [
+        "がくせい です か。",
+        "がくせい か です。",
+        "か がくせい です。"
+      ],
+      "answer": "がくせい です か。",
+      "why": {
+        "ru": "か — в самом конце.",
+        "en": "か goes at the very end.",
+        "zh": "か 放在句尾。",
+        "uz": "か — oxirida",
+        "tg": "か — дар охир"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я не врач.»",
+        "en": "“I’m not a doctor.”",
+        "zh": "“我不是医生。”",
+        "uz": "«Men shifokor emasman.»",
+        "tg": "«Ман духтур нестам.»"
+      },
+      "options": [
+        "私 は いしゃ じゃありません。",
+        "私 は いしゃ ありません。",
+        "私 は いしゃ です じゃ。"
+      ],
+      "answer": "私 は いしゃ じゃありません。",
+      "why": {
+        "ru": "Отрицание — じゃありません.",
+        "en": "The negative is じゃありません.",
+        "zh": "否定用 じゃありません。",
+        "uz": "じゃありません",
+        "tg": "じゃありません"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Что говорят в конце знакомства?",
+        "en": "What do you say at the end of an introduction?",
+        "zh": "自我介绍结尾说什么？",
+        "uz": "Tanishuv oxirida nima deyiladi?",
+        "tg": "Дар охири шиносоӣ чӣ мегӯянд?"
+      },
+      "options": [
+        "よろしく おねがいします",
+        "はじめまして",
+        "ちがいます"
+      ],
+      "answer": "よろしく おねがいします",
+      "why": {
+        "ru": "はじめまして — в начале, よろしく — в конце.",
+        "en": "はじめまして opens, よろしく closes.",
+        "zh": "はじめまして 开头，よろしく 结尾。",
+        "uz": "よろしく — oxirida",
+        "tg": "よろしく — дар охир"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 名前?",
+        "en": "How do you read 名前?",
+        "zh": "名前 怎么读？",
+        "uz": "名前?",
+        "tg": "名前?"
+      },
+      "options": [
+        "なまえ",
+        "めいぜん",
+        "なぜん"
+      ],
+      "answer": "なまえ",
+      "why": {
+        "ru": "名前 — なまえ, «имя».",
+        "en": "名前 is なまえ, “name”.",
+        "zh": "名前 读 なまえ。",
+        "uz": "なまえ — ism",
+        "tg": "なまえ — ном"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "これ",
+      "rom": "kore",
+      "meaning": {
+        "ru": "это (возле меня)",
+        "en": "this (near me)",
+        "zh": "这个（离我近）",
+        "uz": "bu (menga yaqin)",
+        "tg": "ин (назди ман)"
+      }
+    },
+    {
+      "ko": "それ",
+      "rom": "sore",
+      "meaning": {
+        "ru": "это, то (возле вас)",
+        "en": "that (near you)",
+        "zh": "那个（离你近）",
+        "uz": "shu (sizga yaqin)",
+        "tg": "он (назди шумо)"
+      }
+    },
+    {
+      "ko": "あれ",
+      "rom": "are",
+      "meaning": {
+        "ru": "вон то (далеко от обоих)",
+        "en": "that over there",
+        "zh": "那个（离双方都远）",
+        "uz": "ana u (uzoqda)",
+        "tg": "ана он (дур)"
+      }
+    },
+    {
+      "ko": "どれ",
+      "rom": "dore",
+      "meaning": {
+        "ru": "который?",
+        "en": "which one?",
+        "zh": "哪个",
+        "uz": "qaysi biri?",
+        "tg": "кадомаш?"
+      }
+    },
+    {
+      "ko": "この",
+      "rom": "kono",
+      "meaning": {
+        "ru": "этот (+ сущ.)",
+        "en": "this (+ noun)",
+        "zh": "这（+名词）",
+        "uz": "bu (+ ot)",
+        "tg": "ин (+ исм)"
+      }
+    },
+    {
+      "ko": "その",
+      "rom": "sono",
+      "meaning": {
+        "ru": "тот (+ сущ., возле вас)",
+        "en": "that (+ noun, near you)",
+        "zh": "那（+名词，离你近）",
+        "uz": "shu (+ ot)",
+        "tg": "он (+ исм)"
+      }
+    },
+    {
+      "ko": "あの",
+      "rom": "ano",
+      "meaning": {
+        "ru": "вон тот (+ сущ.)",
+        "en": "that (+ noun) over there",
+        "zh": "那（+名词，远处）",
+        "uz": "ana u (+ ot)",
+        "tg": "ана он (+ исм)"
+      }
+    },
+    {
+      "ko": "何",
+      "rom": "なん / なに · nan / nani",
+      "meaning": {
+        "ru": "что",
+        "en": "what",
+        "zh": "什么",
+        "uz": "nima",
+        "tg": "чӣ"
+      },
+      "note": {
+        "ru": "Кандзи урока. Перед です и の — なん, в остальных случаях — なに.",
+        "en": "Lesson kanji. Before です and の it’s なん, otherwise なに.",
+        "zh": "本课汉字。在 です、の 前读 なん，其他读 なに。",
+        "uz": "です oldidan なん",
+        "tg": "Пеш аз です — なん"
+      }
+    },
+    {
+      "ko": "車",
+      "rom": "くるま · kuruma",
+      "meaning": {
+        "ru": "машина",
+        "en": "car",
+        "zh": "汽车",
+        "uz": "mashina",
+        "tg": "мошин"
+      },
+      "note": {
+        "ru": "Кандзи урока: вид сверху на телегу с колёсами.",
+        "en": "Lesson kanji: a cart with wheels, seen from above.",
+        "zh": "本课汉字：从上往下看的带轮子的车。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "だれ",
+      "rom": "dare",
+      "meaning": {
+        "ru": "кто",
+        "en": "who",
+        "zh": "谁",
+        "uz": "kim",
+        "tg": "кӣ"
+      }
+    },
+    {
+      "ko": "かさ",
+      "rom": "kasa",
+      "meaning": {
+        "ru": "зонт",
+        "en": "umbrella",
+        "zh": "伞",
+        "uz": "soyabon",
+        "tg": "чатр"
+      }
+    },
+    {
+      "ko": "かばん",
+      "rom": "kaban",
+      "meaning": {
+        "ru": "сумка, портфель",
+        "en": "bag",
+        "zh": "包",
+        "uz": "sumka",
+        "tg": "сумка"
+      }
+    },
+    {
+      "ko": "さいふ",
+      "rom": "saifu",
+      "meaning": {
+        "ru": "кошелёк",
+        "en": "wallet",
+        "zh": "钱包",
+        "uz": "hamyon",
+        "tg": "ҳамён"
+      }
+    },
+    {
+      "ko": "かぎ",
+      "rom": "kagi",
+      "meaning": {
+        "ru": "ключ",
+        "en": "key",
+        "zh": "钥匙",
+        "uz": "kalit",
+        "tg": "калид"
+      }
+    },
+    {
+      "ko": "とけい",
+      "rom": "tokei",
+      "meaning": {
+        "ru": "часы",
+        "en": "clock, watch",
+        "zh": "钟表",
+        "uz": "soat",
+        "tg": "соат"
+      }
+    },
+    {
+      "ko": "スマホ",
+      "rom": "sumaho",
+      "meaning": {
+        "ru": "смартфон",
+        "en": "smartphone",
+        "zh": "智能手机",
+        "uz": "smartfon",
+        "tg": "смартфон"
+      },
+      "note": {
+        "ru": "от smartphone",
+        "en": "from smartphone",
+        "zh": "来自 smartphone",
+        "uz": "smartphone",
+        "tg": "smartphone"
+      },
+      "loan": true
+    },
+    {
+      "ko": "めがね",
+      "rom": "megane",
+      "meaning": {
+        "ru": "очки",
+        "en": "glasses",
+        "zh": "眼镜",
+        "uz": "koʻzoynak",
+        "tg": "айнак"
+      }
+    },
+    {
+      "ko": "はし",
+      "rom": "hashi",
+      "meaning": {
+        "ru": "палочки для еды",
+        "en": "chopsticks",
+        "zh": "筷子",
+        "uz": "choʻplar",
+        "tg": "чӯбчаҳо"
+      }
+    },
+    {
+      "ko": "じしょ",
+      "rom": "jisho",
+      "meaning": {
+        "ru": "словарь",
+        "en": "dictionary",
+        "zh": "词典",
+        "uz": "lugʻat",
+        "tg": "луғат"
+      }
+    },
+    {
+      "ko": "ざっし",
+      "rom": "zasshi",
+      "meaning": {
+        "ru": "журнал",
+        "en": "magazine",
+        "zh": "杂志",
+        "uz": "jurnal",
+        "tg": "маҷалла"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. これ・それ・あれ・どれ",
+          "en": "1. これ・それ・あれ・どれ",
+          "zh": "1. これ・それ・あれ・どれ",
+          "uz": "1. これ・それ・あれ・どれ",
+          "tg": "1. これ・それ・あれ・どれ"
+        },
+        "body": {
+          "ru": "В японском три «это», и выбор зависит от того, <b>где вещь</b>. <b>これ</b> — рядом со мной, <b>それ</b> — рядом с вами, <b>あれ</b> — далеко от нас обоих. Вопрос — <b>どれ</b> «который из них?». Если вы спрашиваете про вещь у собеседника, говорите それ, а он ответит これ: — それ は 何 です か。 — これ は はし です。",
+          "en": "Japanese has three words for “this/that”, chosen by <b>where the thing is</b>. <b>これ</b> is near me, <b>それ</b> is near you, <b>あれ</b> is far from both of us. The question word is <b>どれ</b> “which one?”. If you ask about something the other person holds, say それ, and they answer with これ: — それ は 何 です か。 — これ は はし です。",
+          "zh": "日语有三个“这/那”，按<b>东西在哪儿</b>来选。<b>これ</b> 离我近，<b>それ</b> 离你近，<b>あれ</b> 离我们俩都远。疑问词是 <b>どれ</b>“哪个”。问对方手里的东西用 それ，对方回答用 これ：— それ は 何 です か。— これ は はし です。",
+          "uz": "これ — menga yaqin, それ — sizga yaqin, あれ — ikkalamizdan uzoq, どれ — qaysi?",
+          "tg": "これ — назди ман, それ — назди шумо, あれ — аз ҳардуямон дур, どれ — кадомаш?"
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. この・その・あの + существительное",
+          "en": "2. この・その・あの + noun",
+          "zh": "2. この・その・あの + 名词",
+          "uz": "2. この・その・あの + ot",
+          "tg": "2. この・その・あの + исм"
+        },
+        "body": {
+          "ru": "<b>これ</b> стоит само по себе, а <b>この</b> всегда держится за существительное: これ は かさ です «это зонт», но <b>この</b> かさ は 私 の です «этот зонт — мой». Пары те же: その・あの, вопрос — <b>どの</b>: どの かばん です か «какая сумка?». Нельзя сказать «この です» — после この нужно слово.",
+          "en": "<b>これ</b> stands alone, but <b>この</b> always needs a noun: これ は かさ です “this is an umbrella”, but <b>この</b> かさ は 私 の です “this umbrella is mine”. Same for その・あの, and the question form <b>どの</b>: どの かばん です か “which bag?”. You can’t say この です: この must be followed by a noun.",
+          "zh": "<b>これ</b> 可以单独用，<b>この</b> 后面必须跟名词：これ は かさ です“这是伞”，<b>この</b> かさ は 私 の です“这把伞是我的”。その・あの 同理，疑问形式是 <b>どの</b>：どの かばん です か“哪个包？”。不能说 この です，この 后面一定要有名词。",
+          "uz": "これ yolgʻiz, この esa ot bilan: この かさ. Savol: どの.",
+          "tg": "これ танҳо, この бо исм: この かさ. Савол: どの."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Чьё это? だれ の",
+          "en": "3. Whose is it? だれ の",
+          "zh": "3. 是谁的？だれ の",
+          "uz": "3. Kimniki? だれ の",
+          "tg": "3. Аз кист? だれ の"
+        },
+        "body": {
+          "ru": "Вы уже знаете の «чей». Если вещь понятна из контекста, второе слово можно опустить: これ は 私 の かさ です → これ は <b>私 の</b> です «это моё». Вопрос «чьё?» — <b>だれ の</b> です か. Вежливее про человека — <b>どなた</b>, но だれ тоже нормально.",
+          "en": "You know の “whose”. If the thing is clear from context, drop the second noun: これ は 私 の かさ です → これ は <b>私 の</b> です “it’s mine”. “Whose is it?” is <b>だれ の</b> です か. どなた is a politer “who”, but だれ is fine.",
+          "zh": "你已经会用 の 表示“的”。如果说的东西很清楚，后面的名词可以省：これ は 私 の かさ です → これ は <b>私 の</b> です“这是我的”。问“谁的？”说 <b>だれ の</b> です か。更客气的“谁”是 どなた，不过 だれ 也可以。",
+          "uz": "これ は 私 の です — bu meniki. Kimniki? — だれ の です か.",
+          "tg": "これ は 私 の です — ин аз ман. Аз кист? — だれ の です か."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. も — «тоже»",
+          "en": "4. も: “too, also”",
+          "zh": "4. も——“也”",
+          "uz": "4. も — «ham»",
+          "tg": "4. も — «ҳам»"
+        },
+        "body": {
+          "ru": "<b>も</b> встаёт на место <b>は</b> и значит «тоже»: 私 は がくせい です。ともだち <b>も</b> がくせい です «друг тоже студент». Нельзя ставить は и も вместе. С отрицанием も значит «тоже не»: 私 <b>も</b> いしゃ じゃありません «я тоже не врач». Две вещи сразу: かさ <b>も</b> かばん <b>も</b> 私 の です «и зонт, и сумка — мои».",
+          "en": "<b>も</b> takes the place of <b>は</b> and means “too”: 私 は がくせい です。ともだち <b>も</b> がくせい です “my friend is a student too”. Never use は and も together. With a negative it means “not … either”: 私 <b>も</b> いしゃ じゃありません “I’m not a doctor either”. Two things at once: かさ <b>も</b> かばん <b>も</b> 私 の です “both the umbrella and the bag are mine”.",
+          "zh": "<b>も</b> 替换 <b>は</b>，意思是“也”：私 は がくせい です。ともだち <b>も</b> がくせい です“朋友也是学生”。は 和 も 不能连用。和否定一起用是“也不”：私 <b>も</b> いしゃ じゃありません“我也不是医生”。两样东西：かさ <b>も</b> かばん <b>も</b> 私 の です“伞和包都是我的”。",
+          "uz": "も は oʻrniga keladi: ともだち も がくせい です — doʻstim ham talaba.",
+          "tg": "も ба ҷойи は меояд: ともだち も がくせい です — дӯстам ҳам донишҷӯ."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "これ は 何 です か。",
+        "rom": "Kore wa nan desu ka.",
+        "tr": {
+          "ru": "Что это?",
+          "en": "What is this?",
+          "zh": "这是什么？",
+          "uz": "Bu nima?",
+          "tg": "Ин чист?"
+        }
+      },
+      {
+        "ko": "それ は れんげ です。",
+        "rom": "Sore wa renge desu.",
+        "tr": {
+          "ru": "Это ложка для рамэна.",
+          "en": "That’s a ramen spoon.",
+          "zh": "那是汤勺。",
+          "uz": "Bu ramen qoshigʻi.",
+          "tg": "Ин қошуқи рамен."
+        },
+        "note": {
+          "ru": "れんげ — керамическая ложка",
+          "en": "れんげ: ceramic soup spoon",
+          "zh": "れんげ：陶瓷汤勺",
+          "uz": "れんげ — qoshiq",
+          "tg": "れんげ — қошуқ"
+        }
+      },
+      {
+        "ko": "あの 車 は 山田さん の です。",
+        "rom": "Ano kuruma wa Yamada-san no desu.",
+        "tr": {
+          "ru": "Вон та машина — Ямады.",
+          "en": "That car over there is Mr Yamada’s.",
+          "zh": "那辆车是山田的。",
+          "uz": "Ana u mashina Yamadaniki.",
+          "tg": "Он мошин аз Ямада."
+        }
+      },
+      {
+        "ko": "この かさ は だれ の です か。",
+        "rom": "Kono kasa wa dare no desu ka.",
+        "tr": {
+          "ru": "Чей это зонт?",
+          "en": "Whose umbrella is this?",
+          "zh": "这把伞是谁的？",
+          "uz": "Bu soyabon kimniki?",
+          "tg": "Ин чатр аз кист?"
+        }
+      },
+      {
+        "ko": "エミリーさん の は どれ です か。",
+        "rom": "Emirī-san no wa dore desu ka.",
+        "tr": {
+          "ru": "Который ваш, Эмили?",
+          "en": "Which one is yours, Emily?",
+          "zh": "艾米莉，你的是哪个？",
+          "uz": "Emili, sizniki qaysi?",
+          "tg": "Эмилӣ, аз шумо кадомаш?"
+        }
+      },
+      {
+        "ko": "かさ も かばん も 私 の です。",
+        "rom": "Kasa mo kaban mo watashi no desu.",
+        "tr": {
+          "ru": "И зонт, и сумка — мои.",
+          "en": "Both the umbrella and the bag are mine.",
+          "zh": "伞和包都是我的。",
+          "uz": "Soyabon ham, sumka ham meniki.",
+          "tg": "Чатр ҳам, сумка ҳам аз ман."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "__ は 私 の かぎ です。",
+        "options": [
+          "これ",
+          "それ",
+          "あれ"
+        ],
+        "answer": "これ",
+        "why": {
+          "ru": "Вещь рядом со мной — これ.",
+          "en": "Near me: これ.",
+          "zh": "离我近用 これ。",
+          "uz": "Menga yaqin — これ",
+          "tg": "Назди ман — これ"
+        },
+        "hint": {
+          "ru": "Ключ у меня в руке.",
+          "en": "The key is in my hand.",
+          "zh": "钥匙在我手里。",
+          "uz": "Kalit qoʻlimda.",
+          "tg": "Калид дар дасти ман."
+        }
+      },
+      {
+        "question": "__ かばん は だれ の です か。",
+        "options": [
+          "この",
+          "これ",
+          "どれ"
+        ],
+        "answer": "この",
+        "why": {
+          "ru": "Перед существительным — この.",
+          "en": "Before a noun: この.",
+          "zh": "名词前用 この。",
+          "uz": "Ot oldidan — この",
+          "tg": "Пеш аз исм — この"
+        }
+      },
+      {
+        "question": "ともだち __ がくせい です。",
+        "options": [
+          "も",
+          "は",
+          "の"
+        ],
+        "answer": "も",
+        "why": {
+          "ru": "«Тоже» — も вместо は.",
+          "en": "“Too”: も instead of は.",
+          "zh": "“也”用 も。",
+          "uz": "«ham» — も",
+          "tg": "«ҳам» — も"
+        },
+        "hint": {
+          "ru": "Друг тоже студент.",
+          "en": "My friend is a student too.",
+          "zh": "朋友也是学生。",
+          "uz": "Doʻstim ham talaba.",
+          "tg": "Дӯстам ҳам донишҷӯ."
+        }
+      },
+      {
+        "question": "それ は 何 です か。— __ は じしょ です。",
+        "options": [
+          "これ",
+          "それ",
+          "あの"
+        ],
+        "answer": "これ",
+        "why": {
+          "ru": "Спросили про вещь у меня — отвечаю これ.",
+          "en": "Asked about what I hold: answer これ.",
+          "zh": "问我手里的，我答 これ。",
+          "uz": "これ",
+          "tg": "これ"
+        }
+      },
+      {
+        "question": "この さいふ は __ の です か。",
+        "options": [
+          "だれ",
+          "何",
+          "どれ"
+        ],
+        "answer": "だれ",
+        "why": {
+          "ru": "«Чей?» — だれ の.",
+          "en": "“Whose?”: だれ の.",
+          "zh": "“谁的”：だれ の。",
+          "uz": "だれ の",
+          "tg": "だれ の"
+        }
+      },
+      {
+        "question": "__ は 何 です か。",
+        "options": [
+          "あれ",
+          "これ",
+          "この"
+        ],
+        "answer": "あれ",
+        "why": {
+          "ru": "Далеко от обоих — あれ.",
+          "en": "Far from both: あれ.",
+          "zh": "离双方都远用 あれ。",
+          "uz": "Uzoq — あれ",
+          "tg": "Дур — あれ"
+        },
+        "hint": {
+          "ru": "Вещь далеко от нас обоих.",
+          "en": "The thing is far from both of us.",
+          "zh": "东西离我们俩都远。",
+          "uz": "Narsa ikkalamizdan uzoq.",
+          "tg": "Чиз аз ҳардуямон дур."
+        }
+      },
+      {
+        "question": "これ は 私 __ です。",
+        "options": [
+          "の",
+          "も",
+          "か"
+        ],
+        "answer": "の",
+        "why": {
+          "ru": "«Моё» — 私 の.",
+          "en": "“Mine”: 私 の.",
+          "zh": "“我的”：私 の。",
+          "uz": "私 の — meniki",
+          "tg": "私 の — аз ман"
+        }
+      },
+      {
+        "question": "__ が エミリーさん の かさ です か。",
+        "options": [
+          "どれ",
+          "どの",
+          "だれ"
+        ],
+        "answer": "どれ",
+        "why": {
+          "ru": "«Который?» без существительного — どれ.",
+          "en": "“Which one?” without a noun: どれ.",
+          "zh": "不带名词的“哪个”：どれ。",
+          "uz": "どれ",
+          "tg": "どれ"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "ここ は 山田さん の ラーメン の みせ です。",
+      "rom": "Koko wa Yamada-san no rāmen no mise desu.",
+      "tr": {
+        "ru": "Это раменная господина Ямады.",
+        "en": "This is Mr Yamada’s ramen shop.",
+        "zh": "这是山田先生的拉面店。",
+        "uz": "Bu Yamadaning ramen doʻkoni.",
+        "tg": "Ин дӯкони рамени Ямада."
+      },
+      "note": {
+        "ru": "ここ «здесь» — урок 4",
+        "en": "ここ “here”: lesson 4",
+        "zh": "ここ“这里”：第4课",
+        "uz": "ここ — 4-dars",
+        "tg": "ここ — дарси 4"
+      }
+    },
+    {
+      "ko": "これ は はし です。",
+      "rom": "Kore wa hashi desu.",
+      "tr": {
+        "ru": "Это палочки.",
+        "en": "These are chopsticks.",
+        "zh": "这是筷子。",
+        "uz": "Bu choʻplar.",
+        "tg": "Ин чӯбчаҳо."
+      }
+    },
+    {
+      "ko": "それ は れんげ です。ラーメン の スプーン です。",
+      "rom": "Sore wa renge desu. Rāmen no supūn desu.",
+      "tr": {
+        "ru": "То — ренгэ, ложка для рамэна.",
+        "en": "That’s a renge, a ramen spoon.",
+        "zh": "那是 れんげ，吃拉面用的勺子。",
+        "uz": "Bu renge — ramen qoshigʻi.",
+        "tg": "Он ренге — қошуқи рамен."
+      }
+    },
+    {
+      "ko": "あれ は けんばいき です。",
+      "rom": "Are wa kenbaiki desu.",
+      "tr": {
+        "ru": "Вон то — автомат для билетиков.",
+        "en": "That over there is the ticket machine.",
+        "zh": "那是售票机。",
+        "uz": "Ana u — chipta avtomati.",
+        "tg": "Он — автомати чипта."
+      },
+      "note": {
+        "ru": "В раменных заказ часто оплачивают в автомате.",
+        "en": "In many ramen shops you pay at a machine.",
+        "zh": "很多拉面店在售票机点餐付款。",
+        "uz": "Avtomatda toʻlanadi",
+        "tg": "Дар автомат пардохт мекунанд"
+      }
+    },
+    {
+      "ko": "この とけい は ふるい です。",
+      "rom": "Kono tokei wa furui desu.",
+      "tr": {
+        "ru": "Эти часы старые.",
+        "en": "This clock is old.",
+        "zh": "这个钟很旧。",
+        "uz": "Bu soat eski.",
+        "tg": "Ин соат кӯҳна."
+      },
+      "note": {
+        "ru": "ふるい — старый",
+        "en": "ふるい: old",
+        "zh": "ふるい：旧",
+        "uz": "ふるい — eski",
+        "tg": "ふるい — кӯҳна"
+      }
+    },
+    {
+      "ko": "山田さん の おじいさん の とけい です。",
+      "rom": "Yamada-san no ojiisan no tokei desu.",
+      "tr": {
+        "ru": "Это часы дедушки Ямады.",
+        "en": "They’re Mr Yamada’s grandfather’s clock.",
+        "zh": "是山田先生爷爷的钟。",
+        "uz": "Yamadaning bobosining soati.",
+        "tg": "Соати бобои Ямада."
+      }
+    },
+    {
+      "ko": "あの 車 も 山田さん の です。",
+      "rom": "Ano kuruma mo Yamada-san no desu.",
+      "tr": {
+        "ru": "Вон та машина тоже Ямады.",
+        "en": "That car is Mr Yamada’s too.",
+        "zh": "那辆车也是山田先生的。",
+        "uz": "Ana u mashina ham Yamadaniki.",
+        "tg": "Он мошин ҳам аз Ямада."
+      }
+    },
+    {
+      "ko": "車 も とけい も ふるい です。",
+      "rom": "Kuruma mo tokei mo furui desu.",
+      "tr": {
+        "ru": "И машина, и часы — старые.",
+        "en": "Both the car and the clock are old.",
+        "zh": "车和钟都很旧。",
+        "uz": "Mashina ham, soat ham eski.",
+        "tg": "Мошин ҳам, соат ҳам кӯҳна."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "山田さん、これ は 何 です か。",
+        "rom": "Yamada-san, kore wa nan desu ka.",
+        "tr": {
+          "ru": "Ямада-сан, что это?",
+          "en": "Mr Yamada, what’s this?",
+          "zh": "山田先生，这是什么？",
+          "uz": "Yamada, bu nima?",
+          "tg": "Ямада, ин чист?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "それ は れんげ です。",
+        "rom": "Sore wa renge desu.",
+        "tr": {
+          "ru": "Это ренгэ, ложка.",
+          "en": "That’s a renge, a spoon.",
+          "zh": "那是汤勺。",
+          "uz": "Bu renge, qoshiq.",
+          "tg": "Ин ренге, қошуқ."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "じゃあ、あれ は？",
+        "rom": "Jā, are wa?",
+        "tr": {
+          "ru": "А вон то?",
+          "en": "And that over there?",
+          "zh": "那那个呢？",
+          "uz": "U-chi?",
+          "tg": "Он чӣ?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "あれ は けんばいき です。",
+        "rom": "Are wa kenbaiki desu.",
+        "tr": {
+          "ru": "Это автомат для билетиков.",
+          "en": "That’s the ticket machine.",
+          "zh": "那是售票机。",
+          "uz": "Bu chipta avtomati.",
+          "tg": "Ин автомати чипта."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "あの とけい も みせ の です か。",
+        "rom": "Ano tokei mo mise no desu ka.",
+        "tr": {
+          "ru": "Те часы тоже заведения?",
+          "en": "Is that clock the shop’s too?",
+          "zh": "那个钟也是店里的吗？",
+          "uz": "U soat ham doʻkonnikimi?",
+          "tg": "Он соат ҳам аз дӯкон?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いいえ、あれ は そふ の です。",
+        "rom": "Iie, are wa sofu no desu.",
+        "tr": {
+          "ru": "Нет, это моего деда.",
+          "en": "No, it’s my grandfather’s.",
+          "zh": "不，那是我爷爷的。",
+          "uz": "Yoʻq, bu bobomniki.",
+          "tg": "Не, ин аз бобоям."
+        },
+        "note": {
+          "ru": "Свой дед — そふ, чужой — おじいさん (урок 13).",
+          "en": "Your own grandfather is そふ, someone else’s おじいさん.",
+          "zh": "自己的爷爷说 そふ，别人的说 おじいさん。",
+          "uz": "そふ / おじいさん",
+          "tg": "そふ / おじいさん"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "すてき！",
+        "rom": "Suteki!",
+        "tr": {
+          "ru": "Как здорово!",
+          "en": "Lovely!",
+          "zh": "真好看！",
+          "uz": "Ajoyib!",
+          "tg": "Олӣ!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "あ、この かさ は だれ の です か。",
+        "rom": "A, kono kasa wa dare no desu ka.",
+        "tr": {
+          "ru": "Ой, а чей это зонт?",
+          "en": "Oh, whose umbrella is this?",
+          "zh": "哎，这把伞是谁的？",
+          "uz": "E, bu soyabon kimniki?",
+          "tg": "О, ин чатр аз кист?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "あ、私 の です！",
+        "rom": "A, watashi no desu!",
+        "tr": {
+          "ru": "Ой, мой!",
+          "en": "Oh, it’s mine!",
+          "zh": "啊，是我的！",
+          "uz": "E, meniki!",
+          "tg": "О, аз ман!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "この かばん も？",
+        "rom": "Kono kaban mo?",
+        "tr": {
+          "ru": "И эта сумка тоже?",
+          "en": "This bag too?",
+          "zh": "这个包也是？",
+          "uz": "Bu sumka ham?",
+          "tg": "Ин сумка ҳам?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい……。かさ も かばん も 私 の です。",
+        "rom": "Hai……. Kasa mo kaban mo watashi no desu.",
+        "tr": {
+          "ru": "Да… И зонт, и сумка мои.",
+          "en": "Yes… Both the umbrella and the bag are mine.",
+          "zh": "是……伞和包都是我的。",
+          "uz": "Ha… Soyabon ham, sumka ham meniki.",
+          "tg": "Ҳа… Чатр ҳам, сумка ҳам аз ман."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "エミリーさん、きょう は しごと の 一日目 です よ。",
+        "rom": "Emirī-san, kyō wa shigoto no ichinichime desu yo.",
+        "tr": {
+          "ru": "Эмили, у вас сегодня только первый рабочий день.",
+          "en": "Emily, it’s only your first day at work.",
+          "zh": "艾米莉，今天才是你上班第一天哦。",
+          "uz": "Emili, bugun ishdagi birinchi kuningiz.",
+          "tg": "Эмилӣ, имрӯз рӯзи аввали кори шумост."
+        },
+        "note": {
+          "ru": "よ в конце — «вот, знайте». 一日目 — первый день.",
+          "en": "よ: “you know”. 一日目: first day.",
+          "zh": "よ 表示提醒。一日目：第一天。",
+          "uz": "よ — eslatma",
+          "tg": "よ — ёдоварӣ"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "いただきます",
+    "fact": {
+      "ru": "Палочки нельзя втыкать вертикально в рис: так делают только на поминках. Нельзя и передавать еду из палочек в палочки — это тоже похоронный обряд. А вот громко втягивать лапшу в раменной можно: так её остужают, и повару это скорее приятно. Перед едой говорят いただきます, после — ごちそうさまでした.",
+      "en": "Never stand chopsticks upright in rice: that’s only done at funerals. Don’t pass food from chopsticks to chopsticks either, another funeral rite. But slurping noodles loudly in a ramen shop is fine: it cools them down, and the cook will take it as a compliment. Before eating say いただきます, after eating ごちそうさまでした.",
+      "zh": "筷子不能竖插在米饭里，那是葬礼上才有的做法。也不能用筷子把食物递给别人的筷子，同样是丧葬习俗。但在拉面店大声吸面没关系：这样能让面凉一点，厨师反而会高兴。饭前说 いただきます，饭后说 ごちそうさまでした。",
+      "uz": "Choʻplarni guruchga tik sanchmang. Ramenni ovoz chiqarib ichish mumkin. Ovqatdan oldin — いただきます.",
+      "tg": "Чӯбчаҳоро ба биринҷ рост насанҷед. Раменро бо овоз хӯрдан мумкин. Пеш аз хӯрок — いただきます."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Возьмите 5 вещей и скажите про каждую: これ は … です。… の です。 Про две вещи сразу — с も.",
+      "en": "Take 5 things and say about each: これ は … です。… の です。 Say two at once with も.",
+      "zh": "拿5样东西，每样说：これ は … です。… の です。两样一起说时用 も。",
+      "uz": "5 narsa haqida: これ は … です.",
+      "tg": "Дар бораи 5 чиз: これ は … です."
+    },
+    "summary": [
+      {
+        "ru": "Показываю на вещи: これ・それ・あれ・どれ",
+        "en": "I can point at things: これ・それ・あれ・どれ",
+        "zh": "会用 これ・それ・あれ・どれ",
+        "uz": "これ・それ・あれ・どれ",
+        "tg": "これ・それ・あれ・どれ"
+      },
+      {
+        "ru": "Ставлю この・その・あの перед словом",
+        "en": "I can put この・その・あの before a noun",
+        "zh": "会在名词前用 この・その・あの",
+        "uz": "この + ot",
+        "tg": "この + исм"
+      },
+      {
+        "ru": "Спрашиваю «чьё?»: だれ の です か",
+        "en": "I can ask “whose?”: だれ の です か",
+        "zh": "会问“谁的”",
+        "uz": "だれ の です か",
+        "tg": "だれ の です か"
+      },
+      {
+        "ru": "Говорю «тоже»: 私 も",
+        "en": "I can say “too”: 私 も",
+        "zh": "会用 も 说“也”",
+        "uz": "も — ham",
+        "tg": "も — ҳам"
+      },
+      {
+        "ru": "Знаю кандзи 何 и 車",
+        "en": "I know the kanji 何 and 車",
+        "zh": "认识 何、車",
+        "uz": "何, 車",
+        "tg": "何, 車"
+      }
+    ]
+  }
+}

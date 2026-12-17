@@ -1,0 +1,1206 @@
+{
+  "id": "ja-lesson-5",
+  "slug": "lesson-5",
+  "number": 5,
+  "status": "ready",
+  "track": "learn",
+  "hz": "たべもの",
+  "title": {
+    "ru": "Урок 5. Еда и кафе",
+    "en": "Lesson 5. Food and cafés",
+    "zh": "第5课 · 饮食和餐馆",
+    "uz": "5-dars. Taom va kafe",
+    "tg": "Дарси 5. Хӯрок ва қаҳвахона"
+  },
+  "subtitle": {
+    "ru": "Заказать еду, сказать, что вы едите и пьёте, что любите и что нет. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Order food, say what you eat and drink and what you like or don’t. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "点餐，说出吃什么喝什么、喜欢什么不喜欢什么。20个单词、4个语法点、课文和对话。",
+    "uz": "Buyurtma, yoqtirish. 20 soʻz.",
+    "tg": "Фармоиш, дӯст доштан. 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 4",
+      "en": "Review of lesson 4",
+      "zh": "复习第4课",
+      "uz": "4-darsni takrorlash",
+      "tg": "Такрори дарси 4"
+    },
+    "gram": {
+      "ru": "Грамматика: を ください, 〜ます / 〜ません, が すき, と",
+      "en": "Grammar: を ください, 〜ます / 〜ません, が すき, と",
+      "zh": "语法：を ください、〜ます / 〜ません、が すき、と",
+      "uz": "Grammatika: を ください, 〜ます, が すき, と",
+      "tg": "Грамматика: を ください, 〜ます, が すき, と"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Пять вопросов по уроку 4: どこ, あります / います, 上・下・中.",
+      "en": "Five questions on lesson 4: どこ, あります / います, 上・下・中.",
+      "zh": "第4课的五道题：どこ、あります/います、上・下・中。",
+      "uz": "4-dars boʻyicha besh savol.",
+      "tg": "Панҷ савол аз дарси 4."
+    },
+    "words": {
+      "ru": "20 слов для кафе и кухни: блюда, вкусы, «есть» и «пить». Кандзи урока — 食, 飲, 水.",
+      "en": "20 words for cafés and the kitchen: dishes, tastes, eating and drinking. Lesson kanji: 食, 飲, 水.",
+      "zh": "20个餐馆和厨房用词：菜、味道、吃、喝。本课汉字：食、飲、水。",
+      "uz": "Kafe uchun 20 soʻz. Kandzi: 食, 飲, 水.",
+      "tg": "20 калима барои қаҳвахона. Канҷӣ: 食, 飲, 水."
+    },
+    "gram": {
+      "ru": "Заказ в кафе, первые глаголы на 〜ます с частицей を, «люблю» и «не люблю».",
+      "en": "Ordering in a café, your first 〜ます verbs with を, and “I like / I don’t like”.",
+      "zh": "在餐馆点餐、最初的 〜ます 动词和 を、“喜欢/不喜欢”。",
+      "uz": "Buyurtma, 〜ます, を, すき.",
+      "tg": "Фармоиш, 〜ます, を, すき."
+    },
+    "text": {
+      "ru": "Ужин сотрудников раменной. Найдите все を и все が.",
+      "en": "The ramen shop’s staff meal. Find every を and every が.",
+      "zh": "拉面店的员工餐。找出所有 を 和 が。",
+      "uz": "Xodimlar ovqati.",
+      "tg": "Хӯроки кормандон."
+    },
+    "rep": {
+      "ru": "Соберите слова из каны и пройдите короткий тест без подсказок.",
+      "en": "Build words from kana and take a short quiz without hints.",
+      "zh": "用假名拼词，再做一个不看提示的小测验。",
+      "uz": "Soʻzlarni kanadan yigʻing va qisqa test.",
+      "tg": "Калимаҳоро аз кана созед ва санҷиши кӯтоҳ."
+    },
+    "dlg": {
+      "ru": "После смены Рэн угощает Эмили — и в меню появляется кое-что знакомое.",
+      "en": "After the shift Ren treats Emily to a meal, and something familiar appears on the menu.",
+      "zh": "下班后莲请艾米莉吃饭，菜单上出现了一道眼熟的菜。",
+      "uz": "Smenadan keyin Ren Emilini mehmon qiladi.",
+      "tg": "Баъди кор Рэн Эмилиро меҳмон мекунад."
+    },
+    "wrap": {
+      "ru": "Закажите вслух обед из трёх блюд и скажите, что любите и что нет. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Order a three-item lunch aloud and say what you like and don’t like. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "大声点一份三样菜的午饭，说说喜欢什么、不喜欢什么。第1、3、7、14、30天复习。",
+      "uz": "Uch taom buyurtma bering.",
+      "tg": "Се таом фармоиш диҳед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Где туалет?»",
+        "en": "“Where’s the toilet?”",
+        "zh": "“厕所在哪儿？”",
+        "uz": "«Hojatxona qayerda?»",
+        "tg": "«Ҳоҷатхона куҷост?»"
+      },
+      "options": [
+        "トイレ は どこ です か。",
+        "トイレ は どれ です か。",
+        "トイレ は だれ です か。"
+      ],
+      "answer": "トイレ は どこ です か。",
+      "why": {
+        "ru": "Место — どこ.",
+        "en": "Place: どこ.",
+        "zh": "地点：どこ。",
+        "uz": "どこ",
+        "tg": "どこ"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Под стулом кошка.»",
+        "en": "“There’s a cat under the chair.”",
+        "zh": "“椅子下面有只猫。”",
+        "uz": "«Stul ostida mushuk bor.»",
+        "tg": "«Зери курсӣ гурба ҳаст.»"
+      },
+      "options": [
+        "いす の 下 に ねこ が います。",
+        "いす の 下 に ねこ が あります。",
+        "下 の いす に ねこ が います。"
+      ],
+      "answer": "いす の 下 に ねこ が います。",
+      "why": {
+        "ru": "Кошка живая — います; «под стулом» — いす の 下.",
+        "en": "A cat is alive: います; under the chair is いす の 下.",
+        "zh": "猫用 います；椅子下面是 いす の 下。",
+        "uz": "います",
+        "tg": "います"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Для вещей —",
+        "en": "For things, use",
+        "zh": "物品用",
+        "uz": "Narsalar uchun —",
+        "tg": "Барои ашё —"
+      },
+      "options": [
+        "あります",
+        "います",
+        "です"
+      ],
+      "answer": "あります",
+      "why": {
+        "ru": "Неживое — あります.",
+        "en": "Non-living: あります.",
+        "zh": "无生命：あります。",
+        "uz": "あります",
+        "tg": "あります"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 中?",
+        "en": "How do you read 中?",
+        "zh": "中 怎么读？",
+        "uz": "中?",
+        "tg": "中?"
+      },
+      "options": [
+        "なか",
+        "うえ",
+        "した"
+      ],
+      "answer": "なか",
+      "why": {
+        "ru": "中 — なか, «внутри».",
+        "en": "中 is なか, inside.",
+        "zh": "中 读 なか。",
+        "uz": "なか",
+        "tg": "なか"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Вон там»",
+        "en": "“Over there”",
+        "zh": "“那边”",
+        "uz": "«Ana u yerda»",
+        "tg": "«Ана он ҷо»"
+      },
+      "options": [
+        "あそこ",
+        "そこ",
+        "ここ"
+      ],
+      "answer": "あそこ",
+      "why": {
+        "ru": "Далеко от обоих — あそこ.",
+        "en": "Far from both: あそこ.",
+        "zh": "离双方都远：あそこ。",
+        "uz": "あそこ",
+        "tg": "あそこ"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "食べます",
+      "rom": "たべます · tabemasu",
+      "meaning": {
+        "ru": "есть, кушать",
+        "en": "eat",
+        "zh": "吃",
+        "uz": "yemoq",
+        "tg": "хӯрдан"
+      },
+      "note": {
+        "ru": "Кандзи урока 食 «еда». Словарная форма — 食べる (урок 19).",
+        "en": "Lesson kanji 食 “food”. Dictionary form 食べる (lesson 19).",
+        "zh": "本课汉字 食。词典形 食べる（第19课）。",
+        "uz": "食 — taom",
+        "tg": "食 — хӯрок"
+      }
+    },
+    {
+      "ko": "飲みます",
+      "rom": "のみます · nomimasu",
+      "meaning": {
+        "ru": "пить",
+        "en": "drink",
+        "zh": "喝",
+        "uz": "ichmoq",
+        "tg": "нӯшидан"
+      },
+      "note": {
+        "ru": "Кандзи урока 飲 «пить».",
+        "en": "Lesson kanji 飲 “drink”.",
+        "zh": "本课汉字 飲。",
+        "uz": "飲 — ichmoq",
+        "tg": "飲 — нӯшидан"
+      }
+    },
+    {
+      "ko": "水",
+      "rom": "みず · mizu",
+      "meaning": {
+        "ru": "вода (холодная)",
+        "en": "water",
+        "zh": "水",
+        "uz": "suv",
+        "tg": "об"
+      },
+      "note": {
+        "ru": "Кандзи урока. Горячая вода — おゆ.",
+        "en": "Lesson kanji. Hot water is おゆ.",
+        "zh": "本课汉字。热水叫 おゆ。",
+        "uz": "Issiq suv — おゆ",
+        "tg": "Оби гарм — おゆ"
+      }
+    },
+    {
+      "ko": "ください",
+      "rom": "kudasai",
+      "meaning": {
+        "ru": "дайте, пожалуйста",
+        "en": "please give me",
+        "zh": "请给我",
+        "uz": "bering, iltimos",
+        "tg": "лутфан, диҳед"
+      }
+    },
+    {
+      "ko": "すき",
+      "rom": "suki",
+      "meaning": {
+        "ru": "любимый; нравится",
+        "en": "liked, favourite",
+        "zh": "喜欢",
+        "uz": "yoqadi",
+        "tg": "дӯст доштан"
+      },
+      "note": {
+        "ru": "Пишется 好き; это прилагательное, а не глагол.",
+        "en": "Written 好き; it’s an adjective, not a verb.",
+        "zh": "写作 好き，是形容词不是动词。",
+        "uz": "好き",
+        "tg": "好き"
+      }
+    },
+    {
+      "ko": "きらい",
+      "rom": "kirai",
+      "meaning": {
+        "ru": "нелюбимый; не нравится",
+        "en": "disliked",
+        "zh": "讨厌，不喜欢",
+        "uz": "yoqmaydi",
+        "tg": "бад дидан"
+      }
+    },
+    {
+      "ko": "おいしい",
+      "rom": "oishii",
+      "meaning": {
+        "ru": "вкусный",
+        "en": "tasty, delicious",
+        "zh": "好吃",
+        "uz": "mazali",
+        "tg": "болаззат"
+      }
+    },
+    {
+      "ko": "からい",
+      "rom": "karai",
+      "meaning": {
+        "ru": "острый",
+        "en": "spicy",
+        "zh": "辣",
+        "uz": "achchiq",
+        "tg": "тунд"
+      }
+    },
+    {
+      "ko": "あまい",
+      "rom": "amai",
+      "meaning": {
+        "ru": "сладкий",
+        "en": "sweet",
+        "zh": "甜",
+        "uz": "shirin",
+        "tg": "ширин"
+      }
+    },
+    {
+      "ko": "ごはん",
+      "rom": "gohan",
+      "meaning": {
+        "ru": "варёный рис; еда",
+        "en": "cooked rice; meal",
+        "zh": "米饭；饭",
+        "uz": "guruch; ovqat",
+        "tg": "биринҷ; хӯрок"
+      }
+    },
+    {
+      "ko": "おちゃ",
+      "rom": "ocha",
+      "meaning": {
+        "ru": "чай (зелёный)",
+        "en": "(green) tea",
+        "zh": "茶",
+        "uz": "choy",
+        "tg": "чой"
+      }
+    },
+    {
+      "ko": "みそしる",
+      "rom": "misoshiru",
+      "meaning": {
+        "ru": "суп мисо",
+        "en": "miso soup",
+        "zh": "味噌汤",
+        "uz": "miso shoʻrva",
+        "tg": "шӯрбои мисо"
+      }
+    },
+    {
+      "ko": "たまご",
+      "rom": "tamago",
+      "meaning": {
+        "ru": "яйцо",
+        "en": "egg",
+        "zh": "鸡蛋",
+        "uz": "tuxum",
+        "tg": "тухм"
+      }
+    },
+    {
+      "ko": "にく",
+      "rom": "niku",
+      "meaning": {
+        "ru": "мясо",
+        "en": "meat",
+        "zh": "肉",
+        "uz": "goʻsht",
+        "tg": "гӯшт"
+      }
+    },
+    {
+      "ko": "やさい",
+      "rom": "yasai",
+      "meaning": {
+        "ru": "овощи",
+        "en": "vegetables",
+        "zh": "蔬菜",
+        "uz": "sabzavot",
+        "tg": "сабзавот"
+      }
+    },
+    {
+      "ko": "あさごはん",
+      "rom": "asagohan",
+      "meaning": {
+        "ru": "завтрак",
+        "en": "breakfast",
+        "zh": "早饭",
+        "uz": "nonushta",
+        "tg": "наҳорӣ"
+      },
+      "note": {
+        "ru": "ひるごはん — обед, ばんごはん — ужин",
+        "en": "ひるごはん lunch, ばんごはん dinner",
+        "zh": "ひるごはん 午饭，ばんごはん 晚饭",
+        "uz": "ひるごはん, ばんごはん",
+        "tg": "ひるごはん, ばんごはん"
+      }
+    },
+    {
+      "ko": "〜と",
+      "rom": "to",
+      "meaning": {
+        "ru": "и (между существительными)",
+        "en": "and (between nouns)",
+        "zh": "和（名词之间）",
+        "uz": "va (otlar orasida)",
+        "tg": "ва (байни исмҳо)"
+      }
+    },
+    {
+      "ko": "いつも",
+      "rom": "itsumo",
+      "meaning": {
+        "ru": "всегда",
+        "en": "always",
+        "zh": "总是",
+        "uz": "doim",
+        "tg": "ҳамеша"
+      }
+    },
+    {
+      "ko": "おかわり",
+      "rom": "okawari",
+      "meaning": {
+        "ru": "добавка",
+        "en": "a refill, seconds",
+        "zh": "再来一份",
+        "uz": "yana bir porsiya",
+        "tg": "боз як табақ"
+      }
+    },
+    {
+      "ko": "いただきます",
+      "rom": "itadakimasu",
+      "meaning": {
+        "ru": "приятного аппетита (перед едой)",
+        "en": "said before eating",
+        "zh": "我开动了",
+        "uz": "ovqatdan oldin",
+        "tg": "пеш аз хӯрок"
+      },
+      "note": {
+        "ru": "После еды — ごちそうさまでした.",
+        "en": "After eating: ごちそうさまでした.",
+        "zh": "饭后说 ごちそうさまでした。",
+        "uz": "Keyin — ごちそうさまでした",
+        "tg": "Баъд — ごちそうさまでした"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 〜を ください — «дайте, пожалуйста»",
+          "en": "1. 〜を ください: “… please”",
+          "zh": "1. 〜を ください——“请给我……”",
+          "uz": "1. 〜を ください — «…bering»",
+          "tg": "1. 〜を ください — «…диҳед»"
+        },
+        "body": {
+          "ru": "Главная фраза в кафе и магазине: <b>N を ください</b>. ラーメン を ください «рамэн, пожалуйста». Количество ставится после を, без частицы: ぎょうざ を <b>二つ</b> ください «две порции гёдза». В разговоре を часто опускают: おちゃ、ください. А чтобы позвать официанта, говорят <b>すみません！</b>",
+          "en": "The key café and shop phrase is <b>N を ください</b>: ラーメン を ください “ramen, please”. The number goes after を, with no particle: ぎょうざ を <b>二つ</b> ください “two servings of gyoza, please”. In speech を is often dropped: おちゃ、ください. To call a waiter, say <b>すみません！</b>",
+          "zh": "在餐馆和商店最常用的一句：<b>N を ください</b>。ラーメン を ください“请给我拉面”。数量放在 を 后面，不加助词：ぎょうざ を <b>二つ</b> ください“请给我两份煎饺”。口语里常省略 を：おちゃ、ください。叫服务员时说 <b>すみません！</b>",
+          "uz": "N を ください — …bering. ぎょうざ を 二つ ください.",
+          "tg": "N を ください — …диҳед. ぎょうざ を 二つ ください."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. Глаголы на 〜ます и частица を",
+          "en": "2. 〜ます verbs and the particle を",
+          "zh": "2. 〜ます 动词和助词 を",
+          "uz": "2. 〜ます fe’llar va を",
+          "tg": "2. Феълҳои 〜ます ва を"
+        },
+        "body": {
+          "ru": "Вежливые глаголы оканчиваются на <b>〜ます</b>: 食べます «ем, буду есть», 飲みます «пью». Одна форма на настоящее и будущее, на все лица. Отрицание — <b>〜ません</b>: 飲みません «не пью». Глагол всегда в конце фразы. Прямое дополнение отмечает <b>を</b> (читается «о»): にく <b>を</b> 食べます «ем мясо». Вопрос «что?» — <b>何 を</b> 食べます か (здесь 何 читается なに).",
+          "en": "Polite verbs end in <b>〜ます</b>: 食べます “eat, will eat”, 飲みます “drink”. One form covers present and future, for every person. The negative is <b>〜ません</b>: 飲みません “I don’t drink”. The verb always comes last. The object is marked with <b>を</b> (read o): にく <b>を</b> 食べます “I eat meat”. “What?” is <b>何 を</b> 食べます か (here 何 is read なに).",
+          "zh": "礼貌形动词以 <b>〜ます</b> 结尾：食べます“吃、要吃”，飲みます“喝”。现在和将来、所有人称都用这一个形式。否定是 <b>〜ません</b>：飲みません“不喝”。动词永远在句尾。宾语用 <b>を</b>（读 o）标出：にく <b>を</b> 食べます“吃肉”。问“什么”：<b>何 を</b> 食べます か（这里 何 读 なに）。",
+          "uz": "〜ます — hozirgi/kelasi zamon, 〜ません — inkor. を — toʻldiruvchi: にく を 食べます.",
+          "tg": "〜ます — замони ҳозира/оянда, 〜ません — инкор. を — пуркунанда: にく を 食べます."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. 〜が すき です — «люблю»",
+          "en": "3. 〜が すき です: “I like”",
+          "zh": "3. 〜が すき です——“喜欢”",
+          "uz": "3. 〜が すき です — «yoqtiraman»",
+          "tg": "3. 〜が すき です — «дӯст медорам»"
+        },
+        "body": {
+          "ru": "<b>すき</b> — не глагол, а прилагательное: «любимый, приятный». Поэтому то, что нравится, отмечают <b>が</b>, а не を: 私 は からい もの <b>が</b> すき です «я люблю острое». Наоборот — <b>きらい</b> です «не люблю». Мягкое «не очень люблю» — <b>あまり すき じゃありません</b>: японцы редко говорят きらい прямо.",
+          "en": "<b>すき</b> isn’t a verb but an adjective: “liked, favourite”. So what you like is marked with <b>が</b>, not を: 私 は からい もの <b>が</b> すき です “I like spicy food”. The opposite is <b>きらい</b> です “I dislike”. A softer “I don’t really like it” is <b>あまり すき じゃありません</b>: Japanese people rarely say きらい bluntly.",
+          "zh": "<b>すき</b> 不是动词而是形容词，意思是“喜欢的”。所以喜欢的东西用 <b>が</b> 而不用 を：私 は からい もの <b>が</b> すき です“我喜欢辣的”。反义是 <b>きらい</b> です“讨厌”。委婉的“不太喜欢”是 <b>あまり すき じゃありません</b>，日本人很少直说 きらい。",
+          "uz": "すき — sifat, shuning uchun が: からい もの が すき です. Yumshoq: あまり すき じゃありません.",
+          "tg": "すき — сифат, барои ҳамин が: からい もの が すき です. Мулоим: あまり すき じゃありません."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. と — «и», и вкусы: おいしい, からい, あまい",
+          "en": "4. と “and”, and tastes: おいしい, からい, あまい",
+          "zh": "4. と“和”，以及味道：おいしい、からい、あまい",
+          "uz": "4. と va taʼmlar",
+          "tg": "4. と ва таъмҳо"
+        },
+        "body": {
+          "ru": "<b>と</b> соединяет существительные: ごはん <b>と</b> みそしる «рис и суп мисо». Глаголы и фразы と не соединяет. Вкус описывают прилагательными на い: おいしい です «вкусно», からい です «остро», あまい です «сладко». Самое нужное слово за столом — おいしい! А <b>おかわり</b> — «добавку»: ごはん の おかわり、ください.",
+          "en": "<b>と</b> joins nouns: ごはん <b>と</b> みそしる “rice and miso soup”. It doesn’t join verbs or sentences. Tastes are described with い-adjectives: おいしい です “it’s tasty”, からい です “it’s spicy”, あまい です “it’s sweet”. The most useful word at the table is おいしい! And <b>おかわり</b> means seconds: ごはん の おかわり、ください.",
+          "zh": "<b>と</b> 连接名词：ごはん <b>と</b> みそしる“米饭和味噌汤”，不能连接动词和句子。味道用 い 形容词：おいしい です“好吃”，からい です“辣”，あまい です“甜”。饭桌上最有用的词就是 おいしい！<b>おかわり</b> 是“再来一份”：ごはん の おかわり、ください。",
+          "uz": "と — otlarni bogʻlaydi. おいしい, からい, あまい. おかわり — yana.",
+          "tg": "と — исмҳоро мепайвандад. おいしい, からい, あまい. おかわり — боз."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "ラーメン を ください。",
+        "rom": "Rāmen o kudasai.",
+        "tr": {
+          "ru": "Рамэн, пожалуйста.",
+          "en": "Ramen, please.",
+          "zh": "请给我拉面。",
+          "uz": "Ramen, iltimos.",
+          "tg": "Рамен, лутфан."
+        }
+      },
+      {
+        "ko": "ぎょうざ を 二つ ください。",
+        "rom": "Gyōza o futatsu kudasai.",
+        "tr": {
+          "ru": "Две порции гёдза, пожалуйста.",
+          "en": "Two servings of gyoza, please.",
+          "zh": "请给我两份煎饺。",
+          "uz": "Ikki gyoza, iltimos.",
+          "tg": "Ду гёза, лутфан."
+        }
+      },
+      {
+        "ko": "何 を 食べます か。",
+        "rom": "Nani o tabemasu ka.",
+        "tr": {
+          "ru": "Что будете есть?",
+          "en": "What will you eat?",
+          "zh": "你吃什么？",
+          "uz": "Nima yeysiz?",
+          "tg": "Чӣ мехӯред?"
+        }
+      },
+      {
+        "ko": "私 は にく を 食べません。",
+        "rom": "Watashi wa niku o tabemasen.",
+        "tr": {
+          "ru": "Я не ем мясо.",
+          "en": "I don’t eat meat.",
+          "zh": "我不吃肉。",
+          "uz": "Men goʻsht yemayman.",
+          "tg": "Ман гӯшт намехӯрам."
+        }
+      },
+      {
+        "ko": "からい もの が すき です。",
+        "rom": "Karai mono ga suki desu.",
+        "tr": {
+          "ru": "Люблю острое.",
+          "en": "I like spicy food.",
+          "zh": "我喜欢辣的。",
+          "uz": "Achchiq narsani yoqtiraman.",
+          "tg": "Чизи тундро дӯст медорам."
+        },
+        "note": {
+          "ru": "もの — вещь, еда",
+          "en": "もの: thing, food",
+          "zh": "もの：东西",
+          "uz": "もの — narsa",
+          "tg": "もの — чиз"
+        }
+      },
+      {
+        "ko": "あさごはん は いつも ごはん と みそしる です。",
+        "rom": "Asagohan wa itsumo gohan to misoshiru desu.",
+        "tr": {
+          "ru": "На завтрак всегда рис и суп мисо.",
+          "en": "Breakfast is always rice and miso soup.",
+          "zh": "早饭总是米饭和味噌汤。",
+          "uz": "Nonushtada doim guruch va miso shoʻrva.",
+          "tg": "Наҳорӣ ҳамеша биринҷ ва шӯрбои мисо."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "おちゃ __ ください。",
+        "options": [
+          "を",
+          "が",
+          "に"
+        ],
+        "answer": "を",
+        "why": {
+          "ru": "ください — с を.",
+          "en": "ください takes を.",
+          "zh": "ください 前用 を。",
+          "uz": "を ください",
+          "tg": "を ください"
+        }
+      },
+      {
+        "question": "水 を __。",
+        "options": [
+          "飲みます",
+          "食べます",
+          "あります"
+        ],
+        "answer": "飲みます",
+        "why": {
+          "ru": "Воду пьют — 飲みます.",
+          "en": "You drink water: 飲みます.",
+          "zh": "水是喝的：飲みます。",
+          "uz": "Suv ichiladi",
+          "tg": "Об нӯшида мешавад"
+        }
+      },
+      {
+        "question": "からい もの __ すき です。",
+        "options": [
+          "が",
+          "を",
+          "に"
+        ],
+        "answer": "が",
+        "why": {
+          "ru": "すき — прилагательное, нужно が.",
+          "en": "すき is an adjective: use が.",
+          "zh": "すき 是形容词，用 が。",
+          "uz": "すき → が",
+          "tg": "すき → が"
+        }
+      },
+      {
+        "question": "私 は にく を 食べ__。",
+        "options": [
+          "ません",
+          "じゃありません",
+          "いません"
+        ],
+        "answer": "ません",
+        "why": {
+          "ru": "Отрицание глагола — 〜ません.",
+          "en": "Verb negative: 〜ません.",
+          "zh": "动词否定：〜ません。",
+          "uz": "〜ません",
+          "tg": "〜ません"
+        },
+        "hint": {
+          "ru": "Я не ем мясо.",
+          "en": "I don’t eat meat.",
+          "zh": "我不吃肉。",
+          "uz": "Goʻsht yemayman.",
+          "tg": "Гӯшт намехӯрам."
+        }
+      },
+      {
+        "question": "ごはん __ みそしる",
+        "options": [
+          "と",
+          "も",
+          "の"
+        ],
+        "answer": "と",
+        "why": {
+          "ru": "«И» между существительными — と.",
+          "en": "“And” between nouns: と.",
+          "zh": "名词之间的“和”：と。",
+          "uz": "と — va",
+          "tg": "と — ва"
+        }
+      },
+      {
+        "question": "__ を 食べます か。",
+        "options": [
+          "何",
+          "どこ",
+          "いくら"
+        ],
+        "answer": "何",
+        "why": {
+          "ru": "«Что?» — 何 (なに).",
+          "en": "“What?”: 何 (なに).",
+          "zh": "“什么”：何（なに）。",
+          "uz": "何 — nima",
+          "tg": "何 — чӣ"
+        }
+      },
+      {
+        "question": "ぎょうざ を __ ください。",
+        "options": [
+          "二つ",
+          "二",
+          "二に"
+        ],
+        "answer": "二つ",
+        "why": {
+          "ru": "Штуки — 一つ, 二つ…",
+          "en": "Counting items: 一つ, 二つ…",
+          "zh": "个数：一つ、二つ……",
+          "uz": "二つ — ikkita",
+          "tg": "二つ — ду дона"
+        },
+        "hint": {
+          "ru": "Две порции.",
+          "en": "Two servings.",
+          "zh": "两份。",
+          "uz": "Ikkita.",
+          "tg": "Ду дона."
+        }
+      },
+      {
+        "question": "この ケーキ は __ です。",
+        "options": [
+          "あまい",
+          "からい",
+          "きらい"
+        ],
+        "answer": "あまい",
+        "why": {
+          "ru": "Торт — сладкий.",
+          "en": "Cake is sweet.",
+          "zh": "蛋糕是甜的。",
+          "uz": "Tort — shirin",
+          "tg": "Торт — ширин"
+        },
+        "hint": {
+          "ru": "Торт сладкий.",
+          "en": "The cake is sweet.",
+          "zh": "蛋糕很甜。",
+          "uz": "Tort shirin.",
+          "tg": "Торт ширин."
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "しごと の あと、まかない を 食べます。",
+      "rom": "Shigoto no ato, makanai o tabemasu.",
+      "tr": {
+        "ru": "После работы — еда для персонала.",
+        "en": "After work there’s a staff meal.",
+        "zh": "下班后吃员工餐。",
+        "uz": "Ishdan keyin xodimlar ovqati.",
+        "tg": "Баъди кор хӯроки кормандон."
+      },
+      "note": {
+        "ru": "まかない — обед для сотрудников; あと — после",
+        "en": "まかない: staff meal; あと: after",
+        "zh": "まかない：员工餐；あと：之后",
+        "uz": "まかない — xodimlar ovqati",
+        "tg": "まかない — хӯроки кормандон"
+      }
+    },
+    {
+      "ko": "山田さん は いつも みそ ラーメン を 食べます。",
+      "rom": "Yamada-san wa itsumo miso rāmen o tabemasu.",
+      "tr": {
+        "ru": "Ямада всегда ест рамэн с мисо.",
+        "en": "Mr Yamada always eats miso ramen.",
+        "zh": "山田先生总是吃味噌拉面。",
+        "uz": "Yamada doim miso ramen yeydi.",
+        "tg": "Ямада ҳамеша рамени мисо мехӯрад."
+      }
+    },
+    {
+      "ko": "エミリーさん は からい もの が すき です。",
+      "rom": "Emirī-san wa karai mono ga suki desu.",
+      "tr": {
+        "ru": "Эмили любит острое.",
+        "en": "Emily likes spicy food.",
+        "zh": "艾米莉喜欢辣的。",
+        "uz": "Emili achchiqni yoqtiradi.",
+        "tg": "Эмилӣ тундро дӯст медорад."
+      }
+    },
+    {
+      "ko": "でも、にく は あまり 食べません。",
+      "rom": "Demo, niku wa amari tabemasen.",
+      "tr": {
+        "ru": "Но мясо почти не ест.",
+        "en": "But she hardly eats meat.",
+        "zh": "不过她不怎么吃肉。",
+        "uz": "Lekin goʻshtni kam yeydi.",
+        "tg": "Вале гӯштро кам мехӯрад."
+      },
+      "note": {
+        "ru": "あまり + отрицание — «не очень, почти не»",
+        "en": "あまり + negative: “not much”",
+        "zh": "あまり + 否定：不太……",
+        "uz": "あまり — unchalik",
+        "tg": "あまり — чандон"
+      }
+    },
+    {
+      "ko": "やさい と たまご が すき です。",
+      "rom": "Yasai to tamago ga suki desu.",
+      "tr": {
+        "ru": "Любит овощи и яйца.",
+        "en": "She likes vegetables and eggs.",
+        "zh": "她喜欢蔬菜和鸡蛋。",
+        "uz": "Sabzavot va tuxumni yoqtiradi.",
+        "tg": "Сабзавот ва тухмро дӯст медорад."
+      }
+    },
+    {
+      "ko": "山田さん は ビール を 飲みます。",
+      "rom": "Yamada-san wa bīru o nomimasu.",
+      "tr": {
+        "ru": "Ямада пьёт пиво.",
+        "en": "Mr Yamada drinks beer.",
+        "zh": "山田先生喝啤酒。",
+        "uz": "Yamada pivo ichadi.",
+        "tg": "Ямада пиво менӯшад."
+      }
+    },
+    {
+      "ko": "エミリーさん は おちゃ を 飲みます。",
+      "rom": "Emirī-san wa ocha o nomimasu.",
+      "tr": {
+        "ru": "Эмили пьёт чай.",
+        "en": "Emily drinks tea.",
+        "zh": "艾米莉喝茶。",
+        "uz": "Emili choy ichadi.",
+        "tg": "Эмилӣ чой менӯшад."
+      }
+    },
+    {
+      "ko": "二人 で「いただきます！」",
+      "rom": "Futari de “itadakimasu!”",
+      "tr": {
+        "ru": "И вместе: «Итадакимас!»",
+        "en": "Together: “Itadakimasu!”",
+        "zh": "两人一起说：“我开动了！”",
+        "uz": "Birga: «Itadakimasu!»",
+        "tg": "Якҷоя: «Итадакимасу!»"
+      },
+      "note": {
+        "ru": "二人 で — вдвоём",
+        "en": "二人 で: the two of them",
+        "zh": "二人 で：两个人一起",
+        "uz": "ikkalasi",
+        "tg": "ҳардуяшон"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "R",
+        "ko": "エミリーさん、おつかれさま。まかない、何 を 食べます か。",
+        "rom": "Emirī-san, otsukaresama. Makanai, nani o tabemasu ka.",
+        "tr": {
+          "ru": "Эмили, спасибо за работу. Что будешь есть?",
+          "en": "Good work, Emily. What will you have for the staff meal?",
+          "zh": "艾米莉，辛苦了。员工餐吃什么？",
+          "uz": "Emili, rahmat. Nima yeysiz?",
+          "tg": "Эмилӣ, ташаккур. Чӣ мехӯрӣ?"
+        },
+        "note": {
+          "ru": "おつかれさま — «спасибо за труд», говорят после работы",
+          "en": "おつかれさま: “thanks for your hard work”",
+          "zh": "おつかれさま：辛苦了",
+          "uz": "おつかれさま — rahmat (ishdan keyin)",
+          "tg": "おつかれさま — ташаккур барои меҳнат"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "からい ラーメン が すき です。",
+        "rom": "Karai rāmen ga suki desu.",
+        "tr": {
+          "ru": "Я люблю острый рамэн.",
+          "en": "I like spicy ramen.",
+          "zh": "我喜欢辣的拉面。",
+          "uz": "Achchiq ramenni yoqtiraman.",
+          "tg": "Рамени тундро дӯст медорам."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "じゃあ、これ は？ あたらしい メニュー です。",
+        "rom": "Jā, kore wa? Atarashii menyū desu.",
+        "tr": {
+          "ru": "Тогда как насчёт этого? Новое блюдо в меню.",
+          "en": "Then how about this? It’s a new menu item.",
+          "zh": "那这个呢？新菜单。",
+          "uz": "Unda bu-chi? Yangi taom.",
+          "tg": "Пас ин чӣ? Таоми нав."
+        },
+        "note": {
+          "ru": "あたらしい — новый",
+          "en": "あたらしい: new",
+          "zh": "あたらしい：新的",
+          "uz": "あたらしい — yangi",
+          "tg": "あたらしい — нав"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "え？ これ…… レモン ラーメン！",
+        "rom": "E? Kore…… remon rāmen!",
+        "tr": {
+          "ru": "Что? Это… лимонный рамэн!",
+          "en": "What? This is… lemon ramen!",
+          "zh": "诶？这是……柠檬拉面！",
+          "uz": "E? Bu… limonli ramen!",
+          "tg": "Э? Ин… рамени лимӯ!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "はい。エミリーさん の アイデア です。",
+        "rom": "Hai. Emirī-san no aidea desu.",
+        "tr": {
+          "ru": "Да. Это твоя идея.",
+          "en": "Yes. It was your idea.",
+          "zh": "对，是你的主意。",
+          "uz": "Ha. Sizning gʻoyangiz.",
+          "tg": "Ҳа. Фикри ту."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "いただきます！ ……おいしい！",
+        "rom": "Itadakimasu! ……Oishii!",
+        "tr": {
+          "ru": "Итадакимас! …Вкусно!",
+          "en": "Itadakimasu! …Delicious!",
+          "zh": "我开动了！……好吃！",
+          "uz": "Itadakimasu! …Mazali!",
+          "tg": "Итадакимасу! …Болаззат!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "からい です か。",
+        "rom": "Karai desu ka.",
+        "tr": {
+          "ru": "Острый?",
+          "en": "Is it spicy?",
+          "zh": "辣吗？",
+          "uz": "Achchiqmi?",
+          "tg": "Тунд аст?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ちょっと からい です。でも、すき です！",
+        "rom": "Chotto karai desu. Demo, suki desu!",
+        "tr": {
+          "ru": "Чуть-чуть острый. Но мне нравится!",
+          "en": "A little spicy. But I like it!",
+          "zh": "有点辣，不过我喜欢！",
+          "uz": "Biroz achchiq. Lekin yoqdi!",
+          "tg": "Каме тунд. Вале ба ман маъқул!"
+        },
+        "note": {
+          "ru": "ちょっと — немного",
+          "en": "ちょっと: a little",
+          "zh": "ちょっと：有点",
+          "uz": "ちょっと — biroz",
+          "tg": "ちょっと — каме"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "水 も 飲みます か。",
+        "rom": "Mizu mo nomimasu ka.",
+        "tr": {
+          "ru": "Воды тоже налить?",
+          "en": "Will you have water too?",
+          "zh": "也喝点水吗？",
+          "uz": "Suv ham ichasizmi?",
+          "tg": "Об ҳам менӯшӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい、おねがいします。あと、ごはん も ください。",
+        "rom": "Hai, onegai shimasu. Ato, gohan mo kudasai.",
+        "tr": {
+          "ru": "Да, пожалуйста. И рис тоже дайте.",
+          "en": "Yes, please. And some rice too.",
+          "zh": "好的，麻烦了。再来碗米饭。",
+          "uz": "Ha, iltimos. Guruch ham bering.",
+          "tg": "Ҳа, лутфан. Биринҷ ҳам диҳед."
+        },
+        "note": {
+          "ru": "おねがいします — «пожалуйста» (когда соглашаемся)",
+          "en": "おねがいします: “yes, please”",
+          "zh": "おねがいします：麻烦您了",
+          "uz": "おねがいします — iltimos",
+          "tg": "おねがいします — лутфан"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "ラーメン に ごはん？ おおさか の 人 みたい です ね。",
+        "rom": "Rāmen ni gohan? Ōsaka no hito mitai desu ne.",
+        "tr": {
+          "ru": "Рамэн с рисом? Ты прямо как жительница Осаки.",
+          "en": "Rice with ramen? You’re just like an Osaka local.",
+          "zh": "拉面配米饭？你跟大阪人一样嘛。",
+          "uz": "Ramen bilan guruch? Xuddi osakaliksiz.",
+          "tg": "Рамен бо биринҷ? Мисли осакагӣ ҳастӣ."
+        },
+        "note": {
+          "ru": "みたい — «как, похоже». В Осаке любят ラーメン + ごはん.",
+          "en": "みたい: “like”. Osaka loves ramen with rice.",
+          "zh": "みたい：像……；大阪人爱拉面配米饭。",
+          "uz": "みたい — xuddi",
+          "tg": "みたい — мисли"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ごちそうさまでした！ おかわり！",
+        "rom": "Gochisōsama deshita! Okawari!",
+        "tr": {
+          "ru": "Спасибо, было вкусно! Добавки!",
+          "en": "Thanks for the meal! Seconds, please!",
+          "zh": "吃饱了，谢谢！再来一碗！",
+          "uz": "Rahmat! Yana bering!",
+          "tg": "Ташаккур! Боз диҳед!"
+        },
+        "note": {
+          "ru": "Шутка: ごちそうさま говорят, когда закончили, а не перед добавкой.",
+          "en": "A joke: you say ごちそうさま when you’re done, not before seconds.",
+          "zh": "笑点：ごちそうさま 是吃完才说的，不是要加餐时说。",
+          "uz": "Hazil",
+          "tg": "Шӯхӣ"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "くいだおれ",
+    "fact": {
+      "ru": "Про Осаку говорят «くいだおれ» — «разориться на еде»: здесь любят поесть вкусно и недорого. Отсюда родом такояки и окономияки. В Осаке и свой говор: вместо ありがとう многие продавцы говорят «おおきに», а «нет, не так» звучит «ちゃう». В наших уроках — обычный токийский японский, но если услышите おおきに, вы теперь знаете, что это «спасибо».",
+      "en": "Osaka is famous for くいだおれ, “eating yourself into ruin”: people here love good, cheap food. Takoyaki and okonomiyaki come from here. Osaka also has its own dialect: instead of ありがとう many shopkeepers say おおきに, and “no, that’s not it” becomes ちゃう. Our lessons use standard Japanese, but if you hear おおきに, now you know it means “thanks”.",
+      "zh": "大阪有个说法叫“くいだおれ”——“吃到倾家荡产”：这里的人爱吃又好又便宜的东西，章鱼烧和大阪烧都出自这里。大阪还有自己的方言：很多店员不说 ありがとう 而说 おおきに，“不对”说成 ちゃう。我们的课用标准日语，不过听到 おおきに，你现在知道是“谢谢”了。",
+      "uz": "Osaka — «くいだおれ» shahri. Osaka shevasida «rahmat» — おおきに.",
+      "tg": "Осака — шаҳри «くいだおれ». Дар лаҳҷаи Осака «ташаккур» — おおきに."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Закажите вслух: … と … を ください. Скажите, что любите (… が すき です) и что не едите (… を 食べません).",
+      "en": "Order aloud: … と … を ください. Say what you like (… が すき です) and what you don’t eat (… を 食べません).",
+      "zh": "大声点餐：… と … を ください。说说你喜欢什么（… が すき です），不吃什么（… を 食べません）。",
+      "uz": "Buyurtma bering: … を ください.",
+      "tg": "Фармоиш диҳед: … を ください."
+    },
+    "summary": [
+      {
+        "ru": "Заказываю: … を ください",
+        "en": "I can order: … を ください",
+        "zh": "会点餐",
+        "uz": "… を ください",
+        "tg": "… を ください"
+      },
+      {
+        "ru": "Говорю, что ем и пью: 食べます / 飲みます",
+        "en": "I can say what I eat and drink: 食べます / 飲みます",
+        "zh": "会说吃喝",
+        "uz": "食べます / 飲みます",
+        "tg": "食べます / 飲みます"
+      },
+      {
+        "ru": "Говорю, что люблю: … が すき です",
+        "en": "I can say what I like: … が すき です",
+        "zh": "会说喜欢",
+        "uz": "… が すき です",
+        "tg": "… が すき です"
+      },
+      {
+        "ru": "Описываю вкус: おいしい, からい, あまい",
+        "en": "I can describe taste: おいしい, からい, あまい",
+        "zh": "会说味道",
+        "uz": "おいしい, からい",
+        "tg": "おいしい, からい"
+      },
+      {
+        "ru": "Знаю кандзи 食, 飲, 水",
+        "en": "I know the kanji 食, 飲, 水",
+        "zh": "认识 食、飲、水",
+        "uz": "食, 飲, 水",
+        "tg": "食, 飲, 水"
+      }
+    ]
+  }
+}

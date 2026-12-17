@@ -1,0 +1,1172 @@
+{
+  "id": "ja-lesson-4",
+  "slug": "lesson-4",
+  "number": 4,
+  "status": "ready",
+  "track": "learn",
+  "hz": "どこ",
+  "title": {
+    "ru": "Урок 4. Где это?",
+    "en": "Lesson 4. Where is it?",
+    "zh": "第4课 · 在哪儿？",
+    "uz": "4-dars. Qayerda?",
+    "tg": "Дарси 4. Куҷост?"
+  },
+  "subtitle": {
+    "ru": "Спросить, где что находится, сказать «есть» про вещи и живых и описать комнату. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Ask where things are, say “there is” for things and living beings, and describe a room. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "问东西在哪儿，会用物品和活物的“有”，描述房间。20个单词、4个语法点、课文和对话。",
+    "uz": "Qayerda nima bor. 20 soʻz.",
+    "tg": "Дар куҷо чӣ ҳаст. 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 3",
+      "en": "Review of lesson 3",
+      "zh": "复习第3课",
+      "uz": "3-darsni takrorlash",
+      "tg": "Такрори дарси 3"
+    },
+    "gram": {
+      "ru": "Грамматика: ここ・どこ, あります / います, に, 上・下・中",
+      "en": "Grammar: ここ・どこ, あります / います, に, 上・下・中",
+      "zh": "语法：ここ・どこ、あります / います、に、上・下・中",
+      "uz": "Grammatika: ここ・どこ, あります / います, に, 上・下・中",
+      "tg": "Грамматика: ここ・どこ, あります / います, に, 上・下・中"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Пять вопросов по уроку 3: числа, время, цены, から・まで.",
+      "en": "Five questions on lesson 3: numbers, time, prices and から・まで.",
+      "zh": "第3课的五道题：数字、时间、价格、から・まで。",
+      "uz": "3-dars boʻyicha besh savol.",
+      "tg": "Панҷ савол аз дарси 3."
+    },
+    "words": {
+      "ru": "20 слов про места: здесь, там, на, под, внутри, «есть» для вещей и для живых. Кандзи урока — 上, 下, 中.",
+      "en": "20 words about places: here, there, on, under, inside, and “there is” for things and for living beings. Lesson kanji: 上, 下, 中.",
+      "zh": "20个关于地点的词：这里、那里、上、下、里面，以及物品和活物的“有”。本课汉字：上、下、中。",
+      "uz": "Joylar haqida 20 soʻz. Kandzi: 上, 下, 中.",
+      "tg": "20 калима дар бораи ҷойҳо. Канҷӣ: 上, 下, 中."
+    },
+    "gram": {
+      "ru": "Как спросить «где?», чем あります отличается от います и как сказать «под стулом» и «в холодильнике».",
+      "en": "How to ask “where?”, how あります differs from います, and how to say “under the chair” or “in the fridge”.",
+      "zh": "怎样问“在哪儿”，あります 和 います 的区别，怎样说“椅子下面”“冰箱里”。",
+      "uz": "どこ, あります/います, 上・下・中.",
+      "tg": "どこ, あります/います, 上・下・中."
+    },
+    "text": {
+      "ru": "Экскурсия по раменной: что где стоит и кто где сидит. Найдите все あります и います.",
+      "en": "A tour of the ramen shop: where things are and who’s where. Find every あります and います.",
+      "zh": "参观拉面店：东西在哪儿，谁在哪儿。找出所有 あります 和 います。",
+      "uz": "Doʻkon boʻylab sayohat.",
+      "tg": "Сайр дар дӯкон."
+    },
+    "rep": {
+      "ru": "Соберите слова из каны и пройдите короткий тест без подсказок.",
+      "en": "Build words from kana and take a short quiz without hints.",
+      "zh": "用假名拼词，再做一个不看提示的小测验。",
+      "uz": "Soʻzlarni kanadan yigʻing va qisqa test.",
+      "tg": "Калимаҳоро аз кана созед ва санҷиши кӯтоҳ."
+    },
+    "dlg": {
+      "ru": "Эмили ищет фартук по всей раменной — и находит его под неожиданным жильцом.",
+      "en": "Emily searches the whole shop for her apron and finds it under an unexpected resident.",
+      "zh": "艾米莉满店找围裙，结果在一位意想不到的“住户”身子底下找到了。",
+      "uz": "Emili fartugini qidiradi.",
+      "tg": "Эмилӣ пешбандашро мекобад."
+    },
+    "wrap": {
+      "ru": "Опишите 5 вещей в своей комнате: что где лежит. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Describe 5 things in your room and where they are. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "描述你房间里5样东西的位置。第1、3、7、14、30天复习。",
+      "uz": "Xonangizdagi 5 narsani tasvirlang.",
+      "tg": "5 чизи ҳуҷраатонро тасвир кунед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как прочитать 800 円?",
+        "en": "How do you read 800 円?",
+        "zh": "800円 怎么读？",
+        "uz": "800 円?",
+        "tg": "800 円?"
+      },
+      "options": [
+        "はっぴゃくえん",
+        "はちひゃくえん",
+        "はちびゃくえん"
+      ],
+      "answer": "はっぴゃくえん",
+      "why": {
+        "ru": "8 × 100 — はっぴゃく.",
+        "en": "800 is はっぴゃく.",
+        "zh": "800 读 はっぴゃく。",
+        "uz": "はっぴゃく",
+        "tg": "はっぴゃく"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "4:00 —",
+        "en": "4:00 is",
+        "zh": "四点是",
+        "uz": "4:00 —",
+        "tg": "4:00 —"
+      },
+      "options": [
+        "よじ",
+        "しじ",
+        "よんじ"
+      ],
+      "answer": "よじ",
+      "why": {
+        "ru": "Только よじ.",
+        "en": "Always よじ.",
+        "zh": "只读 よじ。",
+        "uz": "よじ",
+        "tg": "よじ"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сколько стоит?»",
+        "en": "“How much?”",
+        "zh": "“多少钱？”",
+        "uz": "«Qancha?»",
+        "tg": "«Чанд пул?»"
+      },
+      "options": [
+        "いくら です か",
+        "なんじ です か",
+        "どれ です か"
+      ],
+      "answer": "いくら です か",
+      "why": {
+        "ru": "Цена — いくら.",
+        "en": "Price: いくら.",
+        "zh": "价格：いくら。",
+        "uz": "いくら",
+        "tg": "いくら"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«с 11 до 3»",
+        "en": "“from 11 to 3”",
+        "zh": "“从十一点到三点”",
+        "uz": "«11 dan 3 gacha»",
+        "tg": "«аз 11 то 3»"
+      },
+      "options": [
+        "十一時 から 三時 まで",
+        "十一時 まで 三時 から",
+        "十一時 の 三時"
+      ],
+      "answer": "十一時 から 三時 まで",
+      "why": {
+        "ru": "から — «с», まで — «до».",
+        "en": "から from, まで to.",
+        "zh": "から 从，まで 到。",
+        "uz": "から … まで",
+        "tg": "から … まで"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается 円?",
+        "en": "How do you read 円?",
+        "zh": "円 怎么读？",
+        "uz": "円?",
+        "tg": "円?"
+      },
+      "options": [
+        "えん",
+        "まる",
+        "いん"
+      ],
+      "answer": "えん",
+      "why": {
+        "ru": "円 — えん, иена.",
+        "en": "円 is えん, yen.",
+        "zh": "円 读 えん。",
+        "uz": "えん",
+        "tg": "えん"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "ここ",
+      "rom": "koko",
+      "meaning": {
+        "ru": "здесь",
+        "en": "here",
+        "zh": "这里",
+        "uz": "bu yer",
+        "tg": "ин ҷо"
+      }
+    },
+    {
+      "ko": "そこ",
+      "rom": "soko",
+      "meaning": {
+        "ru": "там (возле вас)",
+        "en": "there (near you)",
+        "zh": "那里（离你近）",
+        "uz": "u yer (sizga yaqin)",
+        "tg": "он ҷо (назди шумо)"
+      }
+    },
+    {
+      "ko": "あそこ",
+      "rom": "asoko",
+      "meaning": {
+        "ru": "вон там",
+        "en": "over there",
+        "zh": "那边（远处）",
+        "uz": "ana u yerda",
+        "tg": "ана он ҷо"
+      }
+    },
+    {
+      "ko": "どこ",
+      "rom": "doko",
+      "meaning": {
+        "ru": "где",
+        "en": "where",
+        "zh": "哪里",
+        "uz": "qayerda",
+        "tg": "куҷо"
+      }
+    },
+    {
+      "ko": "上",
+      "rom": "うえ · ue",
+      "meaning": {
+        "ru": "верх; на",
+        "en": "top; on, above",
+        "zh": "上面",
+        "uz": "ust",
+        "tg": "боло"
+      },
+      "note": {
+        "ru": "Кандзи урока: черта над линией.",
+        "en": "Lesson kanji: a stroke above the line.",
+        "zh": "本课汉字：横线上面一竖。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "下",
+      "rom": "した · shita",
+      "meaning": {
+        "ru": "низ; под",
+        "en": "bottom; under",
+        "zh": "下面",
+        "uz": "ost",
+        "tg": "поён"
+      },
+      "note": {
+        "ru": "Кандзи урока: черта под линией.",
+        "en": "Lesson kanji: a stroke below the line.",
+        "zh": "本课汉字：横线下面一竖。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "中",
+      "rom": "なか · naka",
+      "meaning": {
+        "ru": "внутри",
+        "en": "inside",
+        "zh": "里面",
+        "uz": "ichi",
+        "tg": "дарун"
+      },
+      "note": {
+        "ru": "Кандзи урока: линия через середину коробки.",
+        "en": "Lesson kanji: a line through the middle of a box.",
+        "zh": "本课汉字：一竖穿过方框中间。",
+        "uz": "Dars kandzisi",
+        "tg": "Канҷии дарс"
+      }
+    },
+    {
+      "ko": "まえ",
+      "rom": "mae",
+      "meaning": {
+        "ru": "перед, впереди",
+        "en": "front",
+        "zh": "前面",
+        "uz": "old",
+        "tg": "пеш"
+      },
+      "note": {
+        "ru": "Пишется 前 — как в 名前.",
+        "en": "Written 前, as in 名前.",
+        "zh": "汉字是 前，同 名前。",
+        "uz": "前",
+        "tg": "前"
+      }
+    },
+    {
+      "ko": "うしろ",
+      "rom": "ushiro",
+      "meaning": {
+        "ru": "сзади, за",
+        "en": "behind",
+        "zh": "后面",
+        "uz": "orqa",
+        "tg": "пушт"
+      }
+    },
+    {
+      "ko": "よこ",
+      "rom": "yoko",
+      "meaning": {
+        "ru": "сбоку, рядом",
+        "en": "side, beside",
+        "zh": "旁边",
+        "uz": "yon",
+        "tg": "паҳлӯ"
+      }
+    },
+    {
+      "ko": "となり",
+      "rom": "tonari",
+      "meaning": {
+        "ru": "по соседству, рядом (такой же)",
+        "en": "next door, next to",
+        "zh": "隔壁，旁边",
+        "uz": "qoʻshni",
+        "tg": "ҳамсоя, паҳлӯ"
+      },
+      "note": {
+        "ru": "となり — рядом такой же предмет: дом рядом с домом.",
+        "en": "となり is next to something of the same kind: a house next to a house.",
+        "zh": "となり 指同类东西挨着：房子挨着房子。",
+        "uz": "Bir xil narsa yonida",
+        "tg": "Чизи ҳамҷинс дар паҳлӯ"
+      }
+    },
+    {
+      "ko": "あります",
+      "rom": "arimasu",
+      "meaning": {
+        "ru": "есть, находится (о вещах)",
+        "en": "there is (things)",
+        "zh": "有，在（物品）",
+        "uz": "bor (narsalar)",
+        "tg": "ҳаст (ашё)"
+      }
+    },
+    {
+      "ko": "います",
+      "rom": "imasu",
+      "meaning": {
+        "ru": "есть, находится (о живых)",
+        "en": "there is (people, animals)",
+        "zh": "有，在（人、动物）",
+        "uz": "bor (jonlilar)",
+        "tg": "ҳаст (ҷондорон)"
+      }
+    },
+    {
+      "ko": "ねこ",
+      "rom": "neko",
+      "meaning": {
+        "ru": "кошка",
+        "en": "cat",
+        "zh": "猫",
+        "uz": "mushuk",
+        "tg": "гурба"
+      }
+    },
+    {
+      "ko": "いす",
+      "rom": "isu",
+      "meaning": {
+        "ru": "стул",
+        "en": "chair",
+        "zh": "椅子",
+        "uz": "stul",
+        "tg": "курсӣ"
+      }
+    },
+    {
+      "ko": "たな",
+      "rom": "tana",
+      "meaning": {
+        "ru": "полка",
+        "en": "shelf",
+        "zh": "架子",
+        "uz": "javon",
+        "tg": "раф"
+      }
+    },
+    {
+      "ko": "れいぞうこ",
+      "rom": "reizōko",
+      "meaning": {
+        "ru": "холодильник",
+        "en": "fridge",
+        "zh": "冰箱",
+        "uz": "muzlatkich",
+        "tg": "яхдон"
+      }
+    },
+    {
+      "ko": "だいどころ",
+      "rom": "daidokoro",
+      "meaning": {
+        "ru": "кухня",
+        "en": "kitchen",
+        "zh": "厨房",
+        "uz": "oshxona",
+        "tg": "ошхона"
+      },
+      "note": {
+        "ru": "В заведении чаще ちゅうぼう.",
+        "en": "In a restaurant usually ちゅうぼう.",
+        "zh": "店里一般说 ちゅうぼう。",
+        "uz": "ちゅうぼう",
+        "tg": "ちゅうぼう"
+      }
+    },
+    {
+      "ko": "トイレ",
+      "rom": "toire",
+      "meaning": {
+        "ru": "туалет",
+        "en": "toilet",
+        "zh": "厕所",
+        "uz": "hojatxona",
+        "tg": "ҳоҷатхона"
+      },
+      "loan": true
+    },
+    {
+      "ko": "えき",
+      "rom": "eki",
+      "meaning": {
+        "ru": "станция",
+        "en": "station",
+        "zh": "车站",
+        "uz": "bekat",
+        "tg": "истгоҳ"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. ここ・そこ・あそこ・どこ",
+          "en": "1. ここ・そこ・あそこ・どこ",
+          "zh": "1. ここ・そこ・あそこ・どこ",
+          "uz": "1. ここ・そこ・あそこ・どこ",
+          "tg": "1. ここ・そこ・あそこ・どこ"
+        },
+        "body": {
+          "ru": "Это те же «ко-со-а-до», что в これ・それ・あれ・どれ, только про места: <b>ここ</b> здесь (у меня), <b>そこ</b> там (у вас), <b>あそこ</b> вон там, <b>どこ</b> где. Самая полезная фраза путешественника: <b>トイレ は どこ です か</b> — «где туалет?». Ответ: あそこ です. В магазине и гостинице услышите вежливые формы: こちら, そちら, あちら, どちら.",
+          "en": "These are the same ko-so-a-do as これ・それ・あれ・どれ, but for places: <b>ここ</b> here (by me), <b>そこ</b> there (by you), <b>あそこ</b> over there, <b>どこ</b> where. The most useful traveller’s phrase: <b>トイレ は どこ です か</b> “Where’s the toilet?”. Answer: あそこ です. In shops and hotels you’ll hear the polite forms こちら, そちら, あちら, どちら.",
+          "zh": "这和 これ・それ・あれ・どれ 是同一套“こ・そ・あ・ど”，只是用来说地点：<b>ここ</b> 这里（我这儿），<b>そこ</b> 那里（你那儿），<b>あそこ</b> 那边，<b>どこ</b> 哪里。旅行最实用的一句：<b>トイレ は どこ です か</b>“厕所在哪儿？”回答：あそこ です。在商店和酒店会听到礼貌说法：こちら、そちら、あちら、どちら。",
+          "uz": "ここ — bu yer, そこ — u yer, あそこ — ana u yer, どこ — qayerda. トイレ は どこ です か.",
+          "tg": "ここ — ин ҷо, そこ — он ҷо, あそこ — ана он ҷо, どこ — куҷо. トイレ は どこ です か."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. あります и います",
+          "en": "2. あります and います",
+          "zh": "2. あります 和 います",
+          "uz": "2. あります va います",
+          "tg": "2. あります ва います"
+        },
+        "body": {
+          "ru": "«Есть, находится» в японском — два глагола. <b>あります</b> — для неживого: вещи, здания, растения. <b>います</b> — для живого, что двигается само: люди и животные. ねこ が <b>います</b>, но いす が <b>あります</b>. Отрицание: <b>ありません</b>, <b>いません</b>. Кстати, じゃありません из урока 1 — та же ありません.",
+          "en": "Japanese has two verbs for “there is / is located”. <b>あります</b> is for non-living things: objects, buildings, plants. <b>います</b> is for living things that move by themselves: people and animals. ねこ が <b>います</b>, but いす が <b>あります</b>. Negatives: <b>ありません</b>, <b>いません</b>. By the way, the じゃありません from lesson 1 is the same ありません.",
+          "zh": "日语的“有、在”有两个动词。<b>あります</b> 用于无生命的东西：物品、建筑、植物。<b>います</b> 用于能自己动的：人和动物。ねこ が <b>います</b>，但 いす が <b>あります</b>。否定：<b>ありません</b>、<b>いません</b>。顺便说，第1课的 じゃありません 里就是这个 ありません。",
+          "uz": "あります — jonsiz narsalar, います — odam va hayvonlar. Inkor: ありません / いません.",
+          "tg": "あります — ашёи беҷон, います — одамон ва ҳайвонҳо. Инкор: ありません / いません."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Где что находится: に",
+          "en": "3. Where things are: に",
+          "zh": "3. 东西在哪儿：に",
+          "uz": "3. Qayerda: に",
+          "tg": "3. Дар куҷо: に"
+        },
+        "body": {
+          "ru": "Место отмечает <b>に</b>. Две схемы. <b>Место に N が あります</b> — «в таком-то месте есть …», когда сообщаем новое: れいぞうこ に ビール が あります «в холодильнике есть пиво». <b>N は Место に あります</b> — «… находится там-то», когда вещь уже в разговоре: ビール は れいぞうこ に あります. Короче всего — с です: ビール は れいぞうこ です.",
+          "en": "<b>に</b> marks the place. Two patterns. <b>Place に N が あります</b> “in this place there is …”, for new information: れいぞうこ に ビール が あります “there’s beer in the fridge”. <b>N は Place に あります</b> “… is in that place”, when the thing is already known: ビール は れいぞうこ に あります. The shortest version uses です: ビール は れいぞうこ です.",
+          "zh": "<b>に</b> 表示地点。两种句型。<b>地点 に N が あります</b>“某处有……”，说新信息：れいぞうこ に ビール が あります“冰箱里有啤酒”。<b>N は 地点 に あります</b>“……在某处”，说已知的东西：ビール は れいぞうこ に あります。最简短的说法用 です：ビール は れいぞうこ です。",
+          "uz": "Joy に N が あります — u yerda … bor. N は joy に あります — … u yerda.",
+          "tg": "Ҷой に N が あります — дар он ҷо … ҳаст. N は ҷой に あります — … дар он ҷост."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 上・下・中 и другие места",
+          "en": "4. 上・下・中 and other positions",
+          "zh": "4. 上・下・中 等方位词",
+          "uz": "4. 上・下・中 va boshqalar",
+          "tg": "4. 上・下・中 ва дигарҳо"
+        },
+        "body": {
+          "ru": "Положение говорят через の: <b>предмет の 上</b> «на предмете», <b>の 下</b> «под», <b>の 中</b> «внутри», <b>の まえ</b> «перед», <b>の うしろ</b> «за», <b>の よこ</b> «сбоку», <b>の となり</b> «рядом (такой же)». Затем に: いす の 下 に ねこ が います «под стулом кошка». Порядок обратный русскому «под стулом»: сначала стул, потом «низ».",
+          "en": "Position goes through の: <b>thing の 上</b> “on”, <b>の 下</b> “under”, <b>の 中</b> “inside”, <b>の まえ</b> “in front of”, <b>の うしろ</b> “behind”, <b>の よこ</b> “beside”, <b>の となり</b> “next to (the same kind)”. Then に: いす の 下 に ねこ が います “there’s a cat under the chair”. The order is “chair’s underside”: the thing first, then the position.",
+          "zh": "方位用 の 连接：<b>东西 の 上</b>“上面”，<b>の 下</b>“下面”，<b>の 中</b>“里面”，<b>の まえ</b>“前面”，<b>の うしろ</b>“后面”，<b>の よこ</b>“旁边”，<b>の となり</b>“隔壁（同类）”。后面加 に：いす の 下 に ねこ が います“椅子下面有只猫”。和中文语序一样：先说东西，再说方位。",
+          "uz": "Narsa の 上/下/中/まえ/うしろ/よこ に. いす の 下 に ねこ が います.",
+          "tg": "Чиз の 上/下/中/まえ/うしろ/よこ に. いす の 下 に ねこ が います."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "トイレ は どこ です か。",
+        "rom": "Toire wa doko desu ka.",
+        "tr": {
+          "ru": "Где туалет?",
+          "en": "Where’s the toilet?",
+          "zh": "厕所在哪儿？",
+          "uz": "Hojatxona qayerda?",
+          "tg": "Ҳоҷатхона куҷост?"
+        }
+      },
+      {
+        "ko": "あそこ です。",
+        "rom": "Asoko desu.",
+        "tr": {
+          "ru": "Вон там.",
+          "en": "Over there.",
+          "zh": "在那边。",
+          "uz": "Ana u yerda.",
+          "tg": "Ана он ҷо."
+        }
+      },
+      {
+        "ko": "れいぞうこ に ビール が あります。",
+        "rom": "Reizōko ni bīru ga arimasu.",
+        "tr": {
+          "ru": "В холодильнике есть пиво.",
+          "en": "There’s beer in the fridge.",
+          "zh": "冰箱里有啤酒。",
+          "uz": "Muzlatkichda pivo bor.",
+          "tg": "Дар яхдон пиво ҳаст."
+        }
+      },
+      {
+        "ko": "いす の 下 に ねこ が います。",
+        "rom": "Isu no shita ni neko ga imasu.",
+        "tr": {
+          "ru": "Под стулом — кошка.",
+          "en": "There’s a cat under the chair.",
+          "zh": "椅子下面有只猫。",
+          "uz": "Stul ostida mushuk bor.",
+          "tg": "Зери курсӣ гурба ҳаст."
+        }
+      },
+      {
+        "ko": "山田さん は だいどころ に います。",
+        "rom": "Yamada-san wa daidokoro ni imasu.",
+        "tr": {
+          "ru": "Ямада на кухне.",
+          "en": "Mr Yamada is in the kitchen.",
+          "zh": "山田先生在厨房。",
+          "uz": "Yamada oshxonada.",
+          "tg": "Ямада дар ошхона."
+        }
+      },
+      {
+        "ko": "みせ の となり に えき が あります。",
+        "rom": "Mise no tonari ni eki ga arimasu.",
+        "tr": {
+          "ru": "Рядом с заведением — станция.",
+          "en": "There’s a station next to the shop.",
+          "zh": "店旁边有车站。",
+          "uz": "Doʻkon yonida bekat bor.",
+          "tg": "Дар паҳлӯи дӯкон истгоҳ ҳаст."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "ねこ が __。",
+        "options": [
+          "います",
+          "あります",
+          "です"
+        ],
+        "answer": "います",
+        "why": {
+          "ru": "Кошка живая — います.",
+          "en": "A cat is alive: います.",
+          "zh": "猫是活的：います。",
+          "uz": "Jonli — います",
+          "tg": "Ҷондор — います"
+        }
+      },
+      {
+        "question": "いす が __。",
+        "options": [
+          "あります",
+          "います",
+          "いきます"
+        ],
+        "answer": "あります",
+        "why": {
+          "ru": "Стул — вещь: あります.",
+          "en": "A chair is a thing: あります.",
+          "zh": "椅子是物品：あります。",
+          "uz": "Narsa — あります",
+          "tg": "Чиз — あります"
+        }
+      },
+      {
+        "question": "トイレ は __ です か。",
+        "options": [
+          "どこ",
+          "どれ",
+          "だれ"
+        ],
+        "answer": "どこ",
+        "why": {
+          "ru": "Место — どこ.",
+          "en": "Place: どこ.",
+          "zh": "地点用 どこ。",
+          "uz": "Joy — どこ",
+          "tg": "Ҷой — どこ"
+        }
+      },
+      {
+        "question": "たな の 上 __ かさ が あります。",
+        "options": [
+          "に",
+          "の",
+          "は"
+        ],
+        "answer": "に",
+        "why": {
+          "ru": "Место отмечает に.",
+          "en": "に marks the place.",
+          "zh": "に 表示地点。",
+          "uz": "に — joy",
+          "tg": "に — ҷой"
+        }
+      },
+      {
+        "question": "れいぞうこ の __ に ビール が あります。",
+        "options": [
+          "中",
+          "上",
+          "うしろ"
+        ],
+        "answer": "中",
+        "why": {
+          "ru": "Пиво внутри холодильника — 中.",
+          "en": "Beer is inside the fridge: 中.",
+          "zh": "啤酒在冰箱里：中。",
+          "uz": "Ichida — 中",
+          "tg": "Дарун — 中"
+        },
+        "hint": {
+          "ru": "Пиво в холодильнике.",
+          "en": "The beer is in the fridge.",
+          "zh": "啤酒在冰箱里。",
+          "uz": "Pivo muzlatkichda.",
+          "tg": "Пиво дар яхдон."
+        }
+      },
+      {
+        "question": "山田さん は どこ に __ か。",
+        "options": [
+          "います",
+          "あります",
+          "です"
+        ],
+        "answer": "います",
+        "why": {
+          "ru": "Человек — います.",
+          "en": "A person: います.",
+          "zh": "人：います。",
+          "uz": "Odam — います",
+          "tg": "Одам — います"
+        }
+      },
+      {
+        "question": "__ に かぎ が あります よ。",
+        "options": [
+          "そこ",
+          "ここ",
+          "どこ"
+        ],
+        "answer": "そこ",
+        "why": {
+          "ru": "Возле собеседника — そこ.",
+          "en": "Near the listener: そこ.",
+          "zh": "离对方近：そこ。",
+          "uz": "Sizga yaqin — そこ",
+          "tg": "Назди шумо — そこ"
+        },
+        "hint": {
+          "ru": "Ключ лежит возле собеседника.",
+          "en": "The key is next to the person you’re talking to.",
+          "zh": "钥匙在对方身边。",
+          "uz": "Kalit suhbatdosh yonida.",
+          "tg": "Калид назди ҳамсуҳбат."
+        }
+      },
+      {
+        "question": "いいえ、ねこ は __。",
+        "options": [
+          "いません",
+          "ありません",
+          "じゃありません"
+        ],
+        "answer": "いません",
+        "why": {
+          "ru": "Отрицание для живых — いません.",
+          "en": "Negative for living things: いません.",
+          "zh": "活物否定：いません。",
+          "uz": "いません",
+          "tg": "いません"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "ここ は 山田さん の みせ の 中 です。",
+      "rom": "Koko wa Yamada-san no mise no naka desu.",
+      "tr": {
+        "ru": "Мы внутри раменной Ямады.",
+        "en": "We’re inside Mr Yamada’s shop.",
+        "zh": "这里是山田先生的店里。",
+        "uz": "Biz Yamadaning doʻkoni ichidamiz.",
+        "tg": "Мо дар дӯкони Ямада ҳастем."
+      }
+    },
+    {
+      "ko": "いりぐち の よこ に けんばいき が あります。",
+      "rom": "Iriguchi no yoko ni kenbaiki ga arimasu.",
+      "tr": {
+        "ru": "Сбоку от входа — автомат для билетиков.",
+        "en": "Next to the entrance is the ticket machine.",
+        "zh": "入口旁边有售票机。",
+        "uz": "Kirish yonida chipta avtomati bor.",
+        "tg": "Дар паҳлӯи даромад автомати чипта."
+      }
+    },
+    {
+      "ko": "あそこ に テーブル が 三つ あります。",
+      "rom": "Asoko ni tēburu ga mittsu arimasu.",
+      "tr": {
+        "ru": "Вон там — три стола.",
+        "en": "Over there are three tables.",
+        "zh": "那边有三张桌子。",
+        "uz": "U yerda uchta stol bor.",
+        "tg": "Он ҷо се миз ҳаст."
+      }
+    },
+    {
+      "ko": "だいどころ は テーブル の うしろ です。",
+      "rom": "Daidokoro wa tēburu no ushiro desu.",
+      "tr": {
+        "ru": "Кухня — за столами.",
+        "en": "The kitchen is behind the tables.",
+        "zh": "厨房在桌子后面。",
+        "uz": "Oshxona stollar orqasida.",
+        "tg": "Ошхона пушти мизҳо."
+      }
+    },
+    {
+      "ko": "だいどころ に 山田さん が います。",
+      "rom": "Daidokoro ni Yamada-san ga imasu.",
+      "tr": {
+        "ru": "На кухне — Ямада.",
+        "en": "Mr Yamada is in the kitchen.",
+        "zh": "厨房里有山田先生。",
+        "uz": "Oshxonada Yamada bor.",
+        "tg": "Дар ошхона Ямада ҳаст."
+      }
+    },
+    {
+      "ko": "れいぞうこ の 中 に ビール と みず が あります。",
+      "rom": "Reizōko no naka ni bīru to mizu ga arimasu.",
+      "tr": {
+        "ru": "В холодильнике — пиво и вода.",
+        "en": "There’s beer and water in the fridge.",
+        "zh": "冰箱里有啤酒和水。",
+        "uz": "Muzlatkichda pivo va suv bor.",
+        "tg": "Дар яхдон пиво ва об ҳаст."
+      },
+      "note": {
+        "ru": "と — «и» между существительными",
+        "en": "と: “and” between nouns",
+        "zh": "と：名词之间的“和”",
+        "uz": "と — va",
+        "tg": "と — ва"
+      }
+    },
+    {
+      "ko": "トイレ は だいどころ の となり じゃありません。いりぐち の まえ です。",
+      "rom": "Toire wa daidokoro no tonari ja arimasen. Iriguchi no mae desu.",
+      "tr": {
+        "ru": "Туалет не рядом с кухней, а напротив входа.",
+        "en": "The toilet isn’t next to the kitchen. It’s in front of the entrance.",
+        "zh": "厕所不在厨房旁边，在入口前面。",
+        "uz": "Hojatxona oshxona yonida emas, kirish oldida.",
+        "tg": "Ҳоҷатхона назди ошхона нест, пеши даромад."
+      }
+    },
+    {
+      "ko": "みせ に ねこ も います。名前 は こむぎ です。",
+      "rom": "Mise ni neko mo imasu. Namae wa Komugi desu.",
+      "tr": {
+        "ru": "В заведении есть и кошка. Её зовут Комуги.",
+        "en": "There’s also a cat in the shop. Her name is Komugi.",
+        "zh": "店里还有一只猫，名叫小麦（こむぎ）。",
+        "uz": "Doʻkonda mushuk ham bor. Ismi Komugi.",
+        "tg": "Дар дӯкон гурба ҳам ҳаст. Номаш Комуги."
+      },
+      "note": {
+        "ru": "こむぎ — «пшеница», из неё делают лапшу.",
+        "en": "こむぎ means wheat, which noodles are made from.",
+        "zh": "こむぎ 是“小麦”，面条就是用它做的。",
+        "uz": "こむぎ — bugʻdoy",
+        "tg": "こむぎ — гандум"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "山田さん、私 の エプロン は どこ です か。",
+        "rom": "Yamada-san, watashi no epuron wa doko desu ka.",
+        "tr": {
+          "ru": "Ямада-сан, где мой фартук?",
+          "en": "Mr Yamada, where’s my apron?",
+          "zh": "山田先生，我的围裙在哪儿？",
+          "uz": "Yamada, fartugim qani?",
+          "tg": "Ямада, пешбанди ман куҷост?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "たな の 上 に あります よ。",
+        "rom": "Tana no ue ni arimasu yo.",
+        "tr": {
+          "ru": "На полке.",
+          "en": "It’s on the shelf.",
+          "zh": "在架子上。",
+          "uz": "Javon ustida.",
+          "tg": "Дар болои раф."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "……ありません。",
+        "rom": "……Arimasen.",
+        "tr": {
+          "ru": "…Нету.",
+          "en": "…It’s not there.",
+          "zh": "……没有。",
+          "uz": "…Yoʻq.",
+          "tg": "…Нест."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "じゃあ、いす の 上 は？",
+        "rom": "Jā, isu no ue wa?",
+        "tr": {
+          "ru": "А на стуле?",
+          "en": "What about on the chair?",
+          "zh": "那椅子上呢？",
+          "uz": "Stul ustida-chi?",
+          "tg": "Болои курсӣ чӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "いす の 上 に も ありません。",
+        "rom": "Isu no ue ni mo arimasen.",
+        "tr": {
+          "ru": "На стуле тоже нет.",
+          "en": "Not on the chair either.",
+          "zh": "椅子上也没有。",
+          "uz": "Stul ustida ham yoʻq.",
+          "tg": "Болои курсӣ ҳам нест."
+        },
+        "note": {
+          "ru": "に も — «и там тоже (не)»",
+          "en": "に も: “there too (not)”",
+          "zh": "に も：那里也（没有）",
+          "uz": "に も",
+          "tg": "に も"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いす の 下 の はこ の 中 は？",
+        "rom": "Isu no shita no hako no naka wa?",
+        "tr": {
+          "ru": "А в коробке под стулом?",
+          "en": "What about in the box under the chair?",
+          "zh": "椅子下面的箱子里呢？",
+          "uz": "Stul ostidagi quti ichida-chi?",
+          "tg": "Дар қуттии зери курсӣ чӣ?"
+        },
+        "note": {
+          "ru": "はこ — коробка",
+          "en": "はこ: box",
+          "zh": "はこ：箱子",
+          "uz": "はこ — quti",
+          "tg": "はこ — қуттӣ"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "あ！ あります！ でも……",
+        "rom": "A! Arimasu! Demo……",
+        "tr": {
+          "ru": "Ой! Есть! Но…",
+          "en": "Oh! It’s here! But…",
+          "zh": "啊！在这儿！可是……",
+          "uz": "E! Bor! Lekin…",
+          "tg": "О! Ҳаст! Вале…"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "でも？",
+        "rom": "Demo?",
+        "tr": {
+          "ru": "Но?",
+          "en": "But?",
+          "zh": "可是？",
+          "uz": "Lekin?",
+          "tg": "Вале?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "エプロン の 上 に ねこ が います。",
+        "rom": "Epuron no ue ni neko ga imasu.",
+        "tr": {
+          "ru": "На фартуке сидит кошка.",
+          "en": "There’s a cat on the apron.",
+          "zh": "围裙上有只猫。",
+          "uz": "Fartuk ustida mushuk bor.",
+          "tg": "Болои пешбанд гурба ҳаст."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "ああ、こむぎ です。みせ の ねこ です。",
+        "rom": "Ā, Komugi desu. Mise no neko desu.",
+        "tr": {
+          "ru": "А, это Комуги. Кошка заведения.",
+          "en": "Ah, that’s Komugi. The shop cat.",
+          "zh": "啊，那是小麦，店里的猫。",
+          "uz": "Ha, bu Komugi. Doʻkon mushugi.",
+          "tg": "Ҳа, ин Комуги. Гурбаи дӯкон."
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "こむぎ ちゃん、どいて ください……",
+        "rom": "Komugi-chan, doite kudasai……",
+        "tr": {
+          "ru": "Комуги, подвинься, пожалуйста…",
+          "en": "Komugi, please move…",
+          "zh": "小麦，请让一让……",
+          "uz": "Komugi, iltimos, joy ber…",
+          "tg": "Комуги, лутфан, ҷой деҳ…"
+        },
+        "note": {
+          "ru": "ちゃん — ласковое «-сан»; どいて ください — подвиньтесь (урок 19)",
+          "en": "ちゃん: affectionate -san; どいて ください: please move (lesson 19)",
+          "zh": "ちゃん：昵称；どいて ください：请让开（第19课）",
+          "uz": "ちゃん — erkalash",
+          "tg": "ちゃん — навозиш"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "こむぎ は いま しごと の じかん じゃありません。ひるね の じかん です。",
+        "rom": "Komugi wa ima shigoto no jikan ja arimasen. Hirune no jikan desu.",
+        "tr": {
+          "ru": "У Комуги сейчас не рабочее время. У неё тихий час.",
+          "en": "It’s not Komugi’s work time now. It’s her nap time.",
+          "zh": "小麦现在不是工作时间，是午睡时间。",
+          "uz": "Komugining hozir ish vaqti emas, uyqu vaqti.",
+          "tg": "Комуги ҳозир вақти кор нест, вақти хоб."
+        },
+        "note": {
+          "ru": "じかん — время; ひるね — дневной сон",
+          "en": "じかん: time; ひるね: nap",
+          "zh": "じかん：时间；ひるね：午睡",
+          "uz": "じかん — vaqt",
+          "tg": "じかん — вақт"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "こうばん",
+    "fact": {
+      "ru": "В японских адресах почти нет названий улиц: город делят на кварталы, а кварталы на пронумерованные участки, и номера домов идут по времени постройки, а не по порядку. Поэтому даже японцы часто спрашивают дорогу. Помогают こうばん — маленькие полицейские будки на перекрёстках: там всегда покажут дорогу по карте.",
+      "en": "Japanese addresses mostly have no street names: a city is split into districts, districts into numbered blocks, and buildings are numbered by when they were built, not by position. So even Japanese people often ask for directions. That’s where こうばん help: small police boxes at crossroads where an officer will show you the way on a map.",
+      "zh": "日本的地址基本没有街道名：城市分成町，町再分成编了号的街区，房子的编号按建造先后排，不按位置排。所以连日本人也经常问路。这时可以去 こうばん——路口的小派出所，警察会拿地图给你指路。",
+      "uz": "Yapon manzillarida koʻcha nomlari yoʻq. Yoʻl soʻrash uchun — こうばん (politsiya budkasi).",
+      "tg": "Дар суроғаҳои Япония номи кӯча нест. Барои пурсидани роҳ — こうばん."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите свою комнату: … の 上 に … が あります. Есть ли у вас дома кто-то живой? … が います.",
+      "en": "Describe your room: … の 上 に … が あります. Is anyone alive at home? … が います.",
+      "zh": "描述你的房间：… の 上 に … が あります。家里有活物吗？… が います。",
+      "uz": "Xonangizni tasvirlang: … の 上 に … が あります.",
+      "tg": "Ҳуҷраатонро тасвир кунед: … の 上 に … が あります."
+    },
+    "summary": [
+      {
+        "ru": "Спрашиваю «где?»: … は どこ です か",
+        "en": "I can ask “where?”: … は どこ です か",
+        "zh": "会问“在哪儿”",
+        "uz": "どこ です か",
+        "tg": "どこ です か"
+      },
+      {
+        "ru": "Различаю あります и います",
+        "en": "I can tell あります from います",
+        "zh": "分得清 あります 和 います",
+        "uz": "あります / います",
+        "tg": "あります / います"
+      },
+      {
+        "ru": "Говорю, где что: … に … が あります",
+        "en": "I can say where things are: … に … が あります",
+        "zh": "会说东西在哪儿",
+        "uz": "… に … が あります",
+        "tg": "… に … が あります"
+      },
+      {
+        "ru": "Знаю 上・下・中・まえ・うしろ・よこ・となり",
+        "en": "I know 上・下・中・まえ・うしろ・よこ・となり",
+        "zh": "会用方位词",
+        "uz": "上・下・中…",
+        "tg": "上・下・中…"
+      },
+      {
+        "ru": "Знаю кандзи 上, 下, 中",
+        "en": "I know the kanji 上, 下, 中",
+        "zh": "认识 上、下、中",
+        "uz": "上, 下, 中",
+        "tg": "上, 下, 中"
+      }
+    ]
+  }
+}
