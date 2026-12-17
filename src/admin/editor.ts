@@ -15,7 +15,7 @@ import { LESSON_STEPS, REVIEW_STEPS, BLOCK_NAMES, type Step } from './schema';
 import { Form } from './form';
 import { renderPreview } from './preview';
 import { esc, ago, ask, toast, setDirty, isDirty } from './ui';
-import { LANGS, LANG_LABEL, PATHS, summary } from './data';
+import { LANGS, LANG_LABEL, PATHS, COURSE, summary } from './data';
 
 const fmt = (data: any) => JSON.stringify(data, null, 2) + '\n';
 const norm = (text: string) => fmt(JSON.parse(text));
@@ -127,7 +127,7 @@ export async function openEditor(o: EditorOpts) {
     $('[data-title]').textContent = String(t).replace(/^Урок\s*\d+(?:\.\d+)?\.\s*/, '');
     $('[data-num]').textContent = String(data.number ?? '');
     statusSw.checked = data.status !== 'draft';
-    ($('[data-site]') as HTMLAnchorElement).href = `/ru/learn/korean/${data.slug}/`;
+    ($('[data-site]') as HTMLAnchorElement).href = `/ru/learn/${COURSE}/${data.slug}/`;
     const note = $('[data-note]');
     const sameAsSite = fmt(data) === main.text;
     note.innerHTML = dirty ? '<b class="ch">Есть несохранённые правки</b>'
@@ -270,7 +270,7 @@ export async function openEditor(o: EditorOpts) {
  * Возвращает правку файла или null, если менять нечего.
  */
 async function courseChange(d: any, kind: 'lesson' | 'review'): Promise<FileChange | null> {
-  const path = 'src/data/korean/course.json';
+  const path = PATHS.course;
   const f = await readJson<any>(path, MAIN);
   const c = f.data;
   const want = d.status === 'draft' ? 'soon' : 'ready';

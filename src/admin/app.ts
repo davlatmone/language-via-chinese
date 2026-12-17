@@ -4,7 +4,7 @@
  */
 import { me, token, GitHubError, REPO, type GhUser } from './github';
 import { loginWithPopup, logout } from './auth';
-import { summary, LANGS, LANG_LABEL, type Summary, type LessonInfo } from './data';
+import { summary, LANGS, LANG_LABEL, COURSE, type Summary, type LessonInfo } from './data';
 import { esc, ago, plural, ask, askText, toast, canLeave, isDirty } from './ui';
 import { openEditor, createLesson } from './editor';
 import { newLesson } from './schema';
@@ -222,7 +222,7 @@ const statusPill = (l: LessonInfo) => l.status === 'draft'
   ? '<span class="am-pill dr">Черновик</span>'
   : '<span class="am-pill pub">Опубликован</span>';
 const draftPill = (l: LessonInfo) => (l.draft ? ' <span class="am-pill ch" title="Есть сохранённый черновик правок, на сайте его пока нет">Есть правки</span>' : '');
-const lessonUrl = (l: LessonInfo) => `/ru/learn/korean/${l.slug}/`;
+const lessonUrl = (l: LessonInfo) => `/ru/learn/${COURSE}/${l.slug}/`;
 
 function lessonRows(list: LessonInfo[], withWords = true) {
   if (!list.length) return '<p class="am-mute">Пока пусто.</p>';

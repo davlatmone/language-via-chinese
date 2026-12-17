@@ -1,0 +1,939 @@
+{
+  "id": "japanese",
+  "slug": "japanese",
+  "color": "#c2367a",
+  "hz": "日本語",
+  "ko": "日本語",
+  "title": {
+    "ru": "Японский через китайский",
+    "en": "Japanese through Chinese",
+    "zh": "通过中文学日语",
+    "uz": "Xitoy tili orqali yapon tili",
+    "tg": "Японӣ тавассути чинӣ"
+  },
+  "learnTitle": {
+    "ru": "Японский язык с нуля",
+    "en": "Japanese from scratch",
+    "zh": "零基础日语",
+    "uz": "Yapon tili noldan",
+    "tg": "Забони японӣ аз сифр"
+  },
+  "level": {
+    "ru": "от каны до JLPT N5",
+    "en": "from kana to JLPT N5",
+    "zh": "从假名到 JLPT N5",
+    "uz": "kanadan JLPT N5 gacha",
+    "tg": "аз кана то JLPT N5"
+  },
+  "about": {
+    "ru": "Каждая тема — урок на 60 минут (90 с грамматикой): разминка, слова и кандзи, текст, диалог, тесты и карточки.",
+    "en": "Each topic is a 60-minute lesson (90 with grammar): warm-up, words and kanji, a text, a dialogue, quizzes and flashcards.",
+    "zh": "每个主题是一节 60 分钟的课（含语法 90 分钟）：热身、单词和汉字、课文、对话、练习和卡片。",
+    "uz": "Har bir mavzu — 60 daqiqalik dars (grammatika bilan 90): mashq, soʻzlar va kanji, matn, dialog, testlar va kartochkalar.",
+    "tg": "Ҳар мавзӯъ — дарси 60-дақиқаӣ (бо грамматика 90): машқ, калимаҳо ва канҷӣ, матн, муколама, санҷишҳо ва кортҳо."
+  },
+  "blocks": [
+    {
+      "number": 0,
+      "title": {
+        "ru": "Кана и звуки",
+        "en": "Kana and sounds",
+        "zh": "假名与发音",
+        "uz": "Kana va tovushlar",
+        "tg": "Кана ва овозҳо"
+      },
+      "color": "#ff5fa2"
+    },
+    {
+      "number": 1,
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps",
+        "zh": "第一步",
+        "uz": "Ilk qadamlar",
+        "tg": "Қадамҳои аввал"
+      },
+      "color": "#17b3a2"
+    },
+    {
+      "number": 2,
+      "title": {
+        "ru": "Мой день",
+        "en": "My day",
+        "zh": "我的一天",
+        "uz": "Mening kunim",
+        "tg": "Рӯзи ман"
+      },
+      "color": "#4a82f7"
+    },
+    {
+      "number": 3,
+      "title": {
+        "ru": "Люди вокруг",
+        "en": "People around me",
+        "zh": "身边的人",
+        "uz": "Atrofdagi odamlar",
+        "tg": "Одамони атроф"
+      },
+      "color": "#9466f7"
+    },
+    {
+      "number": 4,
+      "title": {
+        "ru": "Просьбы и правила",
+        "en": "Requests and rules",
+        "zh": "请求与规则",
+        "uz": "Iltimoslar va qoidalar",
+        "tg": "Хоҳишҳо ва қоидаҳо"
+      },
+      "color": "#f2559a"
+    },
+    {
+      "number": 5,
+      "title": {
+        "ru": "В городе",
+        "en": "In the city",
+        "zh": "在城市里",
+        "uz": "Shaharda",
+        "tg": "Дар шаҳр"
+      },
+      "color": "#ff8a3d"
+    },
+    {
+      "number": 6,
+      "title": {
+        "ru": "Планы и опыт",
+        "en": "Plans and experience",
+        "zh": "计划与经历",
+        "uz": "Rejalar va tajriba",
+        "tg": "Нақшаҳо ва таҷриба"
+      },
+      "color": "#1aa6c9"
+    },
+    {
+      "number": 7,
+      "title": {
+        "ru": "Рассказываем",
+        "en": "Telling stories",
+        "zh": "讲述",
+        "uz": "Hikoya qilamiz",
+        "tg": "Нақл мекунем"
+      },
+      "color": "#3fae5a"
+    },
+    {
+      "number": 8,
+      "title": {
+        "ru": "Готовимся к JLPT N5",
+        "en": "Getting ready for JLPT N5",
+        "zh": "备考 JLPT N5",
+        "uz": "JLPT N5 ga tayyorgarlik",
+        "tg": "Омодагӣ ба JLPT N5"
+      },
+      "color": "#6c63e8"
+    }
+  ],
+  "topics": [
+    {
+      "number": 0.1,
+      "hz": "あいう",
+      "status": "ready",
+      "title": {
+        "ru": "Звуки японского и あ・か・さ",
+        "en": "Japanese sounds and あ・か・さ",
+        "zh": "日语的发音与 あ・か・さ",
+        "uz": "Yapon tovushlari va あ・か・さ",
+        "tg": "Овозҳои японӣ ва あ・か・さ"
+      },
+      "ko": "おと",
+      "track": "learn",
+      "lesson": "lesson-0-1"
+    },
+    {
+      "number": 0.2,
+      "hz": "たなは",
+      "status": "ready",
+      "title": {
+        "ru": "Хирагана: た・な・は・ま",
+        "en": "Hiragana: た・な・は・ま",
+        "zh": "平假名：た・な・は・ま",
+        "uz": "Hiragana: た・な・は・ま",
+        "tg": "Ҳирагана: た・な・は・ま"
+      },
+      "ko": "ひらがな",
+      "track": "learn",
+      "lesson": "lesson-0-2"
+    },
+    {
+      "number": 0.3,
+      "hz": "やらわ",
+      "status": "ready",
+      "title": {
+        "ru": "Хирагана: や・ら・わ・ん и звонкие",
+        "en": "Hiragana: や・ら・わ・ん and voiced sounds",
+        "zh": "平假名：や・ら・わ・ん 与浊音",
+        "uz": "Hiragana: や・ら・わ・ん va jarangli tovushlar",
+        "tg": "Ҳирагана: や・ら・わ・ん ва овозҳои садодор"
+      },
+      "ko": "ひらがな",
+      "track": "learn",
+      "lesson": "lesson-0-3"
+    },
+    {
+      "number": 0.4,
+      "hz": "きゃっ",
+      "status": "ready",
+      "title": {
+        "ru": "Хитрости чтения",
+        "en": "Reading tricks",
+        "zh": "读音规则",
+        "uz": "Oʻqish qoidalari",
+        "tg": "Қоидаҳои хониш"
+      },
+      "ko": "よみかた",
+      "track": "learn",
+      "lesson": "lesson-0-4"
+    },
+    {
+      "number": 0.5,
+      "hz": "アイウ",
+      "status": "ready",
+      "title": {
+        "ru": "Катакана: ア–ノ",
+        "en": "Katakana: ア–ノ",
+        "zh": "片假名：ア–ノ",
+        "uz": "Katakana: ア–ノ",
+        "tg": "Катакана: ア–ノ"
+      },
+      "ko": "カタカナ",
+      "track": "learn",
+      "lesson": "lesson-0-5"
+    },
+    {
+      "number": 0.6,
+      "hz": "ハマヤ",
+      "status": "ready",
+      "title": {
+        "ru": "Катакана: ハ–ン и своё имя",
+        "en": "Katakana: ハ–ン and your name",
+        "zh": "片假名：ハ–ン 与你的名字",
+        "uz": "Katakana: ハ–ン va ismingiz",
+        "tg": "Катакана: ハ–ン ва номи шумо"
+      },
+      "ko": "カタカナ",
+      "track": "learn",
+      "lesson": "lesson-0-6"
+    },
+    {
+      "number": 0.7,
+      "hz": "日本人",
+      "status": "ready",
+      "title": {
+        "ru": "Как пишут японцы: первые кандзи",
+        "en": "How Japanese is written: first kanji",
+        "zh": "日语怎么写：最初的汉字",
+        "uz": "Yaponlar qanday yozadi: ilk kanjilar",
+        "tg": "Японҳо чӣ тавр менависанд: аввалин канҷиҳо"
+      },
+      "ko": "かんじ",
+      "track": "learn",
+      "lesson": "lesson-0-7"
+    },
+    {
+      "number": 0.8,
+      "hz": "かな",
+      "status": "ready",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review",
+      "lesson": "lesson-0-8"
+    },
+    {
+      "number": 1,
+      "hz": "はじめまして",
+      "status": "soon",
+      "title": {
+        "ru": "Знакомство",
+        "en": "Introductions",
+        "zh": "认识一下",
+        "uz": "Tanishuv",
+        "tg": "Шиносоӣ"
+      },
+      "ko": "はじめまして",
+      "track": "learn"
+    },
+    {
+      "number": 2,
+      "hz": "これ",
+      "status": "soon",
+      "title": {
+        "ru": "Это что?",
+        "en": "What is this?",
+        "zh": "这是什么？",
+        "uz": "Bu nima?",
+        "tg": "Ин чист?"
+      },
+      "ko": "これ",
+      "track": "learn"
+    },
+    {
+      "number": 3,
+      "hz": "いくら",
+      "status": "soon",
+      "title": {
+        "ru": "Числа, время, цены",
+        "en": "Numbers, time, prices",
+        "zh": "数字、时间、价格",
+        "uz": "Sonlar, vaqt, narxlar",
+        "tg": "Рақамҳо, вақт, нархҳо"
+      },
+      "ko": "いくら",
+      "track": "learn"
+    },
+    {
+      "number": 4,
+      "hz": "どこ",
+      "status": "soon",
+      "title": {
+        "ru": "Где это?",
+        "en": "Where is it?",
+        "zh": "在哪里？",
+        "uz": "Qayerda?",
+        "tg": "Дар куҷо?"
+      },
+      "ko": "どこ",
+      "track": "learn"
+    },
+    {
+      "number": 5,
+      "hz": "たべもの",
+      "status": "soon",
+      "title": {
+        "ru": "Еда и кафе",
+        "en": "Food and cafés",
+        "zh": "食物与咖啡馆",
+        "uz": "Taom va kafe",
+        "tg": "Хӯрок ва қаҳвахона"
+      },
+      "ko": "たべもの",
+      "track": "learn"
+    },
+    {
+      "number": 6,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 7,
+      "hz": "まいにち",
+      "status": "soon",
+      "title": {
+        "ru": "Распорядок дня",
+        "en": "Daily routine",
+        "zh": "日常作息",
+        "uz": "Kun tartibi",
+        "tg": "Тартиби рӯз"
+      },
+      "ko": "まいにち",
+      "track": "learn"
+    },
+    {
+      "number": 8,
+      "hz": "いきます",
+      "status": "soon",
+      "title": {
+        "ru": "Куда и на чём",
+        "en": "Where and how I go",
+        "zh": "去哪儿、怎么去",
+        "uz": "Qayerga va nimada",
+        "tg": "Ба куҷо ва бо чӣ"
+      },
+      "ko": "いきます",
+      "track": "learn"
+    },
+    {
+      "number": 9,
+      "hz": "きのう",
+      "status": "soon",
+      "title": {
+        "ru": "Вчера и выходные",
+        "en": "Yesterday and the weekend",
+        "zh": "昨天和周末",
+        "uz": "Kecha va dam olish kunlari",
+        "tg": "Дирӯз ва рӯзҳои истироҳат"
+      },
+      "ko": "きのう",
+      "track": "learn"
+    },
+    {
+      "number": 10,
+      "hz": "かいもの",
+      "status": "soon",
+      "title": {
+        "ru": "Покупки",
+        "en": "Shopping",
+        "zh": "购物",
+        "uz": "Xarid",
+        "tg": "Харид"
+      },
+      "ko": "かいもの",
+      "track": "learn"
+    },
+    {
+      "number": 11,
+      "hz": "てんき",
+      "status": "soon",
+      "title": {
+        "ru": "Погода и времена года",
+        "en": "Weather and seasons",
+        "zh": "天气与季节",
+        "uz": "Ob-havo va fasllar",
+        "tg": "Обу ҳаво ва фаслҳо"
+      },
+      "ko": "てんき",
+      "track": "learn"
+    },
+    {
+      "number": 12,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 13,
+      "hz": "かぞく",
+      "status": "soon",
+      "title": {
+        "ru": "Семья",
+        "en": "Family",
+        "zh": "家庭",
+        "uz": "Oila",
+        "tg": "Оила"
+      },
+      "ko": "かぞく",
+      "track": "learn"
+    },
+    {
+      "number": 14,
+      "hz": "ふく",
+      "status": "soon",
+      "title": {
+        "ru": "Внешность и одежда",
+        "en": "Looks and clothes",
+        "zh": "外貌与衣服",
+        "uz": "Tashqi koʻrinish va kiyim",
+        "tg": "Намуди зоҳирӣ ва либос"
+      },
+      "ko": "ふく",
+      "track": "learn"
+    },
+    {
+      "number": 15,
+      "hz": "しゅみ",
+      "status": "soon",
+      "title": {
+        "ru": "Хобби и умения",
+        "en": "Hobbies and skills",
+        "zh": "爱好与能力",
+        "uz": "Qiziqishlar va mahorat",
+        "tg": "Шавқ ва маҳорат"
+      },
+      "ko": "しゅみ",
+      "track": "learn"
+    },
+    {
+      "number": 16,
+      "hz": "くらべる",
+      "status": "soon",
+      "title": {
+        "ru": "Сравнение",
+        "en": "Comparisons",
+        "zh": "比较",
+        "uz": "Taqqoslash",
+        "tg": "Муқоиса"
+      },
+      "ko": "くらべる",
+      "track": "learn"
+    },
+    {
+      "number": 17,
+      "hz": "ほしい",
+      "status": "soon",
+      "title": {
+        "ru": "Желания",
+        "en": "Wishes",
+        "zh": "愿望",
+        "uz": "Istaklar",
+        "tg": "Хоҳишҳо"
+      },
+      "ko": "ほしい",
+      "track": "learn"
+    },
+    {
+      "number": 18,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 19,
+      "hz": "ください",
+      "status": "soon",
+      "title": {
+        "ru": "Пожалуйста, сделайте",
+        "en": "Please do it",
+        "zh": "请做……",
+        "uz": "Iltimos, qiling",
+        "tg": "Лутфан, кунед"
+      },
+      "ko": "ください",
+      "track": "learn"
+    },
+    {
+      "number": 20,
+      "hz": "いま",
+      "status": "soon",
+      "title": {
+        "ru": "Что ты сейчас делаешь?",
+        "en": "What are you doing now?",
+        "zh": "你现在在做什么？",
+        "uz": "Hozir nima qilyapsan?",
+        "tg": "Ҳозир чӣ кор мекунӣ?"
+      },
+      "ko": "いま",
+      "track": "learn"
+    },
+    {
+      "number": 21,
+      "hz": "いいです",
+      "status": "soon",
+      "title": {
+        "ru": "Можно и нельзя",
+        "en": "Allowed and not allowed",
+        "zh": "可以与不可以",
+        "uz": "Mumkin va mumkin emas",
+        "tg": "Мумкин ва мумкин нест"
+      },
+      "ko": "いいです",
+      "track": "learn"
+    },
+    {
+      "number": 22,
+      "hz": "それから",
+      "status": "soon",
+      "title": {
+        "ru": "Сначала одно, потом другое",
+        "en": "First this, then that",
+        "zh": "先……然后……",
+        "uz": "Avval biri, keyin boshqasi",
+        "tg": "Аввал ин, баъд он"
+      },
+      "ko": "それから",
+      "track": "learn"
+    },
+    {
+      "number": 23,
+      "hz": "だめ",
+      "status": "soon",
+      "title": {
+        "ru": "Не надо!",
+        "en": "Please don’t!",
+        "zh": "不要！",
+        "uz": "Kerak emas!",
+        "tg": "Лозим нест!"
+      },
+      "ko": "だめ",
+      "track": "learn"
+    },
+    {
+      "number": 24,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 25,
+      "hz": "へや",
+      "status": "soon",
+      "title": {
+        "ru": "Квартира и вещи",
+        "en": "Home and things",
+        "zh": "房间与物品",
+        "uz": "Uy va narsalar",
+        "tg": "Хона ва ашё"
+      },
+      "ko": "へや",
+      "track": "learn"
+    },
+    {
+      "number": 26,
+      "hz": "みち",
+      "status": "soon",
+      "title": {
+        "ru": "Как пройти?",
+        "en": "How do I get there?",
+        "zh": "怎么走？",
+        "uz": "Qanday borsa boʻladi?",
+        "tg": "Чӣ тавр равам?"
+      },
+      "ko": "みち",
+      "track": "learn"
+    },
+    {
+      "number": 27,
+      "hz": "ゆうびんきょく",
+      "status": "soon",
+      "title": {
+        "ru": "Почта, банк, магазин",
+        "en": "Post office, bank, shop",
+        "zh": "邮局、银行、商店",
+        "uz": "Pochta, bank, doʻkon",
+        "tg": "Почта, бонк, мағоза"
+      },
+      "ko": "ゆうびんきょく",
+      "track": "learn"
+    },
+    {
+      "number": 28,
+      "hz": "びょういん",
+      "status": "soon",
+      "title": {
+        "ru": "Врач и аптека",
+        "en": "Doctor and pharmacy",
+        "zh": "医生与药店",
+        "uz": "Shifokor va dorixona",
+        "tg": "Духтур ва дорухона"
+      },
+      "ko": "びょういん",
+      "track": "learn"
+    },
+    {
+      "number": 29,
+      "hz": "でんしゃ",
+      "status": "soon",
+      "title": {
+        "ru": "Поезд и поездка",
+        "en": "Trains and trips",
+        "zh": "电车与出行",
+        "uz": "Poyezd va sayohat",
+        "tg": "Қатора ва сафар"
+      },
+      "ko": "でんしゃ",
+      "track": "learn"
+    },
+    {
+      "number": 30,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 31,
+      "hz": "じしょけい",
+      "status": "soon",
+      "title": {
+        "ru": "Словарная форма",
+        "en": "Dictionary form",
+        "zh": "辞书形",
+        "uz": "Lugʻat shakli",
+        "tg": "Шакли луғавӣ"
+      },
+      "ko": "じしょけい",
+      "track": "learn"
+    },
+    {
+      "number": 32,
+      "hz": "ともだち",
+      "status": "soon",
+      "title": {
+        "ru": "Говорим с друзьями",
+        "en": "Talking with friends",
+        "zh": "和朋友聊天",
+        "uz": "Doʻstlar bilan gaplashamiz",
+        "tg": "Бо дӯстон гап мезанем"
+      },
+      "ko": "ともだち",
+      "track": "learn"
+    },
+    {
+      "number": 33,
+      "hz": "しゅうまつ",
+      "status": "soon",
+      "title": {
+        "ru": "Что делал в выходные",
+        "en": "What I did on the weekend",
+        "zh": "周末做了什么",
+        "uz": "Dam olish kunlari nima qildim",
+        "tg": "Дар рӯзҳои истироҳат чӣ кардам"
+      },
+      "ko": "しゅうまつ",
+      "track": "learn"
+    },
+    {
+      "number": 34,
+      "hz": "やすみ",
+      "status": "soon",
+      "title": {
+        "ru": "Планы на каникулы",
+        "en": "Holiday plans",
+        "zh": "假期计划",
+        "uz": "Taʼtil rejalari",
+        "tg": "Нақшаҳои таътил"
+      },
+      "ko": "やすみ",
+      "track": "learn"
+    },
+    {
+      "number": 35,
+      "hz": "プレゼント",
+      "status": "soon",
+      "title": {
+        "ru": "Подарки и праздники",
+        "en": "Gifts and celebrations",
+        "zh": "礼物与节日",
+        "uz": "Sovgʻalar va bayramlar",
+        "tg": "Тӯҳфаҳо ва идҳо"
+      },
+      "ko": "プレゼント",
+      "track": "learn"
+    },
+    {
+      "number": 36,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 37,
+      "hz": "かったもの",
+      "status": "soon",
+      "title": {
+        "ru": "Вещь, которую я купил",
+        "en": "The thing I bought",
+        "zh": "我买的东西",
+        "uz": "Men sotib olgan narsa",
+        "tg": "Чизе, ки харидам"
+      },
+      "ko": "かったもの",
+      "track": "learn"
+    },
+    {
+      "number": 38,
+      "hz": "とき",
+      "status": "soon",
+      "title": {
+        "ru": "Когда и пока",
+        "en": "When and while",
+        "zh": "……的时候",
+        "uz": "Qachon va …ayotganda",
+        "tg": "Вақте ки ва ҳангоме ки"
+      },
+      "ko": "とき",
+      "track": "learn"
+    },
+    {
+      "number": 39,
+      "hz": "かわる",
+      "status": "soon",
+      "title": {
+        "ru": "Перемены",
+        "en": "Changes",
+        "zh": "变化",
+        "uz": "Oʻzgarishlar",
+        "tg": "Тағйирот"
+      },
+      "ko": "かわる",
+      "track": "learn"
+    },
+    {
+      "number": 40,
+      "hz": "どうして",
+      "status": "soon",
+      "title": {
+        "ru": "Почему?",
+        "en": "Why?",
+        "zh": "为什么？",
+        "uz": "Nega?",
+        "tg": "Чаро?"
+      },
+      "ko": "どうして",
+      "track": "learn"
+    },
+    {
+      "number": 41,
+      "hz": "てがみ",
+      "status": "soon",
+      "title": {
+        "ru": "Письмо другу",
+        "en": "A letter to a friend",
+        "zh": "给朋友的信",
+        "uz": "Doʻstga xat",
+        "tg": "Мактуб ба дӯст"
+      },
+      "ko": "てがみ",
+      "track": "learn"
+    },
+    {
+      "number": 42,
+      "hz": "ふくしゅう",
+      "status": "soon",
+      "title": {
+        "ru": "Повторение и тест",
+        "en": "Review and test",
+        "zh": "复习与测试",
+        "uz": "Takrorlash va test",
+        "tg": "Такрор ва санҷиш"
+      },
+      "ko": "ふくしゅう",
+      "track": "learn",
+      "kind": "review"
+    },
+    {
+      "number": 43,
+      "hz": "あんない",
+      "status": "soon",
+      "title": {
+        "ru": "Вывески и расписания",
+        "en": "Signs and timetables",
+        "zh": "标志与时刻表",
+        "uz": "Belgilar va jadval",
+        "tg": "Лавҳаҳо ва ҷадвалҳо"
+      },
+      "ko": "あんない",
+      "track": "learn"
+    },
+    {
+      "number": 44,
+      "hz": "ききとり",
+      "status": "soon",
+      "title": {
+        "ru": "Короткие разговоры на слух",
+        "en": "Short conversations by ear",
+        "zh": "短对话听力",
+        "uz": "Qisqa suhbatlarni tinglash",
+        "tg": "Гуфтугӯҳои кӯтоҳ бо гӯш"
+      },
+      "ko": "ききとり",
+      "track": "learn"
+    },
+    {
+      "number": 45,
+      "hz": "じょし",
+      "status": "soon",
+      "title": {
+        "ru": "Частицы целиком",
+        "en": "All the particles",
+        "zh": "助词总复习",
+        "uz": "Barcha yuklamalar",
+        "tg": "Ҳамаи ҳиссачаҳо"
+      },
+      "ko": "じょし",
+      "track": "learn"
+    },
+    {
+      "number": 46,
+      "hz": "ぶんしょう",
+      "status": "soon",
+      "title": {
+        "ru": "Связный текст",
+        "en": "Reading a whole text",
+        "zh": "连贯的短文",
+        "uz": "Bogʻlangan matn",
+        "tg": "Матни пайваста"
+      },
+      "ko": "ぶんしょう",
+      "track": "learn"
+    },
+    {
+      "number": 47,
+      "hz": "しけん",
+      "status": "soon",
+      "title": {
+        "ru": "День экзамена",
+        "en": "Exam day",
+        "zh": "考试当天",
+        "uz": "Imtihon kuni",
+        "tg": "Рӯзи имтиҳон"
+      },
+      "ko": "しけん",
+      "track": "learn"
+    },
+    {
+      "number": 48,
+      "hz": "もぎしけん",
+      "status": "soon",
+      "title": {
+        "ru": "Итоговое повторение и пробный JLPT N5",
+        "en": "Final review and mock JLPT N5",
+        "zh": "总复习与 JLPT N5 模拟考",
+        "uz": "Yakuniy takrorlash va sinov JLPT N5",
+        "tg": "Такрори ниҳоӣ ва санҷиши JLPT N5"
+      },
+      "ko": "もぎしけん",
+      "track": "learn",
+      "kind": "review"
+    }
+  ]
+}
