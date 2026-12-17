@@ -137,7 +137,7 @@
     {
       "number": 0.1,
       "hz": "あいう",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Звуки японского и あ・か・さ",
         "en": "Japanese sounds and あ・か・さ",
@@ -146,12 +146,13 @@
         "tg": "Овозҳои японӣ ва あ・か・さ"
       },
       "ko": "おと",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-1"
     },
     {
       "number": 0.2,
       "hz": "たなは",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Хирагана: た・な・は・ま",
         "en": "Hiragana: た・な・は・ま",
@@ -160,12 +161,13 @@
         "tg": "Ҳирагана: た・な・は・ま"
       },
       "ko": "ひらがな",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-2"
     },
     {
       "number": 0.3,
       "hz": "やらわ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Хирагана: や・ら・わ・ん и звонкие",
         "en": "Hiragana: や・ら・わ・ん and voiced sounds",
@@ -174,12 +176,13 @@
         "tg": "Ҳирагана: や・ら・わ・ん ва овозҳои садодор"
       },
       "ko": "ひらがな",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-3"
     },
     {
       "number": 0.4,
       "hz": "きゃっ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Хитрости чтения",
         "en": "Reading tricks",
@@ -188,12 +191,13 @@
         "tg": "Қоидаҳои хониш"
       },
       "ko": "よみかた",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-4"
     },
     {
       "number": 0.5,
       "hz": "アイウ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Катакана: ア–ノ",
         "en": "Katakana: ア–ノ",
@@ -202,12 +206,13 @@
         "tg": "Катакана: ア–ノ"
       },
       "ko": "カタカナ",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-5"
     },
     {
       "number": 0.6,
       "hz": "ハマヤ",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Катакана: ハ–ン и своё имя",
         "en": "Katakana: ハ–ン and your name",
@@ -216,12 +221,13 @@
         "tg": "Катакана: ハ–ン ва номи шумо"
       },
       "ko": "カタカナ",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-6"
     },
     {
       "number": 0.7,
       "hz": "日本人",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Как пишут японцы: первые кандзи",
         "en": "How Japanese is written: first kanji",
@@ -230,12 +236,13 @@
         "tg": "Японҳо чӣ тавр менависанд: аввалин канҷиҳо"
       },
       "ko": "かんじ",
-      "track": "learn"
+      "track": "learn",
+      "lesson": "lesson-0-7"
     },
     {
       "number": 0.8,
       "hz": "かな",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Повторение и тест",
         "en": "Review and test",
@@ -245,7 +252,8 @@
       },
       "ko": "ふくしゅう",
       "track": "learn",
-      "kind": "review"
+      "kind": "review",
+      "lesson": "lesson-0-8"
     },
     {
       "number": 1,

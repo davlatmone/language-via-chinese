@@ -115,7 +115,7 @@ export function initReview() {
       return;
     }
     const qi = ts.ids[ts.i]; const q = TQ[qi]; const a = ts.ans[qi]; const right = q.options[0];
-    const isKo = typeof q.options[0] === 'string' && /[가-힣]/.test(q.options[0]);
+    const isKo = typeof q.options[0] === 'string' && /[가-힣\u3040-\u30ff\u4e00-\u9fff]/.test(q.options[0]);
     e.innerHTML = `<small class="rc-l">${esc(fill(t('x6_q'), { i: ts.i + 1, n }))} · ${esc(fill(t('x6_lesson'), { n: q.lesson }))}</small>
     <div class="qq"><b>${esc(q.prompt)}</b>${q.ko ? `<big class="ko">${esc(q.ko)}</big>` : ''}</div>
     <div class="opts">${ts.order[qi].map((o) => `<button class="opt${isKo ? ' ko ts-ko' : ''}${a !== undefined ? (o === right ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="tans" data-v="${esc(o)}"${a !== undefined ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>

@@ -25,7 +25,7 @@ interface Props {
 const { lang, mode, lessonId, title, subtitle, description, path, canonical, steps, view, nextUrl, course = 'korean' } = Astro.props;
 const C = getCourse(course);
 const via = mode === 'via';
-const t = useT(lang);
+const t = useT(lang, course);
 const courseUrl = href(lang, C.base(mode));
 const minAll = steps.reduce((s, x) => s + x.minutes, 0);
 const minReq = steps.filter((x) => !x.optional).reduce((s, x) => s + x.minutes, 0);
@@ -42,7 +42,7 @@ const shell = { id: lessonId, steps, courseUrl, nextUrl: nextUrl || '' };
         <span class={'mode-pill m-' + mode}>{via ? '✨ ' + t('via_t') : t('mode_learn')}</span>
         <span class="ph-badge">⏱ {minReq === minAll ? minAll : `${minReq}–${minAll}`} {t('min')}</span>
       </Fragment>
-      {!via && <p class="lh-note">{t('learn_note')} <a href={href(lang, canonical)}>{t('learn_note_a')} →</a></p>}
+      {!via && course === 'korean' && <p class="lh-note">{t('learn_note')} <a href={href(lang, canonical)}>{t('learn_note_a')} →</a></p>}
     </PageHead>
 
     <div class="sbar"><div class="wrap">

@@ -139,10 +139,10 @@ export function initLesson() {
   };
 
   /* ---------- write in Hangul ---------- */
-  const SYLX = ['수', '민', '가', '국', '한', '생', '사', '인', '원', '대', '리', '본'];
+  const SYLX = LANGTAG === 'ja' ? [...'あいうえおかきくけこさしすせそたてとなにのはまみもやよらりるわん'] : ['수', '민', '가', '국', '한', '생', '사', '인', '원', '대', '리', '본'];
   const build = { items: [] as any[], i: 0, chips: [] as string[], used: [] as number[], st: null as string | null, score: 0 };
   const prepBuild = () => { const w = build.items[build.i]; if (!w) return; const sy = [...w.ko]; const ex = shuf(SYLX.filter((s) => !sy.includes(s))).slice(0, 3); build.chips = shuf([...sy, ...ex]); build.used = []; build.st = null; };
-  const newBuild = () => { build.items = shuf(W.filter((w) => w.ko.length <= 3)).slice(0, 6); build.i = 0; build.score = 0; prepBuild(); };
+  const newBuild = () => { build.items = shuf(W.filter((w) => [...w.ko].length <= (LANGTAG === 'ja' ? 4 : 3))).slice(0, 6); build.i = 0; build.score = 0; prepBuild(); };
   const drawBuild = () => {
     const e = $('#build'); if (!e) return;
     if (build.i >= build.items.length) { e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${build.score} / ${build.items.length}</p><button class="btn" data-act="bagain">${t('again')}</button>`; return; }
@@ -202,7 +202,7 @@ export function initLesson() {
   /* ---------- буквы блока 0: показ по 2–3 → два вопроса только по показанному → «знаю / ещё нет» ---------- */
   const LG: any[] = LES.letters || [];
   const LI: any[] = LG.flatMap((g) => g.items);
-  const isKo = (s: string) => /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/.test(s);
+  const isKo = (s: string) => /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af\u3040-\u30ff\u4e00-\u9fff]/.test(s);
   const lkey = (it: any) => 'abc:' + it.ch + ':' + it.rom;
   // вопросы группы: из данных урока или собираем сами (варианты только из уже показанных букв)
   const autoTasks = (gi: number) => {

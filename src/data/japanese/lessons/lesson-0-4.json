@@ -1,0 +1,1514 @@
+{
+  "id": "ja-lesson-0-4",
+  "slug": "lesson-0-4",
+  "number": 0.4,
+  "status": "ready",
+  "track": "learn",
+  "hz": "きゃっ",
+  "title": {
+    "ru": "Урок 0.4. Хитрости чтения",
+    "en": "Lesson 0.4. Reading tricks",
+    "zh": "第0.4课 · 读音规则",
+    "uz": "0.4-dars. Oʻqish qoidalari",
+    "tg": "Дарси 0.4. Қоидаҳои хониш"
+  },
+  "subtitle": {
+    "ru": "Сочетания きゃ・しゅ・ちょ, маленькое っ, долгие гласные и частицы は・へ・を. 20 слов и первые настоящие предложения.",
+    "en": "Combinations きゃ・しゅ・ちょ, the small っ, long vowels and the particles は・へ・を. 20 words and your first real sentences.",
+    "zh": "拗音 きゃ・しゅ・ちょ、促音 っ、长音和助词 は・へ・を。20个单词和第一批真正的句子。",
+    "uz": "きゃ・しゅ・ちょ, っ, choʻziq unlilar va は・へ・を. 20 soʻz.",
+    "tg": "きゃ・しゅ・ちょ, っ, садонокҳои дароз ва は・へ・を. 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Правила чтения: ゃゅょ, っ, долгота, は・へ・を",
+      "en": "Reading rules: ゃゅょ, っ, length, は・へ・を",
+      "zh": "读音规则：ゃゅょ、っ、长音、は・へ・を",
+      "uz": "Qoidalar: ゃゅょ, っ, uzunlik, は・へ・を",
+      "tg": "Қоидаҳо: ゃゅょ, っ, дарозӣ, は・へ・を"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по уроку 0.3: ん, звонкие знаки и новые слова.",
+      "en": "Four questions on lesson 0.3: ん, voiced signs and new words.",
+      "zh": "四道 0.3 课的题：ん、浊音和新词。",
+      "uz": "0.3-dars boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз дарси 0.3."
+    },
+    "gram": {
+      "ru": "Хитрости чтения: сочетания с маленькими ゃ ゅ ょ, маленькое っ, долгие гласные и три частицы. По группам, после каждой два вопроса.",
+      "en": "Reading tricks: small ゃ ゅ ょ combinations, the small っ, long vowels and three particles. Group by group, two questions after each.",
+      "zh": "读音规则：小写 ゃ ゅ ょ 的拗音、促音 っ、长音和三个助词。分组学习，每组后两道小题。",
+      "uz": "Oʻqish qoidalari: ゃ ゅ ょ, っ, choʻziq unlilar, yuklamalar.",
+      "tg": "Қоидаҳои хониш: ゃ ゅ ょ, っ, садонокҳои дароз, ҳиссачаҳо."
+    },
+    "words": {
+      "ru": "20 слов с новыми правилами: сегодня, школа, учитель, Токио, Осака. ▶ — проверить себя.",
+      "en": "20 words with the new rules: today, school, teacher, Tokyo, Osaka. ▶ to check.",
+      "zh": "20个用到新规则的词：今天、学校、老师、东京、大阪。点 ▶ 检查。",
+      "uz": "20 soʻz.",
+      "tg": "20 калима."
+    },
+    "text": {
+      "ru": "Первые настоящие предложения с は, へ и を.",
+      "en": "Your first real sentences with は, へ and を.",
+      "zh": "第一批用 は、へ、を 的真正句子。",
+      "uz": "は, へ, を bilan ilk gaplar.",
+      "tg": "Ҷумлаҳои аввал бо は, へ, を."
+    },
+    "rep": {
+      "ru": "Соберите слово из знаков и пройдите короткий тест.",
+      "en": "Build each word from kana and take a short quiz.",
+      "zh": "用假名拼词，再做小测验。",
+      "uz": "Soʻzni yigʻing.",
+      "tg": "Калимаро созед."
+    },
+    "dlg": {
+      "ru": "Утро: Эмили идёт в языковую школу, Рэн провожает её.",
+      "en": "Morning: Emily heads to language school and Ren sees her off.",
+      "zh": "早上，艾米莉去语言学校，莲送她出门。",
+      "uz": "Ertalab Emili maktabga ketadi.",
+      "tg": "Субҳ Эмилӣ ба мактаб меравад."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух пары きて/きって и おばさん/おばあさん. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Read the pairs きて/きって and おばさん/おばあさん aloud. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "大声读 きて/きって、おばさん/おばあさん。第1、3、7、14、30天复习。",
+      "uz": "Juftlarni oʻqing.",
+      "tg": "Ҷуфтҳоро хонед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается ん в ほん?",
+        "en": "How is ん read in ほん?",
+        "zh": "ほん 里的 ん 怎么读？",
+        "uz": "ほん dagi ん?",
+        "tg": "ん дар ほん?"
+      },
+      "options": [
+        "n",
+        "nu",
+        "no"
+      ],
+      "answer": "n",
+      "why": {
+        "ru": "ん — «н», отдельный слог: ho-n.",
+        "en": "ん is n, a beat of its own: ho-n.",
+        "zh": "ん 读 n，自成一拍：ho-n。",
+        "uz": "ん — n",
+        "tg": "ん — н"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какой знак — «ga»?",
+        "en": "Which sign is ga?",
+        "zh": "哪个是 ga？",
+        "uz": "Qaysi belgi «ga»?",
+        "tg": "Кадом аломат «ga»?"
+      },
+      "options": [
+        "が",
+        "か",
+        "ぱ"
+      ],
+      "answer": "が",
+      "why": {
+        "ru": "か + ゛ = が.",
+        "en": "か + ゛ = が.",
+        "zh": "か 加 ゛ = が。",
+        "uz": "か + ゛",
+        "tg": "か + ゛"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается ともだち?",
+        "en": "How do you read ともだち?",
+        "zh": "ともだち 怎么读？",
+        "uz": "ともだち?",
+        "tg": "ともだち?"
+      },
+      "options": [
+        "tomodachi",
+        "tomotachi",
+        "domodachi"
+      ],
+      "answer": "tomodachi",
+      "why": {
+        "ru": "だ = た + ゛ = «да».",
+        "en": "だ = た + ゛ = da.",
+        "zh": "だ = た 加 ゛ = da。",
+        "uz": "だ — da",
+        "tg": "だ — да"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «книга»?",
+        "en": "Which word means “book”?",
+        "zh": "哪个词是“书”？",
+        "uz": "Qaysi soʻz «kitob»?",
+        "tg": "Кадом калима «китоб»?"
+      },
+      "options": [
+        "ほん",
+        "はな",
+        "ふね"
+      ],
+      "answer": "ほん",
+      "why": {
+        "ru": "ほん — книга, はな — цветок, ふね — корабль.",
+        "en": "ほん book, はな flower, ふね ship.",
+        "zh": "ほん 书，はな 花，ふね 船。",
+        "uz": "ほん — kitob",
+        "tg": "ほん — китоб"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "きょう",
+      "rom": "kyō",
+      "meaning": {
+        "ru": "сегодня",
+        "en": "today",
+        "zh": "今天",
+        "uz": "bugun",
+        "tg": "имрӯз"
+      }
+    },
+    {
+      "ko": "きゃく",
+      "rom": "kyaku",
+      "meaning": {
+        "ru": "гость, клиент",
+        "en": "guest, customer",
+        "zh": "客人",
+        "uz": "mehmon",
+        "tg": "меҳмон"
+      }
+    },
+    {
+      "ko": "しゃしん",
+      "rom": "shashin",
+      "meaning": {
+        "ru": "фотография",
+        "en": "photo",
+        "zh": "照片",
+        "uz": "surat",
+        "tg": "акс"
+      }
+    },
+    {
+      "ko": "しゅくだい",
+      "rom": "shukudai",
+      "meaning": {
+        "ru": "домашнее задание",
+        "en": "homework",
+        "zh": "作业",
+        "uz": "uy vazifasi",
+        "tg": "вазифаи хонагӣ"
+      }
+    },
+    {
+      "ko": "いっしょ",
+      "rom": "issho",
+      "meaning": {
+        "ru": "вместе",
+        "en": "together",
+        "zh": "一起",
+        "uz": "birga",
+        "tg": "якҷоя"
+      }
+    },
+    {
+      "ko": "おちゃ",
+      "rom": "ocha",
+      "meaning": {
+        "ru": "(зелёный) чай",
+        "en": "(green) tea",
+        "zh": "茶",
+        "uz": "choy",
+        "tg": "чой"
+      }
+    },
+    {
+      "ko": "りょこう",
+      "rom": "ryokō",
+      "meaning": {
+        "ru": "путешествие",
+        "en": "trip, travel",
+        "zh": "旅行",
+        "uz": "sayohat",
+        "tg": "сафар"
+      }
+    },
+    {
+      "ko": "びょういん",
+      "rom": "byōin",
+      "meaning": {
+        "ru": "больница",
+        "en": "hospital",
+        "zh": "医院",
+        "uz": "kasalxona",
+        "tg": "беморхона"
+      }
+    },
+    {
+      "ko": "きって",
+      "rom": "kitte",
+      "meaning": {
+        "ru": "почтовая марка",
+        "en": "stamp",
+        "zh": "邮票",
+        "uz": "marka",
+        "tg": "марка"
+      }
+    },
+    {
+      "ko": "ざっし",
+      "rom": "zasshi",
+      "meaning": {
+        "ru": "журнал",
+        "en": "magazine",
+        "zh": "杂志",
+        "uz": "jurnal",
+        "tg": "маҷалла"
+      }
+    },
+    {
+      "ko": "がっこう",
+      "rom": "gakkō",
+      "meaning": {
+        "ru": "школа",
+        "en": "school",
+        "zh": "学校",
+        "uz": "maktab",
+        "tg": "мактаб"
+      }
+    },
+    {
+      "ko": "ちょっと",
+      "rom": "chotto",
+      "meaning": {
+        "ru": "немного; минутку",
+        "en": "a little; just a moment",
+        "zh": "一点儿；稍等",
+        "uz": "biroz",
+        "tg": "каме"
+      }
+    },
+    {
+      "ko": "おかあさん",
+      "rom": "okāsan",
+      "meaning": {
+        "ru": "мама",
+        "en": "mother",
+        "zh": "妈妈",
+        "uz": "ona",
+        "tg": "модар"
+      }
+    },
+    {
+      "ko": "おとうさん",
+      "rom": "otōsan",
+      "meaning": {
+        "ru": "папа",
+        "en": "father",
+        "zh": "爸爸",
+        "uz": "ota",
+        "tg": "падар"
+      }
+    },
+    {
+      "ko": "せんせい",
+      "rom": "sensei",
+      "meaning": {
+        "ru": "учитель",
+        "en": "teacher",
+        "zh": "老师",
+        "uz": "oʻqituvchi",
+        "tg": "муаллим"
+      }
+    },
+    {
+      "ko": "ひこうき",
+      "rom": "hikōki",
+      "meaning": {
+        "ru": "самолёт",
+        "en": "airplane",
+        "zh": "飞机",
+        "uz": "samolyot",
+        "tg": "ҳавопаймо"
+      }
+    },
+    {
+      "ko": "とうきょう",
+      "rom": "Tōkyō",
+      "meaning": {
+        "ru": "Токио",
+        "en": "Tokyo",
+        "zh": "东京",
+        "uz": "Tokio",
+        "tg": "Токио"
+      }
+    },
+    {
+      "ko": "おおさか",
+      "rom": "Ōsaka",
+      "meaning": {
+        "ru": "Осака",
+        "en": "Osaka",
+        "zh": "大阪",
+        "uz": "Osaka",
+        "tg": "Осака"
+      },
+      "note": {
+        "ru": "Здесь долгое «о» пишется おお, а не おう: так исторически.",
+        "en": "Here long o is written おお, not おう, for historical reasons.",
+        "zh": "这里长音 o 写成 おお 而不是 おう，是历史原因。",
+        "uz": "おお — tarixiy",
+        "tg": "おお — таърихӣ"
+      }
+    },
+    {
+      "ko": "ぎゅうにゅう",
+      "rom": "gyūnyū",
+      "meaning": {
+        "ru": "молоко",
+        "en": "milk",
+        "zh": "牛奶",
+        "uz": "sut",
+        "tg": "шир"
+      }
+    },
+    {
+      "ko": "ありがとう",
+      "rom": "arigatō",
+      "meaning": {
+        "ru": "спасибо",
+        "en": "thank you",
+        "zh": "谢谢",
+        "uz": "rahmat",
+        "tg": "ташаккур"
+      }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Маленькие ゃ ゅ ょ сливаются с предыдущим знаком в один слог: き + ゃ = きゃ «кя».",
+        "en": "Small ゃ ゅ ょ merge with the sign before into one syllable: き + ゃ = きゃ kya.",
+        "zh": "小写的 ゃ ゅ ょ 和前一个假名合成一个音节：き + ゃ = きゃ kya。",
+        "uz": "Kichik ゃ ゅ ょ oldingi belgi bilan bitta boʻgʻin: きゃ = kya",
+        "tg": "ゃ ゅ ょ-и хурд бо аломати пештара як ҳиҷо: きゃ = кя"
+      },
+      "items": [
+        {
+          "ch": "きゃ",
+          "rom": "kya",
+          "say": "きゃ",
+          "hint": {
+            "ru": "«кя», один слог",
+            "en": "kya, one syllable",
+            "zh": "kya，一个音节",
+            "uz": "kya",
+            "tg": "кя"
+          },
+          "img": {
+            "ru": "Большое き + маленькое ゃ.",
+            "en": "A big き + a small ゃ.",
+            "zh": "大 き 加小 ゃ。",
+            "uz": "き + ゃ",
+            "tg": "き + ゃ"
+          },
+          "ex": "きゃく",
+          "exRom": "kyaku",
+          "exTr": {
+            "ru": "гость",
+            "en": "guest",
+            "zh": "客人",
+            "uz": "mehmon",
+            "tg": "меҳмон"
+          }
+        },
+        {
+          "ch": "きゅ",
+          "rom": "kyu",
+          "say": "きゅ",
+          "hint": {
+            "ru": "«кю»",
+            "en": "kyu",
+            "zh": "kyu",
+            "uz": "kyu",
+            "tg": "кю"
+          },
+          "img": {
+            "ru": "き + маленькое ゅ.",
+            "en": "き + small ゅ.",
+            "zh": "き 加小 ゅ。",
+            "uz": "き + ゅ",
+            "tg": "き + ゅ"
+          },
+          "ex": "きゅうり",
+          "exRom": "kyūri",
+          "exTr": {
+            "ru": "огурец",
+            "en": "cucumber",
+            "zh": "黄瓜",
+            "uz": "bodring",
+            "tg": "бодиринг"
+          }
+        },
+        {
+          "ch": "きょ",
+          "rom": "kyo",
+          "say": "きょ",
+          "hint": {
+            "ru": "«кё»",
+            "en": "kyo",
+            "zh": "kyo",
+            "uz": "kyo",
+            "tg": "кё"
+          },
+          "img": {
+            "ru": "き + маленькое ょ.",
+            "en": "き + small ょ.",
+            "zh": "き 加小 ょ。",
+            "uz": "き + ょ",
+            "tg": "き + ょ"
+          },
+          "ex": "きょう",
+          "exRom": "kyō",
+          "exTr": {
+            "ru": "сегодня",
+            "en": "today",
+            "zh": "今天",
+            "uz": "bugun",
+            "tg": "имрӯз"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "しゃ",
+          "rom": "sha",
+          "say": "しゃ",
+          "hint": {
+            "ru": "«ща / ша», мягко",
+            "en": "sha",
+            "zh": "sha",
+            "uz": "sha",
+            "tg": "ша"
+          },
+          "img": {
+            "ru": "し + маленькое ゃ.",
+            "en": "し + small ゃ.",
+            "zh": "し 加小 ゃ。",
+            "uz": "し + ゃ",
+            "tg": "し + ゃ"
+          },
+          "ex": "しゃしん",
+          "exRom": "shashin",
+          "exTr": {
+            "ru": "фотография",
+            "en": "photo",
+            "zh": "照片",
+            "uz": "surat",
+            "tg": "акс"
+          }
+        },
+        {
+          "ch": "しゅ",
+          "rom": "shu",
+          "say": "しゅ",
+          "hint": {
+            "ru": "«шю»",
+            "en": "shu",
+            "zh": "shu",
+            "uz": "shu",
+            "tg": "шу"
+          },
+          "img": {
+            "ru": "し + маленькое ゅ.",
+            "en": "し + small ゅ.",
+            "zh": "し 加小 ゅ。",
+            "uz": "し + ゅ",
+            "tg": "し + ゅ"
+          },
+          "ex": "しゅくだい",
+          "exRom": "shukudai",
+          "exTr": {
+            "ru": "домашнее задание",
+            "en": "homework",
+            "zh": "作业",
+            "uz": "uy vazifasi",
+            "tg": "вазифаи хонагӣ"
+          }
+        },
+        {
+          "ch": "しょ",
+          "rom": "sho",
+          "say": "しょ",
+          "hint": {
+            "ru": "«шё»",
+            "en": "sho",
+            "zh": "sho",
+            "uz": "sho",
+            "tg": "шо"
+          },
+          "img": {
+            "ru": "し + маленькое ょ.",
+            "en": "し + small ょ.",
+            "zh": "し 加小 ょ。",
+            "uz": "し + ょ",
+            "tg": "し + ょ"
+          },
+          "ex": "いっしょ",
+          "exRom": "issho",
+          "exTr": {
+            "ru": "вместе",
+            "en": "together",
+            "zh": "一起",
+            "uz": "birga",
+            "tg": "якҷоя"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "ちゃ",
+          "rom": "cha",
+          "say": "ちゃ",
+          "hint": {
+            "ru": "«ча»",
+            "en": "cha",
+            "zh": "cha",
+            "uz": "cha",
+            "tg": "ча"
+          },
+          "img": {
+            "ru": "ち + маленькое ゃ: おちゃ — чай.",
+            "en": "ち + small ゃ: おちゃ “tea”.",
+            "zh": "ち 加小 ゃ：おちゃ“茶”。",
+            "uz": "ち + ゃ",
+            "tg": "ち + ゃ"
+          },
+          "ex": "おちゃ",
+          "exRom": "ocha",
+          "exTr": {
+            "ru": "чай",
+            "en": "tea",
+            "zh": "茶",
+            "uz": "choy",
+            "tg": "чой"
+          }
+        },
+        {
+          "ch": "じゃ",
+          "rom": "ja",
+          "say": "じゃ",
+          "hint": {
+            "ru": "«джа»",
+            "en": "ja",
+            "zh": "ja",
+            "uz": "ja",
+            "tg": "ҷа"
+          },
+          "img": {
+            "ru": "じ + маленькое ゃ.",
+            "en": "じ + small ゃ.",
+            "zh": "じ 加小 ゃ。",
+            "uz": "じ + ゃ",
+            "tg": "じ + ゃ"
+          },
+          "ex": "じゃあ",
+          "exRom": "jā",
+          "exTr": {
+            "ru": "ну тогда",
+            "en": "well then",
+            "zh": "那么",
+            "uz": "unda",
+            "tg": "пас"
+          }
+        },
+        {
+          "ch": "りょ",
+          "rom": "ryo",
+          "say": "りょ",
+          "hint": {
+            "ru": "«рё»",
+            "en": "ryo",
+            "zh": "ryo",
+            "uz": "ryo",
+            "tg": "рё"
+          },
+          "img": {
+            "ru": "り + маленькое ょ.",
+            "en": "り + small ょ.",
+            "zh": "り 加小 ょ。",
+            "uz": "り + ょ",
+            "tg": "り + ょ"
+          },
+          "ex": "りょこう",
+          "exRom": "ryokō",
+          "exTr": {
+            "ru": "путешествие",
+            "en": "trip",
+            "zh": "旅行",
+            "uz": "sayohat",
+            "tg": "сафар"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Маленькое っ — пауза перед следующим согласным, он звучит «удвоенно»: きって «кит-тэ».",
+        "en": "A small っ is a short pause before the next consonant, which sounds doubled: きって “kit-te”.",
+        "zh": "小写的 っ 是下一个辅音前的停顿，读起来像双辅音：きって kit-te。",
+        "uz": "Kichik っ — pauza: きって = kit-te",
+        "tg": "っ-и хурд — таваққуф: きって = кит-те"
+      },
+      "items": [
+        {
+          "ch": "っ",
+          "rom": "(пауза)",
+          "say": "っ",
+          "hint": {
+            "ru": "пауза на один такт",
+            "en": "a one-beat pause",
+            "zh": "停顿一拍",
+            "uz": "bir zarb pauza",
+            "tg": "таваққуфи як зарб"
+          },
+          "img": {
+            "ru": "Маленькое つ — «затаил дыхание».",
+            "en": "A small つ: “hold your breath”.",
+            "zh": "小小的 つ：屏住呼吸。",
+            "uz": "Kichik つ",
+            "tg": "つ-и хурд"
+          },
+          "ex": "きって",
+          "exRom": "kitte",
+          "exTr": {
+            "ru": "почтовая марка",
+            "en": "stamp",
+            "zh": "邮票",
+            "uz": "marka",
+            "tg": "марка"
+          }
+        },
+        {
+          "ch": "ざっし",
+          "rom": "zasshi",
+          "say": "ざっし",
+          "hint": {
+            "ru": "«дзас-си»: пауза перед し",
+            "en": "zas-shi: pause before し",
+            "zh": "zas-shi：し 前停顿",
+            "uz": "zas-shi",
+            "tg": "зас-ши"
+          },
+          "img": {
+            "ru": "Три слога и пауза: ざ・っ・し.",
+            "en": "Three beats: ざ・っ・し.",
+            "zh": "三拍：ざ・っ・し。",
+            "uz": "ざ・っ・し",
+            "tg": "ざ・っ・し"
+          },
+          "ex": "ざっし",
+          "exRom": "zasshi",
+          "exTr": {
+            "ru": "журнал",
+            "en": "magazine",
+            "zh": "杂志",
+            "uz": "jurnal",
+            "tg": "маҷалла"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Долгий гласный тянется на два такта. Особенность: «о» часто пишется おう (とうきょう), а «э» — えい (せんせい).",
+        "en": "A long vowel lasts two beats. Note: long o is often written おう (とうきょう), long e えい (せんせい).",
+        "zh": "长音占两拍。注意：长音 o 常写成 おう（とうきょう），长音 e 写成 えい（せんせい）。",
+        "uz": "Choʻziq unli — ikki zarb. おう = ō, えい = ē",
+        "tg": "Садоноки дароз — ду зарб. おう = ō, えい = ē"
+      },
+      "items": [
+        {
+          "ch": "おかあさん",
+          "rom": "okāsan",
+          "say": "おかあさん",
+          "hint": {
+            "ru": "долгое «а»: ああ",
+            "en": "long a: ああ",
+            "zh": "长音 a：ああ",
+            "uz": "choʻziq a",
+            "tg": "«а»-и дароз"
+          },
+          "img": {
+            "ru": "か-а — тянем «а».",
+            "en": "ka-a: hold the a.",
+            "zh": "ka-a：把 a 拖长。",
+            "uz": "ka-a",
+            "tg": "ка-а"
+          },
+          "ex": "おかあさん",
+          "exRom": "okāsan",
+          "exTr": {
+            "ru": "мама",
+            "en": "mother",
+            "zh": "妈妈",
+            "uz": "ona",
+            "tg": "модар"
+          }
+        },
+        {
+          "ch": "とうきょう",
+          "rom": "tōkyō",
+          "say": "とうきょう",
+          "hint": {
+            "ru": "おう = долгое «о»",
+            "en": "おう = long o",
+            "zh": "おう = 长音 o",
+            "uz": "おう = ō",
+            "tg": "おう = ō"
+          },
+          "img": {
+            "ru": "Пишем とう, читаем «то-о».",
+            "en": "Written とう, read “to-o”.",
+            "zh": "写 とう，读 to-o。",
+            "uz": "とう — to-o",
+            "tg": "とう — то-о"
+          },
+          "ex": "とうきょう",
+          "exRom": "Tōkyō",
+          "exTr": {
+            "ru": "Токио",
+            "en": "Tokyo",
+            "zh": "东京",
+            "uz": "Tokio",
+            "tg": "Токио"
+          }
+        },
+        {
+          "ch": "せんせい",
+          "rom": "sensei",
+          "say": "せんせい",
+          "hint": {
+            "ru": "えい = долгое «э»",
+            "en": "えい = long e",
+            "zh": "えい = 长音 e",
+            "uz": "えい = ē",
+            "tg": "えい = ē"
+          },
+          "img": {
+            "ru": "Пишем せい, читаем «сэ-э».",
+            "en": "Written せい, read “se-e”.",
+            "zh": "写 せい，读 se-e。",
+            "uz": "せい — se-e",
+            "tg": "せい — се-е"
+          },
+          "ex": "せんせい",
+          "exRom": "sensei",
+          "exTr": {
+            "ru": "учитель",
+            "en": "teacher",
+            "zh": "老师",
+            "uz": "oʻqituvchi",
+            "tg": "муаллим"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Три знака-частицы читаются не по таблице: は → «ва», へ → «э», を → «о».",
+        "en": "Three particle signs break the chart: は → wa, へ → e, を → o.",
+        "zh": "三个作助词的假名不按表读：は → wa，へ → e，を → o。",
+        "uz": "Yuklamalar: は → wa, へ → e, を → o",
+        "tg": "Ҳиссачаҳо: は → ва, へ → е, を → о"
+      },
+      "items": [
+        {
+          "ch": "は",
+          "rom": "wa (частица)",
+          "say": "わ",
+          "hint": {
+            "ru": "тема: «что касается…»",
+            "en": "topic marker: “as for…”",
+            "zh": "主题助词：“至于……”",
+            "uz": "mavzu: «…ga kelsak»",
+            "tg": "мавзӯъ: «дар бораи…»"
+          },
+          "img": {
+            "ru": "わたし は — «я (что касается меня)».",
+            "en": "わたし は = “as for me”.",
+            "zh": "わたし は =“我（呢）”。",
+            "uz": "わたし は",
+            "tg": "わたし は"
+          },
+          "ex": "わたしは",
+          "exRom": "watashi wa",
+          "exTr": {
+            "ru": "я (тема)",
+            "en": "as for me",
+            "zh": "我（主题）",
+            "uz": "men (mavzu)",
+            "tg": "ман (мавзӯъ)"
+          }
+        },
+        {
+          "ch": "へ",
+          "rom": "e (частица)",
+          "say": "え",
+          "hint": {
+            "ru": "направление: «в, к»",
+            "en": "direction: “to”",
+            "zh": "方向：“往、向”",
+            "uz": "yoʻnalish: «-ga»",
+            "tg": "самт: «ба»"
+          },
+          "img": {
+            "ru": "がっこう へ — «в школу».",
+            "en": "がっこう へ = “to school”.",
+            "zh": "がっこう へ =“往学校”。",
+            "uz": "がっこう へ",
+            "tg": "がっこう へ"
+          },
+          "ex": "がっこうへ",
+          "exRom": "gakkō e",
+          "exTr": {
+            "ru": "в школу",
+            "en": "to school",
+            "zh": "去学校",
+            "uz": "maktabga",
+            "tg": "ба мактаб"
+          }
+        },
+        {
+          "ch": "を",
+          "rom": "o (частица)",
+          "say": "お",
+          "hint": {
+            "ru": "прямой объект: «что?»",
+            "en": "direct object",
+            "zh": "宾语：“把……”",
+            "uz": "toʻldiruvchi",
+            "tg": "пуркунанда"
+          },
+          "img": {
+            "ru": "おちゃ を — «чай (что пьём?)».",
+            "en": "おちゃ を = tea (as the object).",
+            "zh": "おちゃ を =（喝）茶。",
+            "uz": "おちゃ を",
+            "tg": "おちゃ を"
+          },
+          "ex": "おちゃを",
+          "exRom": "ocha o",
+          "exTr": {
+            "ru": "чай (что?)",
+            "en": "tea (object)",
+            "zh": "茶（宾语）",
+            "uz": "choyni",
+            "tg": "чойро"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Сочетания きゃ, しゅ, ちょ",
+          "en": "Combinations: きゃ, しゅ, ちょ",
+          "zh": "拗音：きゃ、しゅ、ちょ",
+          "uz": "Birikmalar: きゃ, しゅ, ちょ",
+          "tg": "Пайвастҳо: きゃ, しゅ, ちょ"
+        },
+        "body": {
+          "ru": "Знак на «и» (き し ち に ひ み り ぎ じ び ぴ) + <b>маленькие</b> ゃ ゅ ょ = один слог: きゃ «кя», しゅ «шю», ちょ «чё», にゃ «ня», りょ «рё». Размер важен: <b>びょういん</b> (больница, «бё-о-ин») и <b>びよういん</b> (салон красоты, «би-ё-о-ин») — разные слова!",
+          "en": "A sign ending in i (き し ち に ひ み り ぎ じ び ぴ) + a <b>small</b> ゃ ゅ ょ = one syllable: きゃ kya, しゅ shu, ちょ cho, にゃ nya, りょ ryo. Size matters: <b>びょういん</b> (hospital, “byō-in”) and <b>びよういん</b> (beauty salon, “bi-yō-in”) are different words!",
+          "zh": "i 段假名（き し ち に ひ み り ぎ じ び ぴ）加<b>小写</b>的 ゃ ゅ ょ = 一个音节：きゃ kya、しゅ shu、ちょ cho、にゃ nya、りょ ryo。大小很重要：<b>びょういん</b>（医院 byō-in）和 <b>びよういん</b>（美容院 bi-yō-in）是两个词！",
+          "uz": "«i» belgisi + <b>kichik</b> ゃ ゅ ょ = bitta boʻgʻin. びょういん (kasalxona) va びよういん (goʻzallik saloni) — har xil!",
+          "tg": "Аломати «и» + ゃ ゅ ょ-и <b>хурд</b> = як ҳиҷо. びょういん (беморхона) ва びよういん (салони ҳусн) — гуногун!"
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Маленькое っ и долгие гласные",
+          "en": "Small っ and long vowels",
+          "zh": "促音 っ 和长音",
+          "uz": "Kichik っ va choʻziq unlilar",
+          "tg": "っ-и хурд ва садонокҳои дароз"
+        },
+        "body": {
+          "ru": "В японском важна <b>длина</b>. Маленькое <b>っ</b> — пауза на целый такт: きて «приходи» (2 такта) и きって «марка» (3 такта). Долгий гласный тоже занимает такт: おばさん «тётя» и おばあさん «бабушка». Правила записи: долгое «о» обычно <b>おう</b> (とうきょう), долгое «э» — <b>えい</b> (せんせい), но читаются они просто как долгие «о» и «э».",
+          "en": "In Japanese <b>length</b> matters. A small <b>っ</b> is a full-beat pause: きて “come” (2 beats) vs きって “stamp” (3 beats). A long vowel also takes a beat: おばさん “aunt” vs おばあさん “grandmother”. Spelling: long o is usually <b>おう</b> (とうきょう), long e is <b>えい</b> (せんせい), but they are simply read as long o and e.",
+          "zh": "日语里<b>长短</b>很重要。小写 <b>っ</b> 是一整拍的停顿：きて“来”（2拍）和 きって“邮票”（3拍）。长音也占一拍：おばさん“阿姨”和 おばあさん“奶奶”。写法：长音 o 一般写 <b>おう</b>（とうきょう），长音 e 写 <b>えい</b>（せんせい），读的时候就是长 o、长 e。",
+          "uz": "Uzunlik muhim: きて (2) va きって (3), おばさん va おばあさん. おう = ō, えい = ē.",
+          "tg": "Дарозӣ муҳим аст: きて (2) ва きって (3), おばさん ва おばあさん. おう = ō, えい = ē."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Частицы は, へ, を и высота тона",
+          "en": "Particles は, へ, を and pitch",
+          "zh": "助词 は、へ、を 和音高",
+          "uz": "は, へ, を yuklamalari va ohang",
+          "tg": "Ҳиссачаҳои は, へ, を ва оҳанг"
+        },
+        "body": {
+          "ru": "Когда は, へ, を работают как частицы, они читаются <b>«ва», «э», «о»</b>: わたし <b>は</b> がっこう <b>へ</b> いきます — «я иду в школу»; おちゃ <b>を</b> ください — «чай, пожалуйста». Вместо ударения в японском <b>высота тона</b>: はし с понижением — «палочки», с повышением — «мост». Зубрить тон не нужно — слушайте ▶ и повторяйте.",
+          "en": "When は, へ, を work as particles, they are read <b>wa, e, o</b>: わたし <b>は</b> がっこう <b>へ</b> いきます “I go to school”; おちゃ <b>を</b> ください “tea, please”. Instead of stress, Japanese uses <b>pitch</b>: はし falling is “chopsticks”, rising is “bridge”. No need to memorise it — listen with ▶ and copy.",
+          "zh": "は、へ、を 作助词时读 <b>wa、e、o</b>：わたし <b>は</b> がっこう <b>へ</b> いきます“我去学校”；おちゃ <b>を</b> ください“请给我茶”。日语没有重音，靠<b>音高</b>：はし 读降调是“筷子”，升调是“桥”。不用死记，跟着 ▶ 模仿就好。",
+          "uz": "Yuklama sifatida: は → wa, へ → e, を → o. はし — ohangiga qarab «choʻp» yoki «koʻprik».",
+          "tg": "Ҳамчун ҳиссача: は → ва, へ → е, を → о. はし — аз рӯи оҳанг «чӯбча» ё «пул»."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "きゃ きゅ きょ · しゃ しゅ しょ",
+        "rom": "kya kyu kyo · sha shu sho",
+        "tr": {
+          "ru": "один слог каждый",
+          "en": "one syllable each",
+          "zh": "每个都是一个音节",
+          "uz": "har biri — bitta boʻgʻin",
+          "tg": "ҳар кадом — як ҳиҷо"
+        }
+      },
+      {
+        "ko": "きて · きって",
+        "rom": "kite · kitte",
+        "tr": {
+          "ru": "«приходи» и «марка»",
+          "en": "“come” and “stamp”",
+          "zh": "“来”和“邮票”",
+          "uz": "«kel» va «marka»",
+          "tg": "«биё» ва «марка»"
+        }
+      },
+      {
+        "ko": "おばさん · おばあさん",
+        "rom": "obasan · obāsan",
+        "tr": {
+          "ru": "«тётя» и «бабушка»",
+          "en": "“aunt” and “grandmother”",
+          "zh": "“阿姨”和“奶奶”",
+          "uz": "«xola» va «buvi»",
+          "tg": "«хола» ва «бибӣ»"
+        }
+      },
+      {
+        "ko": "びょういん · びよういん",
+        "rom": "byōin · biyōin",
+        "tr": {
+          "ru": "больница и салон красоты",
+          "en": "hospital and beauty salon",
+          "zh": "医院和美容院",
+          "uz": "kasalxona va salon",
+          "tg": "беморхона ва салон"
+        }
+      },
+      {
+        "ko": "わたし は がっこう へ いきます",
+        "rom": "watashi wa gakkō e ikimasu",
+        "tr": {
+          "ru": "Я иду в школу.",
+          "en": "I go to school.",
+          "zh": "我去学校。",
+          "uz": "Men maktabga boraman.",
+          "tg": "Ман ба мактаб меравам."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "き__う",
+        "options": [
+          "ょ",
+          "よ",
+          "ゆ"
+        ],
+        "answer": "ょ",
+        "why": {
+          "ru": "きょう — сегодня: маленькое ょ",
+          "en": "きょう “today”: small ょ",
+          "zh": "きょう“今天”：小写 ょ",
+          "uz": "きょう — bugun",
+          "tg": "きょう — имрӯз"
+        },
+        "hint": {
+          "ru": "сегодня · kyō",
+          "en": "today · kyō",
+          "zh": "今天 · kyō",
+          "uz": "bugun",
+          "tg": "имрӯз"
+        }
+      },
+      {
+        "question": "き__て",
+        "options": [
+          "っ",
+          "つ",
+          "て"
+        ],
+        "answer": "っ",
+        "why": {
+          "ru": "きって — марка: маленькое っ",
+          "en": "きって “stamp”: small っ",
+          "zh": "きって“邮票”：小写 っ",
+          "uz": "きって — marka",
+          "tg": "きって — марка"
+        },
+        "hint": {
+          "ru": "марка · kitte",
+          "en": "stamp · kitte",
+          "zh": "邮票 · kitte",
+          "uz": "marka",
+          "tg": "марка"
+        }
+      },
+      {
+        "question": "せんせ__",
+        "options": [
+          "い",
+          "え",
+          "う"
+        ],
+        "answer": "い",
+        "why": {
+          "ru": "せんせい: долгое «э» пишется えい",
+          "en": "せんせい: long e is written えい",
+          "zh": "せんせい：长音 e 写成 えい",
+          "uz": "せんせい",
+          "tg": "せんせい"
+        },
+        "hint": {
+          "ru": "учитель · sensei",
+          "en": "teacher · sensei",
+          "zh": "老师 · sensei",
+          "uz": "oʻqituvchi",
+          "tg": "муаллим"
+        }
+      },
+      {
+        "question": "とうきょう __ いきます",
+        "options": [
+          "へ",
+          "え",
+          "を"
+        ],
+        "answer": "へ",
+        "why": {
+          "ru": "Направление — частица へ (читается «э»).",
+          "en": "Direction takes へ (read e).",
+          "zh": "方向用 へ（读 e）。",
+          "uz": "Yoʻnalish — へ",
+          "tg": "Самт — へ"
+        },
+        "hint": {
+          "ru": "еду в Токио",
+          "en": "I go to Tokyo",
+          "zh": "去东京",
+          "uz": "Tokioga boraman",
+          "tg": "ба Токио меравам"
+        }
+      },
+      {
+        "question": "おちゃ __ ください",
+        "options": [
+          "を",
+          "お",
+          "は"
+        ],
+        "answer": "を",
+        "why": {
+          "ru": "Объект — частица を (читается «о»).",
+          "en": "The object takes を (read o).",
+          "zh": "宾语用 を（读 o）。",
+          "uz": "Toʻldiruvchi — を",
+          "tg": "Пуркунанда — を"
+        },
+        "hint": {
+          "ru": "чай, пожалуйста",
+          "en": "tea, please",
+          "zh": "请给我茶",
+          "uz": "choy bering",
+          "tg": "чой диҳед"
+        }
+      },
+      {
+        "question": "わたし __ エミリー です",
+        "options": [
+          "は",
+          "わ",
+          "へ"
+        ],
+        "answer": "は",
+        "why": {
+          "ru": "Тема — частица は (читается «ва»).",
+          "en": "The topic takes は (read wa).",
+          "zh": "主题用 は（读 wa）。",
+          "uz": "Mavzu — は",
+          "tg": "Мавзӯъ — は"
+        },
+        "hint": {
+          "ru": "Я — Эмили",
+          "en": "I’m Emily",
+          "zh": "我是艾米莉",
+          "uz": "Men Emiliman",
+          "tg": "Ман Эмилӣ"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "きょう は がっこう へ いきます。",
+      "rom": "Kyō wa gakkō e ikimasu.",
+      "tr": {
+        "ru": "Сегодня я иду в школу.",
+        "en": "Today I’m going to school.",
+        "zh": "今天我去学校。",
+        "uz": "Bugun maktabga boraman.",
+        "tg": "Имрӯз ба мактаб меравам."
+      },
+      "note": {
+        "ru": "いきます — «иду», вежливая форма.",
+        "en": "いきます is the polite “go”.",
+        "zh": "いきます 是“去”的礼貌形。",
+        "uz": "いきます — boraman",
+        "tg": "いきます — меравам"
+      }
+    },
+    {
+      "ko": "おちゃ を ください。",
+      "rom": "Ocha o kudasai.",
+      "tr": {
+        "ru": "Чай, пожалуйста.",
+        "en": "Tea, please.",
+        "zh": "请给我茶。",
+        "uz": "Choy bering.",
+        "tg": "Чой диҳед."
+      }
+    },
+    {
+      "ko": "おかあさん と りょこう。",
+      "rom": "Okāsan to ryokō.",
+      "tr": {
+        "ru": "Путешествие с мамой.",
+        "en": "A trip with mum.",
+        "zh": "和妈妈去旅行。",
+        "uz": "Ona bilan sayohat.",
+        "tg": "Сафар бо модар."
+      }
+    },
+    {
+      "ko": "とうきょう から おおさか へ。",
+      "rom": "Tōkyō kara Ōsaka e.",
+      "tr": {
+        "ru": "Из Токио в Осаку.",
+        "en": "From Tokyo to Osaka.",
+        "zh": "从东京到大阪。",
+        "uz": "Tokiodan Osakaga.",
+        "tg": "Аз Токио ба Осака."
+      },
+      "note": {
+        "ru": "から — «из, от».",
+        "en": "から means “from”.",
+        "zh": "から 表示“从”。",
+        "uz": "から — «-dan»",
+        "tg": "から — «аз»"
+      }
+    },
+    {
+      "ko": "しゃしん を とります。",
+      "rom": "Shashin o torimasu.",
+      "tr": {
+        "ru": "Фотографирую.",
+        "en": "I take a photo.",
+        "zh": "我拍照。",
+        "uz": "Surat olaman.",
+        "tg": "Акс мегирам."
+      }
+    },
+    {
+      "ko": "ちょっと まって！",
+      "rom": "Chotto matte!",
+      "tr": {
+        "ru": "Подожди минутку!",
+        "en": "Wait a moment!",
+        "zh": "等一下！",
+        "uz": "Biroz kut!",
+        "tg": "Каме сабр кун!"
+      }
+    },
+    {
+      "ko": "せんせい、ありがとう！",
+      "rom": "Sensei, arigatō!",
+      "tr": {
+        "ru": "Учитель, спасибо!",
+        "en": "Thank you, teacher!",
+        "zh": "老师，谢谢！",
+        "uz": "Ustoz, rahmat!",
+        "tg": "Муаллим, ташаккур!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "れんさん、きょう は がっこう です。",
+        "rom": "Ren-san, kyō wa gakkō desu.",
+        "tr": {
+          "ru": "Рэн-сан, сегодня у меня школа.",
+          "en": "Ren-san, today I have school.",
+          "zh": "莲先生，今天我要上学。",
+          "uz": "Ren-san, bugun maktabim bor.",
+          "tg": "Рэн-сан, имрӯз мактаб дорам."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "にほんご の がっこう？",
+        "rom": "Nihongo no gakkō?",
+        "tr": {
+          "ru": "Языковая школа японского?",
+          "en": "Japanese language school?",
+          "zh": "日语学校吗？",
+          "uz": "Yapon tili maktabimi?",
+          "tg": "Мактаби забони японӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい。せんせい は おおさか の ひと です。",
+        "rom": "Hai. Sensei wa Ōsaka no hito desu.",
+        "tr": {
+          "ru": "Да. Учитель — из Осаки.",
+          "en": "Yes. The teacher is from Osaka.",
+          "zh": "是的。老师是大阪人。",
+          "uz": "Ha. Ustoz osakalik.",
+          "tg": "Ҳа. Муаллим аз Осака аст."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いいね！ がんばって！",
+        "rom": "Ii ne! Ganbatte!",
+        "tr": {
+          "ru": "Здорово! Удачи, старайся!",
+          "en": "Great! Do your best!",
+          "zh": "真好！加油！",
+          "uz": "Zoʻr! Omad!",
+          "tg": "Олӣ! Кӯшиш кун!"
+        },
+        "note": {
+          "ru": "がんばって — главное японское «держись, ты сможешь».",
+          "en": "がんばって is the go-to “you can do it!”.",
+          "zh": "がんばって 是日本人最常说的“加油”。",
+          "uz": "がんばって — «omad!»",
+          "tg": "がんばって — «барори кор!»"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ありがとう！ いってきます！",
+        "rom": "Arigatō! Ittekimasu!",
+        "tr": {
+          "ru": "Спасибо! Я пошла!",
+          "en": "Thanks! I’m off!",
+          "zh": "谢谢！我走了！",
+          "uz": "Rahmat! Men ketdim!",
+          "tg": "Ташаккур! Ман рафтам!"
+        },
+        "note": {
+          "ru": "いってきます говорят, уходя из дома.",
+          "en": "いってきます is said when leaving home.",
+          "zh": "出门时说 いってきます。",
+          "uz": "Uydan chiqayotganda",
+          "tg": "Ҳангоми аз хона баромадан"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "いってらっしゃい！",
+        "rom": "Itterasshai!",
+        "tr": {
+          "ru": "Счастливо, возвращайся!",
+          "en": "See you, take care!",
+          "zh": "路上小心！",
+          "uz": "Yoʻling ochiq boʻlsin!",
+          "tg": "Роҳи сафед!"
+        },
+        "note": {
+          "ru": "Ответ на いってきます. Маленькое っ дважды.",
+          "en": "The reply to いってきます. Two small っ.",
+          "zh": "回应 いってきます，里面有两个小 っ。",
+          "uz": "いってきます ga javob",
+          "tg": "Ҷавоб ба いってきます"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "くいだおれ",
+    "fact": {
+      "ru": "Осаку называют «кухней Японии». Местное словечко くいだおれ значит «есть, пока не упадёшь»: здесь придумали такояки и окономияки, а на улице Дотонбори вывески-крабы и осьминоги размером с автобус. Так что Эмили повезло с городом — и с соседом-поваром.",
+      "en": "Osaka is called “Japan’s kitchen”. The local word くいだおれ means “eat until you drop”: takoyaki and okonomiyaki were born here, and on Dōtonbori street the crab and octopus signs are the size of a bus. Emily picked the right city — and the right chef next door.",
+      "zh": "大阪被称为“日本的厨房”。当地话 くいだおれ 意思是“吃到倒下为止”：章鱼烧和大阪烧都诞生在这里，道顿堀街上的螃蟹、章鱼招牌有公共汽车那么大。艾米莉选对了城市，也遇上了会做饭的邻居。",
+      "uz": "Osaka — «Yaponiya oshxonasi». くいだおれ — «yiqilguncha yeish».",
+      "tg": "Осака — «ошхонаи Ҷопон». くいだおれ — «то афтидан хӯрдан»."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Прочитайте вслух пары きて/きって, おばさん/おばあさん, びょういん/びよういん. Скажите о себе: わたし は ○○ です, ○○ へ いきます.",
+      "en": "Read the pairs きて/きって, おばさん/おばあさん, びょういん/びよういん aloud. Say about yourself: わたし は ○○ です, ○○ へ いきます.",
+      "zh": "大声读 きて/きって、おばさん/おばあさん、びょういん/びよういん。说说自己：わたし は ○○ です、○○ へ いきます。",
+      "uz": "Juftlarni oʻqing va oʻzingiz haqida ayting.",
+      "tg": "Ҷуфтҳоро хонед ва дар бораи худ гӯед."
+    },
+    "summary": [
+      {
+        "ru": "Читаю сочетания きゃ, しゅ, ちょ как один слог",
+        "en": "I read きゃ, しゅ, ちょ as one syllable",
+        "zh": "会把 きゃ、しゅ、ちょ 读成一个音节",
+        "uz": "きゃ, しゅ, ちょ ni oʻqiyman",
+        "tg": "きゃ, しゅ, ちょ-ро мехонам"
+      },
+      {
+        "ru": "Слышу маленькое っ и долгие гласные",
+        "en": "I hear the small っ and long vowels",
+        "zh": "能听出促音 っ 和长音",
+        "uz": "っ va choʻziq unlilarni eshitaman",
+        "tg": "っ ва садонокҳои дарозро мешунавам"
+      },
+      {
+        "ru": "Читаю частицы は, へ, を как «ва», «э», «о»",
+        "en": "I read particles は, へ, を as wa, e, o",
+        "zh": "会把助词 は、へ、を 读成 wa、e、o",
+        "uz": "は, へ, を ni oʻqiyman",
+        "tg": "は, へ, を-ро мехонам"
+      },
+      {
+        "ru": "Говорю: わたし は … です, … へ いきます",
+        "en": "I can say: わたし は … です, … へ いきます",
+        "zh": "会说：わたし は … です、… へ いきます",
+        "uz": "わたし は … です deyman",
+        "tg": "わたし は … です мегӯям"
+      }
+    ]
+  }
+}

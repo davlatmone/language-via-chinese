@@ -1,0 +1,1609 @@
+{
+  "id": "ja-lesson-0-3",
+  "slug": "lesson-0-3",
+  "number": 0.3,
+  "status": "ready",
+  "track": "learn",
+  "hz": "やらわ",
+  "title": {
+    "ru": "Урок 0.3. Хирагана: や・ら・わ・ん и звонкие",
+    "en": "Lesson 0.3. Hiragana: や・ら・わ・ん and voiced sounds",
+    "zh": "第0.3课 · 平假名：や・ら・わ・ん 与浊音",
+    "uz": "0.3-dars. Hiragana: や・ら・わ・ん va jarangli tovushlar",
+    "tg": "Дарси 0.3. Ҳирагана: や・ら・わ・ん ва овозҳои садодор"
+  },
+  "subtitle": {
+    "ru": "Последние ряды хираганы, знак ん и звонкие が, ざ, だ, ば, ぱ. 21 знак, 20 слов, фразы и диалог про гёдза.",
+    "en": "The last hiragana rows, ん and the voiced が, ざ, だ, ば, ぱ. 21 signs, 20 words, phrases and a dialogue about gyoza.",
+    "zh": "最后几行平假名、ん 和浊音 が、ざ、だ、ば、ぱ。21个假名、20个单词、短语和关于煎饺的对话。",
+    "uz": "Oxirgi qatorlar, ん va jarangli tovushlar. 21 belgi, 20 soʻz.",
+    "tg": "Қаторҳои охир, ん ва овозҳои садодор. 21 аломат, 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Звуки и знаки: や, ら, わ, ん, ゛ и ゜",
+      "en": "Sounds and signs: や, ら, わ, ん, ゛ and ゜",
+      "zh": "发音和假名：や、ら、わ、ん、゛ 和 ゜",
+      "uz": "Tovush va belgilar: や, ら, わ, ん, ゛, ゜",
+      "tg": "Садо ва аломатҳо: や, ら, わ, ん, ゛, ゜"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по уроку 0.2: ряды た, な, は и связка の.",
+      "en": "Four questions on lesson 0.2: the た, な, は rows and の.",
+      "zh": "四道 0.2 课的题：た、な、は 行和 の。",
+      "uz": "0.2-dars boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз дарси 0.2."
+    },
+    "gram": {
+      "ru": "Последние ряды хираганы и звонкие знаки. По два-три знака, после каждой группы два вопроса.",
+      "en": "The last hiragana rows and the voiced signs. Two or three at a time, two questions after each group.",
+      "zh": "最后几行平假名和浊音。两三个一组，每组后两道小题。",
+      "uz": "Oxirgi qatorlar va jarangli belgilar.",
+      "tg": "Қаторҳои охир ва аломатҳои овоздор."
+    },
+    "words": {
+      "ru": "20 слов: природа, вещи, «я» и «друг». ▶ — проверить себя.",
+      "en": "20 words: nature, things, “I” and “friend”. ▶ to check yourself.",
+      "zh": "20个词：自然、物品、“我”和“朋友”。点 ▶ 检查自己。",
+      "uz": "20 soʻz.",
+      "tg": "20 калима."
+    },
+    "text": {
+      "ru": "Фразы с の, と и первым вопросом «где?».",
+      "en": "Phrases with の, と and a first question: “where?”.",
+      "zh": "带 の、と 和第一个问句“在哪里？”的短语。",
+      "uz": "の, と va «qayerda?»",
+      "tg": "の, と ва «куҷо?»"
+    },
+    "rep": {
+      "ru": "Соберите слово из знаков каны и пройдите короткий тест.",
+      "en": "Build each word from kana and take a short quiz.",
+      "zh": "用假名拼出单词，再做一个小测验。",
+      "uz": "Soʻzni kanadan yigʻing.",
+      "tg": "Калимаро аз кана созед."
+    },
+    "dlg": {
+      "ru": "Эмили обедает у Рэна и впервые слышит про гёдза.",
+      "en": "Emily has lunch at Ren’s and hears about gyoza for the first time.",
+      "zh": "艾米莉在莲的店里吃午饭，第一次听说日式煎饺。",
+      "uz": "Emili Renning doʻkonida tushlik qiladi.",
+      "tg": "Эмилӣ дар мағозаи Рэн хӯроки нисфирӯзӣ мехӯрад."
+    },
+    "wrap": {
+      "ru": "Прочитайте вслух всю таблицу хираганы по столбцам. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Read the whole hiragana chart aloud, column by column. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "按列把整张平假名表大声读一遍。第1、3、7、14、30天复习。",
+      "uz": "Jadvalni ustunlab oʻqing.",
+      "tg": "Ҷадвалро сутун ба сутун хонед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается つ?",
+        "en": "How is つ read?",
+        "zh": "つ 怎么读？",
+        "uz": "つ qanday oʻqiladi?",
+        "tg": "つ чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "tsu",
+        "tu",
+        "su"
+      ],
+      "answer": "tsu",
+      "why": {
+        "ru": "た ち つ て と — ta chi tsu te to.",
+        "en": "ta chi tsu te to.",
+        "zh": "ta chi tsu te to。",
+        "uz": "ta chi tsu te to",
+        "tg": "ta chi tsu te to"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какой знак — «ne»?",
+        "en": "Which sign is ne?",
+        "zh": "哪个是 ne？",
+        "uz": "Qaysi belgi «ne»?",
+        "tg": "Кадом аломат «ne»?"
+      },
+      "options": [
+        "ね",
+        "ぬ",
+        "め"
+      ],
+      "answer": "ね",
+      "why": {
+        "ru": "ね ne, ぬ nu, め me.",
+        "en": "ね ne, ぬ nu, め me.",
+        "zh": "ね ne、ぬ nu、め me。",
+        "uz": "ね ne",
+        "tg": "ね ne"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается ふね?",
+        "en": "How do you read ふね?",
+        "zh": "ふね 怎么读？",
+        "uz": "ふね qanday oʻqiladi?",
+        "tg": "ふね чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "fune",
+        "hune",
+        "bune"
+      ],
+      "answer": "fune",
+      "why": {
+        "ru": "ふ — мягкое fu.",
+        "en": "ふ is a soft fu.",
+        "zh": "ふ 读轻柔的 fu。",
+        "uz": "ふ — fu",
+        "tg": "ふ — fu"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как сказать «имя кошки»?",
+        "en": "How do you say “the cat’s name”?",
+        "zh": "“猫的名字”怎么说？",
+        "uz": "«Mushukning ismi» qanday?",
+        "tg": "«Номи гурба» чӣ мешавад?"
+      },
+      "options": [
+        "ねこ の なまえ",
+        "なまえ の ねこ",
+        "ねこ と なまえ"
+      ],
+      "answer": "ねこ の なまえ",
+      "why": {
+        "ru": "Сначала «чей» (ねこ), потом の, потом «что» (なまえ).",
+        "en": "“Whose” (ねこ) first, then の, then “what” (なまえ).",
+        "zh": "先“谁的”（ねこ），再 の，再“什么”（なまえ）。",
+        "uz": "ねこ → の → なまえ",
+        "tg": "ねこ → の → なまえ"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "やま",
+      "rom": "yama",
+      "meaning": {
+        "ru": "гора",
+        "en": "mountain",
+        "zh": "山",
+        "uz": "togʻ",
+        "tg": "кӯҳ"
+      }
+    },
+    {
+      "ko": "ゆき",
+      "rom": "yuki",
+      "meaning": {
+        "ru": "снег",
+        "en": "snow",
+        "zh": "雪",
+        "uz": "qor",
+        "tg": "барф"
+      }
+    },
+    {
+      "ko": "よる",
+      "rom": "yoru",
+      "meaning": {
+        "ru": "ночь",
+        "en": "night",
+        "zh": "夜晚",
+        "uz": "tun",
+        "tg": "шаб"
+      }
+    },
+    {
+      "ko": "そら",
+      "rom": "sora",
+      "meaning": {
+        "ru": "небо",
+        "en": "sky",
+        "zh": "天空",
+        "uz": "osmon",
+        "tg": "осмон"
+      }
+    },
+    {
+      "ko": "くるま",
+      "rom": "kuruma",
+      "meaning": {
+        "ru": "машина",
+        "en": "car",
+        "zh": "汽车",
+        "uz": "mashina",
+        "tg": "мошин"
+      }
+    },
+    {
+      "ko": "これ",
+      "rom": "kore",
+      "meaning": {
+        "ru": "это (рядом со мной)",
+        "en": "this",
+        "zh": "这个",
+        "uz": "bu",
+        "tg": "ин"
+      }
+    },
+    {
+      "ko": "いろ",
+      "rom": "iro",
+      "meaning": {
+        "ru": "цвет",
+        "en": "colour",
+        "zh": "颜色",
+        "uz": "rang",
+        "tg": "ранг"
+      }
+    },
+    {
+      "ko": "わたし",
+      "rom": "watashi",
+      "meaning": {
+        "ru": "я",
+        "en": "I, me",
+        "zh": "我",
+        "uz": "men",
+        "tg": "ман"
+      }
+    },
+    {
+      "ko": "ほん",
+      "rom": "hon",
+      "meaning": {
+        "ru": "книга",
+        "en": "book",
+        "zh": "书",
+        "uz": "kitob",
+        "tg": "китоб"
+      }
+    },
+    {
+      "ko": "にほん",
+      "rom": "nihon",
+      "meaning": {
+        "ru": "Япония",
+        "en": "Japan",
+        "zh": "日本",
+        "uz": "Yaponiya",
+        "tg": "Ҷопон"
+      }
+    },
+    {
+      "ko": "かぎ",
+      "rom": "kagi",
+      "meaning": {
+        "ru": "ключ",
+        "en": "key",
+        "zh": "钥匙",
+        "uz": "kalit",
+        "tg": "калид"
+      }
+    },
+    {
+      "ko": "じかん",
+      "rom": "jikan",
+      "meaning": {
+        "ru": "время",
+        "en": "time",
+        "zh": "时间",
+        "uz": "vaqt",
+        "tg": "вақт"
+      }
+    },
+    {
+      "ko": "ともだち",
+      "rom": "tomodachi",
+      "meaning": {
+        "ru": "друг",
+        "en": "friend",
+        "zh": "朋友",
+        "uz": "doʻst",
+        "tg": "дӯст"
+      }
+    },
+    {
+      "ko": "でんわ",
+      "rom": "denwa",
+      "meaning": {
+        "ru": "телефон",
+        "en": "telephone",
+        "zh": "电话",
+        "uz": "telefon",
+        "tg": "телефон"
+      }
+    },
+    {
+      "ko": "どこ",
+      "rom": "doko",
+      "meaning": {
+        "ru": "где?",
+        "en": "where?",
+        "zh": "哪里？",
+        "uz": "qayerda?",
+        "tg": "куҷо?"
+      }
+    },
+    {
+      "ko": "かばん",
+      "rom": "kaban",
+      "meaning": {
+        "ru": "сумка",
+        "en": "bag",
+        "zh": "包",
+        "uz": "sumka",
+        "tg": "ҷузвдон"
+      }
+    },
+    {
+      "ko": "ごはん",
+      "rom": "gohan",
+      "meaning": {
+        "ru": "рис; еда",
+        "en": "rice; meal",
+        "zh": "米饭；饭",
+        "uz": "guruch; ovqat",
+        "tg": "биринҷ; хӯрок"
+      }
+    },
+    {
+      "ko": "えんぴつ",
+      "rom": "enpitsu",
+      "meaning": {
+        "ru": "карандаш",
+        "en": "pencil",
+        "zh": "铅笔",
+        "uz": "qalam",
+        "tg": "қалам"
+      },
+      "note": {
+        "ru": "ん перед ぴ звучит почти как «м»: [эмпицу].",
+        "en": "ん before ぴ sounds like m: [empitsu].",
+        "zh": "ん 在 ぴ 前读得像 m：[empitsu]。",
+        "uz": "ん — «m» ga yaqin",
+        "tg": "ん — ба «м» наздик"
+      }
+    },
+    {
+      "ko": "りんご",
+      "rom": "ringo",
+      "meaning": {
+        "ru": "яблоко",
+        "en": "apple",
+        "zh": "苹果",
+        "uz": "olma",
+        "tg": "себ"
+      }
+    },
+    {
+      "ko": "ひらがな",
+      "rom": "hiragana",
+      "meaning": {
+        "ru": "хирагана",
+        "en": "hiragana",
+        "zh": "平假名",
+        "uz": "hiragana",
+        "tg": "ҳирагана"
+      }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Ряд や: только три знака — や ゆ よ («я ю ё»).",
+        "en": "The や row has only three signs: や ゆ よ (ya yu yo).",
+        "zh": "や 行只有三个：や ゆ よ（ya yu yo）。",
+        "uz": "や qatori: faqat uchta belgi",
+        "tg": "Қатори や: танҳо се аломат"
+      },
+      "items": [
+        {
+          "ch": "や",
+          "rom": "ya",
+          "say": "や",
+          "hint": {
+            "ru": "«я»",
+            "en": "ya",
+            "zh": "ya",
+            "uz": "ya",
+            "tg": "я"
+          },
+          "img": {
+            "ru": "Як с рогами.",
+            "en": "A yak with horns.",
+            "zh": "长着角的牦牛。",
+            "uz": "Shoxli qoʻtos",
+            "tg": "Қутос бо шох"
+          },
+          "ex": "やま",
+          "exRom": "yama",
+          "exTr": {
+            "ru": "гора",
+            "en": "mountain",
+            "zh": "山",
+            "uz": "togʻ",
+            "tg": "кӯҳ"
+          }
+        },
+        {
+          "ch": "ゆ",
+          "rom": "yu",
+          "say": "ゆ",
+          "hint": {
+            "ru": "«ю»",
+            "en": "yu",
+            "zh": "yu",
+            "uz": "yu",
+            "tg": "ю"
+          },
+          "img": {
+            "ru": "Рыбка в пруду: «ю-ркая».",
+            "en": "A fish swimming in a pond.",
+            "zh": "池塘里的小鱼。",
+            "uz": "Hovuzdagi baliqcha",
+            "tg": "Моҳича дар ҳавз"
+          },
+          "ex": "ゆき",
+          "exRom": "yuki",
+          "exTr": {
+            "ru": "снег",
+            "en": "snow",
+            "zh": "雪",
+            "uz": "qor",
+            "tg": "барф"
+          }
+        },
+        {
+          "ch": "よ",
+          "rom": "yo",
+          "say": "よ",
+          "hint": {
+            "ru": "«ё»",
+            "en": "yo",
+            "zh": "yo",
+            "uz": "yo",
+            "tg": "ё"
+          },
+          "img": {
+            "ru": "Йо-йо на верёвочке.",
+            "en": "A yo-yo on a string.",
+            "zh": "绳上的溜溜球。",
+            "uz": "Ipdagi yo-yo",
+            "tg": "Йо-йо дар ресмон"
+          },
+          "ex": "よる",
+          "exRom": "yoru",
+          "exTr": {
+            "ru": "ночь",
+            "en": "night",
+            "zh": "夜晚",
+            "uz": "tun",
+            "tg": "шаб"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд ら: японское «р» — один лёгкий удар языком, почти «л».",
+        "en": "The ら row: the Japanese r is a single light tap, close to l.",
+        "zh": "ら 行：日语的 r 是舌尖轻弹一下，接近 l。",
+        "uz": "ら qatori: yengil «r», «l» ga yaqin",
+        "tg": "Қатори ら: «р»-и сабук, ба «л» наздик"
+      },
+      "items": [
+        {
+          "ch": "ら",
+          "rom": "ra",
+          "say": "ら",
+          "hint": {
+            "ru": "лёгкое «ра», почти «ла»",
+            "en": "a light ra, close to la",
+            "zh": "轻弹的 ra，接近 la",
+            "uz": "ra/la",
+            "tg": "ра/ла"
+          },
+          "img": {
+            "ru": "Кролик (rabbit) с ушком.",
+            "en": "A rabbit with one ear.",
+            "zh": "一只竖着一只耳朵的兔子。",
+            "uz": "Bir quloqli quyon",
+            "tg": "Харгӯш бо як гӯш"
+          },
+          "ex": "そら",
+          "exRom": "sora",
+          "exTr": {
+            "ru": "небо",
+            "en": "sky",
+            "zh": "天空",
+            "uz": "osmon",
+            "tg": "осмон"
+          }
+        },
+        {
+          "ch": "り",
+          "rom": "ri",
+          "say": "り",
+          "hint": {
+            "ru": "«ри»",
+            "en": "ri",
+            "zh": "ri",
+            "uz": "ri",
+            "tg": "ри"
+          },
+          "img": {
+            "ru": "Две ленточки (ribbons).",
+            "en": "Two ribbons.",
+            "zh": "两条丝带。",
+            "uz": "Ikki lenta",
+            "tg": "Ду тасма"
+          },
+          "ex": "りす",
+          "exRom": "risu",
+          "exTr": {
+            "ru": "белка",
+            "en": "squirrel",
+            "zh": "松鼠",
+            "uz": "olmaxon",
+            "tg": "санҷоб"
+          }
+        },
+        {
+          "ch": "る",
+          "rom": "ru",
+          "say": "る",
+          "hint": {
+            "ru": "«ру»",
+            "en": "ru",
+            "zh": "ru",
+            "uz": "ru",
+            "tg": "ру"
+          },
+          "img": {
+            "ru": "Как ろ, но с петлёй: «ру-лет».",
+            "en": "Like ろ but with a loop: a roll.",
+            "zh": "像 ろ，但下面多个圈。",
+            "uz": "ろ + halqa",
+            "tg": "ろ + ҳалқа"
+          },
+          "ex": "くるま",
+          "exRom": "kuruma",
+          "exTr": {
+            "ru": "машина",
+            "en": "car",
+            "zh": "汽车",
+            "uz": "mashina",
+            "tg": "мошин"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "れ",
+          "rom": "re",
+          "say": "れ",
+          "hint": {
+            "ru": "«рэ»",
+            "en": "re",
+            "zh": "re",
+            "uz": "re",
+            "tg": "ре"
+          },
+          "img": {
+            "ru": "Как ね, но хвост уходит вверх без петли.",
+            "en": "Like ね, but the tail kicks up with no loop.",
+            "zh": "像 ね，但尾巴向上，没有圈。",
+            "uz": "ね ga oʻxshaydi, halqasiz",
+            "tg": "Ба ね монанд, бе ҳалқа"
+          },
+          "ex": "これ",
+          "exRom": "kore",
+          "exTr": {
+            "ru": "это",
+            "en": "this",
+            "zh": "这个",
+            "uz": "bu",
+            "tg": "ин"
+          }
+        },
+        {
+          "ch": "ろ",
+          "rom": "ro",
+          "say": "ろ",
+          "hint": {
+            "ru": "«ро»",
+            "en": "ro",
+            "zh": "ro",
+            "uz": "ro",
+            "tg": "ро"
+          },
+          "img": {
+            "ru": "る без петли: дорога (road) уходит вдаль.",
+            "en": "る without the loop: a road going off.",
+            "zh": "去掉圈的 る：一条路。",
+            "uz": "Halqasiz る",
+            "tg": "る бе ҳалқа"
+          },
+          "ex": "いろ",
+          "exRom": "iro",
+          "exTr": {
+            "ru": "цвет",
+            "en": "colour",
+            "zh": "颜色",
+            "uz": "rang",
+            "tg": "ранг"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "わ — «ва». を — тоже «о», но пишется только как частица. ん — единственный знак-согласный: «н», отдельный слог.",
+        "en": "わ is wa. を is also o, but only as a particle. ん is the only consonant-only sign: n, a syllable of its own.",
+        "zh": "わ 读 wa。を 也读 o，只用作助词。ん 是唯一的单独辅音：n，自成一拍。",
+        "uz": "わ — wa, を — o (yuklama), ん — n",
+        "tg": "わ — ва, を — о (ҳиссача), ん — н"
+      },
+      "items": [
+        {
+          "ch": "わ",
+          "rom": "wa",
+          "say": "わ",
+          "hint": {
+            "ru": "«ва», губы не смыкать",
+            "en": "wa",
+            "zh": "wa",
+            "uz": "wa",
+            "tg": "ва"
+          },
+          "img": {
+            "ru": "Как ね и れ, но хвост — круглая спинка.",
+            "en": "Like ね and れ, but with a rounded back.",
+            "zh": "像 ね、れ，但尾巴是圆背。",
+            "uz": "ね/れ ga oʻxshaydi",
+            "tg": "Ба ね/れ монанд"
+          },
+          "ex": "わたし",
+          "exRom": "watashi",
+          "exTr": {
+            "ru": "я",
+            "en": "I",
+            "zh": "我",
+            "uz": "men",
+            "tg": "ман"
+          }
+        },
+        {
+          "ch": "を",
+          "rom": "o",
+          "say": "を",
+          "hint": {
+            "ru": "«о» — только частица",
+            "en": "o, used only as a particle",
+            "zh": "读 o，只作助词",
+            "uz": "o (yuklama)",
+            "tg": "о (ҳиссача)"
+          },
+          "img": {
+            "ru": "Человек с поклоном несёт предмет: «что? — вот это».",
+            "en": "Someone bowing as they carry an object.",
+            "zh": "一个人弯腰捧着东西。",
+            "uz": "Egilib narsa koʻtargan odam",
+            "tg": "Одами хамида чиз мебарад"
+          },
+          "ex": "ほんをよむ",
+          "exRom": "hon o yomu",
+          "exTr": {
+            "ru": "читать книгу",
+            "en": "read a book",
+            "zh": "看书",
+            "uz": "kitob oʻqimoq",
+            "tg": "китоб хондан"
+          }
+        },
+        {
+          "ch": "ん",
+          "rom": "n",
+          "say": "ん",
+          "hint": {
+            "ru": "«н», отдельный слог",
+            "en": "n, a beat of its own",
+            "zh": "n，单独一拍",
+            "uz": "n",
+            "tg": "н"
+          },
+          "img": {
+            "ru": "Маленькая n с хвостиком.",
+            "en": "A small n with a tail.",
+            "zh": "一个带尾巴的小 n。",
+            "uz": "Dumli kichik n",
+            "tg": "n-и хурд бо дум"
+          },
+          "ex": "ほん",
+          "exRom": "hon",
+          "exTr": {
+            "ru": "книга",
+            "en": "book",
+            "zh": "书",
+            "uz": "kitob",
+            "tg": "китоб"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Значок ゛ (две точки) делает звук звонким: か → が, さ → ざ. じ = «дзи», ず = «дзу».",
+        "en": "The ゛ mark (two dots) voices the sound: か → が, さ → ざ. じ = ji, ず = zu.",
+        "zh": "浊音符号 ゛（两点）把清音变浊：か → が，さ → ざ。じ 读 ji，ず 读 zu。",
+        "uz": "゛ belgisi tovushni jarangli qiladi: か → が",
+        "tg": "Аломати ゛ садоро овоздор мекунад: か → が"
+      },
+      "items": [
+        {
+          "ch": "が",
+          "rom": "ga",
+          "say": "が",
+          "hint": {
+            "ru": "«га»; внутри слова часто мягкое носовое",
+            "en": "ga",
+            "zh": "ga",
+            "uz": "ga",
+            "tg": "га"
+          },
+          "img": {
+            "ru": "か + две точки = звонкое «г».",
+            "en": "か + two dots = voiced g.",
+            "zh": "か 加两点 = 浊音 g。",
+            "uz": "か + ゛",
+            "tg": "か + ゛"
+          },
+          "ex": "かぎ",
+          "exRom": "kagi",
+          "exTr": {
+            "ru": "ключ",
+            "en": "key",
+            "zh": "钥匙",
+            "uz": "kalit",
+            "tg": "калид"
+          }
+        },
+        {
+          "ch": "ざ",
+          "rom": "za",
+          "say": "ざ",
+          "hint": {
+            "ru": "«дза / за»",
+            "en": "za",
+            "zh": "za",
+            "uz": "za",
+            "tg": "за"
+          },
+          "img": {
+            "ru": "さ + две точки.",
+            "en": "さ + two dots.",
+            "zh": "さ 加两点。",
+            "uz": "さ + ゛",
+            "tg": "さ + ゛"
+          },
+          "ex": "ちず",
+          "exRom": "chizu",
+          "exTr": {
+            "ru": "карта",
+            "en": "map",
+            "zh": "地图",
+            "uz": "xarita",
+            "tg": "харита"
+          }
+        },
+        {
+          "ch": "じ",
+          "rom": "ji",
+          "say": "じ",
+          "hint": {
+            "ru": "«дзи», почти «джи»",
+            "en": "ji",
+            "zh": "ji",
+            "uz": "ji",
+            "tg": "ҷи"
+          },
+          "img": {
+            "ru": "し + две точки.",
+            "en": "し + two dots.",
+            "zh": "し 加两点。",
+            "uz": "し + ゛",
+            "tg": "し + ゛"
+          },
+          "ex": "じかん",
+          "exRom": "jikan",
+          "exTr": {
+            "ru": "время",
+            "en": "time",
+            "zh": "时间",
+            "uz": "vaqt",
+            "tg": "вақт"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "ぢ и づ звучат как じ и ず и встречаются редко. Запоминаем だ で ど.",
+        "en": "ぢ and づ sound like じ and ず and are rare. Focus on だ で ど.",
+        "zh": "ぢ、づ 和 じ、ず 同音，很少用。重点记 だ で ど。",
+        "uz": "ぢ va づ kam uchraydi",
+        "tg": "ぢ ва づ кам вомехӯранд"
+      },
+      "items": [
+        {
+          "ch": "だ",
+          "rom": "da",
+          "say": "だ",
+          "hint": {
+            "ru": "«да»",
+            "en": "da",
+            "zh": "da",
+            "uz": "da",
+            "tg": "да"
+          },
+          "img": {
+            "ru": "た + две точки.",
+            "en": "た + two dots.",
+            "zh": "た 加两点。",
+            "uz": "た + ゛",
+            "tg": "た + ゛"
+          },
+          "ex": "ともだち",
+          "exRom": "tomodachi",
+          "exTr": {
+            "ru": "друг",
+            "en": "friend",
+            "zh": "朋友",
+            "uz": "doʻst",
+            "tg": "дӯст"
+          }
+        },
+        {
+          "ch": "で",
+          "rom": "de",
+          "say": "で",
+          "hint": {
+            "ru": "«дэ»",
+            "en": "de",
+            "zh": "de",
+            "uz": "de",
+            "tg": "де"
+          },
+          "img": {
+            "ru": "て + две точки.",
+            "en": "て + two dots.",
+            "zh": "て 加两点。",
+            "uz": "て + ゛",
+            "tg": "て + ゛"
+          },
+          "ex": "でんわ",
+          "exRom": "denwa",
+          "exTr": {
+            "ru": "телефон",
+            "en": "telephone",
+            "zh": "电话",
+            "uz": "telefon",
+            "tg": "телефон"
+          }
+        },
+        {
+          "ch": "ど",
+          "rom": "do",
+          "say": "ど",
+          "hint": {
+            "ru": "«до»",
+            "en": "do",
+            "zh": "do",
+            "uz": "do",
+            "tg": "до"
+          },
+          "img": {
+            "ru": "と + две точки.",
+            "en": "と + two dots.",
+            "zh": "と 加两点。",
+            "uz": "と + ゛",
+            "tg": "と + ゛"
+          },
+          "ex": "どこ",
+          "exRom": "doko",
+          "exTr": {
+            "ru": "где?",
+            "en": "where?",
+            "zh": "哪里？",
+            "uz": "qayerda?",
+            "tg": "куҷо?"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд は даёт сразу два: с ゛ — «б» (ば), с кружком ゜ — «п» (ぱ).",
+        "en": "The は row gives two: with ゛ it becomes b (ば), with the circle ゜ it becomes p (ぱ).",
+        "zh": "は 行有两种变化：加 ゛ 变 b（ば），加 ゜ 变 p（ぱ）。",
+        "uz": "は + ゛ = ba, は + ゜ = pa",
+        "tg": "は + ゛ = ба, は + ゜ = па"
+      },
+      "items": [
+        {
+          "ch": "ば",
+          "rom": "ba",
+          "say": "ば",
+          "hint": {
+            "ru": "«ба»",
+            "en": "ba",
+            "zh": "ba",
+            "uz": "ba",
+            "tg": "ба"
+          },
+          "img": {
+            "ru": "は + две точки.",
+            "en": "は + two dots.",
+            "zh": "は 加两点。",
+            "uz": "は + ゛",
+            "tg": "は + ゛"
+          },
+          "ex": "かばん",
+          "exRom": "kaban",
+          "exTr": {
+            "ru": "сумка",
+            "en": "bag",
+            "zh": "包",
+            "uz": "sumka",
+            "tg": "ҷузвдон"
+          }
+        },
+        {
+          "ch": "ぱ",
+          "rom": "pa",
+          "say": "ぱ",
+          "hint": {
+            "ru": "«па»",
+            "en": "pa",
+            "zh": "pa",
+            "uz": "pa",
+            "tg": "па"
+          },
+          "img": {
+            "ru": "は + кружок: «п-п-п» — пузырь лопнул.",
+            "en": "は + a circle: a popping bubble.",
+            "zh": "は 加小圈：像泡泡“啪”地破了。",
+            "uz": "は + ゜",
+            "tg": "は + ゜"
+          },
+          "ex": "えんぴつ",
+          "exRom": "enpitsu",
+          "exTr": {
+            "ru": "карандаш",
+            "en": "pencil",
+            "zh": "铅笔",
+            "uz": "qalam",
+            "tg": "қалам"
+          }
+        },
+        {
+          "ch": "ぶ",
+          "rom": "bu",
+          "say": "ぶ",
+          "hint": {
+            "ru": "«бу»",
+            "en": "bu",
+            "zh": "bu",
+            "uz": "bu",
+            "tg": "бу"
+          },
+          "img": {
+            "ru": "ふ + две точки.",
+            "en": "ふ + two dots.",
+            "zh": "ふ 加两点。",
+            "uz": "ふ + ゛",
+            "tg": "ふ + ゛"
+          },
+          "ex": "ぶた",
+          "exRom": "buta",
+          "exTr": {
+            "ru": "свинья",
+            "en": "pig",
+            "zh": "猪",
+            "uz": "choʻchqa",
+            "tg": "хук"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Ряды や, ら, わ и знак ん",
+          "en": "The や, ら and わ rows and ん",
+          "zh": "や、ら、わ 行和 ん",
+          "uz": "や, ら, わ qatorlari va ん",
+          "tg": "Қаторҳои や, ら, わ ва ん"
+        },
+        "body": {
+          "ru": "<b>や ゆ よ</b> — «я ю ё». <b>ら り る れ ろ</b> — японское «р»: кончик языка один раз касается нёба, получается звук между «р» и «л». <b>わ</b> — «ва», <b>を</b> читается «о» и пишется только как частица (о ней в уроке 0.4). <b>ん</b> — «н», но это целый слог: ほん — два слога «хо-н», にほん — три «ни-хо-н». Перед ば ぱ ま ん звучит как «м»: えんぴつ [эмпицу].",
+          "en": "<b>や ゆ よ</b> are ya yu yo. <b>ら り る れ ろ</b>: the Japanese r is one light tap of the tongue, between r and l. <b>わ</b> is wa; <b>を</b> is read o and only used as a particle (lesson 0.4). <b>ん</b> is n, but it is a full beat: ほん is two beats “ho-n”, にほん three “ni-ho-n”. Before b, p, m it sounds like m: えんぴつ [empitsu].",
+          "zh": "<b>や ゆ よ</b> 读 ya yu yo。<b>ら り る れ ろ</b>：日语的 r 是舌尖轻弹一下，介于 r 和 l 之间。<b>わ</b> 读 wa；<b>を</b> 读 o，只作助词（0.4 课讲）。<b>ん</b> 读 n，但它自成一拍：ほん 是两拍 ho-n，にほん 是三拍 ni-ho-n。在 b、p、m 前读得像 m：えんぴつ [empitsu]。",
+          "uz": "<b>や ゆ よ</b> — ya yu yo. <b>ら</b> qatori — yengil «r». <b>ん</b> — alohida boʻgʻin: ほん = ho-n.",
+          "tg": "<b>や ゆ よ</b> — я ю ё. Қатори <b>ら</b> — «р»-и сабук. <b>ん</b> — ҳиҷои алоҳида: ほん = хо-н."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Звонкие ゛ и кружок ゜",
+          "en": "Voicing marks ゛ and ゜",
+          "zh": "浊音 ゛ 和半浊音 ゜",
+          "uz": "゛ va ゜ belgilari",
+          "tg": "Аломатҳои ゛ ва ゜"
+        },
+        "body": {
+          "ru": "Новых форм учить не нужно: две точки <b>゛</b> делают звук звонким. か → <b>が</b> (g), さ → <b>ざ</b> (z), た → <b>だ</b> (d), は → <b>ば</b> (b). Кружок <b>゜</b> бывает только у ряда は и даёт «п»: <b>ぱ ぴ ぷ ぺ ぽ</b>. Особые чтения: じ — «дзи», ず — «дзу». ぢ и づ звучат так же, как じ и ず, и встречаются редко. Итого из 46 основных знаков получается ещё 25.",
+          "en": "No new shapes to learn: the two dots <b>゛</b> voice the sound. か → <b>が</b> (g), さ → <b>ざ</b> (z), た → <b>だ</b> (d), は → <b>ば</b> (b). The small circle <b>゜</b> appears only on the は row and gives p: <b>ぱ ぴ ぷ ぺ ぽ</b>. Special readings: じ is ji, ず is zu. ぢ and づ sound like じ and ず and are rare. That’s 25 more sounds from the 46 basic signs.",
+          "zh": "不用学新字形：两点 <b>゛</b> 让声音变浊。か → <b>が</b>（g），さ → <b>ざ</b>（z），た → <b>だ</b>（d），は → <b>ば</b>（b）。小圈 <b>゜</b> 只用在 は 行，变成 p：<b>ぱ ぴ ぷ ぺ ぽ</b>。特殊读音：じ 读 ji，ず 读 zu。ぢ、づ 与 じ、ず 同音，很少用。这样，46个基本假名又多出25个音。",
+          "uz": "<b>゛</b> tovushni jarangli qiladi: か → が, さ → ざ, た → だ, は → ば. <b>゜</b> faqat は qatorida: ぱ (p).",
+          "tg": "<b>゛</b> садоро овоздор мекунад: か → が, さ → ざ, た → だ, は → ば. <b>゜</b> танҳо дар қатори は: ぱ (п)."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Таблица хираганы целиком",
+          "en": "The whole hiragana chart",
+          "zh": "平假名全表",
+          "uz": "Toʻliq hiragana jadvali",
+          "tg": "Ҷадвали пурраи ҳирагана"
+        },
+        "body": {
+          "ru": "Теперь вы знаете всю основную хирагану: 46 знаков и 25 звонких. Таблицу читают по столбцам: あ か さ た な は ま や ら わ ん. Сверху вниз в каждом столбце — гласные а, и, у, э, о. В следующем уроке — сочетания (きゃ), маленькое っ и долгие гласные.",
+          "en": "You now know all basic hiragana: 46 signs plus 25 voiced ones. The chart is read by columns: あ か さ た な は ま や ら わ ん, and down each column go the vowels a, i, u, e, o. Next lesson: combinations (きゃ), the small っ and long vowels.",
+          "zh": "现在你已经学完全部基本平假名：46个清音和25个浊音、半浊音。五十音图按列读：あ か さ た な は ま や ら わ ん，每列从上到下是 a i u e o。下一课学拗音（きゃ）、促音 っ 和长音。",
+          "uz": "Endi barcha asosiy hiraganani bilasiz: 46 + 25.",
+          "tg": "Акнун ҳамаи ҳираганаи асосиро медонед: 46 + 25."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "や ゆ よ",
+        "rom": "ya yu yo",
+        "tr": {
+          "ru": "ряд や",
+          "en": "the や row",
+          "zh": "や 行",
+          "uz": "や qatori",
+          "tg": "қатори や"
+        }
+      },
+      {
+        "ko": "ら り る れ ろ",
+        "rom": "ra ri ru re ro",
+        "tr": {
+          "ru": "лёгкое «р»",
+          "en": "the light r",
+          "zh": "轻弹的 r",
+          "uz": "yengil r",
+          "tg": "«р»-и сабук"
+        }
+      },
+      {
+        "ko": "わ を ん",
+        "rom": "wa o n",
+        "tr": {
+          "ru": "を — частица, ん — отдельный слог",
+          "en": "を is a particle, ん a beat of its own",
+          "zh": "を 是助词，ん 自成一拍",
+          "uz": "を, ん",
+          "tg": "を, ん"
+        }
+      },
+      {
+        "ko": "か が · さ ざ · た だ · は ば ぱ",
+        "rom": "ka ga · sa za · ta da · ha ba pa",
+        "tr": {
+          "ru": "゛ и ゜",
+          "en": "the ゛ and ゜ marks",
+          "zh": "゛ 和 ゜",
+          "uz": "゛ va ゜",
+          "tg": "゛ ва ゜"
+        }
+      },
+      {
+        "ko": "にほん · ほん",
+        "rom": "nihon · hon",
+        "tr": {
+          "ru": "три слога и два слога",
+          "en": "three beats and two beats",
+          "zh": "三拍和两拍",
+          "uz": "3 va 2 boʻgʻin",
+          "tg": "3 ва 2 ҳиҷо"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "や__",
+        "options": [
+          "ま",
+          "み",
+          "も"
+        ],
+        "answer": "ま",
+        "why": {
+          "ru": "やま — гора",
+          "en": "やま “mountain”",
+          "zh": "やま“山”",
+          "uz": "やま — togʻ",
+          "tg": "やま — кӯҳ"
+        },
+        "hint": {
+          "ru": "гора · yama",
+          "en": "mountain · yama",
+          "zh": "山 · yama",
+          "uz": "togʻ",
+          "tg": "кӯҳ"
+        }
+      },
+      {
+        "question": "そ__",
+        "options": [
+          "ら",
+          "る",
+          "ろ"
+        ],
+        "answer": "ら",
+        "why": {
+          "ru": "そら — небо",
+          "en": "そら “sky”",
+          "zh": "そら“天空”",
+          "uz": "そら — osmon",
+          "tg": "そら — осмон"
+        },
+        "hint": {
+          "ru": "небо · sora",
+          "en": "sky · sora",
+          "zh": "天空 · sora",
+          "uz": "osmon",
+          "tg": "осмон"
+        }
+      },
+      {
+        "question": "ほ__",
+        "options": [
+          "ん",
+          "の",
+          "ね"
+        ],
+        "answer": "ん",
+        "why": {
+          "ru": "ほん — книга",
+          "en": "ほん “book”",
+          "zh": "ほん“书”",
+          "uz": "ほん — kitob",
+          "tg": "ほん — китоб"
+        },
+        "hint": {
+          "ru": "книга · hon",
+          "en": "book · hon",
+          "zh": "书 · hon",
+          "uz": "kitob",
+          "tg": "китоб"
+        }
+      },
+      {
+        "question": "か__",
+        "options": [
+          "ぎ",
+          "き",
+          "ぐ"
+        ],
+        "answer": "ぎ",
+        "why": {
+          "ru": "かぎ — ключ: き + ゛",
+          "en": "かぎ “key”: き + ゛",
+          "zh": "かぎ“钥匙”：き 加 ゛",
+          "uz": "かぎ — kalit",
+          "tg": "かぎ — калид"
+        },
+        "hint": {
+          "ru": "ключ · kagi",
+          "en": "key · kagi",
+          "zh": "钥匙 · kagi",
+          "uz": "kalit",
+          "tg": "калид"
+        }
+      },
+      {
+        "question": "とも__ち",
+        "options": [
+          "だ",
+          "た",
+          "ば"
+        ],
+        "answer": "だ",
+        "why": {
+          "ru": "ともだち — друг",
+          "en": "ともだち “friend”",
+          "zh": "ともだち“朋友”",
+          "uz": "ともだち — doʻst",
+          "tg": "ともだち — дӯст"
+        },
+        "hint": {
+          "ru": "друг · tomodachi",
+          "en": "friend",
+          "zh": "朋友 · tomodachi",
+          "uz": "doʻst",
+          "tg": "дӯст"
+        }
+      },
+      {
+        "question": "か__ん",
+        "options": [
+          "ば",
+          "は",
+          "ぱ"
+        ],
+        "answer": "ば",
+        "why": {
+          "ru": "かばん — сумка",
+          "en": "かばん “bag”",
+          "zh": "かばん“包”",
+          "uz": "かばん — sumka",
+          "tg": "かばん — ҷузвдон"
+        },
+        "hint": {
+          "ru": "сумка · kaban",
+          "en": "bag · kaban",
+          "zh": "包 · kaban",
+          "uz": "sumka",
+          "tg": "ҷузвдон"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "わたし の かばん",
+      "rom": "watashi no kaban",
+      "tr": {
+        "ru": "моя сумка",
+        "en": "my bag",
+        "zh": "我的包",
+        "uz": "mening sumkam",
+        "tg": "ҷузвдони ман"
+      }
+    },
+    {
+      "ko": "あかい りんご",
+      "rom": "akai ringo",
+      "tr": {
+        "ru": "красное яблоко",
+        "en": "a red apple",
+        "zh": "红苹果",
+        "uz": "qizil olma",
+        "tg": "себи сурх"
+      }
+    },
+    {
+      "ko": "やま と そら",
+      "rom": "yama to sora",
+      "tr": {
+        "ru": "горы и небо",
+        "en": "mountains and sky",
+        "zh": "山和天空",
+        "uz": "togʻ va osmon",
+        "tg": "кӯҳ ва осмон"
+      }
+    },
+    {
+      "ko": "にほん の ごはん",
+      "rom": "nihon no gohan",
+      "tr": {
+        "ru": "японская еда",
+        "en": "Japanese food",
+        "zh": "日本的饭菜",
+        "uz": "yapon taomi",
+        "tg": "хӯроки японӣ"
+      }
+    },
+    {
+      "ko": "ともだち の でんわ",
+      "rom": "tomodachi no denwa",
+      "tr": {
+        "ru": "звонок от друга; телефон друга",
+        "en": "a friend’s phone (call)",
+        "zh": "朋友的电话",
+        "uz": "doʻstning telefoni",
+        "tg": "телефони дӯст"
+      }
+    },
+    {
+      "ko": "ゆき の よる",
+      "rom": "yuki no yoru",
+      "tr": {
+        "ru": "снежная ночь",
+        "en": "a snowy night",
+        "zh": "下雪的夜晚",
+        "uz": "qorli tun",
+        "tg": "шаби барфӣ"
+      }
+    },
+    {
+      "ko": "かぎ は どこ？",
+      "rom": "kagi wa doko?",
+      "tr": {
+        "ru": "Где ключ?",
+        "en": "Where is the key?",
+        "zh": "钥匙在哪里？",
+        "uz": "Kalit qayerda?",
+        "tg": "Калид куҷост?"
+      },
+      "note": {
+        "ru": "は — частица «а что касается…», читается «ва».",
+        "en": "は is a topic particle, read wa.",
+        "zh": "は 是提示主题的助词，读 wa。",
+        "uz": "は — wa",
+        "tg": "は — ва"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "R",
+        "ko": "ごはん も たべる？",
+        "rom": "Gohan mo taberu?",
+        "tr": {
+          "ru": "Рис тоже будешь?",
+          "en": "Will you have rice too?",
+          "zh": "也要米饭吗？",
+          "uz": "Guruch ham yeysanmi?",
+          "tg": "Биринҷ ҳам мехӯрӣ?"
+        },
+        "note": {
+          "ru": "も — «тоже».",
+          "en": "も means “too”.",
+          "zh": "も 表示“也”。",
+          "uz": "も — «ham»",
+          "tg": "も — «ҳам»"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい！ ラーメン と ごはん。",
+        "rom": "Hai! Rāmen to gohan.",
+        "tr": {
+          "ru": "Да! Рамен и рис.",
+          "en": "Yes! Ramen and rice.",
+          "zh": "要！拉面和米饭。",
+          "uz": "Ha! Ramen va guruch.",
+          "tg": "Ҳа! Рамен ва биринҷ."
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "ぎょうざ は？",
+        "rom": "Gyōza wa?",
+        "tr": {
+          "ru": "А гёдза?",
+          "en": "How about gyoza?",
+          "zh": "饺子呢？",
+          "uz": "Gyoza-chi?",
+          "tg": "Гёза чӣ?"
+        },
+        "note": {
+          "ru": "ぎょ — сочетание из урока 0.4.",
+          "en": "ぎょ is a combination from lesson 0.4.",
+          "zh": "ぎょ 是 0.4 课的拗音。",
+          "uz": "ぎょ — 0.4-dars",
+          "tg": "ぎょ — дарси 0.4"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "ぎょうざ？ なに？",
+        "rom": "Gyōza? Nani?",
+        "tr": {
+          "ru": "Гёдза? Что это?",
+          "en": "Gyoza? What’s that?",
+          "zh": "饺子？是什么？",
+          "uz": "Gyoza? Nima u?",
+          "tg": "Гёза? Ин чист?"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "にほん の ぎょうざ。おいしい よ。",
+        "rom": "Nihon no gyōza. Oishii yo.",
+        "tr": {
+          "ru": "Японские пельмешки. Вкусные!",
+          "en": "Japanese dumplings. They’re tasty!",
+          "zh": "日本的煎饺。很好吃哦。",
+          "uz": "Yapon chuchvarasi. Mazali!",
+          "tg": "Тугбораи японӣ. Болаззат!"
+        },
+        "note": {
+          "ru": "よ в конце — «уж поверь».",
+          "en": "よ at the end adds “trust me”.",
+          "zh": "句末的 よ 表示提醒、强调。",
+          "uz": "よ — ishontirish",
+          "tg": "よ — бовар кун"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "じゃあ、ひとつ ください。",
+        "rom": "Jā, hitotsu kudasai.",
+        "tr": {
+          "ru": "Тогда одну порцию, пожалуйста.",
+          "en": "Then one, please.",
+          "zh": "那来一份吧。",
+          "uz": "Unda bittasini bering.",
+          "tg": "Пас, якто диҳед."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "しりとり",
+    "fact": {
+      "ru": "しりとり — словесная игра, в которую в Японии играют все: каждое слово начинается с последнего слога прошлого. りんご → ごりら → らっぱ… Проигрывает тот, чьё слово кончается на ん: со знака ん японские слова почти не начинаются.",
+      "en": "しりとり is a word game everyone in Japan plays: each word starts with the last syllable of the previous one. りんご → ごりら → らっぱ… You lose if your word ends in ん, because almost no Japanese word starts with ん.",
+      "zh": "しりとり（接龙）是日本人人人都玩的文字游戏：每个词以上一个词的最后一个音开头。りんご → ごりら → らっぱ……谁说出以 ん 结尾的词就输，因为几乎没有以 ん 开头的日语词。",
+      "uz": "しりとり — soʻz oʻyini: har soʻz oldingisining oxirgi boʻgʻinidan boshlanadi. ん bilan tugasa — yutqazasiz.",
+      "tg": "しりとり — бозии калимаҳо: ҳар калима аз ҳиҷои охири калимаи пештара сар мешавад. Бо ん тамом шавад — бохтед."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Прочитайте вслух всю таблицу хираганы: あ か さ た な は ま や ら わ ん. Сыграйте в しりとり сами с собой из пяти слов урока.",
+      "en": "Read the whole hiragana chart aloud: あ か さ た な は ま や ら わ ん. Play しりとり with five words from the lesson.",
+      "zh": "大声读整张平假名表：あ か さ た な は ま や ら わ ん。用本课五个词自己玩一次接龙。",
+      "uz": "Jadvalni oʻqing va しりとり oʻynang.",
+      "tg": "Ҷадвалро хонед ва しりとり бозӣ кунед."
+    },
+    "summary": [
+      {
+        "ru": "Читаю всю основную хирагану: 46 знаков",
+        "en": "I can read all 46 basic hiragana",
+        "zh": "会读全部46个基本平假名",
+        "uz": "46 hiraganani oʻqiyman",
+        "tg": "46 ҳираганаро мехонам"
+      },
+      {
+        "ru": "Понимаю ゛ и ゜: が, ざ, だ, ば, ぱ",
+        "en": "I understand ゛ and ゜: が, ざ, だ, ば, ぱ",
+        "zh": "明白 ゛ 和 ゜：が、ざ、だ、ば、ぱ",
+        "uz": "゛ va ゜ ni tushunaman",
+        "tg": "゛ ва ゜-ро мефаҳмам"
+      },
+      {
+        "ru": "Знаю, что ん — отдельный слог, а を читается «о»",
+        "en": "I know ん is a beat of its own and を is read o",
+        "zh": "知道 ん 自成一拍，を 读 o",
+        "uz": "ん va を ni bilaman",
+        "tg": "ん ва を-ро медонам"
+      },
+      {
+        "ru": "Знаю 20 слов: やま, ほん, ともだち, でんわ…",
+        "en": "I know 20 words: やま, ほん, ともだち, でんわ…",
+        "zh": "认识20个词：やま、ほん、ともだち、でんわ……",
+        "uz": "20 soʻzni bilaman",
+        "tg": "20 калимаро медонам"
+      }
+    ]
+  }
+}

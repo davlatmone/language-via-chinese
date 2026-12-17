@@ -28,9 +28,21 @@ export const langInfo = (l: Lang) => LANGS.find((x) => x.code === l)!;
 export const ui = (l: Lang) => UI[l];
 
 /** Строка интерфейса с запасным английским. */
-export const useT = (l: Lang) => (k: string): any => {
+export const useT = (l: Lang, course?: string) => (k: string): any => {
+  // у некурсового ключа может быть вариант для курса: b_t__japanese «Напишите каной» вместо «Напишите хангылем»
+  if (course && course !== 'korean') { const o = UI[l][k + '__' + course] ?? UI.en[k + '__' + course]; if (o !== undefined && o !== '') return o; }
   const v = UI[l][k];
   return v !== undefined && v !== '' ? v : UI.en[k] ?? k;
+};
+
+/** Все строки интерфейса для клиента (урок, повторение): запасной английский + варианты ключей для курса. */
+export const uiFor = (l: Lang, course?: string): Record<string, any> => {
+  const out: Record<string, any> = { ...UI.en, ...Object.fromEntries(Object.entries(UI[l]).filter(([, v]) => v !== '')) };
+  if (course && course !== 'korean') {
+    const suf = '__' + course;
+    for (const k of Object.keys(out)) if (k.endsWith(suf)) out[k.slice(0, -suf.length)] = out[k];
+  }
+  return out;
 };
 
 /** Значение из объекта {ru, en, zh, uz, tg} с запасным английским. */

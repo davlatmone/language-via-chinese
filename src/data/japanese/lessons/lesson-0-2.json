@@ -1,0 +1,1618 @@
+{
+  "id": "ja-lesson-0-2",
+  "slug": "lesson-0-2",
+  "number": 0.2,
+  "status": "ready",
+  "track": "learn",
+  "hz": "たなは",
+  "title": {
+    "ru": "Урок 0.2. Хирагана: た・な・は・ま",
+    "en": "Lesson 0.2. Hiragana: た・な・は・ま",
+    "zh": "第0.2课 · 平假名：た・な・は・ま",
+    "uz": "0.2-dars. Hiragana: た・な・は・ま",
+    "tg": "Дарси 0.2. Ҳирагана: た・な・は・ま"
+  },
+  "subtitle": {
+    "ru": "Ещё четыре ряда хираганы и связка の. 20 знаков, 20 слов, фразы и диалог: Эмили знакомится с Рэном.",
+    "en": "Four more hiragana rows and the link word の. 20 signs, 20 words, phrases and a dialogue: Emily meets Ren.",
+    "zh": "再学四行平假名和连接词 の。20个假名、20个单词、短语和对话：艾米莉认识莲。",
+    "uz": "Yana toʻrt qator hiragana va の. 20 belgi, 20 soʻz.",
+    "tg": "Боз чор қатори ҳирагана ва の. 20 аломат, 20 калима."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "gram": {
+      "ru": "Звуки и знаки: た, な, は, ま",
+      "en": "Sounds and signs: た, な, は, ま",
+      "zh": "发音和假名：た、な、は、ま",
+      "uz": "Tovush va belgilar: た, な, は, ま",
+      "tg": "Садо ва аломатҳо: た, な, は, ま"
+    },
+    "text": {
+      "ru": "Практика чтения",
+      "en": "Reading practice",
+      "zh": "朗读练习",
+      "uz": "Oʻqish mashqi",
+      "tg": "Машқи хондан"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Четыре вопроса по уроку 0.1: гласные и ряды か и さ. Ответьте вслух, потом нажмите.",
+      "en": "Four questions on lesson 0.1: vowels and the か and さ rows. Answer aloud, then tap.",
+      "zh": "四道 0.1 课的题：元音和 か、さ 行。先说出答案，再点击。",
+      "uz": "0.1-dars boʻyicha toʻrt savol.",
+      "tg": "Чор савол аз дарси 0.1."
+    },
+    "gram": {
+      "ru": "Четыре новых ряда: た, な, は, ま. Знаки по два-три, после каждой группы два вопроса.",
+      "en": "Four new rows: た, な, は, ま. Two or three signs at a time, two questions after each group.",
+      "zh": "四个新行：た、な、は、ま。两三个一组，每组后两道小题。",
+      "uz": "Toʻrtta yangi qator: た, な, は, ま.",
+      "tg": "Чор қатори нав: た, な, は, ま."
+    },
+    "words": {
+      "ru": "20 слов из знакомых знаков: животные, тело, природа. Сначала прочитайте сами, потом ▶.",
+      "en": "20 words from signs you know: animals, body, nature. Read first, then ▶.",
+      "zh": "20个用学过的假名组成的词：动物、身体、自然。先读，再点 ▶。",
+      "uz": "Tanish belgilardan 20 soʻz.",
+      "tg": "20 калима аз аломатҳои шинос."
+    },
+    "text": {
+      "ru": "Короткие фразы с の и と. Прочитайте, потом послушайте.",
+      "en": "Short phrases with の and と. Read, then listen.",
+      "zh": "带 の 和 と 的短语。先读，再听。",
+      "uz": "の va と bilan iboralar.",
+      "tg": "Ибораҳо бо の ва と."
+    },
+    "rep": {
+      "ru": "Соберите слово из знаков каны и пройдите короткий тест.",
+      "en": "Build each word from kana and take a short quiz.",
+      "zh": "用假名拼出单词，再做一个小测验。",
+      "uz": "Soʻzni kanadan yigʻing.",
+      "tg": "Калимаро аз кана созед."
+    },
+    "dlg": {
+      "ru": "Эмили знакомится с Рэном и узнаёт, как зовут его кошку.",
+      "en": "Emily introduces herself to Ren and learns his cat’s name.",
+      "zh": "艾米莉和莲互相介绍，还知道了他家猫的名字。",
+      "uz": "Emili Ren bilan tanishadi.",
+      "tg": "Эмилӣ бо Рэн шинос мешавад."
+    },
+    "wrap": {
+      "ru": "Прочитайте все слова вслух, закрыв латиницу. Повторите через 1, 3, 7, 14 и 30 дней.",
+      "en": "Read every word aloud with romaji hidden. Review after 1, 3, 7, 14 and 30 days.",
+      "zh": "遮住罗马字，大声读所有单词。第1、3、7、14、30天复习。",
+      "uz": "Barcha soʻzlarni ovoz chiqarib oʻqing.",
+      "tg": "Ҳамаи калимаҳоро баланд хонед."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "Как читается し?",
+        "en": "How is し read?",
+        "zh": "し 怎么读？",
+        "uz": "し qanday oʻqiladi?",
+        "tg": "し чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "shi",
+        "si",
+        "su"
+      ],
+      "answer": "shi",
+      "why": {
+        "ru": "Ряд さ: さ し す せ そ — sa shi su se so.",
+        "en": "The さ row: sa shi su se so.",
+        "zh": "さ 行：sa shi su se so。",
+        "uz": "sa shi su se so",
+        "tg": "sa shi su se so"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какой знак читается «ka»?",
+        "en": "Which sign reads ka?",
+        "zh": "哪个假名读 ka？",
+        "uz": "Qaysi belgi «ka»?",
+        "tg": "Кадом аломат «ka»?"
+      },
+      "options": [
+        "か",
+        "さ",
+        "き"
+      ],
+      "answer": "か",
+      "why": {
+        "ru": "か ka, き ki, さ sa.",
+        "en": "か ka, き ki, さ sa.",
+        "zh": "か ka、き ki、さ sa。",
+        "uz": "か ka",
+        "tg": "か ka"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Как читается おおきい?",
+        "en": "How do you read おおきい?",
+        "zh": "おおきい 怎么读？",
+        "uz": "おおきい qanday oʻqiladi?",
+        "tg": "おおきい чӣ тавр хонда мешавад?"
+      },
+      "options": [
+        "ookii",
+        "okii",
+        "ookki"
+      ],
+      "answer": "ookii",
+      "why": {
+        "ru": "おお — долгое «о», いい — долгое «и».",
+        "en": "おお is a long o, いい a long i.",
+        "zh": "おお 是长音 o，いい 是长音 i。",
+        "uz": "Choʻziq «o» va «i»",
+        "tg": "«о» ва «и»-и дароз"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "Какое слово значит «станция»?",
+        "en": "Which word means “station”?",
+        "zh": "哪个词是“车站”？",
+        "uz": "Qaysi soʻz «bekat»?",
+        "tg": "Кадом калима «истгоҳ»?"
+      },
+      "options": [
+        "えき",
+        "あさ",
+        "かお"
+      ],
+      "answer": "えき",
+      "why": {
+        "ru": "えき — станция, あさ — утро, かお — лицо.",
+        "en": "えき station, あさ morning, かお face.",
+        "zh": "えき 车站，あさ 早晨，かお 脸。",
+        "uz": "えき — bekat",
+        "tg": "えき — истгоҳ"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "たこ",
+      "rom": "tako",
+      "meaning": {
+        "ru": "осьминог",
+        "en": "octopus",
+        "zh": "章鱼",
+        "uz": "sakkizoyoq",
+        "tg": "ҳаштпо"
+      }
+    },
+    {
+      "ko": "ちかい",
+      "rom": "chikai",
+      "meaning": {
+        "ru": "близкий",
+        "en": "near",
+        "zh": "近的",
+        "uz": "yaqin",
+        "tg": "наздик"
+      }
+    },
+    {
+      "ko": "つくえ",
+      "rom": "tsukue",
+      "meaning": {
+        "ru": "письменный стол",
+        "en": "desk",
+        "zh": "书桌",
+        "uz": "stol",
+        "tg": "миз"
+      }
+    },
+    {
+      "ko": "て",
+      "rom": "te",
+      "meaning": {
+        "ru": "рука",
+        "en": "hand",
+        "zh": "手",
+        "uz": "qoʻl",
+        "tg": "даст"
+      }
+    },
+    {
+      "ko": "ひと",
+      "rom": "hito",
+      "meaning": {
+        "ru": "человек",
+        "en": "person",
+        "zh": "人",
+        "uz": "odam",
+        "tg": "одам"
+      }
+    },
+    {
+      "ko": "なつ",
+      "rom": "natsu",
+      "meaning": {
+        "ru": "лето",
+        "en": "summer",
+        "zh": "夏天",
+        "uz": "yoz",
+        "tg": "тобистон"
+      }
+    },
+    {
+      "ko": "にく",
+      "rom": "niku",
+      "meaning": {
+        "ru": "мясо",
+        "en": "meat",
+        "zh": "肉",
+        "uz": "goʻsht",
+        "tg": "гӯшт"
+      }
+    },
+    {
+      "ko": "いぬ",
+      "rom": "inu",
+      "meaning": {
+        "ru": "собака",
+        "en": "dog",
+        "zh": "狗",
+        "uz": "it",
+        "tg": "саг"
+      }
+    },
+    {
+      "ko": "ねこ",
+      "rom": "neko",
+      "meaning": {
+        "ru": "кошка",
+        "en": "cat",
+        "zh": "猫",
+        "uz": "mushuk",
+        "tg": "гурба"
+      }
+    },
+    {
+      "ko": "なまえ",
+      "rom": "namae",
+      "meaning": {
+        "ru": "имя",
+        "en": "name",
+        "zh": "名字",
+        "uz": "ism",
+        "tg": "ном"
+      }
+    },
+    {
+      "ko": "はな",
+      "rom": "hana",
+      "meaning": {
+        "ru": "цветок; нос",
+        "en": "flower; nose",
+        "zh": "花；鼻子",
+        "uz": "gul; burun",
+        "tg": "гул; бинӣ"
+      },
+      "note": {
+        "ru": "はな «цветок» и はな «нос» различаются высотой тона, но на письме одинаковы.",
+        "en": "“Flower” and “nose” differ in pitch, but are written the same.",
+        "zh": "“花”和“鼻子”音高不同，写法一样。",
+        "uz": "Ohangi bilan farqlanadi",
+        "tg": "Бо оҳанг фарқ мекунанд"
+      }
+    },
+    {
+      "ko": "ふね",
+      "rom": "fune",
+      "meaning": {
+        "ru": "корабль",
+        "en": "ship",
+        "zh": "船",
+        "uz": "kema",
+        "tg": "киштӣ"
+      }
+    },
+    {
+      "ko": "ほし",
+      "rom": "hoshi",
+      "meaning": {
+        "ru": "звезда",
+        "en": "star",
+        "zh": "星星",
+        "uz": "yulduz",
+        "tg": "ситора"
+      }
+    },
+    {
+      "ko": "まち",
+      "rom": "machi",
+      "meaning": {
+        "ru": "город, квартал",
+        "en": "town",
+        "zh": "城镇",
+        "uz": "shahar",
+        "tg": "шаҳр"
+      }
+    },
+    {
+      "ko": "みみ",
+      "rom": "mimi",
+      "meaning": {
+        "ru": "ухо",
+        "en": "ear",
+        "zh": "耳朵",
+        "uz": "quloq",
+        "tg": "гӯш"
+      }
+    },
+    {
+      "ko": "むし",
+      "rom": "mushi",
+      "meaning": {
+        "ru": "насекомое",
+        "en": "insect",
+        "zh": "虫子",
+        "uz": "hasharot",
+        "tg": "ҳашарот"
+      }
+    },
+    {
+      "ko": "め",
+      "rom": "me",
+      "meaning": {
+        "ru": "глаз",
+        "en": "eye",
+        "zh": "眼睛",
+        "uz": "koʻz",
+        "tg": "чашм"
+      }
+    },
+    {
+      "ko": "さかな",
+      "rom": "sakana",
+      "meaning": {
+        "ru": "рыба",
+        "en": "fish",
+        "zh": "鱼",
+        "uz": "baliq",
+        "tg": "моҳӣ"
+      }
+    },
+    {
+      "ko": "あつい",
+      "rom": "atsui",
+      "meaning": {
+        "ru": "жаркий",
+        "en": "hot (weather)",
+        "zh": "热的",
+        "uz": "issiq",
+        "tg": "гарм"
+      }
+    },
+    {
+      "ko": "ちいさい",
+      "rom": "chiisai",
+      "meaning": {
+        "ru": "маленький",
+        "en": "small",
+        "zh": "小的",
+        "uz": "kichik",
+        "tg": "хурд"
+      }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Ряд た: «т» + гласный, но два исключения: ち — «чи», つ — «цу».",
+        "en": "The た row: t + vowel, with two exceptions: ち is chi, つ is tsu.",
+        "zh": "た 行：t 加元音，但有两个例外：ち 读 chi，つ 读 tsu。",
+        "uz": "た qatori: ち — «chi», つ — «tsu»",
+        "tg": "Қатори た: ち — «чи», つ — «цу»"
+      },
+      "items": [
+        {
+          "ch": "た",
+          "rom": "ta",
+          "say": "た",
+          "hint": {
+            "ru": "«та»",
+            "en": "ta",
+            "zh": "ta",
+            "uz": "ta",
+            "tg": "та"
+          },
+          "img": {
+            "ru": "Буква t и маленькая こ рядом: «та-к».",
+            "en": "A t next to a small こ.",
+            "zh": "像 t 旁边加一个小 こ。",
+            "uz": "t va kichik こ",
+            "tg": "t ва こ-и хурд"
+          },
+          "ex": "たこ",
+          "exRom": "tako",
+          "exTr": {
+            "ru": "осьминог",
+            "en": "octopus",
+            "zh": "章鱼",
+            "uz": "sakkizoyoq",
+            "tg": "ҳаштпо"
+          }
+        },
+        {
+          "ch": "ち",
+          "rom": "chi",
+          "say": "ち",
+          "hint": {
+            "ru": "«чи»",
+            "en": "chi",
+            "zh": "chi，像“七”",
+            "uz": "chi",
+            "tg": "чи"
+          },
+          "img": {
+            "ru": "Похоже на цифру 5 наоборот: «чи-сло».",
+            "en": "Looks like a backwards 5.",
+            "zh": "像反过来的数字 5。",
+            "uz": "Teskari 5 raqami",
+            "tg": "Рақами 5-и чаппа"
+          },
+          "ex": "ちかい",
+          "exRom": "chikai",
+          "exTr": {
+            "ru": "близкий",
+            "en": "near",
+            "zh": "近的",
+            "uz": "yaqin",
+            "tg": "наздик"
+          }
+        },
+        {
+          "ch": "つ",
+          "rom": "tsu",
+          "say": "つ",
+          "hint": {
+            "ru": "«цу», «у» без губ",
+            "en": "tsu",
+            "zh": "tsu",
+            "uz": "tsu",
+            "tg": "цу"
+          },
+          "img": {
+            "ru": "Волна цунами: つなみ.",
+            "en": "A wave: tsunami (つなみ).",
+            "zh": "像海啸的浪：つなみ。",
+            "uz": "Toʻlqin: つなみ",
+            "tg": "Мавҷ: つなみ"
+          },
+          "ex": "なつ",
+          "exRom": "natsu",
+          "exTr": {
+            "ru": "лето",
+            "en": "summer",
+            "zh": "夏天",
+            "uz": "yoz",
+            "tg": "тобистон"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "て",
+          "rom": "te",
+          "say": "て",
+          "hint": {
+            "ru": "«тэ»",
+            "en": "te",
+            "zh": "te",
+            "uz": "te",
+            "tg": "те"
+          },
+          "img": {
+            "ru": "Рука, протянутая вперёд: て значит «рука».",
+            "en": "An outstretched hand: て also means “hand”.",
+            "zh": "伸出的手：て 本身就是“手”。",
+            "uz": "Choʻzilgan qoʻl: て — «qoʻl»",
+            "tg": "Дасти дароз: て — «даст»"
+          },
+          "ex": "て",
+          "exRom": "te",
+          "exTr": {
+            "ru": "рука",
+            "en": "hand",
+            "zh": "手",
+            "uz": "qoʻl",
+            "tg": "даст"
+          }
+        },
+        {
+          "ch": "と",
+          "rom": "to",
+          "say": "と",
+          "hint": {
+            "ru": "«то»",
+            "en": "to",
+            "zh": "to",
+            "uz": "to",
+            "tg": "то"
+          },
+          "img": {
+            "ru": "Колючка в пальце: «то-чно больно».",
+            "en": "A thorn stuck in a toe.",
+            "zh": "脚趾上扎了一根刺。",
+            "uz": "Barmoqdagi tikan",
+            "tg": "Хор дар ангушт"
+          },
+          "ex": "ひと",
+          "exRom": "hito",
+          "exTr": {
+            "ru": "человек",
+            "en": "person",
+            "zh": "人",
+            "uz": "odam",
+            "tg": "одам"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд な: «н» + гласный, без сюрпризов.",
+        "en": "The な row: n + vowel, no surprises.",
+        "zh": "な 行：n 加元音，没有例外。",
+        "uz": "な qatori: «n» + unli",
+        "tg": "Қатори な: «н» + садонок"
+      },
+      "items": [
+        {
+          "ch": "な",
+          "rom": "na",
+          "say": "な",
+          "hint": {
+            "ru": "«на»",
+            "en": "na",
+            "zh": "na",
+            "uz": "na",
+            "tg": "на"
+          },
+          "img": {
+            "ru": "Монахиня (nun) с крестом и узелком.",
+            "en": "A nun with a cross and a knot.",
+            "zh": "修女拿着十字和一个结。",
+            "uz": "Xoch va tugun",
+            "tg": "Салиб ва гиреҳ"
+          },
+          "ex": "なつ",
+          "exRom": "natsu",
+          "exTr": {
+            "ru": "лето",
+            "en": "summer",
+            "zh": "夏天",
+            "uz": "yoz",
+            "tg": "тобистон"
+          }
+        },
+        {
+          "ch": "に",
+          "rom": "ni",
+          "say": "に",
+          "hint": {
+            "ru": "«ни»",
+            "en": "ni",
+            "zh": "ni",
+            "uz": "ni",
+            "tg": "ни"
+          },
+          "img": {
+            "ru": "Колено (knee) и две чёрточки рядом.",
+            "en": "A knee next to two lines.",
+            "zh": "一条竖线加两横，像膝盖。",
+            "uz": "Tizza va ikki chiziq",
+            "tg": "Зону ва ду хат"
+          },
+          "ex": "にく",
+          "exRom": "niku",
+          "exTr": {
+            "ru": "мясо",
+            "en": "meat",
+            "zh": "肉",
+            "uz": "goʻsht",
+            "tg": "гӯшт"
+          }
+        },
+        {
+          "ch": "ぬ",
+          "rom": "nu",
+          "say": "ぬ",
+          "hint": {
+            "ru": "«ну»",
+            "en": "nu",
+            "zh": "nu",
+            "uz": "nu",
+            "tg": "ну"
+          },
+          "img": {
+            "ru": "Лапша (noodle) с петлёй на конце.",
+            "en": "A noodle with a loop at the end.",
+            "zh": "一根面条，末尾打个圈。",
+            "uz": "Uchi halqali ugra",
+            "tg": "Угро бо ҳалқа"
+          },
+          "ex": "いぬ",
+          "exRom": "inu",
+          "exTr": {
+            "ru": "собака",
+            "en": "dog",
+            "zh": "狗",
+            "uz": "it",
+            "tg": "саг"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "ね",
+          "rom": "ne",
+          "say": "ね",
+          "hint": {
+            "ru": "«нэ»",
+            "en": "ne",
+            "zh": "ne",
+            "uz": "ne",
+            "tg": "не"
+          },
+          "img": {
+            "ru": "Кошка (ねこ) с хвостом-петлёй.",
+            "en": "A cat (ねこ) with a curled tail.",
+            "zh": "一只卷着尾巴的猫（ねこ）。",
+            "uz": "Dumi halqa mushuk",
+            "tg": "Гурба бо думи ҳалқа"
+          },
+          "ex": "ねこ",
+          "exRom": "neko",
+          "exTr": {
+            "ru": "кошка",
+            "en": "cat",
+            "zh": "猫",
+            "uz": "mushuk",
+            "tg": "гурба"
+          }
+        },
+        {
+          "ch": "の",
+          "rom": "no",
+          "say": "の",
+          "hint": {
+            "ru": "«но»",
+            "en": "no",
+            "zh": "no",
+            "uz": "no",
+            "tg": "но"
+          },
+          "img": {
+            "ru": "Знак «нет»: перечёркнутый круг.",
+            "en": "A no-entry sign: a crossed circle.",
+            "zh": "像禁止标志：一个被划掉的圈。",
+            "uz": "Taqiq belgisi",
+            "tg": "Аломати манъ"
+          },
+          "ex": "もの",
+          "exRom": "mono",
+          "exTr": {
+            "ru": "вещь",
+            "en": "thing",
+            "zh": "东西",
+            "uz": "narsa",
+            "tg": "чиз"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд は: ひ — мягкое «хи», ふ — между «ху» и «фу»: губы почти не смыкаются.",
+        "en": "The は row: ひ is a soft hi; ふ is between hu and fu, lips barely close.",
+        "zh": "は 行：ひ 是轻柔的 hi，ふ 介于 hu 和 fu 之间，嘴唇几乎不合。",
+        "uz": "は qatori: ふ — «hu» va «fu» oraligʻida",
+        "tg": "Қатори は: ふ — байни «ху» ва «фу»"
+      },
+      "items": [
+        {
+          "ch": "は",
+          "rom": "ha",
+          "say": "は",
+          "hint": {
+            "ru": "«ха»",
+            "en": "ha",
+            "zh": "ha",
+            "uz": "ha",
+            "tg": "ха"
+          },
+          "img": {
+            "ru": "Как け, но снизу петля: «ха-ха».",
+            "en": "Like け with a loop below: “ha-ha”.",
+            "zh": "像 け，但下面多个圈：哈哈。",
+            "uz": "け ga oʻxshaydi, pastda halqa",
+            "tg": "Ба け монанд, поён ҳалқа"
+          },
+          "ex": "はな",
+          "exRom": "hana",
+          "exTr": {
+            "ru": "цветок; нос",
+            "en": "flower; nose",
+            "zh": "花；鼻子",
+            "uz": "gul; burun",
+            "tg": "гул; бинӣ"
+          }
+        },
+        {
+          "ch": "ひ",
+          "rom": "hi",
+          "say": "ひ",
+          "hint": {
+            "ru": "мягкое «хи»",
+            "en": "hi",
+            "zh": "hi",
+            "uz": "hi",
+            "tg": "хи"
+          },
+          "img": {
+            "ru": "Улыбка: «хи-хи».",
+            "en": "A smile: “hee-hee”.",
+            "zh": "一张笑脸：嘻嘻。",
+            "uz": "Tabassum",
+            "tg": "Табассум"
+          },
+          "ex": "ひと",
+          "exRom": "hito",
+          "exTr": {
+            "ru": "человек",
+            "en": "person",
+            "zh": "人",
+            "uz": "odam",
+            "tg": "одам"
+          }
+        },
+        {
+          "ch": "ふ",
+          "rom": "fu",
+          "say": "ふ",
+          "hint": {
+            "ru": "между «ху» и «фу»",
+            "en": "between hu and fu",
+            "zh": "介于 hu 和 fu 之间",
+            "uz": "hu/fu",
+            "tg": "ху/фу"
+          },
+          "img": {
+            "ru": "Гора Фудзи с облаками.",
+            "en": "Mount Fuji with clouds.",
+            "zh": "富士山和云。",
+            "uz": "Fuji togʻi",
+            "tg": "Кӯҳи Фуҷӣ"
+          },
+          "ex": "ふね",
+          "exRom": "fune",
+          "exTr": {
+            "ru": "корабль",
+            "en": "ship",
+            "zh": "船",
+            "uz": "kema",
+            "tg": "киштӣ"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "へ",
+          "rom": "he",
+          "say": "へ",
+          "hint": {
+            "ru": "«хэ»",
+            "en": "he",
+            "zh": "he",
+            "uz": "he",
+            "tg": "хе"
+          },
+          "img": {
+            "ru": "Пологий холмик.",
+            "en": "A gentle hill.",
+            "zh": "一座小山坡。",
+            "uz": "Kichik tepalik",
+            "tg": "Теппача"
+          },
+          "ex": "へた",
+          "exRom": "heta",
+          "exTr": {
+            "ru": "неумелый",
+            "en": "bad at",
+            "zh": "不擅长",
+            "uz": "noʻnoq",
+            "tg": "ноҳунар"
+          }
+        },
+        {
+          "ch": "ほ",
+          "rom": "ho",
+          "say": "ほ",
+          "hint": {
+            "ru": "«хо»",
+            "en": "ho",
+            "zh": "ho",
+            "uz": "ho",
+            "tg": "хо"
+          },
+          "img": {
+            "ru": "Как は, но сверху ещё перекладина.",
+            "en": "Like は with an extra bar on top.",
+            "zh": "像 は，上面多一横。",
+            "uz": "は + tepada chiziq",
+            "tg": "は + хат дар боло"
+          },
+          "ex": "ほし",
+          "exRom": "hoshi",
+          "exTr": {
+            "ru": "звезда",
+            "en": "star",
+            "zh": "星星",
+            "uz": "yulduz",
+            "tg": "ситора"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Ряд ま: «м» + гласный.",
+        "en": "The ま row: m + vowel.",
+        "zh": "ま 行：m 加元音。",
+        "uz": "ま qatori: «m» + unli",
+        "tg": "Қатори ま: «м» + садонок"
+      },
+      "items": [
+        {
+          "ch": "ま",
+          "rom": "ma",
+          "say": "ま",
+          "hint": {
+            "ru": "«ма»",
+            "en": "ma",
+            "zh": "ma",
+            "uz": "ma",
+            "tg": "ма"
+          },
+          "img": {
+            "ru": "Мама держит ребёнка за руку.",
+            "en": "Mama holding a child’s hand.",
+            "zh": "妈妈牵着孩子的手。",
+            "uz": "Ona bolani yetaklagan",
+            "tg": "Модар кӯдакро бурда истодааст"
+          },
+          "ex": "まち",
+          "exRom": "machi",
+          "exTr": {
+            "ru": "город, квартал",
+            "en": "town",
+            "zh": "城镇",
+            "uz": "shahar",
+            "tg": "шаҳр"
+          }
+        },
+        {
+          "ch": "み",
+          "rom": "mi",
+          "say": "み",
+          "hint": {
+            "ru": "«ми»",
+            "en": "mi",
+            "zh": "mi",
+            "uz": "mi",
+            "tg": "ми"
+          },
+          "img": {
+            "ru": "Цифра 21 из трёх линий.",
+            "en": "Looks like the number 21.",
+            "zh": "像数字 21。",
+            "uz": "21 raqami",
+            "tg": "Рақами 21"
+          },
+          "ex": "みみ",
+          "exRom": "mimi",
+          "exTr": {
+            "ru": "ухо",
+            "en": "ear",
+            "zh": "耳朵",
+            "uz": "quloq",
+            "tg": "гӯш"
+          }
+        },
+        {
+          "ch": "む",
+          "rom": "mu",
+          "say": "む",
+          "hint": {
+            "ru": "«му»",
+            "en": "mu",
+            "zh": "mu",
+            "uz": "mu",
+            "tg": "му"
+          },
+          "img": {
+            "ru": "Корова говорит «му» и машет хвостом.",
+            "en": "A cow saying “moo”.",
+            "zh": "一头牛在“哞”叫。",
+            "uz": "Sigir «mu» deydi",
+            "tg": "Гов «му» мегӯяд"
+          },
+          "ex": "むし",
+          "exRom": "mushi",
+          "exTr": {
+            "ru": "насекомое",
+            "en": "insect",
+            "zh": "虫子",
+            "uz": "hasharot",
+            "tg": "ҳашарот"
+          }
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "ch": "め",
+          "rom": "me",
+          "say": "め",
+          "hint": {
+            "ru": "«мэ»",
+            "en": "me",
+            "zh": "me",
+            "uz": "me",
+            "tg": "ме"
+          },
+          "img": {
+            "ru": "Глаз (め), а не ぬ: петли нет.",
+            "en": "An eye (め); unlike ぬ, no loop.",
+            "zh": "眼睛（め），和 ぬ 不同，没有圈。",
+            "uz": "Koʻz (め); ぬ dan farqi — halqa yoʻq",
+            "tg": "Чашм (め); ҳалқа надорад"
+          },
+          "ex": "め",
+          "exRom": "me",
+          "exTr": {
+            "ru": "глаз",
+            "en": "eye",
+            "zh": "眼睛",
+            "uz": "koʻz",
+            "tg": "чашм"
+          }
+        },
+        {
+          "ch": "も",
+          "rom": "mo",
+          "say": "も",
+          "hint": {
+            "ru": "«мо»",
+            "en": "mo",
+            "zh": "mo",
+            "uz": "mo",
+            "tg": "мо"
+          },
+          "img": {
+            "ru": "Крючок с двумя наживками: «мо-ре рыбы».",
+            "en": "A hook with two baits: “more fish”.",
+            "zh": "一个鱼钩上两条饵。",
+            "uz": "Ikki xoʻrakli qarmoq",
+            "tg": "Қалмоқ бо ду хӯрок"
+          },
+          "ex": "もの",
+          "exRom": "mono",
+          "exTr": {
+            "ru": "вещь",
+            "en": "thing",
+            "zh": "东西",
+            "uz": "narsa",
+            "tg": "чиз"
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "Ряды た и な: ち и つ",
+          "en": "The た and な rows: ち and つ",
+          "zh": "た 行和 な 行：ち 与 つ",
+          "uz": "た va な qatorlari",
+          "tg": "Қаторҳои た ва な"
+        },
+        "body": {
+          "ru": "た ち つ て と читаются «та <b>чи цу</b> тэ то». Слогов «ти» и «ту» в японском нет: вместо них ち и つ. つ — быстрое «цу», «у» почти не слышно: なつ ≈ «нацу». な に ぬ ね の — обычные «на ни ну нэ но». Не путайте ぬ (с петлёй) и め (без петли), ね (с петлёй) и れ (будет в 0.3).",
+          "en": "た ち つ て と are ta <b>chi tsu</b> te to. Japanese has no “ti” or “tu”: ち and つ take their place. つ is a quick tsu with a barely heard u. な に ぬ ね の are plain na ni nu ne no. Don’t mix up ぬ (loop) and め (no loop).",
+          "zh": "た ち つ て と 读 ta <b>chi tsu</b> te to。日语没有 ti、tu，由 ち、つ 代替。つ 是短促的 tsu，u 几乎听不见。な に ぬ ね の 读 na ni nu ne no。注意 ぬ（有圈）和 め（没圈）。",
+          "uz": "た ち つ て と — ta <b>chi tsu</b> te to. な に ぬ ね の — na ni nu ne no. ぬ (halqa) va め (halqasiz) ni adashtirmang.",
+          "tg": "た ち つ て と — та <b>чи цу</b> тэ то. な に ぬ ね の — на ни ну нэ но. ぬ (ҳалқа) ва め-ро омехта накунед."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Ряды は и ま: мягкое ふ",
+          "en": "The は and ま rows: soft ふ",
+          "zh": "は 行和 ま 行：轻柔的 ふ",
+          "uz": "は va ま qatorlari",
+          "tg": "Қаторҳои は ва ま"
+        },
+        "body": {
+          "ru": "は ひ ふ へ ほ — «ха хи <b>фу</b> хэ хо». ふ произносится без зубов: просто выдохните через почти сомкнутые губы, как задуваете свечу. ひ — мягкое, почти «хь». ま み む め も — «ма ми му мэ мо». Подсказка: は и ほ отличаются одной верхней чертой.",
+          "en": "は ひ ふ へ ほ are ha hi <b>fu</b> he ho. ふ uses no teeth: just blow through nearly closed lips, as if blowing out a candle. ま み む め も are ma mi mu me mo. Tip: は and ほ differ by one top stroke.",
+          "zh": "は ひ ふ へ ほ 读 ha hi <b>fu</b> he ho。ふ 不用牙齿：双唇几乎合拢，轻轻吹气，像吹蜡烛。ま み む め も 读 ma mi mu me mo。提示：は 和 ほ 只差上面一横。",
+          "uz": "は ひ ふ へ ほ — ha hi <b>fu</b> he ho. ふ — tishsiz, lablar orqali puflang. ま み む め も — ma mi mu me mo.",
+          "tg": "は ひ ふ へ ほ — ха хи <b>фу</b> хе хо. ふ — бе дандон, аз лабҳо пуф кунед. ま み む め も — ма ми му ме мо."
+        },
+        "rules": [],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "Связка の: «чей, какой»",
+          "en": "The link の: “of”",
+          "zh": "连接词 の",
+          "uz": "Bogʻlovchi の",
+          "tg": "Пайвандаки の"
+        },
+        "body": {
+          "ru": "Маленькое слово <b>の</b> связывает два существительных: первое описывает второе. ねこ の なまえ — «имя кошки», なつ の あさ — «летнее утро». Порядок как в «кошкино имя»: сначала «чей», потом «что».",
+          "en": "The little word <b>の</b> links two nouns; the first describes the second. ねこ の なまえ = “the cat’s name”, なつ の あさ = “a summer morning”. Order: “whose” first, then “what”.",
+          "zh": "小词 <b>の</b> 连接两个名词，前面的修饰后面的。ねこ の なまえ =“猫的名字”，なつ の あさ =“夏天的早晨”。顺序和中文的“的”一样。",
+          "uz": "<b>の</b> ikki otni bogʻlaydi: ねこ の なまえ — «mushukning ismi».",
+          "tg": "<b>の</b> ду исмро мепайвандад: ねこ の なまえ — «номи гурба»."
+        },
+        "rules": [],
+        "compare": []
+      }
+    ],
+    "rules": {},
+    "compare": {},
+    "examples": [
+      {
+        "ko": "た ち つ て と",
+        "rom": "ta chi tsu te to",
+        "tr": {
+          "ru": "ряд た: ち, つ",
+          "en": "the た row: ち, つ",
+          "zh": "た 行：ち、つ",
+          "uz": "た qatori",
+          "tg": "қатори た"
+        }
+      },
+      {
+        "ko": "な に ぬ ね の",
+        "rom": "na ni nu ne no",
+        "tr": {
+          "ru": "ряд な",
+          "en": "the な row",
+          "zh": "な 行",
+          "uz": "な qatori",
+          "tg": "қатори な"
+        }
+      },
+      {
+        "ko": "は ひ ふ へ ほ",
+        "rom": "ha hi fu he ho",
+        "tr": {
+          "ru": "ряд は: ふ = fu",
+          "en": "the は row: ふ = fu",
+          "zh": "は 行：ふ 读 fu",
+          "uz": "は qatori",
+          "tg": "қатори は"
+        }
+      },
+      {
+        "ko": "ま み む め も",
+        "rom": "ma mi mu me mo",
+        "tr": {
+          "ru": "ряд ま",
+          "en": "the ま row",
+          "zh": "ま 行",
+          "uz": "ま qatori",
+          "tg": "қатори ま"
+        }
+      },
+      {
+        "ko": "ねこ の なまえ",
+        "rom": "neko no namae",
+        "tr": {
+          "ru": "имя кошки",
+          "en": "the cat’s name",
+          "zh": "猫的名字",
+          "uz": "mushukning ismi",
+          "tg": "номи гурба"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "ね__",
+        "options": [
+          "こ",
+          "き",
+          "た"
+        ],
+        "answer": "こ",
+        "why": {
+          "ru": "ねこ — кошка",
+          "en": "ねこ “cat”",
+          "zh": "ねこ“猫”",
+          "uz": "ねこ — mushuk",
+          "tg": "ねこ — гурба"
+        },
+        "hint": {
+          "ru": "кошка · neko",
+          "en": "cat · neko",
+          "zh": "猫 · neko",
+          "uz": "mushuk",
+          "tg": "гурба"
+        }
+      },
+      {
+        "question": "い__",
+        "options": [
+          "ぬ",
+          "め",
+          "ね"
+        ],
+        "answer": "ぬ",
+        "why": {
+          "ru": "いぬ — собака; у ぬ есть петля",
+          "en": "いぬ “dog”; ぬ has a loop",
+          "zh": "いぬ“狗”，ぬ 有圈",
+          "uz": "いぬ — it",
+          "tg": "いぬ — саг"
+        },
+        "hint": {
+          "ru": "собака · inu",
+          "en": "dog · inu",
+          "zh": "狗 · inu",
+          "uz": "it · inu",
+          "tg": "саг · inu"
+        }
+      },
+      {
+        "question": "な__",
+        "options": [
+          "つ",
+          "ち",
+          "と"
+        ],
+        "answer": "つ",
+        "why": {
+          "ru": "なつ — лето",
+          "en": "なつ “summer”",
+          "zh": "なつ“夏天”",
+          "uz": "なつ — yoz",
+          "tg": "なつ — тобистон"
+        },
+        "hint": {
+          "ru": "лето · natsu",
+          "en": "summer · natsu",
+          "zh": "夏天 · natsu",
+          "uz": "yoz",
+          "tg": "тобистон"
+        }
+      },
+      {
+        "question": "__ね",
+        "options": [
+          "ふ",
+          "へ",
+          "ほ"
+        ],
+        "answer": "ふ",
+        "why": {
+          "ru": "ふね — корабль",
+          "en": "ふね “ship”",
+          "zh": "ふね“船”",
+          "uz": "ふね — kema",
+          "tg": "ふね — киштӣ"
+        },
+        "hint": {
+          "ru": "корабль · fune",
+          "en": "ship · fune",
+          "zh": "船 · fune",
+          "uz": "kema",
+          "tg": "киштӣ"
+        }
+      },
+      {
+        "question": "ま__",
+        "options": [
+          "ち",
+          "つ",
+          "て"
+        ],
+        "answer": "ち",
+        "why": {
+          "ru": "まち — город",
+          "en": "まち “town”",
+          "zh": "まち“城镇”",
+          "uz": "まち — shahar",
+          "tg": "まち — шаҳр"
+        },
+        "hint": {
+          "ru": "город · machi",
+          "en": "town · machi",
+          "zh": "城镇 · machi",
+          "uz": "shahar",
+          "tg": "шаҳр"
+        }
+      },
+      {
+        "question": "ほ__",
+        "options": [
+          "し",
+          "さ",
+          "す"
+        ],
+        "answer": "し",
+        "why": {
+          "ru": "ほし — звезда",
+          "en": "ほし “star”",
+          "zh": "ほし“星星”",
+          "uz": "ほし — yulduz",
+          "tg": "ほし — ситора"
+        },
+        "hint": {
+          "ru": "звезда · hoshi",
+          "en": "star · hoshi",
+          "zh": "星星 · hoshi",
+          "uz": "yulduz",
+          "tg": "ситора"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "ちいさい ねこ",
+      "rom": "chiisai neko",
+      "tr": {
+        "ru": "маленькая кошка",
+        "en": "a small cat",
+        "zh": "小猫",
+        "uz": "kichik mushuk",
+        "tg": "гурбаи хурд"
+      }
+    },
+    {
+      "ko": "おおきい いぬ",
+      "rom": "ookii inu",
+      "tr": {
+        "ru": "большая собака",
+        "en": "a big dog",
+        "zh": "大狗",
+        "uz": "katta it",
+        "tg": "саги калон"
+      }
+    },
+    {
+      "ko": "あつい なつ",
+      "rom": "atsui natsu",
+      "tr": {
+        "ru": "жаркое лето",
+        "en": "a hot summer",
+        "zh": "炎热的夏天",
+        "uz": "issiq yoz",
+        "tg": "тобистони гарм"
+      }
+    },
+    {
+      "ko": "はな と ほし",
+      "rom": "hana to hoshi",
+      "tr": {
+        "ru": "цветы и звёзды",
+        "en": "flowers and stars",
+        "zh": "花和星星",
+        "uz": "gul va yulduz",
+        "tg": "гул ва ситора"
+      },
+      "note": {
+        "ru": "と — «и» между словами.",
+        "en": "と means “and” between nouns.",
+        "zh": "と 表示“和”。",
+        "uz": "と — «va»",
+        "tg": "と — «ва»"
+      }
+    },
+    {
+      "ko": "ねこ の なまえ",
+      "rom": "neko no namae",
+      "tr": {
+        "ru": "имя кошки",
+        "en": "the cat’s name",
+        "zh": "猫的名字",
+        "uz": "mushukning ismi",
+        "tg": "номи гурба"
+      }
+    },
+    {
+      "ko": "まち の さかな",
+      "rom": "machi no sakana",
+      "tr": {
+        "ru": "рыба из нашего квартала",
+        "en": "fish from the town",
+        "zh": "镇上的鱼",
+        "uz": "shahar baligʻi",
+        "tg": "моҳии шаҳр"
+      }
+    },
+    {
+      "ko": "みみ と め と て",
+      "rom": "mimi to me to te",
+      "tr": {
+        "ru": "уши, глаза и руки",
+        "en": "ears, eyes and hands",
+        "zh": "耳朵、眼睛和手",
+        "uz": "quloq, koʻz va qoʻl",
+        "tg": "гӯш, чашм ва даст"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "R": {
+        "ko": "れん",
+        "name": {
+          "ru": "Рэн",
+          "en": "Ren",
+          "zh": "莲",
+          "uz": "Ren",
+          "tg": "Рэн"
+        }
+      },
+      "E": {
+        "ko": "エミリー",
+        "name": {
+          "ru": "Эмили",
+          "en": "Emily",
+          "zh": "艾米莉",
+          "uz": "Emili",
+          "tg": "Эмилӣ"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "E",
+        "ko": "おなまえ は？",
+        "rom": "Onamae wa?",
+        "tr": {
+          "ru": "Как вас зовут?",
+          "en": "What’s your name?",
+          "zh": "您叫什么名字？",
+          "uz": "Ismingiz nima?",
+          "tg": "Номатон чист?"
+        },
+        "note": {
+          "ru": "は здесь — частица, читается «ва».",
+          "en": "は here is a particle, read wa.",
+          "zh": "这里的 は 是助词，读 wa。",
+          "uz": "は — «wa»",
+          "tg": "は — «ва»"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "やまだ れん です。",
+        "rom": "Yamada Ren desu.",
+        "tr": {
+          "ru": "Ямада Рэн.",
+          "en": "I’m Ren Yamada.",
+          "zh": "我叫山田莲。",
+          "uz": "Yamada Ren.",
+          "tg": "Ямада Рэн."
+        },
+        "note": {
+          "ru": "Знаки や, ら, れ, ん, だ и катакану выучим в уроках 0.3–0.6. Пока слушайте.",
+          "en": "や, ら, れ, ん, だ and katakana come in lessons 0.3–0.6. Just listen for now.",
+          "zh": "や、ら、れ、ん、だ 和片假名在 0.3–0.6 课学，现在先听。",
+          "uz": "Yangi belgilar 0.3–0.6-darslarda",
+          "tg": "Аломатҳои нав дар дарсҳои 0.3–0.6"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "れんさん！ わたし は エミリー です。",
+        "rom": "Ren-san! Watashi wa Emirī desu.",
+        "tr": {
+          "ru": "Рэн-сан! А я Эмили.",
+          "en": "Ren-san! I’m Emily.",
+          "zh": "莲先生！我是艾米莉。",
+          "uz": "Ren-san! Men Emiliman.",
+          "tg": "Рэн-сан! Ман Эмилӣ."
+        },
+        "note": {
+          "ru": "さん — вежливое «господин / госпожа» после имени.",
+          "en": "さん is a polite title after a name.",
+          "zh": "さん 是放在名字后的敬称。",
+          "uz": "さん — hurmat qoʻshimchasi",
+          "tg": "さん — унвони эҳтиром"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "エミリーさん、ねこ、すき？",
+        "rom": "Emirī-san, neko, suki?",
+        "tr": {
+          "ru": "Эмили, любишь кошек?",
+          "en": "Emily, do you like cats?",
+          "zh": "艾米莉，喜欢猫吗？",
+          "uz": "Emili, mushukni yaxshi koʻrasizmi?",
+          "tg": "Эмилӣ, гурбаро дӯст медорӣ?"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "はい、ねこ、だいすき！",
+        "rom": "Hai, neko, daisuki!",
+        "tr": {
+          "ru": "Да, очень люблю!",
+          "en": "Yes, I love cats!",
+          "zh": "是的，最喜欢猫了！",
+          "uz": "Ha, juda yaxshi koʻraman!",
+          "tg": "Ҳа, бисёр дӯст медорам!"
+        }
+      },
+      {
+        "speaker": "R",
+        "ko": "うち の ねこ の なまえ は「すし」。",
+        "rom": "Uchi no neko no namae wa “Sushi”.",
+        "tr": {
+          "ru": "Нашу кошку зовут «Суши».",
+          "en": "Our cat’s name is “Sushi”.",
+          "zh": "我家猫的名字叫“寿司”。",
+          "uz": "Mushugimizning ismi «Sushi».",
+          "tg": "Номи гурбаи мо «Суши»."
+        },
+        "note": {
+          "ru": "の дважды: «кошка нашего дома» → «имя кошки».",
+          "en": "の twice: “our home’s cat” → “the cat’s name”.",
+          "zh": "两个 の：我家的猫→猫的名字。",
+          "uz": "の ikki marta",
+          "tg": "の ду маротиба"
+        }
+      },
+      {
+        "speaker": "E",
+        "ko": "すし？ かわいい！",
+        "rom": "Sushi? Kawaii!",
+        "tr": {
+          "ru": "Суши? Как мило!",
+          "en": "Sushi? So cute!",
+          "zh": "寿司？好可爱！",
+          "uz": "Sushi? Juda yoqimli!",
+          "tg": "Суши? Чӣ зебо!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "まねきねこ",
+    "fact": {
+      "ru": "まねきねこ — «манящая кошка» с поднятой лапой — стоит у входа почти в каждом японском магазинчике и кафе. Поднятая левая лапа зовёт гостей, правая — деньги. Есть такая и у Рэна в раменной.",
+      "en": "まねきねこ, the “beckoning cat” with a raised paw, sits at the door of almost every small shop in Japan. A raised left paw invites customers, the right one money. Ren has one in his ramen shop too.",
+      "zh": "まねきねこ（招财猫）几乎摆在每家日本小店门口。举左爪招客，举右爪招财。莲的拉面店里也有一只。",
+      "uz": "まねきねこ — panjasini koʻtargan mushuk, doʻkonlarga mijoz chaqiradi.",
+      "tg": "まねきねこ — гурбаи панҷа бардошта, ба мағоза муштарӣ даъват мекунад."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Прочитайте вслух все 20 слов, закрыв латиницу. Составьте три фразы с の: «имя собаки», «летнее утро», «рыба квартала».",
+      "en": "Read all 20 words aloud with romaji hidden. Make three phrases with の: “the dog’s name”, “a summer morning”, “town fish”.",
+      "zh": "遮住罗马字读出20个词。用 の 组三个短语：“狗的名字”“夏天的早晨”“镇上的鱼”。",
+      "uz": "20 soʻzni oʻqing. の bilan uchta ibora tuzing.",
+      "tg": "20 калимаро хонед. Бо の се ибора созед."
+    },
+    "summary": [
+      {
+        "ru": "Читаю ряды た и な; знаю, что ち = chi, つ = tsu",
+        "en": "I can read the た and な rows; ち = chi, つ = tsu",
+        "zh": "会读 た 行和 な 行，知道 ち 读 chi、つ 读 tsu",
+        "uz": "た va な qatorlarini oʻqiyman",
+        "tg": "Қаторҳои た ва な-ро мехонам"
+      },
+      {
+        "ru": "Читаю ряды は и ま; ふ — мягкое fu",
+        "en": "I can read the は and ま rows; ふ is a soft fu",
+        "zh": "会读 は 行和 ま 行，ふ 是轻柔的 fu",
+        "uz": "は va ま qatorlarini oʻqiyman",
+        "tg": "Қаторҳои は ва ま-ро мехонам"
+      },
+      {
+        "ru": "Связываю два слова через の",
+        "en": "I can link two nouns with の",
+        "zh": "会用 の 连接两个名词",
+        "uz": "の bilan bogʻlayman",
+        "tg": "Бо の мепайвандам"
+      },
+      {
+        "ru": "Знаю 20 слов: ねこ, いぬ, なまえ, はな…",
+        "en": "I know 20 words: ねこ, いぬ, なまえ, はな…",
+        "zh": "认识20个词：ねこ、いぬ、なまえ、はな……",
+        "uz": "20 soʻzni bilaman",
+        "tg": "20 калимаро медонам"
+      }
+    ]
+  }
+}

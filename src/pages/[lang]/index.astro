@@ -11,8 +11,8 @@ export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
 const t = useT(lang);
 const l1 = firstViaLesson;
-const VIA = 'via-chinese/korean';
-const LEARN = 'learn/korean';
+const VIA = (id: string) => `via-chinese/${id}`;
+const LEARN = (id: string) => `learn/${id}`;
 const cur = langInfo(lang);
 // заголовок: слово между * выделяется акцентным цветом
 const heroH = String(t('hero_h')).split('*');
@@ -41,7 +41,7 @@ const principles = [
         <p>{t('s_hero_p')}</p>
         <div class="hbtns">
           <a class="btn" href="#learn">{t('cta_learn')} →</a>
-          <a class="btn sec" href={href(lang, VIA)}>✨ {t('via_t')}</a>
+          <a class="btn sec" href={href(lang, VIA('korean'))}>✨ {t('via_t')}</a>
         </div>
         <div class="slang">
           <span>{t('site_lang')}</span>
@@ -73,12 +73,13 @@ const principles = [
           <span class={'tglyph' + (tg.latin ? ' latin' : '')} aria-hidden="true">{tg.glyph}</span>
           <span class="tnative" lang={tg.id === 'korean' ? 'ko' : tg.id === 'vietnamese' ? 'vi' : tg.id === 'japanese' ? 'ja' : 'zh'}>{tg.native}</span>
           <h3>{t(tg.key)}</h3>
-          {tg.status === 'ready' && <span class="tmeta">{t('c_ko_p')}</span>}
+          {tg.status === 'ready' && tg.meta && <span class="tmeta">{t(tg.meta)}</span>}
           <div class="tcta">
             {tg.status === 'ready' ? (
               <>
-                <a class="btn" href={href(lang, LEARN)}>{t('course_start')} →</a>
-                {tg.via && <a class="btn txt sm" href={href(lang, VIA)}>{t('via_fast')} ✨</a>}
+                <a class="btn" href={href(lang, LEARN(tg.id))}>{t('course_start')} →</a>
+                {tg.via && !tg.viaSoon && <a class="btn txt sm" href={href(lang, VIA(tg.id))}>{t('via_fast')} ✨</a>}
+                {tg.via && tg.viaSoon && <span class="tnote">✨ {t('via_soon_s')}</span>}
               </>
             ) : (
               <>
@@ -99,7 +100,7 @@ const principles = [
         <h2>{t('via_h')}</h2>
         <p>{t('via_p')}</p>
         <div class="btns">
-          <a class="btn" href={href(lang, VIA)}>{t('via_cta')} →</a>
+          <a class="btn" href={href(lang, VIA('korean'))}>{t('via_cta')} →</a>
         </div>
         <small class="via-soon">{t('via_soon')}</small>
       </div>
@@ -135,7 +136,7 @@ const principles = [
       </div>
     </div>
     <p class="my-empty" data-my="empty">{t('my_empty')}</p>
-    <div class="btns"><a class="btn" href={href(lang, VIA + '/' + l1.slug)}>{t('my_go')} →</a><a class="btn sec" href={href(lang, 'progress')}>{t('pg_all')} →</a></div>
+    <div class="btns"><a class="btn" href={href(lang, VIA('korean') + '/' + l1.slug)}>{t('my_go')} →</a><a class="btn sec" href={href(lang, 'progress')}>{t('pg_all')} →</a></div>
   </div></section>
 
   <Ad lang={lang} slot="" />

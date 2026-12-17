@@ -3,7 +3,7 @@
 // мини-текст, сквозной диалог, итоговый тест с разбором ошибок, самопроверка и лист для печати.
 import LessonShell from '../components/LessonShell.astro';
 import Step from '../components/Step.astro';
-import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { useT, ui, uiFor, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
 import { getCourse, totalMinutes, type Review, type CourseId } from '../lib/data';
 import { avatar } from '../lib/art';
@@ -16,7 +16,7 @@ const tag = C.lang.tag;
 const via = mode === 'via';
 const base = C.base(mode);
 const canonicalPath = `${course === 'korean' ? C.base('via') : base}/${r.slug}`;
-const t = useT(lang);
+const t = useT(lang, course);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(r.blocks.map((b) => [b.id, b]));
 const bTitle = (id: string) => (r.blockTitles?.[id] ? A(r.blockTitles[id]) : t('b_' + id));
@@ -36,7 +36,7 @@ const nx = ready[ready.findIndex((x) => x.lesson === r.slug) + 1];
 const nextUrl = nx ? href(lang, base + '/' + nx.lesson) : undefined;
 const payload = {
   lang, locale: langInfo(lang).locale, learn: !via, id: r.id, title: pageTitle,
-  ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
+  ui: uiFor(lang, course),
   blocks: r.blocks, words, lessons: r.lessons.map((l) => ({ n: l.number, url: lessonUrl(l.number) })),
   test: r.test.map((q) => ({ prompt: A(q.prompt), ko: q.ko, options: q.optionsL ? q.optionsL.map((o) => A(o)) : q.options, why: A(q.why), lesson: q.lesson })),
   self: r.selfcheck.length,
@@ -122,7 +122,7 @@ const payload = {
       </div>
       <p class="sub" id="roleh" hidden style="color:var(--mute)">{t('role_h')}</p>
       <div class="sents" id="dlgl">{r.dialogue.lines.map((x: any) => (
-        <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker}>
+        <div class={'sn' + (x.speaker === 'W' || x.speaker === 'E' ? ' r' : '')} data-k={x.ko} data-s={x.speaker}>
           <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
           <div><div class="kl" lang={tag} data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />

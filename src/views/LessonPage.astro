@@ -2,7 +2,7 @@
 import LessonShell from '../components/LessonShell.astro';
 import Step from '../components/Step.astro';
 import ShareStudio from '../components/ShareStudio.astro';
-import { useT, ui, loc, href, langInfo, type Lang } from '../lib/i18n';
+import { useT, ui, uiFor, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
 import { getCourse, totalMinutes, type Lesson, type CourseId } from '../lib/data';
 import { avatar } from '../lib/art';
@@ -24,7 +24,7 @@ const lesson: Lesson = via ? Astro.props.lesson : {
 const base = C.base(mode);
 // у корейского основной адрес урока — «через китайский», у остальных курсов — обычный курс
 const canonicalPath = `${course === 'korean' ? C.base('via') : base}/${lesson.slug}`;
-const t = useT(lang);
+const t = useT(lang, course);
 const A = (o: any) => loc(o, lang);
 const B = Object.fromEntries(lesson.blocks.map((b) => [b.id, b]));
 // программа курса в этом режиме: следующий урок и номер прошлого (у блока 0 номера 0.1–0.6)
@@ -42,7 +42,7 @@ const sp = lesson.dialogue.speakers;
 const pageTitle = A(lesson.title);
 // данные для интерактивных упражнений (клиентский скрипт)
 const payload = {
-  lang, locale: langInfo(lang).locale, ui: { ...en, ...Object.fromEntries(Object.entries(ui(lang)).filter(([, v]) => v !== '')) },
+  lang, locale: langInfo(lang).locale, ui: uiFor(lang, course),
   lesson, title: pageTitle, learn: !via,
 };
 const rv: any[] = (lesson as any).review || [];
@@ -160,7 +160,7 @@ const nextUrl = next ? href(lang, base + '/' + next.lesson) : undefined;
       </div>
       <p class="sub" id="roleh" hidden style="color:var(--mute)">{t('role_h')}</p>
       <div class="sents" id="dlgl">{lesson.dialogue.lines.map((x: any, i: number) => (
-        <div class={'sn' + (x.speaker === 'W' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
+        <div class={'sn' + (x.speaker === 'W' || x.speaker === 'E' ? ' r' : '')} data-k={x.ko} data-s={x.speaker} data-i={i}>
           <div class="who"><Fragment set:html={avatar(x.speaker)} /><span>{A(sp[x.speaker].name)}</span></div>
           <div><div class="kl" lang={tag} data-act="reveal">{x.ko}</div>{via && x.hanja && <div class="hl" set:html={x.hanja} />}<div class="rl">{x.rom}</div><div class="tl">{A(x.tr)}</div>{x.note && <div class="nt">{A(x.note)}</div>}</div>
           <button class="say" data-act="say" data-t={x.ko} aria-label={x.ko} set:html={SPK} />
