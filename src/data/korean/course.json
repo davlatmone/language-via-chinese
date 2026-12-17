@@ -276,7 +276,7 @@
     {
       "number": 13,
       "hz": "약속",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Договариваемся о встрече",
         "en": "Making plans",
@@ -291,7 +291,7 @@
     {
       "number": 14,
       "hz": "전화",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Звонки и сообщения",
         "en": "Calls and messages",
@@ -306,7 +306,7 @@
     {
       "number": 15,
       "hz": "집",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Дом и комната",
         "en": "Home and my room",
@@ -321,7 +321,7 @@
     {
       "number": 16,
       "hz": "옷",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Внешность и одежда",
         "en": "Looks and clothes",
@@ -336,7 +336,7 @@
     {
       "number": 17,
       "hz": "비교",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Друзья и сравнение",
         "en": "Friends and comparisons",
@@ -351,7 +351,7 @@
     {
       "number": 18,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Выжимка блока 3",
         "en": "Unit 3 review",
