@@ -1,0 +1,1394 @@
+{
+  "id": "lesson-25",
+  "slug": "lesson-25",
+  "number": 25,
+  "status": "ready",
+  "track": "learn",
+  "hz": "습니다",
+  "title": {
+    "ru": "Урок 25. Официальный стиль",
+    "en": "Lesson 25. Formal speech",
+    "zh": "第25课 · 正式语体",
+    "uz": "25-dars. Rasmiy uslub",
+    "tg": "Дарси 25. Услуби расмӣ"
+  },
+  "subtitle": {
+    "ru": "Понимать объявления в метро, новости и выступления, рассказать о себе в официальном стиле -ㅂ니다 / 습니다. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Understand metro announcements, the news and speeches, and introduce yourself in the formal -ㅂ니다 / 습니다 style. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "听懂地铁广播、新闻和演讲，用正式的 -ㅂ니다／습니다 体做自我介绍。20个单词、4个语法、课文和对话。",
+    "uz": "Metro eʼlonlari, yangiliklar va nutqlarni tushunish, -ㅂ니다 / 습니다 uslubida oʻzini tanishtirish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Фаҳмидани эълонҳо, хабарҳо ва баромадҳо, худро бо услуби -ㅂ니다 / 습니다 муаррифӣ кардан. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 4",
+      "en": "Review of unit 4",
+      "zh": "复习第4单元",
+      "uz": "4-blokni takrorlash",
+      "tg": "Такрори блоки 4"
+    },
+    "gram": {
+      "ru": "Грамматика: -ㅂ니다 / 습니다, -ㅂ니까?, -(으)십시오, 입니다 / 아닙니다",
+      "en": "Grammar: -ㅂ니다 / 습니다, -ㅂ니까?, -(으)십시오, 입니다 / 아닙니다",
+      "zh": "语法：-ㅂ니다 / 습니다、-ㅂ니까?、-(으)십시오、입니다 / 아닙니다",
+      "uz": "Grammatika: -ㅂ니다 / 습니다, -ㅂ니까?, -(으)십시오, 입니다 / 아닙니다",
+      "tg": "Грамматика: -ㅂ니다 / 습니다, -ㅂ니까?, -(으)십시오, 입니다 / 아닙니다"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 4: «нужно», «можно», «потому что», «перед» и «после».",
+      "en": "Recall unit 4: “have to”, “may”, “because”, “before” and “after”.",
+      "zh": "复习第4单元：“必须”“可以”“因为”“之前”“之后”。",
+      "uz": "4-blokni eslang: kerak, mumkin, chunki, oldin, keyin.",
+      "tg": "Блоки 4-ро ёд кунед: лозим, мумкин, чунки, пеш, баъд."
+    },
+    "words": {
+      "ru": "20 слов из объявлений, новостей и выступлений: «дамы и господа», «пассажиры», «внимание», «пользоваться», «добро пожаловать».",
+      "en": "20 words from announcements, news and speeches: “everyone”, “passengers”, “caution”, “to use”, “welcome”.",
+      "zh": "20个广播、新闻和演讲里的词：“各位”“乘客”“注意”“使用”“欢迎”。",
+      "uz": "Eʼlon va nutqlardagi 20 soʻz: «hammangiz», «yoʻlovchilar», «ehtiyot boʻling».",
+      "tg": "20 калима аз эълонҳо ва баромадҳо: «ҳамаи шумо», «мусофирон», «эҳтиёт шавед»."
+    },
+    "gram": {
+      "ru": "Второй вежливый стиль корейского — официальный. Его слышно в метро, в новостях и на экзамене TOPIK. Учимся понимать и говорить.",
+      "en": "The second polite style of Korean — the formal one. You hear it on the metro, in the news and in the TOPIK exam. Let’s learn to understand and use it.",
+      "zh": "韩语的第二种敬语体——正式体。地铁广播、新闻和 TOPIK 考试里都是它。我们来学着听懂并会说。",
+      "uz": "Koreys tilining ikkinchi hurmat uslubi — rasmiy. Metroda, yangiliklarda va TOPIKda eshitiladi.",
+      "tg": "Услуби дуюми эҳтиромии кореягӣ — расмӣ. Дар метро, хабарҳо ва TOPIK шунида мешавад."
+    },
+    "text": {
+      "ru": "Ли Вэй выступает перед группой с рассказом о Пекине. Найдите все -ㅂ니다 и -습니다.",
+      "en": "Li Wei gives a presentation to his class about Beijing. Find every -ㅂ니다 and -습니다.",
+      "zh": "李伟在班上做关于北京的发表。找出所有的 -ㅂ니다 和 -습니다。",
+      "uz": "Li Vey guruhda Pekin haqida nutq soʻzlaydi.",
+      "tg": "Ли Вей дар гурӯҳ дар бораи Пекин баромад мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "В метро друзья слушают объявления, а Ли Вэй репетирует выступление. Сначала послушайте, потом выберите роль.",
+      "en": "On the metro the friends listen to announcements, and Li Wei rehearses his presentation. Listen first, then pick a role.",
+      "zh": "在地铁上两人听广播，李伟顺便练习发表。先听，再选一个角色。",
+      "uz": "Metroda doʻstlar eʼlonlarni tinglaydi, Li Vey nutqni mashq qiladi.",
+      "tg": "Дар метро дӯстон эълонҳоро мешунаванд, Ли Вей баромадро машқ мекунад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Нужно рано встать.»",
+        "en": "“I have to get up early.”",
+        "zh": "“得早起。”",
+        "uz": "«Erta turish kerak.»",
+        "tg": "«Бояд барвақт хезам.»"
+      },
+      "options": [
+        "일찍 일어나야 해요.",
+        "일찍 일어나도 해요.",
+        "일찍 일어나면 해요."
+      ],
+      "answer": "일찍 일어나야 해요.",
+      "why": {
+        "ru": "«нужно» → -아/어야 해요",
+        "en": "“have to” → -아/어야 해요",
+        "zh": "“得” → -아/어야 해요",
+        "uz": "→ 야 해요",
+        "tg": "→ 야 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Здесь можно фотографировать?»",
+        "en": "“May I take photos here?”",
+        "zh": "“这里可以拍照吗？”",
+        "uz": "«Bu yerda suratga olsa boʻladimi?»",
+        "tg": "«Дар ин ҷо акс гирифтан мумкин?»"
+      },
+      "options": [
+        "여기서 사진을 찍어야 돼요?",
+        "여기서 사진을 찍으면 돼요? 안",
+        "여기서 사진을 찍어도 돼요?"
+      ],
+      "answer": "여기서 사진을 찍어도 돼요?",
+      "why": {
+        "ru": "разрешение → -아/어도 돼요?",
+        "en": "permission → -아/어도 돼요?",
+        "zh": "征求同意 → -아/어도 돼요?",
+        "uz": "→ 도 돼요",
+        "tg": "→ 도 돼요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Опоздал на автобус, поэтому опоздал.»",
+        "en": "“I missed the bus, so I was late.”",
+        "zh": "“没赶上公交车，所以迟到了。”",
+        "uz": "«Avtobusga ulgurmay, kechikdim.»",
+        "tg": "«Ба автобус нарасида, дер мондам.»"
+      },
+      "options": [
+        "버스를 놓쳤어서 늦었어요.",
+        "버스를 놓쳐서 늦었어요.",
+        "버스를 놓치니까 늦었어요."
+      ],
+      "answer": "버스를 놓쳐서 늦었어요.",
+      "why": {
+        "ru": "причина в прошлом → -아/어서",
+        "en": "past reason → -아/어서",
+        "zh": "过去的原因 → -아/어서",
+        "uz": "→ 놓쳐서",
+        "tg": "→ 놓쳐서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«После работы встречаюсь с друзьями.»",
+        "en": "“After work I meet my friends.”",
+        "zh": "“下班后见朋友。”",
+        "uz": "«Ishdan keyin doʻstlar bilan uchrashaman.»",
+        "tg": "«Баъди кор бо дӯстон вомехӯрам.»"
+      },
+      "options": [
+        "퇴근한 후에 친구를 만나요.",
+        "퇴근한 전에 친구를 만나요.",
+        "퇴근하기 후에 친구를 만나요."
+      ],
+      "answer": "퇴근한 후에 친구를 만나요.",
+      "why": {
+        "ru": "«после» → -(으)ㄴ 후에",
+        "en": "“after” → -(으)ㄴ 후에",
+        "zh": "“之后” → -(으)ㄴ 후에",
+        "uz": "→ 한 후에",
+        "tg": "→ 한 후에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Что нужно, чтобы открыть счёт?»",
+        "en": "“What do I need to open an account?”",
+        "zh": "“开户需要什么？”",
+        "uz": "«Hisob ochish uchun nima kerak?»",
+        "tg": "«Барои кушодани ҳисоб чӣ лозим?»"
+      },
+      "options": [
+        "통장을 만들려면 뭐가 필요해요?",
+        "통장을 만들려고 뭐가 필요해요?",
+        "통장을 만들면 뭐를 필요해요?"
+      ],
+      "answer": "통장을 만들려면 뭐가 필요해요?",
+      "why": {
+        "ru": "«чтобы…, нужно» → -(으)려면",
+        "en": "“to…, need” → -(으)려면",
+        "zh": "“要……的话” → -(으)려면",
+        "uz": "→ 려면",
+        "tg": "→ 려면"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "발표",
+      "rom": "balpyo",
+      "meaning": {
+        "ru": "доклад, выступление",
+        "en": "presentation",
+        "zh": "发表，报告",
+        "uz": "taqdimot",
+        "tg": "баромад, маъруза"
+      },
+      "note": {
+        "ru": "발표를 해요 — выступаю с докладом",
+        "en": "발표를 해요 = I give a presentation",
+        "zh": "발표를 해요＝做发表",
+        "uz": "taqdimot qilaman",
+        "tg": "баромад мекунам"
+      }
+    },
+    {
+      "ko": "여러분",
+      "rom": "yeoreobun",
+      "meaning": {
+        "ru": "все вы, дамы и господа",
+        "en": "everyone (addressing a group)",
+        "zh": "各位，大家",
+        "uz": "hammangiz",
+        "tg": "ҳамаи шумо"
+      },
+      "note": {
+        "ru": "여러분, 안녕하십니까? — здравствуйте все!",
+        "en": "여러분, 안녕하십니까? = hello, everyone!",
+        "zh": "여러분, 안녕하십니까?＝大家好！",
+        "uz": "hammaga salom!",
+        "tg": "салом ба ҳама!"
+      }
+    },
+    {
+      "ko": "소개하다",
+      "rom": "sogaehada",
+      "meaning": {
+        "ru": "представлять, знакомить",
+        "en": "to introduce",
+        "zh": "介绍",
+        "uz": "tanishtirmoq",
+        "tg": "муаррифӣ кардан"
+      },
+      "note": {
+        "ru": "자기소개 — рассказ о себе",
+        "en": "자기소개 = self-introduction",
+        "zh": "자기소개＝自我介绍",
+        "uz": "oʻzini tanishtirish",
+        "tg": "худмуаррифӣ"
+      }
+    },
+    {
+      "ko": "안내",
+      "rom": "annae",
+      "meaning": {
+        "ru": "информация, объявление, гид",
+        "en": "information, guidance",
+        "zh": "介绍，导览，广播",
+        "uz": "maʼlumot, eʼlon",
+        "tg": "маълумот, эълон"
+      },
+      "note": {
+        "ru": "안내 방송 — объявление по громкой связи",
+        "en": "안내 방송 = PA announcement",
+        "zh": "안내 방송＝广播通知",
+        "uz": "eʼlon",
+        "tg": "эълон"
+      }
+    },
+    {
+      "ko": "방송",
+      "rom": "bangsong",
+      "meaning": {
+        "ru": "трансляция, эфир",
+        "en": "broadcast",
+        "zh": "广播，播放",
+        "uz": "eshittirish",
+        "tg": "пахш"
+      },
+      "note": {
+        "ru": "방송국 — телестанция",
+        "en": "방송국 = broadcasting station",
+        "zh": "방송국＝电视台",
+        "uz": "telestansiya",
+        "tg": "телестансия"
+      }
+    },
+    {
+      "ko": "뉴스",
+      "rom": "nyuseu",
+      "meaning": {
+        "ru": "новости",
+        "en": "news",
+        "zh": "新闻",
+        "uz": "yangiliklar",
+        "tg": "хабарҳо"
+      },
+      "note": {
+        "ru": "뉴스를 봐요 — смотрю новости",
+        "en": "뉴스를 봐요 = I watch the news",
+        "zh": "뉴스를 봐요＝看新闻",
+        "uz": "yangilik koʻraman",
+        "tg": "хабар тамошо мекунам"
+      }
+    },
+    {
+      "ko": "승객",
+      "rom": "seunggaek",
+      "meaning": {
+        "ru": "пассажир",
+        "en": "passenger",
+        "zh": "乘客",
+        "uz": "yoʻlovchi",
+        "tg": "мусофир"
+      },
+      "note": {
+        "ru": "승객 여러분 — уважаемые пассажиры",
+        "en": "승객 여러분 = dear passengers",
+        "zh": "승객 여러분＝各位乘客",
+        "uz": "hurmatli yoʻlovchilar",
+        "tg": "мусофирони азиз"
+      }
+    },
+    {
+      "ko": "고객",
+      "rom": "gogaek",
+      "meaning": {
+        "ru": "клиент",
+        "en": "customer, client",
+        "zh": "顾客，客户",
+        "uz": "mijoz",
+        "tg": "мизоҷ"
+      },
+      "note": {
+        "ru": "고객님 — уважаемый клиент",
+        "en": "고객님 = dear customer",
+        "zh": "고객님＝尊敬的顾客",
+        "uz": "hurmatli mijoz",
+        "tg": "мизоҷи гиромӣ"
+      }
+    },
+    {
+      "ko": "잠시",
+      "rom": "jamsi",
+      "meaning": {
+        "ru": "ненадолго, минутку",
+        "en": "for a moment",
+        "zh": "暂时，一会儿",
+        "uz": "bir lahza",
+        "tg": "як лаҳза"
+      },
+      "note": {
+        "ru": "잠시만 기다려 주십시오 — подождите немного",
+        "en": "잠시만 기다려 주십시오 = please wait a moment",
+        "zh": "잠시만 기다려 주십시오＝请稍等",
+        "uz": "biroz kuting",
+        "tg": "каме интизор шавед"
+      }
+    },
+    {
+      "ko": "열리다",
+      "rom": "yeollida",
+      "meaning": {
+        "ru": "открываться",
+        "en": "to open (by itself)",
+        "zh": "开，被打开",
+        "uz": "ochilmoq",
+        "tg": "кушода шудан"
+      },
+      "note": {
+        "ru": "문이 열립니다 — двери открываются",
+        "en": "문이 열립니다 = the doors are opening",
+        "zh": "문이 열립니다＝门开了",
+        "uz": "eshik ochilmoqda",
+        "tg": "дар кушода мешавад"
+      }
+    },
+    {
+      "ko": "닫히다",
+      "rom": "dathida",
+      "meaning": {
+        "ru": "закрываться",
+        "en": "to close (by itself)",
+        "zh": "关，被关上",
+        "uz": "yopilmoq",
+        "tg": "пӯшида шудан"
+      },
+      "note": {
+        "ru": "문이 닫힙니다 [다칩니다] — двери закрываются",
+        "en": "문이 닫힙니다 = the doors are closing",
+        "zh": "문이 닫힙니다＝门要关了",
+        "uz": "eshik yopilmoqda",
+        "tg": "дар пӯшида мешавад"
+      }
+    },
+    {
+      "ko": "주의하다",
+      "rom": "juuihada",
+      "meaning": {
+        "ru": "быть внимательным, остерегаться",
+        "en": "to be careful, watch out",
+        "zh": "注意，小心",
+        "uz": "ehtiyot boʻlmoq",
+        "tg": "эҳтиёт шудан"
+      },
+      "note": {
+        "ru": "주의하십시오 — будьте осторожны",
+        "en": "주의하십시오 = please be careful",
+        "zh": "주의하십시오＝请注意",
+        "uz": "ehtiyot boʻling",
+        "tg": "эҳтиёт шавед"
+      }
+    },
+    {
+      "ko": "이용하다",
+      "rom": "iyonghada",
+      "meaning": {
+        "ru": "пользоваться",
+        "en": "to use",
+        "zh": "使用，利用",
+        "uz": "foydalanmoq",
+        "tg": "истифода бурдан"
+      },
+      "note": {
+        "ru": "지하철을 이용하다 — пользоваться метро",
+        "en": "지하철을 이용하다 = to use the metro",
+        "zh": "지하철을 이용하다＝乘坐地铁",
+        "uz": "metrodan foydalanmoq",
+        "tg": "аз метро истифода бурдан"
+      }
+    },
+    {
+      "ko": "환영하다",
+      "rom": "hwanyeonghada",
+      "meaning": {
+        "ru": "приветствовать, встречать",
+        "en": "to welcome",
+        "zh": "欢迎",
+        "uz": "xush kelibsiz demoq",
+        "tg": "хуш омадед гуфтан"
+      },
+      "note": {
+        "ru": "환영합니다! — добро пожаловать!",
+        "en": "환영합니다! = welcome!",
+        "zh": "환영합니다!＝欢迎！",
+        "uz": "xush kelibsiz!",
+        "tg": "хуш омадед!"
+      }
+    },
+    {
+      "ko": "출구",
+      "rom": "chulgu",
+      "meaning": {
+        "ru": "выход",
+        "en": "exit",
+        "zh": "出口",
+        "uz": "chiqish",
+        "tg": "баромадгоҳ"
+      },
+      "note": {
+        "ru": "비상구 — запасный выход",
+        "en": "비상구 = emergency exit",
+        "zh": "비상구＝紧急出口",
+        "uz": "favqulodda chiqish",
+        "tg": "баромадгоҳи эҳтиётӣ"
+      }
+    },
+    {
+      "ko": "문화",
+      "rom": "munhwa",
+      "meaning": {
+        "ru": "культура",
+        "en": "culture",
+        "zh": "文化",
+        "uz": "madaniyat",
+        "tg": "фарҳанг"
+      },
+      "note": {
+        "ru": "한국 문화 — корейская культура",
+        "en": "한국 문화 = Korean culture",
+        "zh": "한국 문화＝韩国文化",
+        "uz": "koreys madaniyati",
+        "tg": "фарҳанги Корея"
+      }
+    },
+    {
+      "ko": "역사",
+      "rom": "yeoksa",
+      "meaning": {
+        "ru": "история",
+        "en": "history",
+        "zh": "历史",
+        "uz": "tarix",
+        "tg": "таърих"
+      },
+      "note": {
+        "ru": "역사가 길어요 — долгая история",
+        "en": "역사가 길어요 = it has a long history",
+        "zh": "역사가 길어요＝历史悠久",
+        "uz": "tarixi uzun",
+        "tg": "таърихаш дароз"
+      }
+    },
+    {
+      "ko": "우리나라",
+      "rom": "urinara",
+      "meaning": {
+        "ru": "наша страна, моя страна",
+        "en": "our country",
+        "zh": "我们国家",
+        "uz": "mamlakatimiz",
+        "tg": "кишвари мо"
+      },
+      "note": {
+        "ru": "корейцы так говорят о Корее",
+        "en": "Koreans use it for Korea",
+        "zh": "韩国人用来指韩国",
+        "uz": "koreyslar Koreya haqida",
+        "tg": "кореягиҳо дар бораи Корея"
+      }
+    },
+    {
+      "ko": "대표",
+      "rom": "daepyo",
+      "meaning": {
+        "ru": "представитель",
+        "en": "representative",
+        "zh": "代表",
+        "uz": "vakil",
+        "tg": "намоянда"
+      },
+      "note": {
+        "ru": "반 대표 — староста группы",
+        "en": "반 대표 = class representative",
+        "zh": "반 대표＝班长",
+        "uz": "guruh sardori",
+        "tg": "сардори гурӯҳ"
+      }
+    },
+    {
+      "ko": "차례",
+      "rom": "charye",
+      "meaning": {
+        "ru": "очередь, порядок",
+        "en": "turn, order",
+        "zh": "顺序，轮到",
+        "uz": "navbat",
+        "tg": "навбат"
+      },
+      "note": {
+        "ru": "제 차례예요 — моя очередь",
+        "en": "제 차례예요 = it’s my turn",
+        "zh": "제 차례예요＝轮到我了",
+        "uz": "mening navbatim",
+        "tg": "навбати ман"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -ㅂ니다 / 습니다 — официальный стиль",
+          "en": "1. -ㅂ니다 / 습니다 — the formal style",
+          "zh": "1. -ㅂ니다／습니다 —— 正式体",
+          "uz": "1. -ㅂ니다 / 습니다 — rasmiy uslub",
+          "tg": "1. -ㅂ니다 / 습니다 — услуби расмӣ"
+        },
+        "body": {
+          "ru": "Основа на гласную + ㅂ니다, на согласную + 습니다: 가다 → 갑니다, 하다 → 합니다, 먹다 → 먹습니다, 있다 → 있습니다. ㄹ выпадает: 살다 → 삽니다, 만들다 → 만듭니다. Прошедшее: -았/었습니다 (갔습니다, 먹었습니다), будущее: -(으)ㄹ 겁니다 или -겠습니다. Читается с носовым [ㅁ]: 갑니다 [감니다], 먹습니다 [먹씀니다].",
+          "en": "Stem ending in a vowel + ㅂ니다, in a consonant + 습니다: 가다 → 갑니다, 하다 → 합니다, 먹다 → 먹습니다, 있다 → 있습니다. ㄹ drops: 살다 → 삽니다, 만들다 → 만듭니다. Past: -았/었습니다 (갔습니다, 먹었습니다); future: -(으)ㄹ 겁니다 or -겠습니다. Pronounced with a nasal [ㅁ]: 갑니다 [감니다], 먹습니다 [먹씀니다].",
+          "zh": "元音结尾的词干 + ㅂ니다，辅音结尾 + 습니다：가다 → 갑니다，하다 → 합니다，먹다 → 먹습니다，있다 → 있습니다。ㄹ 脱落：살다 → 삽니다，만들다 → 만듭니다。过去时：-았/었습니다（갔습니다、먹었습니다）；将来：-(으)ㄹ 겁니다 或 -겠습니다。读的时候变成鼻音 [ㅁ]：갑니다 [감니다]，먹습니다 [먹씀니다]。",
+          "uz": "Unlidan keyin ㅂ니다, undoshdan keyin 습니다: 갑니다, 먹습니다. ㄹ tushadi: 삽니다. Oʻtgan: -았/었습니다.",
+          "tg": "Баъди садонок ㅂ니다, баъди ҳамсадо 습니다: 갑니다, 먹습니다. ㄹ меафтад: 삽니다. Гузашта: -았/었습니다."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -ㅂ니까 / 습니까? — вопрос",
+          "en": "2. -ㅂ니까 / 습니까? — questions",
+          "zh": "2. -ㅂ니까／습니까? —— 疑问",
+          "uz": "2. -ㅂ니까 / 습니까? — savol",
+          "tg": "2. -ㅂ니까 / 습니까? — савол"
+        },
+        "body": {
+          "ru": "В вопросе 다 меняется на 까: 갑니까? — идёте?; 있습니까? — есть?; 무엇을 먹었습니까? — что вы ели? Так спрашивают на собеседовании, в анкетах и, конечно, в заданиях TOPIK: 다음을 듣고 물음에 답하십시오. Самое известное приветствие этого стиля — 안녕하십니까?",
+          "en": "In questions 다 becomes 까: 갑니까? = are you going?; 있습니까? = is there…?; 무엇을 먹었습니까? = what did you eat? You hear it at job interviews, on forms and, of course, in TOPIK tasks: 다음을 듣고 물음에 답하십시오. The best-known greeting in this style is 안녕하십니까?",
+          "zh": "疑问句把 다 换成 까：갑니까?＝去吗？；있습니까?＝有吗？；무엇을 먹었습니까?＝吃了什么？面试、表格，当然还有 TOPIK 题目里都这样问：다음을 듣고 물음에 답하십시오。这种语体最有名的问候是 안녕하십니까?",
+          "uz": "Savolda 다 → 까: 갑니까?, 있습니까? Salom: 안녕하십니까?",
+          "tg": "Дар савол 다 → 까: 갑니까?, 있습니까? Салом: 안녕하십니까?"
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -(으)십시오 — официальная просьба",
+          "en": "3. -(으)십시오 — a formal request",
+          "zh": "3. -(으)십시오 —— 正式的请求",
+          "uz": "3. -(으)십시오 — rasmiy iltimos",
+          "tg": "3. -(으)십시오 — хоҳиши расмӣ"
+        },
+        "body": {
+          "ru": "Официальная пара к -(으)세요 (урок 10). Основа на гласную + 십시오, на согласную + 으십시오: 앉으십시오 — садитесь; 주의하십시오 — будьте осторожны; 잠시만 기다려 주십시오 — подождите немного. «Не делайте» — -지 마십시오: 뛰지 마십시오. Это язык объявлений и инструкций; в живом разговоре даже начальник скорее скажет -(으)세요.",
+          "en": "The formal partner of -(으)세요 (lesson 10). Stem ending in a vowel + 십시오, in a consonant + 으십시오: 앉으십시오 = please be seated; 주의하십시오 = please be careful; 잠시만 기다려 주십시오 = please wait a moment. “Don’t” is -지 마십시오: 뛰지 마십시오. It’s the language of announcements and instructions; in real conversation even a boss would rather say -(으)세요.",
+          "zh": "-(으)세요（第10课）的正式说法。元音结尾 + 십시오，辅音结尾 + 으십시오：앉으십시오＝请坐；주의하십시오＝请注意；잠시만 기다려 주십시오＝请稍等。“请不要”用 -지 마십시오：뛰지 마십시오。这是广播和说明书的语言，日常对话里连领导也更常说 -(으)세요。",
+          "uz": "-(으)세요ning rasmiy shakli: 앉으십시오, 주의하십시오. «…mang» — -지 마십시오.",
+          "tg": "Шакли расмии -(으)세요: 앉으십시오, 주의하십시오. «…накунед» — -지 마십시오."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 입니다 / 아닙니다 и когда какой стиль",
+          "en": "4. 입니다 / 아닙니다 and when to use which style",
+          "zh": "4. 입니다／아닙니다 和什么时候用哪种语体",
+          "uz": "4. 입니다 / 아닙니다 va qaysi uslub qachon",
+          "tg": "4. 입니다 / 아닙니다 ва кадом услуб кай"
+        },
+        "body": {
+          "ru": "이에요/예요 в официальном стиле — 입니다, а 아니에요 — 아닙니다: 저는 리웨이입니다; 저는 한국 사람이 아닙니다. Когда что: -아/어요 — повседневная вежливость (магазин, друзья старше, коллеги); -ㅂ니다 — официально (выступление, новости, объявления, армия, первая встреча с начальником). Корейцы часто смешивают: начинают речь с 안녕하십니까, а дальше переходят на -아/어요. Для TOPIK нужно уметь читать оба.",
+          "en": "이에요/예요 in the formal style is 입니다, and 아니에요 is 아닙니다: 저는 리웨이입니다; 저는 한국 사람이 아닙니다. When to use which: -아/어요 is everyday politeness (shops, older friends, colleagues); -ㅂ니다 is formal (speeches, news, announcements, the army, first meeting with a boss). Koreans often mix them: they open a speech with 안녕하십니까 and then switch to -아/어요. For TOPIK you need to read both.",
+          "zh": "이에요/예요 的正式说法是 입니다，아니에요 是 아닙니다：저는 리웨이입니다；저는 한국 사람이 아닙니다。什么时候用哪种：-아/어요 是日常礼貌（商店、年长的朋友、同事）；-ㅂ니다 是正式场合（演讲、新闻、广播、军队、第一次见领导）。韩国人常常混用：演讲用 안녕하십니까 开头，接着换成 -아/어요。考 TOPIK 两种都要会读。",
+          "uz": "이에요 → 입니다, 아니에요 → 아닙니다. -아/어요 — kundalik, -ㅂ니다 — rasmiy.",
+          "tg": "이에요 → 입니다, 아니에요 → 아닙니다. -아/어요 — ҳаррӯза, -ㅂ니다 — расмӣ."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-ㅂ니다",
+          "examples": "갑니다 · 합니다 · 삽니다",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-습니다",
+          "examples": "먹습니다 · 있습니다 · 좋습니다",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "-았/었습니다",
+          "examples": "갔습니다 · 먹었습니다 · 했습니다",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-ㅂ니까?",
+          "examples": "갑니까? · 합니까?",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-습니까?",
+          "examples": "있습니까? · 먹었습니까?",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-십시오",
+          "examples": "주의하십시오 · 기다리십시오",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "-으십시오",
+          "examples": "앉으십시오 · 읽으십시오",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "-지 마십시오",
+          "examples": "뛰지 마십시오 · 떠들지 마십시오",
+          "label": {
+            "ru": "не делайте",
+            "en": "don’t",
+            "zh": "请不要",
+            "uz": "…mang",
+            "tg": "…накунед"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N입니다",
+          "examples": "학생입니다 · 리웨이입니다",
+          "label": {
+            "ru": "быть",
+            "en": "to be",
+            "zh": "是",
+            "uz": "boʻlmoq",
+            "tg": "будан"
+          }
+        },
+        {
+          "form": "N이/가 아닙니다",
+          "examples": "한국 사람이 아닙니다",
+          "label": {
+            "ru": "не быть",
+            "en": "not to be",
+            "zh": "不是",
+            "uz": "emas",
+            "tg": "нест"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "여러분, 안녕하십니까? 저는 중국에서 온 리웨이입니다.",
+        "rom": "Yeoreobun, annyeonghasimnikka? Jeoneun Junggukeseo on Riweiimnida.",
+        "tr": {
+          "ru": "Здравствуйте все! Я Ли Вэй из Китая.",
+          "en": "Hello, everyone! I’m Li Wei from China.",
+          "zh": "大家好！我是来自中国的李伟。",
+          "uz": "Hammaga salom! Men Xitoydan kelgan Li Veyman.",
+          "tg": "Салом ба ҳама! Ман Ли Вей аз Чин ҳастам."
+        },
+        "note": {
+          "ru": "온 — «который приехал» (урок 33)",
+          "en": "온 = “who came” (lesson 33)",
+          "zh": "온＝“来的”（第33课）",
+          "uz": "kelgan",
+          "tg": "омада"
+        }
+      },
+      {
+        "ko": "이번 역은 시청, 시청역입니다.",
+        "rom": "Ibeon yeogeun sicheong, sicheongyeogimnida.",
+        "tr": {
+          "ru": "Следующая станция — «Мэрия».",
+          "en": "This stop is City Hall.",
+          "zh": "本站是市政厅站。",
+          "uz": "Bu bekat — Shahar hokimiyati.",
+          "tg": "Ин истгоҳ — Мэрия."
+        }
+      },
+      {
+        "ko": "내리실 문은 오른쪽입니다.",
+        "rom": "Naerisil muneun oreunjjogimnida.",
+        "tr": {
+          "ru": "Выход — с правой стороны.",
+          "en": "The doors will open on the right.",
+          "zh": "下车的门在右侧。",
+          "uz": "Chiqish eshigi oʻng tomonda.",
+          "tg": "Дари баромад дар тарафи рост."
+        },
+        "note": {
+          "ru": "내리실 — вежливое «будете выходить» (урок 26)",
+          "en": "내리실 = polite “will get off” (lesson 26)",
+          "zh": "내리실＝敬语“要下车的”（第26课）",
+          "uz": "tushadigan",
+          "tg": "мефуроед"
+        }
+      },
+      {
+        "ko": "문이 닫힙니다. 주의하십시오.",
+        "rom": "Muni dathimnida. Juuihasipsio.",
+        "tr": {
+          "ru": "Двери закрываются. Будьте осторожны.",
+          "en": "The doors are closing. Please be careful.",
+          "zh": "门要关了，请注意。",
+          "uz": "Eshik yopilmoqda. Ehtiyot boʻling.",
+          "tg": "Дар пӯшида мешавад. Эҳтиёт шавед."
+        }
+      },
+      {
+        "ko": "오늘 서울은 비가 오겠습니다.",
+        "rom": "Oneul Seouleun biga ogetseumnida.",
+        "tr": {
+          "ru": "Сегодня в Сеуле ожидается дождь.",
+          "en": "It will rain in Seoul today.",
+          "zh": "今天首尔有雨。",
+          "uz": "Bugun Seulda yomgʻir boʻladi.",
+          "tg": "Имрӯз дар Сеул борон меборад."
+        },
+        "note": {
+          "ru": "-겠습니다 — «будет» в прогнозах и обещаниях",
+          "en": "-겠습니다 = “will” in forecasts and promises",
+          "zh": "-겠습니다＝预报和承诺中的“将会”",
+          "uz": "boʻladi",
+          "tg": "мешавад"
+        }
+      },
+      {
+        "ko": "질문이 있습니까? 없으면 발표를 마치겠습니다.",
+        "rom": "Jilmuni itseumnikka? Eopseumyeon balpyoreul machigetseumnida.",
+        "tr": {
+          "ru": "Есть вопросы? Если нет, на этом я закончу.",
+          "en": "Any questions? If not, I’ll finish my presentation.",
+          "zh": "有问题吗？没有的话，我的发表到此结束。",
+          "uz": "Savol bormi? Boʻlmasa, taqdimotni tugataman.",
+          "tg": "Савол ҳаст? Агар набошад, баромадро тамом мекунам."
+        },
+        "note": {
+          "ru": "마치다 — заканчивать",
+          "en": "마치다 = to finish",
+          "zh": "마치다＝结束",
+          "uz": "tugatmoq",
+          "tg": "тамом кардан"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 서울에 __.",
+        "options": [
+          "삽니다",
+          "살습니다"
+        ],
+        "answer": "삽니다",
+        "why": {
+          "ru": "살다: ㄹ выпадает → 삽니다",
+          "en": "살다: ㄹ drops → 삽니다",
+          "zh": "살다：ㄹ 脱落 → 삽니다",
+          "uz": "→ 삽니다",
+          "tg": "→ 삽니다"
+        }
+      },
+      {
+        "question": "우리 반에는 학생이 열두 명 __.",
+        "options": [
+          "있ㅂ니다",
+          "있습니다"
+        ],
+        "answer": "있습니다",
+        "why": {
+          "ru": "있 — согласная → 습니다",
+          "en": "consonant → 습니다",
+          "zh": "有收音 → 습니다",
+          "uz": "→ 습니다",
+          "tg": "→ 습니다"
+        }
+      },
+      {
+        "question": "어제 친구하고 영화를 __.",
+        "options": [
+          "봤습니다",
+          "봤ㅂ니다"
+        ],
+        "answer": "봤습니다",
+        "why": {
+          "ru": "прошедшее → -았/었습니다",
+          "en": "past → -았/었습니다",
+          "zh": "过去 → -았/었습니다",
+          "uz": "→ 봤습니다",
+          "tg": "→ 봤습니다"
+        }
+      },
+      {
+        "question": "여러분, 한국 음식을 좋아__?",
+        "options": [
+          "합니다까",
+          "합니까"
+        ],
+        "answer": "합니까",
+        "why": {
+          "ru": "вопрос → -ㅂ니까?",
+          "en": "question → -ㅂ니까?",
+          "zh": "疑问 → -ㅂ니까?",
+          "uz": "→ 합니까",
+          "tg": "→ 합니까"
+        }
+      },
+      {
+        "question": "이쪽으로 __.",
+        "options": [
+          "앉으십시오",
+          "앉십시오"
+        ],
+        "answer": "앉으십시오",
+        "why": {
+          "ru": "앉 — согласная → 으십시오",
+          "en": "consonant → 으십시오",
+          "zh": "有收音 → 으십시오",
+          "uz": "→ 으십시오",
+          "tg": "→ 으십시오"
+        }
+      },
+      {
+        "question": "지하철 안에서 __ 마십시오.",
+        "options": [
+          "뛰지",
+          "뛰고"
+        ],
+        "answer": "뛰지",
+        "why": {
+          "ru": "«не делайте» → -지 마십시오",
+          "en": "“don’t” → -지 마십시오",
+          "zh": "“请不要” → -지 마십시오",
+          "uz": "→ 뛰지",
+          "tg": "→ 뛰지"
+        }
+      },
+      {
+        "question": "저는 일본 사람이 __. 중국 사람입니다.",
+        "options": [
+          "아닙니까",
+          "아닙니다"
+        ],
+        "answer": "아닙니다",
+        "why": {
+          "ru": "утверждение → 아닙니다",
+          "en": "statement → 아닙니다",
+          "zh": "陈述 → 아닙니다",
+          "uz": "→ 아닙니다",
+          "tg": "→ 아닙니다"
+        }
+      },
+      {
+        "question": "저는 리웨이__.",
+        "options": [
+          "입니다",
+          "습니다"
+        ],
+        "answer": "입니다",
+        "why": {
+          "ru": "«быть» → 입니다",
+          "en": "“to be” → 입니다",
+          "zh": "“是” → 입니다",
+          "uz": "→ 입니다",
+          "tg": "→ 입니다"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "여러분, 안녕하십니까? 오늘 제 고향 베이징을 소개하겠습니다.",
+      "rom": "Yeoreobun, annyeonghasimnikka? Oneul je gohyang Beijingeul sogaehagetseumnida.",
+      "tr": {
+        "ru": "Здравствуйте! Сегодня я расскажу о своём родном городе — Пекине.",
+        "en": "Hello, everyone. Today I’ll tell you about my hometown, Beijing.",
+        "zh": "大家好！今天我来介绍我的家乡北京。",
+        "uz": "Hammaga salom! Bugun ona shahrim Pekinni tanishtiraman.",
+        "tg": "Салом! Имрӯз зодгоҳам Пекинро муаррифӣ мекунам."
+      },
+      "note": {
+        "ru": "고향 — родной город",
+        "en": "고향 = hometown",
+        "zh": "고향＝家乡",
+        "uz": "ona shahar",
+        "tg": "зодгоҳ"
+      }
+    },
+    {
+      "ko": "베이징은 중국의 수도입니다. 역사가 아주 깁니다.",
+      "rom": "Beijingeun Junggukui sudoimnida. Yeoksaga aju gimnida.",
+      "tr": {
+        "ru": "Пекин — столица Китая. У него очень долгая история.",
+        "en": "Beijing is the capital of China. It has a very long history.",
+        "zh": "北京是中国的首都，历史非常悠久。",
+        "uz": "Pekin — Xitoy poytaxti. Tarixi juda uzun.",
+        "tg": "Пекин пойтахти Чин аст. Таърихаш хеле дароз."
+      },
+      "note": {
+        "ru": "수도 — столица; 깁니다 — от 길다 (ㄹ выпадает)",
+        "en": "수도 = capital; 깁니다 from 길다 (ㄹ drops)",
+        "zh": "수도＝首都；깁니다 来自 길다（ㄹ 脱落）",
+        "uz": "poytaxt",
+        "tg": "пойтахт"
+      }
+    },
+    {
+      "ko": "베이징에는 유명한 곳이 많습니다. 만리장성과 고궁이 있습니다.",
+      "rom": "Beijingeneun yumyeonghan gosi mansseumnida. Mallijangseonggwa gogungi itseumnida.",
+      "tr": {
+        "ru": "В Пекине много знаменитых мест: Великая стена и Запретный город.",
+        "en": "There are many famous places in Beijing, like the Great Wall and the Forbidden City.",
+        "zh": "北京有很多有名的地方，有长城和故宫。",
+        "uz": "Pekinda mashhur joylar koʻp: Buyuk devor va Taqiqlangan shahar.",
+        "tg": "Дар Пекин ҷойҳои машҳур бисёранд: Девори Бузург ва Шаҳри Мамнӯъ."
+      },
+      "note": {
+        "ru": "만리장성 — Великая стена; 고궁 — старый дворец",
+        "en": "만리장성 = the Great Wall; 고궁 = old palace",
+        "zh": "만리장성＝长城；고궁＝故宫",
+        "uz": "Buyuk devor",
+        "tg": "Девори Бузург"
+      }
+    },
+    {
+      "ko": "베이징의 겨울은 서울보다 춥고 건조합니다.",
+      "rom": "Beijingui gyeoureun Seoulboda chupgo geonjohamnida.",
+      "tr": {
+        "ru": "Зима в Пекине холоднее и суше, чем в Сеуле.",
+        "en": "Winters in Beijing are colder and drier than in Seoul.",
+        "zh": "北京的冬天比首尔更冷、更干燥。",
+        "uz": "Pekin qishi Seuldan sovuqroq va quruqroq.",
+        "tg": "Зимистони Пекин аз Сеул хунуктар ва хушктар."
+      },
+      "note": {
+        "ru": "건조하다 — сухой",
+        "en": "건조하다 = dry",
+        "zh": "건조하다＝干燥",
+        "uz": "quruq",
+        "tg": "хушк"
+      }
+    },
+    {
+      "ko": "베이징 사람들은 만두와 오리고기를 자주 먹습니다.",
+      "rom": "Beijing saramdeureun manduwa origogireul jaju meokseumnida.",
+      "tr": {
+        "ru": "Пекинцы часто едят пельмени и утку.",
+        "en": "People in Beijing often eat dumplings and duck.",
+        "zh": "北京人常吃饺子和烤鸭。",
+        "uz": "Pekinliklar chuchvara va oʻrdak goʻshtini koʻp yeydi.",
+        "tg": "Пекиниҳо аксар вақт тушбера ва гӯшти мурғобӣ мехӯранд."
+      },
+      "note": {
+        "ru": "오리고기 — утятина",
+        "en": "오리고기 = duck meat",
+        "zh": "오리고기＝鸭肉",
+        "uz": "oʻrdak goʻshti",
+        "tg": "гӯшти мурғобӣ"
+      }
+    },
+    {
+      "ko": "저는 베이징에서 이십 년 동안 살았습니다.",
+      "rom": "Jeoneun Beijingeseo isip nyeon dongan saratseumnida.",
+      "tr": {
+        "ru": "Я прожил в Пекине двадцать лет.",
+        "en": "I lived in Beijing for twenty years.",
+        "zh": "我在北京住了二十年。",
+        "uz": "Pekinda yigirma yil yashadim.",
+        "tg": "Дар Пекин бист сол зиндагӣ кардам."
+      },
+      "note": {
+        "ru": "동안 — в течение (урок 31)",
+        "en": "동안 = for, during (lesson 31)",
+        "zh": "동안＝期间（第31课）",
+        "uz": "davomida",
+        "tg": "давомида"
+      }
+    },
+    {
+      "ko": "여러분도 꼭 베이징에 한번 오십시오. 제가 안내하겠습니다!",
+      "rom": "Yeoreobundo kkok Beijinge hanbeon osipsio. Jega annaehagetseumnida!",
+      "tr": {
+        "ru": "Обязательно приезжайте в Пекин. Я буду вашим гидом!",
+        "en": "Do come to Beijing one day. I’ll be your guide!",
+        "zh": "大家也一定来北京看看。我来当导游！",
+        "uz": "Siz ham albatta Pekinga keling. Men yoʻl koʻrsataman!",
+        "tg": "Шумо ҳам ҳатман ба Пекин биёед. Ман роҳнамоӣ мекунам!"
+      }
+    },
+    {
+      "ko": "들어 주셔서 감사합니다.",
+      "rom": "Deureo jusyeoseo gamsahamnida.",
+      "tr": {
+        "ru": "Спасибо за внимание.",
+        "en": "Thank you for listening.",
+        "zh": "谢谢大家的聆听。",
+        "uz": "Tinglaganingiz uchun rahmat.",
+        "tg": "Ташаккур барои диққат."
+      },
+      "note": {
+        "ru": "들어 주셔서 — «за то, что выслушали»",
+        "en": "들어 주셔서 = “for listening”",
+        "zh": "들어 주셔서＝“谢谢您听”",
+        "uz": "tinglaganingiz uchun",
+        "tg": "барои гӯш кардан"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 방송 들었어요? \"이번 역은 시청역입니다.\"",
+        "rom": "Riwei ssi, bangsong deureosseoyo? \"ibeon yeogeun sicheongyeogimnida.\"",
+        "tr": {
+          "ru": "Ли Вэй, слышали объявление? «Следующая станция — Мэрия».",
+          "en": "Li Wei, did you hear the announcement? “This stop is City Hall.”",
+          "zh": "李伟，听到广播了吗？“本站是市政厅站。”",
+          "uz": "Li Vey, eʼlonni eshitdingizmi? «Bu bekat — Shahar hokimiyati».",
+          "tg": "Ли Вей, эълонро шунидед? «Ин истгоҳ — Мэрия»."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네. 그런데 왜 \"시청역이에요\"가 아니고 \"시청역입니다\"예요?",
+        "rom": "Ne. Geureonde wae \"sicheongyeogieyo\"ga anigo \"sicheongyeogimnida\"yeyo?",
+        "tr": {
+          "ru": "Да. А почему не «시청역이에요», а «시청역입니다»?",
+          "en": "Yes. But why “시청역입니다” and not “시청역이에요”?",
+          "zh": "听到了。不过为什么不说“시청역이에요”，而说“시청역입니다”？",
+          "uz": "Ha. Lekin nega «시청역이에요» emas, «시청역입니다»?",
+          "tg": "Ҳа. Аммо чаро «시청역이에요» не, балки «시청역입니다»?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "방송이나 뉴스에서는 \"-ㅂ니다\"를 써요. 더 공식적이에요.",
+        "rom": "Bangsongina nyuseueseoneun \"-ㅂnida\"reul sseoyo. Deo gongsikjeogieyo.",
+        "tr": {
+          "ru": "В объявлениях и новостях говорят «-ㅂ니다». Это официальнее.",
+          "en": "Announcements and the news use “-ㅂ니다”. It’s more formal.",
+          "zh": "广播和新闻用“-ㅂ니다”，更正式。",
+          "uz": "Eʼlon va yangiliklarda «-ㅂ니다» ishlatiladi. Rasmiyroq.",
+          "tg": "Дар эълонҳо ва хабарҳо «-ㅂ니다» мегӯянд. Расмитар аст."
+        },
+        "note": {
+          "ru": "공식적 — официальный",
+          "en": "공식적 = formal, official",
+          "zh": "공식적＝正式的",
+          "uz": "rasmiy",
+          "tg": "расмӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그럼 발표할 때도 \"-ㅂ니다\"를 써야 해요? 내일 발표가 있어요.",
+        "rom": "A, geureom balpyohal ttaedo \"-ㅂnida\"reul sseoya haeyo? Naeil balpyoga isseoyo.",
+        "tr": {
+          "ru": "А, значит, и в докладе нужно «-ㅂ니다»? У меня завтра доклад.",
+          "en": "Oh, so do I need “-ㅂ니다” in a presentation too? I have one tomorrow.",
+          "zh": "啊，那发表的时候也要用“-ㅂ니다”吗？我明天有发表。",
+          "uz": "Unda taqdimotda ham «-ㅂ니다» kerakmi? Ertaga taqdimotim bor.",
+          "tg": "Пас дар баромад ҳам «-ㅂ니다» лозим? Фардо баромад дорам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 시작하고 끝날 때는 꼭 쓰세요. 한번 연습해 볼까요?",
+        "rom": "Ne, sijakago kkeunnal ttaeneun kkok sseuseyo. Hanbeon yeonseuphae bolkkayo?",
+        "tr": {
+          "ru": "Да, в начале и в конце — обязательно. Давайте потренируемся?",
+          "en": "Yes, definitely at the start and the end. Shall we practise once?",
+          "zh": "对，开头和结尾一定要用。要不要练一遍？",
+          "uz": "Ha, boshida va oxirida albatta. Bir mashq qilamizmi?",
+          "tg": "Ҳа, дар аввал ва охир ҳатман. Як бор машқ кунем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "여러분, 안녕하십니까? 저는 리웨이입니다. 오늘 베이징을 소개하겠습니다.",
+        "rom": "Yeoreobun, annyeonghasimnikka? Jeoneun Riweiimnida. Oneul Beijingeul sogaehagetseumnida.",
+        "tr": {
+          "ru": "«Здравствуйте все! Я Ли Вэй. Сегодня я расскажу о Пекине».",
+          "en": "“Hello, everyone! I’m Li Wei. Today I’ll tell you about Beijing.”",
+          "zh": "“大家好！我是李伟。今天我来介绍北京。”",
+          "uz": "«Hammaga salom! Men Li Veyman. Bugun Pekinni tanishtiraman».",
+          "tg": "«Салом ба ҳама! Ман Ли Вей. Имрӯз Пекинро муаррифӣ мекунам»."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 아나운서 같네요! 발표는 몇 분 동안 해요?",
+        "rom": "Wa, anaunseo ganneyo! Balpyoneun myeot bun dongan haeyo?",
+        "tr": {
+          "ru": "Ого, как диктор! А сколько минут длится доклад?",
+          "en": "Wow, you sound like a newsreader! How long is the presentation?",
+          "zh": "哇，像播音员一样！发表要讲几分钟？",
+          "uz": "Voy, diktordek! Taqdimot necha daqiqa?",
+          "tg": "Во, мисли диктор! Баромад чанд дақиқа аст?"
+        },
+        "note": {
+          "ru": "아나운서 — диктор",
+          "en": "아나운서 = newsreader",
+          "zh": "아나운서＝播音员",
+          "uz": "diktor",
+          "tg": "диктор"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "오 분이요. 마지막에는 \"들어 주셔서 감사합니다.\"라고 말할 거예요.",
+        "rom": "O buniyo. Majimageneun \"deureo jusyeoseo gamsahamnida.\"rago malhal geoyeyo.",
+        "tr": {
+          "ru": "Пять минут. В конце скажу: «Спасибо за внимание».",
+          "en": "Five minutes. At the end I’ll say, “Thank you for listening.”",
+          "zh": "五分钟。最后我会说“谢谢大家的聆听”。",
+          "uz": "Besh daqiqa. Oxirida «Tinglaganingiz uchun rahmat» deyman.",
+          "tg": "Панҷ дақиқа. Дар охир мегӯям: «Ташаккур барои диққат»."
+        },
+        "note": {
+          "ru": "마지막 — последний, конец",
+          "en": "마지막 = last, the end",
+          "zh": "마지막＝最后",
+          "uz": "oxiri",
+          "tg": "охир"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "완벽해요! 아, 우리 역이에요. 내립시다!",
+        "rom": "Wanbyeokaeyo! A, uri yeogieyo. Naeripsida!",
+        "tr": {
+          "ru": "Идеально! О, наша станция. Выходим!",
+          "en": "Perfect! Oh, it’s our stop. Let’s get off!",
+          "zh": "太完美了！啊，到我们的站了，下车吧！",
+          "uz": "Mukammal! Bizning bekat. Tushamiz!",
+          "tg": "Олӣ! Истгоҳи мо. Фуроем!"
+        },
+        "note": {
+          "ru": "완벽하다 — идеальный",
+          "en": "완벽하다 = perfect",
+          "zh": "완벽하다＝完美",
+          "uz": "mukammal",
+          "tg": "комил"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "안녕하십니까",
+    "fact": {
+      "ru": "В корейском семь «уровней» речи, но в жизни нужны в основном три: -ㅂ니다 (официальный), -아/어요 (вежливый) и 반말 — речь без 요 для близких друзей и младших. Официальный стиль особенно любят в армии: солдаты отвечают только на -ㅂ니다 и -ㅂ니까. А продавцы, банковские служащие и дикторы почти всегда начинают с 안녕하십니까.",
+      "en": "Korean has seven speech levels, but in real life you mainly need three: -ㅂ니다 (formal), -아/어요 (polite) and 반말 — speech without 요 for close friends and younger people. The army loves the formal style: soldiers answer only in -ㅂ니다 and -ㅂ니까. Shop staff, bank clerks and newsreaders almost always begin with 안녕하십니까.",
+      "zh": "韩语有七个语阶，但生活中主要用三种：-ㅂ니다（正式）、-아/어요（礼貌）和 반말——对好朋友和晚辈说的不带 요 的平语。军队特别喜欢正式体，士兵只用 -ㅂ니다 和 -ㅂ니까 回答。店员、银行职员和播音员几乎总是用 안녕하십니까 开头。",
+      "uz": "Koreys tilida yetti nutq darajasi bor, lekin hayotda uchtasi kerak: -ㅂ니다, -아/어요, 반말.",
+      "tg": "Дар кореягӣ ҳафт сатҳи нутқ ҳаст, аммо дар ҳаёт сетояш лозим: -ㅂ니다, -아/어요, 반말."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Подготовьте короткое официальное выступление о себе. Шаблоны: 여러분, 안녕하십니까? 저는 {name}입니다; 저는 {country}에서 왔습니다 — 저는 중국에서 왔습니다, я приехал из Китая; 들어 주셔서 감사합니다 — спасибо за внимание.",
+      "en": "Prepare a short formal self-introduction. Patterns: 여러분, 안녕하십니까? 저는 {name}입니다; 저는 {country}에서 왔습니다 — 저는 중국에서 왔습니다, I come from China; 들어 주셔서 감사합니다 — thank you for listening.",
+      "zh": "准备一段简短的正式自我介绍。句型：여러분, 안녕하십니까? 저는 {name}입니다；저는 {country}에서 왔습니다 —— 저는 중국에서 왔습니다，我来自中国；들어 주셔서 감사합니다 —— 谢谢大家。",
+      "uz": "Qisqa rasmiy nutq: 여러분, 안녕하십니까? 저는 {name}입니다; {country}에서 왔습니다; 감사합니다.",
+      "tg": "Баромади кӯтоҳи расмӣ: 여러분, 안녕하십니까? 저는 {name}입니다; {country}에서 왔습니다; 감사합니다."
+    },
+    "summary": [
+      {
+        "ru": "Официальный стиль: -ㅂ니다 / 습니다, -았/었습니다",
+        "en": "Formal style: -ㅂ니다 / 습니다, -았/었습니다",
+        "zh": "正式体：-ㅂ니다／습니다、-았/었습니다",
+        "uz": "-ㅂ니다 / 습니다",
+        "tg": "-ㅂ니다 / 습니다"
+      },
+      {
+        "ru": "Вопросы: -ㅂ니까 / 습니까?",
+        "en": "Questions: -ㅂ니까 / 습니까?",
+        "zh": "疑问：-ㅂ니까／습니까?",
+        "uz": "-ㅂ니까?",
+        "tg": "-ㅂ니까?"
+      },
+      {
+        "ru": "Официальные просьбы: -(으)십시오, -지 마십시오",
+        "en": "Formal requests: -(으)십시오, -지 마십시오",
+        "zh": "正式请求：-(으)십시오、-지 마십시오",
+        "uz": "-(으)십시오",
+        "tg": "-(으)십시오"
+      },
+      {
+        "ru": "입니다 / 아닙니다; понимать объявления в метро",
+        "en": "입니다 / 아닙니다; understand metro announcements",
+        "zh": "입니다／아닙니다；听懂地铁广播",
+        "uz": "입니다 / 아닙니다",
+        "tg": "입니다 / 아닙니다"
+      }
+    ]
+  }
+}

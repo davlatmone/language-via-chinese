@@ -1,0 +1,1423 @@
+{
+  "id": "lesson-30",
+  "slug": "lesson-30",
+  "number": 30,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "복습",
+  "title": {
+    "ru": "Урок 30. Выжимка блока 5",
+    "en": "Lesson 30. Unit 5 review",
+    "zh": "第30课 · 第五单元总复习",
+    "uz": "30-dars. 5-blok xulosasi",
+    "tg": "Дарси 30. Хулосаи блоки 5"
+  },
+  "subtitle": {
+    "ru": "Всё главное из уроков 25–29 на одной странице: слова, грамматика, текст, диалог и итоговый тест на 20 вопросов.",
+    "en": "Everything important from lessons 25–29 on one page: words, grammar, a text, a dialogue and a 20-question final test.",
+    "zh": "第25–29课的重点都在这一页：单词、语法、课文、对话和20道综合测试题。",
+    "uz": "25–29-darslarning eng muhimi bir sahifada: soʻzlar, grammatika, matn, dialog va 20 savollik test.",
+    "tg": "Муҳимтарини дарсҳои 25–29 дар як саҳифа: калимаҳо, грамматика, матн, гуфтугӯ ва тести 20-саволӣ."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Пятый отрезок пройден: официальный стиль, вежливость к старшим, подарки, праздники и чувства. Нажмите на урок, чтобы вернуться к нему.",
+      "en": "The fifth leg is done: formal style, respect for elders, gifts, holidays and feelings. Tap a lesson to go back to it.",
+      "zh": "第五段完成了：正式体、对长辈的敬语、礼物、节日和情感。点击课程可以回去复习。",
+      "uz": "Beshinchi qism tugadi: rasmiy uslub, hurmat, sovgʻalar, bayramlar, hissiyotlar.",
+      "tg": "Қисми панҷум анҷом ёфт: услуби расмӣ, эҳтиром, тӯҳфаҳо, ҷашнҳо, эҳсосот."
+    },
+    "words": {
+      "ru": "Все слова блока. Сначала вспомните сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Recall each one first, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己回忆，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval eslang, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал ёд кунед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Вся грамматика блока 5 в одной таблице — 20 конструкций. Закройте рукой пример и попробуйте придумать свой.",
+      "en": "All 20 grammar patterns of unit 5 in one table. Cover the example and try to make up your own.",
+      "zh": "第五单元的20个语法一表看完。遮住例句，试着自己造一个。",
+      "uz": "5-blok grammatikasi bitta jadvalda — 20 ta qolip.",
+      "tg": "Грамматикаи блоки 5 дар як ҷадвал — 20 қолиб."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет бабушке Минджуна благодарственное письмо после 추석 — здесь слова и грамматика всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Li Wei writes a thank-you letter to Minjun’s grandma after 추석, using words and grammar from all five lessons. Read it aloud from start to finish.",
+      "zh": "中秋过后，李伟给民俊的奶奶写感谢信，用到了五课的单词和语法。从头到尾大声读一遍。",
+      "uz": "Li Vey 추석dan keyin Minjunning buvisiga rahmat xati yozadi.",
+      "tg": "Ли Вей баъди 추석 ба бибии Минҷун мактуби ташаккур менависад."
+    },
+    "dlg": {
+      "ru": "Сквозной диалог: у бабушки Минджуна день рождения, и друзья готовят ей сюрприз. Сыграйте обе роли по очереди.",
+      "en": "A through-dialogue: it’s Minjun’s grandma’s birthday and the friends prepare a surprise. Play both roles in turn.",
+      "zh": "综合对话：民俊奶奶过生日，两人给她准备惊喜。两个角色轮流练。",
+      "uz": "Minjunning buvisining tugʻilgan kuni, doʻstlar syurpriz tayyorlaydi.",
+      "tg": "Зодрӯзи бибии Минҷун, дӯстон сюрприз омода мекунанд."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам. В конце — разбор ошибок со ссылками на уроки.",
+      "en": "20 questions covering all the lessons. At the end you get a review of your mistakes with links to the lessons.",
+      "zh": "20道题覆盖全部课程。最后会有错题分析和对应课程的链接。",
+      "uz": "Barcha darslar boʻyicha 20 savol. Oxirida xatolar tahlili.",
+      "tg": "20 савол аз ҳамаи дарсҳо. Дар охир таҳлили хатоҳо."
+    },
+    "self": {
+      "ru": "Пять минут честной самопроверки: скажите вслух фразу-образец и отметьте, что получается.",
+      "en": "Five minutes of honest self-check: say the sample phrase aloud and tick what you can do.",
+      "zh": "五分钟自我检查：大声说出示例句，勾选你能做到的。",
+      "uz": "Besh daqiqa oʻzini tekshirish: namunani ovoz chiqarib ayting.",
+      "tg": "Панҷ дақиқа худсанҷӣ: намунаро баланд гӯед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Таблица грамматики",
+      "en": "Grammar table",
+      "zh": "语法总表",
+      "uz": "Grammatika jadvali",
+      "tg": "Ҷадвали грамматика"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "V-ㅂ니다 / 습니다",
+      "meaning": {
+        "ru": "официальный стиль",
+        "en": "formal style",
+        "zh": "正式体",
+        "uz": "rasmiy uslub",
+        "tg": "услуби расмӣ"
+      },
+      "example": "저는 서울에 삽니다.",
+      "zh": "",
+      "lesson": 25
+    },
+    {
+      "pattern": "V-ㅂ니까 / 습니까?",
+      "meaning": {
+        "ru": "официальный вопрос",
+        "en": "formal question",
+        "zh": "正式疑问",
+        "uz": "rasmiy savol",
+        "tg": "саволи расмӣ"
+      },
+      "example": "질문이 있습니까?",
+      "zh": "",
+      "lesson": 25
+    },
+    {
+      "pattern": "V-(으)십시오 · -지 마십시오",
+      "meaning": {
+        "ru": "официальная просьба",
+        "en": "formal request",
+        "zh": "正式请求",
+        "uz": "rasmiy iltimos",
+        "tg": "хоҳиши расмӣ"
+      },
+      "example": "잠시만 기다려 주십시오.",
+      "zh": "",
+      "lesson": 25
+    },
+    {
+      "pattern": "N입니다 · N이/가 아닙니다",
+      "meaning": {
+        "ru": "быть / не быть (офиц.)",
+        "en": "to be / not to be (formal)",
+        "zh": "是／不是（正式）",
+        "uz": "boʻlmoq / emas",
+        "tg": "будан / нест"
+      },
+      "example": "저는 학생이 아닙니다.",
+      "zh": "",
+      "lesson": 25
+    },
+    {
+      "pattern": "A/V-(으)시-",
+      "meaning": {
+        "ru": "знак уважения",
+        "en": "respect marker",
+        "zh": "尊敬标记",
+        "uz": "hurmat belgisi",
+        "tg": "аломати эҳтиром"
+      },
+      "example": "아버지께서 신문을 읽으세요.",
+      "zh": "",
+      "lesson": 26
+    },
+    {
+      "pattern": "N께서 · N께",
+      "meaning": {
+        "ru": "вежливые частицы",
+        "en": "honorific particles",
+        "zh": "敬语助词",
+        "uz": "hurmat yuklamalari",
+        "tg": "ҳиссачаҳои эҳтиромӣ"
+      },
+      "example": "할머니께 전화했어요.",
+      "zh": "",
+      "lesson": 26
+    },
+    {
+      "pattern": "계시다 · 드시다 · 주무시다",
+      "meaning": {
+        "ru": "быть · есть · спать (вежл.)",
+        "en": "be · eat · sleep (hon.)",
+        "zh": "在 · 吃 · 睡（敬语）",
+        "uz": "boʻlmoq · yemoq · uxlamoq",
+        "tg": "будан · хӯрдан · хоб"
+      },
+      "example": "할아버지께서 주무세요.",
+      "zh": "",
+      "lesson": 26
+    },
+    {
+      "pattern": "말씀 · 댁 · 연세 · 성함",
+      "meaning": {
+        "ru": "вежливые слова",
+        "en": "honorific nouns",
+        "zh": "敬语名词",
+        "uz": "hurmat soʻzlari",
+        "tg": "калимаҳои эҳтиромӣ"
+      },
+      "example": "성함이 어떻게 되세요?",
+      "zh": "",
+      "lesson": 26
+    },
+    {
+      "pattern": "N한테 주다 · N께 드리다",
+      "meaning": {
+        "ru": "давать / дарить старшему",
+        "en": "give / give to an elder",
+        "zh": "给／给长辈",
+        "uz": "bermoq / kattaga bermoq",
+        "tg": "додан / ба калонсол додан"
+      },
+      "example": "어머니께 꽃을 드렸어요.",
+      "zh": "",
+      "lesson": 27
+    },
+    {
+      "pattern": "V-아/어 주다 / 드리다",
+      "meaning": {
+        "ru": "сделать для кого-то",
+        "en": "do for someone",
+        "zh": "为别人做",
+        "uz": "qilib bermoq",
+        "tg": "карда додан"
+      },
+      "example": "할머니께 편지를 읽어 드렸어요.",
+      "zh": "",
+      "lesson": 27
+    },
+    {
+      "pattern": "V-아/어 드릴게요 / 드릴까요?",
+      "meaning": {
+        "ru": "предложить помощь",
+        "en": "offer help",
+        "zh": "主动帮忙",
+        "uz": "yordam taklifi",
+        "tg": "пешниҳоди кӯмак"
+      },
+      "example": "포장해 드릴까요?",
+      "zh": "",
+      "lesson": 27
+    },
+    {
+      "pattern": "V-(으)ㄹ래요?",
+      "meaning": {
+        "ru": "хотите? / я буду",
+        "en": "want to? / I’ll have",
+        "zh": "要……吗？／我要",
+        "uz": "xohlaysizmi?",
+        "tg": "мехоҳед?"
+      },
+      "example": "커피 마실래요?",
+      "zh": "",
+      "lesson": 27
+    },
+    {
+      "pattern": "V-(으)ㄹ 때 · N 때",
+      "meaning": {
+        "ru": "когда",
+        "en": "when",
+        "zh": "……的时候",
+        "uz": "…ganda",
+        "tg": "вақте ки"
+      },
+      "example": "밥을 먹을 때 휴대폰을 안 봐요.",
+      "zh": "",
+      "lesson": 28
+    },
+    {
+      "pattern": "V-았/었을 때",
+      "meaning": {
+        "ru": "когда (в прошлом)",
+        "en": "when (past)",
+        "zh": "（过去）……的时候",
+        "uz": "…gan paytda",
+        "tg": "вақте ки (гузашта)"
+      },
+      "example": "처음 한국에 왔을 때 몰랐어요.",
+      "zh": "",
+      "lesson": 28
+    },
+    {
+      "pattern": "A/V-지요? / -죠?",
+      "meaning": {
+        "ru": "правда ведь?",
+        "en": "…, right?",
+        "zh": "……吧？",
+        "uz": "shundaymi?",
+        "tg": "ҳамин тавр-ку?"
+      },
+      "example": "송편이 맛있죠?",
+      "zh": "",
+      "lesson": 28
+    },
+    {
+      "pattern": "N마다",
+      "meaning": {
+        "ru": "каждый",
+        "en": "every",
+        "zh": "每",
+        "uz": "har",
+        "tg": "ҳар"
+      },
+      "example": "추석마다 고향에 가요.",
+      "zh": "",
+      "lesson": 28
+    },
+    {
+      "pattern": "A-아/어 보여요",
+      "meaning": {
+        "ru": "выглядит",
+        "en": "looks",
+        "zh": "看起来",
+        "uz": "koʻrinadi",
+        "tg": "менамояд"
+      },
+      "example": "오늘 피곤해 보여요.",
+      "zh": "",
+      "lesson": 29
+    },
+    {
+      "pattern": "A-아/어하다",
+      "meaning": {
+        "ru": "чувства другого",
+        "en": "another’s feelings",
+        "zh": "别人的感受",
+        "uz": "boshqaning hissi",
+        "tg": "эҳсоси дигар"
+      },
+      "example": "동생이 강아지를 무서워해요.",
+      "zh": "",
+      "lesson": 29
+    },
+    {
+      "pattern": "A/V-겠어요",
+      "meaning": {
+        "ru": "наверное (сочувствие)",
+        "en": "must be (sympathy)",
+        "zh": "一定很……（同情）",
+        "uz": "…boʻlsa kerak",
+        "tg": "бояд…"
+      },
+      "example": "정말 피곤하겠어요.",
+      "zh": "",
+      "lesson": 29
+    },
+    {
+      "pattern": "ㄷ → ㄹ",
+      "meaning": {
+        "ru": "듣다 → 들어요, 걷다 → 걸어요",
+        "en": "듣다 → 들어요, 걷다 → 걸어요",
+        "zh": "듣다 → 들어요、걷다 → 걸어요",
+        "uz": "들어요, 걸어요",
+        "tg": "들어요, 걸어요"
+      },
+      "example": "매일 음악을 들어요.",
+      "zh": "",
+      "lesson": 29
+    }
+  ],
+  "text": [
+    {
+      "ko": "할머니께, 안녕하십니까? 저는 민준 씨 친구 리웨이입니다.",
+      "rom": "Halmeonikke, annyeonghasimnikka? Jeoneun Minjun ssi chingu Riweiimnida.",
+      "tr": {
+        "ru": "Дорогая бабушка, здравствуйте! Это Ли Вэй, друг Минджуна.",
+        "en": "Dear Grandma, hello! It’s Li Wei, Minjun’s friend.",
+        "zh": "奶奶，您好！我是民俊的朋友李伟。",
+        "uz": "Buvijon, assalomu alaykum! Men Minjunning doʻsti Li Veyman.",
+        "tg": "Бибиҷон, салом! Ман Ли Вей, дӯсти Минҷун."
+      },
+      "note": {
+        "ru": "N께 — в начале письма старшему",
+        "en": "N께 = “To …” in a letter to an elder",
+        "zh": "N께＝写给长辈的信的开头",
+        "uz": "kattaga xat boshida",
+        "tg": "дар аввали мактуб ба калонсол"
+      }
+    },
+    {
+      "ko": "추석 때 저를 따뜻하게 맞아 주셔서 정말 감사합니다.",
+      "rom": "Chuseok ttae jeoreul ttatteuthage maja jusyeoseo jeongmal gamsahamnida.",
+      "tr": {
+        "ru": "Огромное спасибо, что так тепло приняли меня на 추석.",
+        "en": "Thank you so much for welcoming me so warmly at 추석.",
+        "zh": "非常感谢您中秋时热情地接待我。",
+        "uz": "추석da meni iliq kutib olganingiz uchun katta rahmat.",
+        "tg": "Барои он ки дар 추석 маро гарм пазироӣ кардед, ташаккури зиёд."
+      },
+      "note": {
+        "ru": "맞다 — встречать (гостя)",
+        "en": "맞다 = to welcome (a guest)",
+        "zh": "맞다＝迎接",
+        "uz": "kutib olmoq",
+        "tg": "пешвоз гирифтан"
+      }
+    },
+    {
+      "ko": "처음 할머니 댁에 갔을 때 정말 많이 긴장했습니다.",
+      "rom": "Cheoeum halmeoni daege gasseul ttae jeongmal mani ginjanghaetseumnida.",
+      "tr": {
+        "ru": "Когда я впервые пришёл в ваш дом, я очень волновался.",
+        "en": "When I first came to your home, I was really nervous.",
+        "zh": "第一次去您家的时候，我特别紧张。",
+        "uz": "Uyingizga ilk borganimda juda hayajonlandim.",
+        "tg": "Бори аввал ба хонаатон омада, хеле ҳаяҷон кашидам."
+      }
+    },
+    {
+      "ko": "그런데 할머니께서 웃으시면서 \"많이 먹어요.\" 하고 말씀하셨어요.",
+      "rom": "Geureonde halmeonikkeseo useusimyeonseo \"mani meogeoyo.\" hago malsseumhasyeosseoyo.",
+      "tr": {
+        "ru": "Но вы с улыбкой сказали: «Кушай побольше».",
+        "en": "But you smiled and said, “Eat plenty.”",
+        "zh": "可是您笑着说：“多吃点。”",
+        "uz": "Lekin siz kulib: «Koʻp yeng», dedingiz.",
+        "tg": "Аммо шумо табассумкунон гуфтед: «Бисёр хӯр»."
+      }
+    },
+    {
+      "ko": "같이 송편을 빚을 때 정말 즐거웠습니다. 제 송편은 좀 이상했지요?",
+      "rom": "Gachi songpyeoneul bijeul ttae jeongmal jeulgeowotseumnida. Je songpyeoneun jom isanghaetjiyo?",
+      "tr": {
+        "ru": "Лепить с вами сонпхён было очень весело. Мои сонпхён вышли странноватыми, правда?",
+        "en": "Making songpyeon with you was such fun. Mine came out a bit odd, didn’t they?",
+        "zh": "和您一起包松饼特别开心。我包的松饼有点奇怪吧？",
+        "uz": "Birga songpyon yasash juda quvnoq edi. Meniki gʻalati chiqdi-ya?",
+        "tg": "Якҷоя сонпён сохтан хеле шод буд. Аз они ман аҷиб баромад-а?"
+      }
+    },
+    {
+      "ko": "할머니께서 주신 떡은 기숙사 친구들하고 같이 먹었습니다. 모두 맛있어 했습니다.",
+      "rom": "Halmeonikkeseo jusin tteogeun gisuksa chingudeulhago gachi meogeotseumnida. Modu masisseo haetseumnida.",
+      "tr": {
+        "ru": "Рисовые пирожки, которые вы дали, я съел с друзьями из общежития. Всем очень понравилось.",
+        "en": "I shared the rice cakes you gave me with my dorm friends. Everyone loved them.",
+        "zh": "您给的年糕我和宿舍的朋友一起吃了，大家都说好吃。",
+        "uz": "Bergan tteokingizni doʻstlarim bilan yedik. Hammaga yoqdi.",
+        "tg": "Ттоки додаатонро бо дӯстонам хӯрдем. Ба ҳама писанд омад."
+      },
+      "note": {
+        "ru": "맛있어 하다 — «находить вкусным» (о других)",
+        "en": "맛있어 하다 = “find tasty” (about others)",
+        "zh": "맛있어 하다＝（别人）觉得好吃",
+        "uz": "mazali deb bildi",
+        "tg": "болаззат ёфтанд"
+      }
+    },
+    {
+      "ko": "할머니 댁에 있을 때 베이징에 계신 우리 할머니가 많이 그리웠습니다.",
+      "rom": "Halmeoni daege isseul ttae Beijinge gyesin uri halmeoniga mani geuriwotseumnida.",
+      "tr": {
+        "ru": "В вашем доме я очень скучал по своей бабушке, которая в Пекине.",
+        "en": "While I was at your home, I really missed my own grandma in Beijing.",
+        "zh": "在您家的时候，我很想念在北京的奶奶。",
+        "uz": "Uyingizda Pekindagi buvimni juda sogʻindim.",
+        "tg": "Дар хонаатон бибии худамро дар Пекин хеле соғиндам."
+      },
+      "note": {
+        "ru": "계신 — «которая находится» (урок 33)",
+        "en": "계신 = “who is (there)” (lesson 33)",
+        "zh": "계신＝在……的（第33课）",
+        "uz": "…dagi",
+        "tg": "…будагӣ"
+      }
+    },
+    {
+      "ko": "요즘 날씨가 추우니까 감기 조심하십시오.",
+      "rom": "Yojeum nalssiga chuunikka gamgi josimhasipsio.",
+      "tr": {
+        "ru": "Сейчас холодно, так что берегитесь простуды.",
+        "en": "It’s getting cold, so please take care not to catch a cold.",
+        "zh": "最近天气冷，请小心感冒。",
+        "uz": "Havo sovuq, shamollab qolmang.",
+        "tg": "Ҳаво хунук аст, аз шамолхӯрӣ эҳтиёт шавед."
+      }
+    },
+    {
+      "ko": "다음 설날에도 꼭 세배를 드리러 가겠습니다.",
+      "rom": "Daeum Seollaledo kkok sebaereul deurireo gagetseumnida.",
+      "tr": {
+        "ru": "На следующий 설날 обязательно приду к вам с новогодним поклоном.",
+        "en": "Next 설날 I’ll definitely come to give you a New Year’s bow.",
+        "zh": "明年春节我也一定去给您拜年。",
+        "uz": "Keyingi 설날da albatta taʼzimga boraman.",
+        "tg": "Дар 설날-и оянда ҳатман барои таъзим меоям."
+      },
+      "note": {
+        "ru": "세배를 드리다 — кланяться старшим",
+        "en": "세배를 드리다 = to give the New Year’s bow",
+        "zh": "세배를 드리다＝拜年",
+        "uz": "taʼzim qilmoq",
+        "tg": "таъзим кардан"
+      }
+    },
+    {
+      "ko": "항상 건강하십시오. 리웨이 올림",
+      "rom": "Hangsang geonganghasipsio. Riwei ollim",
+      "tr": {
+        "ru": "Будьте всегда здоровы. С уважением, Ли Вэй.",
+        "en": "Please stay healthy always. Respectfully, Li Wei.",
+        "zh": "祝您永远健康。李伟敬上",
+        "uz": "Doim sogʻ boʻling. Hurmat bilan, Li Vey.",
+        "tg": "Ҳамеша саломат бошед. Бо эҳтиром, Ли Вей."
+      },
+      "note": {
+        "ru": "올림 — «с уважением» (подпись)",
+        "en": "올림 = “respectfully” (signature)",
+        "zh": "올림＝敬上",
+        "uz": "hurmat bilan",
+        "tg": "бо эҳтиром"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 다음 주 토요일이 할머니 생신이에요.",
+        "rom": "Riwei ssi, daeum ju toyoiri halmeoni saengsinieyo.",
+        "tr": {
+          "ru": "Ли Вэй, в следующую субботу у бабушки день рождения.",
+          "en": "Li Wei, next Saturday is Grandma’s birthday.",
+          "zh": "李伟，下周六是奶奶的生日。",
+          "uz": "Li Vey, kelasi shanba buvimning tugʻilgan kuni.",
+          "tg": "Ли Вей, шанбеи оянда зодрӯзи бибиам аст."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "정말요? 연세가 어떻게 되세요?",
+        "rom": "Jeongmaryo? Yeonsega eotteoke doeseyo?",
+        "tr": {
+          "ru": "Правда? А сколько ей исполняется?",
+          "en": "Really? How old will she be?",
+          "zh": "真的吗？奶奶多大年纪了？",
+          "uz": "Rostdanmi? Necha yoshga toʻladilar?",
+          "tg": "Ростӣ? Чандсола мешаванд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "여든셋이 되세요. 가족들이 다 모여서 깜짝 파티를 하려고 해요.",
+        "rom": "Yeodeunsesi doeseyo. Gajokdeuri da moyeoseo kkamjjak patireul haryeogo haeyo.",
+        "tr": {
+          "ru": "Восемьдесят три. Вся семья соберётся, хотим устроить сюрприз.",
+          "en": "Eighty-three. The whole family will gather for a surprise party.",
+          "zh": "八十三岁了。全家人打算聚在一起办一个惊喜派对。",
+          "uz": "Sakson uch. Oila yigʻilib, syurpriz qilmoqchimiz.",
+          "tg": "Ҳаштоду се. Тамоми оила ҷамъ шуда, сюрприз карданӣ ҳастем."
+        },
+        "note": {
+          "ru": "깜짝 파티 — вечеринка-сюрприз",
+          "en": "깜짝 파티 = surprise party",
+          "zh": "깜짝 파티＝惊喜派对",
+          "uz": "syurpriz bazm",
+          "tg": "зиёфати сюрприз"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋겠어요! 저도 뭔가 해 드리고 싶어요. 할머니께서 뭘 좋아하세요?",
+        "rom": "Jokesseoyo! Jeodo mwonga hae deurigo sipeoyo. Halmeonikkeseo mwol joahaseyo?",
+        "tr": {
+          "ru": "Здорово! Я тоже хочу что-нибудь для неё сделать. Что бабушка любит?",
+          "en": "How lovely! I want to do something for her too. What does Grandma like?",
+          "zh": "太好了！我也想为奶奶做点什么。奶奶喜欢什么？",
+          "uz": "Zoʻr! Men ham biror narsa qilib bermoqchiman. Buvingiz nimani yoqtiradi?",
+          "tg": "Олӣ! Ман ҳам чизе карда додан мехоҳам. Бибӣ чиро дӯст медоранд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "노래를 듣는 걸 좋아하세요. 옛날 노래를 들으실 때 항상 행복해 보여요.",
+        "rom": "Noraereul deunneun geol joahaseyo. Yennal noraereul deureusil ttae hangsang haengbokae boyeoyo.",
+        "tr": {
+          "ru": "Она любит слушать песни. Когда слушает старые песни, всегда выглядит счастливой.",
+          "en": "She loves listening to songs. She always looks happy when she listens to old songs.",
+          "zh": "她喜欢听歌。听老歌的时候总是看起来很幸福。",
+          "uz": "Qoʻshiq tinglashni yaxshi koʻradi. Eski qoʻshiqlarda doim baxtli koʻrinadi.",
+          "tg": "Суруд гӯш карданро дӯст медоранд. Ҳангоми сурудҳои кӯҳна ҳамеша хушбахт менамоянд."
+        },
+        "note": {
+          "ru": "듣는 걸 — «слушать» как существительное",
+          "en": "듣는 걸 = “listening” as a noun",
+          "zh": "듣는 걸＝听（名词化）",
+          "uz": "tinglashni",
+          "tg": "гӯш карданро"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 제가 중국 노래를 한 곡 불러 드릴까요? 할머니께서 놀라시겠죠?",
+        "rom": "Geureom jega Jungguk noraereul han gok bulleo deurilkkayo? Halmeonikkeseo nollasigetjyo?",
+        "tr": {
+          "ru": "Тогда, может, я спою ей китайскую песню? Бабушка удивится, правда?",
+          "en": "Then shall I sing her a Chinese song? Grandma would be surprised, wouldn’t she?",
+          "zh": "那我给奶奶唱一首中文歌怎么样？奶奶会很惊讶吧？",
+          "uz": "Unda men xitoycha qoʻshiq aytib beraymi? Buvingiz hayron qoladi-ya?",
+          "tg": "Пас ман як суруди чинӣ хонда диҳам? Бибӣ ҳайрон мешаванд-а?"
+        },
+        "note": {
+          "ru": "부르다 → 불러 (르); 곡 — счётное для песен",
+          "en": "부르다 → 불러 (르); 곡 = counter for songs",
+          "zh": "부르다 → 불러（르）；곡＝首",
+          "uz": "→ 불러",
+          "tg": "→ 불러"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 정말 좋아하실 거예요! 선물은 뭐 드릴래요?",
+        "rom": "Wa, jeongmal joahasil geoyeyo! Seonmureun mwo deurillaeyo?",
+        "tr": {
+          "ru": "Ого, ей точно понравится! А что подарите?",
+          "en": "Wow, she’ll love it! And what will you give her?",
+          "zh": "哇，她一定会喜欢的！你要送什么礼物？",
+          "uz": "Voy, juda yoqadi! Sovgʻaga nima berasiz?",
+          "tg": "Во, ҳатман писанд мекунанд! Чӣ тӯҳфа медиҳед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "따뜻한 목도리를 드릴래요. 겨울마다 바람이 많이 불죠?",
+        "rom": "Ttatteuthan mokdorireul deurillaeyo. Gyeoulmada barami mani buljyo?",
+        "tr": {
+          "ru": "Подарю тёплый шарф. Каждую зиму ведь сильный ветер, правда?",
+          "en": "I’ll give her a warm scarf. It’s always windy every winter, isn’t it?",
+          "zh": "我要送一条暖和的围巾。每年冬天风都很大吧？",
+          "uz": "Issiq sharf beraman. Har qish shamol kuchli-ya?",
+          "tg": "Шарфи гарм медиҳам. Ҳар зимистон шамол сахт-а?"
+        },
+        "note": {
+          "ru": "목도리 — шарф",
+          "en": "목도리 = scarf",
+          "zh": "목도리＝围巾",
+          "uz": "sharf",
+          "tg": "шарф"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "맞아요. 할머니께서 정말 기뻐하시겠어요. 리웨이 씨, 고마워요.",
+        "rom": "Majayo. Halmeonikkeseo jeongmal gippeohasigesseoyo. Riwei ssi, gomawoyo.",
+        "tr": {
+          "ru": "Точно. Бабушка будет очень рада. Спасибо, Ли Вэй.",
+          "en": "Right. Grandma will be so pleased. Thank you, Li Wei.",
+          "zh": "没错。奶奶一定会很高兴。李伟，谢谢你。",
+          "uz": "Toʻgʻri. Buvim juda xursand boʻladi. Rahmat, Li Vey.",
+          "tg": "Дуруст. Бибиам хеле хурсанд мешаванд. Ташаккур, Ли Вей."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아니에요. 할머니 덕분에 한국에 가족이 생겼어요.",
+        "rom": "Anieyo. Halmeoni deokbune Hanguke gajogi saenggyeosseoyo.",
+        "tr": {
+          "ru": "Что вы. Благодаря бабушке у меня в Корее появилась семья.",
+          "en": "Not at all. Thanks to Grandma, I now have a family in Korea.",
+          "zh": "哪里。托奶奶的福，我在韩国也有了家人。",
+          "uz": "Yoʻq-ey. Buvingiz tufayli Koreyada oilam paydo boʻldi.",
+          "tg": "Не. Ба шарофати бибӣ дар Корея оила пайдо кардам."
+        },
+        "note": {
+          "ru": "생기다 — появиться",
+          "en": "생기다 = to come to have",
+          "zh": "생기다＝有了",
+          "uz": "paydo boʻlmoq",
+          "tg": "пайдо шудан"
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "«Я живу в Сеуле.» (официально)",
+        "en": "“I live in Seoul.” (formal)",
+        "zh": "“我住在首尔。”（正式）",
+        "uz": "«Seulda yashayman.» (rasmiy)",
+        "tg": "«Дар Сеул зиндагӣ мекунам.» (расмӣ)"
+      },
+      "options": [
+        "저는 서울에 삽니다.",
+        "저는 서울에 살습니다.",
+        "저는 서울에 살아습니다."
+      ],
+      "why": {
+        "ru": "살다: ㄹ выпадает → 삽니다",
+        "en": "ㄹ drops → 삽니다",
+        "zh": "ㄹ 脱落 → 삽니다",
+        "uz": "→ 삽니다",
+        "tg": "→ 삽니다"
+      },
+      "lesson": 25
+    },
+    {
+      "prompt": {
+        "ru": "«Не бегайте, пожалуйста.» (объявление)",
+        "en": "“Please don’t run.” (announcement)",
+        "zh": "“请不要奔跑。”（广播）",
+        "uz": "«Yugurmang.» (eʼlon)",
+        "tg": "«Надавед.» (эълон)"
+      },
+      "options": [
+        "뛰지 마십시오.",
+        "뛰고 마십시오.",
+        "뛰지 마습니다."
+      ],
+      "why": {
+        "ru": "«не делайте» → -지 마십시오",
+        "en": "“don’t” → -지 마십시오",
+        "zh": "“请不要” → -지 마십시오",
+        "uz": "→ -지 마십시오",
+        "tg": "→ -지 마십시오"
+      },
+      "lesson": 25
+    },
+    {
+      "prompt": {
+        "ru": "«Есть вопросы?» (официально)",
+        "en": "“Are there any questions?” (formal)",
+        "zh": "“有问题吗？”（正式）",
+        "uz": "«Savol bormi?» (rasmiy)",
+        "tg": "«Савол ҳаст?» (расмӣ)"
+      },
+      "options": [
+        "질문이 있습니까?",
+        "질문이 있ㅂ니까?",
+        "질문이 있십시오?"
+      ],
+      "why": {
+        "ru": "согласная → 습니까?",
+        "en": "consonant → 습니까?",
+        "zh": "有收音 → 습니까?",
+        "uz": "→ 습니까",
+        "tg": "→ 습니까"
+      },
+      "lesson": 25
+    },
+    {
+      "prompt": {
+        "ru": "«Бабушка дома?»",
+        "en": "“Is Grandma at home?”",
+        "zh": "“奶奶在家吗？”",
+        "uz": "«Buvi uydami?»",
+        "tg": "«Бибӣ дар хона ҳастанд?»"
+      },
+      "options": [
+        "할머니께서 댁에 계세요?",
+        "할머니께서 집에 있어요?",
+        "할머니께 댁에 계세요?"
+      ],
+      "why": {
+        "ru": "старший + находится → 께서 … 계세요",
+        "en": "elder + is somewhere → 께서 … 계세요",
+        "zh": "长辈 + 在 → 께서……계세요",
+        "uz": "→ 께서 … 계세요",
+        "tg": "→ 께서 … 계세요"
+      },
+      "lesson": 26
+    },
+    {
+      "prompt": {
+        "ru": "«Дедушка, кушайте, пожалуйста.»",
+        "en": "“Grandpa, please eat.”",
+        "zh": "“爷爷，请吃饭。”",
+        "uz": "«Bobo, ovqatlaning.»",
+        "tg": "«Бобо, хӯрок хӯред.»"
+      },
+      "options": [
+        "할아버지, 진지 드세요.",
+        "할아버지, 밥 먹으세요.",
+        "할아버지, 진지 먹어요."
+      ],
+      "why": {
+        "ru": "старшему: 먹다 → 드시다",
+        "en": "to an elder: 먹다 → 드시다",
+        "zh": "对长辈：먹다 → 드시다",
+        "uz": "→ 드세요",
+        "tg": "→ 드세요"
+      },
+      "lesson": 26
+    },
+    {
+      "prompt": {
+        "ru": "«Я позвонил учителю.»",
+        "en": "“I called my teacher.”",
+        "zh": "“我给老师打了电话。”",
+        "uz": "«Ustozga qoʻngʻiroq qildim.»",
+        "tg": "«Ба муаллим занг задам.»"
+      },
+      "options": [
+        "선생님께 전화했어요.",
+        "선생님께서 전화했어요.",
+        "선생님께 전화하셨어요."
+      ],
+      "why": {
+        "ru": "«кому» → 께; звоню я → без -시-",
+        "en": "“to” → 께; I call → no -시-",
+        "zh": "“给” → 께；我打 → 不用 -시-",
+        "uz": "→ 께 … 했어요",
+        "tg": "→ 께 … 했어요"
+      },
+      "lesson": 26
+    },
+    {
+      "prompt": {
+        "ru": "«Я подарил маме цветы.»",
+        "en": "“I gave my mother flowers.”",
+        "zh": "“我送了妈妈花。”",
+        "uz": "«Onamga gul berdim.»",
+        "tg": "«Ба модарам гул додам.»"
+      },
+      "options": [
+        "어머니께 꽃을 드렸어요.",
+        "어머니께 꽃을 줬어요.",
+        "어머니께서 꽃을 드렸어요."
+      ],
+      "why": {
+        "ru": "старшему → 께 드리다",
+        "en": "to an elder → 께 드리다",
+        "zh": "给长辈 → 께 드리다",
+        "uz": "→ 께 드렸어요",
+        "tg": "→ 께 드렸어요"
+      },
+      "lesson": 27
+    },
+    {
+      "prompt": {
+        "ru": "«Давайте я помогу.»",
+        "en": "“Let me help you.”",
+        "zh": "“我来帮您。”",
+        "uz": "«Men yordam beraman.»",
+        "tg": "«Ман кӯмак мекунам.»"
+      },
+      "options": [
+        "제가 도와 드릴게요.",
+        "제가 도와 드릴래요?",
+        "제가 도와 주세요."
+      ],
+      "why": {
+        "ru": "обещание → -아/어 드릴게요",
+        "en": "promise → -아/어 드릴게요",
+        "zh": "承诺 → -아/어 드릴게요",
+        "uz": "→ 드릴게요",
+        "tg": "→ 드릴게요"
+      },
+      "lesson": 27
+    },
+    {
+      "prompt": {
+        "ru": "«Хотите кофе?» (другу)",
+        "en": "“Want some coffee?” (to a friend)",
+        "zh": "“要喝咖啡吗？”（对朋友）",
+        "uz": "«Qahva ichasizmi?» (doʻstga)",
+        "tg": "«Қаҳва менӯшед?» (ба дӯст)"
+      },
+      "options": [
+        "커피 마실래요?",
+        "커피 마실게요?",
+        "커피 마시을래요?"
+      ],
+      "why": {
+        "ru": "предложение → -(으)ㄹ래요?",
+        "en": "offer → -(으)ㄹ래요?",
+        "zh": "建议 → -(으)ㄹ래요?",
+        "uz": "→ 마실래요",
+        "tg": "→ 마실래요"
+      },
+      "lesson": 27
+    },
+    {
+      "prompt": {
+        "ru": "«Когда я ем, я не смотрю телефон.»",
+        "en": "“When I eat, I don’t look at my phone.”",
+        "zh": "“吃饭的时候我不看手机。”",
+        "uz": "«Ovqatlanganda telefonga qaramayman.»",
+        "tg": "«Ҳангоми хӯрок ба телефон намебинам.»"
+      },
+      "options": [
+        "밥을 먹을 때 휴대폰을 안 봐요.",
+        "밥을 먹 때 휴대폰을 안 봐요.",
+        "밥을 먹으면 때 휴대폰을 안 봐요."
+      ],
+      "why": {
+        "ru": "먹 — согласная → 을 때",
+        "en": "consonant → 을 때",
+        "zh": "有收音 → 을 때",
+        "uz": "→ 먹을 때",
+        "tg": "→ 먹을 때"
+      },
+      "lesson": 28
+    },
+    {
+      "prompt": {
+        "ru": "«Когда я впервые приехал в Корею, было трудно.»",
+        "en": "“When I first came to Korea, it was hard.”",
+        "zh": "“刚来韩国的时候很辛苦。”",
+        "uz": "«Koreyaga ilk kelganimda qiyin edi.»",
+        "tg": "«Вақте бори аввал ба Корея омадам, душвор буд.»"
+      },
+      "options": [
+        "처음 한국에 왔을 때 힘들었어요.",
+        "처음 한국에 올 때마다 힘들었어요.",
+        "처음 한국에 왔으면 때 힘들었어요."
+      ],
+      "why": {
+        "ru": "уже приехал → -았/었을 때",
+        "en": "already came → -았/었을 때",
+        "zh": "已经来了 → -았/었을 때",
+        "uz": "→ 왔을 때",
+        "tg": "→ 왔을 때"
+      },
+      "lesson": 28
+    },
+    {
+      "prompt": {
+        "ru": "«Каждые выходные хожу в горы.»",
+        "en": "“I go hiking every weekend.”",
+        "zh": "“每个周末我都去爬山。”",
+        "uz": "«Har dam olish kuni toqqa boraman.»",
+        "tg": "«Ҳар рӯзи истироҳат ба кӯҳ меравам.»"
+      },
+      "options": [
+        "주말마다 등산을 가요.",
+        "매 주말마다에 등산을 가요.",
+        "주말때마다는 등산을 가요요."
+      ],
+      "why": {
+        "ru": "«каждый» → N마다",
+        "en": "“every” → N마다",
+        "zh": "“每” → N마다",
+        "uz": "→ 주말마다",
+        "tg": "→ 주말마다"
+      },
+      "lesson": 28
+    },
+    {
+      "prompt": {
+        "ru": "«Вы сегодня выглядите усталым.»",
+        "en": "“You look tired today.”",
+        "zh": "“你今天看起来很累。”",
+        "uz": "«Bugun charchagan koʻrinasiz.»",
+        "tg": "«Имрӯз хаста менамоед.»"
+      },
+      "options": [
+        "오늘 피곤해 보여요.",
+        "오늘 피곤하 보여요.",
+        "오늘 피곤해해 보여요."
+      ],
+      "why": {
+        "ru": "피곤하다 → 피곤해 보여요",
+        "en": "→ 피곤해 보여요",
+        "zh": "→ 피곤해 보여요",
+        "uz": "→ 피곤해 보여요",
+        "tg": "→ 피곤해 보여요"
+      },
+      "lesson": 29
+    },
+    {
+      "prompt": {
+        "ru": "«Младшая сестра боится собак.»",
+        "en": "“My younger sister is scared of dogs.”",
+        "zh": "“妹妹怕狗。”",
+        "uz": "«Singlim itdan qoʻrqadi.»",
+        "tg": "«Хоҳарам аз саг метарсад.»"
+      },
+      "options": [
+        "동생이 개를 무서워해요.",
+        "동생이 개를 무서워요.",
+        "동생이 개를 무섭어해요."
+      ],
+      "why": {
+        "ru": "о другом → -아/어하다",
+        "en": "about someone else → -아/어하다",
+        "zh": "说别人 → -아/어하다",
+        "uz": "→ 무서워해요",
+        "tg": "→ 무서워해요"
+      },
+      "lesson": 29
+    },
+    {
+      "prompt": {
+        "ru": "«Каждое утро я слушаю музыку.»",
+        "en": "“I listen to music every morning.”",
+        "zh": "“我每天早上听音乐。”",
+        "uz": "«Har tong musiqa tinglayman.»",
+        "tg": "«Ҳар субҳ мусиқӣ гӯш мекунам.»"
+      },
+      "options": [
+        "아침마다 음악을 들어요.",
+        "아침마다 음악을 듣어요.",
+        "아침마다 음악을 들러요."
+      ],
+      "why": {
+        "ru": "듣다: ㄷ → ㄹ",
+        "en": "듣다: ㄷ → ㄹ",
+        "zh": "듣다：ㄷ → ㄹ",
+        "uz": "→ 들어요",
+        "tg": "→ 들어요"
+      },
+      "lesson": 29
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "안내",
+      "optionsL": [
+        {
+          "ru": "информация, объявление",
+          "en": "information, guidance",
+          "zh": "广播，导览",
+          "uz": "maʼlumot, eʼlon",
+          "tg": "маълумот, эълон"
+        },
+        {
+          "ru": "выход",
+          "en": "exit",
+          "zh": "出口",
+          "uz": "chiqish",
+          "tg": "баромадгоҳ"
+        },
+        {
+          "ru": "пассажир",
+          "en": "passenger",
+          "zh": "乘客",
+          "uz": "yoʻlovchi",
+          "tg": "мусофир"
+        }
+      ],
+      "why": {
+        "ru": "안내 방송 — объявление",
+        "en": "안내 방송 = announcement",
+        "zh": "안내 방송＝广播通知",
+        "uz": "eʼlon",
+        "tg": "эълон"
+      },
+      "lesson": 25
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "연세",
+      "optionsL": [
+        {
+          "ru": "возраст (вежливо)",
+          "en": "age (honorific)",
+          "zh": "年纪（敬语）",
+          "uz": "yosh (hurmat)",
+          "tg": "синну сол (эҳтиромӣ)"
+        },
+        {
+          "ru": "имя (вежливо)",
+          "en": "name (honorific)",
+          "zh": "姓名（敬语）",
+          "uz": "ism (hurmat)",
+          "tg": "ном (эҳтиромӣ)"
+        },
+        {
+          "ru": "дом (вежливо)",
+          "en": "home (honorific)",
+          "zh": "府上",
+          "uz": "uy (hurmat)",
+          "tg": "хона (эҳтиромӣ)"
+        }
+      ],
+      "why": {
+        "ru": "вежливое 나이",
+        "en": "polite 나이",
+        "zh": "나이 的敬语",
+        "uz": "나이ning hurmat shakli",
+        "tg": "шакли эҳтиромии 나이"
+      },
+      "lesson": 26
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "고르다",
+      "optionsL": [
+        {
+          "ru": "выбирать",
+          "en": "to choose",
+          "zh": "挑选",
+          "uz": "tanlamoq",
+          "tg": "интихоб кардан"
+        },
+        {
+          "ru": "упаковывать",
+          "en": "to wrap",
+          "zh": "包装",
+          "uz": "oʻramoq",
+          "tg": "печондан"
+        },
+        {
+          "ru": "обменять",
+          "en": "to exchange",
+          "zh": "交换",
+          "uz": "almashtirmoq",
+          "tg": "иваз кардан"
+        }
+      ],
+      "why": {
+        "ru": "르: 골라요",
+        "en": "르: 골라요",
+        "zh": "르：골라요",
+        "uz": "→ 골라요",
+        "tg": "→ 골라요"
+      },
+      "lesson": 27
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "소원",
+      "optionsL": [
+        {
+          "ru": "желание",
+          "en": "wish",
+          "zh": "愿望",
+          "uz": "tilak",
+          "tg": "орзу"
+        },
+        {
+          "ru": "традиция",
+          "en": "tradition",
+          "zh": "传统",
+          "uz": "anʼana",
+          "tg": "анъана"
+        },
+        {
+          "ru": "родственники",
+          "en": "relatives",
+          "zh": "亲戚",
+          "uz": "qarindoshlar",
+          "tg": "хешовандон"
+        }
+      ],
+      "why": {
+        "ru": "소원을 빌어요 — загадываю желание",
+        "en": "소원을 빌어요 = I make a wish",
+        "zh": "소원을 빌어요＝许愿",
+        "uz": "tilak tilayman",
+        "tg": "орзу мекунам"
+      },
+      "lesson": 28
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "그립다",
+      "optionsL": [
+        {
+          "ru": "скучать, тосковать",
+          "en": "to miss, long for",
+          "zh": "想念",
+          "uz": "sogʻinmoq",
+          "tg": "соғинтан"
+        },
+        {
+          "ru": "завидовать",
+          "en": "to envy",
+          "zh": "羡慕",
+          "uz": "havas qilmoq",
+          "tg": "ҳавас кардан"
+        },
+        {
+          "ru": "удивляться",
+          "en": "to be surprised",
+          "zh": "吃惊",
+          "uz": "hayron qolmoq",
+          "tg": "ҳайрон шудан"
+        }
+      ],
+      "why": {
+        "ru": "고향이 그리워요 — скучаю по дому",
+        "en": "고향이 그리워요 = I miss home",
+        "zh": "고향이 그리워요＝想家",
+        "uz": "yurtni sogʻindim",
+        "tg": "ватанро соғинам"
+      },
+      "lesson": 29
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Представиться в официальном стиле",
+        "en": "Introduce myself in the formal style",
+        "zh": "用正式体做自我介绍",
+        "uz": "Rasmiy uslubda oʻzimni tanishtira olaman",
+        "tg": "Худро бо услуби расмӣ муаррифӣ карда метавонам"
+      },
+      "say": "저는 {name}입니다. {country}에서 왔습니다.",
+      "lesson": 25,
+      "ex": "저는 리웨이입니다. 중국에서 왔습니다."
+    },
+    {
+      "can": {
+        "ru": "Понять объявление в метро",
+        "en": "Understand a metro announcement",
+        "zh": "听懂地铁广播",
+        "uz": "Metro eʼlonini tushuna olaman",
+        "tg": "Эълони метроро фаҳмида метавонам"
+      },
+      "say": "이번 역은 {place}입니다.",
+      "lesson": 25,
+      "ex": "이번 역은 시청역입니다. 문이 닫힙니다."
+    },
+    {
+      "can": {
+        "ru": "Вежливо рассказать о старшем",
+        "en": "Talk politely about an elder",
+        "zh": "礼貌地介绍长辈",
+        "uz": "Katta haqida hurmat bilan gapira olaman",
+        "tg": "Дар бораи калонсол боэҳтиром гуфта метавонам"
+      },
+      "say": "우리 {person}께서는 {action}-(으)세요.",
+      "lesson": 26,
+      "ex": "우리 할머니께서는 부산에 사세요."
+    },
+    {
+      "can": {
+        "ru": "Спросить старшего об имени и возрасте",
+        "en": "Ask an elder their name and age",
+        "zh": "问长辈的姓名和年龄",
+        "uz": "Kattadan ismi va yoshini soʻray olaman",
+        "tg": "Аз калонсол ном ва синну солро пурсида метавонам"
+      },
+      "say": "성함이 / 연세가 어떻게 되세요?",
+      "lesson": 26,
+      "ex": "할머니, 연세가 어떻게 되세요?"
+    },
+    {
+      "can": {
+        "ru": "Вручить подарок и предложить помощь",
+        "en": "Give a gift and offer help",
+        "zh": "送礼物并主动帮忙",
+        "uz": "Sovgʻa berib, yordam taklif qila olaman",
+        "tg": "Тӯҳфа дода, кӯмак пешниҳод карда метавонам"
+      },
+      "say": "{person}께 {thing}을/를 드릴게요.",
+      "lesson": 27,
+      "ex": "제가 들어 드릴게요. 어머니께 꽃을 드렸어요."
+    },
+    {
+      "can": {
+        "ru": "Рассказать о празднике и детстве",
+        "en": "Talk about a holiday and my childhood",
+        "zh": "介绍节日和小时候",
+        "uz": "Bayram va bolaligim haqida gapira olaman",
+        "tg": "Дар бораи ҷашн ва кӯдакӣ гуфта метавонам"
+      },
+      "say": "{day} 때 {action}. 어렸을 때 {action}.",
+      "lesson": 28,
+      "ex": "설날 때 가족이 모여요. 어렸을 때 세뱃돈을 받았어요."
+    },
+    {
+      "can": {
+        "ru": "Сказать, как выглядит собеседник, и посочувствовать",
+        "en": "Say how someone looks and show sympathy",
+        "zh": "说出对方看起来怎么样，并表示同情",
+        "uz": "Suhbatdosh qanday koʻrinishini aytib, hamdardlik bildira olaman",
+        "tg": "Гуфта метавонам, ки ҳамсӯҳбат чӣ гуна менамояд ва ҳамдардӣ кунам"
+      },
+      "say": "피곤해 보여요. 힘들겠어요.",
+      "lesson": 29,
+      "ex": "오늘 피곤해 보여요. 정말 힘들겠어요."
+    },
+    {
+      "can": {
+        "ru": "Рассказать о чувствах другого человека",
+        "en": "Talk about another person’s feelings",
+        "zh": "说别人的感受",
+        "uz": "Boshqa odamning hissi haqida gapira olaman",
+        "tg": "Дар бораи эҳсоси каси дигар гуфта метавонам"
+      },
+      "say": "{person}이/가 {thing}을/를 좋아해요 / 무서워해요.",
+      "lesson": 29,
+      "ex": "동생이 강아지를 무서워해요."
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "할머니, 생신 축하드립니다",
+    "fact": {
+      "ru": "День рождения пожилых людей в Корее — большое событие. 60-летие когда-то называли 환갑 и отмечали пышным пиром: дожить до полного цикла восточного календаря считалось огромной удачей. Сейчас люди живут дольше, поэтому громко празднуют скорее 칠순 (70) и 팔순 (80). А на любом дне рождения поют одну и ту же песню на мотив Happy Birthday: «생일 축하합니다~».",
+      "en": "An elderly person’s birthday is a big event in Korea. The 60th birthday, 환갑, used to be celebrated with a lavish feast: living through a full cycle of the East Asian calendar was a great blessing. Now that people live longer, the big celebrations are more often 칠순 (70) and 팔순 (80). And at every birthday people sing the same song to the tune of Happy Birthday: “생일 축하합니다~”.",
+      "zh": "在韩国，老人的生日是件大事。六十大寿叫 환갑，过去要大摆宴席：活过一个完整的甲子被认为是莫大的福气。如今人们更长寿，所以更隆重庆祝的是 칠순（七十）和 팔순（八十）。每个生日上大家都用 Happy Birthday 的调子唱：“생일 축하합니다~”。",
+      "uz": "Koreyada keksalarning tugʻilgan kuni katta voqea. 60 yosh — 환갑, 70 — 칠순, 80 — 팔순.",
+      "tg": "Дар Корея зодрӯзи калонсолон воқеаи бузург аст. 60 сол — 환갑, 70 — 칠순, 80 — 팔순."
+    }
+  }
+}

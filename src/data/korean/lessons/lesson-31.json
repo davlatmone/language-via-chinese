@@ -1,0 +1,1287 @@
+{
+  "id": "lesson-31",
+  "slug": "lesson-31",
+  "number": 31,
+  "status": "ready",
+  "track": "learn",
+  "hz": "계획",
+  "title": {
+    "ru": "Урок 31. Планируем поездку",
+    "en": "Lesson 31. Planning a trip",
+    "zh": "第31课 · 计划旅行",
+    "uz": "31-dars. Sayohatni rejalashtiramiz",
+    "tg": "Дарси 31. Сафарро ба нақша мегирем"
+  },
+  "subtitle": {
+    "ru": "Договориться о поездке, рассказать о решениях и сроках: -기로 했어요, N 동안, N쯤, -고 싶어 해요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Plan a trip and talk about decisions and durations: -기로 했어요, N 동안, N쯤, -고 싶어 해요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "商量旅行，说说决定和时长：-기로 했어요、N 동안、N쯤、-고 싶어 해요。20个单词、4个语法、课文和对话。",
+    "uz": "Sayohatni kelishish, qarorlar va muddatlar: -기로 했어요, N 동안, N쯤, -고 싶어 해요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Сафарро ба мувофиқа расондан, қарорҳо ва мӯҳлатҳо: -기로 했어요, N 동안, N쯤, -고 싶어 해요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 5",
+      "en": "Review of unit 5",
+      "zh": "复习第5单元",
+      "uz": "5-blokni takrorlash",
+      "tg": "Такрори блоки 5"
+    },
+    "gram": {
+      "ru": "Грамматика: -기로 했어요, N 동안, N쯤, -고 싶어 해요",
+      "en": "Grammar: -기로 했어요, N 동안, N쯤, -고 싶어 해요",
+      "zh": "语法：-기로 했어요、N 동안、N쯤、-고 싶어 해요",
+      "uz": "Grammatika: -기로 했어요, N 동안, N쯤, -고 싶어 해요",
+      "tg": "Грамматика: -기로 했어요, N 동안, N쯤, -고 싶어 해요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 5: официальный стиль, вежливость к старшим, подарки, праздники и чувства.",
+      "en": "Recall unit 5: formal style, respect for elders, gifts, holidays and feelings.",
+      "zh": "复习第5单元：正式体、敬语、送礼、节日和情感。",
+      "uz": "5-blokni eslang: rasmiy uslub, hurmat, sovgʻa, bayram, hissiyot.",
+      "tg": "Блоки 5-ро ёд кунед: услуби расмӣ, эҳтиром, тӯҳфа, ҷашн, эҳсос."
+    },
+    "words": {
+      "ru": "20 слов для поездки: «каникулы», «маршрут», «купить билет заранее», «туда и обратно», «жильё», «пляж».",
+      "en": "20 travel words: “school holidays”, “itinerary”, “to book tickets”, “round trip”, “accommodation”, “beach”.",
+      "zh": "20个旅行用词：“假期”“行程”“预订车票”“往返”“住处”“海水浴场”。",
+      "uz": "Sayohat uchun 20 soʻz: «taʼtil», «jadval», «chipta olmoq», «borib-kelish», «turar joy».",
+      "tg": "20 калима барои сафар: «таътил», «нақша», «чипта харидан», «рафту омад», «манзил»."
+    },
+    "gram": {
+      "ru": "Учимся говорить о решениях («мы решили…»), о том, сколько что длится и во сколько примерно, и о желаниях других людей.",
+      "en": "We learn to talk about decisions (“we decided…”), how long things last and roughly when, and about what other people want.",
+      "zh": "我们来学说决定（“我们决定……”）、持续多久、大概几点，以及别人想做什么。",
+      "uz": "Qarorlar, davomiylik, taxminiy vaqt va boshqalarning istaklari haqida gapirishni oʻrganamiz.",
+      "tg": "Дар бораи қарорҳо, давомнокӣ, вақти тахминӣ ва хоҳиши дигарон гап заданро меомӯзем."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет сестре Ли На о зимней поездке в Пусан. Найдите все -기로 했어요 и 동안.",
+      "en": "Li Wei writes to his sister Li Na about a winter trip to Busan. Find every -기로 했어요 and 동안.",
+      "zh": "李伟给姐姐李娜写信说寒假去釜山旅行的事。找出所有的 -기로 했어요 和 동안。",
+      "uz": "Li Vey opasi Li Naga Pusanga qishki sayohat haqida yozadi.",
+      "tg": "Ли Вей ба хоҳараш Ли На дар бораи сафари зимистона ба Пусан менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья выбирают даты, билеты и жильё для поездки. Сначала послушайте, потом выберите роль.",
+      "en": "The friends choose dates, tickets and a place to stay. Listen first, then pick a role.",
+      "zh": "两人挑选旅行的日期、车票和住处。先听，再选一个角色。",
+      "uz": "Doʻstlar sana, chipta va turar joy tanlaydi. Avval tinglang, keyin rol tanlang.",
+      "tg": "Дӯстон сана, чипта ва манзил интихоб мекунанд. Аввал гӯш кунед, баъд нақш интихоб кунед."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Здравствуйте все! Я Ли Вэй.» (официально)",
+        "en": "“Hello, everyone! I’m Li Wei.” (formal)",
+        "zh": "“大家好！我是李伟。”（正式）",
+        "uz": "«Hammaga salom! Men Li Veyman.» (rasmiy)",
+        "tg": "«Салом ба ҳама! Ман Ли Вей.» (расмӣ)"
+      },
+      "options": [
+        "여러분, 안녕합니까? 저는 리웨이입니까.",
+        "여러분, 안녕하십니까? 저는 리웨이습니다.",
+        "여러분, 안녕하십니까? 저는 리웨이입니다."
+      ],
+      "answer": "여러분, 안녕하십니까? 저는 리웨이입니다.",
+      "why": {
+        "ru": "официально → 안녕하십니까, 입니다",
+        "en": "formal → 안녕하십니까, 입니다",
+        "zh": "正式 → 안녕하십니까、입니다",
+        "uz": "→ 입니다",
+        "tg": "→ 입니다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Бабушка спит.»",
+        "en": "“Grandma is sleeping.”",
+        "zh": "“奶奶在睡觉。”",
+        "uz": "«Buvi uxlayapti.»",
+        "tg": "«Бибӣ хобанд.»"
+      },
+      "options": [
+        "할머니께서 자세요.",
+        "할머니께 주무세요.",
+        "할머니께서 주무세요."
+      ],
+      "answer": "할머니께서 주무세요.",
+      "why": {
+        "ru": "자다 → 주무시다, подлежащее → 께서",
+        "en": "자다 → 주무시다, subject → 께서",
+        "zh": "자다 → 주무시다，主语 → 께서",
+        "uz": "→ 께서 주무세요",
+        "tg": "→ 께서 주무세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Давайте я сфотографирую.» (старшему)",
+        "en": "“Let me take a photo for you.” (to an elder)",
+        "zh": "“我来给您拍照。”（对长辈）",
+        "uz": "«Suratga olib beraman.» (kattaga)",
+        "tg": "«Акс гирифта медиҳам.» (ба калонсол)"
+      },
+      "options": [
+        "제가 사진을 찍어 주세요.",
+        "제가 사진을 찍어 드릴래요.",
+        "제가 사진을 찍어 드릴게요."
+      ],
+      "answer": "제가 사진을 찍어 드릴게요.",
+      "why": {
+        "ru": "обещание → -아/어 드릴게요",
+        "en": "promise → -아/어 드릴게요",
+        "zh": "承诺 → -아/어 드릴게요",
+        "uz": "→ 드릴게요",
+        "tg": "→ 드릴게요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Каждый 설날 я ем 떡국.»",
+        "en": "“Every 설날 I eat 떡국.”",
+        "zh": "“每年春节我都喝年糕汤。”",
+        "uz": "«Har 설날da 떡국 yeyman.»",
+        "tg": "«Ҳар 설날 떡국 мехӯрам.»"
+      },
+      "options": [
+        "설날마다 떡국을 먹어요.",
+        "설날 때마다에 떡국을 먹어요.",
+        "설날에마다 떡국을 먹어요."
+      ],
+      "answer": "설날마다 떡국을 먹어요.",
+      "why": {
+        "ru": "«каждый» → N마다",
+        "en": "“every” → N마다",
+        "zh": "“每” → N마다",
+        "uz": "→ 설날마다",
+        "tg": "→ 설날마다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Вы выглядите усталым.»",
+        "en": "“You look tired.”",
+        "zh": "“你看起来很累。”",
+        "uz": "«Charchagan koʻrinasiz.»",
+        "tg": "«Хаста менамоед.»"
+      },
+      "options": [
+        "피곤하 보여요.",
+        "피곤해 보여요.",
+        "피곤해해 보여요."
+      ],
+      "answer": "피곤해 보여요.",
+      "why": {
+        "ru": "피곤하다 → 피곤해 보여요",
+        "en": "→ 피곤해 보여요",
+        "zh": "→ 피곤해 보여요",
+        "uz": "→ 피곤해 보여요",
+        "tg": "→ 피곤해 보여요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "방학",
+      "rom": "banghak",
+      "meaning": {
+        "ru": "каникулы (учебные)",
+        "en": "school holidays, vacation",
+        "zh": "假期（学校）",
+        "uz": "taʼtil (oʻqish)",
+        "tg": "таътил (таҳсил)"
+      },
+      "note": {
+        "ru": "겨울 방학 — зимние каникулы",
+        "en": "겨울 방학 = winter break",
+        "zh": "겨울 방학＝寒假",
+        "uz": "qishki taʼtil",
+        "tg": "таътили зимистона"
+      }
+    },
+    {
+      "ko": "일정",
+      "rom": "iljeong",
+      "meaning": {
+        "ru": "расписание, маршрут поездки",
+        "en": "schedule, itinerary",
+        "zh": "日程，行程",
+        "uz": "reja, jadval",
+        "tg": "нақша, ҷадвал"
+      },
+      "note": {
+        "ru": "여행 일정 — план поездки",
+        "en": "여행 일정 = travel itinerary",
+        "zh": "여행 일정＝旅行日程",
+        "uz": "sayohat rejasi",
+        "tg": "нақшаи сафар"
+      }
+    },
+    {
+      "ko": "기차표",
+      "rom": "gichapyo",
+      "meaning": {
+        "ru": "билет на поезд",
+        "en": "train ticket",
+        "zh": "火车票",
+        "uz": "poyezd chiptasi",
+        "tg": "чиптаи қатора"
+      }
+    },
+    {
+      "ko": "예매하다",
+      "rom": "yemaehada",
+      "meaning": {
+        "ru": "покупать билет заранее",
+        "en": "to book (tickets)",
+        "zh": "预购，订票",
+        "uz": "oldindan chipta olmoq",
+        "tg": "пешакӣ чипта харидан"
+      },
+      "note": {
+        "ru": "표를 예매했어요 — купил билеты заранее",
+        "en": "표를 예매했어요 = I booked the tickets",
+        "zh": "표를 예매했어요＝订好票了",
+        "uz": "chipta oldim",
+        "tg": "чипта харидам"
+      }
+    },
+    {
+      "ko": "왕복",
+      "rom": "wangbok",
+      "meaning": {
+        "ru": "туда и обратно",
+        "en": "round trip",
+        "zh": "往返",
+        "uz": "borib-kelish",
+        "tg": "рафту омад"
+      },
+      "note": {
+        "ru": "왕복 표 — билет туда-обратно",
+        "en": "왕복 표 = return ticket",
+        "zh": "왕복 표＝往返票",
+        "uz": "borib-kelish chiptasi",
+        "tg": "чиптаи рафту омад"
+      }
+    },
+    {
+      "ko": "편도",
+      "rom": "pyeondo",
+      "meaning": {
+        "ru": "в одну сторону",
+        "en": "one way",
+        "zh": "单程",
+        "uz": "bir tomonga",
+        "tg": "яктарафа"
+      }
+    },
+    {
+      "ko": "출발하다",
+      "rom": "chulbalhada",
+      "meaning": {
+        "ru": "отправляться",
+        "en": "to depart",
+        "zh": "出发",
+        "uz": "joʻnamoq",
+        "tg": "ҳаракат кардан"
+      },
+      "note": {
+        "ru": "서울역에서 출발해요 — отправляемся с вокзала Сеул",
+        "en": "서울역에서 출발해요 = we leave from Seoul Station",
+        "zh": "서울역에서 출발해요＝从首尔站出发",
+        "uz": "Seul vokzalidan joʻnaymiz",
+        "tg": "аз вокзали Сеул меравем"
+      }
+    },
+    {
+      "ko": "도착하다",
+      "rom": "dochakada",
+      "meaning": {
+        "ru": "прибывать",
+        "en": "to arrive",
+        "zh": "到达",
+        "uz": "yetib kelmoq",
+        "tg": "расидан"
+      }
+    },
+    {
+      "ko": "떠나다",
+      "rom": "tteonada",
+      "meaning": {
+        "ru": "уезжать",
+        "en": "to leave (for)",
+        "zh": "离开，出发",
+        "uz": "ketmoq",
+        "tg": "рафтан"
+      },
+      "note": {
+        "ru": "여행을 떠나요 — отправляюсь в путешествие",
+        "en": "여행을 떠나요 = I set off on a trip",
+        "zh": "여행을 떠나요＝去旅行",
+        "uz": "sayohatga ketaman",
+        "tg": "ба сафар меравам"
+      }
+    },
+    {
+      "ko": "짐",
+      "rom": "jim",
+      "meaning": {
+        "ru": "багаж, вещи",
+        "en": "luggage",
+        "zh": "行李",
+        "uz": "yuk",
+        "tg": "бағоҷ"
+      },
+      "note": {
+        "ru": "짐을 싸요 — собираю вещи",
+        "en": "짐을 싸요 = I pack",
+        "zh": "짐을 싸요＝收拾行李",
+        "uz": "yuk yigʻaman",
+        "tg": "бағоҷ меғундорам"
+      }
+    },
+    {
+      "ko": "캐리어",
+      "rom": "kaerieo",
+      "meaning": {
+        "ru": "чемодан на колёсах",
+        "en": "suitcase",
+        "zh": "行李箱",
+        "uz": "chemodan",
+        "tg": "ҷомадон"
+      }
+    },
+    {
+      "ko": "준비물",
+      "rom": "junbimul",
+      "meaning": {
+        "ru": "что взять с собой",
+        "en": "things to bring",
+        "zh": "需要准备的东西",
+        "uz": "kerakli narsalar",
+        "tg": "ашёи лозимӣ"
+      }
+    },
+    {
+      "ko": "숙소",
+      "rom": "sukso",
+      "meaning": {
+        "ru": "жильё (в поездке)",
+        "en": "accommodation",
+        "zh": "住处，住宿",
+        "uz": "turar joy",
+        "tg": "манзил"
+      },
+      "note": {
+        "ru": "숙소를 예약해요 — бронирую жильё",
+        "en": "숙소를 예약해요 = I book a place to stay",
+        "zh": "숙소를 예약해요＝订住处",
+        "uz": "turar joy band qilaman",
+        "tg": "манзил брон мекунам"
+      }
+    },
+    {
+      "ko": "박",
+      "rom": "bak",
+      "meaning": {
+        "ru": "ночь (в поездке)",
+        "en": "night (of a stay)",
+        "zh": "晚，宿",
+        "uz": "tun (sayohatda)",
+        "tg": "шаб (дар сафар)"
+      },
+      "note": {
+        "ru": "2박 3일 — 2 ночи, 3 дня",
+        "en": "2박 3일 = 3 days, 2 nights",
+        "zh": "2박 3일＝三天两夜",
+        "uz": "2 tun 3 kun",
+        "tg": "2 шаб 3 рӯз"
+      }
+    },
+    {
+      "ko": "비용",
+      "rom": "biyong",
+      "meaning": {
+        "ru": "расходы, стоимость",
+        "en": "cost, expenses",
+        "zh": "费用",
+        "uz": "xarajat",
+        "tg": "хароҷот"
+      },
+      "note": {
+        "ru": "여행 비용 — расходы на поездку",
+        "en": "여행 비용 = travel costs",
+        "zh": "여행 비용＝旅行费用",
+        "uz": "sayohat xarajati",
+        "tg": "хароҷоти сафар"
+      }
+    },
+    {
+      "ko": "정하다",
+      "rom": "jeonghada",
+      "meaning": {
+        "ru": "решать, определять",
+        "en": "to decide, set",
+        "zh": "定，决定",
+        "uz": "belgilamoq",
+        "tg": "муайян кардан"
+      },
+      "note": {
+        "ru": "날짜를 정해요 — назначаем дату",
+        "en": "날짜를 정해요 = we set the date",
+        "zh": "날짜를 정해요＝定日期",
+        "uz": "sanani belgilaymiz",
+        "tg": "санаро муайян мекунем"
+      }
+    },
+    {
+      "ko": "관광지",
+      "rom": "gwangwangji",
+      "meaning": {
+        "ru": "туристическое место",
+        "en": "tourist spot",
+        "zh": "旅游景点",
+        "uz": "sayyohlik joyi",
+        "tg": "ҷои сайёҳӣ"
+      }
+    },
+    {
+      "ko": "경치",
+      "rom": "gyeongchi",
+      "meaning": {
+        "ru": "вид, пейзаж",
+        "en": "scenery, view",
+        "zh": "风景，景色",
+        "uz": "manzara",
+        "tg": "манзара"
+      },
+      "note": {
+        "ru": "경치가 좋아요 — красивый вид",
+        "en": "경치가 좋아요 = the view is great",
+        "zh": "경치가 좋아요＝风景很好",
+        "uz": "manzara chiroyli",
+        "tg": "манзара зебо"
+      }
+    },
+    {
+      "ko": "해수욕장",
+      "rom": "haesuyokjang",
+      "meaning": {
+        "ru": "пляж",
+        "en": "beach (for swimming)",
+        "zh": "海水浴场",
+        "uz": "plyaj",
+        "tg": "соҳили оббозӣ"
+      },
+      "note": {
+        "ru": "해운대 해수욕장 — пляж Хэундэ в Пусане",
+        "en": "해운대 해수욕장 = Haeundae Beach in Busan",
+        "zh": "해운대 해수욕장＝釜山海云台海水浴场",
+        "uz": "Pusandagi Xeunde plyaji",
+        "tg": "соҳили Ҳеундэ дар Пусан"
+      }
+    },
+    {
+      "ko": "섬",
+      "rom": "seom",
+      "meaning": {
+        "ru": "остров",
+        "en": "island",
+        "zh": "岛",
+        "uz": "orol",
+        "tg": "ҷазира"
+      },
+      "note": {
+        "ru": "제주도 — остров Чеджу",
+        "en": "제주도 = Jeju Island",
+        "zh": "제주도＝济州岛",
+        "uz": "Chejudo oroli",
+        "tg": "ҷазираи Ҷеҷу"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -기로 했어요 — решили",
+          "en": "1. -기로 했어요 — decided",
+          "zh": "1. -기로 했어요 —— 决定了",
+          "uz": "1. -기로 했어요 — qaror qildik",
+          "tg": "1. -기로 했어요 — қарор додем"
+        },
+        "body": {
+          "ru": "Основа глагола + -기로 했어요 = «решил(и) …», «договорились …». 부산에 가기로 했어요 — решили поехать в Пусан; 담배를 끊기로 했어요 — решил бросить курить. Это решение уже принято, поэтому почти всегда в прошедшем. «Решили не…» — -지 않기로 했어요 или 안 -기로 했어요. Сравните с -(으)려고 해요 (урок 22): это намерение, а -기로 했어요 — твёрдое решение или договорённость.",
+          "en": "Verb stem + -기로 했어요 = “(I/we) decided to …”, “we agreed to …”. 부산에 가기로 했어요 = we decided to go to Busan; 담배를 끊기로 했어요 = I decided to quit smoking. The decision is already made, so it’s almost always in the past. “Decided not to” is -지 않기로 했어요 or 안 -기로 했어요. Compare -(으)려고 해요 (lesson 22): that’s an intention, while -기로 했어요 is a firm decision or agreement.",
+          "zh": "动词词干 + -기로 했어요＝“决定……”“说好……”。부산에 가기로 했어요＝决定去釜山；담배를 끊기로 했어요＝决定戒烟。决定已经做出，所以几乎总用过去时。“决定不……”用 -지 않기로 했어요 或 안 -기로 했어요。比较 -(으)려고 해요（第22课）：那是打算，-기로 했어요 是确定的决定或约定。",
+          "uz": "Feʼl + -기로 했어요 = qaror qildim/kelishdik: 가기로 했어요. -(으)려고 해요 — niyat.",
+          "tg": "Феъл + -기로 했어요 = қарор додам/ба мувофиқа расидем: 가기로 했어요. -(으)려고 해요 — ният."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. N 동안 — в течение",
+          "en": "2. N 동안 — for, during",
+          "zh": "2. N 동안 —— ……期间",
+          "uz": "2. N 동안 — davomida",
+          "tg": "2. N 동안 — давомида"
+        },
+        "body": {
+          "ru": "동안 после слова о времени = «в течение, на протяжении»: 일주일 동안 — в течение недели; 두 시간 동안 — два часа; 방학 동안 — за каникулы. 삼 년 동안 한국어를 배웠어요 — я три года учил корейский. Можно и без 동안: 두 시간 기다렸어요, но с 동안 акцент на длительности. С глаголом (-는 동안 «пока») встретимся в уроке 41.",
+          "en": "동안 after a time word = “for, during”: 일주일 동안 = for a week; 두 시간 동안 = for two hours; 방학 동안 = during the holidays. 삼 년 동안 한국어를 배웠어요 = I studied Korean for three years. You can drop 동안 (두 시간 기다렸어요), but 동안 stresses the length of time. With a verb (-는 동안 “while”) we’ll meet it in lesson 41.",
+          "zh": "时间词 + 동안＝“在……期间”：일주일 동안＝一个星期；두 시간 동안＝两个小时；방학 동안＝假期期间。삼 년 동안 한국어를 배웠어요＝我学了三年韩语。也可以不加 동안（두 시간 기다렸어요），但加了更强调持续时间。和动词连用的 -는 동안（“在……的时候”）第41课再学。",
+          "uz": "Vaqt + 동안 = davomida: 일주일 동안, 두 시간 동안, 방학 동안.",
+          "tg": "Вақт + 동안 = давомида: 일주일 동안, 두 시간 동안, 방학 동안."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. N쯤 — примерно",
+          "en": "3. N쯤 — about, around",
+          "zh": "3. N쯤 —— 大概，左右",
+          "uz": "3. N쯤 — taxminan",
+          "tg": "3. N쯤 — тақрибан"
+        },
+        "body": {
+          "ru": "쯤 прибавляется к числу или времени и значит «около, примерно»: 세 시쯤 — около трёх часов; 만 원쯤 — примерно десять тысяч вон; 일주일쯤 — примерно неделю. В вопросе: 몇 시쯤 만날까요? — во сколько примерно встретимся? Похожее слово 정도 (보통 30분 정도 걸려요) звучит чуть книжнее, оба слышно постоянно.",
+          "en": "쯤 goes after a number or time and means “about, around”: 세 시쯤 = around three o’clock; 만 원쯤 = about 10,000 won; 일주일쯤 = about a week. In questions: 몇 시쯤 만날까요? = around what time shall we meet? The similar word 정도 (보통 30분 정도 걸려요) is a little more formal; you hear both all the time.",
+          "zh": "쯤 加在数字或时间后面，表示“大概、左右”：세 시쯤＝三点左右；만 원쯤＝一万韩元左右；일주일쯤＝一个星期左右。疑问句：몇 시쯤 만날까요?＝大概几点见？近义词 정도（보통 30분 정도 걸려요）稍书面一点，两个都很常用。",
+          "uz": "Son/vaqt + 쯤 = taxminan: 세 시쯤, 만 원쯤. Oʻxshash: 정도.",
+          "tg": "Шумора/вақт + 쯤 = тақрибан: 세 시쯤, 만 원쯤. Монанд: 정도."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -고 싶어 해요 — он хочет",
+          "en": "4. -고 싶어 해요 — he/she wants",
+          "zh": "4. -고 싶어 해요 —— 他／她想",
+          "uz": "4. -고 싶어 해요 — u xohlaydi",
+          "tg": "4. -고 싶어 해요 — ӯ мехоҳад"
+        },
+        "body": {
+          "ru": "Помните правило урока 29: о чувствах другого говорят через -아/어하다. С желанием то же самое: «я хочу» — 저는 가고 싶어요, а «мой друг хочет» — 친구가 가고 싶어 해요. О старшем — 싶어 하세요: 할머니께서 바다를 보고 싶어 하세요. В вопросе к собеседнику можно просто -고 싶어요?: 어디에 가고 싶어요? — ведь он сам о себе ответит.",
+          "en": "Remember the rule from lesson 29: other people’s feelings take -아/어하다. Wishes work the same way: “I want” is 저는 가고 싶어요, but “my friend wants” is 친구가 가고 싶어 해요. About an elder: 싶어 하세요 — 할머니께서 바다를 보고 싶어 하세요. When asking the listener, plain -고 싶어요? is fine: 어디에 가고 싶어요? — they’ll answer about themselves.",
+          "zh": "还记得第29课的规则吗：说别人的感受要用 -아/어하다。愿望也一样：“我想”是 저는 가고 싶어요，“我朋友想”是 친구가 가고 싶어 해요。说长辈用 싶어 하세요：할머니께서 바다를 보고 싶어 하세요。直接问对方时用 -고 싶어요? 就可以：어디에 가고 싶어요?——对方会回答自己的事。",
+          "uz": "Men: 가고 싶어요; boshqa odam: 가고 싶어 해요; katta: 싶어 하세요.",
+          "tg": "Ман: 가고 싶어요; каси дигар: 가고 싶어 해요; калонсол: 싶어 하세요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-기로 했어요",
+          "examples": "가기로 했어요 · 만나기로 했어요",
+          "label": {
+            "ru": "решили",
+            "en": "decided",
+            "zh": "决定了",
+            "uz": "qaror qildik",
+            "tg": "қарор додем"
+          }
+        },
+        {
+          "form": "-지 않기로 했어요",
+          "examples": "술을 마시지 않기로 했어요",
+          "label": {
+            "ru": "решили не",
+            "en": "decided not to",
+            "zh": "决定不",
+            "uz": "…maslikka",
+            "tg": "…накардан"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N 동안",
+          "examples": "일주일 동안 · 두 시간 동안",
+          "label": {
+            "ru": "срок",
+            "en": "duration",
+            "zh": "时长",
+            "uz": "muddat",
+            "tg": "мӯҳлат"
+          }
+        },
+        {
+          "form": "N 동안",
+          "examples": "방학 동안 · 휴가 동안",
+          "label": {
+            "ru": "период",
+            "en": "period",
+            "zh": "期间",
+            "uz": "davr",
+            "tg": "давра"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N쯤",
+          "examples": "세 시쯤 · 몇 시쯤?",
+          "label": {
+            "ru": "время",
+            "en": "time",
+            "zh": "时间",
+            "uz": "vaqt",
+            "tg": "вақт"
+          }
+        },
+        {
+          "form": "N쯤 / N 정도",
+          "examples": "만 원쯤 · 30분 정도",
+          "label": {
+            "ru": "количество",
+            "en": "amount",
+            "zh": "数量",
+            "uz": "miqdor",
+            "tg": "миқдор"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-고 싶어요",
+          "examples": "바다에 가고 싶어요",
+          "label": {
+            "ru": "я",
+            "en": "I",
+            "zh": "我",
+            "uz": "men",
+            "tg": "ман"
+          }
+        },
+        {
+          "form": "-고 싶어 해요",
+          "examples": "친구가 회를 먹고 싶어 해요",
+          "label": {
+            "ru": "другой",
+            "en": "someone else",
+            "zh": "别人",
+            "uz": "boshqa odam",
+            "tg": "каси дигар"
+          }
+        },
+        {
+          "form": "-고 싶어 하세요",
+          "examples": "할머니께서 보고 싶어 하세요",
+          "label": {
+            "ru": "старший",
+            "en": "an elder",
+            "zh": "长辈",
+            "uz": "katta",
+            "tg": "калонсол"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "이번 겨울 방학에 부산에 가기로 했어요.",
+        "rom": "Ibeon gyeoul banghage Busane gagiro haesseoyo.",
+        "tr": {
+          "ru": "В эти зимние каникулы мы решили поехать в Пусан.",
+          "en": "We’ve decided to go to Busan this winter break.",
+          "zh": "这个寒假我们决定去釜山。",
+          "uz": "Bu qishki taʼtilda Pusanga borishga qaror qildik.",
+          "tg": "Дар ин таътили зимистона қарор додем, ки ба Пусан равем."
+        }
+      },
+      {
+        "ko": "부산에서 2박 3일 동안 여행할 거예요.",
+        "rom": "Busaneseo 2bak 3il dongan yeohaenghal geoyeyo.",
+        "tr": {
+          "ru": "В Пусане мы будем путешествовать три дня и две ночи.",
+          "en": "We’ll travel in Busan for three days and two nights.",
+          "zh": "我们要在釜山玩三天两夜。",
+          "uz": "Pusanda 2 tun 3 kun sayohat qilamiz.",
+          "tg": "Дар Пусан 2 шаб 3 рӯз сафар мекунем."
+        }
+      },
+      {
+        "ko": "KTX로 두 시간 반쯤 걸려요.",
+        "rom": "KTXro du sigan banjjeum geollyeoyo.",
+        "tr": {
+          "ru": "На скоростном поезде KTX это примерно два с половиной часа.",
+          "en": "It takes about two and a half hours on the KTX.",
+          "zh": "坐KTX大概要两个半小时。",
+          "uz": "KTXda taxminan ikki yarim soat.",
+          "tg": "Бо KTX тақрибан ду ниму соат."
+        },
+        "note": {
+          "ru": "KTX — скоростной поезд",
+          "en": "KTX = Korean high-speed train",
+          "zh": "KTX＝韩国高铁",
+          "uz": "tezyurar poyezd",
+          "tg": "қатораи тезгард"
+        }
+      },
+      {
+        "ko": "이번 주말에는 집에서 쉬기로 했어요.",
+        "rom": "Ibeon jumareneun jibeseo swigiro haesseoyo.",
+        "tr": {
+          "ru": "На этих выходных решил отдохнуть дома.",
+          "en": "I’ve decided to rest at home this weekend.",
+          "zh": "这个周末我决定在家休息。",
+          "uz": "Bu dam olish kuni uyda dam olishga qaror qildim.",
+          "tg": "Дар ин рӯзҳои истироҳат қарор додам дар хона истироҳат кунам."
+        }
+      },
+      {
+        "ko": "리나 누나가 한국에 오고 싶어 해요.",
+        "rom": "Rina nunaga Hanguke ogo sipeo haeyo.",
+        "tr": {
+          "ru": "Сестра Ли На хочет приехать в Корею.",
+          "en": "My sister Li Na wants to come to Korea.",
+          "zh": "李娜姐姐想来韩国。",
+          "uz": "Opam Li Na Koreyaga kelishni xohlaydi.",
+          "tg": "Хоҳарам Ли На мехоҳад ба Корея ояд."
+        },
+        "note": {
+          "ru": "누나 — старшая сестра (говорит мужчина)",
+          "en": "누나 = older sister (said by a man)",
+          "zh": "누나＝姐姐（男性称呼）",
+          "uz": "opa (erkak aytadi)",
+          "tg": "хоҳари калон (мард мегӯяд)"
+        }
+      },
+      {
+        "ko": "몇 시쯤 서울역에서 만날까요?",
+        "rom": "Myeot sijjeum Seoulyeogeseo mannalkkayo?",
+        "tr": {
+          "ru": "Во сколько примерно встретимся на вокзале Сеул?",
+          "en": "Around what time shall we meet at Seoul Station?",
+          "zh": "我们大概几点在首尔站见面？",
+          "uz": "Seul vokzalida taxminan soat nechada uchrashamiz?",
+          "tg": "Тақрибан соати чанд дар вокзали Сеул вомехӯрем?"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "우리는 다음 달에 제주도에 __.",
+        "options": [
+          "가기로 해요 했어요",
+          "가기로 했어요"
+        ],
+        "answer": "가기로 했어요",
+        "why": {
+          "ru": "решение принято → -기로 했어요",
+          "en": "the decision is made → -기로 했어요",
+          "zh": "已决定 → -기로 했어요",
+          "uz": "→ 가기로 했어요",
+          "tg": "→ 가기로 했어요"
+        }
+      },
+      {
+        "question": "건강 때문에 커피를 __ 않기로 했어요.",
+        "options": [
+          "마시기",
+          "마시지"
+        ],
+        "answer": "마시지",
+        "why": {
+          "ru": "«решили не» → -지 않기로",
+          "en": "“decided not to” → -지 않기로",
+          "zh": "“决定不” → -지 않기로",
+          "uz": "→ 마시지",
+          "tg": "→ 마시지"
+        }
+      },
+      {
+        "question": "저는 삼 년 __ 한국어를 배웠어요.",
+        "options": [
+          "동안",
+          "쯤에"
+        ],
+        "answer": "동안",
+        "why": {
+          "ru": "срок → N 동안",
+          "en": "duration → N 동안",
+          "zh": "时长 → N 동안",
+          "uz": "→ 동안",
+          "tg": "→ 동안"
+        }
+      },
+      {
+        "question": "방학 __ 아르바이트를 할 거예요.",
+        "options": [
+          "동안",
+          "마다"
+        ],
+        "answer": "동안",
+        "why": {
+          "ru": "«за каникулы» → 동안",
+          "en": "“during the holidays” → 동안",
+          "zh": "“假期期间” → 동안",
+          "uz": "→ 동안",
+          "tg": "→ 동안"
+        }
+      },
+      {
+        "question": "내일 세 시__ 전화할게요.",
+        "options": [
+          "동안",
+          "쯤"
+        ],
+        "answer": "쯤",
+        "why": {
+          "ru": "«примерно» → 쯤",
+          "en": "“around” → 쯤",
+          "zh": "“左右” → 쯤",
+          "uz": "→ 쯤",
+          "tg": "→ 쯤"
+        }
+      },
+      {
+        "question": "숙소 비용은 하루에 오만 원__ 해요.",
+        "options": [
+          "동안",
+          "정도"
+        ],
+        "answer": "정도",
+        "why": {
+          "ru": "«примерно» → 정도",
+          "en": "“about” → 정도",
+          "zh": "“大约” → 정도",
+          "uz": "→ 정도",
+          "tg": "→ 정도"
+        }
+      },
+      {
+        "question": "민준 씨는 해운대에 __.",
+        "options": [
+          "가고 싶어 해요",
+          "가고 싶어요 해"
+        ],
+        "answer": "가고 싶어 해요",
+        "why": {
+          "ru": "о другом → -고 싶어 해요",
+          "en": "about someone else → -고 싶어 해요",
+          "zh": "说别人 → -고 싶어 해요",
+          "uz": "→ 가고 싶어 해요",
+          "tg": "→ 가고 싶어 해요"
+        }
+      },
+      {
+        "question": "할아버지께서 바다를 보고 __.",
+        "options": [
+          "싶어 하세요",
+          "싶으세요 해요"
+        ],
+        "answer": "싶어 하세요",
+        "why": {
+          "ru": "о старшем → 싶어 하세요",
+          "en": "about an elder → 싶어 하세요",
+          "zh": "说长辈 → 싶어 하세요",
+          "uz": "→ 싶어 하세요",
+          "tg": "→ 싶어 하세요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "누나, 잘 지내? 나는 이번 겨울 방학에 민준 씨하고 부산에 가기로 했어.",
+      "rom": "Nuna, jal jinae? Naneun ibeon gyeoul banghage Minjun ssihago Busane gagiro haesseo.",
+      "tr": {
+        "ru": "Сестрёнка, как ты? Мы с Минджуном решили на зимних каникулах поехать в Пусан.",
+        "en": "Sis, how are you? Minjun and I have decided to go to Busan this winter break.",
+        "zh": "姐，你好吗？这个寒假我和民俊决定去釜山。",
+        "uz": "Opa, qalaysan? Minjun bilan qishki taʼtilda Pusanga borishga qaror qildik.",
+        "tg": "Хоҳар, чӣ хел? Бо Минҷун қарор додем дар таътил ба Пусан равем."
+      },
+      "note": {
+        "ru": "сестре Ли Вэй пишет на 반말 (без 요)",
+        "en": "Li Wei writes to his sister in 반말 (no 요)",
+        "zh": "李伟给姐姐写信用 반말（不带 요）",
+        "uz": "opasiga 반말da yozadi",
+        "tg": "ба хоҳараш бо 반말 менависад"
+      }
+    },
+    {
+      "ko": "추석 때는 민준 씨 부모님 댁에만 있었어. 이번에는 진짜 여행이야.",
+      "rom": "Chuseok ttaeneun Minjun ssi bumonim daegeman isseosseo. Ibeoneneun jinjja yeohaengiya.",
+      "tr": {
+        "ru": "На 추석 мы были только у его родителей. А в этот раз — настоящее путешествие.",
+        "en": "At 추석 we only stayed at his parents’ house. This time it’s a real trip.",
+        "zh": "中秋的时候只待在民俊父母家，这次是真正的旅行。",
+        "uz": "추석da faqat uning ota-onasinikida boʻldik. Bu safar haqiqiy sayohat.",
+        "tg": "Дар 추석 танҳо дар хонаи падару модараш будем. Ин дафъа сафари воқеӣ."
+      }
+    },
+    {
+      "ko": "일정은 2박 3일이야. 1월 10일에 출발해서 12일에 돌아올 거야.",
+      "rom": "Iljeongeun 2bak 3iriya. 1wol 10ire chulbalhaeseo 12ire doraol geoya.",
+      "tr": {
+        "ru": "Маршрут на три дня и две ночи. Выезжаем 10 января и вернёмся 12-го.",
+        "en": "The trip is three days and two nights. We leave on 10 January and come back on the 12th.",
+        "zh": "行程是三天两夜。1月10号出发，12号回来。",
+        "uz": "Reja 2 tun 3 kun. 10-yanvarda joʻnab, 12-da qaytamiz.",
+        "tg": "Нақша 2 шаб 3 рӯз. 10 январ меравем, 12 бармегардем."
+      },
+      "note": {
+        "ru": "돌아오다 — возвращаться",
+        "en": "돌아오다 = to come back",
+        "zh": "돌아오다＝回来",
+        "uz": "qaytmoq",
+        "tg": "баргаштан"
+      }
+    },
+    {
+      "ko": "서울에서 부산까지 KTX로 두 시간 반쯤 걸려. 왕복 기차표는 벌써 예매했어.",
+      "rom": "Seouleseo Busankkaji KTXro du sigan banjjeum geollyeo. Wangbok gichapyoneun beolsseo yemaehaesseo.",
+      "tr": {
+        "ru": "От Сеула до Пусана на KTX около двух с половиной часов. Билеты туда-обратно я уже купил.",
+        "en": "Seoul to Busan takes about two and a half hours by KTX. I’ve already booked return tickets.",
+        "zh": "从首尔到釜山坐KTX大概两个半小时。往返火车票我已经订好了。",
+        "uz": "Seuldan Pusangacha KTXda ikki yarim soatcha. Chiptalarni oldim.",
+        "tg": "Аз Сеул то Пусан бо KTX тақрибан ду ниму соат. Чиптаҳоро харидам."
+      }
+    },
+    {
+      "ko": "숙소는 해운대 해수욕장 근처로 정했어. 방에서 바다가 보여!",
+      "rom": "Suksoneun Haeundae haesuyokjang geuncheoro jeonghaesseo. Bangeseo badaga boyeo!",
+      "tr": {
+        "ru": "Жильё выбрали рядом с пляжем Хэундэ. Из номера видно море!",
+        "en": "We chose a place near Haeundae Beach. You can see the sea from the room!",
+        "zh": "住处定在海云台海水浴场附近，从房间里能看到大海！",
+        "uz": "Turar joyni Xeunde plyaji yonidan tanladik. Xonadan dengiz koʻrinadi!",
+        "tg": "Манзилро назди соҳили Ҳеундэ интихоб кардем. Аз утоқ баҳр намоён!"
+      }
+    },
+    {
+      "ko": "민준 씨는 자갈치 시장에서 회를 먹고 싶어 해. 나는 아직 회를 못 먹어 봤어.",
+      "rom": "Minjun ssineun jagalchi sijangeseo hoereul meokgo sipeo hae. Naneun ajik hoereul mot meogeo bwasseo.",
+      "tr": {
+        "ru": "Минджун хочет поесть сырой рыбы на рынке Чагальчхи. А я ещё ни разу не пробовал.",
+        "en": "Minjun wants to eat raw fish at Jagalchi Market. I’ve never tried it yet.",
+        "zh": "民俊想在札嘎其市场吃生鱼片。我还没吃过生鱼片。",
+        "uz": "Minjun Jagalchi bozorida xom baliq yemoqchi. Men hali yeb koʻrmaganman.",
+        "tg": "Минҷун мехоҳад дар бозори Ҷагалчӣ моҳии хом хӯрад. Ман ҳоло нахӯрдаам."
+      },
+      "note": {
+        "ru": "회 — сырая рыба; -아/어 보다 — урок 32",
+        "en": "회 = raw fish; -아/어 보다 — lesson 32",
+        "zh": "회＝生鱼片；-아/어 보다——第32课",
+        "uz": "xom baliq",
+        "tg": "моҳии хом"
+      }
+    },
+    {
+      "ko": "여행 비용은 한 사람에 30만 원쯤 들 거야. 아르바이트 돈으로 낼 수 있어.",
+      "rom": "Yeohaeng biyongeun han sarame 30man wonjjeum deul geoya. Areubaiteu doneuro nael su isseo.",
+      "tr": {
+        "ru": "Поездка обойдётся примерно в 300 тысяч вон на человека. Заплачу деньгами с подработки.",
+        "en": "The trip will cost about 300,000 won per person. I can pay with my part-time money.",
+        "zh": "旅费每人大概三十万韩元，我可以用打工的钱付。",
+        "uz": "Bir kishiga 300 ming von atrofida. Ish pulim bilan toʻlayman.",
+        "tg": "Ба як кас тақрибан 300 ҳазор вон. Бо пули корам медиҳам."
+      },
+      "note": {
+        "ru": "들다 — уходить (о деньгах)",
+        "en": "들다 = to cost (money)",
+        "zh": "들다＝花（钱）",
+        "uz": "ketmoq (pul)",
+        "tg": "сарф шудан"
+      }
+    },
+    {
+      "ko": "누나도 다음에 한국에 오고 싶어 했지? 그때 같이 부산에 가자!",
+      "rom": "Nunado daeume Hanguke ogo sipeo haetji? Geuttae gachi Busane gaja!",
+      "tr": {
+        "ru": "Ты ведь тоже хотела приехать в Корею? Тогда поедем в Пусан вместе!",
+        "en": "You wanted to come to Korea too, didn’t you? Then let’s go to Busan together!",
+        "zh": "姐姐你也说下次想来韩国吧？到时候一起去釜山吧！",
+        "uz": "Sen ham Koreyaga kelmoqchi eding-ku? Unda birga Pusanga boramiz!",
+        "tg": "Ту ҳам мехостӣ ба Корея биёӣ-ку? Он вақт якҷоя ба Пусан меравем!"
+      },
+      "note": {
+        "ru": "-자 — «давай» в 반말",
+        "en": "-자 = “let’s” in 반말",
+        "zh": "-자＝“吧”（반말）",
+        "uz": "…aylik (반말)",
+        "tg": "…ем (반말)"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 부산 여행 날짜를 정했어요?",
+        "rom": "Riwei ssi, Busan yeohaeng naljjareul jeonghaesseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, вы выбрали даты поездки в Пусан?",
+          "en": "Li Wei, have you picked the dates for the Busan trip?",
+          "zh": "李伟，釜山旅行的日期定了吗？",
+          "uz": "Li Vey, Pusan sayohati sanasini belgiladingizmi?",
+          "tg": "Ли Вей, санаи сафари Пусанро муайян кардед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 1월 10일에 떠나기로 했어요. 2박 3일 동안 어때요?",
+        "rom": "Ne, 1wol 10ire tteonagiro haesseoyo. 2bak 3il dongan eottaeyo?",
+        "tr": {
+          "ru": "Да, решил ехать 10 января. Как вам три дня и две ночи?",
+          "en": "Yes, I’ve decided we’ll leave on 10 January. How about three days and two nights?",
+          "zh": "定了，决定1月10号出发。三天两夜怎么样？",
+          "uz": "Ha, 10-yanvarda joʻnashga qaror qildim. 2 tun 3 kun qanday?",
+          "tg": "Ҳа, қарор додам 10 январ равем. 2 шаб 3 рӯз чӣ хел?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 저도 그때 휴가를 내기로 했어요. 기차표는요?",
+        "rom": "Joayo. Jeodo geuttae hyugareul naegiro haesseoyo. Gichapyoneunyo?",
+        "tr": {
+          "ru": "Отлично. Я тоже решил тогда взять отпуск. А билеты?",
+          "en": "Great. I’ve decided to take time off then too. What about the train tickets?",
+          "zh": "好啊。我也决定那时候请假。火车票呢？",
+          "uz": "Yaxshi. Men ham oʻshanda taʼtil olishga qaror qildim. Chiptalar-chi?",
+          "tg": "Хуб. Ман ҳам қарор додам он вақт рухсатӣ гирам. Чиптаҳо-чӣ?"
+        },
+        "note": {
+          "ru": "휴가를 내다 — брать отпуск",
+          "en": "휴가를 내다 = to take leave",
+          "zh": "휴가를 내다＝请假",
+          "uz": "taʼtil olmoq",
+          "tg": "рухсатӣ гирифтан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "어제 왕복으로 예매했어요. 아침 여덟 시쯤 서울역에서 출발해요.",
+        "rom": "Eoje wangbogeuro yemaehaesseoyo. Achim yeodeol sijjeum Seoulyeogeseo chulbalhaeyo.",
+        "tr": {
+          "ru": "Вчера купил туда-обратно. Отправляемся с вокзала Сеул около восьми утра.",
+          "en": "I booked return tickets yesterday. We leave Seoul Station around eight in the morning.",
+          "zh": "昨天订了往返票。早上八点左右从首尔站出发。",
+          "uz": "Kecha borib-kelish chiptasini oldim. Ertalab soat sakkizlarda joʻnaymiz.",
+          "tg": "Дирӯз чиптаи рафту омад харидам. Тақрибан соати ҳашти субҳ меравем."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "와, 빠르네요! 숙소는 어디로 할래요?",
+        "rom": "Wa, ppareuneyo! Suksoneun eodiro hallaeyo?",
+        "tr": {
+          "ru": "Ого, быстро! А жильё где возьмём?",
+          "en": "Wow, that was quick! Where shall we stay?",
+          "zh": "哇，真快！住处订哪儿？",
+          "uz": "Voy, tez-ku! Qayerda turamiz?",
+          "tg": "Во, зуд! Манзил куҷо мегирем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "해운대 근처 호텔이요. 바다가 보이는 방으로 하고 싶어요.",
+        "rom": "Haeundae geuncheo hoteriyo. Badaga boineun bangeuro hago sipeoyo.",
+        "tr": {
+          "ru": "Отель рядом с Хэундэ. Хочу номер с видом на море.",
+          "en": "A hotel near Haeundae. I’d like a room with a sea view.",
+          "zh": "海云台附近的酒店。我想要能看到海的房间。",
+          "uz": "Xeunde yonidagi mehmonxona. Dengiz koʻrinadigan xona xohlayman.",
+          "tg": "Меҳмонхонаи назди Ҳеундэ. Утоқи бо манзараи баҳр мехоҳам."
+        },
+        "note": {
+          "ru": "보이는 — «который видно» (урок 33)",
+          "en": "보이는 = “that can be seen” (lesson 33)",
+          "zh": "보이는＝能看到的（第33课）",
+          "uz": "koʻrinadigan",
+          "tg": "намоён"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 그런데 수아도 같이 가고 싶어 해요. 괜찮아요?",
+        "rom": "Joayo. Geureonde Suado gachi gago sipeo haeyo. Gwaenchanayo?",
+        "tr": {
+          "ru": "Отлично. Только Суа тоже хочет поехать с нами. Вы не против?",
+          "en": "Great. But 수아 wants to come too. Is that okay?",
+          "zh": "好。不过秀雅也想一起去，可以吗？",
+          "uz": "Yaxshi. Lekin Sua ham birga bormoqchi. Mayli-mi?",
+          "tg": "Хуб. Аммо Суа ҳам мехоҳад биёяд. Мумкин?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼요! 수아 씨가 있으면 더 재미있을 거예요. 표를 한 장 더 예매할게요.",
+        "rom": "Geureomyo! Sua ssiga isseumyeon deo jaemiisseul geoyeyo. Pyoreul han jang deo yemaehalgeyo.",
+        "tr": {
+          "ru": "Конечно! С Суа будет ещё веселее. Куплю ещё один билет.",
+          "en": "Of course! It’ll be more fun with 수아. I’ll book one more ticket.",
+          "zh": "当然！有秀雅在会更好玩。我再订一张票。",
+          "uz": "Albatta! Sua bilan qiziqroq boʻladi. Yana bitta chipta olaman.",
+          "tg": "Албатта! Бо Суа шавқовартар мешавад. Боз як чипта мехарам."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "2박 3일",
+    "fact": {
+      "ru": "Корейцы обожают короткие поездки: на выходные, на 2박 3일. Самые популярные направления внутри страны — Пусан, Чеджу, Канныно и Кёнджу. Скоростной поезд KTX довозит из Сеула в Пусан примерно за 2,5 часа, а билеты на праздники и выходные раскупают заранее через приложение Korail. На Чеджу летают самолётом: рейс Сеул — Чеджу — один из самых загруженных маршрутов в мире.",
+      "en": "Koreans love short trips: weekends, 2박 3일. The most popular domestic destinations are Busan, Jeju, Gangneung and Gyeongju. The KTX gets you from Seoul to Busan in about 2.5 hours, and tickets for holidays and weekends are booked early through the Korail app. Jeju is reached by plane: the Seoul–Jeju route is one of the busiest air routes in the world.",
+      "zh": "韩国人特别喜欢短途旅行：周末游、三天两夜。国内最受欢迎的目的地是釜山、济州、江陵和庆州。坐KTX从首尔到釜山大约两个半小时，节假日和周末的票要提前在 Korail 应用上订。去济州要坐飞机：首尔—济州航线是世界上最繁忙的航线之一。",
+      "uz": "Koreyslar qisqa sayohatni yaxshi koʻradi. Mashhur joylar — Pusan, Chejudo, Kanin, Kyonju. Seul — Chejudo dunyodagi eng band aviayoʻllardan.",
+      "tg": "Кореягиҳо сафарҳои кӯтоҳро дӯст медоранд. Ҷойҳои машҳур — Пусан, Ҷеҷу, Гаңнин, Кёнҷу. Сеул — Ҷеҷу яке аз серкортарин хатҳои ҳавоӣ."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своих планах на поездку. Шаблоны: {place}에 가기로 했어요 — 제주도에 가기로 했어요, решил поехать на Чеджу; {num}일 동안 {action} — 사흘 동안 여행할 거예요, буду путешествовать три дня; {person}이/가 {action}-고 싶어 해요 — 친구가 바다를 보고 싶어 해요, друг хочет увидеть море.",
+      "en": "Talk about your plans for a trip. Patterns: {place}에 가기로 했어요 — 제주도에 가기로 했어요, I’ve decided to go to Jeju; {num}일 동안 {action} — 사흘 동안 여행할 거예요, I’ll travel for three days; {person}이/가 {action}-고 싶어 해요 — 친구가 바다를 보고 싶어 해요, my friend wants to see the sea.",
+      "zh": "说说你的旅行计划。句型：{place}에 가기로 했어요 —— 제주도에 가기로 했어요，我决定去济州岛；{num}일 동안 {action} —— 사흘 동안 여행할 거예요，我要旅行三天；{person}이/가 {action}-고 싶어 해요 —— 친구가 바다를 보고 싶어 해요，朋友想看海。",
+      "uz": "Sayohat rejangiz: {place}에 가기로 했어요; {num}일 동안 {action}; {person}이/가 {action}-고 싶어 해요.",
+      "tg": "Нақшаи сафаратон: {place}에 가기로 했어요; {num}일 동안 {action}; {person}이/가 {action}-고 싶어 해요."
+    },
+    "summary": [
+      {
+        "ru": "-기로 했어요 — решили; -지 않기로 했어요",
+        "en": "-기로 했어요 — decided; -지 않기로 했어요",
+        "zh": "-기로 했어요 —— 决定；-지 않기로 했어요",
+        "uz": "-기로 했어요",
+        "tg": "-기로 했어요"
+      },
+      {
+        "ru": "N 동안 — в течение",
+        "en": "N 동안 — for, during",
+        "zh": "N 동안 —— ……期间",
+        "uz": "N 동안",
+        "tg": "N 동안"
+      },
+      {
+        "ru": "N쯤 / N 정도 — примерно",
+        "en": "N쯤 / N 정도 — about",
+        "zh": "N쯤／N 정도 —— 大概",
+        "uz": "N쯤",
+        "tg": "N쯤"
+      },
+      {
+        "ru": "-고 싶어 해요 — желание другого человека",
+        "en": "-고 싶어 해요 — someone else’s wish",
+        "zh": "-고 싶어 해요 —— 别人的愿望",
+        "uz": "-고 싶어 해요",
+        "tg": "-고 싶어 해요"
+      }
+    ]
+  }
+}

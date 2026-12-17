@@ -1,0 +1,1274 @@
+{
+  "id": "lesson-34",
+  "slug": "lesson-34",
+  "number": 34,
+  "status": "ready",
+  "track": "learn",
+  "hz": "길",
+  "title": {
+    "ru": "Урок 34. Как пройти?",
+    "en": "Lesson 34. How do I get there?",
+    "zh": "第34课 · 怎么走？",
+    "uz": "34-dars. Qanday borsam boʻladi?",
+    "tg": "Дарси 34. Чӣ тавр равам?"
+  },
+  "subtitle": {
+    "ru": "Спросить дорогу, объяснить маршрут по шагам и понять ответ: -(으)면 돼요, -다가, -아/어서 (последовательность), N(으)로 + слова направления. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Ask the way, give step-by-step directions and understand the answer: -(으)면 돼요, -다가, -아/어서 (sequence), N(으)로 + direction words. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "问路、一步步说明路线并听懂回答：-(으)면 돼요、-다가、-아/어서（先后）、N(으)로 和方向词。20个单词、4个语法、课文和对话。",
+    "uz": "Yoʻl soʻrash va tushuntirish: -(으)면 돼요, -다가, -아/어서, N(으)로. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Роҳ пурсидан ва фаҳмондан: -(으)면 돼요, -다가, -아/어서, N(으)로. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 33",
+      "en": "Review of lesson 33",
+      "zh": "复习第33课",
+      "uz": "33-darsni takrorlash",
+      "tg": "Такрори дарси 33"
+    },
+    "gram": {
+      "ru": "Грамматика: N(으)로 가세요, -아/어서 (потом), -다가, -(으)면 돼요",
+      "en": "Grammar: N(으)로 가세요, -아/어서 (потом), -다가, -(으)면 돼요",
+      "zh": "语法：N(으)로 가세요、-아/어서 (потом)、-다가、-(으)면 돼요",
+      "uz": "Grammatika: N(으)로 가세요, -아/어서 (потом), -다가, -(으)면 돼요",
+      "tg": "Грамматика: N(으)로 가세요, -아/어서 (потом), -다가, -(으)면 돼요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним гостиницу: определения -는 / -(으)ㄴ / -(으)ㄹ и -(으)ㄹ 수 있을까요?",
+      "en": "Recall the hotel lesson: modifiers -는 / -(으)ㄴ / -(으)ㄹ and -(으)ㄹ 수 있을까요?",
+      "zh": "复习酒店一课：定语 -는／-(으)ㄴ／-(으)ㄹ 和 -(으)ㄹ 수 있을까요?",
+      "uz": "Mehmonxonani eslang: -는 / -(으)ㄴ / -(으)ㄹ, -(으)ㄹ 수 있을까요?",
+      "tg": "Меҳмонхонаро ёд кунед: -는 / -(으)ㄴ / -(으)ㄹ, -(으)ㄹ 수 있을까요?"
+    },
+    "words": {
+      "ru": "20 слов для дороги: «прямо», «повернуть», «перейти», «перекрёсток», «светофор», «напротив», «заблудиться».",
+      "en": "20 words for directions: “straight”, “to turn”, “to cross”, “intersection”, “traffic light”, “opposite”, “to get lost”.",
+      "zh": "20个问路用词：“一直”“拐”“过（马路）”“十字路口”“红绿灯”“对面”“迷路”。",
+      "uz": "Yoʻl uchun 20 soʻz: «toʻgʻri», «burilmoq», «kesib oʻtmoq», «chorraha», «svetofor».",
+      "tg": "20 калима барои роҳ: «рост», «гаштан», «гузаштан», «чорроҳа», «светофор»."
+    },
+    "gram": {
+      "ru": "Объяснить дорогу — значит связать несколько действий: «выйдите, перейдите, пройдите и поверните». Учимся строить маршрут из коротких шагов.",
+      "en": "Giving directions means linking several actions: “go out, cross, walk on and turn”. We learn to build a route from short steps.",
+      "zh": "指路就是把几个动作连起来：“出来、过马路、往前走、再拐弯”。我们来学用简短的步骤说清路线。",
+      "uz": "Yoʻl tushuntirish — bir necha harakatni bogʻlash. Qisqa qadamlar bilan yoʻl tuzishni oʻrganamiz.",
+      "tg": "Роҳ фаҳмондан — якчанд амалро пайваст кардан. Бо қадамҳои кӯтоҳ роҳ сохтанро меомӯзем."
+    },
+    "text": {
+      "ru": "Второй день в Пусане: друзья едут к храму у моря, и Ли Вэй теряется. Найдите все -다가 и -아/어서.",
+      "en": "Day two in Busan: the friends head to a temple by the sea, and Li Wei gets lost. Find every -다가 and -아/어서.",
+      "zh": "釜山第二天：大家去海边的寺庙，李伟迷路了。找出所有的 -다가 和 -아/어서。",
+      "uz": "Pusandagi ikkinchi kun: Li Vey adashib qoladi.",
+      "tg": "Рӯзи дуюм дар Пусан: Ли Вей гум мешавад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй потерялся и звонит Минджуну, а тот объясняет дорогу по телефону. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei is lost and calls Minjun, who gives him directions over the phone. Listen first, then pick a role.",
+      "zh": "李伟迷路了，给民俊打电话，民俊在电话里给他指路。先听，再选一个角色。",
+      "uz": "Li Vey adashib, Minjunga qoʻngʻiroq qiladi. Avval tinglang, keyin rol tanlang.",
+      "tg": "Ли Вей гум шуда, ба Минҷун занг мезанад. Аввал гӯш кунед, баъд нақш интихоб кунед."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Номер, из которого видно море.»",
+        "en": "“A room with a view of the sea.”",
+        "zh": "“能看到海的房间。”",
+        "uz": "«Dengiz koʻrinadigan xona.»",
+        "tg": "«Утоқе, ки баҳр намоён аст.»"
+      },
+      "options": [
+        "바다가 볼 방",
+        "바다가 보인 방이",
+        "바다가 보이는 방"
+      ],
+      "answer": "바다가 보이는 방",
+      "why": {
+        "ru": "сейчас → -는",
+        "en": "present → -는",
+        "zh": "现在 → -는",
+        "uz": "→ 보이는",
+        "tg": "→ 보이는"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Фильм, который я смотрел вчера.»",
+        "en": "“The film I watched yesterday.”",
+        "zh": "“我昨天看的电影。”",
+        "uz": "«Kecha koʻrgan filmim.»",
+        "tg": "«Филме, ки дирӯз дидам.»"
+      },
+      "options": [
+        "어제 보는 영화",
+        "어제 본 영화",
+        "어제 볼 영화"
+      ],
+      "answer": "어제 본 영화",
+      "why": {
+        "ru": "прошлое → -(으)ㄴ",
+        "en": "past → -(으)ㄴ",
+        "zh": "过去 → -(으)ㄴ",
+        "uz": "→ 본",
+        "tg": "→ 본"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Место, куда пойдём завтра.»",
+        "en": "“The place we’ll go tomorrow.”",
+        "zh": "“明天要去的地方。”",
+        "uz": "«Ertaga boradigan joy.»",
+        "tg": "«Ҷое, ки фардо меравем.»"
+      },
+      "options": [
+        "내일 간 곳",
+        "내일 가는 곳을",
+        "내일 갈 곳"
+      ],
+      "answer": "내일 갈 곳",
+      "why": {
+        "ru": "будущее → -(으)ㄹ",
+        "en": "future → -(으)ㄹ",
+        "zh": "将来 → -(으)ㄹ",
+        "uz": "→ 갈",
+        "tg": "→ 갈"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Друг, который живёт в Пусане.»",
+        "en": "“A friend who lives in Busan.”",
+        "zh": "“住在釜山的朋友。”",
+        "uz": "«Pusanda yashaydigan doʻst.»",
+        "tg": "«Дӯсте, ки дар Пусан зиндагӣ мекунад.»"
+      },
+      "options": [
+        "부산에 살는 친구",
+        "부산에 사는 친구",
+        "부산에 살은 친구"
+      ],
+      "answer": "부산에 사는 친구",
+      "why": {
+        "ru": "살다: ㄹ выпадает → 사는",
+        "en": "살다: ㄹ drops → 사는",
+        "zh": "살다：ㄹ 脱落 → 사는",
+        "uz": "→ 사는",
+        "tg": "→ 사는"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Можно оставить вещи?»",
+        "en": "“Could I leave my luggage?”",
+        "zh": "“可以寄存行李吗？”",
+        "uz": "«Yukni qoldirsam boʻladimi?»",
+        "tg": "«Бағоҷро супорам мумкин?»"
+      },
+      "options": [
+        "짐을 맡길 수 있을래요?",
+        "짐을 맡기는 수 있을까요?",
+        "짐을 맡길 수 있을까요?"
+      ],
+      "answer": "짐을 맡길 수 있을까요?",
+      "why": {
+        "ru": "вежливая просьба → -(으)ㄹ 수 있을까요?",
+        "en": "polite request → -(으)ㄹ 수 있을까요?",
+        "zh": "礼貌请求 → -(으)ㄹ 수 있을까요?",
+        "uz": "→ 있을까요",
+        "tg": "→ 있을까요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "길",
+      "rom": "gil",
+      "meaning": {
+        "ru": "дорога, путь",
+        "en": "road, way",
+        "zh": "路",
+        "uz": "yoʻl",
+        "tg": "роҳ"
+      },
+      "note": {
+        "ru": "길을 물어봐요 — спрашиваю дорогу",
+        "en": "길을 물어봐요 = I ask the way",
+        "zh": "길을 물어봐요＝问路",
+        "uz": "yoʻl soʻrayman",
+        "tg": "роҳ мепурсам"
+      }
+    },
+    {
+      "ko": "길을 잃다",
+      "rom": "gireul ilta",
+      "meaning": {
+        "ru": "заблудиться",
+        "en": "to get lost",
+        "zh": "迷路",
+        "uz": "adashmoq",
+        "tg": "гум шудан"
+      },
+      "note": {
+        "ru": "길을 잃었어요 — я заблудился",
+        "en": "길을 잃었어요 = I’m lost",
+        "zh": "길을 잃었어요＝我迷路了",
+        "uz": "adashib qoldim",
+        "tg": "гум шудам"
+      }
+    },
+    {
+      "ko": "쭉",
+      "rom": "jjuk",
+      "meaning": {
+        "ru": "прямо, всё время",
+        "en": "straight on",
+        "zh": "一直",
+        "uz": "toʻgʻri, toʻxtamay",
+        "tg": "рост"
+      },
+      "note": {
+        "ru": "쭉 가세요 — идите прямо",
+        "en": "쭉 가세요 = go straight on",
+        "zh": "쭉 가세요＝一直走",
+        "uz": "toʻgʻri boring",
+        "tg": "рост равед"
+      }
+    },
+    {
+      "ko": "돌다",
+      "rom": "dolda",
+      "meaning": {
+        "ru": "поворачивать",
+        "en": "to turn",
+        "zh": "拐，转",
+        "uz": "burilmoq",
+        "tg": "гаштан"
+      },
+      "note": {
+        "ru": "ㄹ: 오른쪽으로 도세요",
+        "en": "ㄹ: 오른쪽으로 도세요",
+        "zh": "ㄹ：오른쪽으로 도세요",
+        "uz": "→ 도세요",
+        "tg": "→ 도세요"
+      }
+    },
+    {
+      "ko": "건너다",
+      "rom": "geonneoda",
+      "meaning": {
+        "ru": "переходить (улицу)",
+        "en": "to cross",
+        "zh": "过（马路）",
+        "uz": "kesib oʻtmoq",
+        "tg": "гузаштан"
+      },
+      "note": {
+        "ru": "길을 건너요 — перехожу дорогу",
+        "en": "길을 건너요 = I cross the road",
+        "zh": "길을 건너요＝过马路",
+        "uz": "yoʻldan oʻtaman",
+        "tg": "аз роҳ мегузарам"
+      }
+    },
+    {
+      "ko": "사거리",
+      "rom": "sageori",
+      "meaning": {
+        "ru": "перекрёсток",
+        "en": "crossroads, intersection",
+        "zh": "十字路口",
+        "uz": "chorraha",
+        "tg": "чорроҳа"
+      },
+      "note": {
+        "ru": "삼거리 — развилка на три дороги",
+        "en": "삼거리 = T-junction",
+        "zh": "삼거리＝三岔路口",
+        "uz": "uch yoʻl ayrilishi",
+        "tg": "сероҳа"
+      }
+    },
+    {
+      "ko": "신호등",
+      "rom": "sinhodeung",
+      "meaning": {
+        "ru": "светофор",
+        "en": "traffic light",
+        "zh": "红绿灯",
+        "uz": "svetofor",
+        "tg": "светофор"
+      }
+    },
+    {
+      "ko": "횡단보도",
+      "rom": "hoengdanbodo",
+      "meaning": {
+        "ru": "пешеходный переход",
+        "en": "pedestrian crossing",
+        "zh": "人行横道",
+        "uz": "piyodalar oʻtish joyi",
+        "tg": "гузаргоҳи пиёдагард"
+      }
+    },
+    {
+      "ko": "맞은편",
+      "rom": "majeunpyeon",
+      "meaning": {
+        "ru": "напротив",
+        "en": "opposite side",
+        "zh": "对面",
+        "uz": "roʻparasi",
+        "tg": "рӯ ба рӯ"
+      },
+      "note": {
+        "ru": "은행 맞은편 — напротив банка",
+        "en": "은행 맞은편 = opposite the bank",
+        "zh": "은행 맞은편＝银行对面",
+        "uz": "bank roʻparasida",
+        "tg": "рӯ ба рӯи бонк"
+      }
+    },
+    {
+      "ko": "모퉁이",
+      "rom": "motungi",
+      "meaning": {
+        "ru": "угол (улицы)",
+        "en": "corner",
+        "zh": "拐角",
+        "uz": "burchak",
+        "tg": "кунҷ"
+      }
+    },
+    {
+      "ko": "지나다",
+      "rom": "jinada",
+      "meaning": {
+        "ru": "проходить мимо",
+        "en": "to pass",
+        "zh": "经过",
+        "uz": "oʻtib ketmoq",
+        "tg": "гузаштан"
+      },
+      "note": {
+        "ru": "편의점을 지나서 — пройдя магазин",
+        "en": "편의점을 지나서 = past the convenience store",
+        "zh": "편의점을 지나서＝经过便利店",
+        "uz": "doʻkondan oʻtib",
+        "tg": "аз мағоза гузашта"
+      }
+    },
+    {
+      "ko": "나오다",
+      "rom": "naoda",
+      "meaning": {
+        "ru": "выходить",
+        "en": "to come out",
+        "zh": "出来",
+        "uz": "chiqmoq",
+        "tg": "баромадан"
+      },
+      "note": {
+        "ru": "3번 출구로 나오세요 — выходите через выход 3",
+        "en": "3번 출구로 나오세요 = come out of exit 3",
+        "zh": "3번 출구로 나오세요＝从3号出口出来",
+        "uz": "3-chiqishdan chiqing",
+        "tg": "аз баромадгоҳи 3 бароед"
+      }
+    },
+    {
+      "ko": "방향",
+      "rom": "banghyang",
+      "meaning": {
+        "ru": "направление",
+        "en": "direction",
+        "zh": "方向",
+        "uz": "yoʻnalish",
+        "tg": "самт"
+      },
+      "note": {
+        "ru": "반대 방향 — противоположное направление",
+        "en": "반대 방향 = the opposite direction",
+        "zh": "반대 방향＝反方向",
+        "uz": "qarama-qarshi yoʻnalish",
+        "tg": "самти муқобил"
+      }
+    },
+    {
+      "ko": "표지판",
+      "rom": "pyojipan",
+      "meaning": {
+        "ru": "указатель, табличка",
+        "en": "sign",
+        "zh": "指示牌",
+        "uz": "koʻrsatkich",
+        "tg": "аломат"
+      }
+    },
+    {
+      "ko": "계단",
+      "rom": "gyedan",
+      "meaning": {
+        "ru": "лестница",
+        "en": "stairs",
+        "zh": "楼梯，台阶",
+        "uz": "zinapoya",
+        "tg": "зина"
+      }
+    },
+    {
+      "ko": "올라가다",
+      "rom": "ollagada",
+      "meaning": {
+        "ru": "подниматься",
+        "en": "to go up",
+        "zh": "上去",
+        "uz": "koʻtarilmoq",
+        "tg": "боло рафтан"
+      }
+    },
+    {
+      "ko": "내려가다",
+      "rom": "naeryeogada",
+      "meaning": {
+        "ru": "спускаться",
+        "en": "to go down",
+        "zh": "下去",
+        "uz": "tushmoq",
+        "tg": "поён рафтан"
+      }
+    },
+    {
+      "ko": "끝",
+      "rom": "kkeut",
+      "meaning": {
+        "ru": "конец",
+        "en": "end",
+        "zh": "尽头，最后",
+        "uz": "oxir",
+        "tg": "охир"
+      },
+      "note": {
+        "ru": "길 끝에 — в конце дороги",
+        "en": "길 끝에 = at the end of the road",
+        "zh": "길 끝에＝路的尽头",
+        "uz": "yoʻl oxirida",
+        "tg": "дар охири роҳ"
+      }
+    },
+    {
+      "ko": "안내소",
+      "rom": "annaeso",
+      "meaning": {
+        "ru": "справочное бюро",
+        "en": "information centre",
+        "zh": "问讯处",
+        "uz": "maʼlumot byurosi",
+        "tg": "бюрои маълумот"
+      },
+      "note": {
+        "ru": "관광 안내소 — турист-информация",
+        "en": "관광 안내소 = tourist information",
+        "zh": "관광 안내소＝旅游咨询处",
+        "uz": "sayyohlik maʼlumoti",
+        "tg": "маълумоти сайёҳӣ"
+      }
+    },
+    {
+      "ko": "절",
+      "rom": "jeol",
+      "meaning": {
+        "ru": "буддийский храм",
+        "en": "Buddhist temple",
+        "zh": "寺庙",
+        "uz": "ibodatxona",
+        "tg": "маъбад"
+      },
+      "note": {
+        "ru": "해동용궁사 — храм у моря в Пусане",
+        "en": "해동용궁사 = a seaside temple in Busan",
+        "zh": "해동용궁사＝釜山海东龙宫寺",
+        "uz": "Pusandagi dengiz boʻyi ibodatxonasi",
+        "tg": "маъбади соҳилӣ дар Пусан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. N(으)로 + слова направления",
+          "en": "1. N(으)로 + direction words",
+          "zh": "1. N(으)로 + 方向词",
+          "uz": "1. N(으)로 + yoʻnalish soʻzlari",
+          "tg": "1. N(으)로 + калимаҳои самт"
+        },
+        "body": {
+          "ru": "Частица (으)로 показывает направление «в сторону…»: 오른쪽으로 가세요 — идите направо; 왼쪽으로 도세요 — поверните налево; 3번 출구로 나오세요 — выходите через выход 3; 위로 올라가세요 — поднимитесь наверх. После гласной и ㄹ — 로 (위로, 3번 출구로), после остальных согласных — 으로 (오른쪽으로, 앞으로, 역으로). Самые нужные фразы: 쭉 가세요 (прямо), 길을 건너세요 (перейдите), 사거리에서 오른쪽으로 도세요 (на перекрёстке направо). Помните: 돌다 — ㄹ-основа, поэтому 도세요, 돌면.",
+          "en": "The particle (으)로 shows direction, “towards…”: 오른쪽으로 가세요 = go right; 왼쪽으로 도세요 = turn left; 3번 출구로 나오세요 = come out of exit 3; 위로 올라가세요 = go upstairs. After a vowel or ㄹ use 로, after other consonants 으로: 오른쪽으로, 앞으로, 역으로. Key phrases: 쭉 가세요 (straight on), 길을 건너세요 (cross the road), 사거리에서 오른쪽으로 도세요 (turn right at the crossroads). Remember 돌다 is an ㄹ stem: 도세요, 돌면.",
+          "zh": "助词 (으)로 表示方向“往……”：오른쪽으로 가세요＝往右走；왼쪽으로 도세요＝往左拐；3번 출구로 나오세요＝从3号出口出来；위로 올라가세요＝往上走。元音和 ㄹ 后用 로，其他辅音后用 으로：오른쪽으로、앞으로、역으로。最常用的句子：쭉 가세요（一直走）、길을 건너세요（过马路）、사거리에서 오른쪽으로 도세요（在十字路口往右拐）。记住 돌다 是 ㄹ 词干：도세요、돌면。",
+          "uz": "(으)로 — yoʻnalish: 오른쪽으로 도세요, 3번 출구로 나오세요, 쭉 가세요.",
+          "tg": "(으)로 — самт: 오른쪽으로 도세요, 3번 출구로 나오세요, 쭉 가세요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어서 — сделав, потом",
+          "en": "2. -아/어서 — then (sequence)",
+          "zh": "2. -아/어서 —— 然后（先后）",
+          "uz": "2. -아/어서 — …ib, keyin",
+          "tg": "2. -아/어서 — карда, баъд"
+        },
+        "body": {
+          "ru": "Вы знаете -아/어서 как «потому что» (урок 21). Второе значение — последовательность, когда второе действие происходит там же или с тем же предметом: 길을 건너서 왼쪽으로 가세요 — перейдите и идите налево; 버스에서 내려서 5분 걸으세요 — выйдите из автобуса и пройдите 5 минут; 사과를 씻어서 먹어요 — мою яблоко и ем (его). Сравните с -고: 밥을 먹고 커피를 마셔요 — просто два действия по очереди.",
+          "en": "You know -아/어서 as “because” (lesson 21). Its second meaning is sequence, when the second action happens in the same place or to the same thing: 길을 건너서 왼쪽으로 가세요 = cross the road and go left; 버스에서 내려서 5분 걸으세요 = get off the bus and walk 5 minutes; 사과를 씻어서 먹어요 = I wash an apple and eat it. Compare -고: 밥을 먹고 커피를 마셔요 — just two actions one after the other.",
+          "zh": "-아/어서 你学过“因为”的意思（第21课）。它的第二个意思是先后：后一个动作在同一个地方或针对同一个东西：길을 건너서 왼쪽으로 가세요＝过马路后往左走；버스에서 내려서 5분 걸으세요＝下公交车后走5分钟；사과를 씻어서 먹어요＝把苹果洗了吃。比较 -고：밥을 먹고 커피를 마셔요——只是两个动作先后发生。",
+          "uz": "-아/어서 ketma-ketlik: 건너서 왼쪽으로 가세요, 내려서 걸으세요.",
+          "tg": "-아/어서 пай дар пай: 건너서 왼쪽으로 가세요, 내려서 걸으세요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -다가 — делал и (вдруг / потом)",
+          "en": "3. -다가 — was doing, and then",
+          "zh": "3. -다가 —— ……着……，然后",
+          "uz": "3. -다가 — …ayotib",
+          "tg": "3. -다가 — … карда истода"
+        },
+        "body": {
+          "ru": "-다가 значит: действие шло, прервалось, и началось другое. В маршрутах — «идите, а потом»: 쭉 가다가 사거리에서 오른쪽으로 도세요 — идите прямо, а на перекрёстке поверните направо. В рассказе — «делал и вдруг»: 걸어가다가 길을 잃었어요 — шёл и заблудился; 공부하다가 잠이 들었어요 — занимался и уснул. Присоединяется к основе без изменений: 가다가, 먹다가, 듣다가.",
+          "en": "-다가 means an action was in progress, broke off, and something else began. In directions, “go … and then”: 쭉 가다가 사거리에서 오른쪽으로 도세요 = go straight, and at the crossroads turn right. In stories, “was doing … when”: 걸어가다가 길을 잃었어요 = I was walking and got lost; 공부하다가 잠이 들었어요 = I fell asleep while studying. It attaches to the stem unchanged: 가다가, 먹다가, 듣다가.",
+          "zh": "-다가 表示一个动作正在进行时中断，转到另一个动作。指路时是“走着走着，然后……”：쭉 가다가 사거리에서 오른쪽으로 도세요＝一直走，到十字路口往右拐。叙述时是“正……的时候（突然）”：걸어가다가 길을 잃었어요＝走着走着迷路了；공부하다가 잠이 들었어요＝学着学着睡着了。直接接在词干后：가다가、먹다가、듣다가。",
+          "uz": "-다가 — harakat toʻxtab, boshqasi boshlanadi: 쭉 가다가 도세요; 걸어가다가 길을 잃었어요.",
+          "tg": "-다가 — амал қатъ шуда, дигар сар мешавад: 쭉 가다가 도세요; 걸어가다가 길을 잃었어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)면 돼요 — достаточно, просто…",
+          "en": "4. -(으)면 돼요 — all you need to do is…",
+          "zh": "4. -(으)면 돼요 —— ……就行了",
+          "uz": "4. -(으)면 돼요 — …sa boʻldi",
+          "tg": "4. -(으)면 돼요 — …кунед, басанда"
+        },
+        "body": {
+          "ru": "-(으)면 돼요 буквально «если сделать — получится», то есть «достаточно…», «нужно просто…». Идеально для объяснений: 2호선을 타면 돼요 — просто садитесь на вторую линию; 여기서 내리면 돼요 — выходите здесь, и всё. В вопросе — «что мне сделать?»: 어떻게 가면 돼요? — как мне добраться?; 어디에서 내리면 돼요? — где выходить? Вы уже видели обратное: -(으)면 안 돼요 «нельзя» (урок 20).",
+          "en": "-(으)면 돼요 literally means “if you do it, it works”, i.e. “all you need to do is…”. Perfect for explanations: 2호선을 타면 돼요 = just take Line 2; 여기서 내리면 돼요 = just get off here. As a question, “what should I do?”: 어떻게 가면 돼요? = how do I get there?; 어디에서 내리면 돼요? = where do I get off? You’ve seen the opposite: -(으)면 안 돼요 “mustn’t” (lesson 20).",
+          "zh": "-(으)면 돼요 字面意思是“做了就行”，也就是“只要……就可以”。很适合用来说明：2호선을 타면 돼요＝坐2号线就行；여기서 내리면 돼요＝在这里下车就行。疑问句是“我该怎么做”：어떻게 가면 돼요?＝怎么去？；어디에서 내리면 돼요?＝在哪儿下车？它的反义你学过：-(으)면 안 돼요“不可以”（第20课）。",
+          "uz": "-(으)면 돼요 — …sa boʻldi: 2호선을 타면 돼요. Savol: 어떻게 가면 돼요?",
+          "tg": "-(으)면 돼요 — … кунед, басанда: 2호선을 타면 돼요. Савол: 어떻게 가면 돼요?"
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "N(으)로",
+          "examples": "오른쪽으로 · 앞으로 · 위로",
+          "label": {
+            "ru": "направление",
+            "en": "direction",
+            "zh": "方向",
+            "uz": "yoʻnalish",
+            "tg": "самт"
+          }
+        },
+        {
+          "form": "N(으)로 도세요",
+          "examples": "왼쪽으로 도세요",
+          "label": {
+            "ru": "повернуть",
+            "en": "turn",
+            "zh": "拐",
+            "uz": "burilmoq",
+            "tg": "гаштан"
+          }
+        },
+        {
+          "form": "쭉 가세요",
+          "examples": "사거리까지 쭉 가세요",
+          "label": {
+            "ru": "прямо",
+            "en": "straight",
+            "zh": "一直",
+            "uz": "toʻgʻri",
+            "tg": "рост"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-아/어서",
+          "examples": "건너서 · 내려서 · 나가서",
+          "label": {
+            "ru": "сделав, потом",
+            "en": "do, then",
+            "zh": "……然后",
+            "uz": "…ib, keyin",
+            "tg": "карда, баъд"
+          }
+        },
+        {
+          "form": "-고",
+          "examples": "밥을 먹고 커피를 마셔요",
+          "label": {
+            "ru": "сравните",
+            "en": "compare",
+            "zh": "比较",
+            "uz": "solishtiring",
+            "tg": "муқоиса"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-다가",
+          "examples": "쭉 가다가 왼쪽으로 도세요",
+          "label": {
+            "ru": "в маршруте",
+            "en": "in directions",
+            "zh": "指路",
+            "uz": "yoʻlda",
+            "tg": "дар роҳ"
+          }
+        },
+        {
+          "form": "-다가",
+          "examples": "걸어가다가 길을 잃었어요",
+          "label": {
+            "ru": "в рассказе",
+            "en": "in a story",
+            "zh": "叙述",
+            "uz": "hikoyada",
+            "tg": "дар ҳикоя"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-(으)면 돼요",
+          "examples": "타면 돼요 · 내리면 돼요",
+          "label": {
+            "ru": "достаточно",
+            "en": "all you need",
+            "zh": "就行",
+            "uz": "…sa boʻldi",
+            "tg": "басанда"
+          }
+        },
+        {
+          "form": "어떻게 / 어디에서 -(으)면 돼요?",
+          "examples": "어떻게 가면 돼요?",
+          "label": {
+            "ru": "вопрос",
+            "en": "question",
+            "zh": "疑问",
+            "uz": "savol",
+            "tg": "савол"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "이 길로 쭉 가다가 사거리에서 오른쪽으로 도세요.",
+        "rom": "I gillo jjuk gadaga sageorieseo oreunjjogeuro doseyo.",
+        "tr": {
+          "ru": "Идите по этой дороге прямо, а на перекрёстке поверните направо.",
+          "en": "Go straight along this road, then turn right at the crossroads.",
+          "zh": "沿着这条路一直走，到十字路口往右拐。",
+          "uz": "Shu yoʻldan toʻgʻri borib, chorrahada oʻngga buriling.",
+          "tg": "Аз ин роҳ рост рафта, дар чорроҳа ба рост гардед."
+        }
+      },
+      {
+        "ko": "횡단보도를 건너서 왼쪽으로 가면 돼요.",
+        "rom": "Hoengdanbodoreul geonneoseo oenjjogeuro gamyeon dwaeyo.",
+        "tr": {
+          "ru": "Перейдите по переходу и идите налево — и всё.",
+          "en": "Just cross at the crossing and go left.",
+          "zh": "过了人行横道往左走就行。",
+          "uz": "Oʻtish joyidan oʻtib, chapga borsangiz boʻldi.",
+          "tg": "Аз гузаргоҳ гузашта, ба чап равед, басанда."
+        }
+      },
+      {
+        "ko": "지하철 3번 출구로 나와서 5분쯤 걸으세요.",
+        "rom": "Jihacheol 3beon chulguro nawaseo 5bunjjeum georeuseyo.",
+        "tr": {
+          "ru": "Выйдите из метро через выход 3 и пройдите минут пять.",
+          "en": "Come out of exit 3 of the subway and walk about 5 minutes.",
+          "zh": "从地铁3号出口出来，走5分钟左右。",
+          "uz": "Metroning 3-chiqishidan chiqib, 5 daqiqacha yuring.",
+          "tg": "Аз баромадгоҳи 3-и метро бароед ва тақрибан 5 дақиқа пиёда равед."
+        }
+      },
+      {
+        "ko": "은행 맞은편에 편의점이 있어요.",
+        "rom": "Eunhaeng majeunpyeone pyeonuijeomi isseoyo.",
+        "tr": {
+          "ru": "Напротив банка есть круглосуточный магазин.",
+          "en": "There’s a convenience store opposite the bank.",
+          "zh": "银行对面有便利店。",
+          "uz": "Bank roʻparasida doʻkon bor.",
+          "tg": "Рӯ ба рӯи бонк мағоза ҳаст."
+        }
+      },
+      {
+        "ko": "사진을 찍다가 친구들을 놓쳤어요.",
+        "rom": "Sajineul jjikdaga chingudeureul nochyeosseoyo.",
+        "tr": {
+          "ru": "Я фотографировал и отстал от друзей.",
+          "en": "I was taking photos and lost my friends.",
+          "zh": "我拍照的时候跟丢了朋友们。",
+          "uz": "Suratga olayotib doʻstlarimdan ajrab qoldim.",
+          "tg": "Акс гирифта истода, аз дӯстонам ҷудо шудам."
+        },
+        "note": {
+          "ru": "놓치다 — упустить, потерять из виду",
+          "en": "놓치다 = to miss, lose sight of",
+          "zh": "놓치다＝跟丢，错过",
+          "uz": "qoʻldan boy bermoq",
+          "tg": "аз даст додан"
+        }
+      },
+      {
+        "ko": "해동용궁사에 어떻게 가면 돼요?",
+        "rom": "Haedongyonggungsae eotteoke gamyeon dwaeyo?",
+        "tr": {
+          "ru": "Как добраться до храма Хэдон Ёнгунса?",
+          "en": "How do I get to Haedong Yonggungsa?",
+          "zh": "去海东龙宫寺怎么走？",
+          "uz": "Xedong Yongungsaga qanday borsam boʻladi?",
+          "tg": "Ба Ҳэдон Ёнгунса чӣ тавр равам?"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "사거리에서 왼쪽__ 도세요.",
+        "options": [
+          "에서",
+          "으로"
+        ],
+        "answer": "으로",
+        "why": {
+          "ru": "направление → (으)로",
+          "en": "direction → (으)로",
+          "zh": "方向 → (으)로",
+          "uz": "→ 으로",
+          "tg": "→ 으로"
+        }
+      },
+      {
+        "question": "다음 모퉁이에서 오른쪽으로 __.",
+        "options": [
+          "돌으세요",
+          "도세요"
+        ],
+        "answer": "도세요",
+        "why": {
+          "ru": "돌다: ㄹ выпадает → 도세요",
+          "en": "돌다: ㄹ drops → 도세요",
+          "zh": "돌다：ㄹ 脱落 → 도세요",
+          "uz": "→ 도세요",
+          "tg": "→ 도세요"
+        }
+      },
+      {
+        "question": "길을 __ 쭉 가세요.",
+        "options": [
+          "건너서",
+          "건너고서는"
+        ],
+        "answer": "건너서",
+        "why": {
+          "ru": "сделав, потом → -아/어서",
+          "en": "do, then → -아/어서",
+          "zh": "……然后 → -아/어서",
+          "uz": "→ 건너서",
+          "tg": "→ 건너서"
+        }
+      },
+      {
+        "question": "버스에서 __ 10분 걸으세요.",
+        "options": [
+          "내리서",
+          "내려서"
+        ],
+        "answer": "내려서",
+        "why": {
+          "ru": "내리다 → 내려서",
+          "en": "내리다 → 내려서",
+          "zh": "내리다 → 내려서",
+          "uz": "→ 내려서",
+          "tg": "→ 내려서"
+        }
+      },
+      {
+        "question": "쭉 __ 신호등에서 오른쪽으로 도세요.",
+        "options": [
+          "가서다",
+          "가다가"
+        ],
+        "answer": "가다가",
+        "why": {
+          "ru": "«идите, а потом» → -다가",
+          "en": "“go, and then” → -다가",
+          "zh": "“走着，然后” → -다가",
+          "uz": "→ 가다가",
+          "tg": "→ 가다가"
+        }
+      },
+      {
+        "question": "음악을 __ 잠이 들었어요.",
+        "options": [
+          "듣다가",
+          "들어다가"
+        ],
+        "answer": "듣다가",
+        "why": {
+          "ru": "основа без изменений: 듣 + 다가",
+          "en": "stem unchanged: 듣 + 다가",
+          "zh": "词干不变：듣 + 다가",
+          "uz": "→ 듣다가",
+          "tg": "→ 듣다가"
+        }
+      },
+      {
+        "question": "시청역에 가려면 2호선을 __ 돼요.",
+        "options": [
+          "타도",
+          "타면"
+        ],
+        "answer": "타면",
+        "why": {
+          "ru": "«достаточно» → -(으)면 돼요",
+          "en": "“all you need” → -(으)면 돼요",
+          "zh": "“就行” → -(으)면 돼요",
+          "uz": "→ 타면",
+          "tg": "→ 타면"
+        }
+      },
+      {
+        "question": "어디에서 __ 돼요? — 다음 정류장에서요.",
+        "options": [
+          "내리면",
+          "내리고"
+        ],
+        "answer": "내리면",
+        "why": {
+          "ru": "вопрос «где мне…?» → -(으)면 돼요?",
+          "en": "“where should I…?” → -(으)면 돼요?",
+          "zh": "“该在哪儿……？” → -(으)면 돼요?",
+          "uz": "→ 내리면",
+          "tg": "→ 내리면"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "둘째 날에는 바닷가에 있는 절, 해동용궁사에 가기로 했어요.",
+      "rom": "Duljjae nareneun badatgae inneun jeol, haedongyonggungsae gagiro haesseoyo.",
+      "tr": {
+        "ru": "На второй день мы решили поехать в храм на берегу моря — Хэдон Ёнгунса.",
+        "en": "On day two we decided to visit Haedong Yonggungsa, a temple by the sea.",
+        "zh": "第二天我们决定去海边的寺庙——海东龙宫寺。",
+        "uz": "Ikkinchi kuni dengiz boʻyidagi ibodatxonaga borishga qaror qildik.",
+        "tg": "Рӯзи дуюм қарор додем ба маъбади соҳилии Ҳэдон Ёнгунса равем."
+      }
+    },
+    {
+      "ko": "호텔에서 나와서 버스를 탔어요. 버스에서 내려서 15분쯤 걸었어요.",
+      "rom": "Hotereseo nawaseo beoseureul tasseoyo. Beoseueseo naeryeoseo 15bunjjeum georeosseoyo.",
+      "tr": {
+        "ru": "Вышли из гостиницы и сели на автобус. Вышли из автобуса и шли минут пятнадцать.",
+        "en": "We left the hotel and took a bus. We got off and walked about fifteen minutes.",
+        "zh": "我们从酒店出来坐上公交车，下车后走了15分钟左右。",
+        "uz": "Mehmonxonadan chiqib avtobusga chiqdik. Tushib, 15 daqiqacha yurdik.",
+        "tg": "Аз меҳмонхона баромада ба автобус нишастем. Фуромада, тақрибан 15 дақиқа пиёда рафтем."
+      }
+    },
+    {
+      "ko": "절에 가는 길에 작은 가게가 많았어요. 저는 기념품을 구경하다가 친구들을 놓쳤어요.",
+      "rom": "Jeore ganeun gire jageun gagega manasseoyo. Jeoneun ginyeompumeul gugyeonghadaga chingudeureul nochyeosseoyo.",
+      "tr": {
+        "ru": "По дороге к храму было много лавочек. Я засмотрелся на сувениры и отстал от друзей.",
+        "en": "There were lots of little shops on the way to the temple. I was looking at souvenirs and lost my friends.",
+        "zh": "去寺庙的路上有很多小店。我逛纪念品的时候跟丢了朋友们。",
+        "uz": "Yoʻlda doʻkonchalar koʻp edi. Esdaliklarga qarab, doʻstlarimdan ajrab qoldim.",
+        "tg": "Дар роҳ мағозачаҳо бисёр буданд. Ба армугонҳо нигариста, аз дӯстонам ҷудо шудам."
+      }
+    },
+    {
+      "ko": "사람이 너무 많아서 어디로 가야 하는지 몰랐어요. 길을 잃었어요!",
+      "rom": "Sarami neomu manaseo eodiro gaya haneunji mollasseoyo. Gireul ireosseoyo!",
+      "tr": {
+        "ru": "Народу было так много, что я не понимал, куда идти. Я заблудился!",
+        "en": "There were so many people that I didn’t know which way to go. I was lost!",
+        "zh": "人太多了，我不知道该往哪儿走。我迷路了！",
+        "uz": "Odam juda koʻp edi, qayerga borishni bilmadim. Adashib qoldim!",
+        "tg": "Одам бисёр буд, намедонистам куҷо равам. Гум шудам!"
+      },
+      "note": {
+        "ru": "-는지 몰랐어요 — «не знал, куда…»",
+        "en": "-는지 몰랐어요 = “didn’t know where/which…”",
+        "zh": "-는지 몰랐어요＝不知道……",
+        "uz": "bilmadim",
+        "tg": "намедонистам"
+      }
+    },
+    {
+      "ko": "그래서 민준 씨한테 전화했어요. 민준 씨가 천천히 길을 알려 줬어요.",
+      "rom": "Geuraeseo Minjun ssihante jeonhwahaesseoyo. Minjun ssiga cheoncheonhi gireul allyeo jwosseoyo.",
+      "tr": {
+        "ru": "Поэтому я позвонил Минджуну. Он спокойно объяснил мне дорогу.",
+        "en": "So I called Minjun. He calmly told me the way.",
+        "zh": "所以我给民俊打了电话，民俊慢慢地给我指了路。",
+        "uz": "Shuning uchun Minjunga qoʻngʻiroq qildim. U sekin yoʻlni tushuntirdi.",
+        "tg": "Барои ҳамин ба Минҷун занг задам. Ӯ оҳиста роҳро фаҳмонд."
+      },
+      "note": {
+        "ru": "알려 주다 — сообщать, подсказывать",
+        "en": "알려 주다 = to let someone know",
+        "zh": "알려 주다＝告诉",
+        "uz": "aytib bermoq",
+        "tg": "хабар додан"
+      }
+    },
+    {
+      "ko": "표지판을 따라서 계단을 내려가다가 큰 용 동상 앞에서 친구들을 만났어요.",
+      "rom": "Pyojipaneul ttaraseo gyedaneul naeryeogadaga keun yong dongsang apeseo chingudeureul mannasseoyo.",
+      "tr": {
+        "ru": "Я пошёл по указателям, спустился по лестнице и у большой статуи дракона встретил друзей.",
+        "en": "I followed the signs down the stairs and met my friends in front of a big dragon statue.",
+        "zh": "我跟着指示牌下楼梯，在一座大龙雕像前找到了朋友们。",
+        "uz": "Koʻrsatkichlar boʻyicha zinadan tushib, katta ajdaho haykali oldida doʻstlarimni topdim.",
+        "tg": "Аз рӯи аломатҳо аз зина фуромада, назди ҳайкали калони аждаҳо дӯстонамро ёфтам."
+      },
+      "note": {
+        "ru": "용 — дракон; 동상 — статуя",
+        "en": "용 = dragon; 동상 = statue",
+        "zh": "용＝龙；동상＝雕像",
+        "uz": "ajdaho; haykal",
+        "tg": "аждаҳо; ҳайкал"
+      }
+    },
+    {
+      "ko": "바다 위에 있는 절은 정말 신기했어요. 다음에는 길을 잃지 않을 거예요!",
+      "rom": "Bada wie inneun jeoreun jeongmal singihaesseoyo. Daeumeneun gireul ilchi aneul geoyeyo!",
+      "tr": {
+        "ru": "Храм над морем был удивительным. В следующий раз я не заблужусь!",
+        "en": "The temple above the sea was amazing. Next time I won’t get lost!",
+        "zh": "建在海边的寺庙真神奇。下次我不会再迷路了！",
+        "uz": "Dengiz ustidagi ibodatxona ajoyib edi. Keyingi safar adashmayman!",
+        "tg": "Маъбади болои баҳр аҷиб буд. Дафъаи дигар гум намешавам!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "여보세요, 민준 씨? 저 길을 잃었어요!",
+        "rom": "Yeoboseyo, Minjun ssi? Jeo gireul ireosseoyo!",
+        "tr": {
+          "ru": "Алло, Минджун? Я заблудился!",
+          "en": "Hello, Minjun? I’m lost!",
+          "zh": "喂，民俊？我迷路了！",
+          "uz": "Allo, Minjun? Adashib qoldim!",
+          "tg": "Алло, Минҷун? Гум шудам!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "괜찮아요, 침착하세요. 지금 어디에 있어요? 앞에 뭐가 보여요?",
+        "rom": "Gwaenchanayo, chimchakaseyo. Jigeum eodie isseoyo? Ape mwoga boyeoyo?",
+        "tr": {
+          "ru": "Ничего, спокойно. Где вы сейчас? Что видите перед собой?",
+          "en": "It’s okay, stay calm. Where are you now? What can you see in front of you?",
+          "zh": "没事，别着急。你现在在哪儿？前面能看到什么？",
+          "uz": "Hechqisi yoʻq, xotirjam boʻling. Hozir qayerdasiz? Oldingizda nima bor?",
+          "tg": "Ҳеҷ гап не, ором бошед. Ҳозир дар куҷоед? Дар пешатон чӣ намоён?"
+        },
+        "note": {
+          "ru": "침착하다 — спокойный",
+          "en": "침착하다 = calm",
+          "zh": "침착하다＝沉着，冷静",
+          "uz": "xotirjam",
+          "tg": "ором"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "큰 주차장이 보여요. 맞은편에 편의점이 있어요.",
+        "rom": "Keun juchajangi boyeoyo. Majeunpyeone pyeonuijeomi isseoyo.",
+        "tr": {
+          "ru": "Вижу большую парковку. Напротив — магазин.",
+          "en": "I can see a big car park. There’s a convenience store opposite.",
+          "zh": "我看到一个大停车场，对面有便利店。",
+          "uz": "Katta avtoturargoh koʻrinyapti. Roʻparada doʻkon bor.",
+          "tg": "Таваққуфгоҳи калон намоён. Рӯ ба рӯ мағоза ҳаст."
+        },
+        "note": {
+          "ru": "주차장 — парковка",
+          "en": "주차장 = car park",
+          "zh": "주차장＝停车场",
+          "uz": "avtoturargoh",
+          "tg": "таваққуфгоҳ"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 반대 방향으로 갔네요. 편의점 앞 횡단보도를 건너서 왼쪽으로 쭉 오세요.",
+        "rom": "A, bandae banghyangeuro ganneyo. Pyeonuijeom ap hoengdanbodoreul geonneoseo oenjjogeuro jjuk oseyo.",
+        "tr": {
+          "ru": "А, вы пошли в обратную сторону. Перейдите по переходу у магазина и идите прямо налево.",
+          "en": "Ah, you went the wrong way. Cross at the crossing by the store and come straight along to the left.",
+          "zh": "啊，你走反方向了。过便利店前面的人行横道，然后往左一直走。",
+          "uz": "Ha, teskari yoʻnalishga ketibsiz. Doʻkon oldidagi oʻtish joyidan oʻtib, chapga toʻgʻri keling.",
+          "tg": "Ҳа, ба самти муқобил рафтаед. Аз гузаргоҳи назди мағоза гузашта, ба чап рост биёед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "건넜어요. 그다음에는요?",
+        "rom": "Geonneosseoyo. Geudaeumeneunyo?",
+        "tr": {
+          "ru": "Перешёл. А дальше?",
+          "en": "I’ve crossed. What next?",
+          "zh": "过了。然后呢？",
+          "uz": "Oʻtdim. Keyin-chi?",
+          "tg": "Гузаштам. Баъд-чӣ?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "쭉 오다가 \"용궁사\" 표지판이 보이면 계단으로 내려오면 돼요.",
+        "rom": "Jjuk odaga \"yonggungsa\" pyojipani boimyeon gyedaneuro naeryeoomyeon dwaeyo.",
+        "tr": {
+          "ru": "Идите прямо, а когда увидите указатель «Ёнгунса», просто спуститесь по лестнице.",
+          "en": "Keep coming straight, and when you see the “Yonggungsa” sign, just come down the stairs.",
+          "zh": "一直走，看到“龙宫寺”的指示牌，从楼梯下来就行。",
+          "uz": "Toʻgʻri keling, «Yongungsa» koʻrsatkichini koʻrsangiz, zinadan tushsangiz boʻldi.",
+          "tg": "Рост биёед, аломати «Ёнгунса»-ро дидед, аз зина фуроед, басанда."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 표지판이 보여요! 계단이 정말 많네요.",
+        "rom": "A, pyojipani boyeoyo! Gyedani jeongmal manneyo.",
+        "tr": {
+          "ru": "А, вижу указатель! Сколько же тут ступенек.",
+          "en": "Oh, I see the sign! There are so many steps.",
+          "zh": "啊，看到指示牌了！楼梯真多啊。",
+          "uz": "Ha, koʻrsatkich koʻrinyapti! Zina juda koʻp ekan.",
+          "tg": "Ҳа, аломат намоён! Зина хеле бисёр."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "108개예요. 내려와서 큰 용 앞에서 기다리세요. 우리가 거기로 갈게요.",
+        "rom": "108gaeyeyo. Naeryeowaseo keun yong apeseo gidariseyo. Uriga geogiro galgeyo.",
+        "tr": {
+          "ru": "Их 108. Спуститесь и ждите у большого дракона. Мы подойдём туда.",
+          "en": "There are 108. Come down and wait in front of the big dragon. We’ll come to you.",
+          "zh": "一共108级。下来以后在大龙前面等着，我们过去找你。",
+          "uz": "108 ta. Tushib, katta ajdaho oldida kuting. Biz oʻsha yerga boramiz.",
+          "tg": "108 то. Фуромада, назди аждаҳои калон интизор шавед. Мо ба он ҷо меоем."
+        },
+        "note": {
+          "ru": "108 — священное число в буддизме",
+          "en": "108 is a sacred number in Buddhism",
+          "zh": "108 是佛教的吉祥数字",
+          "uz": "buddizmda muqaddas son",
+          "tg": "рақами муқаддас дар буддизм"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 민준 씨는 최고의 내비게이션이에요.",
+        "rom": "Ne! Minjun ssineun choegoui naebigeisyeonieyo.",
+        "tr": {
+          "ru": "Есть! Минджун, вы лучший навигатор.",
+          "en": "Got it! Minjun, you’re the best sat-nav.",
+          "zh": "好的！民俊你是最棒的导航。",
+          "uz": "Xoʻp! Minjun, siz eng zoʻr navigatorsiz.",
+          "tg": "Хуб! Минҷун, шумо беҳтарин навигатор ҳастед."
+        },
+        "note": {
+          "ru": "내비게이션 — навигатор",
+          "en": "내비게이션 = sat-nav",
+          "zh": "내비게이션＝导航",
+          "uz": "navigator",
+          "tg": "навигатор"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "쭉 가다가 오른쪽으로",
+    "fact": {
+      "ru": "Корейцы редко называют адрес — дорогу объясняют по ориентирам: «выйдите из выхода 3, у Старбакса налево». Поэтому номер выхода метро — главная подсказка, а встречи назначают так: 강남역 11번 출구 앞. Google Maps в Корее показывает маршруты не полностью, поэтому местные пользуются приложениями Naver Map и KakaoMap — они есть и на английском.",
+      "en": "Koreans rarely give a street address — directions go by landmarks: “come out of exit 3, turn left at the Starbucks”. So the subway exit number is the key clue, and meetings are arranged like this: 강남역 11번 출구 앞. Google Maps doesn’t fully show routes in Korea, so locals use Naver Map and KakaoMap — both available in English.",
+      "zh": "韩国人很少说具体地址，指路都靠地标：“从3号出口出来，在星巴克往左拐”。所以地铁出口号是最重要的线索，约见面也这样说：강남역 11번 출구 앞。谷歌地图在韩国不能完整显示路线，所以当地人用 Naver Map 和 KakaoMap，它们都有英文版。",
+      "uz": "Koreyslar yoʻlni moʻljal bilan tushuntiradi: «3-chiqishdan chiqib, chapga». Naver Map va KakaoMap ishlatiladi.",
+      "tg": "Кореягиҳо роҳро бо нишонаҳо мефаҳмонанд: «аз баромадгоҳи 3 бароед, ба чап». Naver Map ва KakaoMap истифода мешаванд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Объясните дорогу от вашего дома до ближайшей остановки или магазина. Шаблоны: {place}에서 나와서 {direction}… — 집에서 나와서 오른쪽으로 가세요, выйдите из дома и идите направо; 쭉 가다가 … 도세요 — 쭉 가다가 사거리에서 왼쪽으로 도세요, идите прямо и на перекрёстке поверните налево; … -(으)면 돼요 — 길을 건너면 돼요, просто перейдите дорогу.",
+      "en": "Give directions from your home to the nearest bus stop or shop. Patterns: {place}에서 나와서 … — 집에서 나와서 오른쪽으로 가세요, leave the house and go right; 쭉 가다가 … 도세요 — 쭉 가다가 사거리에서 왼쪽으로 도세요, go straight and turn left at the crossroads; … -(으)면 돼요 — 길을 건너면 돼요, just cross the road.",
+      "zh": "说明从你家到最近的车站或商店怎么走。句型：{place}에서 나와서 … —— 집에서 나와서 오른쪽으로 가세요，从家里出来往右走；쭉 가다가 … 도세요 —— 쭉 가다가 사거리에서 왼쪽으로 도세요，一直走，到十字路口往左拐；… -(으)면 돼요 —— 길을 건너면 돼요，过马路就行。",
+      "uz": "Uyingizdan bekatgacha yoʻlni tushuntiring: {place}에서 나와서 …; 쭉 가다가 … 도세요; … -(으)면 돼요.",
+      "tg": "Аз хонаатон то истгоҳ роҳро фаҳмонед: {place}에서 나와서 …; 쭉 가다가 … 도세요; … -(으)면 돼요."
+    },
+    "summary": [
+      {
+        "ru": "N(으)로 가세요 / 도세요; 쭉, 건너다, 사거리, 맞은편",
+        "en": "N(으)로 가세요 / 도세요; 쭉, 건너다, 사거리, 맞은편",
+        "zh": "N(으)로 가세요／도세요；쭉、건너다、사거리、맞은편",
+        "uz": "N(으)로",
+        "tg": "N(으)로"
+      },
+      {
+        "ru": "-아/어서 — сделав, потом: 건너서, 내려서",
+        "en": "-아/어서 — then: 건너서, 내려서",
+        "zh": "-아/어서 —— 然后：건너서、내려서",
+        "uz": "-아/어서",
+        "tg": "-아/어서"
+      },
+      {
+        "ru": "-다가 — шёл и (потом / вдруг)",
+        "en": "-다가 — was doing, and then",
+        "zh": "-다가 —— ……着，然后",
+        "uz": "-다가",
+        "tg": "-다가"
+      },
+      {
+        "ru": "-(으)면 돼요 — достаточно; 어떻게 가면 돼요?",
+        "en": "-(으)면 돼요 — all you need; 어떻게 가면 돼요?",
+        "zh": "-(으)면 돼요 —— 就行；어떻게 가면 돼요?",
+        "uz": "-(으)면 돼요",
+        "tg": "-(으)면 돼요"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "id": "lesson-19",
+  "slug": "lesson-19",
+  "number": 19,
+  "status": "ready",
+  "track": "learn",
+  "hz": "학교",
+  "title": {
+    "ru": "Урок 19. Учёба и экзамены",
+    "en": "Lesson 19. School and exams",
+    "zh": "第19课 · 学习和考试",
+    "uz": "19-dars. Oʻqish va imtihonlar",
+    "tg": "Дарси 19. Таҳсил ва имтиҳон"
+  },
+  "subtitle": {
+    "ru": "Рассказать об учёбе, сказать «нужно» и «если», спросить учителя и справиться с капризными 르 и ㅂ. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Talk about studying, say “I have to” and “if”, ask the teacher questions and handle the tricky 르 and ㅂ. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "谈学习，说“必须”和“如果”，向老师提问，搞定调皮的 르 和 ㅂ。20个单词、4个语法、课文和对话。",
+    "uz": "Oʻqish haqida, «kerak» va «agar», oʻqituvchiga savol, 르 va ㅂ. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи таҳсил, «лозим» ва «агар», савол ба муаллим, 르 ва ㅂ. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 3",
+      "en": "Review of unit 3",
+      "zh": "复习第3单元",
+      "uz": "3-blokni takrorlash",
+      "tg": "Такрори блоки 3"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어야 해요, -(으)면, 르: 몰라요, ㅂ: 어려워요",
+      "en": "Grammar: -아/어야 해요, -(으)면, 르: 몰라요, ㅂ: 어려워요",
+      "zh": "语法：-아/어야 해요、-(으)면、르: 몰라요、ㅂ: 어려워요",
+      "uz": "Grammatika: -아/어야 해요, -(으)면, 르: 몰라요, ㅂ: 어려워요",
+      "tg": "Грамматика: -아/어야 해요, -(으)면, 르: 몰라요, ㅂ: 어려워요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 3: «давайте», «могу», «сейчас делаю», прилагательное перед существительным и сравнение.",
+      "en": "Recall unit 3: “let’s”, “can”, “doing now”, adjectives before nouns and comparisons.",
+      "zh": "复习第3单元：“……吧”、“能”、“正在做”、形容词修饰名词和比较。",
+      "uz": "3-blokni eslang: «qani», «olaman», «hozir», sifat + ot, taqqoslash.",
+      "tg": "Блоки 3-ро ёд кунед: «биёед», «метавонам», «ҳозир», сифат + исм, муқоиса."
+    },
+    "words": {
+      "ru": "20 слов об учёбе: экзамен, домашнее задание, вопрос, словарь, «учить», «учить наизусть», «сдать».",
+      "en": "20 study words: exam, homework, question, dictionary, “learn”, “memorise”, “pass”.",
+      "zh": "20个学习用词：考试、作业、问题、词典、“学”“背”“通过”。",
+      "uz": "Oʻqish haqida 20 soʻz: imtihon, uy vazifasi, savol, lugʻat.",
+      "tg": "20 калима дар бораи таҳсил: имтиҳон, вазифаи хонагӣ, савол, луғат."
+    },
+    "gram": {
+      "ru": "«Нужно», «если», и два типа капризных основ: на 르 (모르다 → 몰라요) и снова на ㅂ (어렵다 → 어려워요).",
+      "en": "“Have to”, “if”, and two kinds of tricky stems: 르 (모르다 → 몰라요) and ㅂ again (어렵다 → 어려워요).",
+      "zh": "“必须”、“如果”，还有两类调皮的词干：르（모르다 → 몰라요）和 ㅂ（어렵다 → 어려워요）。",
+      "uz": "«Kerak», «agar», 르 (몰라요) va ㅂ (어려워요).",
+      "tg": "«Лозим», «агар», 르 (몰라요) ва ㅂ (어려워요)."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает о курсах корейского. Найдите все -아/어야 해요 и -(으)면.",
+      "en": "Li Wei talks about his Korean course. Find every -아/어야 해요 and -(으)면.",
+      "zh": "李伟介绍他的韩语课。找出所有的 -아/어야 해요 和 -(으)면。",
+      "uz": "Li Vey koreys tili kursi haqida gapiradi.",
+      "tg": "Ли Вей дар бораи курси кореягӣ нақл мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "У Ли Вэя завтра экзамен, Минджун помогает с грамматикой. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei has an exam tomorrow, and Minjun helps him with grammar. Listen first, then pick a role.",
+      "zh": "李伟明天考试，民俊帮他复习语法。先听，再选一个角色。",
+      "uz": "Li Veyning ertaga imtihoni bor, Minjun yordam beradi.",
+      "tg": "Ли Вей фардо имтиҳон дорад, Минҷун ёрӣ медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Давайте не опаздывать!»",
+        "en": "“Let’s not be late!”",
+        "zh": "“我们别迟到！”",
+        "uz": "«Kechikmaylik!»",
+        "tg": "«Дер накунем!»"
+      },
+      "options": [
+        "늦지 마세요다!",
+        "늦지 맙시다!",
+        "안 늦읍시다!"
+      ],
+      "answer": "늦지 맙시다!",
+      "why": {
+        "ru": "«давайте не» → -지 맙시다",
+        "en": "“let’s not” → -지 맙시다",
+        "zh": "“别……” → -지 맙시다",
+        "uz": "→ -지 맙시다",
+        "tg": "→ -지 맙시다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я не умею водить.»",
+        "en": "“I can’t drive.”",
+        "zh": "“我不会开车。”",
+        "uz": "«Mashina hayday olmayman.»",
+        "tg": "«Мошин ронда наметавонам.»"
+      },
+      "options": [
+        "운전 못 해요.",
+        "운전 해요 못.",
+        "못 운전해요."
+      ],
+      "answer": "운전 못 해요.",
+      "why": {
+        "ru": "하다: 못 перед 해요",
+        "en": "하다: 못 before 해요",
+        "zh": "하다：못 在 해요 前",
+        "uz": "못 해요",
+        "tg": "못 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сейчас я делаю домашку.»",
+        "en": "“I’m doing my homework now.”",
+        "zh": "“我现在正在写作业。”",
+        "uz": "«Hozir uy vazifasini qilyapman.»",
+        "tg": "«Ҳозир вазифаи хонагӣ мекунам.»"
+      },
+      "options": [
+        "지금 숙제하러 있어요.",
+        "지금 숙제하고 있어요.",
+        "지금 숙제할게요 있어요."
+      ],
+      "answer": "지금 숙제하고 있어요.",
+      "why": {
+        "ru": "сейчас → -고 있어요",
+        "en": "now → -고 있어요",
+        "zh": "正在 → -고 있어요",
+        "uz": "→ -고 있어요",
+        "tg": "→ -고 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«тёплое пальто»",
+        "en": "“a warm coat”",
+        "zh": "“暖和的大衣”",
+        "uz": "«issiq palto»",
+        "tg": "«палтои гарм»"
+      },
+      "options": [
+        "따뜻한 코트",
+        "따뜻하는 코트",
+        "따뜻한다 코트"
+      ],
+      "answer": "따뜻한 코트",
+      "why": {
+        "ru": "прилагательное + ㄴ",
+        "en": "adjective + ㄴ",
+        "zh": "形容词 + ㄴ",
+        "uz": "→ 따뜻한",
+        "tg": "→ 따뜻한"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Минджун выше меня.»",
+        "en": "“Minjun is taller than me.”",
+        "zh": "“民俊比我高。”",
+        "uz": "«Minjun mendan baland.»",
+        "tg": "«Минҷун аз ман баландтар.»"
+      },
+      "options": [
+        "민준 씨보다 제가 키가 커요.",
+        "민준 씨가 저보다 키가 커요.",
+        "민준 씨가 저처럼 키가 커요."
+      ],
+      "answer": "민준 씨가 저보다 키가 커요.",
+      "why": {
+        "ru": "с кем сравниваем → 보다 (я)",
+        "en": "compared to me → 저보다",
+        "zh": "比较对象 → 저보다",
+        "uz": "저보다",
+        "tg": "저보다"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "시험",
+      "rom": "siheom",
+      "meaning": {
+        "ru": "экзамен, контрольная",
+        "en": "exam, test",
+        "zh": "考试",
+        "uz": "imtihon",
+        "tg": "имтиҳон"
+      },
+      "note": {
+        "ru": "시험을 봐요 — сдаю экзамен",
+        "en": "시험을 봐요 = I take an exam",
+        "zh": "시험을 봐요＝考试",
+        "uz": "imtihon topshiraman",
+        "tg": "имтиҳон месупорам"
+      }
+    },
+    {
+      "ko": "숙제",
+      "rom": "sukje",
+      "meaning": {
+        "ru": "домашнее задание",
+        "en": "homework",
+        "zh": "作业",
+        "uz": "uy vazifasi",
+        "tg": "вазифаи хонагӣ"
+      },
+      "note": {
+        "ru": "숙제를 해요",
+        "en": "숙제를 해요 = I do homework",
+        "zh": "숙제를 해요＝写作业",
+        "uz": "숙제를 해요",
+        "tg": "숙제를 해요"
+      }
+    },
+    {
+      "ko": "질문",
+      "rom": "jilmun",
+      "meaning": {
+        "ru": "вопрос",
+        "en": "question",
+        "zh": "问题，提问",
+        "uz": "savol",
+        "tg": "савол"
+      },
+      "note": {
+        "ru": "질문이 있어요 — у меня вопрос",
+        "en": "질문이 있어요 = I have a question",
+        "zh": "질문이 있어요＝我有问题",
+        "uz": "savolim bor",
+        "tg": "савол дорам"
+      }
+    },
+    {
+      "ko": "대답하다",
+      "rom": "daedaphada",
+      "meaning": {
+        "ru": "отвечать",
+        "en": "to answer",
+        "zh": "回答",
+        "uz": "javob bermoq",
+        "tg": "ҷавоб додан"
+      },
+      "note": {
+        "ru": "→ 대답해요",
+        "en": "→ 대답해요",
+        "zh": "→ 대답해요",
+        "uz": "→ 대답해요",
+        "tg": "→ 대답해요"
+      }
+    },
+    {
+      "ko": "설명하다",
+      "rom": "seolmyeonghada",
+      "meaning": {
+        "ru": "объяснять",
+        "en": "to explain",
+        "zh": "说明，解释",
+        "uz": "tushuntirmoq",
+        "tg": "фаҳмондан"
+      },
+      "note": {
+        "ru": "→ 설명해요; 다시 설명해 주세요",
+        "en": "→ 설명해요; 다시 설명해 주세요 = please explain again",
+        "zh": "→ 설명해요；다시 설명해 주세요＝请再解释一遍",
+        "uz": "→ 설명해요",
+        "tg": "→ 설명해요"
+      }
+    },
+    {
+      "ko": "사전",
+      "rom": "sajeon",
+      "meaning": {
+        "ru": "словарь",
+        "en": "dictionary",
+        "zh": "词典",
+        "uz": "lugʻat",
+        "tg": "луғат"
+      },
+      "note": {
+        "ru": "사전을 찾아요 — смотрю в словаре",
+        "en": "사전을 찾아요 = I look it up",
+        "zh": "사전을 찾아요＝查词典",
+        "uz": "lugʻatdan qarayman",
+        "tg": "аз луғат меҷӯям"
+      }
+    },
+    {
+      "ko": "단어",
+      "rom": "daneo",
+      "meaning": {
+        "ru": "слово",
+        "en": "word",
+        "zh": "单词",
+        "uz": "soʻz",
+        "tg": "калима"
+      },
+      "note": {
+        "ru": "단어를 외워요 — учу слова",
+        "en": "단어를 외워요 = I memorise words",
+        "zh": "단어를 외워요＝背单词",
+        "uz": "soʻz yodlayman",
+        "tg": "калима аз ёд мекунам"
+      }
+    },
+    {
+      "ko": "문법",
+      "rom": "munbeop",
+      "meaning": {
+        "ru": "грамматика",
+        "en": "grammar",
+        "zh": "语法",
+        "uz": "grammatika",
+        "tg": "грамматика"
+      },
+      "note": {
+        "ru": "читается [문뻡]",
+        "en": "pronounced [문뻡]",
+        "zh": "读作 [문뻡]",
+        "uz": "[문뻡]",
+        "tg": "[문뻡]"
+      }
+    },
+    {
+      "ko": "연습하다",
+      "rom": "yeonseuphada",
+      "meaning": {
+        "ru": "упражняться, тренироваться",
+        "en": "to practise",
+        "zh": "练习",
+        "uz": "mashq qilmoq",
+        "tg": "машқ кардан"
+      },
+      "note": {
+        "ru": "→ 연습해요",
+        "en": "→ 연습해요",
+        "zh": "→ 연습해요",
+        "uz": "→ 연습해요",
+        "tg": "→ 연습해요"
+      }
+    },
+    {
+      "ko": "복습하다",
+      "rom": "bokseuphada",
+      "meaning": {
+        "ru": "повторять (пройденное)",
+        "en": "to review",
+        "zh": "复习",
+        "uz": "takrorlamoq",
+        "tg": "такрор кардан"
+      },
+      "note": {
+        "ru": "→ 복습해요; 복습 — повторение",
+        "en": "→ 복습해요; 복습 = review",
+        "zh": "→ 복습해요；복습＝复习",
+        "uz": "→ 복습해요",
+        "tg": "→ 복습해요"
+      }
+    },
+    {
+      "ko": "배우다",
+      "rom": "baeuda",
+      "meaning": {
+        "ru": "учиться, учить (что-то)",
+        "en": "to learn",
+        "zh": "学",
+        "uz": "oʻrganmoq",
+        "tg": "омӯхтан"
+      },
+      "note": {
+        "ru": "→ 배워요; 한국어를 배워요",
+        "en": "→ 배워요; 한국어를 배워요 = I learn Korean",
+        "zh": "→ 배워요；한국어를 배워요＝学韩语",
+        "uz": "→ 배워요",
+        "tg": "→ 배워요"
+      }
+    },
+    {
+      "ko": "가르치다",
+      "rom": "gareuchida",
+      "meaning": {
+        "ru": "учить, преподавать",
+        "en": "to teach",
+        "zh": "教",
+        "uz": "oʻrgatmoq",
+        "tg": "таълим додан"
+      },
+      "note": {
+        "ru": "→ 가르쳐요",
+        "en": "→ 가르쳐요",
+        "zh": "→ 가르쳐요",
+        "uz": "→ 가르쳐요",
+        "tg": "→ 가르쳐요"
+      }
+    },
+    {
+      "ko": "쉽다",
+      "rom": "swipda",
+      "meaning": {
+        "ru": "лёгкий",
+        "en": "easy",
+        "zh": "容易",
+        "uz": "oson",
+        "tg": "осон"
+      },
+      "note": {
+        "ru": "→ 쉬워요 (ㅂ → 워)",
+        "en": "→ 쉬워요 (ㅂ → 워)",
+        "zh": "→ 쉬워요（ㅂ → 워）",
+        "uz": "→ 쉬워요",
+        "tg": "→ 쉬워요"
+      }
+    },
+    {
+      "ko": "어렵다",
+      "rom": "eoryeopda",
+      "meaning": {
+        "ru": "трудный",
+        "en": "difficult",
+        "zh": "难",
+        "uz": "qiyin",
+        "tg": "душвор"
+      },
+      "note": {
+        "ru": "→ 어려워요 (ㅂ → 워)",
+        "en": "→ 어려워요 (ㅂ → 워)",
+        "zh": "→ 어려워요（ㅂ → 워）",
+        "uz": "→ 어려워요",
+        "tg": "→ 어려워요"
+      }
+    },
+    {
+      "ko": "모르다",
+      "rom": "moreuda",
+      "meaning": {
+        "ru": "не знать",
+        "en": "not to know",
+        "zh": "不知道，不懂",
+        "uz": "bilmaslik",
+        "tg": "надонистан"
+      },
+      "note": {
+        "ru": "→ 몰라요 (르: 르 → ㄹ라)",
+        "en": "→ 몰라요 (르 → ㄹ라)",
+        "zh": "→ 몰라요（르 → ㄹ라）",
+        "uz": "→ 몰라요",
+        "tg": "→ 몰라요"
+      }
+    },
+    {
+      "ko": "외우다",
+      "rom": "oeuda",
+      "meaning": {
+        "ru": "учить наизусть",
+        "en": "to memorise",
+        "zh": "背，记",
+        "uz": "yodlamoq",
+        "tg": "аз ёд кардан"
+      },
+      "note": {
+        "ru": "→ 외워요",
+        "en": "→ 외워요",
+        "zh": "→ 외워요",
+        "uz": "→ 외워요",
+        "tg": "→ 외워요"
+      }
+    },
+    {
+      "ko": "교실",
+      "rom": "gyosil",
+      "meaning": {
+        "ru": "класс, аудитория",
+        "en": "classroom",
+        "zh": "教室",
+        "uz": "sinf xonasi",
+        "tg": "синфхона |"
+      }
+    },
+    {
+      "ko": "점수",
+      "rom": "jeomsu",
+      "meaning": {
+        "ru": "оценка, баллы",
+        "en": "score, marks",
+        "zh": "分数",
+        "uz": "ball",
+        "tg": "холҳо"
+      },
+      "note": {
+        "ru": "점수가 좋아요 — хорошие баллы",
+        "en": "점수가 좋아요 = good marks",
+        "zh": "점수가 좋아요＝分数很高",
+        "uz": "ball yaxshi",
+        "tg": "холҳо хуб"
+      }
+    },
+    {
+      "ko": "합격하다",
+      "rom": "hapgyeokada",
+      "meaning": {
+        "ru": "сдать, пройти (экзамен)",
+        "en": "to pass (an exam)",
+        "zh": "合格，考上",
+        "uz": "imtihondan oʻtmoq",
+        "tg": "аз имтиҳон гузаштан"
+      },
+      "note": {
+        "ru": "→ 합격해요 [합꺼캐요]",
+        "en": "→ 합격해요 [합꺼캐요]",
+        "zh": "→ 합격해요 [합꺼캐요]",
+        "uz": "→ 합격해요",
+        "tg": "→ 합격해요"
+      }
+    },
+    {
+      "ko": "열심히",
+      "rom": "yeolsimhi",
+      "meaning": {
+        "ru": "усердно, старательно",
+        "en": "hard, diligently",
+        "zh": "努力地，认真地",
+        "uz": "astoydil",
+        "tg": "бо ҷидду ҷаҳд"
+      },
+      "note": {
+        "ru": "열심히 공부해요 — усердно учусь",
+        "en": "열심히 공부해요 = I study hard",
+        "zh": "열심히 공부해요＝努力学习",
+        "uz": "astoydil oʻqiyman",
+        "tg": "бо ҷидду ҷаҳд мехонам"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어야 해요 — «нужно, должен»",
+          "en": "1. -아/어야 해요 — “have to, must”",
+          "zh": "1. -아/어야 해요 —— “必须，得”",
+          "uz": "1. -아/어야 해요 — «kerak»",
+          "tg": "1. -아/어야 해요 — «лозим, бояд»"
+        },
+        "body": {
+          "ru": "Берём ту же форму, что для -아요/-어요, но вместо 요 ставим 야 해요: 가다 → 가야 해요, 먹다 → 먹어야 해요, 공부하다 → 공부해야 해요. В разговоре так же часто 야 돼요: 가야 돼요. В прошедшем: 가야 했어요 — пришлось пойти. Капризные основы ведут себя как обычно: 써야 해요 (쓰다), 도와줘야 해요.",
+          "en": "Take the same form as for -아요/-어요, but put 야 해요 instead of 요: 가다 → 가야 해요, 먹다 → 먹어야 해요, 공부하다 → 공부해야 해요. In speech 야 돼요 is just as common: 가야 돼요. Past: 가야 했어요 = I had to go. Tricky stems behave as usual: 써야 해요 (쓰다), 도와줘야 해요.",
+          "zh": "用和 -아요/-어요 一样的形式，把 요 换成 야 해요：가다 → 가야 해요，먹다 → 먹어야 해요，공부하다 → 공부해야 해요。口语里也常说 야 돼요：가야 돼요。过去时：가야 했어요＝不得不去。特殊词干照常变化：써야 해요（쓰다），도와줘야 해요。",
+          "uz": "-아요/-어요 shakli + 야 해요: 가야 해요, 먹어야 해요, 공부해야 해요. Ogʻzaki: 야 돼요.",
+          "tg": "Шакли -아요/-어요 + 야 해요: 가야 해요, 먹어야 해요, 공부해야 해요. Гуфтугӯӣ: 야 돼요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)면 — «если, когда»",
+          "en": "2. -(으)면 — “if, when”",
+          "zh": "2. -(으)면 —— “如果，……的话”",
+          "uz": "2. -(으)면 — «agar, …sa»",
+          "tg": "2. -(으)면 — «агар»"
+        },
+        "body": {
+          "ru": "Основа на гласную или ㄹ + 면, на согласную + 으면: 시간이 있으면 같이 가요 — если будет время, пойдём вместе; 모르면 질문하세요 — если не знаете, спрашивайте; 서울에 살면 — если живёшь в Сеуле. Условие всегда в первой части, главное — во второй. Так же говорят «когда» о будущем: 졸업하면 한국 회사에서 일할 거예요 — когда окончу учёбу, буду работать в корейской компании.",
+          "en": "Stem ending in a vowel or ㄹ + 면, in a consonant + 으면: 시간이 있으면 같이 가요 = if you have time, let’s go together; 모르면 질문하세요 = if you don’t know, ask; 서울에 살면 = if you live in Seoul. The condition always comes first, the main part second. It also means “when” about the future: 졸업하면 한국 회사에서 일할 거예요 = when I graduate, I’ll work for a Korean company.",
+          "zh": "元音或 ㄹ 结尾的词干 + 면，辅音结尾 + 으면：시간이 있으면 같이 가요＝有时间的话一起去吧；모르면 질문하세요＝不懂就提问；서울에 살면＝如果住在首尔。条件在前，主要内容在后。也可以表示将来的“……以后”：졸업하면 한국 회사에서 일할 거예요＝毕业以后我要在韩国公司工作。",
+          "uz": "Unli va ㄹ dan keyin 면, undoshdan keyin 으면: 시간이 있으면, 모르면 질문하세요.",
+          "tg": "Баъди садонок ва ㄹ 면, баъди ҳамсадо 으면: 시간이 있으면, 모르면 질문하세요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. 르 → ㄹ라 / ㄹ러: 모르다 → 몰라요",
+          "en": "3. 르 → ㄹ라 / ㄹ러: 모르다 → 몰라요",
+          "zh": "3. 르 → ㄹ라／ㄹ러：모르다 → 몰라요",
+          "uz": "3. 르 → ㄹ라 / ㄹ러: 몰라요",
+          "tg": "3. 르 → ㄹ라 / ㄹ러: 몰라요"
+        },
+        "body": {
+          "ru": "Если основа кончается на 르, перед -아요/-어요 ㅡ исчезает, а к предыдущему слогу прирастает ещё одна ㄹ: 모르다 → 몰라요, 빠르다 → 빨라요, 다르다 → 달라요, 부르다 (петь, звать) → 불러요, 고르다 (выбирать) → 골라요. Какое окончание — решает гласная перед 르: ㅏ/ㅗ → 라요, иначе 러요. С -고, -지만, -(으)면 всё обычно: 모르고, 모르면.",
+          "en": "If a stem ends in 르, before -아요/-어요 the ㅡ disappears and an extra ㄹ attaches to the previous syllable: 모르다 → 몰라요, 빠르다 → 빨라요, 다르다 → 달라요, 부르다 (to sing, call) → 불러요, 고르다 (to choose) → 골라요. The vowel before 르 decides: ㅏ/ㅗ → 라요, otherwise 러요. With -고, -지만, -(으)면 nothing changes: 모르고, 모르면.",
+          "zh": "词干以 르 结尾时，接 -아요/-어요 时 ㅡ 脱落，前一个音节再多一个 ㄹ：모르다 → 몰라요，빠르다 → 빨라요，다르다 → 달라요，부르다（唱、叫）→ 불러요，고르다（挑选）→ 골라요。르 前的元音决定词尾：ㅏ/ㅗ → 라요，否则 러요。接 -고、-지만、-(으)면 时照常：모르고，모르면。",
+          "uz": "르 bilan tugasa: 몰라요, 빨라요, 달라요, 불러요. -고, -(으)면 bilan oʻzgarmaydi.",
+          "tg": "Бо 르 анҷом ёбад: 몰라요, 빨라요, 달라요, 불러요. Бо -고, -(으)면 тағйир намеёбад."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. Снова ㅂ: 어렵다 → 어려워요, 어려운, 어려우면",
+          "en": "4. ㅂ again: 어렵다 → 어려워요, 어려운, 어려우면",
+          "zh": "4. 再看 ㅂ：어렵다 → 어려워요、어려운、어려우면",
+          "uz": "4. Yana ㅂ: 어려워요, 어려운, 어려우면",
+          "tg": "4. Боз ㅂ: 어려워요, 어려운, 어려우면"
+        },
+        "body": {
+          "ru": "В уроке 11 мы видели 춥다 → 추워요. Это правило шире: у многих прилагательных на ㅂ она превращается в 우 перед любым гласным окончанием. 어렵다 → 어려워요, 어려운 문법 (трудная грамматика), 어려우면 (если трудно); 쉽다 → 쉬워요, 쉬운 단어. Перед согласным ㅂ остаётся: 어렵고, 어렵지만. Исключения: 돕다 → 도와요, 곱다 → 고와요, а 입다, 좁다 — правильные: 입어요, 좁아요.",
+          "en": "In lesson 11 we saw 춥다 → 추워요. The rule is wider: in many adjectives ending in ㅂ, the ㅂ becomes 우 before any vowel ending. 어렵다 → 어려워요, 어려운 문법 (difficult grammar), 어려우면 (if it’s hard); 쉽다 → 쉬워요, 쉬운 단어. Before a consonant the ㅂ stays: 어렵고, 어렵지만. Exceptions: 돕다 → 도와요, 곱다 → 고와요, while 입다 and 좁다 are regular: 입어요, 좁아요.",
+          "zh": "第11课学过 춥다 → 추워요。这条规则用得很广：很多以 ㅂ 结尾的形容词遇到元音开头的词尾时，ㅂ 变成 우。어렵다 → 어려워요，어려운 문법（难的语法），어려우면（如果难）；쉽다 → 쉬워요，쉬운 단어。遇到辅音时 ㅂ 不变：어렵고，어렵지만。例外：돕다 → 도와요，곱다 → 고와요；입다、좁다 是规则的：입어요，좁아요。",
+          "uz": "ㅂ unli oldidan 우 ga aylanadi: 어려워요, 어려운, 어려우면; 쉬워요. Undosh oldida qoladi: 어렵고.",
+          "tg": "ㅂ пеш аз садонок ба 우 мегардад: 어려워요, 어려운, 어려우면; 쉬워요. Пеш аз ҳамсадо мемонад: 어렵고."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-아야 해요",
+          "examples": "가야 해요 · 봐야 해요",
+          "label": {
+            "ru": "после ㅏ / ㅗ",
+            "en": "after ㅏ / ㅗ",
+            "zh": "ㅏ／ㅗ 后",
+            "uz": "ㅏ / ㅗ dan keyin",
+            "tg": "баъди ㅏ / ㅗ"
+          }
+        },
+        {
+          "form": "-어야 해요",
+          "examples": "먹어야 해요 · 외워야 해요",
+          "label": {
+            "ru": "остальные",
+            "en": "others",
+            "zh": "其他",
+            "uz": "boshqalar",
+            "tg": "дигарон"
+          }
+        },
+        {
+          "form": "-해야 해요",
+          "examples": "공부해야 해요 · 복습해야 해요",
+          "label": {
+            "ru": "하다",
+            "en": "하다",
+            "zh": "하다",
+            "uz": "하다",
+            "tg": "하다"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-면",
+          "examples": "모르면 · 가면 · 살면",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "-으면",
+          "examples": "있으면 · 먹으면 · 읽으면",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "→ ㄹ라요",
+          "examples": "몰라요 · 빨라요 · 달라요 · 골라요",
+          "label": {
+            "ru": "ㅏ / ㅗ + 르",
+            "en": "ㅏ / ㅗ + 르",
+            "zh": "ㅏ／ㅗ + 르",
+            "uz": "ㅏ / ㅗ + 르",
+            "tg": "ㅏ / ㅗ + 르"
+          }
+        },
+        {
+          "form": "→ ㄹ러요",
+          "examples": "불러요",
+          "label": {
+            "ru": "остальные",
+            "en": "others",
+            "zh": "其他",
+            "uz": "boshqalar",
+            "tg": "дигарон"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "ㅂ → 워요",
+          "examples": "어려워요 · 쉬워요 · 추워요",
+          "label": {
+            "ru": "+ 아/어요",
+            "en": "+ 아/어요",
+            "zh": "+ 아/어요",
+            "uz": "+ 아/어요",
+            "tg": "+ 아/어요"
+          }
+        },
+        {
+          "form": "ㅂ → 운 / 우면",
+          "examples": "어려운 · 쉬운 · 어려우면",
+          "label": {
+            "ru": "+ (으)ㄴ / (으)면",
+            "en": "+ (으)ㄴ / (으)면",
+            "zh": "+ (으)ㄴ／(으)면",
+            "uz": "+ (으)ㄴ / (으)면",
+            "tg": "+ (으)ㄴ / (으)면"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "내일 시험이 있어요. 오늘 복습해야 해요.",
+        "rom": "Naeil siheomi isseoyo. Oneul bokseuphaeya haeyo.",
+        "tr": {
+          "ru": "Завтра экзамен. Сегодня нужно повторить.",
+          "en": "I have an exam tomorrow. I have to review today.",
+          "zh": "明天有考试，今天得复习。",
+          "uz": "Ertaga imtihon. Bugun takrorlashim kerak.",
+          "tg": "Фардо имтиҳон. Имрӯз бояд такрор кунам."
+        }
+      },
+      {
+        "ko": "매일 단어를 열 개 외워야 해요.",
+        "rom": "Maeil daneoreul yeol gae oewoya haeyo.",
+        "tr": {
+          "ru": "Каждый день нужно выучить десять слов.",
+          "en": "I have to memorise ten words every day.",
+          "zh": "每天得背十个单词。",
+          "uz": "Har kuni oʻnta soʻz yodlashim kerak.",
+          "tg": "Ҳар рӯз бояд даҳ калима аз ёд кунам."
+        }
+      },
+      {
+        "ko": "모르면 선생님한테 질문하세요.",
+        "rom": "Moreumyeon seonsaengnimhante jilmunhaseyo.",
+        "tr": {
+          "ru": "Если не знаете, спросите учителя.",
+          "en": "If you don’t know, ask the teacher.",
+          "zh": "不懂的话问老师。",
+          "uz": "Bilmasangiz, oʻqituvchidan soʻrang.",
+          "tg": "Агар надонед, аз муаллим пурсед."
+        }
+      },
+      {
+        "ko": "시간이 있으면 같이 도서관에 갈까요?",
+        "rom": "Sigani isseumyeon gachi doseogwane galkkayo?",
+        "tr": {
+          "ru": "Если будет время, пойдём в библиотеку?",
+          "en": "If you have time, shall we go to the library?",
+          "zh": "有时间的话一起去图书馆吗？",
+          "uz": "Vaqtingiz boʻlsa, kutubxonaga boramizmi?",
+          "tg": "Агар вақт дошта бошед, ба китобхона равем?"
+        }
+      },
+      {
+        "ko": "이 단어 뜻을 몰라요.",
+        "rom": "I daneo tteuseul mollayo.",
+        "tr": {
+          "ru": "Я не знаю значения этого слова.",
+          "en": "I don’t know what this word means.",
+          "zh": "我不知道这个词的意思。",
+          "uz": "Bu soʻzning maʼnosini bilmayman.",
+          "tg": "Маънои ин калимаро намедонам."
+        },
+        "note": {
+          "ru": "뜻 — значение",
+          "en": "뜻 = meaning",
+          "zh": "뜻＝意思",
+          "uz": "maʼno",
+          "tg": "маъно"
+        }
+      },
+      {
+        "ko": "문법은 어렵지만 단어는 쉬워요.",
+        "rom": "Munbeobeun eoryeopjiman daneoneun swiwoyo.",
+        "tr": {
+          "ru": "Грамматика трудная, а слова лёгкие.",
+          "en": "The grammar is hard, but the words are easy.",
+          "zh": "语法虽然难，但单词很容易。",
+          "uz": "Grammatika qiyin, lekin soʻzlar oson.",
+          "tg": "Грамматика душвор, аммо калимаҳо осон."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "내일 일찍 __. 아홉 시에 시험이 있어요.",
+        "options": [
+          "일어나면 해요",
+          "일어나야 해요"
+        ],
+        "answer": "일어나야 해요",
+        "why": {
+          "ru": "«нужно» → -아/어야 해요",
+          "en": "“have to” → -아/어야 해요",
+          "zh": "“得” → -아/어야 해요",
+          "uz": "kerak → -아야 해요",
+          "tg": "лозим → -아야 해요"
+        }
+      },
+      {
+        "question": "숙제를 다 __.",
+        "options": [
+          "하야 해요",
+          "해야 해요"
+        ],
+        "answer": "해야 해요",
+        "why": {
+          "ru": "하다 → 해야 해요",
+          "en": "하다 → 해야 해요",
+          "zh": "하다 → 해야 해요",
+          "uz": "→ 해야 해요",
+          "tg": "→ 해야 해요"
+        }
+      },
+      {
+        "question": "비가 __ 집에 있을 거예요.",
+        "options": [
+          "오으면",
+          "오면"
+        ],
+        "answer": "오면",
+        "why": {
+          "ru": "오 — гласная → 면",
+          "en": "vowel → 면",
+          "zh": "元音 → 면",
+          "uz": "→ 면",
+          "tg": "→ 면"
+        }
+      },
+      {
+        "question": "질문이 __ 손을 드세요.",
+        "options": [
+          "있으면",
+          "있면"
+        ],
+        "answer": "있으면",
+        "why": {
+          "ru": "있 — согласная → 으면",
+          "en": "consonant → 으면",
+          "zh": "有收音 → 으면",
+          "uz": "→ 으면",
+          "tg": "→ 으면"
+        }
+      },
+      {
+        "question": "저는 그 사람 이름을 __.",
+        "options": [
+          "모르아요",
+          "몰라요"
+        ],
+        "answer": "몰라요",
+        "why": {
+          "ru": "르: 모르 → 몰라요",
+          "en": "르: 모르 → 몰라요",
+          "zh": "르：모르 → 몰라요",
+          "uz": "→ 몰라요",
+          "tg": "→ 몰라요"
+        }
+      },
+      {
+        "question": "노래방에서 노래를 __.",
+        "options": [
+          "불러요",
+          "부러요"
+        ],
+        "answer": "불러요",
+        "why": {
+          "ru": "부르다: 르 → ㄹ러 → 불러요",
+          "en": "부르다: 르 → ㄹ러 → 불러요",
+          "zh": "부르다：르 → ㄹ러 → 불러요",
+          "uz": "→ 불러요",
+          "tg": "→ 불러요"
+        }
+      },
+      {
+        "question": "이 문법은 정말 __.",
+        "options": [
+          "어렵어요",
+          "어려워요"
+        ],
+        "answer": "어려워요",
+        "why": {
+          "ru": "ㅂ + 어요 → 워요",
+          "en": "ㅂ + 어요 → 워요",
+          "zh": "ㅂ + 어요 → 워요",
+          "uz": "→ 워요",
+          "tg": "→ 워요"
+        }
+      },
+      {
+        "question": "__ 단어부터 외웁시다.",
+        "options": [
+          "쉬운",
+          "쉽은"
+        ],
+        "answer": "쉬운",
+        "why": {
+          "ru": "ㅂ + 은 → 운",
+          "en": "ㅂ + 은 → 운",
+          "zh": "ㅂ + 은 → 운",
+          "uz": "→ 운",
+          "tg": "→ 운"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "저는 대학교 어학당에서 한국어를 배워요.",
+      "rom": "Jeoneun daehakgyo eohakdangeseo Hangukeoreul baewoyo.",
+      "tr": {
+        "ru": "Я учу корейский на языковых курсах при университете.",
+        "en": "I study Korean at a university language school.",
+        "zh": "我在大学的语学堂学韩语。",
+        "uz": "Universitet til kursida koreys tilini oʻrganaman.",
+        "tg": "Ман дар курси забони донишгоҳ кореягӣ меомӯзам."
+      },
+      "note": {
+        "ru": "어학당 — языковые курсы при университете",
+        "en": "어학당 = university language institute",
+        "zh": "어학당＝语学堂",
+        "uz": "til kursi",
+        "tg": "курси забон"
+      }
+    },
+    {
+      "ko": "수업은 아침 아홉 시부터 한 시까지예요.",
+      "rom": "Sueobeun achim ahop sibuteo han sikkajiyeyo.",
+      "tr": {
+        "ru": "Занятия с девяти утра до часу дня.",
+        "en": "Classes are from 9 a.m. to 1 p.m.",
+        "zh": "课从早上九点到下午一点。",
+        "uz": "Darslar soat toʻqqizdan birgacha.",
+        "tg": "Дарсҳо аз соати нӯҳ то як."
+      }
+    },
+    {
+      "ko": "우리 반에는 학생이 열두 명 있어요. 다 나라가 달라요.",
+      "rom": "Uri baneneun haksaengi yeoldu myeong isseoyo. Da naraga dallayo.",
+      "tr": {
+        "ru": "В нашей группе двенадцать студентов, и все из разных стран.",
+        "en": "There are twelve students in my class, all from different countries.",
+        "zh": "我们班有十二个学生，都来自不同的国家。",
+        "uz": "Guruhimizda oʻn ikki talaba, hammasi turli mamlakatlardan.",
+        "tg": "Дар гурӯҳи мо дувоздаҳ донишҷӯ, ҳама аз кишварҳои гуногун."
+      },
+      "note": {
+        "ru": "반 — группа, класс",
+        "en": "반 = class, group",
+        "zh": "반＝班",
+        "uz": "guruh",
+        "tg": "гурӯҳ"
+      }
+    },
+    {
+      "ko": "선생님은 친절하고 설명을 정말 잘해요.",
+      "rom": "Seonsaengnimeun chinjeolhago seolmyeongeul jeongmal jalhaeyo.",
+      "tr": {
+        "ru": "Преподавательница приветливая и очень хорошо объясняет.",
+        "en": "The teacher is kind and explains things really well.",
+        "zh": "老师很亲切，讲解得特别好。",
+        "uz": "Oʻqituvchi xushmuomala va juda yaxshi tushuntiradi.",
+        "tg": "Муаллим хушмуомила ва хеле хуб мефаҳмонад."
+      }
+    },
+    {
+      "ko": "숙제가 많아요. 매일 단어를 외워야 하고 문장을 써야 해요.",
+      "rom": "Sukjega manayo. Maeil daneoreul oewoya hago munjangeul sseoya haeyo.",
+      "tr": {
+        "ru": "Домашки много: каждый день надо учить слова и писать предложения.",
+        "en": "There’s lots of homework: every day I have to memorise words and write sentences.",
+        "zh": "作业很多，每天得背单词、写句子。",
+        "uz": "Uy vazifasi koʻp: har kuni soʻz yodlash va gap yozish kerak.",
+        "tg": "Вазифа зиёд: ҳар рӯз бояд калима аз ёд кунам ва ҷумла нависам."
+      },
+      "note": {
+        "ru": "문장 — предложение",
+        "en": "문장 = sentence",
+        "zh": "문장＝句子",
+        "uz": "gap",
+        "tg": "ҷумла"
+      }
+    },
+    {
+      "ko": "문법은 좀 어렵지만 재미있어요.",
+      "rom": "Munbeobeun jom eoryeopjiman jaemiisseoyo.",
+      "tr": {
+        "ru": "Грамматика трудновата, но интересная.",
+        "en": "Grammar is a bit hard, but fun.",
+        "zh": "语法有点难，但很有意思。",
+        "uz": "Grammatika biroz qiyin, lekin qiziq.",
+        "tg": "Грамматика каме душвор, аммо ҷолиб."
+      }
+    },
+    {
+      "ko": "모르면 민준 씨한테 질문해요. 민준 씨는 선생님처럼 잘 가르쳐요.",
+      "rom": "Moreumyeon Minjun ssihante jilmunhaeyo. Minjun ssineun seonsaengnimcheoreom jal gareuchyeoyo.",
+      "tr": {
+        "ru": "Если что-то не понимаю, спрашиваю Минджуна. Он объясняет как учитель.",
+        "en": "When I don’t understand, I ask Minjun. He teaches like a real teacher.",
+        "zh": "不懂的时候我问民俊，他教得像老师一样好。",
+        "uz": "Bilmasam, Minjundan soʻrayman. U oʻqituvchidek oʻrgatadi.",
+        "tg": "Агар надонам, аз Минҷун мепурсам. Ӯ мисли муаллим таълим медиҳад."
+      }
+    },
+    {
+      "ko": "다음 달에 중간시험이 있어요. 합격하면 다음 반에 갈 수 있어요.",
+      "rom": "Daeum dare junggansiheomi isseoyo. Hapgyeokamyeon daeum bane gal su isseoyo.",
+      "tr": {
+        "ru": "В следующем месяце промежуточный экзамен. Если сдам, перейду на следующий уровень.",
+        "en": "Next month there’s a midterm. If I pass, I can move up a level.",
+        "zh": "下个月有期中考试。考过了就能升到下一个班。",
+        "uz": "Keyingi oy oraliq imtihon. Oʻtsam, keyingi guruhga oʻtaman.",
+        "tg": "Моҳи оянда имтиҳони мобайнӣ. Агар гузарам, ба гурӯҳи навбатӣ мегузарам."
+      },
+      "note": {
+        "ru": "중간시험 — промежуточный экзамен",
+        "en": "중간시험 = midterm",
+        "zh": "중간시험＝期中考试",
+        "uz": "oraliq imtihon",
+        "tg": "имтиҳони мобайнӣ"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 이 문장 좀 봐 주세요. 잘 몰라요.",
+        "rom": "Minjun ssi, i munjang jom bwa juseyo. Jal mollayo.",
+        "tr": {
+          "ru": "Минджун, посмотрите, пожалуйста, это предложение. Не очень понимаю.",
+          "en": "Minjun, could you look at this sentence? I don’t really get it.",
+          "zh": "民俊，帮我看看这个句子，我不太懂。",
+          "uz": "Minjun, bu gapga qarab bering. Tushunmayapman.",
+          "tg": "Минҷун, ба ин ҷумла нигаред. Хуб намефаҳмам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "어디 봐요. \"-아/어야 해요\"네요. \"꼭 해야 한다\"는 뜻이에요.",
+        "rom": "Eodi bwayo. \"-a/eoya haeyo\"neyo. \"kkok haeya handa\"neun tteusieyo.",
+        "tr": {
+          "ru": "Дайте посмотреть. А, это -아/어야 해요. Значит «обязательно надо».",
+          "en": "Let me see. Ah, it’s -아/어야 해요. It means “must”.",
+          "zh": "我看看。是 \"-아/어야 해요\" 啊，意思是“必须做”。",
+          "uz": "Koʻraylik. Bu -아/어야 해요, «albatta kerak» degani.",
+          "tg": "Бинем. Ин -아/어야 해요, яъне «ҳатман лозим»."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그럼 \"내일 시험을 봐야 해요\"는 \"시험이 있어요\"하고 같아요?",
+        "rom": "A, geureom \"naeil siheomeul bwaya haeyo\"neun \"siheomi isseoyo\"hago gatayo?",
+        "tr": {
+          "ru": "А, тогда «내일 시험을 봐야 해요» — то же самое, что «시험이 있어요»?",
+          "en": "Oh, so is “내일 시험을 봐야 해요” the same as “시험이 있어요”?",
+          "zh": "啊，那“내일 시험을 봐야 해요”和“시험이 있어요”一样吗？",
+          "uz": "Unda «내일 시험을 봐야 해요» «시험이 있어요» bilan bir xilmi?",
+          "tg": "Пас «내일 시험을 봐야 해요» бо «시험이 있어요» якхела аст?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "비슷하지만 달라요. 첫 번째는 \"꼭 가야 해요\", 좀 부담이 있어요.",
+        "rom": "Biseuthajiman dallayo. Cheot beonjjaeneun \"kkok gaya haeyo\", jom budami isseoyo.",
+        "tr": {
+          "ru": "Похоже, но разница есть. В первом — «обязательно надо идти», чувствуется нагрузка.",
+          "en": "Similar, but different. The first one is “I really have to go” — you can feel the pressure.",
+          "zh": "差不多，但不一样。第一个是“必须去”，有点压力。",
+          "uz": "Oʻxshash, lekin farqi bor. Birinchisida majburiyat bor.",
+          "tg": "Монанд, аммо фарқ дорад. Дар якум ҳатмият ҳаст."
+        },
+        "note": {
+          "ru": "부담 — нагрузка, давление",
+          "en": "부담 = burden, pressure",
+          "zh": "부담＝负担，压力",
+          "uz": "yuk, bosim",
+          "tg": "бор, фишор"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 알겠어요! 그런데 \"빠르다\"는 왜 \"빨라요\"예요?",
+        "rom": "A, algesseoyo! Geureonde \"ppareuda\"neun wae \"ppallayo\"yeyo?",
+        "tr": {
+          "ru": "Понял! А почему «빠르다» превращается в «빨라요»?",
+          "en": "Got it! But why does “빠르다” become “빨라요”?",
+          "zh": "明白了！那为什么“빠르다”变成“빨라요”？",
+          "uz": "Tushundim! Lekin nega «빠르다» «빨라요» boʻladi?",
+          "tg": "Фаҳмидам! Аммо чаро «빠르다» «빨라요» мешавад?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "\"르\"로 끝나면 그래요. 모르다는 몰라요, 다르다는 달라요.",
+        "rom": "\"reu\"ro kkeunnamyeon geuraeyo. Moreudaneun mollayo, dareudaneun dallayo.",
+        "tr": {
+          "ru": "Так бывает, если основа на «르». 모르다 → 몰라요, 다르다 → 달라요.",
+          "en": "That’s what happens with stems ending in “르”. 모르다 → 몰라요, 다르다 → 달라요.",
+          "zh": "以“르”结尾的就会这样。모르다 → 몰라요，다르다 → 달라요。",
+          "uz": "«르» bilan tugasa shunday: 몰라요, 달라요.",
+          "tg": "Агар бо «르» анҷом ёбад, ҳамин тавр: 몰라요, 달라요."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "너무 어려워요. 외워야 할 게 많아요!",
+        "rom": "Neomu eoryeowoyo. Oewoya hal ge manayo!",
+        "tr": {
+          "ru": "Так сложно. Столько всего надо запомнить!",
+          "en": "It’s so hard. There’s so much to memorise!",
+          "zh": "太难了。要背的东西太多了！",
+          "uz": "Juda qiyin. Yodlash kerak boʻlgan narsa koʻp!",
+          "tg": "Хеле душвор. Чизҳои аз ёд кардании зиёд!"
+        },
+        "note": {
+          "ru": "외워야 할 게 — то, что нужно выучить",
+          "en": "외워야 할 게 = things to memorise",
+          "zh": "외워야 할 게＝要背的东西",
+          "uz": "yodlash kerak boʻlgani",
+          "tg": "он чи аз ёд кардан лозим"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "걱정하지 마세요. 매일 조금씩 연습하면 쉬워요.",
+        "rom": "Geokjeonghaji maseyo. Maeil jogeumssik yeonseuphamyeon swiwoyo.",
+        "tr": {
+          "ru": "Не волнуйтесь. Если тренироваться понемногу каждый день, станет легко.",
+          "en": "Don’t worry. If you practise a little every day, it gets easy.",
+          "zh": "别担心。每天练一点就容易了。",
+          "uz": "Xavotir olmang. Har kuni ozgina mashq qilsangiz, oson boʻladi.",
+          "tg": "Хавотир нашавед. Агар ҳар рӯз каме машқ кунед, осон мешавад."
+        },
+        "note": {
+          "ru": "조금씩 — понемногу",
+          "en": "조금씩 = little by little",
+          "zh": "조금씩＝一点一点地",
+          "uz": "ozdan",
+          "tg": "кам-кам"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 시험에 합격하면 제가 치킨을 살게요.",
+        "rom": "Ne! Siheome hapgyeokamyeon jega chikineul salgeyo.",
+        "tr": {
+          "ru": "Хорошо! Если сдам экзамен, угощаю курицей.",
+          "en": "OK! If I pass the exam, the chicken’s on me.",
+          "zh": "好！考过了我请你吃炸鸡。",
+          "uz": "Xoʻp! Imtihondan oʻtsam, tovuqni men olaman.",
+          "tg": "Хуб! Агар аз имтиҳон гузарам, мурғро ман мехарам."
+        },
+        "note": {
+          "ru": "치킨 — жареная курица, любимая еда «после победы»",
+          "en": "치킨 = fried chicken, the classic celebration food",
+          "zh": "치킨＝炸鸡，庆祝时常吃",
+          "uz": "qovurilgan tovuq",
+          "tg": "мурғи бирён"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요! 그럼 오늘 열심히 공부해야 해요. 화이팅!",
+        "rom": "Joayo! Geureom oneul yeolsimhi gongbuhaeya haeyo. Hwaiting!",
+        "tr": {
+          "ru": "Договорились! Тогда сегодня надо как следует позаниматься. Вперёд!",
+          "en": "Deal! Then you have to study hard today. Go for it!",
+          "zh": "好！那今天要好好学习。加油！",
+          "uz": "Kelishdik! Unda bugun astoydil oʻqish kerak. Olgʻa!",
+          "tg": "Хуб! Пас имрӯз бояд хуб хонед. Пеш!"
+        },
+        "note": {
+          "ru": "화이팅 — «давай! вперёд!»",
+          "en": "화이팅 = “you can do it!”",
+          "zh": "화이팅＝加油",
+          "uz": "olgʻa!",
+          "tg": "пеш!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "수능",
+    "fact": {
+      "ru": "수능 — главный школьный экзамен Кореи, по нему поступают в университеты. В этот день самолётам запрещают взлетать во время аудирования, офисы начинают работу позже, чтобы не было пробок, а полиция подвозит опаздывающих школьников. Перед экзаменом дарят липкие сладости 엿 и рисовые пирожки 떡 — чтобы ответ «прилип» к поступлению.",
+      "en": "수능 is Korea’s big school-leaving exam, used for university admission. On that day planes are grounded during the listening section, offices open late to avoid traffic jams and police give late students a lift. Before the exam people give sticky sweets (엿) and rice cakes (떡) so that the student will “stick” to a university.",
+      "zh": "수능 是韩国的高考。考试那天，听力时间飞机禁止起降，公司推迟上班以免堵车，警察还会送迟到的考生去考场。考前大家会送黏黏的麦芽糖（엿）和年糕（떡），寓意“粘”上大学。",
+      "uz": "수능 — Koreya bitiruv imtihoni. Shu kuni samolyotlar tinglash paytida uchmaydi, 엿 va 떡 sovgʻa qilinadi.",
+      "tg": "수능 — имтиҳони хатми мактаби Корея. Он рӯз ҳавопаймоҳо ҳангоми шунидан парвоз намекунанд, 엿 ва 떡 тӯҳфа медиҳанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите об учёбе. Шаблоны: 매일 {action}아/어야 해요 — 매일 단어를 외워야 해요, каждый день надо учить слова; {action}(으)면 {action} — 모르면 질문해요, если не знаю, спрашиваю; {thing}은/는 어렵지만 {action} — 문법은 어렵지만 재미있어요.",
+      "en": "Talk about your studies. Patterns: 매일 {action}아/어야 해요 — 매일 단어를 외워야 해요, I have to memorise words every day; {action}(으)면 {action} — 모르면 질문해요, if I don’t know, I ask; {thing}은/는 어렵지만 {action} — 문법은 어렵지만 재미있어요.",
+      "zh": "谈谈你的学习。句型：매일 {action}아/어야 해요 —— 매일 단어를 외워야 해요，每天得背单词；{action}(으)면 {action} —— 모르면 질문해요，不懂就问；{thing}은/는 어렵지만 {action} —— 문법은 어렵지만 재미있어요。",
+      "uz": "Oʻqishingiz haqida: 매일 {action}아/어야 해요; {action}(으)면; 어렵지만.",
+      "tg": "Дар бораи таҳсил: 매일 {action}아/어야 해요; {action}(으)면; 어렵지만."
+    },
+    "summary": [
+      {
+        "ru": "«Нужно»: -아/어야 해요 / 돼요",
+        "en": "“Have to”: -아/어야 해요 / 돼요",
+        "zh": "“必须”：-아/어야 해요／돼요",
+        "uz": "-아/어야 해요",
+        "tg": "-아/어야 해요"
+      },
+      {
+        "ru": "«Если»: -(으)면",
+        "en": "“If”: -(으)면",
+        "zh": "“如果”：-(으)면",
+        "uz": "-(으)면",
+        "tg": "-(으)면"
+      },
+      {
+        "ru": "르: 몰라요, 빨라요, 달라요, 불러요",
+        "en": "르: 몰라요, 빨라요, 달라요, 불러요",
+        "zh": "르：몰라요、빨라요、달라요、불러요",
+        "uz": "몰라요, 빨라요",
+        "tg": "몰라요, 빨라요"
+      },
+      {
+        "ru": "ㅂ: 어려워요, 쉬운, 어려우면",
+        "en": "ㅂ: 어려워요, 쉬운, 어려우면",
+        "zh": "ㅂ：어려워요、쉬운、어려우면",
+        "uz": "어려워요, 쉬운",
+        "tg": "어려워요, 쉬운"
+      }
+    ]
+  }
+}

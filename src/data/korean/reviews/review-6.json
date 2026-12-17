@@ -1,0 +1,1374 @@
+{
+  "id": "lesson-36",
+  "slug": "lesson-36",
+  "number": 36,
+  "status": "ready",
+  "kind": "review",
+  "track": "learn",
+  "hz": "복습",
+  "title": {
+    "ru": "Урок 36. Выжимка блока 6",
+    "en": "Lesson 36. Unit 6 review",
+    "zh": "第36课 · 第六单元总复习",
+    "uz": "36-dars. 6-blok xulosasi",
+    "tg": "Дарси 36. Хулосаи блоки 6"
+  },
+  "subtitle": {
+    "ru": "Всё главное из уроков 31–35 на одной странице: слова, грамматика, текст, диалог и итоговый тест на 20 вопросов.",
+    "en": "Everything important from lessons 31–35 on one page: words, grammar, a text, a dialogue and a 20-question final test.",
+    "zh": "第31–35课的重点都在这一页：单词、语法、课文、对话和20道综合测试题。",
+    "uz": "31–35-darslarning eng muhimi bir sahifada: soʻzlar, grammatika, matn, dialog va 20 savollik test.",
+    "tg": "Муҳимтарини дарсҳои 31–35 дар як саҳифа: калимаҳо, грамматика, матн, гуфтугӯ ва тести 20-саволӣ."
+  },
+  "blocks": [
+    {
+      "id": "map",
+      "minutes": 3,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 12,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "text",
+      "minutes": 7,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 8,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "test",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "self",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockIntro": {
+    "map": {
+      "ru": "Шестой отрезок пройден: планы, опыт, гостиница, дорога и впечатления. Нажмите на урок, чтобы вернуться к нему.",
+      "en": "The sixth leg is done: plans, experiences, the hotel, directions and impressions. Tap a lesson to go back to it.",
+      "zh": "第六段完成了：计划、经验、酒店、问路和感想。点击课程可以回去复习。",
+      "uz": "Oltinchi qism tugadi: reja, tajriba, mehmonxona, yoʻl, taassurot.",
+      "tg": "Қисми шашум анҷом ёфт: нақша, таҷриба, меҳмонхона, роҳ, таассурот."
+    },
+    "words": {
+      "ru": "Все слова блока. Сначала вспомните сами, потом откройте ответ и честно отметьте результат — слова попадут в интервальное повторение.",
+      "en": "All the words of the unit. Recall each one first, then reveal the answer and mark yourself honestly; the words go into spaced review.",
+      "zh": "本单元全部单词。先自己回忆，再翻开答案，诚实地标记结果，单词会进入间隔复习。",
+      "uz": "Blokning barcha soʻzlari. Avval eslang, keyin javobni oching.",
+      "tg": "Ҳамаи калимаҳои блок. Аввал ёд кунед, баъд ҷавобро кушоед."
+    },
+    "gram": {
+      "ru": "Вся грамматика блока 6 в одной таблице — 20 конструкций. Закройте рукой пример и попробуйте придумать свой.",
+      "en": "All 20 grammar patterns of unit 6 in one table. Cover the example and try to make up your own.",
+      "zh": "第六单元的20个语法一表看完。遮住例句，试着自己造一个。",
+      "uz": "6-blok grammatikasi bitta jadvalda — 20 ta qolip.",
+      "tg": "Грамматикаи блоки 6 дар як ҷадвал — 20 қолиб."
+    },
+    "text": {
+      "ru": "Ли Вэй готовит сестре Ли На маршрут по Сеулу к её приезду — здесь слова и грамматика всех пяти уроков. Прочитайте вслух целиком.",
+      "en": "Li Wei plans a Seoul itinerary for his sister Li Na’s visit, using words and grammar from all five lessons. Read it aloud from start to finish.",
+      "zh": "李伟为姐姐李娜来首尔准备行程，用到了五课的单词和语法。从头到尾大声读一遍。",
+      "uz": "Li Vey opasi Li Na uchun Seul boʻylab marshrut tuzadi.",
+      "tg": "Ли Вей барои хоҳараш Ли На нақшаи сафари Сеулро тартиб медиҳад."
+    },
+    "dlg": {
+      "ru": "Сквозной диалог: друзья выбирают, куда сводить Ли На в Сеуле. Сыграйте обе роли по очереди.",
+      "en": "A through-dialogue: the friends decide where to take Li Na in Seoul. Play both roles in turn.",
+      "zh": "综合对话：两人商量带李娜去首尔哪里玩。两个角色轮流练。",
+      "uz": "Doʻstlar Li Nani Seulda qayerga olib borishni tanlaydi.",
+      "tg": "Дӯстон интихоб мекунанд, ки Ли Наро дар Сеул ба куҷо баранд."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "test": {
+      "ru": "20 вопросов по всем урокам. В конце — разбор ошибок со ссылками на уроки.",
+      "en": "20 questions covering all the lessons. At the end you get a review of your mistakes with links to the lessons.",
+      "zh": "20道题覆盖全部课程。最后会有错题分析和对应课程的链接。",
+      "uz": "Barcha darslar boʻyicha 20 savol. Oxirida xatolar tahlili.",
+      "tg": "20 савол аз ҳамаи дарсҳо. Дар охир таҳлили хатоҳо."
+    },
+    "self": {
+      "ru": "Пять минут честной самопроверки: скажите вслух фразу-образец и отметьте, что получается.",
+      "en": "Five minutes of honest self-check: say the sample phrase aloud and tick what you can do.",
+      "zh": "五分钟自我检查：大声说出示例句，勾选你能做到的。",
+      "uz": "Besh daqiqa oʻzini tekshirish: namunani ovoz chiqarib ayting.",
+      "tg": "Панҷ дақиқа худсанҷӣ: намунаро баланд гӯед."
+    }
+  },
+  "blockTitles": {
+    "map": {
+      "ru": "Карта блока",
+      "en": "Unit map",
+      "zh": "单元地图",
+      "uz": "Blok xaritasi",
+      "tg": "Харитаи блок"
+    },
+    "words": {
+      "ru": "Все слова блока",
+      "en": "All unit words",
+      "zh": "全部单词",
+      "uz": "Barcha soʻzlar",
+      "tg": "Ҳамаи калимаҳо"
+    },
+    "gram": {
+      "ru": "Таблица грамматики",
+      "en": "Grammar table",
+      "zh": "语法总表",
+      "uz": "Grammatika jadvali",
+      "tg": "Ҷадвали грамматика"
+    },
+    "text": {
+      "ru": "Мини-текст",
+      "en": "Mini text",
+      "zh": "小短文",
+      "uz": "Kichik matn",
+      "tg": "Матни хурд"
+    },
+    "dlg": {
+      "ru": "Сквозной диалог",
+      "en": "Through-dialogue",
+      "zh": "综合对话",
+      "uz": "Umumiy dialog",
+      "tg": "Муколамаи умумӣ"
+    },
+    "test": {
+      "ru": "Итоговый тест",
+      "en": "Final test",
+      "zh": "综合测试",
+      "uz": "Yakuniy test",
+      "tg": "Тести ниҳоӣ"
+    },
+    "self": {
+      "ru": "Самопроверка",
+      "en": "Self-check",
+      "zh": "自我检查",
+      "uz": "Oʻzini tekshirish",
+      "tg": "Худсанҷӣ"
+    }
+  },
+  "grammarTable": [
+    {
+      "pattern": "V-기로 했어요",
+      "meaning": {
+        "ru": "решили",
+        "en": "decided",
+        "zh": "决定了",
+        "uz": "qaror qildik",
+        "tg": "қарор додем"
+      },
+      "example": "부산에 가기로 했어요.",
+      "zh": "",
+      "lesson": 31
+    },
+    {
+      "pattern": "N 동안",
+      "meaning": {
+        "ru": "в течение",
+        "en": "for, during",
+        "zh": "……期间",
+        "uz": "davomida",
+        "tg": "давомида"
+      },
+      "example": "일주일 동안 여행했어요.",
+      "zh": "",
+      "lesson": 31
+    },
+    {
+      "pattern": "N쯤 · N 정도",
+      "meaning": {
+        "ru": "примерно",
+        "en": "about, around",
+        "zh": "大概，左右",
+        "uz": "taxminan",
+        "tg": "тақрибан"
+      },
+      "example": "세 시쯤 만나요.",
+      "zh": "",
+      "lesson": 31
+    },
+    {
+      "pattern": "V-고 싶어 해요",
+      "meaning": {
+        "ru": "он хочет",
+        "en": "he/she wants",
+        "zh": "他／她想",
+        "uz": "u xohlaydi",
+        "tg": "ӯ мехоҳад"
+      },
+      "example": "친구가 바다를 보고 싶어 해요.",
+      "zh": "",
+      "lesson": 31
+    },
+    {
+      "pattern": "V-아/어 보세요 · 봐도 돼요?",
+      "meaning": {
+        "ru": "попробуйте · можно попробовать?",
+        "en": "try · may I try?",
+        "zh": "试试 · 可以试吗？",
+        "uz": "sinab koʻring",
+        "tg": "озмоед"
+      },
+      "example": "한번 먹어 보세요.",
+      "zh": "",
+      "lesson": 32
+    },
+    {
+      "pattern": "V-아/어 봤어요",
+      "meaning": {
+        "ru": "пробовал, бывал",
+        "en": "have tried, have been",
+        "zh": "试过，去过",
+        "uz": "sinab koʻrganman",
+        "tg": "озмудаам"
+      },
+      "example": "부산에 가 봤어요.",
+      "zh": "",
+      "lesson": 32
+    },
+    {
+      "pattern": "V-(으)ㄴ 적이 있어요 / 없어요",
+      "meaning": {
+        "ru": "приходилось / ни разу",
+        "en": "have ever / never",
+        "zh": "……过／没……过",
+        "uz": "…ganman / hech",
+        "tg": "…кардаам / ҳеҷ"
+      },
+      "example": "회를 먹은 적이 없어요.",
+      "zh": "",
+      "lesson": 32
+    },
+    {
+      "pattern": "N 번 · 한 번도",
+      "meaning": {
+        "ru": "раз · ни разу",
+        "en": "times · never once",
+        "zh": "次 · 一次也没",
+        "uz": "marta · bir marta ham",
+        "tg": "бор · ягон бор ҳам"
+      },
+      "example": "한 번도 안 가 봤어요.",
+      "zh": "",
+      "lesson": 32
+    },
+    {
+      "pattern": "V-는 N",
+      "meaning": {
+        "ru": "который делает (сейчас)",
+        "en": "that does (now)",
+        "zh": "正在……的",
+        "uz": "…adigan",
+        "tg": "ки … мекунад"
+      },
+      "example": "바다가 보이는 방",
+      "zh": "",
+      "lesson": 33
+    },
+    {
+      "pattern": "V-(으)ㄴ N · A-(으)ㄴ N",
+      "meaning": {
+        "ru": "который сделал · какой",
+        "en": "that was done · which is",
+        "zh": "……了的 · ……的",
+        "uz": "…gan · qanday",
+        "tg": "ки … кард · чӣ гуна"
+      },
+      "example": "어제 먹은 음식, 깨끗한 방",
+      "zh": "",
+      "lesson": 33
+    },
+    {
+      "pattern": "V-(으)ㄹ N",
+      "meaning": {
+        "ru": "который сделаю",
+        "en": "that will be done",
+        "zh": "要……的",
+        "uz": "…adigan (kelajak)",
+        "tg": "ки … мекунам"
+      },
+      "example": "내일 갈 곳",
+      "zh": "",
+      "lesson": 33
+    },
+    {
+      "pattern": "V-(으)ㄹ 수 있을까요?",
+      "meaning": {
+        "ru": "можно ли…?",
+        "en": "could I…?",
+        "zh": "可以……吗？",
+        "uz": "…sa boʻladimi?",
+        "tg": "… мумкин?"
+      },
+      "example": "짐을 맡길 수 있을까요?",
+      "zh": "",
+      "lesson": 33
+    },
+    {
+      "pattern": "N(으)로 가세요 / 도세요",
+      "meaning": {
+        "ru": "идите / поверните (куда)",
+        "en": "go / turn (towards)",
+        "zh": "往……走／拐",
+        "uz": "…ga boring / buriling",
+        "tg": "ба … равед / гардед"
+      },
+      "example": "오른쪽으로 도세요.",
+      "zh": "",
+      "lesson": 34
+    },
+    {
+      "pattern": "V-아/어서 (потом)",
+      "meaning": {
+        "ru": "сделав, потом",
+        "en": "then (sequence)",
+        "zh": "然后（先后）",
+        "uz": "…ib, keyin",
+        "tg": "карда, баъд"
+      },
+      "example": "길을 건너서 왼쪽으로 가세요.",
+      "zh": "",
+      "lesson": 34
+    },
+    {
+      "pattern": "V-다가",
+      "meaning": {
+        "ru": "делал и (потом / вдруг)",
+        "en": "was doing, and then",
+        "zh": "……着，然后",
+        "uz": "…ayotib",
+        "tg": "… карда истода"
+      },
+      "example": "쭉 가다가 왼쪽으로 도세요.",
+      "zh": "",
+      "lesson": 34
+    },
+    {
+      "pattern": "V-(으)면 돼요",
+      "meaning": {
+        "ru": "достаточно",
+        "en": "all you need is",
+        "zh": "……就行",
+        "uz": "…sa boʻldi",
+        "tg": "басанда"
+      },
+      "example": "2호선을 타면 돼요.",
+      "zh": "",
+      "lesson": 34
+    },
+    {
+      "pattern": "V-는 것 같아요 · A-(으)ㄴ 것 같아요",
+      "meaning": {
+        "ru": "кажется",
+        "en": "it seems",
+        "zh": "好像",
+        "uz": "shekilli",
+        "tg": "гумон мекунам"
+      },
+      "example": "비가 오는 것 같아요.",
+      "zh": "",
+      "lesson": 35
+    },
+    {
+      "pattern": "V-(으)ㄴ 것 같아요",
+      "meaning": {
+        "ru": "кажется, уже…",
+        "en": "it seems (it happened)",
+        "zh": "好像已经……",
+        "uz": "…gan shekilli",
+        "tg": "гумон мекунам, … кард"
+      },
+      "example": "수아 씨가 벌써 간 것 같아요.",
+      "zh": "",
+      "lesson": 35
+    },
+    {
+      "pattern": "A/V-았/었는데",
+      "meaning": {
+        "ru": "было…, но / а",
+        "en": "it was…, but",
+        "zh": "……了，可是",
+        "uz": "…di, lekin",
+        "tg": "… буд, аммо"
+      },
+      "example": "추웠는데 예뻤어요.",
+      "zh": "",
+      "lesson": 35
+    },
+    {
+      "pattern": "-아/어서 좋았어요 / 아쉬웠어요",
+      "meaning": {
+        "ru": "хорошо / жаль, что",
+        "en": "good / a pity that",
+        "zh": "……真好／可惜",
+        "uz": "yaxshi / afsus",
+        "tg": "хуб / афсӯс"
+      },
+      "example": "시간이 짧아서 아쉬웠어요.",
+      "zh": "",
+      "lesson": 35
+    }
+  ],
+  "text": [
+    {
+      "ko": "리나 누나가 다음 달에 서울에 오고 싶어 해요. 그래서 누나하고 같이 서울을 여행하기로 했어요.",
+      "rom": "Rina nunaga daeum dare Seoule ogo sipeo haeyo. Geuraeseo nunahago gachi Seouleul yeohaenghagiro haesseoyo.",
+      "tr": {
+        "ru": "Сестра Ли На хочет в следующем месяце приехать в Сеул. Поэтому мы решили вместе попутешествовать по Сеулу.",
+        "en": "My sister Li Na wants to come to Seoul next month, so we’ve decided to travel around Seoul together.",
+        "zh": "李娜姐姐下个月想来首尔，所以我们决定一起在首尔旅行。",
+        "uz": "Opam Li Na kelasi oy Seulga kelmoqchi. Birga sayohat qilishga qaror qildik.",
+        "tg": "Хоҳарам Ли На моҳи оянда мехоҳад ба Сеул ояд. Қарор додем якҷоя сафар кунем."
+      }
+    },
+    {
+      "ko": "누나는 한국에 한 번도 와 본 적이 없어요. 그래서 제가 일정을 짜고 있어요.",
+      "rom": "Nunaneun Hanguke han beondo wa bon jeogi eopseoyo. Geuraeseo jega iljeongeul jjago isseoyo.",
+      "tr": {
+        "ru": "Сестра ни разу не была в Корее. Поэтому маршрут составляю я.",
+        "en": "My sister has never been to Korea, so I’m putting together the itinerary.",
+        "zh": "姐姐一次也没来过韩国，所以由我来安排行程。",
+        "uz": "Opam Koreyaga bir marta ham kelmagan. Shuning uchun rejani men tuzyapman.",
+        "tg": "Хоҳарам ягон бор ба Корея наомадааст. Барои ҳамин нақшаро ман тартиб медиҳам."
+      },
+      "note": {
+        "ru": "일정을 짜다 — составлять маршрут",
+        "en": "일정을 짜다 = to plan an itinerary",
+        "zh": "일정을 짜다＝安排行程",
+        "uz": "reja tuzmoq",
+        "tg": "нақша тартиб додан"
+      }
+    },
+    {
+      "ko": "누나는 사흘 동안 서울에 있을 거예요. 숙소는 제가 사는 신촌 근처로 예약했어요.",
+      "rom": "Nunaneun saheul dongan Seoule isseul geoyeyo. Suksoneun jega saneun Sinchon geuncheoro yeyakaesseoyo.",
+      "tr": {
+        "ru": "Она будет в Сеуле три дня. Жильё я забронировал рядом с Синчхоном, где живу сам.",
+        "en": "She’ll be in Seoul for three days. I booked a place near Sinchon, where I live.",
+        "zh": "姐姐会在首尔待三天。住处我订在我住的新村附近。",
+        "uz": "U Seulda uch kun boʻladi. Turar joyni men yashaydigan Sinchon yonidan bron qildim.",
+        "tg": "Ӯ се рӯз дар Сеул мешавад. Манзилро назди Синчон, ки ман зиндагӣ мекунам, брон кардам."
+      },
+      "note": {
+        "ru": "사흘 — три дня",
+        "en": "사흘 = three days",
+        "zh": "사흘＝三天",
+        "uz": "uch kun",
+        "tg": "се рӯз"
+      }
+    },
+    {
+      "ko": "첫날에는 경복궁에 갈 거예요. 한복을 입으면 무료로 들어갈 수 있어요.",
+      "rom": "Cheonnareneun gyeongbokgunge gal geoyeyo. Hanbogeul ibeumyeon muryoro deureogal su isseoyo.",
+      "tr": {
+        "ru": "В первый день пойдём во дворец Кёнбоккун. В ханбоке туда пускают бесплатно.",
+        "en": "On the first day we’ll go to Gyeongbokgung Palace. If you wear hanbok, entry is free.",
+        "zh": "第一天去景福宫。穿韩服可以免费进去。",
+        "uz": "Birinchi kuni Kyonbokkun saroyiga boramiz. Xanbok kiysangiz, bepul.",
+        "tg": "Рӯзи аввал ба қасри Кёнбоккун меравем. Бо ханбок ройгон."
+      }
+    },
+    {
+      "ko": "지하철 3호선을 타고 경복궁역에서 내려서 5번 출구로 나오면 돼요.",
+      "rom": "Jihacheol 3hoseoneul tago gyeongbokgungyeogeseo naeryeoseo 5beon chulguro naomyeon dwaeyo.",
+      "tr": {
+        "ru": "Нужно просто сесть на третью линию, выйти на станции Кёнбоккун и подняться через выход 5.",
+        "en": "Just take Line 3, get off at Gyeongbokgung Station and come out of exit 5.",
+        "zh": "坐地铁3号线，在景福宫站下车，从5号出口出来就行。",
+        "uz": "3-liniyaga chiqib, Kyonbokkun bekatida tushib, 5-chiqishdan chiqsangiz boʻldi.",
+        "tg": "Ба хати 3 нишаста, дар истгоҳи Кёнбоккун фуромада, аз баромадгоҳи 5 бароед, басанда."
+      }
+    },
+    {
+      "ko": "저도 처음 갔을 때 한복을 입어 봤는데 정말 재미있었어요.",
+      "rom": "Jeodo cheoeum gasseul ttae hanbogeul ibeo bwanneunde jeongmal jaemiisseosseoyo.",
+      "tr": {
+        "ru": "Я, когда впервые туда пошёл, тоже надевал ханбок — было очень весело.",
+        "en": "When I first went, I tried on hanbok too, and it was great fun.",
+        "zh": "我第一次去的时候也穿过韩服，特别好玩。",
+        "uz": "Men ham ilk borganimda xanbok kiyib koʻrdim, juda qiziq edi.",
+        "tg": "Ман ҳам бори аввал ханбок пӯшида дидам, хеле шавқовар буд."
+      }
+    },
+    {
+      "ko": "둘째 날에는 남산에 올라가서 서울 야경을 볼 거예요. 케이블카를 타면 10분쯤 걸려요.",
+      "rom": "Duljjae nareneun namsane ollagaseo Seoul yagyeongeul bol geoyeyo. Keibeulkareul tamyeon 10bunjjeum geollyeoyo.",
+      "tr": {
+        "ru": "На второй день поднимемся на Намсан и посмотрим на ночной Сеул. На канатной дороге — минут десять.",
+        "en": "On day two we’ll go up Namsan and see Seoul at night. By cable car it takes about ten minutes.",
+        "zh": "第二天去南山看首尔夜景。坐缆车大概十分钟。",
+        "uz": "Ikkinchi kuni Namsanga chiqib, tungi Seulni koʻramiz. Osma yoʻlda 10 daqiqacha.",
+        "tg": "Рӯзи дуюм ба Намсан баромада, Сеули шабро мебинем. Бо роҳи кабелӣ тақрибан 10 дақиқа."
+      }
+    },
+    {
+      "ko": "마지막 날에는 누나가 먹고 싶어 하는 음식을 먹으러 광장시장에 갈 거예요.",
+      "rom": "Majimak nareneun nunaga meokgo sipeo haneun eumsigeul meogeureo gwangjangsijange gal geoyeyo.",
+      "tr": {
+        "ru": "В последний день пойдём на рынок Кванджан есть то, что сестра хочет попробовать.",
+        "en": "On the last day we’ll go to Gwangjang Market to eat the food my sister wants to try.",
+        "zh": "最后一天去广藏市场吃姐姐想吃的东西。",
+        "uz": "Oxirgi kuni opam yemoqchi boʻlgan taomlarni yeyish uchun Kvanjang bozoriga boramiz.",
+        "tg": "Рӯзи охир ба бозори Кванҷан барои хӯрдани хӯрокҳое, ки хоҳарам мехоҳад, меравем."
+      }
+    },
+    {
+      "ko": "누나가 회를 먹어 본 적이 없는 것 같아요. 한번 먹어 보라고 할 거예요!",
+      "rom": "Nunaga hoereul meogeo bon jeogi eomneun geot gatayo. Hanbeon meogeo borago hal geoyeyo!",
+      "tr": {
+        "ru": "Кажется, сестра никогда не ела сырую рыбу. Скажу ей: попробуй!",
+        "en": "I don’t think my sister has ever eaten raw fish. I’ll tell her to give it a try!",
+        "zh": "姐姐好像没吃过生鱼片。我要让她尝尝！",
+        "uz": "Opam xom baliq yemagan shekilli. Tatib koʻr, deyman!",
+        "tg": "Гумон мекунам, хоҳарам моҳии хом нахӯрдааст. Мегӯям: чашида бин!"
+      }
+    },
+    {
+      "ko": "누나한테도 좋은 추억이 되면 좋겠어요.",
+      "rom": "Nunahantedo joeun chueogi doemyeon jokesseoyo.",
+      "tr": {
+        "ru": "Хорошо бы и для неё это стало хорошим воспоминанием.",
+        "en": "I hope it becomes a good memory for her too.",
+        "zh": "希望对姐姐来说也是美好的回忆。",
+        "uz": "Opam uchun ham yaxshi xotira boʻlsa edi.",
+        "tg": "Кошки барои хоҳарам ҳам хотираи хуб шавад."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 리나 씨 여행 일정은 다 정했어요?",
+        "rom": "Riwei ssi, Rina ssi yeohaeng iljeongeun da jeonghaesseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, вы уже составили маршрут для Ли На?",
+          "en": "Li Wei, have you finished planning Li Na’s itinerary?",
+          "zh": "李伟，李娜的行程都定好了吗？",
+          "uz": "Li Vey, Li Naning rejasini tuzdingizmi?",
+          "tg": "Ли Вей, нақшаи Ли Наро муайян кардед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "거의요. 경복궁하고 남산에 가기로 했어요. 그런데 하루가 비어 있어요.",
+        "rom": "Geouiyo. Gyeongbokgunghago namsane gagiro haesseoyo. Geureonde haruga bieo isseoyo.",
+        "tr": {
+          "ru": "Почти. Решили пойти в Кёнбоккун и на Намсан. Но один день пока свободен.",
+          "en": "Almost. We’ve decided on Gyeongbokgung and Namsan. But one day is still free.",
+          "zh": "差不多了。决定去景福宫和南山，不过还空着一天。",
+          "uz": "Deyarli. Kyonbokkun va Namsanga qaror qildik. Lekin bir kun boʻsh.",
+          "tg": "Қариб. Кёнбоккун ва Намсанро интихоб кардем. Аммо як рӯз холӣ."
+        },
+        "note": {
+          "ru": "비어 있다 — быть пустым",
+          "en": "비어 있다 = to be empty",
+          "zh": "비어 있다＝空着",
+          "uz": "boʻsh turmoq",
+          "tg": "холӣ будан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리나 씨는 뭘 하고 싶어 해요?",
+        "rom": "Rina ssineun mwol hago sipeo haeyo?",
+        "tr": {
+          "ru": "А что хочет делать Ли На?",
+          "en": "What does Li Na want to do?",
+          "zh": "李娜想做什么？",
+          "uz": "Li Na nima qilmoqchi?",
+          "tg": "Ли На чӣ кор кардан мехоҳад?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "쇼핑을 좋아해요. 그리고 한국 화장품을 사고 싶어 해요.",
+        "rom": "Syopingeul joahaeyo. Geurigo Hanguk hwajangpumeul sago sipeo haeyo.",
+        "tr": {
+          "ru": "Любит шопинг. И хочет купить корейскую косметику.",
+          "en": "She loves shopping. And she wants to buy Korean cosmetics.",
+          "zh": "她喜欢购物，还想买韩国化妆品。",
+          "uz": "U xarid qilishni yaxshi koʻradi. Koreys kosmetikasini olmoqchi.",
+          "tg": "Ӯ харидро дӯст медорад. Косметикаи кореягӣ харидан мехоҳад."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 명동에 가 보세요. 화장품 가게가 정말 많아요. 가 본 적 있어요?",
+        "rom": "Geureom Myeongdonge ga boseyo. Hwajangpum gagega jeongmal manayo. Ga bon jeok isseoyo?",
+        "tr": {
+          "ru": "Тогда сходите в Мёндон. Там уйма косметических магазинов. Вы там бывали?",
+          "en": "Then try Myeongdong. There are loads of cosmetics shops. Have you been?",
+          "zh": "那去明洞看看吧，化妆品店特别多。你去过吗？",
+          "uz": "Unda Myondongga boring. Kosmetika doʻkoni juda koʻp. Borganmisiz?",
+          "tg": "Пас ба Мёндон равед. Мағозаҳои косметика бисёранд. Рафтаед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "한 번 가 봤는데 사람이 너무 많아서 길을 잃을 뻔했어요.",
+        "rom": "Han beon ga bwanneunde sarami neomu manaseo gireul ireul ppeonhaesseoyo.",
+        "tr": {
+          "ru": "Был один раз, но там столько народу, что я чуть не потерялся.",
+          "en": "I went once, but it was so crowded that I nearly got lost.",
+          "zh": "去过一次，人太多了，差点迷路。",
+          "uz": "Bir marta borganman, odam koʻp, adashib qolishimga oz qoldi.",
+          "tg": "Як бор рафтам, одам бисёр буд, қариб гум шудам."
+        },
+        "note": {
+          "ru": "-(으)ㄹ 뻔했어요 — «чуть не…»",
+          "en": "-(으)ㄹ 뻔했어요 = “nearly…”",
+          "zh": "-(으)ㄹ 뻔했어요＝差点儿",
+          "uz": "oz qoldi",
+          "tg": "қариб"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하. 명동역 6번 출구로 나와서 쭉 가다가 큰 사거리에서 왼쪽으로 돌면 돼요.",
+        "rom": "Haha. Myeongdongyeok 6beon chulguro nawaseo jjuk gadaga keun sageorieseo oenjjogeuro dolmyeon dwaeyo.",
+        "tr": {
+          "ru": "Ха-ха. Выходите через выход 6 станции Мёндон, идите прямо и на большом перекрёстке просто поверните налево.",
+          "en": "Ha ha. Come out of exit 6 at Myeongdong Station, go straight, and just turn left at the big crossroads.",
+          "zh": "哈哈。从明洞站6号出口出来，一直走，到大十字路口往左拐就行。",
+          "uz": "Myondong bekatining 6-chiqishidan chiqib, toʻgʻri yurib, katta chorrahada chapga burilsangiz boʻldi.",
+          "tg": "Аз баромадгоҳи 6-и истгоҳи Мёндон бароед, рост равед ва дар чорроҳаи калон ба чап гардед, басанда."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요, 메모할게요. 그리고 저녁에는 어디가 좋을까요?",
+        "rom": "Joayo, memohalgeyo. Geurigo jeonyeogeneun eodiga joeulkkayo?",
+        "tr": {
+          "ru": "Отлично, запишу. А вечером куда лучше?",
+          "en": "Great, I’ll note it down. And where would be good in the evening?",
+          "zh": "好，我记下来。那晚上去哪儿好呢？",
+          "uz": "Yaxshi, yozib olaman. Kechqurun qayer yaxshi?",
+          "tg": "Хуб, менависам. Бегоҳ куҷо беҳтар?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "한강 공원은 어때요? 야경이 아름다운 곳이에요. 제가 자주 가는 치킨집도 있어요.",
+        "rom": "Hangang gongwoneun eottaeyo? Yagyeongi areumdaun gosieyo. Jega jaju ganeun chikinjipdo isseoyo.",
+        "tr": {
+          "ru": "Как насчёт парка у реки Хан? Там красивый ночной вид. И есть курочка, куда я часто хожу.",
+          "en": "How about Hangang Park? The night view there is beautiful. And there’s a chicken place I often go to.",
+          "zh": "汉江公园怎么样？夜景很美。还有我常去的炸鸡店。",
+          "uz": "Xan daryosi bogʻi-chi? Tungi manzarasi goʻzal. Men tez-tez boradigan tovuq doʻkoni ham bor.",
+          "tg": "Боғи соҳили Ҳан чӣ? Манзараи шабаш зебо. Мурғбирёнхонае, ки ман зуд-зуд меравам, ҳам ҳаст."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "완벽해요! 민준 씨도 같이 갈 수 있을까요? 누나가 민준 씨를 꼭 만나고 싶어 해요.",
+        "rom": "Wanbyeokaeyo! Minjun ssido gachi gal su isseulkkayo? Nunaga Minjun ssireul kkok mannago sipeo haeyo.",
+        "tr": {
+          "ru": "Идеально! А вы сможете пойти с нами? Сестра очень хочет с вами познакомиться.",
+          "en": "Perfect! Could you come with us too? My sister really wants to meet you.",
+          "zh": "太完美了！你也能一起去吗？姐姐很想见见你。",
+          "uz": "Mukammal! Siz ham birga bora olasizmi? Opam siz bilan tanishmoqchi.",
+          "tg": "Олӣ! Шумо ҳам ҳамроҳ рафта метавонед? Хоҳарам мехоҳад бо шумо шинос шавад."
+        }
+      }
+    ]
+  },
+  "test": [
+    {
+      "prompt": {
+        "ru": "«Мы решили поехать на Чеджу.»",
+        "en": "“We’ve decided to go to Jeju.”",
+        "zh": "“我们决定去济州岛。”",
+        "uz": "«Chejuga borishga qaror qildik.»",
+        "tg": "«Қарор додем ба Ҷеҷу равем.»"
+      },
+      "options": [
+        "제주도에 가기로 했어요.",
+        "제주도에 가기로 해요 했어요.",
+        "제주도에 가려고 했기로요."
+      ],
+      "why": {
+        "ru": "решение → -기로 했어요",
+        "en": "decision → -기로 했어요",
+        "zh": "决定 → -기로 했어요",
+        "uz": "→ 가기로 했어요",
+        "tg": "→ 가기로 했어요"
+      },
+      "lesson": 31
+    },
+    {
+      "prompt": {
+        "ru": "«Я три года учил корейский.»",
+        "en": "“I studied Korean for three years.”",
+        "zh": "“我学了三年韩语。”",
+        "uz": "«Uch yil koreys tilini oʻrgandim.»",
+        "tg": "«Се сол кореягӣ омӯхтам.»"
+      },
+      "options": [
+        "삼 년 동안 한국어를 배웠어요.",
+        "삼 년 마다 한국어를 배웠어요.",
+        "삼 년 쯤에 동안 한국어를 배웠어요."
+      ],
+      "why": {
+        "ru": "срок → N 동안",
+        "en": "duration → N 동안",
+        "zh": "时长 → N 동안",
+        "uz": "→ 동안",
+        "tg": "→ 동안"
+      },
+      "lesson": 31
+    },
+    {
+      "prompt": {
+        "ru": "«Минджун хочет поесть сырой рыбы.»",
+        "en": "“Minjun wants to eat raw fish.”",
+        "zh": "“民俊想吃生鱼片。”",
+        "uz": "«Minjun xom baliq yemoqchi.»",
+        "tg": "«Минҷун мехоҳад моҳии хом хӯрад.»"
+      },
+      "options": [
+        "민준 씨가 회를 먹고 싶어 해요.",
+        "민준 씨가 회를 먹고 싶어요 해.",
+        "민준 씨가 회를 먹고 싶하세요."
+      ],
+      "why": {
+        "ru": "о другом → -고 싶어 해요",
+        "en": "about someone else → -고 싶어 해요",
+        "zh": "说别人 → -고 싶어 해요",
+        "uz": "→ 싶어 해요",
+        "tg": "→ 싶어 해요"
+      },
+      "lesson": 31
+    },
+    {
+      "prompt": {
+        "ru": "«Попробуйте, пожалуйста!»",
+        "en": "“Please give it a try!”",
+        "zh": "“请尝尝！”",
+        "uz": "«Tatib koʻring!»",
+        "tg": "«Чашида бинед!»"
+      },
+      "options": [
+        "한번 먹어 보세요!",
+        "한번 먹고 보세요!",
+        "한번 먹어 봤어요!"
+      ],
+      "why": {
+        "ru": "совет → -아/어 보세요",
+        "en": "advice → -아/어 보세요",
+        "zh": "建议 → -아/어 보세요",
+        "uz": "→ 먹어 보세요",
+        "tg": "→ 먹어 보세요"
+      },
+      "lesson": 32
+    },
+    {
+      "prompt": {
+        "ru": "«Я ни разу не был на Чеджу.»",
+        "en": "“I’ve never been to Jeju.”",
+        "zh": "“我一次也没去过济州岛。”",
+        "uz": "«Chejuda bir marta ham boʻlmaganman.»",
+        "tg": "«Ягон бор дар Ҷеҷу набудаам.»"
+      },
+      "options": [
+        "제주도에 한 번도 가 본 적이 없어요.",
+        "제주도에 한 번만 가 본 적이 없어요.",
+        "제주도에 한 번도 가는 적이 있어요."
+      ],
+      "why": {
+        "ru": "«ни разу» → 한 번도 … 적이 없어요",
+        "en": "“never” → 한 번도 … 적이 없어요",
+        "zh": "“一次也没” → 한 번도……적이 없어요",
+        "uz": "→ 한 번도 … 없어요",
+        "tg": "→ 한 번도 … 없어요"
+      },
+      "lesson": 32
+    },
+    {
+      "prompt": {
+        "ru": "«Можно примерить?»",
+        "en": "“May I try it on?”",
+        "zh": "“可以试穿吗？”",
+        "uz": "«Kiyib koʻrsam boʻladimi?»",
+        "tg": "«Пӯшида бинам мумкин?»"
+      },
+      "options": [
+        "입어 봐도 돼요?",
+        "입어 보면 안 돼요요?",
+        "입고 봐도 돼요?"
+      ],
+      "why": {
+        "ru": "просьба → -아/어 봐도 돼요?",
+        "en": "asking → -아/어 봐도 돼요?",
+        "zh": "请求 → -아/어 봐도 돼요?",
+        "uz": "→ 입어 봐도",
+        "tg": "→ 입어 봐도"
+      },
+      "lesson": 32
+    },
+    {
+      "prompt": {
+        "ru": "«Номер, из которого видно море.»",
+        "en": "“A room with a sea view.”",
+        "zh": "“能看到海的房间。”",
+        "uz": "«Dengiz koʻrinadigan xona.»",
+        "tg": "«Утоқи бо манзараи баҳр.»"
+      },
+      "options": [
+        "바다가 보이는 방",
+        "바다가 볼 방",
+        "바다가 보인는 방"
+      ],
+      "why": {
+        "ru": "сейчас → -는",
+        "en": "present → -는",
+        "zh": "现在 → -는",
+        "uz": "→ 보이는",
+        "tg": "→ 보이는"
+      },
+      "lesson": 33
+    },
+    {
+      "prompt": {
+        "ru": "«Еда, которую я ел вчера, была вкусной.»",
+        "en": "“The food I ate yesterday was tasty.”",
+        "zh": "“我昨天吃的菜很好吃。”",
+        "uz": "«Kecha yegan taomim mazali edi.»",
+        "tg": "«Хӯроке, ки дирӯз хӯрдам, болаззат буд.»"
+      },
+      "options": [
+        "어제 먹은 음식이 맛있었어요.",
+        "어제 먹는 음식이 맛있었어요.",
+        "어제 먹을 음식이 맛있었어요."
+      ],
+      "why": {
+        "ru": "прошлое → -(으)ㄴ",
+        "en": "past → -(으)ㄴ",
+        "zh": "过去 → -(으)ㄴ",
+        "uz": "→ 먹은",
+        "tg": "→ 먹은"
+      },
+      "lesson": 33
+    },
+    {
+      "prompt": {
+        "ru": "«Можно поменять номер?» (вежливо)",
+        "en": "“Could I change rooms?” (polite)",
+        "zh": "“可以换房间吗？”（礼貌）",
+        "uz": "«Xonani almashtirsam boʻladimi?»",
+        "tg": "«Утоқро иваз кунам мумкин?»"
+      },
+      "options": [
+        "방을 바꿀 수 있을까요?",
+        "방을 바꾸는 수 있을까요?",
+        "방을 바꿀 수 있을래요?"
+      ],
+      "why": {
+        "ru": "вежливая просьба → -(으)ㄹ 수 있을까요?",
+        "en": "polite request → -(으)ㄹ 수 있을까요?",
+        "zh": "礼貌请求 → -(으)ㄹ 수 있을까요?",
+        "uz": "→ 바꿀 수 있을까요",
+        "tg": "→ 바꿀 수 있을까요"
+      },
+      "lesson": 33
+    },
+    {
+      "prompt": {
+        "ru": "«На перекрёстке поверните налево.»",
+        "en": "“Turn left at the crossroads.”",
+        "zh": "“在十字路口往左拐。”",
+        "uz": "«Chorrahada chapga buriling.»",
+        "tg": "«Дар чорроҳа ба чап гардед.»"
+      },
+      "options": [
+        "사거리에서 왼쪽으로 도세요.",
+        "사거리에서 왼쪽으로 돌으세요.",
+        "사거리에 왼쪽에서 도세요."
+      ],
+      "why": {
+        "ru": "돌다 → 도세요; направление → (으)로",
+        "en": "돌다 → 도세요; direction → (으)로",
+        "zh": "돌다 → 도세요；方向 → (으)로",
+        "uz": "→ 왼쪽으로 도세요",
+        "tg": "→ 왼쪽으로 도세요"
+      },
+      "lesson": 34
+    },
+    {
+      "prompt": {
+        "ru": "«Шёл и заблудился.»",
+        "en": "“I was walking and got lost.”",
+        "zh": "“走着走着迷路了。”",
+        "uz": "«Yurib ketayotib adashdim.»",
+        "tg": "«Рафта истода гум шудам.»"
+      },
+      "options": [
+        "걸어가다가 길을 잃었어요.",
+        "걸어가서다 길을 잃었어요.",
+        "걸어갔다가서 길을 잃었어요요."
+      ],
+      "why": {
+        "ru": "«делал и вдруг» → -다가",
+        "en": "“was doing, and then” → -다가",
+        "zh": "“正……的时候” → -다가",
+        "uz": "→ 걸어가다가",
+        "tg": "→ 걸어가다가"
+      },
+      "lesson": 34
+    },
+    {
+      "prompt": {
+        "ru": "«Просто выходите на следующей остановке.»",
+        "en": "“Just get off at the next stop.”",
+        "zh": "“在下一站下车就行。”",
+        "uz": "«Keyingi bekatda tushsangiz boʻldi.»",
+        "tg": "«Дар истгоҳи навбатӣ фуроед, басанда.»"
+      },
+      "options": [
+        "다음 정류장에서 내리면 돼요.",
+        "다음 정류장에서 내리면 안 돼요.",
+        "다음 정류장에서 내려도 안 돼요."
+      ],
+      "why": {
+        "ru": "«достаточно» → -(으)면 돼요",
+        "en": "“all you need” → -(으)면 돼요",
+        "zh": "“就行” → -(으)면 돼요",
+        "uz": "→ 내리면 돼요",
+        "tg": "→ 내리면 돼요"
+      },
+      "lesson": 34
+    },
+    {
+      "prompt": {
+        "ru": "«Кажется, идёт дождь.»",
+        "en": "“It seems to be raining.”",
+        "zh": "“好像在下雨。”",
+        "uz": "«Yomgʻir yogʻayapti shekilli.»",
+        "tg": "«Гумон мекунам, борон меборад.»"
+      },
+      "options": [
+        "비가 오는 것 같아요.",
+        "비가 온는 것 같아요.",
+        "비가 오은 것 같아요."
+      ],
+      "why": {
+        "ru": "глагол сейчас → -는 것 같아요",
+        "en": "verb now → -는 것 같아요",
+        "zh": "动词现在 → -는 것 같아요",
+        "uz": "→ 오는",
+        "tg": "→ 오는"
+      },
+      "lesson": 35
+    },
+    {
+      "prompt": {
+        "ru": "«Было холодно, но море было красивым.»",
+        "en": "“It was cold, but the sea was beautiful.”",
+        "zh": "“天气很冷，但大海很美。”",
+        "uz": "«Sovuq edi, lekin dengiz goʻzal edi.»",
+        "tg": "«Хунук буд, аммо баҳр зебо буд.»"
+      },
+      "options": [
+        "추웠는데 바다가 아름다웠어요.",
+        "춥었는데 바다가 아름다웠어요.",
+        "추운데었 바다가 아름다웠어요."
+      ],
+      "why": {
+        "ru": "было…, но → -았/었는데 (춥다 → 추웠는데)",
+        "en": "it was…, but → -았/었는데 (춥다 → 추웠는데)",
+        "zh": "……了，但 → -았/었는데（춥다 → 추웠는데）",
+        "uz": "→ 추웠는데",
+        "tg": "→ 추웠는데"
+      },
+      "lesson": 35
+    },
+    {
+      "prompt": {
+        "ru": "«Жаль, что времени было мало.»",
+        "en": "“It’s a pity there wasn’t much time.”",
+        "zh": "“时间太少了，很可惜。”",
+        "uz": "«Vaqt kam boʻlgani afsus.»",
+        "tg": "«Афсӯс, ки вақт кам буд.»"
+      },
+      "options": [
+        "시간이 짧아서 아쉬웠어요.",
+        "시간이 짧아서 아쉽었어요.",
+        "시간이 짧으니까서 아쉬웠어요."
+      ],
+      "why": {
+        "ru": "아쉽다: ㅂ → 웠어요",
+        "en": "아쉽다: ㅂ → 웠어요",
+        "zh": "아쉽다：ㅂ → 웠어요",
+        "uz": "→ 아쉬웠어요",
+        "tg": "→ 아쉬웠어요"
+      },
+      "lesson": 35
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "예매하다",
+      "optionsL": [
+        {
+          "ru": "покупать билет заранее",
+          "en": "to book (tickets)",
+          "zh": "预购，订票",
+          "uz": "oldindan chipta olmoq",
+          "tg": "пешакӣ чипта харидан"
+        },
+        {
+          "ru": "отправляться",
+          "en": "to depart",
+          "zh": "出发",
+          "uz": "joʻnamoq",
+          "tg": "ҳаракат кардан"
+        },
+        {
+          "ru": "решать",
+          "en": "to decide",
+          "zh": "决定",
+          "uz": "belgilamoq",
+          "tg": "муайян кардан"
+        }
+      ],
+      "why": {
+        "ru": "표를 예매했어요 — купил билеты заранее",
+        "en": "표를 예매했어요 = I booked the tickets",
+        "zh": "표를 예매했어요＝订好票了",
+        "uz": "chipta oldim",
+        "tg": "чипта харидам"
+      },
+      "lesson": 31
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "낯설다",
+      "optionsL": [
+        {
+          "ru": "незнакомый, непривычный",
+          "en": "unfamiliar",
+          "zh": "陌生",
+          "uz": "notanish",
+          "tg": "ношинос"
+        },
+        {
+          "ru": "привычный",
+          "en": "familiar",
+          "zh": "熟悉",
+          "uz": "koʻnikkan",
+          "tg": "одатӣ"
+        },
+        {
+          "ru": "удивительный",
+          "en": "amazing",
+          "zh": "神奇",
+          "uz": "ajoyib",
+          "tg": "аҷиб"
+        }
+      ],
+      "why": {
+        "ru": "낯선 곳 — незнакомое место",
+        "en": "낯선 곳 = an unfamiliar place",
+        "zh": "낯선 곳＝陌生的地方",
+        "uz": "notanish joy",
+        "tg": "ҷои ношинос"
+      },
+      "lesson": 32
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "맡기다",
+      "optionsL": [
+        {
+          "ru": "оставлять на хранение",
+          "en": "to leave (in someone’s care)",
+          "zh": "寄存",
+          "uz": "qoldirmoq (saqlashga)",
+          "tg": "супурдан"
+        },
+        {
+          "ru": "отменять",
+          "en": "to cancel",
+          "zh": "取消",
+          "uz": "bekor qilmoq",
+          "tg": "бекор кардан"
+        },
+        {
+          "ru": "бронировать",
+          "en": "to book",
+          "zh": "预订",
+          "uz": "bron qilmoq",
+          "tg": "брон кардан"
+        }
+      ],
+      "why": {
+        "ru": "짐을 맡기다 — сдать вещи на хранение",
+        "en": "짐을 맡기다 = to leave luggage",
+        "zh": "짐을 맡기다＝寄存行李",
+        "uz": "yukni topshirmoq",
+        "tg": "бағоҷ супурдан"
+      },
+      "lesson": 33
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "건너다",
+      "optionsL": [
+        {
+          "ru": "переходить (улицу)",
+          "en": "to cross",
+          "zh": "过（马路）",
+          "uz": "kesib oʻtmoq",
+          "tg": "гузаштан"
+        },
+        {
+          "ru": "поворачивать",
+          "en": "to turn",
+          "zh": "拐",
+          "uz": "burilmoq",
+          "tg": "гаштан"
+        },
+        {
+          "ru": "проходить мимо",
+          "en": "to pass",
+          "zh": "经过",
+          "uz": "oʻtib ketmoq",
+          "tg": "гузаштан"
+        }
+      ],
+      "why": {
+        "ru": "길을 건너요 — перехожу дорогу",
+        "en": "길을 건너요 = I cross the road",
+        "zh": "길을 건너요＝过马路",
+        "uz": "yoʻldan oʻtaman",
+        "tg": "аз роҳ мегузарам"
+      },
+      "lesson": 34
+    },
+    {
+      "prompt": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?",
+        "zh": "这个词是什么意思？",
+        "uz": "Bu soʻz nimani anglatadi?",
+        "tg": "Ин калима чӣ маъно дорад?"
+      },
+      "ko": "아쉽다",
+      "optionsL": [
+        {
+          "ru": "жаль, досадно",
+          "en": "to be a pity",
+          "zh": "可惜",
+          "uz": "afsus",
+          "tg": "афсӯс"
+        },
+        {
+          "ru": "быть довольным",
+          "en": "to be satisfied",
+          "zh": "满意",
+          "uz": "mamnun boʻlmoq",
+          "tg": "қонеъ будан"
+        },
+        {
+          "ru": "неудобный",
+          "en": "inconvenient",
+          "zh": "不方便",
+          "uz": "noqulay",
+          "tg": "нороҳат"
+        }
+      ],
+      "why": {
+        "ru": "아쉬워요 — жаль",
+        "en": "아쉬워요 = what a pity",
+        "zh": "아쉬워요＝真可惜",
+        "uz": "afsus",
+        "tg": "афсӯс"
+      },
+      "lesson": 35
+    }
+  ],
+  "selfcheck": [
+    {
+      "can": {
+        "ru": "Рассказать о решении и сроках поездки",
+        "en": "Talk about a trip decision and its length",
+        "zh": "说说旅行的决定和时长",
+        "uz": "Sayohat qarori va muddatini ayta olaman",
+        "tg": "Дар бораи қарор ва мӯҳлати сафар гуфта метавонам"
+      },
+      "say": "{place}에 가기로 했어요. {num}일 동안 …",
+      "lesson": 31,
+      "ex": "부산에 가기로 했어요. 사흘 동안 여행할 거예요."
+    },
+    {
+      "can": {
+        "ru": "Сказать, чего хочет другой человек",
+        "en": "Say what someone else wants",
+        "zh": "说别人想做什么",
+        "uz": "Boshqa odam nimani xohlashini ayta olaman",
+        "tg": "Гуфта метавонам, ки каси дигар чӣ мехоҳад"
+      },
+      "say": "{person}이/가 {action}-고 싶어 해요.",
+      "lesson": 31,
+      "ex": "친구가 바다를 보고 싶어 해요."
+    },
+    {
+      "can": {
+        "ru": "Рассказать о своём опыте",
+        "en": "Talk about my experiences",
+        "zh": "讲讲自己的经历",
+        "uz": "Tajribam haqida gapira olaman",
+        "tg": "Дар бораи таҷрибаам гуфта метавонам"
+      },
+      "say": "{action}-(으)ㄴ 적이 있어요 / 없어요.",
+      "lesson": 32,
+      "ex": "회를 먹은 적이 있어요. 한 번도 안 가 봤어요."
+    },
+    {
+      "can": {
+        "ru": "Предложить попробовать",
+        "en": "Suggest trying something",
+        "zh": "建议别人试试",
+        "uz": "Sinab koʻrishni taklif qila olaman",
+        "tg": "Пешниҳод карда метавонам, ки озмоянд"
+      },
+      "say": "한번 {action}-아/어 보세요.",
+      "lesson": 32,
+      "ex": "이 호떡 한번 먹어 보세요."
+    },
+    {
+      "can": {
+        "ru": "Заселиться в гостиницу и вежливо попросить",
+        "en": "Check into a hotel and ask politely",
+        "zh": "入住酒店并礼貌地请求",
+        "uz": "Mehmonxonaga joylashib, xushmuomala soʻray olaman",
+        "tg": "Ба меҳмонхона ҷойгир шуда, боодобона пурсида метавонам"
+      },
+      "say": "혹시 {action}-(으)ㄹ 수 있을까요?",
+      "lesson": 33,
+      "ex": "혹시 짐을 맡길 수 있을까요?"
+    },
+    {
+      "can": {
+        "ru": "Описать вещь или место целой фразой",
+        "en": "Describe a thing or place with a whole clause",
+        "zh": "用整句话描述东西或地方",
+        "uz": "Narsa yoki joyni jumla bilan tasvirlay olaman",
+        "tg": "Чиз ё ҷойро бо ҷумла тасвир карда метавонам"
+      },
+      "say": "{action}-는 / -(으)ㄴ / -(으)ㄹ N",
+      "lesson": 33,
+      "ex": "바다가 보이는 방, 어제 먹은 음식, 내일 갈 곳"
+    },
+    {
+      "can": {
+        "ru": "Объяснить дорогу по шагам",
+        "en": "Give directions step by step",
+        "zh": "一步步指路",
+        "uz": "Yoʻlni qadam-baqadam tushuntira olaman",
+        "tg": "Роҳро қадам ба қадам фаҳмонда метавонам"
+      },
+      "say": "… -아/어서 … -다가 … (으)로 도세요.",
+      "lesson": 34,
+      "ex": "길을 건너서 쭉 가다가 왼쪽으로 도세요."
+    },
+    {
+      "can": {
+        "ru": "Поделиться впечатлениями и написать отзыв",
+        "en": "Share impressions and write a review",
+        "zh": "分享感想、写评价",
+        "uz": "Taassurot bilan boʻlishib, sharh yoza olaman",
+        "tg": "Таассурот нақл карда, тақриз навишта метавонам"
+      },
+      "say": "… -았/었는데 … -아/어서 좋았어요.",
+      "lesson": 35,
+      "ex": "추웠는데 바다가 예뻤어요. 친구들하고 같이 가서 좋았어요."
+    }
+  ],
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "한번 가 보세요!",
+    "fact": {
+      "ru": "Сеул — город, где старое и новое стоят рядом. Дворец Кёнбоккун построен в XIV веке, а в паре станций метро — небоскрёбы и стеклянный 동대문디자인플라자. Туристов в ханбоке пускают во дворцы бесплатно, поэтому прокат ханбока у ворот — целый бизнес. А башня N Seoul Tower на горе Намсан знаменита «замками любви»: пары вешают на ограду тысячи замочков.",
+      "en": "Seoul is a city where old and new stand side by side. Gyeongbokgung Palace dates from the 14th century, while a couple of subway stops away rise skyscrapers and the glassy Dongdaemun Design Plaza. Visitors in hanbok get into the palaces free, so hanbok rental by the gates is a whole business. And N Seoul Tower on Namsan is famous for its “love locks”: couples hang thousands of padlocks on the railings.",
+      "zh": "首尔是个新旧并存的城市。景福宫建于14世纪，而几站地铁之外就是摩天大楼和玻璃外墙的东大门设计广场。穿韩服的游客可以免费进宫，所以宫门口的韩服出租成了一门生意。南山上的N首尔塔以“爱情锁”闻名：情侣们在栏杆上挂了成千上万把锁。",
+      "uz": "Seulda eski va yangi yonma-yon. Xanbok kiysangiz saroyga bepul. Namsan minorasida «sevgi qulflari» bor.",
+      "tg": "Дар Сеул кӯҳна ва нав паҳлӯ ба паҳлӯ. Бо ханбок ба қаср ройгон. Дар манораи Намсан «қулфҳои муҳаббат» ҳаст."
+    }
+  }
+}

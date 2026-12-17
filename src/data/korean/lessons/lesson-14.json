@@ -1,0 +1,1404 @@
+{
+  "id": "lesson-14",
+  "slug": "lesson-14",
+  "number": 14,
+  "status": "ready",
+  "track": "learn",
+  "hz": "전화",
+  "title": {
+    "ru": "Урок 14. Звонки и сообщения",
+    "en": "Lesson 14. Calls and messages",
+    "zh": "第14课 · 打电话和发信息",
+    "uz": "14-dars. Qoʻngʻiroq va xabarlar",
+    "tg": "Дарси 14. Занг ва паёмҳо"
+  },
+  "subtitle": {
+    "ru": "Позвонить и ответить, оставить сообщение, сказать «могу / не могу» и пообещать перезвонить. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Make and answer calls, leave a message, say “I can / can’t” and promise to call back. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "打电话、接电话、留言，说“能／不能”，答应回电话。20个单词、4个语法、课文和对话。",
+    "uz": "Qoʻngʻiroq qilish va javob berish, xabar qoldirish, «qila olaman / olmayman» deyish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Занг задан ва ҷавоб додан, паём гузоштан, «метавонам / наметавонам» гуфтан. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 13",
+      "en": "Review of lesson 13",
+      "zh": "复习第13课",
+      "uz": "13-darsni takrorlash",
+      "tg": "Такрори дарси 13"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄹ 수 있어요, 못, 한테 / 에게, -(으)ㄹ게요",
+      "en": "Grammar: -(으)ㄹ 수 있어요, 못, 한테 / 에게, -(으)ㄹ게요",
+      "zh": "语法：-(으)ㄹ 수 있어요、못、한테 / 에게、-(으)ㄹ게요",
+      "uz": "Grammatika: -(으)ㄹ 수 있어요, 못, 한테 / 에게, -(으)ㄹ게요",
+      "tg": "Грамматика: -(으)ㄹ 수 있어요, 못, 한테 / 에게, -(으)ㄹ게요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 13: «давайте», «иду, чтобы…», «или», «тоже / только».",
+      "en": "Recall lesson 13: “let’s”, “going to do”, “or”, “too / only”.",
+      "zh": "复习第13课：“……吧”、“去做……”、“或者”、“也／只”。",
+      "uz": "13-darsni eslang: «qani», «…gani», «yoki», «ham / faqat».",
+      "tg": "Дарси 13-ро ёд кунед: «биёед», «барои…», «ё», «ҳам / танҳо»."
+    },
+    "words": {
+      "ru": "20 слов для телефона: позвонить, отправить сообщение, ответить, перезвонить позже.",
+      "en": "20 phone words: call, send a message, reply, call back later.",
+      "zh": "20个和手机有关的词：打电话、发信息、回复、等会儿再打。",
+      "uz": "Telefon uchun 20 soʻz: qoʻngʻiroq qilish, xabar yuborish, javob berish.",
+      "tg": "20 калима барои телефон: занг задан, паём фиристодан, ҷавоб додан."
+    },
+    "gram": {
+      "ru": "«Могу» и «не могу», кому звоним и пишем, и короткое обещание «я сделаю».",
+      "en": "“Can” and “can’t”, who you call or write to, and the short promise “I’ll do it”.",
+      "zh": "“能”和“不能”、给谁打电话发信息，以及表示承诺的“我会……”。",
+      "uz": "«Qila olaman» va «qila olmayman», kimga qoʻngʻiroq qilamiz va vaʼda «men qilaman».",
+      "tg": "«Метавонам» ва «наметавонам», ба кӣ занг мезанем ва ваъдаи «ман мекунам»."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает, как он общается с семьёй в Пекине. Найдите все 한테 и 수 있어요.",
+      "en": "Li Wei describes how he keeps in touch with his family in Beijing. Find every 한테 and 수 있어요.",
+      "zh": "李伟讲他怎么和北京的家人联系。找出所有的 한테 和 수 있어요。",
+      "uz": "Li Vey Pekindagi oilasi bilan qanday aloqa qilishini aytadi.",
+      "tg": "Ли Вей нақл мекунад, ки бо оилааш дар Пекин чӣ тавр алоқа мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй звонит Минджуну на работу: тот на совещании. Потом они договариваются о переезде. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei calls Minjun at work, but he’s in a meeting. Later they talk about the move. Listen first, then pick a role.",
+      "zh": "李伟给在公司的民俊打电话，民俊正在开会。后来他们商量搬家的事。先听，再选一个角色。",
+      "uz": "Li Vey ishxonadagi Minjunga qoʻngʻiroq qiladi. Keyin koʻchish haqida gaplashadi.",
+      "tg": "Ли Вей ба Минҷун ба коргоҳ занг мезанад. Баъд дар бораи кӯчидан гап мезананд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Давайте встретимся в субботу.»",
+        "en": "“Let’s meet on Saturday.”",
+        "zh": "“星期六见面吧。”",
+        "uz": "«Shanba uchrashaylik.»",
+        "tg": "«Шанбе вохӯрем.»"
+      },
+      "options": [
+        "토요일에 만나읍시다.",
+        "토요일에 만납시다.",
+        "토요일에 만났읍시다."
+      ],
+      "answer": "토요일에 만납시다.",
+      "why": {
+        "ru": "만나 — гласная → ㅂ시다",
+        "en": "vowel → ㅂ시다",
+        "zh": "元音 → ㅂ시다",
+        "uz": "→ ㅂ시다",
+        "tg": "→ ㅂ시다"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Иду в магазин за фруктами.» (чтобы купить)",
+        "en": "“I’m going to the shop to buy fruit.”",
+        "zh": "“我去商店买水果。”",
+        "uz": "«Meva olgani doʻkonga boraman.»",
+        "tg": "«Барои харидани мева ба мағоза меравам.»"
+      },
+      "options": [
+        "과일을 사으러 가게에 가요.",
+        "과일을 사러 가게에 가요.",
+        "과일을 사고 가게에 가요."
+      ],
+      "answer": "과일을 사러 가게에 가요.",
+      "why": {
+        "ru": "цель движения → -(으)러 가요",
+        "en": "purpose of going → -(으)러 가요",
+        "zh": "去的目的 → -(으)러 가요",
+        "uz": "maqsad → -(으)러",
+        "tg": "мақсад → -(으)러"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«кофе или чай»",
+        "en": "“coffee or tea”",
+        "zh": "“咖啡或者茶”",
+        "uz": "«qahva yoki choy»",
+        "tg": "«қаҳва ё чой»"
+      },
+      "options": [
+        "커피이나 차",
+        "커피도 차",
+        "커피나 차"
+      ],
+      "answer": "커피나 차",
+      "why": {
+        "ru": "커피 — гласная → 나",
+        "en": "vowel → 나",
+        "zh": "元音 → 나",
+        "uz": "→ 나",
+        "tg": "→ 나"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я пью только воду.»",
+        "en": "“I only drink water.”",
+        "zh": "“我只喝水。”",
+        "uz": "«Faqat suv ichaman.»",
+        "tg": "«Танҳо об менӯшам.»"
+      },
+      "options": [
+        "저는 물을만 마셔요.",
+        "저는 물도 마셔요.",
+        "저는 물만 마셔요."
+      ],
+      "answer": "저는 물만 마셔요.",
+      "why": {
+        "ru": "«только» → 만 вместо 을/를",
+        "en": "“only” → 만 instead of 을/를",
+        "zh": "“只” → 만 代替 을/를",
+        "uz": "faqat → 만",
+        "tg": "танҳо → 만"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«встреча, договорённость»",
+        "en": "“an appointment, plans”",
+        "zh": "“约会、约定”",
+        "uz": "«kelishuv»",
+        "tg": "«ваъда, вохӯрӣ»"
+      },
+      "options": [
+        "구경",
+        "약속",
+        "입구"
+      ],
+      "answer": "약속",
+      "why": {
+        "ru": "약속이 있어요 — у меня встреча",
+        "en": "약속이 있어요 = I have plans",
+        "zh": "약속이 있어요＝我有约",
+        "uz": "약속 — kelishuv",
+        "tg": "약속 — ваъда"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "휴대폰",
+      "rom": "hyudaepon",
+      "meaning": {
+        "ru": "мобильный телефон",
+        "en": "mobile phone",
+        "zh": "手机",
+        "uz": "mobil telefon",
+        "tg": "телефони мобилӣ"
+      },
+      "note": {
+        "ru": "ещё говорят 핸드폰",
+        "en": "also 핸드폰",
+        "zh": "也说 핸드폰",
+        "uz": "핸드폰 ham deyiladi",
+        "tg": "핸드폰 ҳам мегӯянд"
+      }
+    },
+    {
+      "ko": "문자",
+      "rom": "munja",
+      "meaning": {
+        "ru": "SMS, текстовое сообщение",
+        "en": "text message",
+        "zh": "短信",
+        "uz": "SMS",
+        "tg": "SMS"
+      },
+      "note": {
+        "ru": "문자를 보내요 — пишу сообщение",
+        "en": "문자를 보내요 = I send a text",
+        "zh": "문자를 보내요＝发短信",
+        "uz": "문자를 보내요",
+        "tg": "문자를 보내요"
+      }
+    },
+    {
+      "ko": "메시지",
+      "rom": "mesiji",
+      "meaning": {
+        "ru": "сообщение (в мессенджере)",
+        "en": "message",
+        "zh": "信息，消息",
+        "uz": "xabar",
+        "tg": "паём"
+      },
+      "note": {
+        "ru": "메시지를 남겨 주세요 — оставьте сообщение",
+        "en": "메시지를 남겨 주세요 = please leave a message",
+        "zh": "메시지를 남겨 주세요＝请留言",
+        "uz": "xabar qoldiring",
+        "tg": "паём гузоред"
+      }
+    },
+    {
+      "ko": "보내다",
+      "rom": "bonaeda",
+      "meaning": {
+        "ru": "отправлять",
+        "en": "to send",
+        "zh": "发，寄",
+        "uz": "yubormoq",
+        "tg": "фиристодан"
+      },
+      "note": {
+        "ru": "→ 보내요",
+        "en": "→ 보내요",
+        "zh": "→ 보내요",
+        "uz": "→ 보내요",
+        "tg": "→ 보내요"
+      }
+    },
+    {
+      "ko": "받다",
+      "rom": "batda",
+      "meaning": {
+        "ru": "получать; брать (трубку)",
+        "en": "to receive; answer (the phone)",
+        "zh": "收到；接（电话）",
+        "uz": "olmoq; (telefonni) olmoq",
+        "tg": "гирифтан; (телефонро) бардоштан"
+      },
+      "note": {
+        "ru": "전화를 받아요 — беру трубку",
+        "en": "전화를 받아요 = I answer the phone",
+        "zh": "전화를 받아요＝接电话",
+        "uz": "전화를 받아요",
+        "tg": "전화를 받아요"
+      }
+    },
+    {
+      "ko": "걸다",
+      "rom": "geolda",
+      "meaning": {
+        "ru": "звонить (набирать)",
+        "en": "to make (a call)",
+        "zh": "打（电话）",
+        "uz": "qoʻngʻiroq qilmoq",
+        "tg": "занг задан"
+      },
+      "note": {
+        "ru": "전화를 걸어요 — звоню; основа на ㄹ",
+        "en": "전화를 걸어요 = I make a call; stem in ㄹ",
+        "zh": "전화를 걸어요＝打电话；ㄹ 结尾",
+        "uz": "전화를 걸어요",
+        "tg": "전화를 걸어요"
+      }
+    },
+    {
+      "ko": "통화",
+      "rom": "tonghwa",
+      "meaning": {
+        "ru": "телефонный разговор",
+        "en": "phone call (conversation)",
+        "zh": "通话",
+        "uz": "telefon suhbati",
+        "tg": "сӯҳбати телефонӣ"
+      },
+      "note": {
+        "ru": "통화 중이에요 — линия занята, он говорит по телефону",
+        "en": "통화 중이에요 = the line is busy",
+        "zh": "통화 중이에요＝正在通话中",
+        "uz": "band",
+        "tg": "банд"
+      }
+    },
+    {
+      "ko": "번호",
+      "rom": "beonho",
+      "meaning": {
+        "ru": "номер",
+        "en": "number",
+        "zh": "号码",
+        "uz": "raqam",
+        "tg": "рақам"
+      },
+      "note": {
+        "ru": "전화번호 — номер телефона; 3번 출구 — выход № 3",
+        "en": "전화번호 = phone number",
+        "zh": "전화번호＝电话号码",
+        "uz": "raqam",
+        "tg": "рақам"
+      }
+    },
+    {
+      "ko": "다시",
+      "rom": "dasi",
+      "meaning": {
+        "ru": "снова, ещё раз",
+        "en": "again",
+        "zh": "再，重新",
+        "uz": "yana",
+        "tg": "боз"
+      },
+      "note": {
+        "ru": "다시 걸게요 — перезвоню",
+        "en": "다시 걸게요 = I’ll call again",
+        "zh": "다시 걸게요＝我再打",
+        "uz": "yana",
+        "tg": "боз"
+      }
+    },
+    {
+      "ko": "잠깐",
+      "rom": "jamkkan",
+      "meaning": {
+        "ru": "минутку, ненадолго",
+        "en": "a moment",
+        "zh": "一会儿，稍微",
+        "uz": "bir daqiqa",
+        "tg": "як дақиқа"
+      },
+      "note": {
+        "ru": "잠깐만요! — минуточку!",
+        "en": "잠깐만요! = just a moment!",
+        "zh": "잠깐만요!＝等一下！",
+        "uz": "bir daqiqa!",
+        "tg": "як дақиқа!"
+      }
+    },
+    {
+      "ko": "나중에",
+      "rom": "najunge",
+      "meaning": {
+        "ru": "потом, позже",
+        "en": "later",
+        "zh": "以后，等会儿",
+        "uz": "keyinroq",
+        "tg": "баъдтар"
+      },
+      "note": {
+        "ru": "나중에 전화할게요 — позвоню позже",
+        "en": "나중에 전화할게요 = I’ll call later",
+        "zh": "나중에 전화할게요＝我等会儿打给你",
+        "uz": "keyinroq",
+        "tg": "баъдтар"
+      }
+    },
+    {
+      "ko": "바로",
+      "rom": "baro",
+      "meaning": {
+        "ru": "сразу; прямо",
+        "en": "right away; right",
+        "zh": "马上；就",
+        "uz": "darhol",
+        "tg": "фавран"
+      },
+      "note": {
+        "ru": "바로 전화할게요 — сразу позвоню",
+        "en": "바로 전화할게요 = I’ll call right away",
+        "zh": "바로 전화할게요＝马上打",
+        "uz": "darhol",
+        "tg": "фавран"
+      }
+    },
+    {
+      "ko": "답장",
+      "rom": "dapjang",
+      "meaning": {
+        "ru": "ответ (на письмо, сообщение)",
+        "en": "reply (to a message)",
+        "zh": "回信，回复",
+        "uz": "javob (xabarga)",
+        "tg": "ҷавоб (ба паём)"
+      },
+      "note": {
+        "ru": "답장을 보내요 — отвечаю на сообщение",
+        "en": "답장을 보내요 = I reply",
+        "zh": "답장을 보내요＝回复",
+        "uz": "javob yozaman",
+        "tg": "ҷавоб менависам"
+      }
+    },
+    {
+      "ko": "무슨",
+      "rom": "museun",
+      "meaning": {
+        "ru": "какой, что за",
+        "en": "what (kind of)",
+        "zh": "什么",
+        "uz": "qanday",
+        "tg": "кадом"
+      },
+      "note": {
+        "ru": "무슨 일이에요? — что случилось? в чём дело?",
+        "en": "무슨 일이에요? = what’s up? what’s the matter?",
+        "zh": "무슨 일이에요?＝什么事？",
+        "uz": "nima gap?",
+        "tg": "чӣ гап?"
+      }
+    },
+    {
+      "ko": "일",
+      "rom": "il",
+      "meaning": {
+        "ru": "дело; работа",
+        "en": "matter; work",
+        "zh": "事；工作",
+        "uz": "ish",
+        "tg": "кор"
+      },
+      "note": {
+        "ru": "일이 있어요 — у меня дела",
+        "en": "일이 있어요 = I have something on",
+        "zh": "일이 있어요＝我有事",
+        "uz": "ishim bor",
+        "tg": "кор дорам"
+      }
+    },
+    {
+      "ko": "끊다",
+      "rom": "kkeunta",
+      "meaning": {
+        "ru": "прерывать; класть трубку",
+        "en": "to cut off; hang up",
+        "zh": "挂断",
+        "uz": "uzmoq (telefonni)",
+        "tg": "қатъ кардан"
+      },
+      "note": {
+        "ru": "전화를 끊어요 — кладу трубку",
+        "en": "전화를 끊어요 = I hang up",
+        "zh": "전화를 끊어요＝挂电话",
+        "uz": "telefonni qoʻyaman",
+        "tg": "телефонро мемонам"
+      }
+    },
+    {
+      "ko": "말하다",
+      "rom": "malhada",
+      "meaning": {
+        "ru": "говорить, сказать",
+        "en": "to speak, say",
+        "zh": "说",
+        "uz": "gapirmoq",
+        "tg": "гуфтан"
+      },
+      "note": {
+        "ru": "→ 말해요; 한국어로 말해요 — говорю по-корейски",
+        "en": "→ 말해요; 한국어로 말해요 = I speak in Korean",
+        "zh": "→ 말해요；한국어로 말해요＝用韩语说",
+        "uz": "→ 말해요",
+        "tg": "→ 말해요"
+      }
+    },
+    {
+      "ko": "운전하다",
+      "rom": "unjeonhada",
+      "meaning": {
+        "ru": "водить машину",
+        "en": "to drive",
+        "zh": "开车",
+        "uz": "mashina haydamoq",
+        "tg": "мошин рондан"
+      },
+      "note": {
+        "ru": "→ 운전해요",
+        "en": "→ 운전해요",
+        "zh": "→ 운전해요",
+        "uz": "→ 운전해요",
+        "tg": "→ 운전해요"
+      }
+    },
+    {
+      "ko": "알다",
+      "rom": "alda",
+      "meaning": {
+        "ru": "знать",
+        "en": "to know",
+        "zh": "知道，认识",
+        "uz": "bilmoq",
+        "tg": "донистан"
+      },
+      "note": {
+        "ru": "→ 알아요; 알겠어요 — понял(а)",
+        "en": "→ 알아요; 알겠어요 = got it",
+        "zh": "→ 알아요；알겠어요＝知道了",
+        "uz": "→ 알아요",
+        "tg": "→ 알아요"
+      }
+    },
+    {
+      "ko": "여보세요",
+      "rom": "yeoboseyo",
+      "meaning": {
+        "ru": "алло",
+        "en": "hello (on the phone)",
+        "zh": "喂（电话）",
+        "uz": "allo",
+        "tg": "алло"
+      },
+      "note": {
+        "ru": "только по телефону",
+        "en": "only on the phone",
+        "zh": "只在打电话时用",
+        "uz": "faqat telefonda",
+        "tg": "танҳо дар телефон"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄹ 수 있어요 / 없어요 — «могу / не могу»",
+          "en": "1. -(으)ㄹ 수 있어요 / 없어요 — “can / can’t”",
+          "zh": "1. -(으)ㄹ 수 있어요 / 없어요 —— “能／不能”",
+          "uz": "1. -(으)ㄹ 수 있어요 / 없어요 — «qila olaman / olmayman»",
+          "tg": "1. -(으)ㄹ 수 있어요 / 없어요 — «метавонам / наметавонам»"
+        },
+        "body": {
+          "ru": "Основа на гласную + ㄹ 수 있어요, на согласную + 을 수 있어요; если основа уже на ㄹ — просто 수 있어요: 운전하다 → 운전할 수 있어요, 먹다 → 먹을 수 있어요, 만들다 → 만들 수 있어요. «Не могу» — 수 없어요: 지금 통화할 수 없어요 — сейчас не могу говорить. Так говорят и об умении (я умею водить), и о возможности (сейчас нельзя, нет времени).",
+          "en": "Stem ending in a vowel + ㄹ 수 있어요, in a consonant + 을 수 있어요; a stem already ending in ㄹ just adds 수 있어요: 운전하다 → 운전할 수 있어요, 먹다 → 먹을 수 있어요, 만들다 → 만들 수 있어요. “Can’t” is 수 없어요: 지금 통화할 수 없어요 = I can’t talk right now. It covers both ability (I can drive) and possibility (not now, no time).",
+          "zh": "元音结尾的词干 + ㄹ 수 있어요，辅音结尾 + 을 수 있어요；ㄹ 结尾的词干直接加 수 있어요：운전하다 → 운전할 수 있어요，먹다 → 먹을 수 있어요，만들다 → 만들 수 있어요。“不能”是 수 없어요：지금 통화할 수 없어요＝现在不能通话。既可以表示会（会开车），也可以表示可能（现在没空）。",
+          "uz": "Unlidan keyin ㄹ 수 있어요, undoshdan keyin 을 수 있어요, ㄹ dan keyin 수 있어요: 운전할 수 있어요, 먹을 수 있어요. «Olmayman» — 수 없어요.",
+          "tg": "Баъди садонок ㄹ 수 있어요, баъди ҳамсадо 을 수 있어요, баъди ㄹ 수 있어요: 운전할 수 있어요, 먹을 수 있어요. «Наметавонам» — 수 없어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. 못 — «не могу» (коротко)",
+          "en": "2. 못 — “can’t” (short form)",
+          "zh": "2. 못 —— “不能、没能”（短形式）",
+          "uz": "2. 못 — «qila olmayman» (qisqa)",
+          "tg": "2. 못 — «наметавонам» (кӯтоҳ)"
+        },
+        "body": {
+          "ru": "못 ставится прямо перед глаголом, как 안 (урок 7): 못 가요 — не могу пойти, 못 먹어요 — не могу есть. В глаголах на 하다 — между словом и 해요: 운전 못 해요, 수영 못 해요 (читается [모태요]). Разница: 안 가요 — не иду (не хочу, решил), 못 가요 — не могу пойти (что-то мешает). Так звучит мягче, чем 수 없어요, и чаще в разговоре.",
+          "en": "못 goes right before the verb, like 안 (lesson 7): 못 가요 = I can’t go, 못 먹어요 = I can’t eat it. With 하다 verbs it sits before 해요: 운전 못 해요, 수영 못 해요 (pronounced [모태요]). Difference: 안 가요 = I’m not going (my choice), 못 가요 = I can’t go (something stops me). It is shorter and more conversational than 수 없어요.",
+          "zh": "못 和 안（第7课）一样直接放在动词前：못 가요＝去不了，못 먹어요＝吃不了。하다 类动词放在 해요 前：운전 못 해요，수영 못 해요（读作 [모태요]）。区别：안 가요＝不去（自己不想），못 가요＝去不了（有原因）。比 수 없어요 更口语。",
+          "uz": "못 fe’l oldidan keladi: 못 가요. 하다 fe’llarida: 운전 못 해요. 안 — xohlamayman, 못 — qila olmayman.",
+          "tg": "못 пеш аз феъл меояд: 못 가요. Дар феълҳои 하다: 운전 못 해요. 안 — намехоҳам, 못 — наметавонам."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. 한테 / 에게 — «кому»",
+          "en": "3. 한테 / 에게 — “to (someone)”",
+          "zh": "3. 한테 / 에게 —— “给（某人）”",
+          "uz": "3. 한테 / 에게 — «kimga»",
+          "tg": "3. 한테 / 에게 — «ба кӣ»"
+        },
+        "body": {
+          "ru": "Кому звоним, пишем, даём: 친구한테 전화해요 — звоню другу, 엄마한테 문자를 보내요 — пишу маме. 한테 — разговорное, 에게 — то же в книгах и объявлениях. Для мест и вещей — 에: 회사에 전화해요 — звоню в офис. «От кого» — 한테서 / 에게서: 누나한테서 메시지가 왔어요 — пришло сообщение от сестры.",
+          "en": "Who you call, write to or give something to: 친구한테 전화해요 = I call a friend, 엄마한테 문자를 보내요 = I text Mum. 한테 is conversational; 에게 is the same in writing and announcements. For places and things use 에: 회사에 전화해요 = I call the office. “From someone” is 한테서 / 에게서: 누나한테서 메시지가 왔어요 = I got a message from my sister.",
+          "zh": "给谁打电话、发信息、东西给谁：친구한테 전화해요＝给朋友打电话，엄마한테 문자를 보내요＝给妈妈发短信。한테 用于口语，에게 用于书面和通知。地点和事物用 에：회사에 전화해요＝给公司打电话。“从某人那里”用 한테서 / 에게서：누나한테서 메시지가 왔어요＝收到姐姐的信息。",
+          "uz": "Kimga: 친구한테 전화해요. 에게 — yozma shakl. Joyga — 에. «Kimdan» — 한테서.",
+          "tg": "Ба кӣ: 친구한테 전화해요. 에게 — шакли хаттӣ. Ба ҷой — 에. «Аз кӣ» — 한테서."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)ㄹ게요 — «я сделаю (обещаю)»",
+          "en": "4. -(으)ㄹ게요 — “I’ll do it (promise)”",
+          "zh": "4. -(으)ㄹ게요 —— “我会……（承诺）”",
+          "uz": "4. -(으)ㄹ게요 — «men qilaman (vaʼda)»",
+          "tg": "4. -(으)ㄹ게요 — «ман мекунам (ваъда)»"
+        },
+        "body": {
+          "ru": "Говорящий обещает или решает что-то ради собеседника: 나중에 전화할게요 — я позвоню позже; 제가 기다릴게요 — я подожду; 먹을게요 — съем. После ㄹ — просто 게요: 문을 열게요. Только о себе (я / мы) и не в вопросе. Читается с твёрдым [께]: [할께요]. Сравните: 전화할 거예요 — просто план, 전화할게요 — обещание вам.",
+          "en": "The speaker promises or decides something for the listener: 나중에 전화할게요 = I’ll call you later; 제가 기다릴게요 = I’ll wait; 먹을게요 = I’ll eat it. After ㄹ just add 게요: 문을 열게요. Only about “I / we”, never in questions. Pronounced with a tense [께]: [할께요]. Compare: 전화할 거예요 = just a plan; 전화할게요 = a promise to you.",
+          "zh": "说话人为对方承诺或决定做某事：나중에 전화할게요＝我等会儿打给你；제가 기다릴게요＝我等你；먹을게요＝我吃。ㄹ 结尾直接加 게요：문을 열게요。只用于“我／我们”，不能用于疑问句。读成紧音 [께]：[할께요]。比较：전화할 거예요 只是计划，전화할게요 是对你的承诺。",
+          "uz": "Gapiruvchi vaʼda beradi: 나중에 전화할게요, 제가 기다릴게요. Faqat «men» haqida. [할께요] deb oʻqiladi.",
+          "tg": "Гӯянда ваъда медиҳад: 나중에 전화할게요, 제가 기다릴게요. Танҳо дар бораи «ман». [할께요] хонда мешавад."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-ㄹ 수 있어요",
+          "examples": "갈 수 있어요 · 운전할 수 있어요",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unlidan keyin",
+            "tg": "баъди садонок"
+          }
+        },
+        {
+          "form": "V-을 수 있어요",
+          "examples": "먹을 수 있어요 · 읽을 수 있어요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        },
+        {
+          "form": "V-(으)ㄹ 수 없어요",
+          "examples": "갈 수 없어요 · 통화할 수 없어요",
+          "label": {
+            "ru": "не могу",
+            "en": "can’t",
+            "zh": "不能",
+            "uz": "olmayman",
+            "tg": "наметавонам"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "못 + V",
+          "examples": "못 가요 · 못 먹어요 · 못 와요",
+          "label": {
+            "ru": "не могу",
+            "en": "can’t",
+            "zh": "不能",
+            "uz": "olmayman",
+            "tg": "наметавонам"
+          }
+        },
+        {
+          "form": "N 못 해요",
+          "examples": "운전 못 해요 · 수영 못 해요",
+          "label": {
+            "ru": "с 하다",
+            "en": "with 하다",
+            "zh": "하다 动词",
+            "uz": "하다 bilan",
+            "tg": "бо 하다"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "N한테",
+          "examples": "친구한테 · 엄마한테",
+          "label": {
+            "ru": "кому (устно)",
+            "en": "to (spoken)",
+            "zh": "给（口语）",
+            "uz": "kimga (ogʻzaki)",
+            "tg": "ба кӣ (гуфтугӯӣ)"
+          }
+        },
+        {
+          "form": "N에게",
+          "examples": "고객에게 · 학생에게",
+          "label": {
+            "ru": "кому (письменно)",
+            "en": "to (written)",
+            "zh": "给（书面）",
+            "uz": "kimga (yozma)",
+            "tg": "ба кӣ (хаттӣ)"
+          }
+        },
+        {
+          "form": "N한테서 / 에게서",
+          "examples": "누나한테서 · 친구에게서",
+          "label": {
+            "ru": "от кого",
+            "en": "from",
+            "zh": "从（某人）",
+            "uz": "kimdan",
+            "tg": "аз кӣ"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-ㄹ게요",
+          "examples": "전화할게요 · 갈게요 · 열게요",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "V-을게요",
+          "examples": "먹을게요 · 읽을게요 · 찍을게요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "저는 운전할 수 있어요.",
+        "rom": "Jeoneun unjeonhal su isseoyo.",
+        "tr": {
+          "ru": "Я умею водить машину.",
+          "en": "I can drive.",
+          "zh": "我会开车。",
+          "uz": "Men mashina hayday olaman.",
+          "tg": "Ман мошин ронда метавонам."
+        }
+      },
+      {
+        "ko": "지금은 회의 중이에요. 통화할 수 없어요.",
+        "rom": "Jigeumeun hoeui jungieyo. Tonghwahal su eopseoyo.",
+        "tr": {
+          "ru": "Сейчас я на совещании. Не могу говорить.",
+          "en": "I’m in a meeting now. I can’t talk.",
+          "zh": "我现在在开会，不能通话。",
+          "uz": "Hozir majlisdaman. Gaplasha olmayman.",
+          "tg": "Ҳозир дар ҷаласаам. Гап зада наметавонам."
+        }
+      },
+      {
+        "ko": "매운 음식은 못 먹어요.",
+        "rom": "Maeun eumsigeun mot meogeoyo.",
+        "tr": {
+          "ru": "Острую еду я есть не могу.",
+          "en": "I can’t eat spicy food.",
+          "zh": "我吃不了辣的。",
+          "uz": "Achchiq ovqatni yeya olmayman.",
+          "tg": "Хӯроки тундро хӯрда наметавонам."
+        },
+        "note": {
+          "ru": "매운 — «острый» перед существительным (урок 16)",
+          "en": "매운 = “spicy” before a noun (lesson 16)",
+          "zh": "매운＝“辣的”（第16课）",
+          "uz": "매운 — achchiq",
+          "tg": "매운 — тунд"
+        }
+      },
+      {
+        "ko": "어제 누나한테서 문자가 왔어요.",
+        "rom": "Eoje nunahanteseo munjaga wasseoyo.",
+        "tr": {
+          "ru": "Вчера пришло сообщение от сестры.",
+          "en": "Yesterday I got a text from my sister.",
+          "zh": "昨天姐姐给我发了短信。",
+          "uz": "Kecha opamdan xabar keldi.",
+          "tg": "Дирӯз аз хоҳарам паём омад."
+        }
+      },
+      {
+        "ko": "엄마한테 사진을 보냈어요.",
+        "rom": "Eommahante sajineul bonaesseoyo.",
+        "tr": {
+          "ru": "Я отправил маме фото.",
+          "en": "I sent Mum a photo.",
+          "zh": "我给妈妈发了照片。",
+          "uz": "Oyimga surat yubordim.",
+          "tg": "Ба модарам акс фиристодам."
+        }
+      },
+      {
+        "ko": "잠깐만요. 바로 다시 걸게요!",
+        "rom": "Jamkkanmanyo. Baro dasi geolgeyo!",
+        "tr": {
+          "ru": "Минутку. Сейчас же перезвоню!",
+          "en": "Just a moment. I’ll call you right back!",
+          "zh": "等一下，我马上再打给你！",
+          "uz": "Bir daqiqa. Darhol qayta qoʻngʻiroq qilaman!",
+          "tg": "Як дақиқа. Фавран боз занг мезанам!"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 한국어 신문을 __.",
+        "options": [
+          "읽을 수 있어요",
+          "읽ㄹ 수 있어요"
+        ],
+        "answer": "읽을 수 있어요",
+        "why": {
+          "ru": "읽 — согласная → 을 수 있어요",
+          "en": "읽 ends in a consonant → 을 수 있어요",
+          "zh": "읽 有收音 → 을 수 있어요",
+          "uz": "읽 → 을 수",
+          "tg": "읽 → 을 수"
+        }
+      },
+      {
+        "question": "리웨이 씨는 운전을 __.",
+        "options": [
+          "해요 못",
+          "못 해요"
+        ],
+        "answer": "못 해요",
+        "why": {
+          "ru": "하다: 못 стоит перед 해요",
+          "en": "하다 verbs: 못 before 해요",
+          "zh": "하다 动词：못 放在 해요 前",
+          "uz": "못 해요",
+          "tg": "못 해요"
+        }
+      },
+      {
+        "question": "오늘 일이 있어요. 파티에 __.",
+        "options": [
+          "안 가요",
+          "못 가요"
+        ],
+        "answer": "못 가요",
+        "why": {
+          "ru": "мешают дела → «не могу» = 못",
+          "en": "something stops me → 못",
+          "zh": "有事 → 去不了＝못",
+          "uz": "ish bor → 못",
+          "tg": "кор дорам → 못"
+        }
+      },
+      {
+        "question": "친구__ 메시지를 보내요.",
+        "options": [
+          "에",
+          "한테"
+        ],
+        "answer": "한테",
+        "why": {
+          "ru": "человек → 한테",
+          "en": "a person → 한테",
+          "zh": "人 → 한테",
+          "uz": "odam → 한테",
+          "tg": "одам → 한테"
+        }
+      },
+      {
+        "question": "회사__ 전화했어요.",
+        "options": [
+          "에",
+          "한테"
+        ],
+        "answer": "에",
+        "why": {
+          "ru": "место, организация → 에",
+          "en": "a place or company → 에",
+          "zh": "地点、机构 → 에",
+          "uz": "joy → 에",
+          "tg": "ҷой → 에"
+        }
+      },
+      {
+        "question": "걱정하지 마세요. 제가 __.",
+        "options": [
+          "기다릴까요",
+          "기다릴게요"
+        ],
+        "answer": "기다릴게요",
+        "why": {
+          "ru": "обещание → -(으)ㄹ게요",
+          "en": "a promise → -(으)ㄹ게요",
+          "zh": "承诺 → -(으)ㄹ게요",
+          "uz": "vaʼda → -(으)ㄹ게요",
+          "tg": "ваъда → -(으)ㄹ게요"
+        }
+      },
+      {
+        "question": "지금 바빠요? 그럼 나중에 다시 __.",
+        "options": [
+          "걸게요",
+          "걸을게요"
+        ],
+        "answer": "걸게요",
+        "why": {
+          "ru": "걸다 на ㄹ → 걸게요",
+          "en": "걸다 ends in ㄹ → 걸게요",
+          "zh": "걸다 是 ㄹ 结尾 → 걸게요",
+          "uz": "ㄹ → 걸게요",
+          "tg": "ㄹ → 걸게요"
+        }
+      },
+      {
+        "question": "이 밥을 다 __? 네, 다 먹을 수 있어요.",
+        "options": [
+          "먹을 수 있어요",
+          "먹을게요"
+        ],
+        "answer": "먹을 수 있어요",
+        "why": {
+          "ru": "в вопросе -(으)ㄹ게요 нельзя",
+          "en": "-(으)ㄹ게요 can’t be a question",
+          "zh": "-(으)ㄹ게요 不能用于疑问",
+          "uz": "savolda -(으)ㄹ게요 boʻlmaydi",
+          "tg": "дар савол -(으)ㄹ게요 намешавад"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "우리 가족은 베이징에 있어요. 저는 서울에 있어요.",
+      "rom": "Uri gajogeun Beijinge isseoyo. Jeoneun Seoule isseoyo.",
+      "tr": {
+        "ru": "Моя семья в Пекине, а я в Сеуле.",
+        "en": "My family is in Beijing, and I’m in Seoul.",
+        "zh": "我的家人在北京，我在首尔。",
+        "uz": "Oilam Pekinda, men esa Seulda.",
+        "tg": "Оилаам дар Пекин, ман дар Сеул."
+      }
+    },
+    {
+      "ko": "그래서 매일 엄마한테 메시지를 보내요.",
+      "rom": "Geuraeseo maeil eommahante mesijireul bonaeyo.",
+      "tr": {
+        "ru": "Поэтому я каждый день пишу маме.",
+        "en": "So I message my mum every day.",
+        "zh": "所以我每天给妈妈发信息。",
+        "uz": "Shuning uchun har kuni oyimga xabar yuboraman.",
+        "tg": "Барои ҳамин ҳар рӯз ба модарам паём мефиристам."
+      },
+      "note": {
+        "ru": "그래서 — поэтому",
+        "en": "그래서 = so",
+        "zh": "그래서＝所以",
+        "uz": "shuning uchun",
+        "tg": "барои ҳамин"
+      }
+    },
+    {
+      "ko": "엄마는 한국어를 못 읽어요. 그래서 중국어로 써요.",
+      "rom": "Eommaneun Hangukeoreul mot ilgeoyo. Geuraeseo Junggukeoro sseoyo.",
+      "tr": {
+        "ru": "Мама не умеет читать по-корейски, поэтому пишу по-китайски.",
+        "en": "Mum can’t read Korean, so I write in Chinese.",
+        "zh": "妈妈看不懂韩语，所以我用中文写。",
+        "uz": "Oyim koreyschani oʻqiy olmaydi, shuning uchun xitoycha yozaman.",
+        "tg": "Модарам кореягӣ хонда наметавонад, барои ҳамин бо чинӣ менависам."
+      },
+      "note": {
+        "ru": "써요 — от 쓰다 «писать» (урок 16)",
+        "en": "써요 from 쓰다 “to write” (lesson 16)",
+        "zh": "써요 来自 쓰다“写”（第16课）",
+        "uz": "쓰다 → 써요",
+        "tg": "쓰다 → 써요"
+      }
+    },
+    {
+      "ko": "주말에는 가족한테 영상 통화를 해요.",
+      "rom": "Jumareneun gajokante yeongsang tonghwareul haeyo.",
+      "tr": {
+        "ru": "По выходным звоню семье по видео.",
+        "en": "At weekends I video-call my family.",
+        "zh": "周末我和家人视频通话。",
+        "uz": "Dam olish kunlari oilam bilan video qoʻngʻiroq qilaman.",
+        "tg": "Рӯзҳои истироҳат бо оилаам видео-занг мекунам."
+      },
+      "note": {
+        "ru": "영상 통화 — видеозвонок",
+        "en": "영상 통화 = video call",
+        "zh": "영상 통화＝视频通话",
+        "uz": "video qoʻngʻiroq",
+        "tg": "видео-занг"
+      }
+    },
+    {
+      "ko": "누나는 바빠요. 그래서 전화를 자주 못 받아요.",
+      "rom": "Nunaneun bappayo. Geuraeseo jeonhwareul jaju mot badayo.",
+      "tr": {
+        "ru": "Сестра очень занята и часто не может взять трубку.",
+        "en": "My sister is busy, so she often can’t answer.",
+        "zh": "姐姐很忙，所以经常接不了电话。",
+        "uz": "Opam band, shuning uchun koʻpincha telefonni ola olmaydi.",
+        "tg": "Хоҳарам банд аст, барои ҳамин аксар вақт телефонро гирифта наметавонад."
+      }
+    },
+    {
+      "ko": "하지만 누나는 문자에 바로 답장해요.",
+      "rom": "Hajiman nunaneun munjae baro dapjanghaeyo.",
+      "tr": {
+        "ru": "Зато на сообщения отвечает сразу.",
+        "en": "But she replies to texts right away.",
+        "zh": "但是姐姐马上回短信。",
+        "uz": "Lekin xabarlarga darhol javob beradi.",
+        "tg": "Аммо ба паёмҳо фавран ҷавоб медиҳад."
+      }
+    },
+    {
+      "ko": "다음 주에 저는 이사해요. 민준 씨가 차로 도와줄 수 있어요.",
+      "rom": "Daeum jue jeoneun isahaeyo. Minjun ssiga charo dowajul su isseoyo.",
+      "tr": {
+        "ru": "На следующей неделе я переезжаю. Минджун может помочь на машине.",
+        "en": "Next week I’m moving. Minjun can help with his car.",
+        "zh": "下周我搬家。民俊可以开车帮我。",
+        "uz": "Keyingi hafta koʻchaman. Minjun mashinasi bilan yordam bera oladi.",
+        "tg": "Ҳафтаи оянда мекӯчам. Минҷун бо мошинаш ёрӣ дода метавонад."
+      },
+      "note": {
+        "ru": "이사하다 — переезжать; 도와주다 — помогать (урок 15)",
+        "en": "이사하다 = to move house; 도와주다 = to help (lesson 15)",
+        "zh": "이사하다＝搬家；도와주다＝帮忙（第15课）",
+        "uz": "koʻchmoq; yordam bermoq",
+        "tg": "кӯчидан; ёрӣ додан"
+      }
+    },
+    {
+      "ko": "오늘 저녁에 민준 씨한테 전화할 거예요.",
+      "rom": "Oneul jeonyeoge Minjun ssihante jeonhwahal geoyeyo.",
+      "tr": {
+        "ru": "Сегодня вечером позвоню Минджуну.",
+        "en": "I’ll call Minjun this evening.",
+        "zh": "今天晚上我要给民俊打电话。",
+        "uz": "Bugun kechqurun Minjunga qoʻngʻiroq qilaman.",
+        "tg": "Имшаб ба Минҷун занг мезанам."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "여보세요? 민준 씨, 저 리웨이예요.",
+        "rom": "Yeoboseyo? Minjun ssi, jeo Riweiyeyo.",
+        "tr": {
+          "ru": "Алло? Минджун, это Ли Вэй.",
+          "en": "Hello? Minjun, it’s Li Wei.",
+          "zh": "喂？民俊，我是李伟。",
+          "uz": "Allo? Minjun, bu Li Vey.",
+          "tg": "Алло? Минҷун, ин Ли Вей."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 리웨이 씨! 미안해요, 지금 회의 중이에요.",
+        "rom": "A, Riwei ssi! Mianhaeyo, jigeum hoeui jungieyo.",
+        "tr": {
+          "ru": "А, Ли Вэй! Простите, я сейчас на совещании.",
+          "en": "Ah, Li Wei! Sorry, I’m in a meeting right now.",
+          "zh": "啊，李伟！不好意思，我现在在开会。",
+          "uz": "A, Li Vey! Kechirasiz, hozir majlisdaman.",
+          "tg": "А, Ли Вей! Бубахшед, ҳозир дар ҷаласаам."
+        },
+        "note": {
+          "ru": "회의 — совещание; 중 — «в процессе»",
+          "en": "회의 = meeting; 중 = in the middle of",
+          "zh": "회의＝会议；중＝正在",
+          "uz": "majlis",
+          "tg": "ҷаласа"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "지금은 통화할 수 없어요. 삼십 분 후에 다시 걸게요.",
+        "rom": "Jigeumeun tonghwahal su eopseoyo. Samsip bun hue dasi geolgeyo.",
+        "tr": {
+          "ru": "Сейчас не могу говорить. Перезвоню через тридцать минут.",
+          "en": "I can’t talk now. I’ll call you back in thirty minutes.",
+          "zh": "现在不能通话。三十分钟后我再打给你。",
+          "uz": "Hozir gaplasha olmayman. Oʻttiz daqiqadan keyin qayta qoʻngʻiroq qilaman.",
+          "tg": "Ҳозир гап зада наметавонам. Баъд аз сӣ дақиқа боз занг мезанам."
+        },
+        "note": {
+          "ru": "후에 — через, после",
+          "en": "후에 = after, in",
+          "zh": "후에＝……之后",
+          "uz": "keyin",
+          "tg": "баъд"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 괜찮아요. 기다릴게요.",
+        "rom": "Ne, gwaenchanayo. Gidarilgeyo.",
+        "tr": {
+          "ru": "Да, ничего. Я подожду.",
+          "en": "Sure, no problem. I’ll wait.",
+          "zh": "好的，没关系，我等你。",
+          "uz": "Ha, mayli. Kutaman.",
+          "tg": "Хуб, ҳеҷ гап не. Интизор мешавам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 아까 미안했어요. 무슨 일이에요?",
+        "rom": "Riwei ssi, akka mianhaesseoyo. Museun irieyo?",
+        "tr": {
+          "ru": "Ли Вэй, извините за тот раз. Что случилось?",
+          "en": "Li Wei, sorry about earlier. What’s up?",
+          "zh": "李伟，刚才不好意思。什么事？",
+          "uz": "Li Vey, haligi uchun uzr. Nima gap?",
+          "tg": "Ли Вей, барои пештара бубахшед. Чӣ гап?"
+        },
+        "note": {
+          "ru": "아까 — только что, недавно",
+          "en": "아까 = earlier",
+          "zh": "아까＝刚才",
+          "uz": "haligina",
+          "tg": "ҳозиракак"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "다음 주 토요일에 이사해요. 혹시 도와줄 수 있어요?",
+        "rom": "Daeum ju toyoire isahaeyo. Hoksi dowajul su isseoyo?",
+        "tr": {
+          "ru": "В следующую субботу я переезжаю. Не могли бы вы помочь?",
+          "en": "I’m moving next Saturday. Could you possibly help?",
+          "zh": "下周六我搬家。你能帮我吗？",
+          "uz": "Keyingi shanba koʻchaman. Yordam bera olasizmi?",
+          "tg": "Шанбеи оянда мекӯчам. Ёрӣ дода метавонед?"
+        },
+        "note": {
+          "ru": "혹시 — «случайно, может быть» — смягчает просьбу",
+          "en": "혹시 = “by any chance”, softens a request",
+          "zh": "혹시＝“也许、是否”，让请求更客气",
+          "uz": "balki",
+          "tg": "шояд"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "물론이에요! 제 차로 짐을 옮길 수 있어요.",
+        "rom": "Mullonieyo! Je charo jimeul omgil su isseoyo.",
+        "tr": {
+          "ru": "Конечно! Перевезём вещи на моей машине.",
+          "en": "Of course! We can move your things in my car.",
+          "zh": "当然！可以用我的车搬东西。",
+          "uz": "Albatta! Mening mashinamda narsalarni olib bora olamiz.",
+          "tg": "Албатта! Бо мошини ман чизҳоро бурда метавонем."
+        },
+        "note": {
+          "ru": "짐 — вещи, багаж; 옮기다 — переносить",
+          "en": "짐 = luggage, things; 옮기다 = to move (things)",
+          "zh": "짐＝行李；옮기다＝搬",
+          "uz": "narsalar",
+          "tg": "чизҳо"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "정말 고마워요! 몇 시에 올 수 있어요?",
+        "rom": "Jeongmal gomawoyo! Myeot sie ol su isseoyo?",
+        "tr": {
+          "ru": "Огромное спасибо! Во сколько сможете приехать?",
+          "en": "Thank you so much! What time can you come?",
+          "zh": "太谢谢了！你几点能来？",
+          "uz": "Katta rahmat! Soat nechada kela olasiz?",
+          "tg": "Ташаккури зиёд! Соати чанд омада метавонед?"
+        },
+        "note": {
+          "ru": "고마워요 — спасибо (по-дружески)",
+          "en": "고마워요 = thanks (friendly)",
+          "zh": "고마워요＝谢谢（较随意）",
+          "uz": "rahmat",
+          "tg": "ташаккур"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "오전에는 일이 있어요. 오후 한 시에 갈게요.",
+        "rom": "Ojeoneneun iri isseoyo. Ohu han sie galgeyo.",
+        "tr": {
+          "ru": "Утром у меня дела. Приеду в час дня.",
+          "en": "I have something on in the morning. I’ll come at 1 p.m.",
+          "zh": "上午我有事。下午一点我过去。",
+          "uz": "Ertalab ishim bor. Soat birda boraman.",
+          "tg": "Субҳ кор дорам. Соати як меоям."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 주소는 문자로 보낼게요.",
+        "rom": "Joayo. Jusoneun munjaro bonaelgeyo.",
+        "tr": {
+          "ru": "Хорошо. Адрес пришлю сообщением.",
+          "en": "Great. I’ll text you the address.",
+          "zh": "好。我把地址发短信给你。",
+          "uz": "Yaxshi. Manzilni xabar orqali yuboraman.",
+          "tg": "Хуб. Суроғаро бо паём мефиристам."
+        },
+        "note": {
+          "ru": "주소 — адрес",
+          "en": "주소 = address",
+          "zh": "주소＝地址",
+          "uz": "manzil",
+          "tg": "суроға"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 그럼 토요일에 봐요. 끊을게요!",
+        "rom": "Ne, geureom toyoire bwayo. Kkeuneulgeyo!",
+        "tr": {
+          "ru": "Хорошо, тогда до субботы. Пока!",
+          "en": "OK, see you on Saturday. Bye for now!",
+          "zh": "好，那星期六见。挂了！",
+          "uz": "Mayli, shanbagacha. Xayr!",
+          "tg": "Хуб, то шанбе. Хайр!"
+        },
+        "note": {
+          "ru": "끊을게요 — «кладу трубку», обычное прощание по телефону",
+          "en": "끊을게요 = “I’ll hang up”, a usual phone goodbye",
+          "zh": "끊을게요＝“我挂了”，打电话结束时常说",
+          "uz": "xayr (telefonda)",
+          "tg": "хайр (дар телефон)"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "카톡",
+    "fact": {
+      "ru": "В Корее почти все переписываются в мессенджере «Какао Ток» — 카카오톡, коротко 카톡. Глагол тоже есть: 카톡할게요 — «напишу в Какао». Звонить без предупреждения у молодёжи считается немного навязчивым, поэтому сначала пишут: 지금 통화 괜찮아요? — «сейчас удобно говорить?».",
+      "en": "In Korea almost everyone chats on KakaoTalk — 카카오톡, or just 카톡. It even works as a verb: 카톡할게요 = “I’ll Kakao you”. Calling without warning feels a bit pushy to young people, so they text first: 지금 통화 괜찮아요? = “Is now a good time to talk?”",
+      "zh": "在韩国几乎人人都用 KakaoTalk 聊天——카카오톡，简称 카톡。它还能当动词：카톡할게요＝“我给你发 Kakao”。年轻人觉得突然打电话有点冒昧，所以会先发信息：지금 통화 괜찮아요?＝“现在方便通话吗？”",
+      "uz": "Koreyada deyarli hamma 카톡 (KakaoTalk) da yozishadi. Qoʻngʻiroqdan oldin soʻrashadi: 지금 통화 괜찮아요?",
+      "tg": "Дар Корея қариб ҳама дар 카톡 (KakaoTalk) менависанд. Пеш аз занг мепурсанд: 지금 통화 괜찮아요?"
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Договоритесь по телефону. Шаблоны: 지금 통화할 수 있어요? — сейчас можете говорить?; {person}한테 {thing}을/를 보낼게요 — 친구한테 사진을 보낼게요, пришлю другу фото; {action} 못 해요 — 운전 못 해요, не умею водить.",
+      "en": "Arrange something by phone. Patterns: 지금 통화할 수 있어요? — can you talk now?; {person}한테 {thing}을/를 보낼게요 — 친구한테 사진을 보낼게요, I’ll send my friend the photo; {action} 못 해요 — 운전 못 해요, I can’t drive.",
+      "zh": "用电话约定事情。句型：지금 통화할 수 있어요? —— 现在能通话吗？；{person}한테 {thing}을/를 보낼게요 —— 친구한테 사진을 보낼게요，我把照片发给朋友；{action} 못 해요 —— 운전 못 해요，我不会开车。",
+      "uz": "Telefonda kelishing. Andozalar: 지금 통화할 수 있어요?; {person}한테 {thing}을/를 보낼게요; 운전 못 해요.",
+      "tg": "Бо телефон созиш кунед. Қолибҳо: 지금 통화할 수 있어요?; {person}한테 {thing}을/를 보낼게요; 운전 못 해요."
+    },
+    "summary": [
+      {
+        "ru": "«Могу / не могу»: -(으)ㄹ 수 있어요 / 없어요, 못",
+        "en": "“Can / can’t”: -(으)ㄹ 수 있어요 / 없어요, 못",
+        "zh": "“能／不能”：-(으)ㄹ 수 있어요 / 없어요、못",
+        "uz": "-(으)ㄹ 수 있어요 / 없어요, 못",
+        "tg": "-(으)ㄹ 수 있어요 / 없어요, 못"
+      },
+      {
+        "ru": "Кому и от кого: 한테, 에게, 한테서",
+        "en": "To and from whom: 한테, 에게, 한테서",
+        "zh": "给谁、从谁：한테、에게、한테서",
+        "uz": "한테, 에게, 한테서",
+        "tg": "한테, 에게, 한테서"
+      },
+      {
+        "ru": "Обещать: 다시 걸게요, 기다릴게요",
+        "en": "Promise: 다시 걸게요, 기다릴게요",
+        "zh": "承诺：다시 걸게요、기다릴게요",
+        "uz": "Vaʼda: 다시 걸게요",
+        "tg": "Ваъда: 다시 걸게요"
+      },
+      {
+        "ru": "Говорить по телефону: 여보세요, 잠깐만요, 끊을게요",
+        "en": "Phone phrases: 여보세요, 잠깐만요, 끊을게요",
+        "zh": "电话用语：여보세요、잠깐만요、끊을게요",
+        "uz": "Telefon: 여보세요, 잠깐만요",
+        "tg": "Телефон: 여보세요, 잠깐만요"
+      }
+    ]
+  }
+}
