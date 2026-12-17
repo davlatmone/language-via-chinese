@@ -11,6 +11,118 @@
     "uz": "Xitoy tili orqali koreys tili",
     "tg": "Кореягӣ тавассути чинӣ"
   },
+  "blocks": [
+    {
+      "number": 0,
+      "title": {
+        "ru": "Хангыль и звуки",
+        "en": "Hangul and sounds",
+        "zh": "韩文字母与发音",
+        "uz": "Hangul va tovushlar",
+        "tg": "Хангул ва овозҳо"
+      },
+      "color": "#ff6b5b"
+    },
+    {
+      "number": 1,
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps",
+        "zh": "第一步",
+        "uz": "Ilk qadamlar",
+        "tg": "Қадамҳои аввал"
+      },
+      "color": "#17b3a2"
+    },
+    {
+      "number": 2,
+      "title": {
+        "ru": "Мой день",
+        "en": "My day",
+        "zh": "我的一天",
+        "uz": "Mening kunim",
+        "tg": "Рӯзи ман"
+      },
+      "color": "#4a82f7"
+    },
+    {
+      "number": 3,
+      "title": {
+        "ru": "Встречи и умения",
+        "en": "Meetings and skills",
+        "zh": "见面与能力",
+        "uz": "Uchrashuvlar va mahorat",
+        "tg": "Вохӯриҳо ва маҳорат"
+      },
+      "color": "#9466f7"
+    },
+    {
+      "number": 4,
+      "title": {
+        "ru": "Правила и причины",
+        "en": "Rules and reasons",
+        "zh": "规则与原因",
+        "uz": "Qoidalar va sabablar",
+        "tg": "Қоидаҳо ва сабабҳо"
+      },
+      "color": "#f2559a"
+    },
+    {
+      "number": 5,
+      "title": {
+        "ru": "Вежливость и праздники",
+        "en": "Politeness and holidays",
+        "zh": "礼貌与节日",
+        "uz": "Odob va bayramlar",
+        "tg": "Одоб ва идҳо"
+      },
+      "color": "#ff8a3d"
+    },
+    {
+      "number": 6,
+      "title": {
+        "ru": "Путешествия и опыт",
+        "en": "Travel and experience",
+        "zh": "旅行与经历",
+        "uz": "Sayohat va tajriba",
+        "tg": "Сафар ва таҷриба"
+      },
+      "color": "#1aa6c9"
+    },
+    {
+      "number": 7,
+      "title": {
+        "ru": "Каждый день",
+        "en": "Every day",
+        "zh": "每一天",
+        "uz": "Har kuni",
+        "tg": "Ҳар рӯз"
+      },
+      "color": "#3fae5a"
+    },
+    {
+      "number": 8,
+      "title": {
+        "ru": "Мнения и мечты",
+        "en": "Opinions and dreams",
+        "zh": "观点与梦想",
+        "uz": "Fikrlar va orzular",
+        "tg": "Андешаҳо ва орзуҳо"
+      },
+      "color": "#6c63e8"
+    },
+    {
+      "number": 9,
+      "title": {
+        "ru": "Готовимся к TOPIK 1",
+        "en": "Getting ready for TOPIK 1",
+        "zh": "备考 TOPIK 1",
+        "uz": "TOPIK 1 ga tayyorgarlik",
+        "tg": "Омодагӣ ба TOPIK 1"
+      },
+      "color": "#e0457b"
+    }
+  ],
   "topics": [
     {
       "number": 0.1,
@@ -92,11 +204,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 0",
-        "en": "Unit 0 review",
-        "zh": "第0单元总复习",
-        "uz": "0-blok xulosasi",
-        "tg": "Хулосаи блоки 0"
+        "ru": "Повторение и тест · блок 0",
+        "en": "Review and test · Unit 0",
+        "zh": "复习与测试 · 第0单元",
+        "uz": "Takrorlash va test · 0-blok",
+        "tg": "Такрор ва санҷиш · блоки 0"
       },
       "ko": "복습",
       "lesson": "lesson-0-6",
@@ -178,11 +290,11 @@
       "hz": "復習",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 1",
-        "en": "Unit 1 review",
-        "zh": "第一单元总复习",
-        "uz": "1-blok xulosasi",
-        "tg": "Хулосаи блоки 1"
+        "ru": "Повторение и тест · блок 1",
+        "en": "Review and test · Unit 1",
+        "zh": "复习与测试 · 第一单元",
+        "uz": "Takrorlash va test · 1-blok",
+        "tg": "Такрор ва санҷиш · блоки 1"
       },
       "ko": "복습",
       "lesson": "lesson-6",
@@ -263,11 +375,11 @@
       "hz": "復習",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 2",
-        "en": "Unit 2 review",
-        "zh": "第二单元总复习",
-        "uz": "2-blok xulosasi",
-        "tg": "Хулосаи блоки 2"
+        "ru": "Повторение и тест · блок 2",
+        "en": "Review and test · Unit 2",
+        "zh": "复习与测试 · 第二单元",
+        "uz": "Takrorlash va test · 2-blok",
+        "tg": "Такрор ва санҷиш · блоки 2"
       },
       "ko": "복습",
       "lesson": "lesson-12",
@@ -353,11 +465,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 3",
-        "en": "Unit 3 review",
-        "zh": "第三单元总复习",
-        "uz": "3-blok xulosasi",
-        "tg": "Хулосаи блоки 3"
+        "ru": "Повторение и тест · блок 3",
+        "en": "Review and test · Unit 3",
+        "zh": "复习与测试 · 第三单元",
+        "uz": "Takrorlash va test · 3-blok",
+        "tg": "Такрор ва санҷиш · блоки 3"
       },
       "ko": "복습",
       "lesson": "lesson-18",
@@ -444,11 +556,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 4",
-        "en": "Unit 4 review",
-        "zh": "第四单元总复习",
-        "uz": "4-blok xulosasi",
-        "tg": "Хулосаи блоки 4"
+        "ru": "Повторение и тест · блок 4",
+        "en": "Review and test · Unit 4",
+        "zh": "复习与测试 · 第四单元",
+        "uz": "Takrorlash va test · 4-blok",
+        "tg": "Такрор ва санҷиш · блоки 4"
       },
       "ko": "복습",
       "lesson": "lesson-24",
@@ -535,11 +647,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 5",
-        "en": "Unit 5 review",
-        "zh": "第五单元总复习",
-        "uz": "5-blok xulosasi",
-        "tg": "Хулосаи блоки 5"
+        "ru": "Повторение и тест · блок 5",
+        "en": "Review and test · Unit 5",
+        "zh": "复习与测试 · 第五单元",
+        "uz": "Takrorlash va test · 5-blok",
+        "tg": "Такрор ва санҷиш · блоки 5"
       },
       "ko": "복습",
       "lesson": "lesson-30",
@@ -626,11 +738,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 6",
-        "en": "Unit 6 review",
-        "zh": "第六单元总复习",
-        "uz": "6-blok xulosasi",
-        "tg": "Хулосаи блоки 6"
+        "ru": "Повторение и тест · блок 6",
+        "en": "Review and test · Unit 6",
+        "zh": "复习与测试 · 第六单元",
+        "uz": "Takrorlash va test · 6-blok",
+        "tg": "Такрор ва санҷиш · блоки 6"
       },
       "ko": "복습",
       "lesson": "lesson-36",
@@ -717,11 +829,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 7",
-        "en": "Unit 7 review",
-        "zh": "第七单元总复习",
-        "uz": "7-blok xulosasi",
-        "tg": "Хулосаи блоки 7"
+        "ru": "Повторение и тест · блок 7",
+        "en": "Review and test · Unit 7",
+        "zh": "复习与测试 · 第七单元",
+        "uz": "Takrorlash va test · 7-blok",
+        "tg": "Такрор ва санҷиш · блоки 7"
       },
       "ko": "복습",
       "lesson": "lesson-42",
@@ -808,11 +920,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Выжимка блока 8",
-        "en": "Unit 8 review",
-        "zh": "第八单元总复习",
-        "uz": "8-blok xulosasi",
-        "tg": "Хулосаи блоки 8"
+        "ru": "Повторение и тест · блок 8",
+        "en": "Review and test · Unit 8",
+        "zh": "复习与测试 · 第八单元",
+        "uz": "Takrorlash va test · 8-blok",
+        "tg": "Такрор ва санҷиш · блоки 8"
       },
       "ko": "복습",
       "lesson": "lesson-48",
@@ -899,11 +1011,11 @@
       "hz": "복습",
       "status": "ready",
       "title": {
-        "ru": "Итоговая выжимка и пробный TOPIK 1",
+        "ru": "Итоговое повторение и пробный TOPIK 1",
         "en": "Final review and TOPIK 1 practice test",
         "zh": "总复习和TOPIK 1模拟考试",
-        "uz": "Yakuniy xulosa va TOPIK 1 sinov testi",
-        "tg": "Хулосаи ниҳоӣ ва санҷиши озмоишии TOPIK 1"
+        "uz": "Yakuniy takrorlash va TOPIK 1 sinov testi",
+        "tg": "Такрори ниҳоӣ ва санҷиши озмоишии TOPIK 1"
       },
       "ko": "복습",
       "lesson": "lesson-54",

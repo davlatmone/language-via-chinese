@@ -6,7 +6,7 @@ export const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matc
 
 /** Карточки и списки, которые появляются по очереди при прокрутке. */
 const GROUPS = [
-  '.lessons', '.mats', '.langs', '.why', '.pr-grid', '.pr-list', '.rv-map', '.tcards', '.course-grid', '.pg-cards', '.wlist', '.flips', '.ladder', '.steps',
+  '.lessons', '.cblocks', '.mats', '.langs', '.why', '.pr-grid', '.pr-list', '.rv-map', '.tcards', '.course-grid', '.pg-cards', '.wlist', '.flips', '.ladder', '.steps',
 ];
 
 export function initReveal() {
