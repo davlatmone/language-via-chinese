@@ -367,7 +367,7 @@
     {
       "number": 19,
       "hz": "학교",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Учёба и экзамены",
         "en": "School and exams",
@@ -382,7 +382,7 @@
     {
       "number": 20,
       "hz": "규칙",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Можно и нельзя",
         "en": "Rules: allowed and not allowed",
@@ -397,7 +397,7 @@
     {
       "number": 21,
       "hz": "이유",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Причины и извинения",
         "en": "Reasons and apologies",
@@ -412,7 +412,7 @@
     {
       "number": 22,
       "hz": "직장",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Работа и подработка",
         "en": "Work and part-time jobs",
@@ -427,7 +427,7 @@
     {
       "number": 23,
       "hz": "은행",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Банк, почта, услуги",
         "en": "Bank, post office, services",
@@ -442,7 +442,7 @@
     {
       "number": 24,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Выжимка блока 4",
         "en": "Unit 4 review",

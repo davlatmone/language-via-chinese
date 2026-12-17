@@ -1,0 +1,1375 @@
+{
+  "id": "lesson-20",
+  "slug": "lesson-20",
+  "number": 20,
+  "status": "ready",
+  "track": "learn",
+  "hz": "규칙",
+  "title": {
+    "ru": "Урок 20. Можно и нельзя",
+    "en": "Lesson 20. Rules: allowed and not allowed",
+    "zh": "第20课 · 可以和不可以",
+    "uz": "20-dars. Mumkin va mumkin emas",
+    "tg": "Дарси 20. Мумкин ва мумкин нест"
+  },
+  "subtitle": {
+    "ru": "Спросить разрешения, сказать «можно», «нельзя» и «не обязательно», понять таблички в музее и метро. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Ask for permission, say “you may”, “you mustn’t” and “you don’t have to”, and understand signs in museums and the metro. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "征求同意，说“可以”“不可以”“不用”，看懂博物馆和地铁里的告示。20个单词、4个语法、课文和对话。",
+    "uz": "Ruxsat soʻrash, «mumkin», «mumkin emas», «shart emas» deyish, belgilarni tushunish. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Иҷозат пурсидан, «мумкин», «мумкин нест», «ҳатмӣ нест» гуфтан, фаҳмидани лавҳаҳо. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 19",
+      "en": "Review of lesson 19",
+      "zh": "复习第19课",
+      "uz": "19-darsni takrorlash",
+      "tg": "Такрори дарси 19"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어도 돼요, -(으)면 안 돼요, -지 않아요, 안 -아/어도 돼요",
+      "en": "Grammar: -아/어도 돼요, -(으)면 안 돼요, -지 않아요, 안 -아/어도 돼요",
+      "zh": "语法：-아/어도 돼요、-(으)면 안 돼요、-지 않아요、안 -아/어도 돼요",
+      "uz": "Grammatika: -아/어도 돼요, -(으)면 안 돼요, -지 않아요, 안 -아/어도 돼요",
+      "tg": "Грамматика: -아/어도 돼요, -(으)면 안 돼요, -지 않아요, 안 -아/어도 돼요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним урок 19: «нужно», «если», 르 и ㅂ.",
+      "en": "Recall lesson 19: “have to”, “if”, 르 and ㅂ.",
+      "zh": "复习第19课：“必须”、“如果”、르 和 ㅂ。",
+      "uz": "19-darsni eslang: «kerak», «agar», 르, ㅂ.",
+      "tg": "Дарси 19-ро ёд кунед: «лозим», «агар», 르, ㅂ."
+    },
+    "words": {
+      "ru": "20 слов для правил: музей, курить, шуметь, трогать, парковаться, «тихо», «запрещено», мусор и очередь.",
+      "en": "20 words for rules: museum, smoking, making noise, touching, parking, “quietly”, “prohibited”, rubbish and queues.",
+      "zh": "20个和规则有关的词：博物馆、抽烟、吵闹、摸、停车、“安静地”、“禁止”、垃圾和排队。",
+      "uz": "Qoidalar uchun 20 soʻz: muzey, chekish, shovqin, tegmoq, toʻxtash.",
+      "tg": "20 калима барои қоидаҳо: осорхона, кашидан, ғавғо, даст расондан."
+    },
+    "gram": {
+      "ru": "Три ответа на вопрос «а можно?»: можно, нельзя и не обязательно. И длинное отрицание -지 않아요, которое встречается в каждой табличке.",
+      "en": "Three answers to “may I?”: yes, no, and no need. Plus the long negation -지 않아요 that appears on every sign.",
+      "zh": "回答“可以吗？”的三种方式：可以、不可以、不用。还有告示里常见的长否定 -지 않아요。",
+      "uz": "«Mumkinmi?»ga uch javob va -지 않아요.",
+      "tg": "Се ҷавоб ба «мумкин?» ва -지 않아요."
+    },
+    "text": {
+      "ru": "Правила корейского метро глазами Ли Вэя. Найдите все -아/어도 돼요 и -(으)면 안 돼요.",
+      "en": "The rules of the Korean metro through Li Wei’s eyes. Find every -아/어도 돼요 and -(으)면 안 돼요.",
+      "zh": "李伟眼中的韩国地铁规则。找出所有的 -아/어도 돼요 和 -(으)면 안 돼요。",
+      "uz": "Li Vey nigohida metro qoidalari.",
+      "tg": "Қоидаҳои метро аз нигоҳи Ли Вей."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья в Национальном музее: что можно фотографировать, где можно сесть и можно ли есть. Сначала послушайте, потом выберите роль.",
+      "en": "The friends at the National Museum: what you can photograph, where you can sit and whether you can eat. Listen first, then pick a role.",
+      "zh": "两人在国立博物馆：哪里能拍照、哪里能坐、能不能吃东西。先听，再选一个角色。",
+      "uz": "Doʻstlar Milliy muzeyda: nimani suratga olish mumkin.",
+      "tg": "Дӯстон дар Осорхонаи миллӣ: чиро акс гирифтан мумкин."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Завтра нужно рано встать.»",
+        "en": "“I have to get up early tomorrow.”",
+        "zh": "“明天得早起。”",
+        "uz": "«Ertaga erta turishim kerak.»",
+        "tg": "«Фардо бояд барвақт хезам.»"
+      },
+      "options": [
+        "내일 일찍 일어나야 해요.",
+        "내일 일찍 일어나야 있어요.",
+        "내일 일찍 일어나면 해요."
+      ],
+      "answer": "내일 일찍 일어나야 해요.",
+      "why": {
+        "ru": "«нужно» → -아/어야 해요",
+        "en": "“have to” → -아/어야 해요",
+        "zh": "“得” → -아/어야 해요",
+        "uz": "→ -아야 해요",
+        "tg": "→ -아야 해요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Если будет время, позвоните.»",
+        "en": "“If you have time, call me.”",
+        "zh": "“有时间的话给我打电话。”",
+        "uz": "«Vaqtingiz boʻlsa, qoʻngʻiroq qiling.»",
+        "tg": "«Агар вақт бошад, занг занед.»"
+      },
+      "options": [
+        "시간이 있으니 전화하세요면.",
+        "시간이 있으면 전화하세요.",
+        "시간이 있면 전화하세요."
+      ],
+      "answer": "시간이 있으면 전화하세요.",
+      "why": {
+        "ru": "있 — согласная → 으면",
+        "en": "consonant → 으면",
+        "zh": "有收音 → 으면",
+        "uz": "→ 으면",
+        "tg": "→ 으면"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я не знаю.»",
+        "en": "“I don’t know.”",
+        "zh": "“我不知道。”",
+        "uz": "«Bilmayman.»",
+        "tg": "«Намедонам.»"
+      },
+      "options": [
+        "모르어요.",
+        "몰라요.",
+        "모라요."
+      ],
+      "answer": "몰라요.",
+      "why": {
+        "ru": "르: 모르 → 몰라요",
+        "en": "르: 몰라요",
+        "zh": "르：몰라요",
+        "uz": "→ 몰라요",
+        "tg": "→ 몰라요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Этот экзамен трудный.»",
+        "en": "“This exam is difficult.”",
+        "zh": "“这个考试很难。”",
+        "uz": "«Bu imtihon qiyin.»",
+        "tg": "«Ин имтиҳон душвор.»"
+      },
+      "options": [
+        "이 시험은 어려와요.",
+        "이 시험은 어렵어요.",
+        "이 시험은 어려워요."
+      ],
+      "answer": "이 시험은 어려워요.",
+      "why": {
+        "ru": "ㅂ + 어요 → 워요",
+        "en": "ㅂ → 워요",
+        "zh": "ㅂ → 워요",
+        "uz": "→ 워요",
+        "tg": "→ 워요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«повторять (пройденное)»",
+        "en": "“to review”",
+        "zh": "“复习”",
+        "uz": "«takrorlamoq»",
+        "tg": "«такрор кардан»"
+      },
+      "options": [
+        "복습하다",
+        "연습하다",
+        "설명하다"
+      ],
+      "answer": "복습하다",
+      "why": {
+        "ru": "복습 — повторение; 연습 — тренировка",
+        "en": "복습 = review; 연습 = practice",
+        "zh": "복습＝复习；연습＝练习",
+        "uz": "복습 — takrorlash",
+        "tg": "복습 — такрор"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "규칙",
+      "rom": "gyuchik",
+      "meaning": {
+        "ru": "правило",
+        "en": "rule",
+        "zh": "规则",
+        "uz": "qoida",
+        "tg": "қоида"
+      },
+      "note": {
+        "ru": "규칙을 지켜요 — соблюдаю правила",
+        "en": "규칙을 지켜요 = I follow the rules",
+        "zh": "규칙을 지켜요＝遵守规则",
+        "uz": "qoidaga rioya qilaman",
+        "tg": "қоидаро риоя мекунам"
+      }
+    },
+    {
+      "ko": "박물관",
+      "rom": "bangmulgwan",
+      "meaning": {
+        "ru": "музей",
+        "en": "museum",
+        "zh": "博物馆",
+        "uz": "muzey",
+        "tg": "осорхона"
+      },
+      "note": {
+        "ru": "국립중앙박물관 — Национальный музей Кореи",
+        "en": "국립중앙박물관 = National Museum of Korea",
+        "zh": "국립중앙박물관＝韩国国立中央博物馆",
+        "uz": "Milliy muzey",
+        "tg": "Осорхонаи миллӣ"
+      }
+    },
+    {
+      "ko": "미술관",
+      "rom": "misulgwan",
+      "meaning": {
+        "ru": "художественный музей, галерея",
+        "en": "art gallery",
+        "zh": "美术馆",
+        "uz": "sanʼat muzeyi",
+        "tg": "галереяи санъат |"
+      }
+    },
+    {
+      "ko": "담배",
+      "rom": "dambae",
+      "meaning": {
+        "ru": "сигарета, табак",
+        "en": "cigarette, tobacco",
+        "zh": "烟",
+        "uz": "sigaret",
+        "tg": "сигор"
+      },
+      "note": {
+        "ru": "담배를 피워요 — курю",
+        "en": "담배를 피워요 = I smoke",
+        "zh": "담배를 피워요＝抽烟",
+        "uz": "chekaman",
+        "tg": "мекашам"
+      }
+    },
+    {
+      "ko": "피우다",
+      "rom": "piuda",
+      "meaning": {
+        "ru": "курить",
+        "en": "to smoke",
+        "zh": "抽（烟）",
+        "uz": "chekmoq",
+        "tg": "кашидан"
+      },
+      "note": {
+        "ru": "→ 피워요",
+        "en": "→ 피워요",
+        "zh": "→ 피워요",
+        "uz": "→ 피워요",
+        "tg": "→ 피워요"
+      }
+    },
+    {
+      "ko": "떠들다",
+      "rom": "tteodeulda",
+      "meaning": {
+        "ru": "шуметь, громко болтать",
+        "en": "to make noise, chatter",
+        "zh": "吵闹，大声说话",
+        "uz": "shovqin qilmoq",
+        "tg": "ғавғо кардан"
+      },
+      "note": {
+        "ru": "→ 떠들어요; основа на ㄹ",
+        "en": "→ 떠들어요; stem in ㄹ",
+        "zh": "→ 떠들어요；ㄹ 结尾",
+        "uz": "→ 떠들어요",
+        "tg": "→ 떠들어요"
+      }
+    },
+    {
+      "ko": "들어가다",
+      "rom": "deureogada",
+      "meaning": {
+        "ru": "входить",
+        "en": "to go in, enter",
+        "zh": "进去",
+        "uz": "kirmoq",
+        "tg": "даромадан"
+      },
+      "note": {
+        "ru": "→ 들어가요",
+        "en": "→ 들어가요",
+        "zh": "→ 들어가요",
+        "uz": "→ 들어가요",
+        "tg": "→ 들어가요"
+      }
+    },
+    {
+      "ko": "나가다",
+      "rom": "nagada",
+      "meaning": {
+        "ru": "выходить",
+        "en": "to go out",
+        "zh": "出去",
+        "uz": "chiqmoq",
+        "tg": "баромадан"
+      },
+      "note": {
+        "ru": "→ 나가요",
+        "en": "→ 나가요",
+        "zh": "→ 나가요",
+        "uz": "→ 나가요",
+        "tg": "→ 나가요"
+      }
+    },
+    {
+      "ko": "앉다",
+      "rom": "anda",
+      "meaning": {
+        "ru": "садиться, сидеть",
+        "en": "to sit",
+        "zh": "坐",
+        "uz": "oʻtirmoq",
+        "tg": "нишастан"
+      },
+      "note": {
+        "ru": "→ 앉아요 [안자요]; 앉으세요 — садитесь",
+        "en": "→ 앉아요 [안자요]; 앉으세요 = please sit",
+        "zh": "→ 앉아요 [안자요]；앉으세요＝请坐",
+        "uz": "→ 앉아요",
+        "tg": "→ 앉아요"
+      }
+    },
+    {
+      "ko": "만지다",
+      "rom": "manjida",
+      "meaning": {
+        "ru": "трогать",
+        "en": "to touch",
+        "zh": "摸，碰",
+        "uz": "tegmoq",
+        "tg": "даст расондан"
+      },
+      "note": {
+        "ru": "→ 만져요",
+        "en": "→ 만져요",
+        "zh": "→ 만져요",
+        "uz": "→ 만져요",
+        "tg": "→ 만져요"
+      }
+    },
+    {
+      "ko": "주차하다",
+      "rom": "juchahada",
+      "meaning": {
+        "ru": "парковаться",
+        "en": "to park",
+        "zh": "停车",
+        "uz": "mashinani qoʻymoq",
+        "tg": "мошинро мондан"
+      },
+      "note": {
+        "ru": "→ 주차해요",
+        "en": "→ 주차해요",
+        "zh": "→ 주차해요",
+        "uz": "→ 주차해요",
+        "tg": "→ 주차해요"
+      }
+    },
+    {
+      "ko": "조용히",
+      "rom": "joyonghi",
+      "meaning": {
+        "ru": "тихо",
+        "en": "quietly",
+        "zh": "安静地",
+        "uz": "jimgina",
+        "tg": "оромона"
+      },
+      "note": {
+        "ru": "조용히 하세요! — потише, пожалуйста!",
+        "en": "조용히 하세요! = quiet, please!",
+        "zh": "조용히 하세요!＝请安静！",
+        "uz": "jim boʻling!",
+        "tg": "ором бошед!"
+      }
+    },
+    {
+      "ko": "금지",
+      "rom": "geumji",
+      "meaning": {
+        "ru": "запрет",
+        "en": "prohibition",
+        "zh": "禁止",
+        "uz": "taqiq",
+        "tg": "манъ"
+      },
+      "note": {
+        "ru": "주차 금지 — парковка запрещена; 금연 — не курить",
+        "en": "주차 금지 = no parking; 금연 = no smoking",
+        "zh": "주차 금지＝禁止停车；금연＝禁烟",
+        "uz": "toʻxtash taqiqlangan",
+        "tg": "истодан манъ"
+      }
+    },
+    {
+      "ko": "쓰레기",
+      "rom": "sseuregi",
+      "meaning": {
+        "ru": "мусор",
+        "en": "rubbish",
+        "zh": "垃圾",
+        "uz": "axlat",
+        "tg": "партов"
+      },
+      "note": {
+        "ru": "쓰레기통 — урна",
+        "en": "쓰레기통 = bin",
+        "zh": "쓰레기통＝垃圾桶",
+        "uz": "axlat qutisi",
+        "tg": "сатили партов"
+      }
+    },
+    {
+      "ko": "버리다",
+      "rom": "beorida",
+      "meaning": {
+        "ru": "выбрасывать",
+        "en": "to throw away",
+        "zh": "扔",
+        "uz": "tashlamoq",
+        "tg": "партофтан"
+      },
+      "note": {
+        "ru": "→ 버려요",
+        "en": "→ 버려요",
+        "zh": "→ 버려요",
+        "uz": "→ 버려요",
+        "tg": "→ 버려요"
+      }
+    },
+    {
+      "ko": "직원",
+      "rom": "jigwon",
+      "meaning": {
+        "ru": "сотрудник",
+        "en": "staff member",
+        "zh": "职员",
+        "uz": "xodim",
+        "tg": "корманд"
+      },
+      "note": {
+        "ru": "직원한테 물어보세요 — спросите у сотрудника",
+        "en": "직원한테 물어보세요 = ask a staff member",
+        "zh": "직원한테 물어보세요＝问一下工作人员",
+        "uz": "xodimdan soʻrang",
+        "tg": "аз корманд пурсед"
+      }
+    },
+    {
+      "ko": "되다",
+      "rom": "doeda",
+      "meaning": {
+        "ru": "становиться; годиться, «можно»",
+        "en": "to become; to be OK",
+        "zh": "成为；可以，行",
+        "uz": "boʻlmoq; mumkin",
+        "tg": "шудан; мумкин"
+      },
+      "note": {
+        "ru": "돼요 — можно, годится; 안 돼요 — нельзя",
+        "en": "돼요 = it’s OK; 안 돼요 = it’s not allowed",
+        "zh": "돼요＝可以；안 돼요＝不行",
+        "uz": "mumkin / mumkin emas",
+        "tg": "мумкин / мумкин нест"
+      }
+    },
+    {
+      "ko": "줄",
+      "rom": "jul",
+      "meaning": {
+        "ru": "очередь; линия",
+        "en": "queue, line",
+        "zh": "队，行",
+        "uz": "navbat",
+        "tg": "навбат"
+      },
+      "note": {
+        "ru": "줄을 서요 — стою в очереди",
+        "en": "줄을 서요 = I queue",
+        "zh": "줄을 서요＝排队",
+        "uz": "navbatda turaman",
+        "tg": "дар навбат меистам"
+      }
+    },
+    {
+      "ko": "서다",
+      "rom": "seoda",
+      "meaning": {
+        "ru": "стоять, вставать",
+        "en": "to stand",
+        "zh": "站",
+        "uz": "turmoq",
+        "tg": "истодан"
+      },
+      "note": {
+        "ru": "→ 서요",
+        "en": "→ 서요",
+        "zh": "→ 서요",
+        "uz": "→ 서요",
+        "tg": "→ 서요"
+      }
+    },
+    {
+      "ko": "입장",
+      "rom": "ipjang",
+      "meaning": {
+        "ru": "вход (для посетителей)",
+        "en": "admission, entry",
+        "zh": "入场",
+        "uz": "kirish (tashrif)",
+        "tg": "даромад (барои меҳмонон)"
+      },
+      "note": {
+        "ru": "입장료 — плата за вход; 무료 입장 — вход бесплатный",
+        "en": "입장료 = admission fee; 무료 입장 = free entry",
+        "zh": "입장료＝门票费；무료 입장＝免费入场",
+        "uz": "kirish narxi",
+        "tg": "нархи даромад"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어도 돼요 — «можно»",
+          "en": "1. -아/어도 돼요 — “you may”",
+          "zh": "1. -아/어도 돼요 —— “可以”",
+          "uz": "1. -아/어도 돼요 — «mumkin»",
+          "tg": "1. -아/어도 돼요 — «мумкин»"
+        },
+        "body": {
+          "ru": "Та же форма, что для -아요/-어요, но вместо 요 — 도 돼요: 앉다 → 앉아도 돼요 — можно сесть; 먹다 → 먹어도 돼요; 사진을 찍다 → 찍어도 돼요. Спросить разрешения — та же фраза с вопросом: 여기 앉아도 돼요? — можно здесь сесть? Ответ: 네, 앉아도 돼요 / 네, 괜찮아요. Вместо 돼요 можно сказать 괜찮아요: 찍어도 괜찮아요.",
+          "en": "Same form as for -아요/-어요, but 도 돼요 instead of 요: 앉다 → 앉아도 돼요 = you may sit; 먹다 → 먹어도 돼요; 사진을 찍다 → 찍어도 돼요. To ask for permission, just make it a question: 여기 앉아도 돼요? = may I sit here? Answer: 네, 앉아도 돼요 / 네, 괜찮아요. 괜찮아요 can replace 돼요: 찍어도 괜찮아요.",
+          "zh": "用和 -아요/-어요 一样的形式，把 요 换成 도 돼요：앉다 → 앉아도 돼요＝可以坐；먹다 → 먹어도 돼요；사진을 찍다 → 찍어도 돼요。征求同意就用疑问语气：여기 앉아도 돼요?＝可以坐这儿吗？回答：네, 앉아도 돼요／네, 괜찮아요。돼요 也可以换成 괜찮아요：찍어도 괜찮아요。",
+          "uz": "-아요/-어요 shakli + 도 돼요: 앉아도 돼요, 찍어도 돼요. Savol: 여기 앉아도 돼요?",
+          "tg": "Шакли -아요/-어요 + 도 돼요: 앉아도 돼요, 찍어도 돼요. Савол: 여기 앉아도 돼요?"
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)면 안 돼요 — «нельзя»",
+          "en": "2. -(으)면 안 돼요 — “you mustn’t”",
+          "zh": "2. -(으)면 안 돼요 —— “不可以”",
+          "uz": "2. -(으)면 안 돼요 — «mumkin emas»",
+          "tg": "2. -(으)면 안 돼요 — «мумкин нест»"
+        },
+        "body": {
+          "ru": "Дословно «если сделаете — не годится». Берём -(으)면 из урока 19 и добавляем 안 돼요: 피우다 → 피우면 안 돼요 — курить нельзя; 만지다 → 만지면 안 돼요 — трогать нельзя; 먹다 → 먹으면 안 돼요. Короткий ответ на «можно?» — 아니요, 안 돼요. Сравните: -지 마세요 (урок 10) — просьба «не делайте», -(으)면 안 돼요 — правило «нельзя».",
+          "en": "Literally “if you do it, it’s not OK”. Take -(으)면 from lesson 19 and add 안 돼요: 피우다 → 피우면 안 돼요 = no smoking; 만지다 → 만지면 안 돼요 = don’t touch; 먹다 → 먹으면 안 돼요. The short answer to “may I?” is 아니요, 안 돼요. Compare: -지 마세요 (lesson 10) is a request “please don’t”, -(으)면 안 돼요 states a rule.",
+          "zh": "字面意思是“如果做的话，就不行”。用第19课的 -(으)면 加 안 돼요：피우다 → 피우면 안 돼요＝不能抽烟；만지다 → 만지면 안 돼요＝不能摸；먹다 → 먹으면 안 돼요。“可以吗？”的简短否定回答是 아니요, 안 돼요。比较：-지 마세요（第10课）是请求“请别……”，-(으)면 안 돼요 是规定“不可以”。",
+          "uz": "«Qilsangiz — boʻlmaydi»: 피우면 안 돼요, 만지면 안 돼요. Qisqa javob: 아니요, 안 돼요.",
+          "tg": "«Агар кунед — намешавад»: 피우면 안 돼요, 만지면 안 돼요. Ҷавоби кӯтоҳ: 아니요, 안 돼요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -지 않아요 — длинное «не»",
+          "en": "3. -지 않아요 — the long “not”",
+          "zh": "3. -지 않아요 —— 长形否定“不”",
+          "uz": "3. -지 않아요 — uzun inkor",
+          "tg": "3. -지 않아요 — инкори дароз"
+        },
+        "body": {
+          "ru": "Кроме 안 перед глаголом (урок 7) есть длинная форма: основа + 지 않아요. 가다 → 가지 않아요 = 안 가요; 비싸다 → 비싸지 않아요 = 안 비싸요. Смысл тот же, но длинная форма звучит спокойнее и вежливее, её любят в письме, объявлениях и с длинными глаголами: 공부하지 않아요 (а не 안 공부해요). В прошедшем: 가지 않았어요.",
+          "en": "Besides 안 before the verb (lesson 7) there is a long form: stem + 지 않아요. 가다 → 가지 않아요 = 안 가요; 비싸다 → 비싸지 않아요 = 안 비싸요. The meaning is the same, but the long form sounds calmer and more polite; it’s common in writing, notices and with longer verbs: 공부하지 않아요 (rather than 안 공부해요). Past: 가지 않았어요.",
+          "zh": "除了放在动词前的 안（第7课），还有长形否定：词干 + 지 않아요。가다 → 가지 않아요＝안 가요；비싸다 → 비싸지 않아요＝안 비싸요。意思一样，但长形更平和、更礼貌，常用于书面、告示和较长的动词：공부하지 않아요（而不是 안 공부해요）。过去时：가지 않았어요。",
+          "uz": "Asos + 지 않아요 = 안: 가지 않아요 = 안 가요. Yozma va rasmiy uslubda koʻp.",
+          "tg": "Асос + 지 않아요 = 안: 가지 않아요 = 안 가요. Дар навиштан ва услуби расмӣ зиёд."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 안 -아/어도 돼요 — «не обязательно»",
+          "en": "4. 안 -아/어도 돼요 — “you don’t have to”",
+          "zh": "4. 안 -아/어도 돼요 —— “不用，不必”",
+          "uz": "4. 안 -아/어도 돼요 — «shart emas»",
+          "tg": "4. 안 -아/어도 돼요 — «ҳатмӣ нест»"
+        },
+        "body": {
+          "ru": "Если отрицание поставить внутрь «можно», выйдет «можно не делать», то есть «не обязательно»: 안 가도 돼요 — можно не ходить; 신발을 벗지 않아도 돼요 — обувь можно не снимать. Это мягкий ответ на «нужно?» (урок 19): 줄을 서야 해요? — 아니요, 안 서도 돼요. Не путайте с «нельзя»: 가면 안 돼요 — идти нельзя.",
+          "en": "Put the negation inside “may” and you get “may not do”, i.e. “don’t have to”: 안 가도 돼요 = you don’t have to go; 신발을 벗지 않아도 돼요 = you needn’t take off your shoes. It’s the gentle answer to “do I have to?” (lesson 19): 줄을 서야 해요? — 아니요, 안 서도 돼요. Don’t confuse it with “mustn’t”: 가면 안 돼요 = you mustn’t go.",
+          "zh": "把否定放进“可以”里，就成了“可以不做”，即“不必”：안 가도 돼요＝不用去；신발을 벗지 않아도 돼요＝不用脱鞋。这是回答“必须吗？”（第19课）的委婉说法：줄을 서야 해요? —— 아니요, 안 서도 돼요。别和“不可以”混淆：가면 안 돼요＝不能去。",
+          "uz": "Inkor + 도 돼요 = shart emas: 안 가도 돼요. 가면 안 돼요 bilan adashtirmang.",
+          "tg": "Инкор + 도 돼요 = ҳатмӣ нест: 안 가도 돼요. Бо 가면 안 돼요 омехта накунед."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-아/어도 돼요",
+          "examples": "앉아도 돼요 · 먹어도 돼요 · 들어가도 돼요",
+          "label": {
+            "ru": "можно",
+            "en": "may",
+            "zh": "可以",
+            "uz": "mumkin",
+            "tg": "мумкин"
+          }
+        },
+        {
+          "form": "V-아/어도 돼요?",
+          "examples": "사진을 찍어도 돼요? · 창문을 열어도 돼요?",
+          "label": {
+            "ru": "можно? (вопрос)",
+            "en": "may I?",
+            "zh": "可以吗？",
+            "uz": "mumkinmi?",
+            "tg": "мумкин?"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-면 안 돼요",
+          "examples": "피우면 안 돼요 · 떠들면 안 돼요",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel or ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹ dan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "V-으면 안 돼요",
+          "examples": "먹으면 안 돼요 · 앉으면 안 돼요",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "A/V-지 않아요",
+          "examples": "가지 않아요 · 비싸지 않아요 · 공부하지 않아요",
+          "label": {
+            "ru": "длинное «не»",
+            "en": "long “not”",
+            "zh": "长形否定",
+            "uz": "uzun inkor",
+            "tg": "инкори дароз"
+          }
+        },
+        {
+          "form": "A/V-지 않았어요",
+          "examples": "오지 않았어요 · 먹지 않았어요",
+          "label": {
+            "ru": "прошедшее",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "안 V-아/어도 돼요",
+          "examples": "안 가도 돼요 · 안 와도 돼요",
+          "label": {
+            "ru": "не обязательно",
+            "en": "don’t have to",
+            "zh": "不必",
+            "uz": "shart emas",
+            "tg": "ҳатмӣ нест"
+          }
+        },
+        {
+          "form": "V-지 않아도 돼요",
+          "examples": "벗지 않아도 돼요 · 사지 않아도 돼요",
+          "label": {
+            "ru": "то же, длинно",
+            "en": "same, long form",
+            "zh": "长形",
+            "uz": "uzun shakl",
+            "tg": "шакли дароз"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "여기서 사진을 찍어도 돼요?",
+        "rom": "Yeogiseo sajineul jjigeodo dwaeyo?",
+        "tr": {
+          "ru": "Здесь можно фотографировать?",
+          "en": "May I take photos here?",
+          "zh": "这里可以拍照吗？",
+          "uz": "Bu yerda suratga olish mumkinmi?",
+          "tg": "Дар ин ҷо акс гирифтан мумкин?"
+        }
+      },
+      {
+        "ko": "박물관 안에서 음식을 먹으면 안 돼요.",
+        "rom": "Bangmulgwan aneseo eumsigeul meogeumyeon an dwaeyo.",
+        "tr": {
+          "ru": "В музее есть нельзя.",
+          "en": "You mustn’t eat inside the museum.",
+          "zh": "博物馆里不能吃东西。",
+          "uz": "Muzey ichida ovqat yeyish mumkin emas.",
+          "tg": "Дар дохили осорхона хӯрок хӯрдан мумкин нест."
+        }
+      },
+      {
+        "ko": "지하철에서는 떠들면 안 돼요. 조용히 하세요.",
+        "rom": "Jihacheoreseoneun tteodeulmyeon an dwaeyo. Joyonghi haseyo.",
+        "tr": {
+          "ru": "В метро нельзя шуметь. Ведите себя тихо.",
+          "en": "You mustn’t make noise on the metro. Please be quiet.",
+          "zh": "地铁里不能大声喧哗。请安静。",
+          "uz": "Metroda shovqin qilish mumkin emas.",
+          "tg": "Дар метро ғавғо кардан мумкин нест."
+        }
+      },
+      {
+        "ko": "이 가방은 비싸지 않아요.",
+        "rom": "I gabangeun bissaji anayo.",
+        "tr": {
+          "ru": "Эта сумка недорогая.",
+          "en": "This bag isn’t expensive.",
+          "zh": "这个包不贵。",
+          "uz": "Bu sumka qimmat emas.",
+          "tg": "Ин сумка гарон нест."
+        }
+      },
+      {
+        "ko": "오늘은 입장료를 내지 않아도 돼요. 무료예요.",
+        "rom": "Oneureun ipjangryoreul naeji anado dwaeyo. Muryoyeyo.",
+        "tr": {
+          "ru": "Сегодня за вход можно не платить. Бесплатно.",
+          "en": "You don’t have to pay for entry today. It’s free.",
+          "zh": "今天不用买门票，免费。",
+          "uz": "Bugun kirish uchun toʻlash shart emas. Bepul.",
+          "tg": "Имрӯз барои даромад пул додан ҳатмӣ нест. Ройгон."
+        },
+        "note": {
+          "ru": "내다 — платить; 무료 — бесплатно",
+          "en": "내다 = to pay; 무료 = free",
+          "zh": "내다＝付；무료＝免费",
+          "uz": "toʻlamoq; bepul",
+          "tg": "пардохтан; ройгон"
+        }
+      },
+      {
+        "ko": "여기에 주차하면 안 돼요. 주차 금지예요.",
+        "rom": "Yeogie juchahamyeon an dwaeyo. Jucha geumjiyeyo.",
+        "tr": {
+          "ru": "Здесь парковаться нельзя. Парковка запрещена.",
+          "en": "You can’t park here. It’s a no-parking zone.",
+          "zh": "这里不能停车，禁止停车。",
+          "uz": "Bu yerda toʻxtash mumkin emas.",
+          "tg": "Дар ин ҷо истодан мумкин нест."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "더워요. 창문을 __?",
+        "options": [
+          "열면 안 돼요",
+          "열어도 돼요"
+        ],
+        "answer": "열어도 돼요",
+        "why": {
+          "ru": "спрашиваем разрешения → -아/어도 돼요?",
+          "en": "asking for permission → -아/어도 돼요?",
+          "zh": "征求同意 → -아/어도 돼요?",
+          "uz": "ruxsat → 도 돼요",
+          "tg": "иҷозат → 도 돼요"
+        }
+      },
+      {
+        "question": "네, 여기 __ 돼요.",
+        "options": [
+          "앉아야",
+          "앉아도"
+        ],
+        "answer": "앉아도",
+        "why": {
+          "ru": "«можно» → -아/어도 돼요",
+          "en": "“may” → -아/어도 돼요",
+          "zh": "“可以” → -아/어도 돼요",
+          "uz": "→ 앉아도",
+          "tg": "→ 앉아도"
+        }
+      },
+      {
+        "question": "병원에서 담배를 __ 안 돼요.",
+        "options": [
+          "피우면",
+          "피워도"
+        ],
+        "answer": "피우면",
+        "why": {
+          "ru": "«нельзя» → -(으)면 안 돼요",
+          "en": "“mustn’t” → -(으)면 안 돼요",
+          "zh": "“不可以” → -(으)면 안 돼요",
+          "uz": "→ 피우면",
+          "tg": "→ 피우면"
+        }
+      },
+      {
+        "question": "그림을 __ 안 돼요.",
+        "options": [
+          "만지면",
+          "만지으면"
+        ],
+        "answer": "만지면",
+        "why": {
+          "ru": "만지 — гласная → 면",
+          "en": "vowel → 면",
+          "zh": "元音 → 면",
+          "uz": "→ 면",
+          "tg": "→ 면"
+        }
+      },
+      {
+        "question": "저는 고기를 먹__.",
+        "options": [
+          "지 안아요",
+          "지 않아요"
+        ],
+        "answer": "지 않아요",
+        "why": {
+          "ru": "длинное «не» пишется 않아요",
+          "en": "the long “not” is spelled 않아요",
+          "zh": "长形否定写作 않아요",
+          "uz": "않아요",
+          "tg": "않아요"
+        }
+      },
+      {
+        "question": "내일은 회사에 안 가__. 휴일이에요.",
+        "options": [
+          "면 안 돼요",
+          "도 돼요"
+        ],
+        "answer": "도 돼요",
+        "why": {
+          "ru": "выходной → «не обязательно»",
+          "en": "a day off → “don’t have to”",
+          "zh": "休息日 → “不用去”",
+          "uz": "dam olish → shart emas",
+          "tg": "рӯзи истироҳат → ҳатмӣ нест"
+        }
+      },
+      {
+        "question": "줄을 서야 해요? — 아니요, 안 __.",
+        "options": [
+          "서면 안 돼요",
+          "서도 돼요"
+        ],
+        "answer": "서도 돼요",
+        "why": {
+          "ru": "ответ «не нужно» → 안 -아/어도 돼요",
+          "en": "“no need” → 안 -아/어도 돼요",
+          "zh": "“不用” → 안 -아/어도 돼요",
+          "uz": "shart emas",
+          "tg": "ҳатмӣ нест"
+        }
+      },
+      {
+        "question": "쓰레기는 여기에 __ 안 돼요. 쓰레기통에 버리세요.",
+        "options": [
+          "버리면",
+          "버려도"
+        ],
+        "answer": "버리면",
+        "why": {
+          "ru": "правило «нельзя» → -(으)면 안 돼요",
+          "en": "a rule → -(으)면 안 돼요",
+          "zh": "规定 → -(으)면 안 돼요",
+          "uz": "qoida → 면 안 돼요",
+          "tg": "қоида → 면 안 돼요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "한국 지하철은 깨끗하고 편해요. 하지만 규칙이 많아요.",
+      "rom": "Hanguk jihacheoreun kkaekkeuthago pyeonhaeyo. Hajiman gyuchigi manayo.",
+      "tr": {
+        "ru": "Корейское метро чистое и удобное. Но правил много.",
+        "en": "The Korean metro is clean and convenient. But there are lots of rules.",
+        "zh": "韩国地铁又干净又方便，但是规则很多。",
+        "uz": "Koreya metrosi toza va qulay. Lekin qoidalar koʻp.",
+        "tg": "Метрои Корея тоза ва бароҳат. Аммо қоидаҳо зиёданд."
+      }
+    },
+    {
+      "ko": "지하철 안에서 음식을 먹으면 안 돼요. 물은 마셔도 돼요.",
+      "rom": "Jihacheol aneseo eumsigeul meogeumyeon an dwaeyo. Mureun masyeodo dwaeyo.",
+      "tr": {
+        "ru": "В вагоне нельзя есть. Воду пить можно.",
+        "en": "You mustn’t eat on the train. Drinking water is OK.",
+        "zh": "地铁里不能吃东西，可以喝水。",
+        "uz": "Vagonda ovqat yeyish mumkin emas. Suv ichsa boʻladi.",
+        "tg": "Дар вагон хӯрок хӯрдан мумкин нест. Об нӯшидан мумкин."
+      }
+    },
+    {
+      "ko": "큰 소리로 전화하면 안 돼요. 다들 조용히 휴대폰을 봐요.",
+      "rom": "Keun soriro jeonhwahamyeon an dwaeyo. Dadeul joyonghi hyudaeponeul bwayo.",
+      "tr": {
+        "ru": "Громко говорить по телефону нельзя. Все тихо смотрят в телефоны.",
+        "en": "You mustn’t talk loudly on the phone. Everyone quietly looks at their phones.",
+        "zh": "不能大声打电话，大家都安静地看手机。",
+        "uz": "Baland ovozda gaplashish mumkin emas. Hamma jimgina telefonga qaraydi.",
+        "tg": "Бо овози баланд гап задан мумкин нест. Ҳама оромона ба телефон менигаранд."
+      },
+      "note": {
+        "ru": "큰 소리로 — громко",
+        "en": "큰 소리로 = loudly",
+        "zh": "큰 소리로＝大声地",
+        "uz": "baland ovozda",
+        "tg": "бо овози баланд"
+      }
+    },
+    {
+      "ko": "분홍색 자리는 임산부 자리예요. 저는 앉지 않아요.",
+      "rom": "Bunhongsaek jarineun imsanbu jariyeyo. Jeoneun anji anayo.",
+      "tr": {
+        "ru": "Розовые места — для беременных. Я на них не сажусь.",
+        "en": "The pink seats are for pregnant women. I don’t sit there.",
+        "zh": "粉色座位是孕妇专座，我不坐。",
+        "uz": "Pushti oʻrindiqlar homilador ayollar uchun. Men oʻtirmayman.",
+        "tg": "Ҷойҳои гулобӣ барои занони ҳомила. Ман наменишинам."
+      },
+      "note": {
+        "ru": "임산부 — беременная",
+        "en": "임산부 = pregnant woman",
+        "zh": "임산부＝孕妇",
+        "uz": "homilador",
+        "tg": "ҳомила"
+      }
+    },
+    {
+      "ko": "노약자석도 있어요. 할머니, 할아버지가 오시면 자리를 비켜 드려요.",
+      "rom": "Noyakjaseokdo isseoyo. Halmeoni, harabeojiga osimyeon jarireul bikyeo deuryeoyo.",
+      "tr": {
+        "ru": "Есть и места для пожилых. Если входят бабушка или дедушка, уступаю место.",
+        "en": "There are also seats for the elderly. When an older person gets on, I give up my seat.",
+        "zh": "还有老弱席。老人上车时我会让座。",
+        "uz": "Keksalar uchun joylar ham bor. Kattalar kirsa, joy beraman.",
+        "tg": "Ҷойҳо барои пиронсолон ҳам ҳаст. Агар калонсолон дароянд, ҷой медиҳам."
+      },
+      "note": {
+        "ru": "오시면, 비켜 드려요 — вежливые формы (урок 26)",
+        "en": "오시면, 비켜 드려요 = polite forms (lesson 26)",
+        "zh": "오시면、비켜 드려요＝敬语（第26课）",
+        "uz": "hurmat shakli",
+        "tg": "шакли эҳтиромӣ"
+      }
+    },
+    {
+      "ko": "교통카드가 있으면 표를 사지 않아도 돼요.",
+      "rom": "Gyotongkadeuga isseumyeon pyoreul saji anado dwaeyo.",
+      "tr": {
+        "ru": "С транспортной картой билет можно не покупать.",
+        "en": "With a transport card you don’t have to buy a ticket.",
+        "zh": "有交通卡就不用买票。",
+        "uz": "Transport kartasi boʻlsa, chipta olish shart emas.",
+        "tg": "Агар корти нақлиёт бошад, чипта харидан ҳатмӣ нест."
+      },
+      "note": {
+        "ru": "교통카드 — транспортная карта (T-money)",
+        "en": "교통카드 = transport card (T-money)",
+        "zh": "교통카드＝交通卡（T-money）",
+        "uz": "transport kartasi",
+        "tg": "корти нақлиёт"
+      }
+    },
+    {
+      "ko": "그리고 에스컬레이터에서는 뛰면 안 돼요.",
+      "rom": "Geurigo eseukeolleiteoeseoneun ttwimyeon an dwaeyo.",
+      "tr": {
+        "ru": "И на эскалаторе бегать нельзя.",
+        "en": "And you mustn’t run on the escalator.",
+        "zh": "还有，在扶梯上不能跑。",
+        "uz": "Eskalatorda yugurish mumkin emas.",
+        "tg": "Дар эскалатор давидан мумкин нест."
+      },
+      "note": {
+        "ru": "뛰다 — бегать",
+        "en": "뛰다 = to run",
+        "zh": "뛰다＝跑",
+        "uz": "yugurmoq",
+        "tg": "давидан"
+      }
+    },
+    {
+      "ko": "처음에는 어려웠지만 이제는 저도 한국 사람처럼 지하철을 타요.",
+      "rom": "Cheoeumeneun eoryeowotjiman ijeneun jeodo Hanguk saramcheoreom jihacheoreul tayo.",
+      "tr": {
+        "ru": "Сначала было непривычно, но теперь я езжу на метро как кореец.",
+        "en": "At first it was hard, but now I ride the metro like a Korean.",
+        "zh": "一开始不习惯，现在我坐地铁也像韩国人一样了。",
+        "uz": "Avval qiyin edi, endi koreysdek metroda yuraman.",
+        "tg": "Аввал душвор буд, акнун мисли кореягӣ бо метро меравам."
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "와, 여기가 국립중앙박물관이에요. 정말 크죠?",
+        "rom": "Wa, yeogiga gukripjungangbangmulgwanieyo. Jeongmal keujyo?",
+        "tr": {
+          "ru": "Вот он, Национальный музей. Огромный, правда?",
+          "en": "Here it is, the National Museum. Huge, isn’t it?",
+          "zh": "哇，这就是国立中央博物馆。很大吧？",
+          "uz": "Mana Milliy muzey. Juda katta-a?",
+          "tg": "Ин Осорхонаи миллӣ. Хеле калон, ҳа?"
+        },
+        "note": {
+          "ru": "-죠? — «ведь правда?» (урок 28)",
+          "en": "-죠? = “isn’t it?” (lesson 28)",
+          "zh": "-죠?＝“……吧？”（第28课）",
+          "uz": "-죠? — shunday-a?",
+          "tg": "-죠? — ҳамин тавр-ку?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네! 입장료를 내야 해요?",
+        "rom": "Ne! Ipjangryoreul naeya haeyo?",
+        "tr": {
+          "ru": "Да! Нужно платить за вход?",
+          "en": "Yes! Do we have to pay to get in?",
+          "zh": "是啊！要买门票吗？",
+          "uz": "Ha! Kirish uchun toʻlash kerakmi?",
+          "tg": "Ҳа! Барои даромадан пул додан лозим?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 안 내도 돼요. 상설 전시는 무료예요.",
+        "rom": "Aniyo, an naedo dwaeyo. Sangseol jeonsineun muryoyeyo.",
+        "tr": {
+          "ru": "Нет, не нужно. Постоянная экспозиция бесплатная.",
+          "en": "No, you don’t have to. The permanent exhibition is free.",
+          "zh": "不用，常设展是免费的。",
+          "uz": "Yoʻq, shart emas. Doimiy koʻrgazma bepul.",
+          "tg": "Не, лозим нест. Намоиши доимӣ ройгон."
+        },
+        "note": {
+          "ru": "상설 전시 — постоянная экспозиция",
+          "en": "상설 전시 = permanent exhibition",
+          "zh": "상설 전시＝常设展",
+          "uz": "doimiy koʻrgazma",
+          "tg": "намоиши доимӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋네요. 안에서 사진을 찍어도 돼요?",
+        "rom": "Jonneyo. Aneseo sajineul jjigeodo dwaeyo?",
+        "tr": {
+          "ru": "Здорово. А внутри можно фотографировать?",
+          "en": "Nice. May I take photos inside?",
+          "zh": "太好了。里面可以拍照吗？",
+          "uz": "Zoʻr. Ichkarida suratga olsa boʻladimi?",
+          "tg": "Олӣ. Дар дохил акс гирифтан мумкин?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 찍어도 돼요. 하지만 플래시를 쓰면 안 돼요.",
+        "rom": "Ne, jjigeodo dwaeyo. Hajiman peullaesireul sseumyeon an dwaeyo.",
+        "tr": {
+          "ru": "Да, можно. Но вспышкой пользоваться нельзя.",
+          "en": "Yes, you can. But you mustn’t use the flash.",
+          "zh": "可以拍。但是不能用闪光灯。",
+          "uz": "Ha, mumkin. Lekin chirogʻdan foydalanish mumkin emas.",
+          "tg": "Ҳа, мумкин. Аммо аз флеш истифода бурдан мумкин нест."
+        },
+        "note": {
+          "ru": "플래시 — вспышка",
+          "en": "플래시 = flash",
+          "zh": "플래시＝闪光灯",
+          "uz": "chiroq",
+          "tg": "флеш"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "이 그릇 정말 예쁘네요. 좀 만져 봐도 돼요?",
+        "rom": "I geureut jeongmal yeppeuneyo. Jom manjyeo bwado dwaeyo?",
+        "tr": {
+          "ru": "Какая красивая чаша. Можно потрогать?",
+          "en": "What a beautiful bowl. May I touch it?",
+          "zh": "这个碗真漂亮。可以摸一下吗？",
+          "uz": "Bu idish juda chiroyli. Tegib koʻrsam boʻladimi?",
+          "tg": "Ин коса хеле зебо. Даст расонда бинам мумкин?"
+        },
+        "note": {
+          "ru": "그릇 — посуда, чаша",
+          "en": "그릇 = bowl",
+          "zh": "그릇＝碗",
+          "uz": "idish",
+          "tg": "коса"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 만지면 안 돼요! 천 년 전 그릇이에요.",
+        "rom": "A, manjimyeon an dwaeyo! Cheon nyeon jeon geureusieyo.",
+        "tr": {
+          "ru": "Ой, трогать нельзя! Этой чаше тысяча лет.",
+          "en": "Oh, you mustn’t touch it! It’s a thousand years old.",
+          "zh": "啊，不能摸！这是一千年前的碗。",
+          "uz": "Yoʻq, tegish mumkin emas! Ming yillik idish.",
+          "tg": "Не, даст расондан мумкин нест! Косаи ҳазорсола."
+        },
+        "note": {
+          "ru": "천 년 전 — тысячу лет назад",
+          "en": "천 년 전 = a thousand years ago",
+          "zh": "천 년 전＝一千年前",
+          "uz": "ming yil oldin",
+          "tg": "ҳазор сол пеш"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "죄송해요! 다리가 좀 아파요. 저기 앉아도 돼요?",
+        "rom": "Joesonghaeyo! Dariga jom apayo. Jeogi anjado dwaeyo?",
+        "tr": {
+          "ru": "Простите! Ноги устали. Можно там присесть?",
+          "en": "Sorry! My legs are a bit tired. May I sit over there?",
+          "zh": "对不起！腿有点酸。可以坐那儿吗？",
+          "uz": "Kechirasiz! Oyogʻim charchadi. U yerda oʻtirsam boʻladimi?",
+          "tg": "Бубахшед! Пойҳоям каме дард мекунанд. Он ҷо нишастан мумкин?"
+        },
+        "note": {
+          "ru": "다리 — нога",
+          "en": "다리 = leg",
+          "zh": "다리＝腿",
+          "uz": "oyoq",
+          "tg": "пой"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 의자에는 앉아도 돼요. 커피도 마실까요?",
+        "rom": "Ne, uijaeneun anjado dwaeyo. Keopido masilkkayo?",
+        "tr": {
+          "ru": "Да, на скамейки садиться можно. Может, и кофе выпьем?",
+          "en": "Yes, you can sit on the benches. Shall we have a coffee too?",
+          "zh": "可以，椅子可以坐。要不要也喝杯咖啡？",
+          "uz": "Ha, oʻrindiqqa oʻtirsa boʻladi. Qahva ham ichamizmi?",
+          "tg": "Ҳа, ба курсӣ нишастан мумкин. Қаҳва ҳам нӯшем?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "박물관 안에서 마셔도 돼요?",
+        "rom": "Bangmulgwan aneseo masyeodo dwaeyo?",
+        "tr": {
+          "ru": "А в музее можно пить?",
+          "en": "Can we drink inside the museum?",
+          "zh": "博物馆里可以喝吗？",
+          "uz": "Muzey ichida ichsa boʻladimi?",
+          "tg": "Дар осорхона нӯшидан мумкин?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "전시실에서는 안 돼요. 일 층 카페에서 마시면 돼요.",
+        "rom": "Jeonsisireseoneun an dwaeyo. Il cheung kapeeseo masimyeon dwaeyo.",
+        "tr": {
+          "ru": "В залах нельзя. Выпьем в кафе на первом этаже.",
+          "en": "Not in the galleries. We can drink it in the café on the ground floor.",
+          "zh": "展厅里不行。在一楼咖啡厅喝就行。",
+          "uz": "Zallarda mumkin emas. Birinchi qavatdagi kafeda ichamiz.",
+          "tg": "Дар толорҳо мумкин нест. Дар қаҳвахонаи ошёнаи якум менӯшем."
+        },
+        "note": {
+          "ru": "-(으)면 돼요 — «достаточно, можно просто…» (урок 34)",
+          "en": "-(으)면 돼요 = “you can just…” (lesson 34)",
+          "zh": "-(으)면 돼요＝“……就行”（第34课）",
+          "uz": "…sa boʻladi",
+          "tg": "…кифоя"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "노약자석",
+    "fact": {
+      "ru": "В корейском метро есть 노약자석 — места для пожилых, беременных и людей с детьми — и розовые 임산부 배려석 для беременных. Молодые люди обычно не садятся на них, даже когда вагон пустой. А ещё в метро почти не едят: запах еды в тесном вагоне считается невежливым по отношению к другим.",
+      "en": "The Korean metro has 노약자석 — seats for the elderly, pregnant women and people with children — and pink 임산부 배려석 for pregnant women. Young people usually don’t sit there even when the carriage is empty. People also hardly ever eat on the metro: food smells in a crowded carriage are considered rude.",
+      "zh": "韩国地铁里有 노약자석——给老人、孕妇和带孩子的人的座位，还有粉色的 임산부 배려석（孕妇专座）。年轻人即使车厢很空一般也不坐。地铁里也几乎没人吃东西，因为在拥挤的车厢里有食物的味道被认为不礼貌。",
+      "uz": "Koreya metrosida keksalar uchun 노약자석 va homiladorlar uchun pushti oʻrindiqlar bor. Yoshlar ularga oʻtirmaydi.",
+      "tg": "Дар метрои Корея ҷойҳои 노약자석 барои пиронсолон ва ҷойҳои гулобӣ барои ҳомиладорон ҳаст. Ҷавонон дар онҳо наменишинанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о правилах в вашем городе или доме. Шаблоны: {place}에서 {action}아/어도 돼요 — 공원에서 자전거를 타도 돼요, в парке можно кататься на велосипеде; {place}에서 {action}(으)면 안 돼요 — 도서관에서 떠들면 안 돼요; {action}지 않아도 돼요 — 표를 사지 않아도 돼요.",
+      "en": "Talk about the rules in your town or home. Patterns: {place}에서 {action}아/어도 돼요 — 공원에서 자전거를 타도 돼요, you can ride a bike in the park; {place}에서 {action}(으)면 안 돼요 — 도서관에서 떠들면 안 돼요; {action}지 않아도 돼요 — 표를 사지 않아도 돼요.",
+      "zh": "谈谈你的城市或家里的规矩。句型：{place}에서 {action}아/어도 돼요 —— 공원에서 자전거를 타도 돼요，公园里可以骑自行车；{place}에서 {action}(으)면 안 돼요 —— 도서관에서 떠들면 안 돼요；{action}지 않아도 돼요 —— 표를 사지 않아도 돼요。",
+      "uz": "Qoidalar haqida: {place}에서 {action}아/어도 돼요; {action}(으)면 안 돼요; {action}지 않아도 돼요.",
+      "tg": "Дар бораи қоидаҳо: {place}에서 {action}아/어도 돼요; {action}(으)면 안 돼요; {action}지 않아도 돼요."
+    },
+    "summary": [
+      {
+        "ru": "«Можно?»: -아/어도 돼요(?)",
+        "en": "“May I?”: -아/어도 돼요(?)",
+        "zh": "“可以吗？”：-아/어도 돼요(?)",
+        "uz": "-아/어도 돼요",
+        "tg": "-아/어도 돼요"
+      },
+      {
+        "ru": "«Нельзя»: -(으)면 안 돼요",
+        "en": "“Mustn’t”: -(으)면 안 돼요",
+        "zh": "“不可以”：-(으)면 안 돼요",
+        "uz": "-(으)면 안 돼요",
+        "tg": "-(으)면 안 돼요"
+      },
+      {
+        "ru": "Длинное «не»: -지 않아요",
+        "en": "The long “not”: -지 않아요",
+        "zh": "长形否定：-지 않아요",
+        "uz": "-지 않아요",
+        "tg": "-지 않아요"
+      },
+      {
+        "ru": "«Не обязательно»: 안 -아/어도 돼요, -지 않아도 돼요",
+        "en": "“Don’t have to”: 안 -아/어도 돼요, -지 않아도 돼요",
+        "zh": "“不必”：안 -아/어도 돼요、-지 않아도 돼요",
+        "uz": "안 -아/어도 돼요",
+        "tg": "안 -아/어도 돼요"
+      }
+    ]
+  }
+}
