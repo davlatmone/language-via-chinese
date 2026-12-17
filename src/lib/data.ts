@@ -1,4 +1,3 @@
-import course from '../data/korean/course.json';
 import type { Localized } from './i18n';
 
 export type Block = { id: string; minutes: number; optional: boolean };
@@ -16,12 +15,14 @@ export type Lesson = {
   wrap: { prompt: Localized; summary: Localized[] };
 };
 
-const mods = import.meta.glob<{ default: Lesson }>('../data/korean/lessons/*.json', { eager: true });
-/** Черновики (status: "draft" в админке) на сайт не попадают: ни страниц, ни карточек, ни слов в словаре. */
-const published = (x: { status: string }) => x.status !== 'draft';
-export const koreanLessons: Lesson[] = Object.values(mods).map((m) => m.default).filter(published).sort((a, b) => a.number - b.number);
-export const koreanCourse = course;
-export const lessonBySlug = (slug: string) => koreanLessons.find((l) => l.slug === slug);
+/** Курсы с уроками: папка src/data/<id>/ (course.json, lessons/, reviews/). */
+export type CourseId = 'korean' | 'japanese';
+export const COURSE_IDS: CourseId[] = ['korean', 'japanese'];
+/** Код языка для lang="…" и голос озвучки */
+export const COURSE_LANG: Record<CourseId, { tag: string; voice: string }> = {
+  korean: { tag: 'ko', voice: 'ko-KR' },
+  japanese: { tag: 'ja', voice: 'ja-JP' },
+};
 
 /* Урок «Повторение и тест» блока: свои блоки, слова собираются из уроков блока */
 export type Review = {
@@ -36,18 +37,6 @@ export type Review = {
   rest: Lesson['rest'];
   words: any[]; lessons: Lesson[];
 };
-const rmods = import.meta.glob<{ default: Omit<Review, 'words' | 'lessons'> }>('../data/korean/reviews/*.json', { eager: true });
-export const koreanReviews: Review[] = Object.values(rmods).filter((m) => published(m.default)).map((m) => {
-  const r = m.default;
-  // блок = уроки с номерами меньше номера этого урока, после предыдущего «Повторения и теста»
-  const prev = Object.values(rmods).map((x) => x.default.number).filter((n) => n < r.number).sort((a, b) => b - a)[0] || 0;
-  const lessons = koreanLessons.filter((l) => l.number > prev && l.number < r.number && l.status === 'ready');
-  return { ...r, lessons, words: lessons.flatMap((l) => l.words.map((w: any) => ({ ...w, l: l.number }))) } as Review;
-}).sort((a, b) => a.number - b.number);
-export const reviewBySlug = (slug: string) => koreanReviews.find((r) => r.slug === slug);
-/** Урок или «Повторение и тест» по адресу — для карточек курса и прогресса */
-export const courseItem = (slug: string): Lesson | Review | undefined => lessonBySlug(slug) || reviewBySlug(slug);
-export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
 
 /**
  * Режим курса: via — «через китайский», learn — обычный.
@@ -55,11 +44,59 @@ export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.b
  */
 export type Mode = 'via' | 'learn';
 export const inMode = (x: { track?: string } | undefined, mode: Mode) => !!x && (mode === 'learn' || x.track !== 'learn');
-/** Темы программы курса для режима */
-export const topicsFor = (mode: Mode) => koreanCourse.topics.filter((tp: any) => mode === 'learn' || tp.track !== 'learn');
-/** Первый урок курса «через китайский» (главная, «Метод», кабинет) */
-export const firstViaLesson = koreanLessons.find((l) => l.track !== 'learn') || koreanLessons[0];
-/** Адрес курса, где есть этот урок: уроки блока 0 только в обычном курсе */
-export const baseFor = (x: { track?: string }) => (x.track === 'learn' ? 'learn' : 'via-chinese') + '/korean';
+
+const courseMods = import.meta.glob<{ default: any }>('../data/*/course.json', { eager: true });
+const lessonMods = import.meta.glob<{ default: Lesson }>('../data/*/lessons/*.json', { eager: true });
+const reviewMods = import.meta.glob<{ default: Omit<Review, 'words' | 'lessons'> }>('../data/*/reviews/*.json', { eager: true });
+/** Черновики (status: "draft" в админке) на сайт не попадают: ни страниц, ни карточек, ни слов в словаре. */
+const published = (x: { status: string }) => x.status !== 'draft';
+const of = <T>(mods: Record<string, { default: T }>, id: CourseId) =>
+  Object.entries(mods).filter(([path]) => path.startsWith(`../data/${id}/`)).map(([, m]) => m.default);
+
+function build(id: CourseId) {
+  const course = (courseMods[`../data/${id}/course.json`]?.default || { topics: [], blocks: [] }) as any;
+  const lessons: Lesson[] = of(lessonMods, id).filter(published).sort((a, b) => a.number - b.number);
+  const allReviews = of(reviewMods, id);
+  const reviews: Review[] = allReviews.filter(published).map((r) => {
+    // блок = уроки с номерами меньше номера этого урока, после предыдущего «Повторения и теста»
+    const prev = allReviews.map((x) => x.number).filter((n) => n < r.number).sort((a, b) => b - a)[0] || 0;
+    const ls = lessons.filter((l) => l.number > prev && l.number < r.number && l.status === 'ready');
+    return { ...r, lessons: ls, words: ls.flatMap((l) => l.words.map((w: any) => ({ ...w, l: l.number }))) } as Review;
+  }).sort((a, b) => a.number - b.number);
+  const lessonBySlug = (slug: string) => lessons.find((l) => l.slug === slug);
+  const reviewBySlug = (slug: string) => reviews.find((r) => r.slug === slug);
+  return {
+    id, course, lessons, reviews, lessonBySlug, reviewBySlug,
+    lang: COURSE_LANG[id],
+    /** Урок или «Повторение и тест» по адресу — для карточек курса и прогресса */
+    courseItem: (slug: string): Lesson | Review | undefined => lessonBySlug(slug) || reviewBySlug(slug),
+    /** Темы программы курса для режима */
+    topicsFor: (mode: Mode) => (course.topics || []).filter((tp: any) => mode === 'learn' || tp.track !== 'learn'),
+    /** Первый урок курса «через китайский» (главная, «Метод», кабинет) */
+    firstViaLesson: lessons.find((l) => l.track !== 'learn') || lessons[0],
+    /** Адрес курса в режиме: learn/korean, via-chinese/japanese … */
+    base: (mode: Mode) => (mode === 'via' ? 'via-chinese' : 'learn') + '/' + id,
+    /** Адрес курса, где есть этот урок: уроки блока 0 только в обычном курсе */
+    baseFor: (x: { track?: string }) => (x.track === 'learn' ? 'learn' : 'via-chinese') + '/' + id,
+    /** Есть ли у курса готовые уроки (иначе страницы курса закрыты от поиска) */
+    hasReady: lessons.some((l) => l.status === 'ready'),
+  };
+}
+export type Course = ReturnType<typeof build>;
+export const COURSES = Object.fromEntries(COURSE_IDS.map((id) => [id, build(id)])) as Record<CourseId, Course>;
+export const getCourse = (id: CourseId = 'korean') => COURSES[id];
+
+/* Корейский курс — прежние имена, чтобы страницы без выбора курса работали как раньше */
+const KO = COURSES.korean;
+export const koreanLessons = KO.lessons;
+export const koreanCourse = KO.course;
+export const koreanReviews = KO.reviews;
+export const lessonBySlug = KO.lessonBySlug;
+export const reviewBySlug = KO.reviewBySlug;
+export const courseItem = KO.courseItem;
+export const topicsFor = KO.topicsFor;
+export const firstViaLesson = KO.firstViaLesson;
+export const baseFor = KO.baseFor;
+export const totalMinutes = (l: { blocks: Block[] }, withOptional = true) => l.blocks.filter((b) => withOptional || !b.optional).reduce((s, b) => s + b.minutes, 0);
 /** «Урок 0.1. Гласные» → «Гласные»; «第1课 · 认识» → «认识»; «1-dars. Tanishuv» → «Tanishuv» */
 export const stripNum = (s: string) => String(s).replace(/^(第[\d.]+课\s*·\s*|\D*?\d+(?:\.\d+)?(?:-dars)?\.\s*)/u, '');

@@ -2,12 +2,13 @@
 // Повторение блока на одном листе A4: все слова, таблица грамматики и ключевые фразы. Печать или «Сохранить как PDF».
 import { useT, loc, href, langInfo, type Lang } from '../lib/i18n';
 import { ph } from '../lib/ph';
-import { stripNum, type Review } from '../lib/data';
+import { stripNum, getCourse, type Review, type CourseId } from '../lib/data';
 
-interface Props { lang: Lang; review: Review; mode: 'via' | 'learn' }
-const { lang, review: r, mode } = Astro.props;
+interface Props { lang: Lang; review: Review; mode: 'via' | 'learn'; course?: CourseId }
+const { lang, review: r, mode, course = 'korean' } = Astro.props;
+const C = getCourse(course);
 const via = mode === 'via';
-const base = (via ? 'via-chinese' : 'learn') + '/korean';
+const base = C.base(mode);
 const t = useT(lang);
 const A = (o: any) => loc(o, lang);
 const info = langInfo(lang);
@@ -24,7 +25,7 @@ const title = `${A(r.title)} · ${t('site')}`;
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
   <style>
     @page { size: A4; margin: 9mm; }
     * { box-sizing: border-box; }

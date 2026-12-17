@@ -6,6 +6,7 @@ import PageHead from './PageHead.astro';
 import Base from '../layouts/Base.astro';
 import Ad from './Ad.astro';
 import { useT, href, type Lang } from '../lib/i18n';
+import { getCourse, type CourseId } from '../lib/data';
 
 export type ShellStep = { id: string; title: string; minutes: number; optional?: boolean };
 export type ViewOpt = 'py' | 'rom' | 'tr' | 'hz' | 'script' | 'slow';
@@ -18,11 +19,14 @@ interface Props {
   view: ViewOpt[];
   /** адрес следующего урока: после «Завершить» кнопка ведёт туда */
   nextUrl?: string;
+  /** изучаемый язык: адрес курса, язык текста и голос озвучки */
+  course?: CourseId;
 }
-const { lang, mode, lessonId, title, subtitle, description, path, canonical, steps, view, nextUrl } = Astro.props;
+const { lang, mode, lessonId, title, subtitle, description, path, canonical, steps, view, nextUrl, course = 'korean' } = Astro.props;
+const C = getCourse(course);
 const via = mode === 'via';
 const t = useT(lang);
-const courseUrl = href(lang, (via ? 'via-chinese' : 'learn') + '/korean');
+const courseUrl = href(lang, C.base(mode));
 const minAll = steps.reduce((s, x) => s + x.minutes, 0);
 const minReq = steps.filter((x) => !x.optional).reduce((s, x) => s + x.minutes, 0);
 const hasOpt = steps.some((x) => x.optional);
@@ -32,7 +36,7 @@ const shell = { id: lessonId, steps, courseUrl, nextUrl: nextUrl || '' };
 <Base lang={lang} title={title} description={description ?? subtitle} path={path} canonical={canonical} nav="course">
   <slot name="head" slot="head" />
   <script type="application/json" id="shell-data" set:html={JSON.stringify(shell).replace(/</g, '\\u003c')} slot="head" />
-  <div id="lesson" class="hide-hz">
+  <div id="lesson" class="hide-hz" data-voice={C.lang.voice} data-course={course}>
     <PageHead tone="lesson" title={title} sub={subtitle} ariaNav={t('menu')} crumbs={[{ label: t('home'), href: href(lang) }, { label: t('nav_course'), href: courseUrl }]}>
       <Fragment slot="meta">
         <span class={'mode-pill m-' + mode}>{via ? '✨ ' + t('via_t') : t('mode_learn')}</span>

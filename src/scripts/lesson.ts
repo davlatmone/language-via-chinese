@@ -48,16 +48,20 @@ export function initLesson() {
   const toast = (m: string) => { const e = $('#toast'); if (!e) return; e.textContent = m; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 3800); };
 
   /* ---------- speech (Web Speech API, корейский голос) ---------- */
+  // язык курса для озвучки: data-voice у #lesson (ko-KR, ja-JP)
+  const VOICE = (document.getElementById('lesson')?.dataset.voice || 'ko-KR');
+  const LANGTAG = VOICE.slice(0, 2);
+  const VRE = new RegExp('^' + VOICE.slice(0, 2), 'i');
   let koVoice: SpeechSynthesisVoice | null = null, warned = false, playing = false;
   const hasTTS = 'speechSynthesis' in window;
-  const pickVoice = () => { if (!hasTTS) return; const vs = speechSynthesis.getVoices(); koVoice = vs.find((v) => /^ko[-_]?/i.test(v.lang) && /google|natural|online/i.test(v.name)) || vs.find((v) => /^ko/i.test(v.lang)) || null; };
+  const pickVoice = () => { if (!hasTTS) return; const vs = speechSynthesis.getVoices(); koVoice = vs.find((v) => VRE.test(v.lang) && /google|natural|online/i.test(v.name)) || vs.find((v) => VRE.test(v.lang)) || null; };
   if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   const stopQueue = () => { playing = false; $$('.sn.cur').forEach((e) => e.classList.remove('cur')); };
   const say = (text: string, o: { keep?: boolean; pitch?: number; end?: () => void } = {}) => {
     if (!hasTTS) { toast(t('noVoice')); return; }
     if (!o.keep) { speechSynthesis.cancel(); stopQueue(); }
     const u = new SpeechSynthesisUtterance(text.replace(/[○]/g, ''));
-    u.lang = 'ko-KR'; if (koVoice) u.voice = koVoice;
+    u.lang = VOICE; if (koVoice) u.voice = koVoice;
     u.rate = opt.slow ? 0.6 : 0.88; u.pitch = o.pitch || 1; if (o.end) u.onend = o.end;
     if (!koVoice && !warned && speechSynthesis.getVoices().length) { warned = true; toast(t('noVoice')); }
     speechSynthesis.speak(u);
@@ -93,10 +97,10 @@ export function initLesson() {
     const w = W[deck.order[deck.pos]];
     const front = deck.mode === 'hz' && w.trad ? `<div class="hz">${hzOf(w)}</div><div class="py">${w.pinyin}</div><div class="hint">${t('guess_ko')}</div>`
       : deck.mode === 'hz' ? `<div class="q">${esc(A(w.meaning))}</div>${badge(w, ' style="background:rgba(255,255,255,.18);color:#fff"')}`
-      : `<div class="koq" lang="ko">${w.ko}</div><div class="hint">${t('f_tap')}</div>`;
+      : `<div class="koq" lang="${LANGTAG}">${w.ko}</div><div class="hint">${t('f_tap')}</div>`;
     e.innerHTML = bar + `<div class="card3d"><div class="fc${deck.flip ? ' fl' : ''}" data-act="flip" role="button" tabindex="0" aria-label="${t('f_tap')}">
     <div class="face front">${front}</div>
-    <div class="face back"><div class="kob" lang="ko">${w.ko}</div><div class="rom">${w.rom}</div>${w.trad ? `<div style="font-size:30px">${hzOf(w)} <span class="py">${w.pinyin}</span></div>` : badge(w)}
+    <div class="face back"><div class="kob" lang="${LANGTAG}">${w.ko}</div><div class="rom">${w.rom}</div>${w.trad ? `<div style="font-size:30px">${hzOf(w)} <span class="py">${w.pinyin}</span></div>` : badge(w)}
     <div class="mean">${esc(A(w.meaning))}</div>${w.warning ? `<div class="warn">⚠ ${esc(A(w.warning))}</div>` : ''}</div></div></div>
     <div class="fbtns"><button class="btn sec bad" data-act="dno">${t('f_dont')}</button><button class="say" data-act="say" data-t="${w.ko}" aria-label="${w.ko}">${SPK}</button><button class="btn ok" data-act="dyes">${t('f_know')}</button></div>
     <div class="count">${deck.pos + 1} / ${deck.order.length} · ${t('f_tap')}</div>`;
@@ -144,7 +148,7 @@ export function initLesson() {
     if (build.i >= build.items.length) { e.innerHTML = `<p style="font-size:24px;font-weight:700">${t('res')}${build.score} / ${build.items.length}</p><button class="btn" data-act="bagain">${t('again')}</button>`; return; }
     const w = build.items[build.i];
     e.innerHTML = `<div class="qq">${w.trad ? `<big>${hzOf(w)}</big><span class="py">${w.pinyin}</span> · ` : ''}<b>${esc(A(w.meaning))}</b></div>
-    <input class="inp" id="binp" lang="ko" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${t('b_t')}" value="">
+    <input class="inp" id="binp" lang="${LANGTAG}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${t('b_t')}" value="">
     <div class="chips">${build.chips.map((c, i) => `<button class="sy" data-act="sy" data-i="${i}"${build.used.includes(i) ? ' disabled' : ''}>${c}</button>`).join('')}</div>
     <div class="btns" style="margin-top:4px"><button class="btn" data-act="bchk">${t('chk')}</button><button class="btn sec" data-act="bclr">${t('clr')}</button><button class="btn sec" data-act="bskip">${t('skip')}</button></div>
     <div class="fb" id="bfb"></div><div class="dots" style="margin-top:8px">${build.items.map((_, i) => `<i class="${i < build.i ? 'ok' : ''}${i === build.i ? ' cur' : ''}"></i>`).join('')}</div>`;
@@ -164,7 +168,7 @@ export function initLesson() {
     const e = $('#fill'); if (!e) return;
     e.innerHTML = `<div class="sents">${FILL.map((f, i) => {
       const a = fill.ans[i]; const [p1, p2] = f.question.split('__');
-      return `<div class="sn" style="grid-template-columns:minmax(0,1fr)">${f.hint ? `<small class="fhint">${esc(A(f.hint))}</small>` : ''}<div class="kl" lang="ko">${p1}<span style="color:${a ? (a === f.answer ? 'var(--ok)' : 'var(--bad)') : 'var(--mute)'}">${a ? f.answer : '＿＿'}</span>${p2}</div>
+      return `<div class="sn" style="grid-template-columns:minmax(0,1fr)">${f.hint ? `<small class="fhint">${esc(A(f.hint))}</small>` : ''}<div class="kl" lang="${LANGTAG}">${p1}<span style="color:${a ? (a === f.answer ? 'var(--ok)' : 'var(--bad)') : 'var(--mute)'}">${a ? f.answer : '＿＿'}</span>${p2}</div>
       <div class="chips" style="margin:4px 0">${f.options.map((o: string) => `<button class="sy" style="padding:0 14px" data-act="fans" data-i="${i}" data-v="${o}"${a ? ' disabled' : ''}>${o}</button>`).join('')}</div>
       ${a ? `<div class="fb ${a === f.answer ? 'ok' : 'bad'}" style="margin:0">${a === f.answer ? t('right') : t('wrong') + f.answer} · ${esc(A(f.why))}</div>` : ''}</div>`;
     }).join('')}</div><div class="btns"><button class="btn sec" data-act="fagain">${t('again')}</button></div>`;
