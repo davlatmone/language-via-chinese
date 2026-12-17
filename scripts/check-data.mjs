@@ -1,11 +1,18 @@
 // Проверка данных уроков: обязательные поля и переводы на ru/en/zh. Запуск: npm run check:data
 import fs from 'node:fs';
-const dir = 'src/data/korean/lessons';
+// все курсы: src/data/<курс>/course.json + lessons/ + reviews/
+const COURSES = fs.readdirSync('src/data').filter((d) => fs.existsSync(`src/data/${d}/course.json`));
+const jsonIn = (d) => (fs.existsSync(d) ? fs.readdirSync(d).filter((x) => x.endsWith('.json')) : []);
 const FULL = ['ru', 'en', 'zh'];
 let errors = 0;
 const need = (cond, msg) => { if (!cond) { errors++; console.error('✗ ' + msg); } };
 const loc = (o, where) => FULL.forEach((l) => need(o && o[l], `${where}: нет перевода ${l}`));
-for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+const managed = [];
+for (const C of COURSES) {
+const dir = `src/data/${C}/lessons`;
+const rdir = `src/data/${C}/reviews`;
+managed.push(`src/data/${C}/course.json`, ...jsonIn(dir).map((x) => `${dir}/${x}`), ...jsonIn(rdir).map((x) => `${rdir}/${x}`));
+for (const f of jsonIn(dir)) {
   const L = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8'));
   for (const k of ['id', 'slug', 'number', 'title', 'blocks', 'words']) need(L[k] !== undefined, `${f}: нет поля ${k}`);
   loc(L.title, `${f} title`);
@@ -25,8 +32,7 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
   console.log(`${f}: ${L.words.length} слов, ${(L.text || []).length} фраз текста, ${(L.dialogue?.lines || []).length} реплик`);
 }
 // «Повторение и тест» блоков
-const rdir = 'src/data/korean/reviews';
-for (const f of fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsWith('.json')) : []) {
+for (const f of jsonIn(rdir)) {
   const R = JSON.parse(fs.readFileSync(`${rdir}/${f}`, 'utf8'));
   for (const k of ['id', 'slug', 'number', 'title', 'blocks', 'grammarTable', 'text', 'dialogue', 'test', 'selfcheck']) need(R[k] !== undefined, `${f}: нет поля ${k}`);
   loc(R.title, `${f} title`);
@@ -38,13 +44,12 @@ for (const f of fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsW
   R.selfcheck.forEach((c, i) => loc(c.can, `${f} selfcheck[${i}]`));
   console.log(`${f}: тест ${R.test.length} вопросов, текст ${R.text.length}, диалог ${R.dialogue.lines.length}`);
 }
+}
 // формат файлов: ровно как сохраняет админка (JSON, отступ 2 пробела, перевод строки в конце)
-const managed = [
-  ...fs.readdirSync(dir).filter((x) => x.endsWith('.json')).map((x) => `${dir}/${x}`),
-  ...(fs.existsSync(rdir) ? fs.readdirSync(rdir).filter((x) => x.endsWith('.json')).map((x) => `${rdir}/${x}`) : []),
-  'src/data/korean/course.json', 'src/data/materials.json', 'src/data/site.json',
+managed.push(
+  'src/data/materials.json', 'src/data/site.json',
   ...fs.readdirSync('src/i18n').filter((x) => x.endsWith('.json')).map((x) => `src/i18n/${x}`),
-];
+);
 for (const p of managed) {
   const s = fs.readFileSync(p, 'utf8');
   need(s === JSON.stringify(JSON.parse(s), null, 2) + '\n', `${p}: формат не как у админки (npm run fmt:data)`);

@@ -1,0 +1,17 @@
+---
+import LessonPage from '../../../../views/LessonPage.astro';
+import ReviewPage from '../../../../views/ReviewPage.astro';
+import { LANG_CODES, type Lang } from '../../../../lib/i18n';
+import { COURSES, type Lesson, type Review } from '../../../../lib/data';
+
+const JA = COURSES.japanese;
+export function getStaticPaths() {
+  return LANG_CODES.flatMap((lang) => [
+    ...COURSES.japanese.lessons.filter((l) => l.status === 'ready').map((lesson) => ({ params: { lang, lesson: lesson.slug }, props: { lesson } })),
+    ...COURSES.japanese.reviews.filter((r) => r.status === 'ready').map((review) => ({ params: { lang, lesson: review.slug }, props: { review } })),
+  ]);
+}
+const { lesson, review } = Astro.props as { lesson?: Lesson; review?: Review };
+const lang = Astro.params.lang as Lang;
+---
+{review ? <ReviewPage lang={lang} review={review} mode="learn" course={JA.id} /> : <LessonPage lang={lang} lesson={lesson!} mode="learn" course={JA.id} />}
