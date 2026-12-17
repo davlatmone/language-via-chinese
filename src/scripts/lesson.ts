@@ -195,6 +195,85 @@ export function initLesson() {
     }).join('')}</div>`;
   };
 
+  /* ---------- буквы блока 0: показ по 2–3 → два вопроса только по показанному → «знаю / ещё нет» ---------- */
+  const LG: any[] = LES.letters || [];
+  const LI: any[] = LG.flatMap((g) => g.items);
+  const isKo = (s: string) => /[\u1100-\u11ff\u3130-\u318f\uac00-\ud7af]/.test(s);
+  const lkey = (it: any) => 'abc:' + it.ch + ':' + it.rom;
+  // вопросы группы: из данных урока или собираем сами (варианты только из уже показанных букв)
+  const autoTasks = (gi: number) => {
+    const items: any[] = LG[gi].items; const seen: any[] = LG.slice(0, gi).flatMap((g) => g.items);
+    const chs = new Set(items.map((x) => x.ch));
+    const extra = shuf(seen.filter((x) => !chs.has(x.ch) && !items.some((y) => y.rom === x.rom)));
+    const pad3 = (own: string[], more: string[]) => shuf([...own, ...more.filter((x) => !own.includes(x))].slice(0, Math.max(3, own.length)));
+    const [a, b] = shuf(items); const b2 = b || a;
+    return [
+      { prompt: t('abc_q1').replace('{r}', a.rom), say: a.say, options: pad3(items.map((x) => x.ch), [...new Set(extra.map((x) => x.ch))]), answer: a.ch, why: `${a.rom} — ${A(a.hint)}` },
+      { prompt: t('abc_q2').replace('{c}', b2.ch), options: pad3(items.map((x) => x.rom), extra.map((x) => x.rom)), answer: b2.rom, sayAfter: b2.say, why: `${b2.ch} — ${A(b2.hint)}` },
+    ];
+  };
+  const abc = {
+    p: 0, tasks: LG.map((g, i) => (g.tasks?.length ? g.tasks.map((q: any) => ({ ...q, prompt: A(q.prompt), why: A(q.why), options: shuf(q.options) })) : autoTasks(i))),
+    ans: LG.map(() => ({} as Record<number, string>)),
+    deck: [] as any[], pos: 0, flip: false, res: {} as Record<string, boolean>,
+  };
+  const newAbcDeck = (only = false) => { const ls = only ? LI.filter((x) => !known.has(lkey(x))) : LI; abc.deck = ls.length ? ls : LI; abc.pos = 0; abc.flip = false; abc.res = {}; };
+  const abcCard = (it: any, i: number) => `<div class="abc-card" style="--i:${i}">
+      <div class="abc-top"><span class="abc-ch ko${[...it.ch].length > 1 ? ' w' : ''}">${esc(it.ch)}</span><button class="say" data-act="say" data-t="${esc(it.say || it.ch)}" aria-label="${t('abc_listen')} ${esc(it.ch)}">${SPK}</button></div>
+      <div class="abc-rom">${esc(it.rom)}</div>
+      ${it.hint ? `<p class="abc-hint">${esc(A(it.hint))}</p>` : ''}
+      ${it.img ? `<p class="abc-img">${esc(A(it.img))}</p>` : ''}
+      ${it.ex ? `<div class="abc-ex"><span class="ko">${esc(it.ex)}</span>${it.exRom ? ` <span class="rom">${esc(it.exRom)}</span>` : ''}${it.exTr ? ` · ${esc(A(it.exTr))}` : ''}</div>` : ''}
+    </div>`;
+  const abcLabel = (g: any) => g.items.map((x: any) => x.ch).join(' ');
+  const drawAbc = (anim = false) => {
+    const e = $('#abc'); if (!e || !LG.length) return;
+    const last = abc.p >= LG.length;
+    const doneG = (i: number) => abc.tasks[i].every((_: any, j: number) => abc.ans[i][j] !== undefined);
+    const nav = `<div class="abc-nav" role="tablist">${LG.map((g, i) => `<button class="chip${i === abc.p ? ' on' : ''}${doneG(i) ? ' dn' : ''}" data-act="abcgo" data-p="${i}" role="tab" aria-selected="${i === abc.p}"><span class="ko">${esc(abcLabel(g))}</span></button>`).join('')}<button class="chip${last ? ' on' : ''}" data-act="abcgo" data-p="${LG.length}" role="tab" aria-selected="${last}">${t('abc_kn_tab')}</button></div>`;
+    let body = '';
+    if (!last) {
+      const g = LG[abc.p], T = abc.tasks[abc.p], ans = abc.ans[abc.p];
+      const next = LG[abc.p + 1];
+      body = `<p class="abc-step">${t('abc_part').replace('{n}', String(abc.p + 1)).replace('{m}', String(LG.length))}</p>
+      ${g.note ? `<p class="abc-note">${esc(A(g.note))}</p>` : ''}
+      <div class="abc-cards">${g.items.map(abcCard).join('')}</div>
+      <h3 class="abc-h">${t('abc_check')}</h3>
+      <div class="sents">${T.map((q: any, j: number) => {
+        const a = ans[j];
+        return `<div class="sn rvq abc-q" style="grid-template-columns:minmax(0,1fr)"><div class="abc-qh"><b class="rvp">${esc(q.prompt)}</b>${q.say ? `<button class="say" data-act="say" data-t="${esc(q.say)}" aria-label="${t('abc_listen')}">${SPK}</button>` : ''}</div>
+        <div class="opts">${q.options.map((o: string) => `<button class="opt${isKo(o) ? ' ko' : ''}${a !== undefined ? (o === q.answer ? ' ok' : a === o ? ' bad' : '') : ''}" data-act="abcans" data-j="${j}" data-v="${esc(o)}"${a !== undefined ? ' disabled' : ''}>${esc(o)}</button>`).join('')}</div>
+        ${a !== undefined ? `<div class="fb ${a === q.answer ? 'ok' : 'bad'}" style="margin:0">${a === q.answer ? t('right') : t('wrong') + esc(q.answer)}${q.why ? ' · ' + esc(q.why) : ''}</div>` : ''}</div>`;
+      }).join('')}</div>
+      <div class="btns abc-go">${abc.p > 0 ? `<button class="btn sec" data-act="abcgo" data-p="${abc.p - 1}">← ${esc(abcLabel(LG[abc.p - 1]))}</button>` : ''}<button class="btn${doneG(abc.p) ? ' pulse' : ''}" data-act="abcgo" data-p="${abc.p + 1}">${next ? `${t('next')}: <span class="ko">${esc(abcLabel(next))}</span>` : t('abc_kn_tab')} →</button></div>`;
+    } else if (abc.pos < abc.deck.length) {
+      const it = abc.deck[abc.pos];
+      body = `<h3 class="abc-h">${t('abc_kt')}</h3><p class="sub">${t('abc_kp')}</p>
+      <div class="card3d abc-fc"><div class="fc${abc.flip ? ' fl' : ''}" data-act="abcflip" role="button" tabindex="0" aria-label="${t('f_tap')}">
+        <div class="face front"><div class="abc-big ko${[...it.ch].length > 1 ? ' w' : ''}">${esc(it.ch)}</div><div class="hint">${t('abc_tap')}</div></div>
+        <div class="face back"><div class="kob">${esc(it.ch)}</div><div class="abc-rom">${esc(it.rom)}</div>${it.hint ? `<div class="mean">${esc(A(it.hint))}</div>` : ''}${it.ex ? `<div class="rom"><span class="ko">${esc(it.ex)}</span>${it.exTr ? ' · ' + esc(A(it.exTr)) : ''}</div>` : ''}</div>
+      </div></div>
+      <div class="fbtns"><button class="btn sec bad" data-act="abcno">${t('abc_no')}</button><button class="say" data-act="say" data-t="${esc(it.say || it.ch)}" aria-label="${t('abc_listen')}">${SPK}</button><button class="btn ok" data-act="abcyes">${t('abc_yes')}</button></div>
+      <div class="count">${abc.pos + 1} / ${abc.deck.length}</div>`;
+    } else {
+      const no = abc.deck.filter((x) => !abc.res[lkey(x)]); const k = abc.deck.length - no.length;
+      body = `<div class="abc-end"><p class="abc-score">${t('abc_res').replace('{k}', String(k)).replace('{n}', String(abc.deck.length))}</p>
+      ${no.length ? `<p class="sub">${t('abc_rest')}</p><div class="abc-chips">${no.map((x) => `<button class="chip ko" data-act="abcgo" data-p="${LG.findIndex((g) => g.items.includes(x))}">${esc(x.ch)} <span class="rom">${esc(x.rom)}</span></button>`).join('')}</div>` : `<p class="fb ok">${t('abc_all')}</p>`}
+      <div class="btns">${no.length ? `<button class="btn" data-act="abcrep">${t('abc_rep')}</button>` : ''}<button class="btn sec" data-act="abcdeck">${t('again')}</button></div></div>`;
+    }
+    e.innerHTML = nav + `<div class="abc-body${anim ? ' abc-in' : ''}">${body}</div>`;
+  };
+  const abcGo = (p: number) => {
+    const goingDeck = p >= LG.length && abc.p < LG.length;
+    abc.p = Math.max(0, Math.min(p, LG.length)); if (goingDeck) newAbcDeck();
+    drawAbc(true); const e = $('#abc'); if (e && e.getBoundingClientRect().top < 120) e.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  };
+  const abcMark = (yes: boolean) => {
+    const it = abc.deck[abc.pos]; if (!it) return; abc.res[lkey(it)] = yes;
+    if (yes) known.add(lkey(it)); else known.delete(lkey(it)); LS.set('known', [...known]); rec('snd', yes, it.ch);
+    abc.pos++; abc.flip = false; drawAbc(true); if (abc.pos >= abc.deck.length && abc.deck.every((x) => abc.res[lkey(x)])) confetti();
+  };
+
   /* ---------- review schedule ---------- */
   const drawSched = () => {
     const e = $('#sched'); if (!e) return; const f = LS.get('finished', null); if (!f) { e.innerHTML = ''; return; }
@@ -223,6 +302,7 @@ export function initLesson() {
     const el = ev.target as HTMLElement;
     if (ev.key === 'Enter' && el.id === 'binp') { ev.preventDefault(); checkBuild(); }
     if ((ev.key === 'Enter' || ev.key === ' ') && el.dataset && el.dataset.act === 'flip') { ev.preventDefault(); deck.flip = !deck.flip; el.classList.toggle('fl', deck.flip); }
+    if ((ev.key === 'Enter' || ev.key === ' ') && el.dataset && el.dataset.act === 'abcflip') { ev.preventDefault(); el.click(); }
   });
   document.addEventListener('click', (ev) => {
     const el = (ev.target as HTMLElement).closest<HTMLElement>('[data-act]'); if (!el) return; const a = el.dataset.act, d = el.dataset;
@@ -265,6 +345,13 @@ export function initLesson() {
         const h = $('#roleh'); if (h) h.hidden = !r; break;
       }
       case 'reveal': { const s = el.closest<HTMLElement>('.sn'); if (s && s.classList.contains('me')) { s.classList.add('rv'); rec('dlg', true); say(s.dataset.k || ''); } break; }
+      case 'abcgo': abcGo(+d.p!); break;
+      case 'abcans': { const j = +d.j!, A2 = abc.ans[abc.p]; if (A2[j] !== undefined) break; const q = abc.tasks[abc.p][j]; A2[j] = d.v!; rec('snd', d.v === q.answer); drawAbc(); const s2 = q.say || q.sayAfter || (isKo(q.answer) ? q.answer.replace(/[\[\]…]/g, '') : ''); if (s2) say(s2); break; }
+      case 'abcflip': abc.flip = !abc.flip; el.classList.toggle('fl', abc.flip); if (abc.flip) say(abc.deck[abc.pos]?.say || ''); break;
+      case 'abcyes': abcMark(true); break;
+      case 'abcno': abcMark(false); break;
+      case 'abcrep': newAbcDeck(true); drawAbc(true); break;
+      case 'abcdeck': newAbcDeck(); drawAbc(true); break;
       case 'rest': restRun(); break;
       case 'finish': finish(); break;
     }
@@ -275,7 +362,7 @@ export function initLesson() {
   /* ---------- init ---------- */
   drawList();
   newDeck(false); newPairs(); newBuild();
-  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawRev(); drawSnd(); drawSched();
+  drawDeck(); drawQuiz('quiz'); drawQuiz('quiz2'); drawPairs(); drawBuild(); drawFill(); drawRev(); drawSnd(); drawSched(); drawAbc();
   const n = $<HTMLTextAreaElement>('#notes');
   if (n) { n.value = LS.get('notes', ''); n.addEventListener('input', () => LS.set('notes', n.value)); }
 

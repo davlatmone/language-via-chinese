@@ -117,6 +117,34 @@ const WORD_FIELDS: Field[] = [
 const grammar: Field[] = [
   ownTitle('gram'), intro('gram'),
   {
+    k: 'letters', t: 'list', label: 'Буквы по группам (блок 0 «Хангыль»)', add: 'Группа',
+    hint: 'Ученик сначала видит 2–3 карточки группы, потом два вопроса только по ним, в конце — карточки «знаю / ещё нет». Если вопросы не заданы, сайт составит их сам из карточек.',
+    sum: (x) => (x.items || []).map((i: any) => i.ch).join(' ') || 'Группа',
+    blank: () => ({ note: emptyLoc(), items: [], tasks: [] }),
+    of: [
+      { k: 'note', t: 'locTxt', label: 'Вступление к группе' },
+      {
+        k: 'items', t: 'list', label: 'Карточки (2–3)', add: 'Карточка', open: true, sum: (x) => `${x.ch || '…'} · ${x.rom || ''}`,
+        blank: () => ({ ch: '', rom: '', say: '', hint: emptyLoc(), img: emptyLoc(), ex: '', exRom: '', exTr: emptyLoc() }),
+        of: [
+          { k: 'ch', t: 'str', label: 'Буква или слово', ko: true },
+          { k: 'rom', t: 'str', label: 'Звук латиницей' },
+          { k: 'say', t: 'str', label: 'Что озвучить по ▶ (слог, например 아)', ko: true },
+          { k: 'hint', t: 'loc', label: 'Подсказка на родном языке (на что похож звук)' },
+          { k: 'img', t: 'locTxt', label: 'Образ, чтобы запомнить форму' },
+          { k: 'ex', t: 'str', label: 'Пример', ko: true },
+          { k: 'exRom', t: 'str', label: 'Пример латиницей' },
+          { k: 'exTr', t: 'loc', label: 'Перевод примера' },
+        ],
+      },
+      {
+        k: 'tasks', t: 'list', label: 'Два вопроса после группы (необязательно)', add: 'Вопрос', sum: (x) => strip(ru(x.prompt)) || x.answer || '…',
+        blank: () => ({ prompt: emptyLoc(), options: [], answer: '', why: emptyLoc() }),
+        of: [...quiz.slice(0, 1), { k: 'say', t: 'str', label: 'Озвучить по ▶ (необязательно)', ko: true }, ...quiz.slice(1)],
+      },
+    ],
+  },
+  {
     k: 'grammar.sections', t: 'list', label: 'Разделы объяснения', add: 'Раздел', sum: (x) => strip(ru(x.title)) || 'Раздел',
     blank: () => ({ title: emptyLoc(), body: emptyLoc(), rules: [], compare: [] }),
     of: [

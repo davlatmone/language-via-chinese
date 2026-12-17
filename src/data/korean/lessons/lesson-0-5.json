@@ -93,11 +93,11 @@
       "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
     },
     "gram": {
-      "ru": "Корейцы пишут слово «как оно устроено», а читают «как удобно рту». Пять правил объясняют почти все расхождения. Произношение — в квадратных скобках.",
-      "en": "Koreans spell a word by its parts but say it the way that’s easiest for the mouth. Five rules explain almost every difference. Pronunciation is in square brackets.",
-      "zh": "韩文按词的结构书写，却按最顺口的方式读。五条规则几乎能解释所有差别。实际读音写在方括号里。",
-      "uz": "Koreyslar soʻzni tuzilishi boʻyicha yozadi, qulay qilib oʻqiydi. Beshta qoida.",
-      "tg": "Кореягиҳо калимаро аз рӯи сохтор менависанд, вале барои даҳон осон мехонанд. Панҷ қоида."
+      "ru": "Главная часть урока. Смотрим правила по два-три: как пишется и как звучит, ▶ — послушать. После каждой группы два коротких вопроса. В конце отметьте, что уже знаете.",
+      "en": "The core of the lesson. Rules come two or three at a time: how it’s written and how it sounds, ▶ to listen. After each group, two short questions. At the end, mark what you already know.",
+      "zh": "本课的核心。规则两三条一组：怎么写、怎么读，点 ▶ 听发音。每组后面有两道小题。最后标出你已经会了的。",
+      "uz": "Darsning asosiy qismi. Qoidalar ikki-uchtadan: qanday yoziladi va qanday eshitiladi, ▶ — tinglash. Har guruhdan keyin ikkita qisqa savol. Oxirida nimani bilishingizni belgilang.",
+      "tg": "Қисми асосии дарс. Қоидаҳо дутоӣ-сетоӣ: чӣ тавр навишта ва чӣ тавр шунида мешавад, ▶ — гӯш кардан. Пас аз ҳар гурӯҳ ду саволи кӯтоҳ. Дар охир қайд кунед, ки чиро аллакай медонед."
     },
     "text": {
       "ru": "Ли Вэй рассказывает о себе. Под каждой строкой — как она звучит на самом деле.",
@@ -515,6 +515,544 @@
         "uz": "[임니다] deb oʻqiladi",
         "tg": "[임니다] хонда мешавад"
       }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Корейцы читают не по буквам: слоги сливаются. Первое и самое частое правило — связывание. Второе — озвончение.",
+        "en": "Koreans don’t read letter by letter: syllables flow together. The first and most common rule is linking. The second is voicing.",
+        "zh": "韩语不是一个字母一个字母地读，音节会连在一起。第一条也是最常见的规则是连音，第二条是浊化。",
+        "uz": "Koreyslar harfma-harf oʻqimaydi: boʻgʻinlar qoʻshilib ketadi. Birinchi va eng koʻp uchraydigan qoida — bogʻlanish. Ikkinchisi — jaranglashish.",
+        "tg": "Кореягиҳо ҳарф ба ҳарф намехонанд: ҳиҷоҳо пайваст мешаванд. Қоидаи якум ва маъмултарин — пайвастшавӣ. Дуюм — овоздоршавӣ."
+      },
+      "items": [
+        {
+          "ch": "음악",
+          "rom": "[으막]",
+          "say": "음악",
+          "hint": {
+            "ru": "согласная + ㅇ: согласная переезжает",
+            "en": "consonant + ㅇ: the consonant moves",
+            "zh": "收音＋ㅇ：收音后移",
+            "uz": "undosh + ㅇ",
+            "tg": "ҳамсадо + ㅇ"
+          },
+          "img": {
+            "ru": "Согласная внизу + слог на ㅇ: согласная «переезжает» в пустое место.",
+            "en": "Final consonant + a syllable starting with ㅇ: the consonant moves into the empty slot.",
+            "zh": "收音后面是 ㅇ 开头的音节：收音移到空位上。",
+            "uz": "Pastdagi undosh + ㅇ bilan boshlangan boʻgʻin: undosh boʻsh joyga «koʻchadi».",
+            "tg": "Ҳамсадои поён + ҳиҷо бо ㅇ: ҳамсадо ба ҷои холӣ «мекӯчад»."
+          },
+          "ex": "한국어",
+          "exRom": "[한구거]",
+          "exTr": {
+            "ru": "корейский язык",
+            "en": "Korean (language)",
+            "zh": "韩语",
+            "uz": "koreys tili",
+            "tg": "забони кореягӣ"
+          }
+        },
+        {
+          "ch": "값이",
+          "rom": "[갑씨]",
+          "say": "값이",
+          "hint": {
+            "ru": "из двух букв переезжает вторая",
+            "en": "of two letters, the second moves",
+            "zh": "双收音移第二个",
+            "uz": "ikkinchisi oʻtadi",
+            "tg": "дуюмаш мегузарад"
+          },
+          "img": {
+            "ru": "Две буквы внизу: вторая переезжает к гласной и тоже звучит.",
+            "en": "Two final letters: the second moves to the vowel and is heard too.",
+            "zh": "下面有两个字母：第二个移到元音前，也读出来。",
+            "uz": "Pastda ikki harf: ikkinchisi unliga koʻchib, oʻqiladi.",
+            "tg": "Ду ҳарф дар поён: дуюмӣ ба садонок мекӯчад ва хонда мешавад."
+          },
+          "ex": "읽어요",
+          "exRom": "[일거요]",
+          "exTr": {
+            "ru": "читаю",
+            "en": "I read",
+            "zh": "读",
+            "uz": "oʻqiyman",
+            "tg": "мехонам"
+          }
+        },
+        {
+          "ch": "고기",
+          "rom": "[gogi]",
+          "say": "고기",
+          "hint": {
+            "ru": "слабые между гласными — звонкие",
+            "en": "lax consonants are voiced between vowels",
+            "zh": "松音在元音间浊化",
+            "uz": "unlilar orasida jarangli",
+            "tg": "байни садонокҳо садонок"
+          },
+          "img": {
+            "ru": "ㄱ ㄷ ㅂ ㅈ между гласными звучат звонко: «гоги», а не «коки».",
+            "en": "ㄱ ㄷ ㅂ ㅈ between vowels are voiced: “gogi”, not “koki”.",
+            "zh": "ㄱ ㄷ ㅂ ㅈ 在两个元音之间变浊：读 gogi，不是 koki。",
+            "uz": "ㄱ ㄷ ㅂ ㅈ unlilar orasida jarangli: «gogi», «koki» emas.",
+            "tg": "ㄱ ㄷ ㅂ ㅈ байни садонокҳо овоздоранд: «гоги», на «коки»."
+          },
+          "ex": "바다",
+          "exRom": "[bada]",
+          "exTr": {
+            "ru": "море",
+            "en": "sea",
+            "zh": "大海",
+            "uz": "dengiz",
+            "tg": "баҳр"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 음악 («музыка»)?",
+            "en": "How does 음악 (“music”) sound?",
+            "zh": "음악（音乐）怎么读？",
+            "uz": "음악 («musiqa») qanday eshitiladi?",
+            "tg": "음악 («мусиқӣ») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[으막]",
+            "[음악]",
+            "[응악]"
+          ],
+          "answer": "[으막]",
+          "why": {
+            "ru": "ㅁ переезжает к ㅏ.",
+            "en": "ㅁ moves over to ㅏ.",
+            "zh": "ㅁ 移到 ㅏ 前面。",
+            "uz": "ㅁ ㅏ ga koʻchadi.",
+            "tg": "ㅁ ба ㅏ мекӯчад."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 한국어 («корейский язык»)?",
+            "en": "How does 한국어 (“Korean language”) sound?",
+            "zh": "한국어（韩国语）怎么读？",
+            "uz": "한국어 («koreys tili») qanday eshitiladi?",
+            "tg": "한국어 («забони кореягӣ») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[한구거]",
+            "[한국어]",
+            "[항구거]"
+          ],
+          "answer": "[한구거]",
+          "why": {
+            "ru": "ㄱ переезжает к ㅓ.",
+            "en": "ㄱ moves over to ㅓ.",
+            "zh": "ㄱ 移到 ㅓ 前面。",
+            "uz": "ㄱ ㅓ ga koʻchadi.",
+            "tg": "ㄱ ба ㅓ мекӯчад."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Назализация: глухой звук внизу перед ㄴ или ㅁ становится носовым. Ещё ㄴ рядом с ㄹ превращается в «л».",
+        "en": "Nasalisation: a stop at the bottom turns nasal before ㄴ or ㅁ. Also ㄴ next to ㄹ turns into “l”.",
+        "zh": "鼻音化：收音的塞音在 ㄴ、ㅁ 前变成鼻音。另外 ㄴ 挨着 ㄹ 会变成 l。",
+        "uz": "Burunlashish: pastdagi jarangsiz tovush ㄴ yoki ㅁ oldida burun tovushiga aylanadi. Yana ㄴ ㄹ yonida «l» boʻladi.",
+        "tg": "Бинигӣ шудан: садои кар дар поён пеш аз ㄴ ё ㅁ бинигӣ мешавад. Инчунин ㄴ дар паҳлӯи ㄹ «л» мешавад."
+      },
+      "items": [
+        {
+          "ch": "한국말",
+          "rom": "[한궁말]",
+          "say": "한국말",
+          "hint": {
+            "ru": "«к» становится «нг»",
+            "en": "k becomes ng",
+            "zh": "k 变成 ng",
+            "uz": "k → ng",
+            "tg": "k → ng"
+          },
+          "img": {
+            "ru": "«к» перед ㄴ ㅁ становится «нг».",
+            "en": "“k” before ㄴ ㅁ becomes “ng”.",
+            "zh": "k 在 ㄴ ㅁ 前变成 ng。",
+            "uz": "«k» ㄴ ㅁ oldida «ng» boʻladi.",
+            "tg": "«к» пеш аз ㄴ ㅁ «нг» мешавад."
+          },
+          "ex": "작년",
+          "exRom": "[장년]",
+          "exTr": {
+            "ru": "прошлый год",
+            "en": "last year",
+            "zh": "去年",
+            "uz": "oʻtgan yil",
+            "tg": "соли гузашта"
+          }
+        },
+        {
+          "ch": "입니다",
+          "rom": "[임니다]",
+          "say": "입니다",
+          "hint": {
+            "ru": "«п» становится «м»",
+            "en": "p becomes m",
+            "zh": "p 变成 m",
+            "uz": "p → m",
+            "tg": "p → m"
+          },
+          "img": {
+            "ru": "«п» перед ㄴ ㅁ становится «м».",
+            "en": "“p” before ㄴ ㅁ becomes “m”.",
+            "zh": "p 在 ㄴ ㅁ 前变成 m。",
+            "uz": "«p» ㄴ ㅁ oldida «m» boʻladi.",
+            "tg": "«п» пеш аз ㄴ ㅁ «м» мешавад."
+          },
+          "ex": "감사합니다",
+          "exRom": "[감사함니다]",
+          "exTr": {
+            "ru": "спасибо",
+            "en": "thank you",
+            "zh": "谢谢",
+            "uz": "rahmat",
+            "tg": "ташаккур"
+          }
+        },
+        {
+          "ch": "연락",
+          "rom": "[열락]",
+          "say": "연락",
+          "hint": {
+            "ru": "ㄴ рядом с ㄹ — «л»",
+            "en": "ㄴ next to ㄹ becomes l",
+            "zh": "ㄴ 挨着 ㄹ 读 l",
+            "uz": "ㄴ → l",
+            "tg": "ㄴ → l"
+          },
+          "img": {
+            "ru": "ㄴ рядом с ㄹ сама становится «л».",
+            "en": "ㄴ next to ㄹ becomes “l” itself.",
+            "zh": "ㄴ 挨着 ㄹ 也变成 l。",
+            "uz": "ㄴ ㄹ yonida oʻzi ham «l» boʻladi.",
+            "tg": "ㄴ дар паҳлӯи ㄹ худаш «л» мешавад."
+          },
+          "ex": "신라",
+          "exRom": "[실라]",
+          "exTr": {
+            "ru": "Силла (древнее царство)",
+            "en": "Silla (ancient kingdom)",
+            "zh": "新罗（古国）",
+            "uz": "Silla (qadimgi davlat)",
+            "tg": "Силла (давлати қадим)"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 입니다 («есть, является»)?",
+            "en": "How does 입니다 (“is”) sound?",
+            "zh": "입니다（是）怎么读？",
+            "uz": "입니다 («boʻladi») qanday eshitiladi?",
+            "tg": "입니다 («аст») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[임니다]",
+            "[입니다]",
+            "[인니다]"
+          ],
+          "answer": "[임니다]",
+          "why": {
+            "ru": "ㅂ [p] перед ㄴ → [m].",
+            "en": "ㅂ [p] before ㄴ → [m].",
+            "zh": "ㅂ [p] 在 ㄴ 前 → [m]。",
+            "uz": "ㅂ [p] ㄴ oldida → [m].",
+            "tg": "ㅂ [p] пеш аз ㄴ → [m]."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 작년 («прошлый год»)?",
+            "en": "How does 작년 (“last year”) sound?",
+            "zh": "작년（去年）怎么读？",
+            "uz": "작년 («oʻtgan yil») qanday eshitiladi?",
+            "tg": "작년 («соли гузашта») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[장년]",
+            "[작년]",
+            "[잔년]"
+          ],
+          "answer": "[장년]",
+          "why": {
+            "ru": "ㄱ [k] перед ㄴ → [ng].",
+            "en": "ㄱ [k] before ㄴ → [ng].",
+            "zh": "ㄱ [k] 在 ㄴ 前 → [ng]。",
+            "uz": "ㄱ [k] ㄴ oldida → [ng].",
+            "tg": "ㄱ [k] пеш аз ㄴ → [ng]."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "ㅎ — самая капризная буква: иногда пропадает, иногда добавляет выдох соседу.",
+        "en": "ㅎ is the trickiest letter: sometimes it disappears, sometimes it adds a puff to its neighbour.",
+        "zh": "ㅎ 最调皮：有时不发音，有时让旁边的辅音变成送气音。",
+        "uz": "ㅎ — eng injiq harf: baʼzan yoʻqoladi, baʼzan qoʻshnisiga nafas qoʻshadi.",
+        "tg": "ㅎ — ҳарфи аз ҳама инҷиқ: баъзан гум мешавад, баъзан ба ҳамсояаш нафас илова мекунад."
+      },
+      "items": [
+        {
+          "ch": "좋아요",
+          "rom": "[조아요]",
+          "say": "좋아요",
+          "hint": {
+            "ru": "ㅎ между гласными пропадает",
+            "en": "ㅎ drops between vowels",
+            "zh": "ㅎ 在元音间脱落",
+            "uz": "ㅎ yoʻqoladi",
+            "tg": "ㅎ гум мешавад"
+          },
+          "img": {
+            "ru": "ㅎ между гласными не слышна.",
+            "en": "ㅎ between vowels is silent.",
+            "zh": "ㅎ 在两个元音之间不发音。",
+            "uz": "ㅎ unlilar orasida eshitilmaydi.",
+            "tg": "ㅎ байни садонокҳо шунида намешавад."
+          },
+          "ex": "괜찮아요",
+          "exRom": "[괜차나요]",
+          "exTr": {
+            "ru": "ничего, всё в порядке",
+            "en": "it’s okay",
+            "zh": "没关系",
+            "uz": "hechqisi yoʻq",
+            "tg": "ҳеҷ гап не"
+          }
+        },
+        {
+          "ch": "은행",
+          "rom": "[으냉]",
+          "say": "은행",
+          "hint": {
+            "ru": "после ㄴ ㄹ ㅁ ㅇ ㅎ почти не слышно",
+            "en": "after ㄴ ㄹ ㅁ ㅇ ㅎ is barely heard",
+            "zh": "ㄴ ㄹ ㅁ ㅇ 后 ㅎ 弱化",
+            "uz": "ㅎ zaiflashadi",
+            "tg": "ㅎ суст мешавад"
+          },
+          "img": {
+            "ru": "После ㄴ ㄹ ㅁ ㅇ ㅎ еле слышна, и слова сливаются.",
+            "en": "After ㄴ ㄹ ㅁ ㅇ the ㅎ is barely heard and the word flows together.",
+            "zh": "在 ㄴ ㄹ ㅁ ㅇ 后面，ㅎ 几乎听不见，读音连在一起。",
+            "uz": "ㄴ ㄹ ㅁ ㅇ dan keyin ㅎ deyarli eshitilmaydi, soʻz qoʻshilib ketadi.",
+            "tg": "Пас аз ㄴ ㄹ ㅁ ㅇ ㅎ базӯр шунида мешавад ва калима пайваст мешавад."
+          },
+          "ex": "전화",
+          "exRom": "[저놔]",
+          "exTr": {
+            "ru": "телефон; звонок",
+            "en": "phone; call",
+            "zh": "电话",
+            "uz": "telefon",
+            "tg": "телефон"
+          }
+        },
+        {
+          "ch": "축하해요",
+          "rom": "[추카해요]",
+          "say": "축하해요",
+          "hint": {
+            "ru": "ㅎ после согласной: тоже выдох",
+            "en": "ㅎ after a consonant: aspiration too",
+            "zh": "ㅎ 在后：也变送气",
+            "uz": "ㅎ keyin",
+            "tg": "ㅎ баъд"
+          },
+          "img": {
+            "ru": "ㄱ + ㅎ = ㅋ: получается звук с сильным выдохом.",
+            "en": "ㄱ + ㅎ = ㅋ: a sound with a strong puff.",
+            "zh": "ㄱ + ㅎ = ㅋ：变成送气音。",
+            "uz": "ㄱ + ㅎ = ㅋ: kuchli nafasli tovush chiqadi.",
+            "tg": "ㄱ + ㅎ = ㅋ: садо бо нафаси қавӣ мешавад."
+          },
+          "ex": "좋다",
+          "exRom": "[조타]",
+          "exTr": {
+            "ru": "хороший",
+            "en": "good",
+            "zh": "好",
+            "uz": "yaxshi",
+            "tg": "хуб"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 좋아요 («хорошо»)?",
+            "en": "How does 좋아요 (“good”) sound?",
+            "zh": "좋아요（好）怎么读？",
+            "uz": "좋아요 («yaxshi») qanday eshitiladi?",
+            "tg": "좋아요 («хуб») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[조아요]",
+            "[조하요]",
+            "[좋아요]"
+          ],
+          "answer": "[조아요]",
+          "why": {
+            "ru": "ㅎ между гласными пропадает.",
+            "en": "ㅎ drops between vowels.",
+            "zh": "ㅎ 在元音之间脱落。",
+            "uz": "ㅎ unlilar orasida tushib qoladi.",
+            "tg": "ㅎ байни садонокҳо меафтад."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 축하해요 («поздравляю»)?",
+            "en": "How does 축하해요 (“congratulations”) sound?",
+            "zh": "축하해요（祝贺）怎么读？",
+            "uz": "축하해요 («tabriklayman») qanday eshitiladi?",
+            "tg": "축하해요 («табрик мегӯям») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[추카해요]",
+            "[축하해요]",
+            "[추가해요]"
+          ],
+          "answer": "[추카해요]",
+          "why": {
+            "ru": "ㄱ + ㅎ сливаются в ㅋ.",
+            "en": "ㄱ + ㅎ merge into ㅋ.",
+            "zh": "ㄱ + ㅎ 合成 ㅋ。",
+            "uz": "ㄱ + ㅎ ㅋ ga qoʻshiladi.",
+            "tg": "ㄱ + ㅎ ба ㅋ пайваст мешаванд."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Последнее правило: после глухих [k] [t] [p] следующая согласная становится напряжённой, как ㄲ ㄸ ㅃ ㅆ ㅉ.",
+        "en": "The last rule: after the stops [k] [t] [p] the next consonant becomes tense, like ㄲ ㄸ ㅃ ㅆ ㅉ.",
+        "zh": "最后一条：在塞音 [k] [t] [p] 后面，下一个辅音变成紧音，像 ㄲ ㄸ ㅃ ㅆ ㅉ。",
+        "uz": "Oxirgi qoida: [k] [t] [p] dan keyin keyingi undosh taranglashadi, ㄲ ㄸ ㅃ ㅆ ㅉ kabi.",
+        "tg": "Қоидаи охирин: пас аз [k] [t] [p] ҳамсадои навбатӣ шиддатнок мешавад, мисли ㄲ ㄸ ㅃ ㅆ ㅉ."
+      },
+      "items": [
+        {
+          "ch": "학교",
+          "rom": "[학꾜]",
+          "say": "학교",
+          "hint": {
+            "ru": "после [k] [t] [p] — напряжённый звук",
+            "en": "after [k] [t] [p]: a tense sound",
+            "zh": "[k] [t] [p] 后读紧音",
+            "uz": "taranglashadi",
+            "tg": "шиддатнок мешавад"
+          },
+          "img": {
+            "ru": "После «к» ㄱ звучит твёрдо, как ㄲ.",
+            "en": "After “k”, ㄱ sounds hard, like ㄲ.",
+            "zh": "在 k 后面，ㄱ 读成紧音 ㄲ。",
+            "uz": "«k» dan keyin ㄱ qattiq, ㄲ kabi.",
+            "tg": "Пас аз «к» ㄱ сахт, мисли ㄲ садо медиҳад."
+          },
+          "ex": "식당",
+          "exRom": "[식땅]",
+          "exTr": {
+            "ru": "столовая, ресторан",
+            "en": "restaurant, cafeteria",
+            "zh": "餐厅，食堂",
+            "uz": "oshxona",
+            "tg": "ошхона"
+          }
+        },
+        {
+          "ch": "학생",
+          "rom": "[학쌩]",
+          "say": "학생",
+          "hint": {
+            "ru": "после [k] [t] [p] — напряжённый звук",
+            "en": "after [k] [t] [p]: a tense sound",
+            "zh": "[k] [t] [p] 后读紧音",
+            "uz": "taranglashadi",
+            "tg": "шиддатнок мешавад"
+          },
+          "img": {
+            "ru": "ㅅ после глухого звука становится ㅆ.",
+            "en": "ㅅ after a stop becomes ㅆ.",
+            "zh": "ㅅ 在塞音后面变成 ㅆ。",
+            "uz": "ㅅ jarangsiz tovushdan keyin ㅆ boʻladi.",
+            "tg": "ㅅ пас аз садои кар ㅆ мешавад."
+          },
+          "ex": "식사",
+          "exRom": "[식싸]",
+          "exTr": {
+            "ru": "еда, приём пищи",
+            "en": "meal",
+            "zh": "吃饭",
+            "uz": "ovqat",
+            "tg": "хӯрок"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 식당 («столовая»)?",
+            "en": "How does 식당 (“restaurant”) sound?",
+            "zh": "식당（餐厅）怎么读？",
+            "uz": "식당 («oshxona») qanday eshitiladi?",
+            "tg": "식당 («ошхона») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[식땅]",
+            "[식당]",
+            "[시당]"
+          ],
+          "answer": "[식땅]",
+          "why": {
+            "ru": "После [k] ㄷ становится ㄸ.",
+            "en": "After [k], ㄷ becomes ㄸ.",
+            "zh": "在 [k] 后，ㄷ 变成 ㄸ。",
+            "uz": "[k] dan keyin ㄷ ㄸ boʻladi.",
+            "tg": "Пас аз [k] ㄷ ㄸ мешавад."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 학생 («студент»)?",
+            "en": "How does 학생 (“student”) sound?",
+            "zh": "학생（学生）怎么读？",
+            "uz": "학생 («talaba») qanday eshitiladi?",
+            "tg": "학생 («донишҷӯ») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[학쌩]",
+            "[학생]",
+            "[하생]"
+          ],
+          "answer": "[학쌩]",
+          "why": {
+            "ru": "После [k] ㅅ становится ㅆ.",
+            "en": "After [k], ㅅ becomes ㅆ.",
+            "zh": "在 [k] 后，ㅅ 变成 ㅆ。",
+            "uz": "[k] dan keyin ㅅ ㅆ boʻladi.",
+            "tg": "Пас аз [k] ㅅ ㅆ мешавад."
+          }
+        }
+      ]
     }
   ],
   "grammar": {

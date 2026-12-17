@@ -47,7 +47,11 @@ export function renderPreview(d: any, stepId: string, lang: string, kind: 'lesso
       const g = d.grammar || {};
       const secs = (g.sections || []).map((s: any) => `<div class="pv-card"><h4>${L(s.title)}</h4><p>${L(s.body)}</p>
         ${(s.rules || []).map((r: string) => (g.rules?.[r] || []).map((f: any) => `<div class="pv-rule"><small>${f.after === 'vowel' ? 'после гласной' : f.after === 'consonant' ? 'после согласной' : ''}</small><b class="ko">${esc(ph(f.form || ''))}</b><span class="ko">${esc(f.examples)}</span></div>`).join('')).join('')}</div>`).join('');
-      return head(esc(stepTitle), '#7c4dff') + (secs || empty()) + (g.examples?.length ? `<h4 class="pv-sub">Примеры</h4>${lines(g.examples)}` : '')
+      // блок 0: группы букв, как их увидит ученик (карточки, потом вопросы)
+      const abc = (d.letters || []).map((gr: any, i: number) => `<div class="pv-card"><small>Группа ${i + 1}</small>${gr.note ? `<p>${L(gr.note)}</p>` : ''}
+        ${(gr.items || []).map((it: any) => `<div class="pv-rule"><b class="ko">${esc(it.ch)}</b><small>${esc(it.rom)} · ${L(it.hint)}</small><span>${L(it.img)}</span>${it.ex ? `<span class="ko">${esc(it.ex)}</span>` : ''}</div>`).join('')}
+        ${(gr.tasks || []).map((q: any, j: number) => quiz(q, j, L)).join('') || '<p class="pv-empty">Два вопроса сайт составит сам</p>'}</div>`).join('');
+      return head(esc(stepTitle), '#7c4dff') + abc + (secs || empty()) + (g.examples?.length ? `<h4 class="pv-sub">Примеры</h4>${lines(g.examples)}` : '')
         + (g.exercise?.length ? `<h4 class="pv-sub">Упражнение</h4>${g.exercise.map((x: any) => `<div class="pv-card ko">${esc(x.question).replace('__', '<u>&nbsp;?&nbsp;</u>')}<div class="pv-opts">${(x.options || []).map((o: string) => `<span class="${o === x.answer ? 'ok' : ''}">${esc(o)}</span>`).join('')}</div></div>`).join('')}` : '');
     }
     case 'rep':

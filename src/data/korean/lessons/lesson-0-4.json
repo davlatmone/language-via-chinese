@@ -93,11 +93,11 @@
       "tg": "Калимаҳо танҳо аз ҳарфҳои шинос. Аввал худатон хонед, баъд ▶-ро пахш кунед."
     },
     "gram": {
-      "ru": "Две темы: гласные, которые читаются «в одно движение», и согласные внизу слога. В квадратных скобках — как слово звучит на самом деле.",
-      "en": "Two topics: vowels read in one glide, and consonants at the bottom of a block. Square brackets show how a word really sounds.",
-      "zh": "两个内容：一口气读出的复合元音，以及音节底下的辅音。方括号里是实际读音。",
-      "uz": "Ikki mavzu: murakkab unlilar va patchim. Qavs ichida — haqiqiy talaffuz.",
-      "tg": "Ду мавзӯъ: садонокҳои мураккаб ва патчим. Дар қавс — талаффузи аслӣ."
+      "ru": "Главная часть урока. Смотрим буквы по две-три: звук, подсказка и образ, ▶ — послушать. После каждой группы два коротких вопроса только по этим буквам. В конце отметьте, что уже знаете.",
+      "en": "The core of the lesson. Letters come two or three at a time: sound, hint and a picture to remember, ▶ to listen. After each group, two short questions on just those letters. At the end, mark what you already know.",
+      "zh": "本课的核心。字母两三个一组：读音、提示和记忆图像，点 ▶ 听发音。每组后面有两道小题，只考这几个字母。最后标出你已经会了的。",
+      "uz": "Darsning asosiy qismi. Harflar ikki-uchtadan: tovush, maslahat va eslab qolish uchun obraz, ▶ — tinglash. Har guruhdan keyin faqat shu harflar boʻyicha ikkita qisqa savol. Oxirida nimani bilishingizni belgilang.",
+      "tg": "Қисми асосии дарс. Ҳарфҳо дутоӣ-сетоӣ: садо, маслиҳат ва образ барои ёдгирӣ, ▶ — гӯш кардан. Пас аз ҳар гурӯҳ ду саволи кӯтоҳ танҳо аз рӯи ҳамин ҳарфҳо. Дар охир қайд кунед, ки чиро аллакай медонед."
     },
     "text": {
       "ru": "Список покупок Ли Вэя. Обратите внимание на заметки о произношении.",
@@ -480,6 +480,639 @@
         "uz": "[익따] deb oʻqiladi",
         "tg": "[익따] хонда мешавад"
       }
+    }
+  ],
+  "letters": [
+    {
+      "note": {
+        "ru": "Две знакомые гласные сливаются в одну: ㅗ + ㅏ = ㅘ. Произносим быстро, одним движением.",
+        "en": "Two familiar vowels merge into one: ㅗ + ㅏ = ㅘ. Say it quickly, in one glide.",
+        "zh": "两个学过的元音合成一个：ㅗ + ㅏ = ㅘ。要快，一口气读出来。",
+        "uz": "Ikki tanish unli bittaga qoʻshiladi: ㅗ + ㅏ = ㅘ. Tez, bir harakatda aytiladi.",
+        "tg": "Ду садоноки шинос якҷоя мешаванд: ㅗ + ㅏ = ㅘ. Тез, бо як ҳаракат талаффуз кунед."
+      },
+      "items": [
+        {
+          "ch": "ㅘ",
+          "rom": "wa",
+          "say": "와",
+          "hint": {
+            "ru": "«ва» одним движением",
+            "en": "“wa” in one glide",
+            "zh": "ㅗ + ㅏ，一口气读 wa",
+            "uz": "«va»",
+            "tg": "«ва»"
+          },
+          "img": {
+            "ru": "ㅗ + ㅏ: «о» и «а» быстро — «ва».",
+            "en": "ㅗ + ㅏ: “o” and “a” fast = “wa”.",
+            "zh": "ㅗ + ㅏ：快读成 wa。",
+            "uz": "ㅗ + ㅏ: «o» va «a» tez — «va».",
+            "tg": "ㅗ + ㅏ: «о» ва «а» тез — «ва»."
+          },
+          "ex": "사과",
+          "exRom": "sagwa",
+          "exTr": {
+            "ru": "яблоко",
+            "en": "apple",
+            "zh": "苹果",
+            "uz": "olma",
+            "tg": "себ"
+          }
+        },
+        {
+          "ch": "ㅝ",
+          "rom": "wo",
+          "say": "워",
+          "hint": {
+            "ru": "«во», губы раскрываются",
+            "en": "“wo” as in “won”",
+            "zh": "ㅜ + ㅓ，嘴唇先圆后开",
+            "uz": "«vo»",
+            "tg": "«во»"
+          },
+          "img": {
+            "ru": "ㅜ + ㅓ: «у» и «о» быстро — «во».",
+            "en": "ㅜ + ㅓ: “u” and “eo” fast = “wo”.",
+            "zh": "ㅜ + ㅓ：快读成 wo。",
+            "uz": "ㅜ + ㅓ: «u» va «o» tez — «vo».",
+            "tg": "ㅜ + ㅓ: «у» ва «о» тез — «во»."
+          },
+          "ex": "뭐",
+          "exRom": "mwo",
+          "exTr": {
+            "ru": "что",
+            "en": "what",
+            "zh": "什么",
+            "uz": "nima",
+            "tg": "чӣ"
+          }
+        },
+        {
+          "ch": "ㅟ",
+          "rom": "wi",
+          "say": "위",
+          "hint": {
+            "ru": "«ви», губы сначала трубочкой",
+            "en": "“wee”, lips rounded first",
+            "zh": "ㅜ + ㅣ，读 wi",
+            "uz": "«vi»",
+            "tg": "«ви»"
+          },
+          "img": {
+            "ru": "ㅜ + ㅣ: «у» и «и» быстро — «ви».",
+            "en": "ㅜ + ㅣ: “u” and “i” fast = “wi”.",
+            "zh": "ㅜ + ㅣ：快读成 wi。",
+            "uz": "ㅜ + ㅣ: «u» va «i» tez — «vi».",
+            "tg": "ㅜ + ㅣ: «у» ва «и» тез — «ви»."
+          },
+          "ex": "위",
+          "exRom": "wi",
+          "exTr": {
+            "ru": "верх; над",
+            "en": "top; above",
+            "zh": "上面",
+            "uz": "ust; yuqori",
+            "tg": "боло"
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Три буквы, которые звучат почти одинаково: «уэ». Различаем их только на письме.",
+        "en": "Three letters that sound almost the same: “we”. Only the spelling differs.",
+        "zh": "这三个字母读音几乎一样，都读 we，只是写法不同。",
+        "uz": "Deyarli bir xil eshitiladigan uchta harf: «ue». Faqat yozilishi farq qiladi.",
+        "tg": "Се ҳарфе, ки қариб якхела садо медиҳанд: «уэ». Фарқ танҳо дар навишт аст."
+      },
+      "items": [
+        {
+          "ch": "ㅙ",
+          "rom": "wae",
+          "say": "왜",
+          "hint": {
+            "ru": "все три почти одинаково: «уэ»",
+            "en": "all three sound almost alike: “we”",
+            "zh": "三个读音几乎一样：we",
+            "uz": "uchalasi «ue»",
+            "tg": "ҳар се «уэ»"
+          },
+          "img": {
+            "ru": "ㅗ + ㅐ: «уэ».",
+            "en": "ㅗ + ㅐ: “we”.",
+            "zh": "ㅗ + ㅐ：读 we。",
+            "uz": "ㅗ + ㅐ: «ue».",
+            "tg": "ㅗ + ㅐ: «уэ»."
+          },
+          "ex": "왜",
+          "exRom": "wae",
+          "exTr": {
+            "ru": "почему",
+            "en": "why",
+            "zh": "为什么",
+            "uz": "nega",
+            "tg": "чаро"
+          }
+        },
+        {
+          "ch": "ㅞ",
+          "rom": "we",
+          "say": "웨",
+          "hint": {
+            "ru": "все три почти одинаково: «уэ»",
+            "en": "all three sound almost alike: “we”",
+            "zh": "三个读音几乎一样：we",
+            "uz": "uchalasi «ue»",
+            "tg": "ҳар се «уэ»"
+          },
+          "img": {
+            "ru": "ㅜ + ㅔ: тоже «уэ». Эта буква есть в имени 리웨이!",
+            "en": "ㅜ + ㅔ: also “we”. It is in the name 리웨이!",
+            "zh": "ㅜ + ㅔ：也读 we。名字 리웨이 里就有它！",
+            "uz": "ㅜ + ㅔ: bu ham «ue». U 리웨이 ismida bor!",
+            "tg": "ㅜ + ㅔ: ин ҳам «уэ». Он дар номи 리웨이 ҳаст!"
+          },
+          "ex": "웨이터",
+          "exRom": "weiteo",
+          "exTr": {
+            "ru": "официант",
+            "en": "waiter",
+            "zh": "服务员",
+            "uz": "ofitsiant",
+            "tg": "пешхизмат"
+          }
+        },
+        {
+          "ch": "ㅚ",
+          "rom": "oe",
+          "say": "외",
+          "hint": {
+            "ru": "все три почти одинаково: «уэ»",
+            "en": "all three sound almost alike: “we”",
+            "zh": "三个读音几乎一样：we",
+            "uz": "uchalasi «ue»",
+            "tg": "ҳар се «уэ»"
+          },
+          "img": {
+            "ru": "ㅗ + ㅣ, но звучит тоже «уэ».",
+            "en": "ㅗ + ㅣ, yet it also sounds “we”.",
+            "zh": "ㅗ + ㅣ，但也读 we。",
+            "uz": "ㅗ + ㅣ, lekin bu ham «ue».",
+            "tg": "ㅗ + ㅣ, вале ин ҳам «уэ»."
+          },
+          "ex": "회사",
+          "exRom": "hoesa",
+          "exTr": {
+            "ru": "компания, фирма",
+            "en": "company",
+            "zh": "公司",
+            "uz": "kompaniya",
+            "tg": "ширкат"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Какое слово значит «почему»?",
+            "en": "Which word means “why”?",
+            "zh": "哪个词是“为什么”？",
+            "uz": "Qaysi soʻz «nega» degani?",
+            "tg": "Кадом калима «чаро» аст?"
+          },
+          "options": [
+            "왜",
+            "웨",
+            "외"
+          ],
+          "answer": "왜",
+          "why": {
+            "ru": "Звучат одинаково, поэтому слово 왜 запоминаем по написанию: ㅗ + ㅐ.",
+            "en": "They sound alike, so remember 왜 by its spelling: ㅗ + ㅐ.",
+            "zh": "读音一样，所以 왜 要记写法：ㅗ + ㅐ。",
+            "uz": "Bir xil eshitiladi, shuning uchun 왜 ni yozilishidan eslaymiz: ㅗ + ㅐ.",
+            "tg": "Якхела садо медиҳанд, барои ҳамин 왜-ро аз рӯи навишт дар ёд мегирем: ㅗ + ㅐ."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как читается 회사 («компания»)?",
+            "en": "How do you read 회사 (“company”)?",
+            "zh": "회사（公司）怎么读？",
+            "uz": "회사 («kompaniya») qanday oʻqiladi?",
+            "tg": "회사 («ширкат») чӣ тавр хонда мешавад?"
+          },
+          "options": [
+            "hoesa",
+            "hosa",
+            "hasa"
+          ],
+          "answer": "hoesa",
+          "why": {
+            "ru": "ㅚ — «уэ»: [hwesa], пишется hoesa.",
+            "en": "ㅚ sounds “we”: [hwesa], spelled hoesa.",
+            "zh": "ㅚ 读 we：[hwesa]，拉丁字母写作 hoesa。",
+            "uz": "ㅚ — «ue»: [hwesa], hoesa deb yoziladi.",
+            "tg": "ㅚ — «уэ»: [hwesa], hoesa навишта мешавад."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "ㅢ = ㅡ + ㅣ. Это единственная гласная, которая читается по-разному в зависимости от места в слове.",
+        "en": "ㅢ = ㅡ + ㅣ. It is the only vowel that is read differently depending on where it stands.",
+        "zh": "ㅢ = ㅡ + ㅣ。这是唯一一个读音随位置变化的元音。",
+        "uz": "ㅢ = ㅡ + ㅣ. Bu soʻzdagi oʻrniga qarab turlicha oʻqiladigan yagona unli.",
+        "tg": "ㅢ = ㅡ + ㅣ. Ин ягона садонокест, ки аз ҷояш вобаста гуногун хонда мешавад."
+      },
+      "items": [
+        {
+          "ch": "의",
+          "rom": "ui",
+          "say": "의사",
+          "hint": {
+            "ru": "в начале слова: «ы-и»",
+            "en": "at the start of a word: “eu-i”",
+            "zh": "词首读 ui",
+            "uz": "soʻz boshida",
+            "tg": "дар аввал"
+          },
+          "img": {
+            "ru": "В начале слова: «ы» и «и» быстро.",
+            "en": "At the start of a word: “eu” and “i” fast.",
+            "zh": "在词首：ㅡ 和 ㅣ 快读。",
+            "uz": "Soʻz boshida: «ы» va «i» tez.",
+            "tg": "Дар аввали калима: «ы» ва «и» тез."
+          },
+          "ex": "의사",
+          "exRom": "uisa",
+          "exTr": {
+            "ru": "врач",
+            "en": "doctor",
+            "zh": "医生",
+            "uz": "shifokor",
+            "tg": "духтур"
+          }
+        },
+        {
+          "ch": "희",
+          "rom": "hi",
+          "say": "희망",
+          "hint": {
+            "ru": "после согласной: просто «и»",
+            "en": "after a consonant: just “i”",
+            "zh": "辅音后读 i",
+            "uz": "undoshdan keyin [i]",
+            "tg": "пас аз ҳамсадо [i]"
+          },
+          "img": {
+            "ru": "После согласной ㅢ звучит просто как «и».",
+            "en": "After a consonant ㅢ sounds just like “i”.",
+            "zh": "在辅音后面，ㅢ 只读 i。",
+            "uz": "Undoshdan keyin ㅢ oddiy «i» boʻladi.",
+            "tg": "Пас аз ҳамсадо ㅢ танҳо «и» садо медиҳад."
+          },
+          "ex": "희망",
+          "exRom": "himang",
+          "exTr": {
+            "ru": "надежда",
+            "en": "hope",
+            "zh": "希望",
+            "uz": "umid",
+            "tg": "умед"
+          }
+        },
+        {
+          "ch": "…의",
+          "rom": "e",
+          "say": "우리의",
+          "hint": {
+            "ru": "частица «чей»: «э»",
+            "en": "the particle “of”: [e]",
+            "zh": "助词“的”读 e",
+            "uz": "yuklama [e]",
+            "tg": "пасванд [e]"
+          },
+          "img": {
+            "ru": "Частица «чей» после слова звучит как «э».",
+            "en": "The particle “of” after a word sounds like “e”.",
+            "zh": "表示“的”的助词读 e。",
+            "uz": "Soʻzdan keyingi «-ning» qoʻshimchasi «e» boʻladi.",
+            "tg": "Пасванди «-и» (тааллуқ) пас аз калима «э» садо медиҳад."
+          },
+          "ex": "우리의",
+          "exRom": "urie",
+          "exTr": {
+            "ru": "наш",
+            "en": "our",
+            "zh": "我们的",
+            "uz": "bizning",
+            "tg": "аз мо"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как читается 의사 («врач»)?",
+            "en": "How do you read 의사 (“doctor”)?",
+            "zh": "의사（医生）怎么读？",
+            "uz": "의사 («shifokor») qanday oʻqiladi?",
+            "tg": "의사 («духтур») чӣ тавр хонда мешавад?"
+          },
+          "options": [
+            "uisa",
+            "isa",
+            "esa"
+          ],
+          "answer": "uisa",
+          "why": {
+            "ru": "В начале слова ㅢ — «ы-и».",
+            "en": "At the start of a word ㅢ is “eu-i”.",
+            "zh": "在词首 ㅢ 读 ㅡ-ㅣ。",
+            "uz": "Soʻz boshida ㅢ — «ы-i».",
+            "tg": "Дар аввали калима ㅢ — «ы-и»."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как читается 우리의 («наш»)?",
+            "en": "How do you read 우리의 (“our”)?",
+            "zh": "우리의（我们的）怎么读？",
+            "uz": "우리의 («bizning») qanday oʻqiladi?",
+            "tg": "우리의 («аз мо») чӣ тавр хонда мешавад?"
+          },
+          "options": [
+            "urie",
+            "uriui",
+            "urii"
+          ],
+          "answer": "urie",
+          "why": {
+            "ru": "Частица 의 звучит как «э».",
+            "en": "The particle 의 sounds like “e”.",
+            "zh": "助词 의 读 e。",
+            "uz": "의 qoʻshimchasi «e» boʻladi.",
+            "tg": "Пасванди 의 «э» садо медиҳад."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Внизу слога пишется почти любая согласная, но звучат там только 7 звуков. Четыре вы уже знаете: [n] [m] [l] [ng]. Остальные три — глухие: язык или губы закрываются и замирают, без взрыва.",
+        "en": "Almost any consonant can be written at the bottom, but only 7 sounds are heard there. You know four already: [n] [m] [l] [ng]. The other three are stops: tongue or lips close and hold, with no release.",
+        "zh": "收音位置几乎什么辅音都能写，但只有 7 个读音。[n] [m] [l] [ng] 你已经会了。另外三个是塞音：舌头或嘴唇闭住不放开。",
+        "uz": "Pastda deyarli har qanday undosh yoziladi, lekin faqat 7 tovush eshitiladi. Toʻrttasini bilasiz: [n] [m] [l] [ng]. Qolgan uchtasida til yoki lablar yopilib to‘xtaydi, portlashsiz.",
+        "tg": "Дар поён қариб ҳар гуна ҳамсадо навишта мешавад, вале танҳо 7 садо шунида мешавад. Чортояшро медонед: [n] [m] [l] [ng]. Сетои дигар: забон ё лабҳо пӯшида мемонанд, бе таркиш."
+      },
+      "items": [
+        {
+          "ch": "ㄱ ㅋ ㄲ",
+          "rom": "[k]",
+          "say": "책",
+          "hint": {
+            "ru": "язык закрывает горло, без взрыва",
+            "en": "back of tongue closes, no release",
+            "zh": "舌根堵住，不爆破",
+            "uz": "til orqasi yopadi",
+            "tg": "қафои забон мебандад"
+          },
+          "img": {
+            "ru": "Все три внизу звучат одинаково — короткое «к» без выдоха.",
+            "en": "All three sound the same at the bottom: a short “k” with no puff.",
+            "zh": "这三个在下面读音一样：短促的 k，不送气。",
+            "uz": "Uchalasi pastda bir xil: qisqa «k», nafassiz.",
+            "tg": "Ҳар се дар поён якхела: «к»-и кӯтоҳ, бе нафас."
+          },
+          "ex": "책",
+          "exRom": "chaek",
+          "exTr": {
+            "ru": "книга",
+            "en": "book",
+            "zh": "书",
+            "uz": "kitob",
+            "tg": "китоб"
+          }
+        },
+        {
+          "ch": "ㄷ ㅅ ㅆ ㅈ ㅊ ㅌ ㅎ",
+          "rom": "[t]",
+          "say": "옷",
+          "hint": {
+            "ru": "кончик языка за зубами и замирает",
+            "en": "tongue tip on the ridge, stops",
+            "zh": "舌尖抵住上齿龈停住",
+            "uz": "til uchi tish ortida",
+            "tg": "нӯги забон паси дандон"
+          },
+          "img": {
+            "ru": "Семь букв внизу дают одно короткое «т».",
+            "en": "Seven letters at the bottom give one short “t”.",
+            "zh": "这七个字母在下面都读短促的 t。",
+            "uz": "Pastda yetti harf bitta qisqa «t» beradi.",
+            "tg": "Ҳафт ҳарф дар поён як «т»-и кӯтоҳ медиҳанд."
+          },
+          "ex": "옷",
+          "exRom": "ot",
+          "exTr": {
+            "ru": "одежда",
+            "en": "clothes",
+            "zh": "衣服",
+            "uz": "kiyim",
+            "tg": "либос"
+          }
+        },
+        {
+          "ch": "ㅂ ㅍ",
+          "rom": "[p]",
+          "say": "앞",
+          "hint": {
+            "ru": "губы смыкаются и замирают",
+            "en": "lips close and stop",
+            "zh": "双唇闭合停住",
+            "uz": "lablar yopiladi",
+            "tg": "лабҳо пӯшида"
+          },
+          "img": {
+            "ru": "Губы смыкаются и замирают: «п».",
+            "en": "Lips close and hold: “p”.",
+            "zh": "嘴唇闭上不放开：p。",
+            "uz": "Lablar yopilib toʻxtaydi: «p».",
+            "tg": "Лабҳо пӯшида мемонанд: «п»."
+          },
+          "ex": "밥",
+          "exRom": "bap",
+          "exTr": {
+            "ru": "варёный рис; еда",
+            "en": "cooked rice; meal",
+            "zh": "米饭；饭",
+            "uz": "guruch; ovqat",
+            "tg": "биринҷ; хӯрок"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 옷 («одежда»)?",
+            "en": "How does 옷 (“clothes”) sound?",
+            "zh": "옷（衣服）怎么读？",
+            "uz": "옷 («kiyim») qanday eshitiladi?",
+            "tg": "옷 («либос») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[옫]",
+            "[오스]",
+            "[오]"
+          ],
+          "answer": "[옫]",
+          "why": {
+            "ru": "ㅅ внизу звучит как [t].",
+            "en": "A final ㅅ sounds [t].",
+            "zh": "收音 ㅅ 读 [t]。",
+            "uz": "Pastdagi ㅅ [t] boʻladi.",
+            "tg": "ㅅ дар поён [t] садо медиҳад."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 앞 («перед»)?",
+            "en": "How does 앞 (“front”) sound?",
+            "zh": "앞（前面）怎么读？",
+            "uz": "앞 («old») qanday eshitiladi?",
+            "tg": "앞 («пеш») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[압]",
+            "[아프]",
+            "[악]"
+          ],
+          "answer": "[압]",
+          "why": {
+            "ru": "ㅍ внизу звучит как [p].",
+            "en": "A final ㅍ sounds [p].",
+            "zh": "收音 ㅍ 读 [p]。",
+            "uz": "Pastdagi ㅍ [p] boʻladi.",
+            "tg": "ㅍ дар поён [p] садо медиҳад."
+          }
+        }
+      ]
+    },
+    {
+      "note": {
+        "ru": "Иногда внизу стоят две буквы. Читается только одна из них. Вторая «просыпается», если дальше идёт гласная (урок 0.5).",
+        "en": "Sometimes two letters sit at the bottom. Only one is read. The other wakes up when a vowel follows (lesson 0.5).",
+        "zh": "有时下面有两个字母，只读其中一个。后面跟元音时，另一个才会读出来（第0.5课）。",
+        "uz": "Baʼzan pastda ikki harf turadi. Faqat bittasi oʻqiladi. Ikkinchisi keyin unli kelsa «uygʻonadi» (0.5-dars).",
+        "tg": "Баъзан дар поён ду ҳарф меистад. Танҳо яктояш хонда мешавад. Дуюмӣ агар садонок ояд «бедор» мешавад (дарси 0.5)."
+      },
+      "items": [
+        {
+          "ch": "ㄺ",
+          "rom": "[k]",
+          "say": "닭",
+          "hint": {
+            "ru": "из двух букв читается одна",
+            "en": "only one of the two is read",
+            "zh": "两个字母只读一个",
+            "uz": "bittasi oʻqiladi",
+            "tg": "яке хонда мешавад"
+          },
+          "img": {
+            "ru": "ㄹ + ㄱ: в слове 닭 читается ㄱ — [닥].",
+            "en": "ㄹ + ㄱ: in 닭 the ㄱ is read: [닥].",
+            "zh": "ㄹ + ㄱ：닭 读 ㄱ，即 [닥]。",
+            "uz": "ㄹ + ㄱ: 닭 da ㄱ oʻqiladi — [닥].",
+            "tg": "ㄹ + ㄱ: дар 닭 ㄱ хонда мешавад — [닥]."
+          },
+          "ex": "닭",
+          "exRom": "dak",
+          "exTr": {
+            "ru": "курица",
+            "en": "chicken",
+            "zh": "鸡",
+            "uz": "tovuq",
+            "tg": "мурғ"
+          }
+        },
+        {
+          "ch": "ㅄ",
+          "rom": "[p]",
+          "say": "값",
+          "hint": {
+            "ru": "из двух букв читается одна",
+            "en": "only one of the two is read",
+            "zh": "两个字母只读一个",
+            "uz": "bittasi oʻqiladi",
+            "tg": "яке хонда мешавад"
+          },
+          "img": {
+            "ru": "ㅂ + ㅅ: читается ㅂ — [갑].",
+            "en": "ㅂ + ㅅ: the ㅂ is read: [갑].",
+            "zh": "ㅂ + ㅅ：读 ㅂ，即 [갑]。",
+            "uz": "ㅂ + ㅅ: ㅂ oʻqiladi — [갑].",
+            "tg": "ㅂ + ㅅ: ㅂ хонда мешавад — [갑]."
+          },
+          "ex": "값",
+          "exRom": "gap",
+          "exTr": {
+            "ru": "цена",
+            "en": "price",
+            "zh": "价格",
+            "uz": "narx",
+            "tg": "нарх"
+          }
+        }
+      ],
+      "tasks": [
+        {
+          "prompt": {
+            "ru": "Как звучит 닭 («курица»)?",
+            "en": "How does 닭 (“chicken”) sound?",
+            "zh": "닭（鸡）怎么读？",
+            "uz": "닭 («tovuq») qanday eshitiladi?",
+            "tg": "닭 («мурғ») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[닥]",
+            "[달]",
+            "[다]"
+          ],
+          "answer": "[닥]",
+          "why": {
+            "ru": "Из ㄹ и ㄱ читается ㄱ.",
+            "en": "Of ㄹ and ㄱ, the ㄱ is read.",
+            "zh": "ㄹ 和 ㄱ 只读 ㄱ。",
+            "uz": "ㄹ va ㄱ dan ㄱ oʻqiladi.",
+            "tg": "Аз ㄹ ва ㄱ ㄱ хонда мешавад."
+          }
+        },
+        {
+          "prompt": {
+            "ru": "Как звучит 값 («цена»)?",
+            "en": "How does 값 (“price”) sound?",
+            "zh": "값（价格）怎么读？",
+            "uz": "값 («narx») qanday eshitiladi?",
+            "tg": "값 («нарх») чӣ тавр садо медиҳад?"
+          },
+          "options": [
+            "[갑]",
+            "[갓]",
+            "[가]"
+          ],
+          "answer": "[갑]",
+          "why": {
+            "ru": "Из ㅂ и ㅅ читается ㅂ.",
+            "en": "Of ㅂ and ㅅ, the ㅂ is read.",
+            "zh": "ㅂ 和 ㅅ 只读 ㅂ。",
+            "uz": "ㅂ va ㅅ dan ㅂ oʻqiladi.",
+            "tg": "Аз ㅂ ва ㅅ ㅂ хонда мешавад."
+          }
+        }
+      ]
     }
   ],
   "grammar": {

@@ -370,5 +370,21 @@
   "st_gram": "Include grammar (+30 min)",
   "st_prev": "Back",
   "st_next": "Next",
-  "st_finish": "Finish"
+  "st_finish": "Finish",
+  "abc_more": "More: how it works",
+  "abc_q1": "Which letter reads “{r}”?",
+  "abc_q2": "How do you read {c}?",
+  "abc_listen": "Listen",
+  "abc_kn_tab": "Know / not yet",
+  "abc_part": "Part {n} of {m}",
+  "abc_check": "Check yourself",
+  "abc_kt": "What do you remember?",
+  "abc_kp": "Look at the card, recall the sound, then flip it. Mark honestly: know it or not yet.",
+  "abc_tap": "Tap to check",
+  "abc_no": "Not yet",
+  "abc_yes": "I know it",
+  "abc_res": "I know {k} of {n}",
+  "abc_rest": "Not yet: tap one to go back to its card.",
+  "abc_all": "You remember everything! On to the words.",
+  "abc_rep": "Review “not yet”"
 }

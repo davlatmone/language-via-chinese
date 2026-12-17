@@ -15,6 +15,12 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
   (L.review || []).forEach((x, i) => { loc(x.prompt, `${f} review[${i}]`); need(x.options.includes(x.answer), `${f} review[${i}]: ответа нет среди вариантов`); });
   (L.grammar?.exercise || []).forEach((x, i) => { need(x.options.includes(x.answer) && x.question.includes('__'), `${f} exercise[${i}]: ответ/пропуск`); loc(x.why, `${f} exercise[${i}] why`); });
   (L.grammar?.sections || []).forEach((s, i) => { loc(s.title, `${f} grammar[${i}] title`); loc(s.body, `${f} grammar[${i}] body`); (s.rules || []).forEach((k) => need(L.grammar.rules[k], `${f} grammar[${i}]: нет правила ${k}`)); (s.compare || []).forEach((k) => need(L.grammar.compare[k], `${f} grammar[${i}]: нет сравнения ${k}`)); });
+  // блок 0: буквы по группам (2–3 карточки), вопросы группы только из показанного, ответ среди вариантов
+  (L.letters || []).forEach((g, i) => {
+    need(g.items?.length >= 1 && g.items.length <= 3, `${f} letters[${i}]: в группе должно быть 1–3 карточки`);
+    (g.items || []).forEach((it, j) => { need(it.ch && it.rom, `${f} letters[${i}].items[${j}]: нет ch/rom`); loc(it.hint, `${f} letters[${i}].items[${j}] hint`); if (it.img) loc(it.img, `${f} letters[${i}].items[${j}] img`); if (it.ex) loc(it.exTr, `${f} letters[${i}].items[${j}] exTr`); });
+    (g.tasks || []).forEach((q, j) => { loc(q.prompt, `${f} letters[${i}].tasks[${j}]`); need(q.options.includes(q.answer) && new Set(q.options).size === q.options.length, `${f} letters[${i}].tasks[${j}]: ответ/варианты`); });
+  });
   (L.soundQuiz || []).forEach((x, i) => need(x.options.includes(x.answer), `${f} soundQuiz[${i}]: ответа нет среди вариантов`));
   console.log(`${f}: ${L.words.length} слов, ${(L.text || []).length} фраз текста, ${(L.dialogue?.lines || []).length} реплик`);
 }
