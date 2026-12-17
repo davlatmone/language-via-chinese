@@ -1,0 +1,1258 @@
+{
+  "id": "lesson-38",
+  "slug": "lesson-38",
+  "number": 38,
+  "status": "ready",
+  "track": "learn",
+  "hz": "인터넷",
+  "title": {
+    "ru": "Урок 38. Телефон и интернет",
+    "en": "Lesson 38. Phones and the internet",
+    "zh": "第38课 · 手机和网络",
+    "uz": "38-dars. Telefon va internet",
+    "tg": "Дарси 38. Телефон ва интернет"
+  },
+  "subtitle": {
+    "ru": "Рассказать, что вы умеете и не умеете, объяснить, как что-то сделать в приложении: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + отрицание, -는 방법, -아/어도. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Say what you can and can’t do, and explain how to do something in an app: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + negative, -는 방법, -아/어도. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说说会做和不会做的事，解释怎么用应用程序：-(으)ㄹ 줄 알아요／몰라요、N밖에 + 否定、-는 방법、-아/어도。20个单词、4个语法、课文和对话。",
+    "uz": "Nimani bilish-bilmasligingiz, ilovada qanday qilish: -(으)ㄹ 줄 알아요, N밖에, -는 방법, -아/어도. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Чиро медонед ва намедонед, дар барнома чӣ тавр кардан: -(으)ㄹ 줄 알아요, N밖에, -는 방법, -아/어도. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 37",
+      "en": "Review of lesson 37",
+      "zh": "复习第37课",
+      "uz": "37-darsni takrorlash",
+      "tg": "Такрори дарси 37"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + отрицание, -는 방법, -아/어도",
+      "en": "Grammar: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + отрицание, -는 방법, -아/어도",
+      "zh": "语法：-(으)ㄹ 줄 알아요 / 몰라요、N밖에 + отрицание、-는 방법、-아/어도",
+      "uz": "Grammatika: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + отрицание, -는 방법, -아/어도",
+      "tg": "Грамматика: -(으)ㄹ 줄 알아요 / 몰라요, N밖에 + отрицание, -는 방법, -아/어도"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним спорт: -기 시작했어요, -(으)면서, -기 위해서, -기가 어려워요.",
+      "en": "Recall the sport lesson: -기 시작했어요, -(으)면서, -기 위해서, -기가 어려워요.",
+      "zh": "复习运动一课：-기 시작했어요、-(으)면서、-기 위해서、-기가 어려워요。",
+      "uz": "Sportni eslang: -기 시작했어요, -(으)면서, -기 위해서.",
+      "tg": "Варзишро ёд кунед: -기 시작했어요, -(으)면서, -기 위해서."
+    },
+    "words": {
+      "ru": "20 слов о телефоне и интернете: «приложение», «установить», «войти», «зарядить», «доставка», «загрузить (фото)».",
+      "en": "20 words about phones and the internet: “app”, “to install”, “to log in”, “to charge”, “delivery”, “to upload”.",
+      "zh": "20个关于手机和网络的词：“应用”“安装”“登录”“充电”“外卖”“上传”。",
+      "uz": "Telefon va internet haqida 20 soʻz: «ilova», «oʻrnatmoq», «kirmoq», «quvvatlamoq», «yetkazib berish».",
+      "tg": "20 калима дар бораи телефон ва интернет: «барнома», «насб кардан», «ворид шудан», «пур кардан», «расонидан»."
+    },
+    "gram": {
+      "ru": "«Я умею», «у меня осталось только…», «способ сделать» и «даже если» — всё, что нужно, чтобы объяснить приложение бабушке или попросить помощи у друга.",
+      "en": "“I know how to”, “I only have…left”, “the way to do” and “even if” — everything you need to explain an app to a grandma or ask a friend for help.",
+      "zh": "“我会……”“只剩……”“……的方法”和“即使……也”——给奶奶讲解应用、向朋友求助都用得上。",
+      "uz": "«Bilaman», «faqat … qoldi», «usul» va «hatto» — ilovani tushuntirish uchun hammasi.",
+      "tg": "«Медонам», «танҳо … монд», «усул» ва «ҳатто» — барои фаҳмондани барнома ҳама лозим."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет, как жить в Корее со смартфоном и как он учил бабушку Минджуна видеозвонкам. Найдите все 줄 알아요 / 몰라요.",
+      "en": "Li Wei writes about living in Korea with a smartphone and how he taught Minjun’s grandma to make video calls. Find every 줄 알아요 / 몰라요.",
+      "zh": "李伟写在韩国离不开智能手机的生活，以及他怎么教民俊的奶奶视频通话。找出所有的 줄 알아요／몰라요。",
+      "uz": "Li Vey Koreyada smartfon bilan hayot haqida yozadi.",
+      "tg": "Ли Вей дар бораи ҳаёт бо смартфон дар Корея менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "У Ли Вэя садится телефон, а он хочет заказать еду через приложение. Минджун помогает. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei’s phone is dying and he wants to order food through an app. Minjun helps. Listen first, then pick a role.",
+      "zh": "李伟手机快没电了，他想用应用点外卖。民俊来帮忙。先听，再选一个角色。",
+      "uz": "Li Veyning telefoni oʻchyapti, u ilova orqali ovqat buyurtma qilmoqchi.",
+      "tg": "Телефони Ли Вей хомӯш мешавад, ӯ мехоҳад тавассути барнома хӯрок фармоиш диҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«С прошлой недели начал бегать.»",
+        "en": "“I started running last week.”",
+        "zh": "“上周开始跑步了。”",
+        "uz": "«Oʻtgan haftadan yugurishni boshladim.»",
+        "tg": "«Аз ҳафтаи гузашта давиданро сар кардам.»"
+      },
+      "options": [
+        "지난주부터 달리고 시작했어요.",
+        "지난주부터 달리기 시작했어요.",
+        "지난주부터 달리기를 시작해요했어요."
+      ],
+      "answer": "지난주부터 달리기 시작했어요.",
+      "why": {
+        "ru": "«начал» → -기 시작했어요",
+        "en": "“started” → -기 시작했어요",
+        "zh": "“开始” → -기 시작했어요",
+        "uz": "→ 달리기 시작했어요",
+        "tg": "→ 달리기 시작했어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Бегаю, слушая музыку.»",
+        "en": "“I run while listening to music.”",
+        "zh": "“我边听音乐边跑步。”",
+        "uz": "«Musiqa tinglab yuguraman.»",
+        "tg": "«Мусиқӣ гӯш карда медавам.»"
+      },
+      "options": [
+        "음악을 들면서 달려요.",
+        "음악을 듣으면서 달려요.",
+        "음악을 들으면서 달려요."
+      ],
+      "answer": "음악을 들으면서 달려요.",
+      "why": {
+        "ru": "듣다: ㄷ → ㄹ + 으면서",
+        "en": "듣다: ㄷ → ㄹ + 으면서",
+        "zh": "듣다：ㄷ → ㄹ + 으면서",
+        "uz": "→ 들으면서",
+        "tg": "→ 들으면서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Ради здоровья хожу пешком.»",
+        "en": "“I walk for my health.”",
+        "zh": "“为了健康我走路。”",
+        "uz": "«Salomatlik uchun piyoda yuraman.»",
+        "tg": "«Барои саломатӣ пиёда меравам.»"
+      },
+      "options": [
+        "건강을 위해서 걸어요.",
+        "건강을 위하기서 걸어요.",
+        "건강이 위해서 걸어요."
+      ],
+      "answer": "건강을 위해서 걸어요.",
+      "why": {
+        "ru": "N을/를 위해서",
+        "en": "N을/를 위해서",
+        "zh": "N을/를 위해서",
+        "uz": "→ 건강을 위해서",
+        "tg": "→ 건강을 위해서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Рано вставать тяжело.»",
+        "en": "“Getting up early is hard.”",
+        "zh": "“早起很难。”",
+        "uz": "«Erta turish qiyin.»",
+        "tg": "«Барвақт хестан душвор.»"
+      },
+      "options": [
+        "일찍 일어나기가 힘들어요.",
+        "일찍 일어나고가 힘들어요.",
+        "일찍 일어나기를 힘들어요."
+      ],
+      "answer": "일찍 일어나기가 힘들어요.",
+      "why": {
+        "ru": "-기가 힘들어요",
+        "en": "-기가 힘들어요",
+        "zh": "-기가 힘들어요",
+        "uz": "→ 일어나기가",
+        "tg": "→ 일어나기가"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я поправился на 3 кг.»",
+        "en": "“I put on 3 kg.”",
+        "zh": "“我胖了3公斤。”",
+        "uz": "«3 kilo semirdim.»",
+        "tg": "«3 кило фарбеҳ шудам.»"
+      },
+      "options": [
+        "3킬로그램 살이 쪘어요.",
+        "3킬로그램 살을 뺐어요.",
+        "3킬로그램 살이 빠졌어요."
+      ],
+      "answer": "3킬로그램 살이 쪘어요.",
+      "why": {
+        "ru": "толстеть → 살이 찌다",
+        "en": "gain weight → 살이 찌다",
+        "zh": "长胖 → 살이 찌다",
+        "uz": "→ 살이 쪘어요",
+        "tg": "→ 살이 쪘어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "앱",
+      "rom": "aep",
+      "meaning": {
+        "ru": "приложение",
+        "en": "app",
+        "zh": "应用（App）",
+        "uz": "ilova",
+        "tg": "барнома"
+      },
+      "note": {
+        "ru": "앱을 깔아요 — ставлю приложение (разг.)",
+        "en": "앱을 깔아요 = I install an app (casual)",
+        "zh": "앱을 깔아요＝装应用（口语）",
+        "uz": "ilova oʻrnataman",
+        "tg": "барнома насб мекунам"
+      }
+    },
+    {
+      "ko": "설치하다",
+      "rom": "seolchihada",
+      "meaning": {
+        "ru": "устанавливать",
+        "en": "to install",
+        "zh": "安装",
+        "uz": "oʻrnatmoq",
+        "tg": "насб кардан"
+      }
+    },
+    {
+      "ko": "업데이트",
+      "rom": "eopdeiteu",
+      "meaning": {
+        "ru": "обновление",
+        "en": "update",
+        "zh": "更新",
+        "uz": "yangilanish",
+        "tg": "навсозӣ"
+      }
+    },
+    {
+      "ko": "회원가입",
+      "rom": "hoewongaip",
+      "meaning": {
+        "ru": "регистрация",
+        "en": "sign-up, registration",
+        "zh": "注册会员",
+        "uz": "roʻyxatdan oʻtish",
+        "tg": "бақайдгирӣ"
+      },
+      "note": {
+        "ru": "회원가입을 해요 — регистрируюсь",
+        "en": "회원가입을 해요 = I sign up",
+        "zh": "회원가입을 해요＝注册",
+        "uz": "roʻyxatdan oʻtaman",
+        "tg": "бақайд мегирам"
+      }
+    },
+    {
+      "ko": "로그인",
+      "rom": "rogeuin",
+      "meaning": {
+        "ru": "вход (в аккаунт)",
+        "en": "log-in",
+        "zh": "登录",
+        "uz": "kirish",
+        "tg": "воридшавӣ"
+      }
+    },
+    {
+      "ko": "계정",
+      "rom": "gyejeong",
+      "meaning": {
+        "ru": "аккаунт",
+        "en": "account",
+        "zh": "账号",
+        "uz": "hisob (akkaunt)",
+        "tg": "ҳисоб (аккаунт)"
+      }
+    },
+    {
+      "ko": "검색하다",
+      "rom": "geomsaekada",
+      "meaning": {
+        "ru": "искать (в интернете)",
+        "en": "to search (online)",
+        "zh": "搜索",
+        "uz": "qidirmoq",
+        "tg": "ҷустуҷӯ кардан"
+      }
+    },
+    {
+      "ko": "주문하다",
+      "rom": "jumunhada",
+      "meaning": {
+        "ru": "заказывать",
+        "en": "to order",
+        "zh": "订购，点（菜）",
+        "uz": "buyurtma qilmoq",
+        "tg": "фармоиш додан"
+      }
+    },
+    {
+      "ko": "배달",
+      "rom": "baedal",
+      "meaning": {
+        "ru": "доставка",
+        "en": "delivery",
+        "zh": "外卖，配送",
+        "uz": "yetkazib berish",
+        "tg": "расонидан"
+      },
+      "note": {
+        "ru": "배달 음식 — еда с доставкой",
+        "en": "배달 음식 = delivery food",
+        "zh": "배달 음식＝外卖",
+        "uz": "yetkazib berilgan ovqat",
+        "tg": "хӯроки расонидашуда"
+      }
+    },
+    {
+      "ko": "배터리",
+      "rom": "baeteori",
+      "meaning": {
+        "ru": "батарея, заряд",
+        "en": "battery",
+        "zh": "电池，电量",
+        "uz": "batareya",
+        "tg": "батарея"
+      },
+      "note": {
+        "ru": "배터리가 다 됐어요 — сел телефон",
+        "en": "배터리가 다 됐어요 = my battery’s dead",
+        "zh": "배터리가 다 됐어요＝没电了",
+        "uz": "batareya tugadi",
+        "tg": "батарея тамом шуд"
+      }
+    },
+    {
+      "ko": "충전하다",
+      "rom": "chungjeonhada",
+      "meaning": {
+        "ru": "заряжать",
+        "en": "to charge",
+        "zh": "充电",
+        "uz": "quvvatlamoq",
+        "tg": "пур кардан"
+      },
+      "note": {
+        "ru": "교통카드를 충전해요 — пополняю проездной",
+        "en": "교통카드를 충전해요 = I top up my transport card",
+        "zh": "교통카드를 충전해요＝给交通卡充值",
+        "uz": "kartani toʻldiraman",
+        "tg": "кортро пур мекунам"
+      }
+    },
+    {
+      "ko": "충전기",
+      "rom": "chungjeongi",
+      "meaning": {
+        "ru": "зарядка (устройство)",
+        "en": "charger",
+        "zh": "充电器",
+        "uz": "quvvatlagich",
+        "tg": "пуркунак"
+      }
+    },
+    {
+      "ko": "화면",
+      "rom": "hwamyeon",
+      "meaning": {
+        "ru": "экран",
+        "en": "screen",
+        "zh": "屏幕",
+        "uz": "ekran",
+        "tg": "экран"
+      }
+    },
+    {
+      "ko": "누르다",
+      "rom": "nureuda",
+      "meaning": {
+        "ru": "нажимать",
+        "en": "to press",
+        "zh": "按",
+        "uz": "bosmoq",
+        "tg": "пахш кардан"
+      },
+      "note": {
+        "ru": "르: 눌러요, 버튼을 누르세요",
+        "en": "르: 눌러요, 버튼을 누르세요",
+        "zh": "르：눌러요、버튼을 누르세요",
+        "uz": "→ 눌러요",
+        "tg": "→ 눌러요"
+      }
+    },
+    {
+      "ko": "고장 나다",
+      "rom": "gojang nada",
+      "meaning": {
+        "ru": "сломаться",
+        "en": "to break down",
+        "zh": "坏，出故障",
+        "uz": "buzilmoq",
+        "tg": "вайрон шудан"
+      },
+      "note": {
+        "ru": "휴대폰이 고장 났어요 — телефон сломался",
+        "en": "휴대폰이 고장 났어요 = my phone is broken",
+        "zh": "휴대폰이 고장 났어요＝手机坏了",
+        "uz": "telefon buzildi",
+        "tg": "телефон вайрон шуд"
+      }
+    },
+    {
+      "ko": "노트북",
+      "rom": "noteubuk",
+      "meaning": {
+        "ru": "ноутбук",
+        "en": "laptop",
+        "zh": "笔记本电脑",
+        "uz": "noutbuk",
+        "tg": "ноутбук"
+      }
+    },
+    {
+      "ko": "동영상",
+      "rom": "dongyeongsang",
+      "meaning": {
+        "ru": "видео",
+        "en": "video",
+        "zh": "视频",
+        "uz": "video",
+        "tg": "видео"
+      }
+    },
+    {
+      "ko": "올리다",
+      "rom": "ollida",
+      "meaning": {
+        "ru": "выкладывать, загружать",
+        "en": "to upload, post",
+        "zh": "上传，发布",
+        "uz": "joylamoq",
+        "tg": "гузоштан"
+      },
+      "note": {
+        "ru": "사진을 올려요 — выкладываю фото",
+        "en": "사진을 올려요 = I post a photo",
+        "zh": "사진을 올려요＝发照片",
+        "uz": "rasm joylayman",
+        "tg": "акс мегузорам"
+      }
+    },
+    {
+      "ko": "댓글",
+      "rom": "daetgeul",
+      "meaning": {
+        "ru": "комментарий",
+        "en": "comment",
+        "zh": "评论，留言",
+        "uz": "izoh",
+        "tg": "шарҳ"
+      },
+      "note": {
+        "ru": "댓글을 달아요 — пишу комментарий",
+        "en": "댓글을 달아요 = I leave a comment",
+        "zh": "댓글을 달아요＝留言",
+        "uz": "izoh yozaman",
+        "tg": "шарҳ менависам"
+      }
+    },
+    {
+      "ko": "방법",
+      "rom": "bangbeop",
+      "meaning": {
+        "ru": "способ",
+        "en": "way, method",
+        "zh": "方法",
+        "uz": "usul",
+        "tg": "усул"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄹ 줄 알아요 / 몰라요 — умею / не умею",
+          "en": "1. -(으)ㄹ 줄 알아요 / 몰라요 — know how / don’t know how",
+          "zh": "1. -(으)ㄹ 줄 알아요／몰라요 —— 会／不会",
+          "uz": "1. -(으)ㄹ 줄 알아요 / 몰라요 — bilaman / bilmayman",
+          "tg": "1. -(으)ㄹ 줄 알아요 / 몰라요 — медонам / намедонам"
+        },
+        "body": {
+          "ru": "줄 — «способ», и -(으)ㄹ 줄 알다 = «знать, как делать», то есть «уметь»: 운전할 줄 알아요 — умею водить; 김치를 만들 줄 몰라요 — не умею делать кимчи. Гласная и ㄹ + ㄹ 줄, согласная + 을 줄: 할 줄, 읽을 줄, 만들 줄. Сравните с -(으)ㄹ 수 있어요 (урок 14): 수 있다 — «могу» (есть возможность), 줄 알다 — «умею» (есть навык). Не умею водить — 운전할 줄 몰라요; сегодня не могу (выпил) — 오늘은 운전할 수 없어요.",
+          "en": "줄 means “way”, so -(으)ㄹ 줄 알다 = “know how to do”, i.e. “can (have the skill)”: 운전할 줄 알아요 = I can drive; 김치를 만들 줄 몰라요 = I don’t know how to make kimchi. Vowel and ㄹ + ㄹ 줄, consonant + 을 줄: 할 줄, 읽을 줄, 만들 줄. Compare -(으)ㄹ 수 있어요 (lesson 14): 수 있다 is “can” (it’s possible), 줄 알다 is “know how” (a skill). Can’t drive at all — 운전할 줄 몰라요; can’t drive today (had a drink) — 오늘은 운전할 수 없어요.",
+          "zh": "줄 是“方法”，-(으)ㄹ 줄 알다＝“知道怎么做”，也就是“会”：운전할 줄 알아요＝我会开车；김치를 만들 줄 몰라요＝我不会做泡菜。元音和 ㄹ + ㄹ 줄，辅音 + 을 줄：할 줄、읽을 줄、만들 줄。比较 -(으)ㄹ 수 있어요（第14课）：수 있다 是“能”（有可能），줄 알다 是“会”（有技能）。根本不会开车——운전할 줄 몰라요；今天不能开（喝了酒）——오늘은 운전할 수 없어요。",
+          "uz": "-(으)ㄹ 줄 알아요 — bilaman (koʻnikma): 운전할 줄 알아요. 수 있다 — imkon.",
+          "tg": "-(으)ㄹ 줄 알아요 — медонам (малака): 운전할 줄 알아요. 수 있다 — имкон."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. N밖에 + отрицание — только",
+          "en": "2. N밖에 + negative — only",
+          "zh": "2. N밖에 + 否定 —— 只",
+          "uz": "2. N밖에 + inkor — faqat",
+          "tg": "2. N밖에 + инкор — танҳо"
+        },
+        "body": {
+          "ru": "밖에 значит «кроме», и поэтому после него всегда отрицание: 배터리가 5%밖에 없어요 — заряда только 5% (кроме 5% нет); 한국어를 1년밖에 안 배웠어요 — учил корейский всего год. Сравните с 만 (урок 13): 만 — нейтральное «только», 밖에 — «только, и этого мало». 커피만 마셔요 — пью только кофе; 커피밖에 없어요 — есть только кофе (жаль).",
+          "en": "밖에 means “apart from”, so it’s always followed by a negative: 배터리가 5%밖에 없어요 = I’ve only got 5% battery (nothing apart from 5%); 한국어를 1년밖에 안 배웠어요 = I’ve only studied Korean for a year. Compare 만 (lesson 13): 만 is a neutral “only”, 밖에 is “only, and that’s not much”. 커피만 마셔요 = I only drink coffee; 커피밖에 없어요 = there’s only coffee (sadly).",
+          "zh": "밖에 是“……以外”，所以后面一定接否定：배터리가 5%밖에 없어요＝电量只剩5%（除了5%没有了）；한국어를 1년밖에 안 배웠어요＝韩语只学了一年。比较 만（第13课）：만 是中性的“只”，밖에 是“只有……（太少了）”。커피만 마셔요＝只喝咖啡；커피밖에 없어요＝只有咖啡（可惜）。",
+          "uz": "밖에 + inkor = faqat (kam): 5%밖에 없어요. 만 — betaraf.",
+          "tg": "밖에 + инкор = танҳо (кам): 5%밖에 없어요. 만 — бетараф."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -는 방법 — способ",
+          "en": "3. -는 방법 — how to, the way to",
+          "zh": "3. -는 방법 —— ……的方法",
+          "uz": "3. -는 방법 — usul",
+          "tg": "3. -는 방법 — усул"
+        },
+        "body": {
+          "ru": "Определение -는 (урок 33) + 방법 «способ» = «как делать»: 앱을 설치하는 방법 — как установить приложение; 김치를 만드는 방법 — как делать кимчи. Спросить: …는 방법을 알아요? / 가르쳐 주세요: 영상 통화하는 방법을 가르쳐 주세요 — научите, как звонить по видео. То же с другими словами: 사용법 «инструкция», 요리법 «рецепт».",
+          "en": "The modifier -는 (lesson 33) + 방법 “way” = “how to”: 앱을 설치하는 방법 = how to install an app; 김치를 만드는 방법 = how to make kimchi. To ask: …는 방법을 알아요? / 가르쳐 주세요 — 영상 통화하는 방법을 가르쳐 주세요 = teach me how to make a video call. Related words: 사용법 “instructions”, 요리법 “recipe”.",
+          "zh": "定语 -는（第33课）+ 방법“方法”＝“怎么做”：앱을 설치하는 방법＝安装应用的方法；김치를 만드는 방법＝做泡菜的方法。提问：……는 방법을 알아요?／가르쳐 주세요：영상 통화하는 방법을 가르쳐 주세요＝教我怎么视频通话。相关词：사용법“使用方法”、요리법“做法”。",
+          "uz": "-는 방법 = qanday qilish: 설치하는 방법, 만드는 방법을 가르쳐 주세요.",
+          "tg": "-는 방법 = чӣ тавр кардан: 설치하는 방법, 만드는 방법을 가르쳐 주세요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -아/어도 — даже если",
+          "en": "4. -아/어도 — even if",
+          "zh": "4. -아/어도 —— 即使……也",
+          "uz": "4. -아/어도 — hatto …sa ham",
+          "tg": "4. -아/어도 — ҳатто агар"
+        },
+        "body": {
+          "ru": "-아/어도 вы знаете в «можно» (-아/어도 돼요, урок 20). Само по себе оно значит «даже если, хотя»: 버튼을 눌러도 안 켜져요 — даже если нажать кнопку, не включается; 비가 와도 운동하러 가요 — даже если дождь, иду заниматься. С 아무리 «как ни» — сильнее: 아무리 찾아도 없어요 — как ни ищу, нет.",
+          "en": "You know -아/어도 from “may” (-아/어도 돼요, lesson 20). On its own it means “even if, even though”: 버튼을 눌러도 안 켜져요 = even if I press the button, it won’t turn on; 비가 와도 운동하러 가요 = I go to exercise even if it rains. With 아무리 “however much” it’s stronger: 아무리 찾아도 없어요 = no matter how hard I look, it isn’t there.",
+          "zh": "-아/어도 你在“可以”（-아/어도 돼요，第20课）里见过。单独用表示“即使……也”：버튼을 눌러도 안 켜져요＝按了按钮也开不了；비가 와도 운동하러 가요＝下雨也去运动。加上 아무리“不管怎么”语气更强：아무리 찾아도 없어요＝怎么找也找不到。",
+          "uz": "-아/어도 — hatto …sa ham: 눌러도 안 켜져요. 아무리 찾아도 없어요.",
+          "tg": "-아/어도 — ҳатто агар: 눌러도 안 켜져요. 아무리 찾아도 없어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-(으)ㄹ 줄 알아요",
+          "examples": "운전할 줄 알아요 · 읽을 줄 알아요",
+          "label": {
+            "ru": "умею",
+            "en": "can (skill)",
+            "zh": "会",
+            "uz": "bilaman",
+            "tg": "медонам"
+          }
+        },
+        {
+          "form": "-(으)ㄹ 줄 몰라요",
+          "examples": "만들 줄 몰라요",
+          "label": {
+            "ru": "не умею",
+            "en": "can’t (no skill)",
+            "zh": "不会",
+            "uz": "bilmayman",
+            "tg": "намедонам"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N밖에 없어요 / 안 V",
+          "examples": "5%밖에 없어요 · 1년밖에 안 배웠어요",
+          "label": {
+            "ru": "только (мало)",
+            "en": "only (not much)",
+            "zh": "只（太少）",
+            "uz": "faqat (kam)",
+            "tg": "танҳо (кам)"
+          }
+        },
+        {
+          "form": "N만",
+          "examples": "커피만 마셔요",
+          "label": {
+            "ru": "сравните",
+            "en": "compare",
+            "zh": "比较",
+            "uz": "solishtiring",
+            "tg": "муқоиса"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-는 방법",
+          "examples": "설치하는 방법 · 만드는 방법",
+          "label": {
+            "ru": "способ",
+            "en": "the way to",
+            "zh": "方法",
+            "uz": "usul",
+            "tg": "усул"
+          }
+        },
+        {
+          "form": "…는 방법을 가르쳐 주세요",
+          "examples": "주문하는 방법을 가르쳐 주세요",
+          "label": {
+            "ru": "просьба",
+            "en": "asking",
+            "zh": "请求",
+            "uz": "iltimos",
+            "tg": "хоҳиш"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-아/어도",
+          "examples": "눌러도 안 켜져요 · 비가 와도 가요",
+          "label": {
+            "ru": "даже если",
+            "en": "even if",
+            "zh": "即使",
+            "uz": "hatto",
+            "tg": "ҳатто агар"
+          }
+        },
+        {
+          "form": "아무리 -아/어도",
+          "examples": "아무리 찾아도 없어요",
+          "label": {
+            "ru": "как ни",
+            "en": "no matter how",
+            "zh": "不管怎么",
+            "uz": "qanchalik",
+            "tg": "ҳар қадар"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "저는 한국어로 타자를 칠 줄 알아요.",
+        "rom": "Jeoneun Hangukeoro tajareul chil jul arayo.",
+        "tr": {
+          "ru": "Я умею печатать по-корейски.",
+          "en": "I can type in Korean.",
+          "zh": "我会用韩语打字。",
+          "uz": "Koreyscha yoza olaman.",
+          "tg": "Бо кореягӣ чоп карда метавонам."
+        },
+        "note": {
+          "ru": "타자를 치다 — печатать на клавиатуре",
+          "en": "타자를 치다 = to type",
+          "zh": "타자를 치다＝打字",
+          "uz": "klaviaturada yozmoq",
+          "tg": "чоп кардан"
+        }
+      },
+      {
+        "ko": "우리 할머니는 스마트폰을 쓸 줄 모르세요.",
+        "rom": "Uri halmeonineun seumateuponeul sseul jul moreuseyo.",
+        "tr": {
+          "ru": "Моя бабушка не умеет пользоваться смартфоном.",
+          "en": "My grandma doesn’t know how to use a smartphone.",
+          "zh": "我奶奶不会用智能手机。",
+          "uz": "Buvim smartfondan foydalanishni bilmaydi.",
+          "tg": "Бибиам истифодаи смартфонро намедонанд."
+        },
+        "note": {
+          "ru": "о старшем → 모르세요",
+          "en": "about an elder → 모르세요",
+          "zh": "说长辈 → 모르세요",
+          "uz": "katta → 모르세요",
+          "tg": "калонсол → 모르세요"
+        }
+      },
+      {
+        "ko": "배터리가 3%밖에 안 남았어요! 충전기 있어요?",
+        "rom": "Baeteoriga 3%bakke an namasseoyo! Chungjeongi isseoyo?",
+        "tr": {
+          "ru": "Заряда осталось всего 3%! У вас есть зарядка?",
+          "en": "I’ve only got 3% battery left! Have you got a charger?",
+          "zh": "电量只剩3%了！你有充电器吗？",
+          "uz": "Batareya faqat 3% qoldi! Quvvatlagich bormi?",
+          "tg": "Батарея танҳо 3% монд! Пуркунак доред?"
+        },
+        "note": {
+          "ru": "남다 — оставаться",
+          "en": "남다 = to be left",
+          "zh": "남다＝剩下",
+          "uz": "qolmoq",
+          "tg": "мондан"
+        }
+      },
+      {
+        "ko": "이 앱에서 음식을 주문하는 방법을 가르쳐 주세요.",
+        "rom": "I aebeseo eumsigeul jumunhaneun bangbeobeul gareuchyeo juseyo.",
+        "tr": {
+          "ru": "Научите, как заказывать еду в этом приложении.",
+          "en": "Please show me how to order food in this app.",
+          "zh": "请教我在这个应用上点餐的方法。",
+          "uz": "Bu ilovada ovqat buyurtma qilishni oʻrgating.",
+          "tg": "Тарзи фармоиши хӯрокро дар ин барнома ёд диҳед."
+        }
+      },
+      {
+        "ko": "아무리 눌러도 화면이 안 켜져요. 고장 난 것 같아요.",
+        "rom": "Amuri nulleodo hwamyeoni an kyeojyeoyo. Gojang nan geot gatayo.",
+        "tr": {
+          "ru": "Сколько ни нажимаю, экран не включается. Кажется, сломался.",
+          "en": "No matter how much I press it, the screen won’t turn on. I think it’s broken.",
+          "zh": "怎么按屏幕都不亮，好像坏了。",
+          "uz": "Qancha bossam ham ekran yonmayapti. Buzilgan shekilli.",
+          "tg": "Ҳар қадар пахш кунам ҳам, экран даргирон намешавад. Гумон мекунам вайрон шуд."
+        },
+        "note": {
+          "ru": "켜지다 — включаться",
+          "en": "켜지다 = to turn on",
+          "zh": "켜지다＝（被）打开",
+          "uz": "yonmoq",
+          "tg": "даргирон шудан"
+        }
+      },
+      {
+        "ko": "사진을 올렸는데 댓글이 벌써 열 개나 달렸어요.",
+        "rom": "Sajineul ollyeonneunde daetgeuri beolsseo yeol gaena dallyeosseoyo.",
+        "tr": {
+          "ru": "Выложил фото — а уже целых десять комментариев.",
+          "en": "I posted a photo and it already has ten comments.",
+          "zh": "我发了照片，已经有十条评论了。",
+          "uz": "Rasm joyladim, allaqachon oʻnta izoh bor.",
+          "tg": "Акс гузоштам, аллакай даҳ шарҳ ҳаст."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저는 피아노를 __ 줄 알아요.",
+        "options": [
+          "치는",
+          "칠"
+        ],
+        "answer": "칠",
+        "why": {
+          "ru": "гласная → ㄹ 줄",
+          "en": "vowel → ㄹ 줄",
+          "zh": "元音 → ㄹ 줄",
+          "uz": "→ 칠 줄",
+          "tg": "→ 칠 줄"
+        }
+      },
+      {
+        "question": "민준 씨는 요리를 __ 줄 몰라요.",
+        "options": [
+          "한",
+          "할"
+        ],
+        "answer": "할",
+        "why": {
+          "ru": "навык → -(으)ㄹ 줄 몰라요",
+          "en": "skill → -(으)ㄹ 줄 몰라요",
+          "zh": "技能 → -(으)ㄹ 줄 몰라요",
+          "uz": "→ 할 줄",
+          "tg": "→ 할 줄"
+        }
+      },
+      {
+        "question": "이 영어 단어를 __ 줄 알아요?",
+        "options": [
+          "읽을",
+          "읽"
+        ],
+        "answer": "읽을",
+        "why": {
+          "ru": "согласная → 을 줄",
+          "en": "consonant → 을 줄",
+          "zh": "有收音 → 을 줄",
+          "uz": "→ 읽을 줄",
+          "tg": "→ 읽을 줄"
+        }
+      },
+      {
+        "question": "지갑에 천 원__ 없어요.",
+        "options": [
+          "만",
+          "밖에"
+        ],
+        "answer": "밖에",
+        "why": {
+          "ru": "«только (мало)» + отрицание → 밖에",
+          "en": "“only” + negative → 밖에",
+          "zh": "“只” + 否定 → 밖에",
+          "uz": "→ 밖에",
+          "tg": "→ 밖에"
+        }
+      },
+      {
+        "question": "어제 두 시간밖에 __ 잤어요.",
+        "options": [
+          "잘",
+          "안"
+        ],
+        "answer": "안",
+        "why": {
+          "ru": "밖에 + отрицание",
+          "en": "밖에 + negative",
+          "zh": "밖에 + 否定",
+          "uz": "→ 안",
+          "tg": "→ 안"
+        }
+      },
+      {
+        "question": "교통카드를 __ 방법을 몰라요.",
+        "options": [
+          "충전하는",
+          "충전할"
+        ],
+        "answer": "충전하는",
+        "why": {
+          "ru": "способ → -는 방법",
+          "en": "the way to → -는 방법",
+          "zh": "方法 → -는 방법",
+          "uz": "→ 충전하는",
+          "tg": "→ 충전하는"
+        }
+      },
+      {
+        "question": "약을 __ 머리가 계속 아파요.",
+        "options": [
+          "먹으면",
+          "먹어도"
+        ],
+        "answer": "먹어도",
+        "why": {
+          "ru": "«даже если» → -아/어도",
+          "en": "“even if” → -아/어도",
+          "zh": "“即使” → -아/어도",
+          "uz": "→ 먹어도",
+          "tg": "→ 먹어도"
+        }
+      },
+      {
+        "question": "이 버튼을 __ 돼요.",
+        "options": [
+          "누르면",
+          "누르도"
+        ],
+        "answer": "누르면",
+        "why": {
+          "ru": "«достаточно» → -(으)면 돼요",
+          "en": "“all you need” → -(으)면 돼요",
+          "zh": "“就行” → -(으)면 돼요",
+          "uz": "→ 누르면",
+          "tg": "→ 누르면"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "한국에서는 휴대폰이 없으면 살기 힘들어요. 버스도, 은행도, 식당도 다 앱으로 해요.",
+      "rom": "Hangukeseoneun hyudaeponi eopseumyeon salgi himdeureoyo. Beoseudo, eunhaengdo, sikdangdo da aebeuro haeyo.",
+      "tr": {
+        "ru": "В Корее без телефона жить трудно. И автобус, и банк, и ресторан — всё через приложения.",
+        "en": "In Korea it’s hard to live without a phone. Buses, banks, restaurants — it’s all done with apps.",
+        "zh": "在韩国没有手机很难生活。公交、银行、饭店，全都用应用。",
+        "uz": "Koreyada telefonsiz yashash qiyin. Avtobus, bank, restoran — hammasi ilova orqali.",
+        "tg": "Дар Корея бе телефон зиндагӣ душвор. Автобус, бонк, тарабхона — ҳама бо барнома."
+      }
+    },
+    {
+      "ko": "처음 왔을 때 저는 배달 앱을 쓸 줄 몰라서 편의점 도시락밖에 못 먹었어요.",
+      "rom": "Cheoeum wasseul ttae jeoneun baedal aebeul sseul jul mollaseo pyeonuijeom dosirakbakke mot meogeosseoyo.",
+      "tr": {
+        "ru": "Когда я только приехал, не умел пользоваться приложением доставки и ел только ланч-боксы из магазина.",
+        "en": "When I first came, I didn’t know how to use delivery apps, so I could only eat convenience store lunchboxes.",
+        "zh": "刚来的时候我不会用外卖应用，只能吃便利店的便当。",
+        "uz": "Ilk kelganimda yetkazib berish ilovasini bilmasdim, faqat doʻkon tushligini yerdim.",
+        "tg": "Вақте нав омадам, барномаи расониданро намедонистам, танҳо хӯроки мағоза мехӯрдам."
+      },
+      "note": {
+        "ru": "도시락 — ланч-бокс",
+        "en": "도시락 = lunchbox",
+        "zh": "도시락＝便当",
+        "uz": "tushlik qutisi",
+        "tg": "қуттии хӯрок"
+      }
+    },
+    {
+      "ko": "회원가입을 하려면 한국 전화번호가 필요했어요. 그래서 민준 씨가 도와줬어요.",
+      "rom": "Hoewongaibeul haryeomyeon Hanguk jeonhwabeonhoga piryohaesseoyo. Geuraeseo Minjun ssiga dowajwosseoyo.",
+      "tr": {
+        "ru": "Чтобы зарегистрироваться, нужен был корейский номер. Поэтому помог Минджун.",
+        "en": "To sign up I needed a Korean phone number, so Minjun helped me.",
+        "zh": "要注册需要韩国手机号，所以民俊帮了我。",
+        "uz": "Roʻyxatdan oʻtish uchun koreys raqami kerak edi. Minjun yordam berdi.",
+        "tg": "Барои бақайдгирӣ рақами кореягӣ лозим буд. Минҷун кӯмак кард."
+      }
+    },
+    {
+      "ko": "이번 추석에는 제가 민준 씨 할머니를 도와 드렸어요. 할머니께서 영상 통화를 하실 줄 모르셨어요.",
+      "rom": "Ibeon Chuseokeneun jega Minjun ssi halmeonireul dowa deuryeosseoyo. Halmeonikkeseo yeongsang tonghwareul hasil jul moreusyeosseoyo.",
+      "tr": {
+        "ru": "А на 추석 уже я помог бабушке Минджуна. Она не умела звонить по видео.",
+        "en": "This 추석 it was my turn to help Minjun’s grandma. She didn’t know how to make video calls.",
+        "zh": "这个中秋轮到我帮民俊的奶奶了。奶奶不会视频通话。",
+        "uz": "Bu 추석da men Minjunning buvisiga yordam berdim. U video qoʻngʻiroqni bilmasdi.",
+        "tg": "Дар 추석 ман ба бибии Минҷун кӯмак кардам. Ӯ видео-зангро намедонистанд."
+      }
+    },
+    {
+      "ko": "큰 글씨로 영상 통화하는 방법을 종이에 써 드렸어요. \"초록색 버튼을 누르시면 돼요.\"",
+      "rom": "Keun geulssiro yeongsang tonghwahaneun bangbeobeul jongie sseo deuryeosseoyo. \"choroksaek beoteuneul nureusimyeon dwaeyo.\"",
+      "tr": {
+        "ru": "Я написал ей крупными буквами на бумаге, как звонить по видео: «Просто нажмите зелёную кнопку».",
+        "en": "I wrote down for her in big letters how to make a video call: “Just press the green button.”",
+        "zh": "我用大字在纸上给奶奶写了视频通话的方法：“按绿色的按钮就行。”",
+        "uz": "Katta harflar bilan qogʻozga yozib berdim: «Yashil tugmani bossangiz boʻldi.»",
+        "tg": "Бо ҳарфҳои калон дар коғаз навишта додам: «Тугмаи сабзро пахш кунед, басанда.»"
+      },
+      "note": {
+        "ru": "글씨 — буквы, почерк",
+        "en": "글씨 = handwriting, letters",
+        "zh": "글씨＝字",
+        "uz": "yozuv",
+        "tg": "хат"
+      }
+    },
+    {
+      "ko": "처음에는 아무리 설명해도 어려워하셨는데 지금은 매일 수아 씨한테 전화하세요.",
+      "rom": "Cheoeumeneun amuri seolmyeonghaedo eoryeowohasyeonneunde jigeumeun maeil Sua ssihante jeonhwahaseyo.",
+      "tr": {
+        "ru": "Сначала, как я ни объяснял, ей было трудно, а теперь она каждый день звонит Суа.",
+        "en": "At first, no matter how much I explained, she found it hard, but now she calls 수아 every day.",
+        "zh": "一开始怎么解释奶奶都觉得难，现在每天都给秀雅打电话。",
+        "uz": "Avval qancha tushuntirsam ham qiynaldi, endi har kuni Suaga qoʻngʻiroq qiladi.",
+        "tg": "Аввал ҳар қадар фаҳмонам ҳам душвор буд, акнун ҳар рӯз ба Суа занг мезананд."
+      },
+      "note": {
+        "ru": "어려워하다 — находить трудным (урок 29)",
+        "en": "어려워하다 = to find something hard (lesson 29)",
+        "zh": "어려워하다＝觉得难（第29课）",
+        "uz": "qiynalmoq",
+        "tg": "душвор донистан"
+      }
+    },
+    {
+      "ko": "어제는 할머니께서 저한테 영상 통화를 거셨어요. 정말 감동했어요!",
+      "rom": "Eojeneun halmeonikkeseo jeohante yeongsang tonghwareul geosyeosseoyo. Jeongmal gamdonghaesseoyo!",
+      "tr": {
+        "ru": "А вчера бабушка сама позвонила мне по видео. Я был очень тронут!",
+        "en": "And yesterday grandma video-called me herself. I was really touched!",
+        "zh": "昨天奶奶还给我打了视频电话。我好感动！",
+        "uz": "Kecha buvim oʻzi menga video qoʻngʻiroq qildi. Juda taʼsirlandim!",
+        "tg": "Дирӯз бибӣ худашон ба ман видео-занг заданд. Хеле мутаассир шудам!"
+      },
+      "note": {
+        "ru": "전화를 걸다 — звонить",
+        "en": "전화를 걸다 = to make a call",
+        "zh": "전화를 걸다＝打电话",
+        "uz": "qoʻngʻiroq qilmoq",
+        "tg": "занг задан"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 큰일 났어요! 배터리가 2%밖에 없어요.",
+        "rom": "Minjun ssi, keunil nasseoyo! Baeteoriga 2%bakke eopseoyo.",
+        "tr": {
+          "ru": "Минджун, беда! Заряда всего 2%.",
+          "en": "Minjun, disaster! I’ve only got 2% battery.",
+          "zh": "民俊，糟了！电量只剩2%了。",
+          "uz": "Minjun, falokat! Batareya faqat 2%.",
+          "tg": "Минҷун, бало! Батарея танҳо 2%."
+        },
+        "note": {
+          "ru": "큰일 나다 — случилась беда",
+          "en": "큰일 나다 = big trouble",
+          "zh": "큰일 나다＝出大事了",
+          "uz": "falokat",
+          "tg": "бало"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "제 충전기 쓰세요. 그런데 왜 그렇게 급해요?",
+        "rom": "Je chungjeongi sseuseyo. Geureonde wae geureoke geuphaeyo?",
+        "tr": {
+          "ru": "Берите мою зарядку. А что за спешка?",
+          "en": "Use my charger. But why the rush?",
+          "zh": "用我的充电器吧。不过怎么这么着急？",
+          "uz": "Mening quvvatlagichimni oling. Nega shoshyapsiz?",
+          "tg": "Пуркунаки маро гиред. Чаро ин қадар шитоб?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "치킨을 주문하고 싶은데 이 앱을 쓸 줄 몰라요. 아무리 눌러도 결제가 안 돼요.",
+        "rom": "Chikineul jumunhago sipeunde i aebeul sseul jul mollayo. Amuri nulleodo gyeoljega an dwaeyo.",
+        "tr": {
+          "ru": "Хочу заказать курочку, но не умею пользоваться этим приложением. Сколько ни жму — оплата не проходит.",
+          "en": "I want to order chicken but I don’t know how to use this app. No matter how many times I press it, the payment won’t go through.",
+          "zh": "我想点炸鸡，可是不会用这个应用。怎么按都付不了款。",
+          "uz": "Tovuq buyurtma qilmoqchiman, lekin ilovani bilmayman. Qancha bossam ham toʻlov oʻtmayapti.",
+          "tg": "Мехоҳам мурғбирён фармоиш диҳам, аммо барномаро намедонам. Ҳар қадар пахш кунам, пардохт намегузарад."
+        },
+        "note": {
+          "ru": "결제 — оплата",
+          "en": "결제 = payment",
+          "zh": "결제＝付款",
+          "uz": "toʻlov",
+          "tg": "пардохт"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아, 치킨이요? 아까 다이어트 중이라고 했잖아요.",
+        "rom": "A, chikiniyo? Akka daieoteu jungirago haetjanayo.",
+        "tr": {
+          "ru": "А, курочку? Вы же только что говорили, что на диете.",
+          "en": "Oh, chicken? Didn’t you just say you were on a diet?",
+          "zh": "啊，炸鸡？你刚才不是说在减肥吗？",
+          "uz": "Tovuqmi? Hozirgina parhezdaman degandingiz-ku.",
+          "tg": "Мурғбирён? Ҳозир гуфтед, ки дар парҳезед-ку."
+        },
+        "note": {
+          "ru": "-잖아요 — «ведь» (урок 46)",
+          "en": "-잖아요 = “you know” (lesson 46)",
+          "zh": "-잖아요＝“不是……嘛”（第46课）",
+          "uz": "…-ku",
+          "tg": "…-ку"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "오늘만요! 운동을 열심히 했어요. 주문하는 방법 좀 가르쳐 주세요.",
+        "rom": "Oneulmanyo! Undongeul yeolsimhi haesseoyo. Jumunhaneun bangbeop jom gareuchyeo juseyo.",
+        "tr": {
+          "ru": "Только сегодня! Я хорошо позанимался. Научите, пожалуйста, как заказать.",
+          "en": "Just today! I worked out hard. Please show me how to order.",
+          "zh": "就今天！我运动得很认真。教我怎么点吧。",
+          "uz": "Faqat bugun! Yaxshi shugʻullandim. Buyurtma qilishni oʻrgating.",
+          "tg": "Фақат имрӯз! Хуб машқ кардам. Тарзи фармоишро ёд диҳед."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 알겠어요. 먼저 로그인하고, 주소를 확인하고, 여기 \"결제하기\"를 누르면 돼요.",
+        "rom": "Haha, algesseoyo. Meonjeo rogeuinhago, jusoreul hwaginhago, yeogi \"gyeoljehagi\"reul nureumyeon dwaeyo.",
+        "tr": {
+          "ru": "Ха-ха, ладно. Сначала войдите, проверьте адрес и просто нажмите вот здесь «Оплатить».",
+          "en": "Ha ha, okay. First log in, check your address, and just press “Pay” here.",
+          "zh": "哈哈，好吧。先登录，确认地址，然后按这里的“付款”就行。",
+          "uz": "Ha-ha, mayli. Avval kiring, manzilni tekshiring, keyin «Toʻlash»ni bossangiz boʻldi.",
+          "tg": "Ҳа-ҳа, хуб. Аввал ворид шавед, суроғаро санҷед ва «Пардохт»-ро пахш кунед, басанда."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 카드를 등록 안 했네요! 이제 됐어요. 30분 후에 도착한대요.",
+        "rom": "A, kadeureul deungrok an haenneyo! Ije dwaesseoyo. 30bun hue dochakandaeyo.",
+        "tr": {
+          "ru": "А, я не привязал карту! Теперь получилось. Говорят, привезут через 30 минут.",
+          "en": "Oh, I hadn’t registered my card! Now it’s worked. They say it’ll arrive in 30 minutes.",
+          "zh": "啊，我没绑定银行卡！现在好了。说30分钟后送到。",
+          "uz": "Karta qoʻshmagan ekanman! Endi boʻldi. 30 daqiqada keladi deyapti.",
+          "tg": "Кортро сабт накарда будам! Акнун шуд. Мегӯянд баъди 30 дақиқа мерасад."
+        },
+        "note": {
+          "ru": "등록하다 — регистрировать; -대요 — «говорят» (урок 47)",
+          "en": "등록하다 = to register; -대요 = “they say” (lesson 47)",
+          "zh": "등록하다＝登记；-대요＝听说（第47课）",
+          "uz": "roʻyxatga olmoq",
+          "tg": "сабт кардан"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 대신 내일 아침에 저하고 두 배로 달려야 해요!",
+        "rom": "Joayo. Daesin naeil achime jeohago du baero dallyeoya haeyo!",
+        "tr": {
+          "ru": "Хорошо. Но взамен завтра утром бегаете со мной вдвое больше!",
+          "en": "Fine. But in return, tomorrow morning you have to run twice as much with me!",
+          "zh": "好。不过作为交换，明天早上你得跟我跑双倍！",
+          "uz": "Mayli. Evaziga ertaga ertalab men bilan ikki barobar yugurasiz!",
+          "tg": "Хуб. Ба ивазаш фардо субҳ бо ман ду баробар медавед!"
+        },
+        "note": {
+          "ru": "두 배 — вдвое",
+          "en": "두 배 = double",
+          "zh": "두 배＝两倍",
+          "uz": "ikki barobar",
+          "tg": "ду баробар"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "배터리가 2%밖에 없어요",
+    "fact": {
+      "ru": "Корея — одна из самых «подключённых» стран мира: быстрый бесплатный вайфай есть почти в каждом кафе, автобусе и даже в метро. Вместо WhatsApp и WeChat здесь KakaoTalk, вместо Google — Naver. Еду, такси и продукты заказывают через приложения, а курьеры привозят заказы даже на пляж Хэундэ или в парк у реки Хан — для этого там есть специальные «точки доставки».",
+      "en": "Korea is one of the most connected countries in the world: fast free Wi-Fi is in almost every café, bus and even the subway. Instead of WhatsApp and WeChat there’s KakaoTalk; instead of Google, Naver. Food, taxis and groceries are ordered by app, and couriers deliver even to Haeundae Beach or the Han River parks — there are special “delivery spots” there.",
+      "zh": "韩国是全世界网络最发达的国家之一：几乎每家咖啡馆、每辆公交车甚至地铁里都有免费的高速WiFi。这里不用 WhatsApp 和微信，用 KakaoTalk；不用谷歌，用 Naver。吃饭、打车、买菜都用应用，外卖甚至能送到海云台海滩和汉江公园——那里有专门的“外卖取餐点”。",
+      "uz": "Koreyada deyarli hamma joyda bepul Wi-Fi. KakaoTalk va Naver ishlatiladi. Ovqat hatto Xan boʻyiga ham yetkaziladi.",
+      "tg": "Дар Корея қариб ҳама ҷо Wi-Fi-и ройгон. KakaoTalk ва Naver истифода мешаванд. Хӯрокро ҳатто ба соҳили Ҳан мерасонанд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, что вы умеете и не умеете делать с телефоном и компьютером. Шаблоны: 저는 {action}-(으)ㄹ 줄 알아요 / 몰라요 — 저는 동영상을 만들 줄 알아요, я умею делать видео; {thing}밖에 없어요 — 시간이 10분밖에 없어요, у меня только 10 минут; {action}-는 방법을 가르쳐 주세요 — 앱을 설치하는 방법을 가르쳐 주세요, научите устанавливать приложение.",
+      "en": "Say what you can and can’t do with a phone or computer. Patterns: 저는 {action}-(으)ㄹ 줄 알아요 / 몰라요 — 저는 동영상을 만들 줄 알아요, I can make videos; {thing}밖에 없어요 — 시간이 10분밖에 없어요, I’ve only got 10 minutes; {action}-는 방법을 가르쳐 주세요 — 앱을 설치하는 방법을 가르쳐 주세요, show me how to install the app.",
+      "zh": "说说你会用手机和电脑做什么、不会做什么。句型：저는 {action}-(으)ㄹ 줄 알아요／몰라요 —— 저는 동영상을 만들 줄 알아요，我会做视频；{thing}밖에 없어요 —— 시간이 10분밖에 없어요，只有10分钟；{action}-는 방법을 가르쳐 주세요 —— 앱을 설치하는 방법을 가르쳐 주세요，教我怎么安装应用。",
+      "uz": "Telefon bilan nimani bilasiz: 저는 {action}-(으)ㄹ 줄 알아요; {thing}밖에 없어요; {action}-는 방법을 가르쳐 주세요.",
+      "tg": "Бо телефон чиро медонед: 저는 {action}-(으)ㄹ 줄 알아요; {thing}밖에 없어요; {action}-는 방법을 가르쳐 주세요."
+    },
+    "summary": [
+      {
+        "ru": "-(으)ㄹ 줄 알아요 / 몰라요 — умею / не умею",
+        "en": "-(으)ㄹ 줄 알아요 / 몰라요 — know how / don’t",
+        "zh": "-(으)ㄹ 줄 알아요／몰라요 —— 会／不会",
+        "uz": "-(으)ㄹ 줄 알아요",
+        "tg": "-(으)ㄹ 줄 알아요"
+      },
+      {
+        "ru": "N밖에 + отрицание — только (мало)",
+        "en": "N밖에 + negative — only",
+        "zh": "N밖에 + 否定 —— 只",
+        "uz": "N밖에",
+        "tg": "N밖에"
+      },
+      {
+        "ru": "-는 방법 — способ, как делать",
+        "en": "-는 방법 — how to",
+        "zh": "-는 방법 —— ……的方法",
+        "uz": "-는 방법",
+        "tg": "-는 방법"
+      },
+      {
+        "ru": "-아/어도, 아무리 -아/어도 — даже если, как ни",
+        "en": "-아/어도, 아무리 -아/어도 — even if, no matter how",
+        "zh": "-아/어도、아무리 -아/어도 —— 即使、不管怎么",
+        "uz": "-아/어도",
+        "tg": "-아/어도"
+      }
+    ]
+  }
+}

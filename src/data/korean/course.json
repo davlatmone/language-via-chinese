@@ -640,7 +640,7 @@
     {
       "number": 37,
       "hz": "운동",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Спорт и привычки",
         "en": "Sports and habits",
@@ -655,7 +655,7 @@
     {
       "number": 38,
       "hz": "인터넷",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Телефон и интернет",
         "en": "Phones and the internet",
@@ -670,7 +670,7 @@
     {
       "number": 39,
       "hz": "요리",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Готовим вместе",
         "en": "Cooking together",
@@ -685,7 +685,7 @@
     {
       "number": 40,
       "hz": "분실물",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Я потерял вещь",
         "en": "Lost and found",
@@ -700,7 +700,7 @@
     {
       "number": 41,
       "hz": "집안일",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Домашние дела",
         "en": "Housework",
@@ -715,7 +715,7 @@
     {
       "number": 42,
       "hz": "복습",
-      "status": "soon",
+      "status": "ready",
       "title": {
         "ru": "Выжимка блока 7",
         "en": "Unit 7 review",
