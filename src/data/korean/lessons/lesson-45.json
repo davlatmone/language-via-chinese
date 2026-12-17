@@ -1,0 +1,1266 @@
+{
+  "id": "lesson-45",
+  "slug": "lesson-45",
+  "number": 45,
+  "status": "ready",
+  "track": "learn",
+  "hz": "조언",
+  "title": {
+    "ru": "Урок 45. Советы и рекомендации",
+    "en": "Lesson 45. Advice and suggestions",
+    "zh": "第45课 · 建议和忠告",
+    "uz": "45-dars. Maslahatlar",
+    "tg": "Дарси 45. Маслиҳатҳо"
+  },
+  "subtitle": {
+    "ru": "Дать совет и предложить решение: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Give advice and suggest a solution: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "提建议、出主意：-는 게 좋겠어요、-아/어 보세요、-(으)면 어때요?、-지 않아도 돼요。20个单词、4个语法、课文和对话。",
+    "uz": "Maslahat berish: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Маслиҳат додан: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 44",
+      "en": "Review of lesson 44",
+      "zh": "复习第44课",
+      "uz": "44-darsni takrorlash",
+      "tg": "Такрори дарси 44"
+    },
+    "gram": {
+      "ru": "Грамматика: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요",
+      "en": "Grammar: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요",
+      "zh": "语法：-는 게 좋겠어요、-아/어 보세요、-(으)면 어때요?、-지 않아도 돼요",
+      "uz": "Grammatika: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요",
+      "tg": "Грамматика: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним перемены: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 훨씬, три времени 것 같아요.",
+      "en": "Recall changes: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 훨씬, the three tenses of 것 같아요.",
+      "zh": "复习变化：-아/어지다、-(으)ㄹ 것 같아요、점점／훨씬、것 같아요的三个时态。",
+      "uz": "Oʻzgarishlarni eslang: -아/어지다, -(으)ㄹ 것 같아요, 점점, 훨씬.",
+      "tg": "Тағйиротро ёд кунед: -아/어지다, -(으)ㄹ 것 같아요, 점점, 훨씬."
+    },
+    "words": {
+      "ru": "20 слов о стрессе и отдыхе: «снять стресс», «накапливаться», «решить проблему», «посоветоваться», «перенапрягаться», «выдохнуться», «старший товарищ».",
+      "en": "20 words about stress and rest: “to relieve stress”, “to build up”, “to solve a problem”, “to get counselling”, “to overdo it”, “to be worn out”, “senior”.",
+      "zh": "20个关于压力和休息的词：“解压”“积累”“解决问题”“咨询”“勉强，过度”“疲惫”“前辈”。",
+      "uz": "Stress va dam olish haqida 20 soʻz: «stressni chiqarish», «muammoni hal qilmoq», «maslahatlashmoq».",
+      "tg": "20 калима дар бораи стресс ва истироҳат: «стрессро рафъ кардан», «мушкилро ҳал кардан», «машварат кардан»."
+    },
+    "gram": {
+      "ru": "Советуем: «лучше бы вам отдохнуть», «попробуйте погулять», «а если сходить к врачу?», «не обязательно делать всё сразу».",
+      "en": "Giving advice: “you’d better rest”, “try going for a walk”, “how about seeing a doctor?”, “you don’t have to do it all at once”.",
+      "zh": "提建议：“你最好休息一下”“试试去散步”“去看医生怎么样？”“不用一下子都做完”。",
+      "uz": "Maslahat: «dam olganingiz maʼqul», «sayr qilib koʻring», «shifokorga borsangiz-chi?».",
+      "tg": "Маслиҳат: «беҳтар аст истироҳат кунед», «сайр карда бинед», «агар ба духтур равед чӣ?»."
+    },
+    "text": {
+      "ru": "Суа ведёт блог и пишет пост «Пять способов снять стресс». Найдите все советы.",
+      "en": "Sua writes a blog post: “Five ways to relieve stress”. Find all the pieces of advice.",
+      "zh": "秀雅在博客上写了一篇《缓解压力的五个方法》。找出所有的建议。",
+      "uz": "Sua blogida «Stressni chiqarishning besh usuli» postini yozadi.",
+      "tg": "Суа дар блогаш «Панҷ роҳи рафъи стресс»-ро менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй готовит документы в магистратуру и плохо спит. Минджун даёт ему советы. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei is preparing his graduate school application and sleeping badly. Minjun gives him advice. Listen first, then pick a role.",
+      "zh": "李伟在准备研究生申请材料，睡不好觉。民俊给他出主意。先听，再选一个角色。",
+      "uz": "Li Vey magistraturaga hujjat tayyorlayapti va yomon uxlayapti. Minjun maslahat beradi.",
+      "tg": "Ли Вей ба магистратура ҳуҷҷат омода мекунад ва бад хоб мекунад. Минҷун маслиҳат медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Стало намного холоднее.»",
+        "en": "“It’s got much colder.”",
+        "zh": "“天冷多了。”",
+        "uz": "«Ancha sovuq boʻlib qoldi.»",
+        "tg": "«Хеле хунук шуд.»"
+      },
+      "options": [
+        "날씨가 훨씬 추워졌어요.",
+        "날씨가 훨씬 춥게 됐어요요.",
+        "날씨가 훨씬 춥어졌어요."
+      ],
+      "answer": "날씨가 훨씬 추워졌어요.",
+      "why": {
+        "ru": "прилагательное → -아/어지다 (ㅂ → 워)",
+        "en": "adjective → -아/어지다 (ㅂ → 워)",
+        "zh": "形容词 → -아/어지다（ㅂ → 워）",
+        "uz": "→ 추워졌어요",
+        "tg": "→ 추워졌어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Похоже, завтра пойдёт снег.»",
+        "en": "“It looks like it’ll snow tomorrow.”",
+        "zh": "“明天好像要下雪。”",
+        "uz": "«Ertaga qor yogʻsa kerak.»",
+        "tg": "«Гӯё фардо барф меборад.»"
+      },
+      "options": [
+        "내일 눈이 올 것 같아요.",
+        "내일 눈이 온 것 같아요.",
+        "내일 눈이 오는 것 같았어요."
+      ],
+      "answer": "내일 눈이 올 것 같아요.",
+      "why": {
+        "ru": "будущее → -(으)ㄹ 것 같아요",
+        "en": "future → -(으)ㄹ 것 같아요",
+        "zh": "将来 → -(으)ㄹ 것 같아요",
+        "uz": "→ 올 것 같아요",
+        "tg": "→ 올 것 같아요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Цены становятся всё выше.»",
+        "en": "“Prices keep rising.”",
+        "zh": "“物价越来越高。”",
+        "uz": "«Narxlar tobora oshyapti.»",
+        "tg": "«Нархҳо торафт боло мераванд.»"
+      },
+      "options": [
+        "물가가 점점 오르게요.",
+        "물가가 점점 올라요.",
+        "물가가 훨씬 올라요."
+      ],
+      "answer": "물가가 점점 올라요.",
+      "why": {
+        "ru": "постепенно → 점점",
+        "en": "gradually → 점점",
+        "zh": "渐渐 → 점점",
+        "uz": "→ 점점",
+        "tg": "→ 점점"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Кажется, он уже ушёл домой.»",
+        "en": "“I think he’s already gone home.”",
+        "zh": "“他好像已经回家了。”",
+        "uz": "«U uyga ketgan shekilli.»",
+        "tg": "«Гӯё ӯ аллакай ба хона рафт.»"
+      },
+      "options": [
+        "벌써 집에 가는 것 같았어요요.",
+        "벌써 집에 간 것 같아요.",
+        "벌써 집에 갈 것 같아요."
+      ],
+      "answer": "벌써 집에 간 것 같아요.",
+      "why": {
+        "ru": "прошлое → -(으)ㄴ 것 같아요",
+        "en": "past → -(으)ㄴ 것 같아요",
+        "zh": "过去 → -(으)ㄴ 것 같아요",
+        "uz": "→ 간 것 같아요",
+        "tg": "→ 간 것 같아요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я привык к жизни в Корее.»",
+        "en": "“I’ve adapted to life in Korea.”",
+        "zh": "“我适应了韩国生活。”",
+        "uz": "«Koreya hayotiga moslashdim.»",
+        "tg": "«Ба зиндагии Корея мутобиқ шудам.»"
+      },
+      "options": [
+        "한국 생활에 적응했어요.",
+        "한국 생활을 적응했어요.",
+        "한국 생활에서 적응했어요."
+      ],
+      "answer": "한국 생활에 적응했어요.",
+      "why": {
+        "ru": "к чему → 에 적응하다",
+        "en": "to something → 에 적응하다",
+        "zh": "适应什么 → 에 적응하다",
+        "uz": "→ 생활에",
+        "tg": "→ 생활에"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "스트레스",
+      "rom": "seuteureseu",
+      "meaning": {
+        "ru": "стресс",
+        "en": "stress",
+        "zh": "压力",
+        "uz": "stress",
+        "tg": "стресс"
+      },
+      "note": {
+        "ru": "스트레스를 받아요 — испытываю стресс",
+        "en": "스트레스를 받아요 = I’m stressed",
+        "zh": "스트레스를 받아요＝有压力",
+        "uz": "stress olaman",
+        "tg": "стресс мегирам"
+      }
+    },
+    {
+      "ko": "풀다",
+      "rom": "pulda",
+      "meaning": {
+        "ru": "снимать (стресс), решать (задачу)",
+        "en": "to relieve, solve",
+        "zh": "缓解；解（题）",
+        "uz": "chiqarmoq, yechmoq",
+        "tg": "рафъ кардан, ҳал кардан"
+      },
+      "note": {
+        "ru": "스트레스를 풀어요 — снимаю стресс; ㄹ: 푸세요",
+        "en": "스트레스를 풀어요 = I relieve stress; ㄹ: 푸세요",
+        "zh": "스트레스를 풀어요＝缓解压力；ㄹ：푸세요",
+        "uz": "stressni chiqaraman",
+        "tg": "стрессро рафъ мекунам"
+      }
+    },
+    {
+      "ko": "쌓이다",
+      "rom": "ssaida",
+      "meaning": {
+        "ru": "накапливаться",
+        "en": "to build up, pile up",
+        "zh": "积累，堆积",
+        "uz": "toʻplanmoq",
+        "tg": "ҷамъ шудан"
+      },
+      "note": {
+        "ru": "스트레스가 쌓였어요 — накопился стресс",
+        "en": "스트레스가 쌓였어요 = stress has built up",
+        "zh": "스트레스가 쌓였어요＝压力积累了",
+        "uz": "stress toʻplandi",
+        "tg": "стресс ҷамъ шуд"
+      }
+    },
+    {
+      "ko": "조언",
+      "rom": "joeon",
+      "meaning": {
+        "ru": "совет",
+        "en": "advice",
+        "zh": "建议，忠告",
+        "uz": "maslahat",
+        "tg": "маслиҳат"
+      },
+      "note": {
+        "ru": "조언을 구하다 — просить совета",
+        "en": "조언을 구하다 = to ask for advice",
+        "zh": "조언을 구하다＝征求建议",
+        "uz": "maslahat soʻramoq",
+        "tg": "маслиҳат пурсидан"
+      }
+    },
+    {
+      "ko": "충고",
+      "rom": "chunggo",
+      "meaning": {
+        "ru": "совет, наставление (строже)",
+        "en": "advice, warning (firmer)",
+        "zh": "忠告",
+        "uz": "nasihat",
+        "tg": "насиҳат"
+      }
+    },
+    {
+      "ko": "문제",
+      "rom": "munje",
+      "meaning": {
+        "ru": "проблема; задача",
+        "en": "problem; question",
+        "zh": "问题",
+        "uz": "muammo; masala",
+        "tg": "мушкил; масъала"
+      }
+    },
+    {
+      "ko": "해결하다",
+      "rom": "haegyeolhada",
+      "meaning": {
+        "ru": "решить (проблему)",
+        "en": "to solve, resolve",
+        "zh": "解决",
+        "uz": "hal qilmoq",
+        "tg": "ҳал кардан"
+      }
+    },
+    {
+      "ko": "상담하다",
+      "rom": "sangdamhada",
+      "meaning": {
+        "ru": "консультироваться",
+        "en": "to consult, get counselling",
+        "zh": "咨询，商量",
+        "uz": "maslahatlashmoq",
+        "tg": "машварат кардан"
+      },
+      "note": {
+        "ru": "상담 센터 — консультационный центр",
+        "en": "상담 센터 = counselling centre",
+        "zh": "상담 센터＝咨询中心",
+        "uz": "maslahat markazi",
+        "tg": "маркази машварат"
+      }
+    },
+    {
+      "ko": "걱정",
+      "rom": "geokjeong",
+      "meaning": {
+        "ru": "беспокойство, тревога",
+        "en": "worry",
+        "zh": "担心",
+        "uz": "tashvish",
+        "tg": "ташвиш"
+      },
+      "note": {
+        "ru": "걱정이 돼요 — я беспокоюсь",
+        "en": "걱정이 돼요 = I’m worried",
+        "zh": "걱정이 돼요＝担心",
+        "uz": "xavotirdaman",
+        "tg": "хавотирам"
+      }
+    },
+    {
+      "ko": "휴식",
+      "rom": "hyusik",
+      "meaning": {
+        "ru": "отдых, перерыв",
+        "en": "rest, break",
+        "zh": "休息",
+        "uz": "dam",
+        "tg": "истироҳат"
+      },
+      "note": {
+        "ru": "휴식 시간 — перерыв",
+        "en": "휴식 시간 = break time",
+        "zh": "휴식 시간＝休息时间",
+        "uz": "tanaffus",
+        "tg": "танаффус"
+      }
+    },
+    {
+      "ko": "규칙적으로",
+      "rom": "gyuchikjeogeuro",
+      "meaning": {
+        "ru": "регулярно, по режиму",
+        "en": "regularly",
+        "zh": "有规律地",
+        "uz": "muntazam",
+        "tg": "мунтазам"
+      }
+    },
+    {
+      "ko": "충분히",
+      "rom": "chungbunhi",
+      "meaning": {
+        "ru": "достаточно",
+        "en": "enough, fully",
+        "zh": "充分地",
+        "uz": "yetarlicha",
+        "tg": "кофӣ"
+      },
+      "note": {
+        "ru": "충분히 주무세요 — высыпайтесь",
+        "en": "충분히 주무세요 = get enough sleep",
+        "zh": "충분히 주무세요＝要睡够",
+        "uz": "yetarli uxlang",
+        "tg": "кофӣ хоб кунед"
+      }
+    },
+    {
+      "ko": "무리하다",
+      "rom": "murihada",
+      "meaning": {
+        "ru": "перенапрягаться",
+        "en": "to overdo it",
+        "zh": "勉强，过度",
+        "uz": "oʻzini qiynamoq",
+        "tg": "аз ҳад зиёд кор кардан"
+      },
+      "note": {
+        "ru": "무리하지 마세요 — не перенапрягайтесь",
+        "en": "무리하지 마세요 = don’t overdo it",
+        "zh": "무리하지 마세요＝别太勉强",
+        "uz": "oʻzingizni qiynamang",
+        "tg": "аз ҳад нагузаред"
+      }
+    },
+    {
+      "ko": "지치다",
+      "rom": "jichida",
+      "meaning": {
+        "ru": "выдохнуться, устать",
+        "en": "to be worn out",
+        "zh": "疲惫",
+        "uz": "holdan toymoq",
+        "tg": "хаста шудан"
+      }
+    },
+    {
+      "ko": "우울하다",
+      "rom": "uulhada",
+      "meaning": {
+        "ru": "грустный, подавленный",
+        "en": "depressed, gloomy",
+        "zh": "忧郁",
+        "uz": "tushkun",
+        "tg": "ғамгин"
+      }
+    },
+    {
+      "ko": "기분 전환",
+      "rom": "gibun jeonhwan",
+      "meaning": {
+        "ru": "смена обстановки, развеяться",
+        "en": "a change of mood, refresh",
+        "zh": "转换心情",
+        "uz": "kayfiyatni oʻzgartirish",
+        "tg": "тағйири кайфият"
+      },
+      "note": {
+        "ru": "기분 전환하러 바다에 가요 — еду на море развеяться",
+        "en": "기분 전환하러 바다에 가요 = I’m going to the sea to refresh",
+        "zh": "기분 전환하러 바다에 가요＝去海边换换心情",
+        "uz": "kayfiyat uchun dengizga boraman",
+        "tg": "барои кайфият ба баҳр меравам"
+      }
+    },
+    {
+      "ko": "효과",
+      "rom": "hyogwa",
+      "meaning": {
+        "ru": "эффект, польза",
+        "en": "effect",
+        "zh": "效果",
+        "uz": "samara",
+        "tg": "таъсир"
+      },
+      "note": {
+        "ru": "효과가 있어요 — помогает",
+        "en": "효과가 있어요 = it works",
+        "zh": "효과가 있어요＝有效果",
+        "uz": "foydasi bor",
+        "tg": "таъсир дорад"
+      }
+    },
+    {
+      "ko": "선배",
+      "rom": "seonbae",
+      "meaning": {
+        "ru": "старший товарищ (по учёбе, работе)",
+        "en": "senior (at school, work)",
+        "zh": "前辈，学长",
+        "uz": "katta hamkasb",
+        "tg": "ҳамкори калон"
+      },
+      "note": {
+        "ru": "후배 — младший товарищ",
+        "en": "후배 = junior",
+        "zh": "후배＝后辈，学弟学妹",
+        "uz": "kichik hamkasb",
+        "tg": "ҳамкори хурд"
+      }
+    },
+    {
+      "ko": "일기",
+      "rom": "ilgi",
+      "meaning": {
+        "ru": "дневник",
+        "en": "diary",
+        "zh": "日记",
+        "uz": "kundalik",
+        "tg": "рӯзнома"
+      },
+      "note": {
+        "ru": "일기를 써요 — веду дневник",
+        "en": "일기를 써요 = I keep a diary",
+        "zh": "일기를 써요＝写日记",
+        "uz": "kundalik yozaman",
+        "tg": "рӯзнома менависам"
+      }
+    },
+    {
+      "ko": "잠",
+      "rom": "jam",
+      "meaning": {
+        "ru": "сон",
+        "en": "sleep",
+        "zh": "睡眠，觉",
+        "uz": "uyqu",
+        "tg": "хоб"
+      },
+      "note": {
+        "ru": "잠이 안 와요 — не спится",
+        "en": "잠이 안 와요 = I can’t get to sleep",
+        "zh": "잠이 안 와요＝睡不着",
+        "uz": "uyqum kelmayapti",
+        "tg": "хобам намебарад"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -는 게 좋겠어요 — лучше бы",
+          "en": "1. -는 게 좋겠어요 — you’d better",
+          "zh": "1. -는 게 좋겠어요 —— 最好……",
+          "uz": "1. -는 게 좋겠어요 — …ganingiz maʼqul",
+          "tg": "1. -는 게 좋겠어요 — беҳтар аст"
+        },
+        "body": {
+          "ru": "Мягкий, но ясный совет: глагол + -는 게 좋겠어요 — «лучше бы…, стоит…»: 오늘은 집에서 쉬는 게 좋겠어요 — сегодня вам лучше отдохнуть дома; 병원에 가 보는 게 좋겠어요 — стоит сходить к врачу. Отрицательный совет: -지 않는 게 좋겠어요 — 커피를 너무 많이 마시지 않는 게 좋겠어요 — лучше не пить столько кофе. 게 — разговорное 것이.",
+          "en": "Soft but clear advice: verb + -는 게 좋겠어요, “you’d better, it would be good to”: 오늘은 집에서 쉬는 게 좋겠어요 = you’d better rest at home today; 병원에 가 보는 게 좋겠어요 = you should see a doctor. Negative advice: -지 않는 게 좋겠어요 — 커피를 너무 많이 마시지 않는 게 좋겠어요 = better not drink so much coffee. 게 is spoken 것이.",
+          "zh": "委婉而明确的建议：动词 + -는 게 좋겠어요“最好……”：오늘은 집에서 쉬는 게 좋겠어요＝今天你最好在家休息；병원에 가 보는 게 좋겠어요＝最好去医院看看。否定建议：-지 않는 게 좋겠어요 —— 커피를 너무 많이 마시지 않는 게 좋겠어요＝最好别喝那么多咖啡。게 是 것이 的口语。",
+          "uz": "Feʼl + -는 게 좋겠어요: 쉬는 게 좋겠어요. Inkor: -지 않는 게 좋겠어요.",
+          "tg": "Феъл + -는 게 좋겠어요: 쉬는 게 좋겠어요. Инкор: -지 않는 게 좋겠어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -아/어 보세요 — попробуйте",
+          "en": "2. -아/어 보세요 — try (doing)",
+          "zh": "2. -아/어 보세요 —— 试试……",
+          "uz": "2. -아/어 보세요 — …ib koʻring",
+          "tg": "2. -아/어 보세요 — … карда бинед"
+        },
+        "body": {
+          "ru": "«Пробовать» -아/어 보다 вы знаете (урок 32). В форме просьбы это самый частый дружеский совет: 자기 전에 따뜻한 우유를 마셔 보세요 — попробуйте перед сном выпить тёплого молока; 이 앱을 써 보세요 — попробуйте это приложение. Между друзьями — -아/어 봐: 한번 해 봐!",
+          "en": "You know -아/어 보다 “to try” (lesson 32). As a request it’s the most common friendly advice: 자기 전에 따뜻한 우유를 마셔 보세요 = try drinking warm milk before bed; 이 앱을 써 보세요 = try this app. Between friends: -아/어 봐: 한번 해 봐!",
+          "zh": "“试试”-아/어 보다 你学过（第32课）。用请求形式就是最常见的友好建议：자기 전에 따뜻한 우유를 마셔 보세요＝睡前喝点热牛奶试试；이 앱을 써 보세요＝试试这个应用。朋友之间：-아/어 봐：한번 해 봐！",
+          "uz": "-아/어 보세요 — doʻstona maslahat: 우유를 마셔 보세요. Doʻstlar orasida: 해 봐!",
+          "tg": "-아/어 보세요 — маслиҳати дӯстона: 우유를 마셔 보세요. Байни дӯстон: 해 봐!"
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -(으)면 어때요? — а если…?",
+          "en": "3. -(으)면 어때요? — how about…?",
+          "zh": "3. -(으)면 어때요? —— ……怎么样？",
+          "uz": "3. -(으)면 어때요? — …sa-chi?",
+          "tg": "3. -(으)면 어때요? — агар … чӣ?"
+        },
+        "body": {
+          "ru": "Совет-вопрос звучит мягче всего: -(으)면 어때요? — «а если…? как насчёт…?»: 주말에 산책하면 어때요? — может, погуляете на выходных?; 선배한테 물어보면 어때요? — а если спросить у старшего товарища? Ещё мягче — -는 건 어때요?: 상담 센터에 가 보는 건 어때요? Для «давайте вместе» — -(으)ㄹ까요? (урок 14).",
+          "en": "A question-shaped suggestion is the softest: -(으)면 어때요? “how about…? what if…?”: 주말에 산책하면 어때요? = how about a walk at the weekend?; 선배한테 물어보면 어때요? = what if you asked a senior? Even softer: -는 건 어때요?: 상담 센터에 가 보는 건 어때요? For “shall we (together)” use -(으)ㄹ까요? (lesson 14).",
+          "zh": "用问句提建议最委婉：-(으)면 어때요?“……怎么样？”：주말에 산책하면 어때요?＝周末散散步怎么样？；선배한테 물어보면 어때요?＝问问前辈怎么样？更委婉：-는 건 어때요?：상담 센터에 가 보는 건 어때요? “一起……吧”用 -(으)ㄹ까요?（第14课）。",
+          "uz": "Savol shaklida: 산책하면 어때요? Yanada yumshoq: -는 건 어때요?",
+          "tg": "Дар шакли савол: 산책하면 어때요? Мулоимтар: -는 건 어때요?"
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -지 않아도 돼요 — не обязательно",
+          "en": "4. -지 않아도 돼요 — you don’t have to",
+          "zh": "4. -지 않아도 돼요 —— 不用……也行",
+          "uz": "4. -지 않아도 돼요 — …masangiz ham boʻladi",
+          "tg": "4. -지 않아도 돼요 — … накунед ҳам мешавад"
+        },
+        "body": {
+          "ru": "«Надо» -아/어야 해요 и «можно» -아/어도 돼요 вы знаете (урок 10). «Не обязательно» строится из отрицания + 도 돼요: -지 않아도 돼요 или 안 -아/어도 돼요: 걱정하지 않아도 돼요 — можно не волноваться; 오늘 다 안 끝내도 돼요 — не обязательно заканчивать всё сегодня. Сравните: -지 마세요 — запрет «не делайте».",
+          "en": "You know “must” -아/어야 해요 and “may” -아/어도 돼요 (lesson 10). “Don’t have to” is negative + 도 돼요: -지 않아도 돼요 or 안 -아/어도 돼요: 걱정하지 않아도 돼요 = no need to worry; 오늘 다 안 끝내도 돼요 = you don’t have to finish it all today. Compare -지 마세요, a ban: “don’t”.",
+          "zh": "“必须”-아/어야 해요 和“可以”-아/어도 돼요 你学过（第10课）。“不必”是否定 + 도 돼요：-지 않아도 돼요 或 안 -아/어도 돼요：걱정하지 않아도 돼요＝不用担心；오늘 다 안 끝내도 돼요＝不用今天都做完。比较 -지 마세요：禁止，“别……”。",
+          "uz": "Shart emas: -지 않아도 돼요 / 안 -아/어도 돼요: 걱정하지 않아도 돼요. Taqiq: -지 마세요.",
+          "tg": "Ҳатман не: -지 않아도 돼요 / 안 -아/어도 돼요: 걱정하지 않아도 돼요. Манъ: -지 마세요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-는 게 좋겠어요",
+          "examples": "쉬는 게 좋겠어요",
+          "label": {
+            "ru": "лучше бы",
+            "en": "you’d better",
+            "zh": "最好",
+            "uz": "maʼqul",
+            "tg": "беҳтар"
+          }
+        },
+        {
+          "form": "V-지 않는 게 좋겠어요",
+          "examples": "마시지 않는 게 좋겠어요",
+          "label": {
+            "ru": "лучше не",
+            "en": "better not",
+            "zh": "最好别",
+            "uz": "…maganingiz maʼqul",
+            "tg": "беҳтар накунед"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-아/어 보세요",
+          "examples": "마셔 보세요 · 써 보세요",
+          "label": {
+            "ru": "попробуйте",
+            "en": "try",
+            "zh": "试试",
+            "uz": "…ib koʻring",
+            "tg": "карда бинед"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-(으)면 어때요?",
+          "examples": "산책하면 어때요?",
+          "label": {
+            "ru": "а если…?",
+            "en": "how about…?",
+            "zh": "……怎么样？",
+            "uz": "…sa-chi?",
+            "tg": "агар … чӣ?"
+          }
+        },
+        {
+          "form": "V-는 건 어때요?",
+          "examples": "가 보는 건 어때요?",
+          "label": {
+            "ru": "ещё мягче",
+            "en": "even softer",
+            "zh": "更委婉",
+            "uz": "yumshoqroq",
+            "tg": "мулоимтар"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-지 않아도 돼요 · 안 V-아/어도 돼요",
+          "examples": "걱정하지 않아도 돼요 · 안 끝내도 돼요",
+          "label": {
+            "ru": "не обязательно",
+            "en": "don’t have to",
+            "zh": "不必",
+            "uz": "shart emas",
+            "tg": "ҳатман не"
+          }
+        },
+        {
+          "form": "V-지 마세요",
+          "examples": "무리하지 마세요",
+          "label": {
+            "ru": "нельзя, не делайте",
+            "en": "don’t (ban)",
+            "zh": "别（禁止）",
+            "uz": "…mang",
+            "tg": "накунед"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "열이 많이 나네요. 오늘은 집에서 쉬는 게 좋겠어요.",
+        "rom": "Yeori mani naneyo. Oneureun jibeseo swineun ge jokesseoyo.",
+        "tr": {
+          "ru": "У вас сильный жар. Сегодня вам лучше отдохнуть дома.",
+          "en": "You’ve got a high temperature. You’d better rest at home today.",
+          "zh": "你烧得很厉害。今天最好在家休息。",
+          "uz": "Isitmangiz baland. Bugun uyda dam olganingiz maʼqul.",
+          "tg": "Таби баланд доред. Имрӯз беҳтар аст дар хона истироҳат кунед."
+        }
+      },
+      {
+        "ko": "밤에는 커피를 마시지 않는 게 좋겠어요.",
+        "rom": "Bameneun keopireul masiji anneun ge jokesseoyo.",
+        "tr": {
+          "ru": "Вечером кофе лучше не пить.",
+          "en": "Better not to drink coffee at night.",
+          "zh": "晚上最好别喝咖啡。",
+          "uz": "Kechqurun qahva ichmaganingiz maʼqul.",
+          "tg": "Шабона қаҳва нанӯшед беҳтар."
+        }
+      },
+      {
+        "ko": "스트레스가 쌓이면 노래방에 가 보세요. 효과가 있어요!",
+        "rom": "Seuteureseuga ssaimyeon noraebange ga boseyo. Hyogwaga isseoyo!",
+        "tr": {
+          "ru": "Если накопился стресс, сходите в караоке. Помогает!",
+          "en": "If stress builds up, try going to karaoke. It works!",
+          "zh": "压力大的话去KTV试试，很有效！",
+          "uz": "Stress toʻplansa, karaokega borib koʻring. Foydasi bor!",
+          "tg": "Агар стресс ҷамъ шавад, ба караоке рафта бинед. Таъсир дорад!"
+        },
+        "note": {
+          "ru": "노래방 — караоке",
+          "en": "노래방 = karaoke room",
+          "zh": "노래방＝练歌房，KTV",
+          "uz": "karaoke",
+          "tg": "караоке"
+        }
+      },
+      {
+        "ko": "혼자 고민하지 말고 선배한테 상담하면 어때요?",
+        "rom": "Honja gominhaji malgo seonbaehante sangdamhamyeon eottaeyo?",
+        "tr": {
+          "ru": "Чем мучиться одному, может, посоветуетесь со старшим товарищем?",
+          "en": "Instead of worrying alone, how about talking to a senior?",
+          "zh": "别一个人苦恼，找前辈商量一下怎么样？",
+          "uz": "Yolgʻiz oʻylanmay, katta hamkasb bilan maslahatlashsangiz-chi?",
+          "tg": "Танҳо андеша накарда, бо ҳамкори калон машварат кунед чӣ?"
+        }
+      },
+      {
+        "ko": "기분 전환하러 바다에 가는 건 어때요?",
+        "rom": "Gibun jeonhwanhareo badae ganeun geon eottaeyo?",
+        "tr": {
+          "ru": "Как насчёт съездить на море развеяться?",
+          "en": "How about going to the sea for a change of scene?",
+          "zh": "去海边换换心情怎么样？",
+          "uz": "Kayfiyat uchun dengizga borsak-chi?",
+          "tg": "Барои тағйири кайфият ба баҳр рафтан чӣ?"
+        }
+      },
+      {
+        "ko": "처음부터 완벽하지 않아도 돼요. 천천히 하세요.",
+        "rom": "Cheoeumbuteo wanbyeokaji anado dwaeyo. Cheoncheonhi haseyo.",
+        "tr": {
+          "ru": "Не обязательно с самого начала всё делать идеально. Не торопитесь.",
+          "en": "You don’t have to be perfect from the start. Take your time.",
+          "zh": "不用一开始就完美。慢慢来。",
+          "uz": "Boshidan mukammal boʻlish shart emas. Shoshilmang.",
+          "tg": "Аз аввал комил будан ҳатман не. Оҳиста кунед."
+        },
+        "note": {
+          "ru": "완벽하다 — идеальный",
+          "en": "완벽하다 = perfect",
+          "zh": "완벽하다＝完美",
+          "uz": "mukammal",
+          "tg": "комил"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "감기에 걸렸으면 일찍 __ 게 좋겠어요.",
+        "options": [
+          "잔",
+          "자는"
+        ],
+        "answer": "자는",
+        "why": {
+          "ru": "совет → -는 게 좋겠어요",
+          "en": "advice → -는 게 좋겠어요",
+          "zh": "建议 → -는 게 좋겠어요",
+          "uz": "→ 자는",
+          "tg": "→ 자는"
+        }
+      },
+      {
+        "question": "늦었으니까 오늘은 운전하지 __ 게 좋겠어요.",
+        "options": [
+          "않는",
+          "마는"
+        ],
+        "answer": "않는",
+        "why": {
+          "ru": "лучше не → -지 않는 게",
+          "en": "better not → -지 않는 게",
+          "zh": "最好别 → -지 않는 게",
+          "uz": "→ 않는",
+          "tg": "→ 않는"
+        }
+      },
+      {
+        "question": "이 차가 목에 좋아요. 한번 __ 보세요.",
+        "options": [
+          "마시",
+          "마셔"
+        ],
+        "answer": "마셔",
+        "why": {
+          "ru": "попробуйте → -아/어 보세요",
+          "en": "try → -아/어 보세요",
+          "zh": "试试 → -아/어 보세요",
+          "uz": "→ 마셔 보세요",
+          "tg": "→ 마셔 보세요"
+        }
+      },
+      {
+        "question": "이 책 정말 재미있어요. 꼭 __ 보세요.",
+        "options": [
+          "읽어",
+          "읽고"
+        ],
+        "answer": "읽어",
+        "why": {
+          "ru": "попробуйте → -아/어 보세요",
+          "en": "try → -아/어 보세요",
+          "zh": "试试 → -아/어 보세요",
+          "uz": "→ 읽어 보세요",
+          "tg": "→ 읽어 보세요"
+        }
+      },
+      {
+        "question": "날씨가 좋은데 같이 산책하__ 어때요?",
+        "options": [
+          "면",
+          "고"
+        ],
+        "answer": "면",
+        "why": {
+          "ru": "а если…? → -(으)면 어때요?",
+          "en": "how about…? → -(으)면 어때요?",
+          "zh": "……怎么样？ → -(으)면 어때요?",
+          "uz": "→ 산책하면",
+          "tg": "→ 산책하면"
+        }
+      },
+      {
+        "question": "길을 모르면 지도 앱을 찾아보__ 어때요?",
+        "options": [
+          "면",
+          "니까"
+        ],
+        "answer": "면",
+        "why": {
+          "ru": "предложение → -(으)면 어때요?",
+          "en": "suggestion → -(으)면 어때요?",
+          "zh": "建议 → -(으)면 어때요?",
+          "uz": "→ 찾아보면",
+          "tg": "→ 찾아보면"
+        }
+      },
+      {
+        "question": "제가 할게요. 리웨이 씨는 걱정하지 __ 돼요.",
+        "options": [
+          "말아도",
+          "않아도"
+        ],
+        "answer": "않아도",
+        "why": {
+          "ru": "не обязательно → -지 않아도 돼요",
+          "en": "don’t have to → -지 않아도 돼요",
+          "zh": "不必 → -지 않아도 돼요",
+          "uz": "→ 않아도",
+          "tg": "→ 않아도"
+        }
+      },
+      {
+        "question": "내일은 휴일이라서 일찍 안 일어나__ 돼요.",
+        "options": [
+          "도",
+          "야"
+        ],
+        "answer": "도",
+        "why": {
+          "ru": "не надо → 안 -아/어도 돼요",
+          "en": "no need → 안 -아/어도 돼요",
+          "zh": "不用 → 안 -아/어도 돼요",
+          "uz": "→ 일어나도",
+          "tg": "→ 일어나도"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "요즘 스트레스가 많이 쌓였어요? 오늘은 제가 스트레스를 푸는 방법 다섯 가지를 소개할게요.",
+      "rom": "Yojeum seuteureseuga mani ssayeosseoyo? Oneureun jega seuteureseureul puneun bangbeop daseot gajireul sogaehalgeyo.",
+      "tr": {
+        "ru": "В последнее время накопилось много стресса? Сегодня я расскажу о пяти способах его снять.",
+        "en": "Has a lot of stress built up lately? Today I’ll share five ways to relieve it.",
+        "zh": "最近压力很大吗？今天我来介绍五个缓解压力的方法。",
+        "uz": "Soʻnggi paytda stress koʻp toʻplandimi? Bugun stressni chiqarishning besh usulini aytaman.",
+        "tg": "Охирҳо стресс зиёд ҷамъ шуд? Имрӯз панҷ роҳи рафъи онро мегӯям."
+      },
+      "note": {
+        "ru": "소개하다 — представлять, рассказывать о",
+        "en": "소개하다 = to introduce",
+        "zh": "소개하다＝介绍",
+        "uz": "tanishtirmoq",
+        "tg": "муаррифӣ кардан"
+      }
+    },
+    {
+      "ko": "첫째, 잠을 충분히 자는 게 좋겠어요. 잠이 부족하면 작은 문제도 크게 느껴져요.",
+      "rom": "Cheotjjae, jameul chungbunhi janeun ge jokesseoyo. Jami bujokamyeon jageun munjedo keuge neukkyeojyeoyo.",
+      "tr": {
+        "ru": "Во-первых, стоит как следует высыпаться. Когда не хватает сна, даже маленькие проблемы кажутся большими.",
+        "en": "First, get enough sleep. When you’re short of sleep, even small problems feel big.",
+        "zh": "第一，最好睡够觉。睡眠不足的话，小问题也会觉得很大。",
+        "uz": "Birinchi, yetarli uxlang. Uyqu kam boʻlsa, kichik muammo ham katta tuyuladi.",
+        "tg": "Якум, кофӣ хоб кунед. Агар хоб нарасад, мушкили хурд ҳам калон менамояд."
+      },
+      "note": {
+        "ru": "첫째 / 둘째 / 셋째 — во-первых / во-вторых / в-третьих",
+        "en": "첫째 / 둘째 / 셋째 = first / second / third",
+        "zh": "첫째／둘째／셋째＝第一／第二／第三",
+        "uz": "birinchi / ikkinchi / uchinchi",
+        "tg": "якум / дуюм / сеюм"
+      }
+    },
+    {
+      "ko": "둘째, 하루에 30분이라도 걸어 보세요. 몸을 움직이면 기분도 좋아져요.",
+      "rom": "Duljjae, harue 30bunirado georeo boseyo. Momeul umjigimyeon gibundo joajyeoyo.",
+      "tr": {
+        "ru": "Во-вторых, попробуйте ходить пешком хотя бы 30 минут в день. Когда двигаешься, и настроение улучшается.",
+        "en": "Second, try walking for at least 30 minutes a day. Moving your body lifts your mood.",
+        "zh": "第二，每天哪怕走30分钟也试试。身体动起来，心情也会变好。",
+        "uz": "Ikkinchi, kuniga 30 daqiqa boʻlsa ham yurib koʻring. Harakat qilsangiz, kayfiyat koʻtariladi.",
+        "tg": "Дуюм, дар як рӯз ақаллан 30 дақиқа пиёда гардед. Ҳаракат кунед, кайфият беҳтар мешавад."
+      },
+      "note": {
+        "ru": "-이라도 — хотя бы",
+        "en": "-이라도 = at least, even",
+        "zh": "-이라도＝哪怕",
+        "uz": "hech boʻlmasa",
+        "tg": "ақаллан"
+      }
+    },
+    {
+      "ko": "셋째, 혼자 고민하지 말고 친구한테 이야기하면 어때요? 말하면 마음이 가벼워져요.",
+      "rom": "Setjjae, honja gominhaji malgo chinguhante iyagihamyeon eottaeyo? Malhamyeon maeumi gabyeowojyeoyo.",
+      "tr": {
+        "ru": "В-третьих, чем мучиться в одиночку, может, поговорите с другом? Когда выговоришься, на душе становится легче.",
+        "en": "Third, instead of worrying alone, how about talking to a friend? Saying it out loud lightens your heart.",
+        "zh": "第三，别一个人苦恼，跟朋友聊聊怎么样？说出来心里就轻松了。",
+        "uz": "Uchinchi, yolgʻiz oʻylanmay, doʻstingizga gapirsangiz-chi? Aytsangiz, koʻnglingiz yengillashadi.",
+        "tg": "Сеюм, танҳо андеша накарда, бо дӯстатон гап занед чӣ? Гуфтан дилро сабук мекунад."
+      },
+      "note": {
+        "ru": "가볍다 — лёгкий",
+        "en": "가볍다 = light",
+        "zh": "가볍다＝轻",
+        "uz": "yengil",
+        "tg": "сабук"
+      }
+    },
+    {
+      "ko": "넷째, 일기를 써 보세요. 걱정을 종이에 쓰면 해결 방법이 보일 때가 있어요.",
+      "rom": "Netjjae, ilgireul sseo boseyo. Geokjeongeul jongie sseumyeon haegyeol bangbeobi boil ttaega isseoyo.",
+      "tr": {
+        "ru": "В-четвёртых, попробуйте вести дневник. Когда пишешь тревоги на бумаге, иногда видно, как их решить.",
+        "en": "Fourth, try keeping a diary. When you write your worries on paper, sometimes you can see how to solve them.",
+        "zh": "第四，试试写日记。把担心写在纸上，有时就能看到解决办法。",
+        "uz": "Toʻrtinchi, kundalik yozib koʻring. Tashvishni qogʻozga yozsangiz, yechim koʻrinadi.",
+        "tg": "Чорум, рӯзнома нависед. Ташвишро ба коғаз нависед, баъзан роҳи ҳал намоён мешавад."
+      }
+    },
+    {
+      "ko": "다섯째, 무리하지 마세요. 모든 일을 오늘 다 하지 않아도 돼요.",
+      "rom": "Daseotjjae, murihaji maseyo. Modeun ireul oneul da haji anado dwaeyo.",
+      "tr": {
+        "ru": "В-пятых, не перенапрягайтесь. Не обязательно делать все дела сегодня.",
+        "en": "Fifth, don’t overdo it. You don’t have to do everything today.",
+        "zh": "第五，别太勉强自己。不用今天把所有事都做完。",
+        "uz": "Beshinchi, oʻzingizni qiynamang. Hamma ishni bugun qilish shart emas.",
+        "tg": "Панҷум, аз ҳад нагузаред. Ҳамаи корҳоро имрӯз кардан ҳатман не."
+      }
+    },
+    {
+      "ko": "저는 지치면 맛있는 요리를 만들어요. 여러분은 어떻게 스트레스를 풀어요? 댓글로 알려 주세요!",
+      "rom": "Jeoneun jichimyeon masinneun yorireul mandeureoyo. Yeoreobuneun eotteoke seuteureseureul pureoyo? Daetgeullo allyeo juseyo!",
+      "tr": {
+        "ru": "Я, когда выдохнусь, готовлю что-нибудь вкусное. А вы как снимаете стресс? Напишите в комментариях!",
+        "en": "When I’m worn out, I cook something tasty. How do you relieve stress? Tell me in the comments!",
+        "zh": "我累了就做好吃的。大家怎么缓解压力？请在评论里告诉我！",
+        "uz": "Men charchasam, mazali taom pishiraman. Siz-chi? Izohda yozing!",
+        "tg": "Ман хаста шавам, хӯроки болаззат мепазам. Шумо чӣ? Дар шарҳ нависед!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 얼굴이 많이 피곤해 보여요. 무슨 일 있어요?",
+        "rom": "Riwei ssi, eolguri mani pigonhae boyeoyo. Museun il isseoyo?",
+        "tr": {
+          "ru": "Ли Вэй, у вас очень усталый вид. Что-то случилось?",
+          "en": "Li Wei, you look really tired. Is something wrong?",
+          "zh": "李伟，你看起来很累。出什么事了？",
+          "uz": "Li Vey, juda charchagan koʻrinasiz. Nima boʻldi?",
+          "tg": "Ли Вей, хеле хаста менамоед. Чӣ шуд?"
+        },
+        "note": {
+          "ru": "-아/어 보여요 — выглядит",
+          "en": "-아/어 보여요 = looks",
+          "zh": "-아/어 보여요＝看起来",
+          "uz": "koʻrinadi",
+          "tg": "менамояд"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "대학원 서류를 준비하고 있는데 걱정이 돼서 잠이 안 와요. 벌써 일주일째예요.",
+        "rom": "Daehagwon seoryureul junbihago inneunde geokjeongi dwaeseo jami an wayo. Beolsseo iljuiljjaeyeyo.",
+        "tr": {
+          "ru": "Готовлю документы в магистратуру и так переживаю, что не спится. Уже неделю.",
+          "en": "I’m preparing my grad school application and I’m so worried I can’t sleep. It’s been a week already.",
+          "zh": "我在准备研究生的材料，担心得睡不着。已经一个星期了。",
+          "uz": "Magistratura hujjatlarini tayyorlayapman, xavotirdan uxlay olmayapman. Bir hafta boʻldi.",
+          "tg": "Ҳуҷҷатҳои магистратураро омода мекунам, аз ташвиш хобам намебарад. Як ҳафта шуд."
+        },
+        "note": {
+          "ru": "-째 — уже (какой по счёту)",
+          "en": "-째 = for (the Nth day/week)",
+          "zh": "-째＝第……（持续）",
+          "uz": "…dir",
+          "tg": "…ум"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 밤에는 커피를 안 마시는 게 좋겠어요. 오늘 몇 잔 마셨어요?",
+        "rom": "Geureom bameneun keopireul an masineun ge jokesseoyo. Oneul myeot jan masyeosseoyo?",
+        "tr": {
+          "ru": "Тогда вечером вам лучше не пить кофе. Сколько чашек сегодня выпили?",
+          "en": "Then you’d better not drink coffee in the evening. How many cups have you had today?",
+          "zh": "那晚上最好别喝咖啡。今天喝了几杯？",
+          "uz": "Unda kechqurun qahva ichmaganingiz maʼqul. Bugun nechta ichdingiz?",
+          "tg": "Пас шабона қаҳва нанӯшед беҳтар. Имрӯз чанд пиёла нӯшидед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "음… 네 잔이요. 그리고 자기 전에 휴대폰도 오래 봐요.",
+        "rom": "Eum… ne janiyo. Geurigo jagi jeone hyudaepondo orae bwayo.",
+        "tr": {
+          "ru": "Э-э… четыре. И перед сном долго сижу в телефоне.",
+          "en": "Um… four. And I spend ages on my phone before bed.",
+          "zh": "嗯……四杯。而且睡前还玩很久手机。",
+          "uz": "Hmm… toʻrtta. Uxlashdan oldin telefonga ham uzoq qarayman.",
+          "tg": "Ҳм… чор пиёла. Пеш аз хоб дер боз ба телефон менигарам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그게 문제예요. 자기 전에 휴대폰 대신에 책을 읽어 보세요. 따뜻한 우유도 효과가 있어요.",
+        "rom": "Geuge munjeyeyo. Jagi jeone hyudaepon daesine chaegeul ilgeo boseyo. Ttatteuthan uyudo hyogwaga isseoyo.",
+        "tr": {
+          "ru": "Вот в чём проблема. Перед сном вместо телефона попробуйте почитать книгу. Тёплое молоко тоже помогает.",
+          "en": "That’s the problem. Before bed, try reading a book instead of your phone. Warm milk helps too.",
+          "zh": "问题就在这儿。睡前别看手机，读读书试试。热牛奶也有效果。",
+          "uz": "Muammo shunda. Uxlashdan oldin telefon oʻrniga kitob oʻqib koʻring. Iliq sut ham foydali.",
+          "tg": "Мушкил ҳамин аст. Пеш аз хоб ба ҷои телефон китоб хонда бинед. Шири гарм ҳам таъсир дорад."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알겠어요. 그런데 서류가 너무 많아서 이번 주에 다 못 끝낼 것 같아요.",
+        "rom": "Algesseoyo. Geureonde seoryuga neomu manaseo ibeon jue da mot kkeunnael geot gatayo.",
+        "tr": {
+          "ru": "Понял. Но документов так много, что, кажется, я не успею всё на этой неделе.",
+          "en": "Got it. But there are so many documents, I don’t think I’ll finish them all this week.",
+          "zh": "知道了。可是材料太多，这周好像做不完。",
+          "uz": "Tushundim. Lekin hujjat juda koʻp, bu hafta tugatolmasam kerak.",
+          "tg": "Фаҳмидам. Аммо ҳуҷҷат хеле зиёд, гӯё ин ҳафта тамом карда наметавонам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "마감이 언제예요? 다음 달이면 이번 주에 다 끝내지 않아도 돼요. 무리하지 마세요.",
+        "rom": "Magami eonjeyeyo? Daeum darimyeon ibeon jue da kkeunnaeji anado dwaeyo. Murihaji maseyo.",
+        "tr": {
+          "ru": "Когда крайний срок? Если в следующем месяце, не обязательно заканчивать всё на этой неделе. Не перенапрягайтесь.",
+          "en": "When’s the deadline? If it’s next month, you don’t have to finish everything this week. Don’t overdo it.",
+          "zh": "截止日期是什么时候？如果是下个月，就不用这周都做完。别太勉强。",
+          "uz": "Muddat qachon? Keyingi oy boʻlsa, bu hafta tugatish shart emas. Oʻzingizni qiynamang.",
+          "tg": "Мӯҳлат кай? Агар моҳи оянда бошад, ин ҳафта тамом кардан ҳатман не. Аз ҳад нагузаред."
+        },
+        "note": {
+          "ru": "마감 — крайний срок",
+          "en": "마감 = deadline",
+          "zh": "마감＝截止",
+          "uz": "muddat",
+          "tg": "мӯҳлат"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "다음 달 말이에요. 아, 마음이 좀 가벼워졌어요.",
+        "rom": "Daeum dal marieyo. A, maeumi jom gabyeowojyeosseoyo.",
+        "tr": {
+          "ru": "В конце следующего месяца. Ох, на душе как-то полегчало.",
+          "en": "The end of next month. Oh, I feel a bit lighter already.",
+          "zh": "下个月底。啊，心里轻松了一点。",
+          "uz": "Keyingi oy oxirida. Voy, koʻnglim biroz yengillashdi.",
+          "tg": "Охири моҳи оянда. Оҳ, дилам каме сабук шуд."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그리고 주말에 기분 전환하러 같이 한강에 가면 어때요? 치킨은 제가 살게요!",
+        "rom": "Geurigo jumare gibun jeonhwanhareo gachi hangange gamyeon eottaeyo? Chikineun jega salgeyo!",
+        "tr": {
+          "ru": "А в выходные, может, съездим вместе на Ханган развеяться? Курица за мой счёт!",
+          "en": "And how about going to the Han River together at the weekend for a change of scene? The chicken’s on me!",
+          "zh": "还有，周末一起去汉江换换心情怎么样？炸鸡我请！",
+          "uz": "Dam olish kuni birga Xanganga borsak-chi? Tovuq mendan!",
+          "tg": "Ва дар охири ҳафта якҷоя ба Ханган равем чӣ? Мурғ аз ман!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "치맥 한잔할까요?",
+    "fact": {
+      "ru": "Корейцы снимают стресс шумно и вместе: поют в караоке-комнатах 노래방, едят жареную курицу с пивом (치맥 — 치킨 + 맥주), а на берегу Ханган заказывают доставку прямо на газон. Есть и тихие способы: в 찜질방 — корейской бане — можно провести всю ночь, а в последние годы популярны «соревнования по ничегонеделанию» 멍때리기 대회.",
+      "en": "Koreans relieve stress loudly and together: they sing in 노래방 karaoke rooms, eat fried chicken with beer (치맥 = 치킨 + 맥주), and on the Han River banks they get delivery brought straight to the lawn. There are quiet ways too: you can spend a whole night in a 찜질방, a Korean bathhouse, and in recent years “space-out competitions” (멍때리기 대회) have become popular.",
+      "zh": "韩国人缓解压力热闹又爱扎堆：去练歌房 노래방 唱歌，吃炸鸡配啤酒（치맥＝치킨＋맥주），在汉江边直接把外卖叫到草坪上。也有安静的方式：在韩式汗蒸房 찜질방 可以待一整夜，近年来“发呆比赛”（멍때리기 대회）也很流行。",
+      "uz": "Koreyslar stressni birga chiqaradi: 노래방 karaokesi, tovuq va pivo (치맥), Xangang sohilida buyurtma. Tinch usul: 찜질방 hammomi, «hech narsa qilmaslik musobaqasi» 멍때리기 대회.",
+      "tg": "Кореягиҳо стрессро якҷоя рафъ мекунанд: караокеи 노래방, мурғ бо пиво (치맥), фармоиш дар соҳили Ханган. Роҳи ором: ҳаммоми 찜질방, «мусобиқаи ҳеҷ кор накардан» 멍때리기 대회."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Дайте совет другу, у которого стресс. Шаблоны: {action}-는 게 좋겠어요 — 일찍 자는 게 좋겠어요, лучше пораньше ложиться; {action}-아/어 보세요 — 요가를 해 보세요, попробуйте йогу; {place}에 가면 어때요? — 바다에 가면 어때요?, может, съездите на море?; {action}-지 않아도 돼요 — 오늘 다 하지 않아도 돼요, не обязательно делать всё сегодня.",
+      "en": "Give advice to a stressed friend. Patterns: {action}-는 게 좋겠어요 — 일찍 자는 게 좋겠어요, you’d better go to bed early; {action}-아/어 보세요 — 요가를 해 보세요, try yoga; {place}에 가면 어때요? — 바다에 가면 어때요?, how about going to the sea?; {action}-지 않아도 돼요 — 오늘 다 하지 않아도 돼요, you don’t have to do it all today.",
+      "zh": "给有压力的朋友提建议。句型：{action}-는 게 좋겠어요 —— 일찍 자는 게 좋겠어요，最好早点睡；{action}-아/어 보세요 —— 요가를 해 보세요，试试瑜伽；{place}에 가면 어때요? —— 바다에 가면 어때요?，去海边怎么样？；{action}-지 않아도 돼요 —— 오늘 다 하지 않아도 돼요，不用今天都做完。",
+      "uz": "Stressdagi doʻstga maslahat bering: {action}-는 게 좋겠어요; {action}-아/어 보세요; {place}에 가면 어때요?",
+      "tg": "Ба дӯсти стрессдошта маслиҳат диҳед: {action}-는 게 좋겠어요; {action}-아/어 보세요; {place}에 가면 어때요?"
+    },
+    "summary": [
+      {
+        "ru": "-는 게 좋겠어요 — лучше бы; -지 않는 게 좋겠어요 — лучше не",
+        "en": "-는 게 좋겠어요 — you’d better; -지 않는 게 좋겠어요 — better not",
+        "zh": "-는 게 좋겠어요 —— 最好；-지 않는 게 좋겠어요 —— 最好别",
+        "uz": "-는 게 좋겠어요",
+        "tg": "-는 게 좋겠어요"
+      },
+      {
+        "ru": "-아/어 보세요 — попробуйте",
+        "en": "-아/어 보세요 — try",
+        "zh": "-아/어 보세요 —— 试试",
+        "uz": "-아/어 보세요",
+        "tg": "-아/어 보세요"
+      },
+      {
+        "ru": "-(으)면 어때요? / -는 건 어때요? — а если…?",
+        "en": "-(으)면 어때요? / -는 건 어때요? — how about…?",
+        "zh": "-(으)면 어때요?／-는 건 어때요? —— ……怎么样？",
+        "uz": "-(으)면 어때요?",
+        "tg": "-(으)면 어때요?"
+      },
+      {
+        "ru": "-지 않아도 돼요 — не обязательно; -지 마세요 — не делайте",
+        "en": "-지 않아도 돼요 — don’t have to; -지 마세요 — don’t",
+        "zh": "-지 않아도 돼요 —— 不必；-지 마세요 —— 别",
+        "uz": "-지 않아도 돼요",
+        "tg": "-지 않아도 돼요"
+      }
+    ]
+  }
+}

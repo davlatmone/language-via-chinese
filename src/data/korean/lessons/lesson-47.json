@@ -1,0 +1,1271 @@
+{
+  "id": "lesson-47",
+  "slug": "lesson-47",
+  "number": 47,
+  "status": "ready",
+  "track": "learn",
+  "hz": "소식",
+  "title": {
+    "ru": "Урок 47. Новости и слухи",
+    "en": "Lesson 47. News and rumours",
+    "zh": "第47课 · 消息和传闻",
+    "uz": "47-dars. Yangiliklar va mish-mishlar",
+    "tg": "Дарси 47. Хабарҳо ва овозаҳо"
+  },
+  "subtitle": {
+    "ru": "Передать чужие слова и новости: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요 / 들었어요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Pass on what others said and share news: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요 / 들었어요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "转述别人的话和消息：-(느)ㄴ대요、-대요／-(이)래요、-재요／-(으)래요、-다고 했어요／들었어요。20个单词、4个语法、课文和对话。",
+    "uz": "Boshqalarning gapini yetkazish: -(느)ㄴ대요, -대요, -재요, -다고 했어요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Суханони дигаронро расондан: -(느)ㄴ대요, -대요, -재요, -다고 했어요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 46",
+      "en": "Review of lesson 46",
+      "zh": "复习第46课",
+      "uz": "46-darsni takrorlash",
+      "tg": "Такрори дарси 46"
+    },
+    "gram": {
+      "ru": "Грамматика: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요",
+      "en": "Grammar: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요",
+      "zh": "语法：-(느)ㄴ대요、-대요 / -(이)래요、-재요 / -(으)래요、-다고 했어요",
+      "uz": "Grammatika: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요",
+      "tg": "Грамматика: -(느)ㄴ대요, -대요 / -(이)래요, -재요 / -(으)래요, -다고 했어요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним родной город: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요.",
+      "en": "Recall hometowns: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요.",
+      "zh": "复习家乡：-(으)ㄴ/는데、-는 편이에요、-잖아요、N(으)로 유명해요。",
+      "uz": "Ona shaharni eslang: -(으)ㄴ/는데, -는 편이에요, -잖아요.",
+      "tg": "Зодгоҳро ёд кунед: -(으)ㄴ/는데, -는 편이에요, -잖아요."
+    },
+    "words": {
+      "ru": "20 слов о новостях: «новость», «слух», «свадьба», «жених», «невеста», «встречаться», «расстаться», «прощальная вечеринка», «правда», «секрет», «наконец».",
+      "en": "20 words about news: “news”, “rumour”, “wedding”, “groom”, “bride”, “to date”, “to break up”, “farewell party”, “truth”, “secret”, “finally”.",
+      "zh": "20个关于消息的词：“消息”“传闻”“婚礼”“新郎”“新娘”“交往”“分手”“欢送会”“事实”“秘密”“终于”。",
+      "uz": "Yangiliklar haqida 20 soʻz: «xabar», «mish-mish», «toʻy», «kuyov», «kelin», «sir», «nihoyat».",
+      "tg": "20 калима дар бораи хабар: «хабар», «овоза», «тӯй», «домод», «арӯс», «сир», «ниҳоят»."
+    },
+    "gram": {
+      "ru": "Передаём слова: «он говорит, что едет», «говорят, она занята», «он предлагает поужинать», «мама велит прийти», «я слышал, что…».",
+      "en": "Reporting speech: “he says he’s going”, “they say she’s busy”, “he suggests having dinner”, “Mum says to come”, “I heard that…”.",
+      "zh": "转述：“他说他要去”“听说她很忙”“他说一起吃晚饭”“妈妈让我来”“我听说……”。",
+      "uz": "Gapni yetkazish: «boraman deydi», «band ekan», «kechki ovqatga chaqiryapti».",
+      "tg": "Суханро расондан: «мегӯяд меравам», «мегӯянд банд аст», «ба шом даъват мекунад»."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет сестре в мессенджер обо всех новостях недели. Найдите все -대요, -래요 и -재요.",
+      "en": "Li Wei messages his sister with all the week’s news. Find every -대요, -래요 and -재요.",
+      "zh": "李伟给姐姐发消息，说了这周所有的新闻。找出所有的 -대요、-래요 和 -재요。",
+      "uz": "Li Vey opasiga haftaning yangiliklarini yozadi.",
+      "tg": "Ли Вей ба хоҳараш хабарҳои ҳафтаро менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй слышал от Суа слух о Минджуне и спешит проверить, правда ли это. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei has heard a rumour about Minjun from Sua and rushes to check if it’s true. Listen first, then pick a role.",
+      "zh": "李伟从秀雅那儿听到了关于民俊的传闻，赶紧来问是不是真的。先听，再选一个角色。",
+      "uz": "Li Vey Suadan Minjun haqida mish-mish eshitdi va tekshirmoqchi.",
+      "tg": "Ли Вей аз Суа дар бораи Минҷун овоза шунид ва мехоҳад санҷад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Пекин — столица, и там очень много людей.»",
+        "en": "“Beijing is the capital, and it’s very crowded.”",
+        "zh": "“北京是首都，人非常多。”",
+        "uz": "«Pekin poytaxt, odam juda koʻp.»",
+        "tg": "«Пекин пойтахт аст, одам хеле зиёд.»"
+      },
+      "options": [
+        "베이징은 수도인데 사람이 아주 많아요.",
+        "베이징은 수도한데 사람이 아주 많아요.",
+        "베이징은 수도는데 사람이 아주 많아요."
+      ],
+      "answer": "베이징은 수도인데 사람이 아주 많아요.",
+      "why": {
+        "ru": "существительное → 인데",
+        "en": "noun → 인데",
+        "zh": "名词 → 인데",
+        "uz": "→ 수도인데",
+        "tg": "→ 수도인데"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я скорее рано встаю.»",
+        "en": "“I tend to get up early.”",
+        "zh": "“我算是起得早的。”",
+        "uz": "«Men ertaroq turaman.»",
+        "tg": "«Ман бештар барвақт мехезам.»"
+      },
+      "options": [
+        "저는 일찍 일어난 편이에요.",
+        "저는 일찍 일어나는 편이에요.",
+        "저는 일찍 일어나는 편해요."
+      ],
+      "answer": "저는 일찍 일어나는 편이에요.",
+      "why": {
+        "ru": "глагол → -는 편이에요",
+        "en": "verb → -는 편이에요",
+        "zh": "动词 → -는 편이에요",
+        "uz": "→ 일어나는 편이에요",
+        "tg": "→ 일어나는 편이에요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я же вчера говорил!»",
+        "en": "“I told you yesterday!”",
+        "zh": "“我昨天不是说了嘛！”",
+        "uz": "«Kecha aytdim-ku!»",
+        "tg": "«Охир дирӯз гуфтам!»"
+      },
+      "options": [
+        "어제 말했자나요요!",
+        "어제 말하잖았어요!",
+        "어제 말했잖아요!"
+      ],
+      "answer": "어제 말했잖아요!",
+      "why": {
+        "ru": "прошлое → -았/었잖아요",
+        "en": "past → -았/었잖아요",
+        "zh": "过去 → -았/었잖아요",
+        "uz": "→ 말했잖아요",
+        "tg": "→ 말했잖아요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Пусан славится морем.»",
+        "en": "“Busan is famous for its sea.”",
+        "zh": "“釜山以大海闻名。”",
+        "uz": "«Pusan dengizi bilan mashhur.»",
+        "tg": "«Пусан бо баҳраш машҳур.»"
+      },
+      "options": [
+        "부산은 바다에서 유명해요.",
+        "부산은 바다를 유명해요.",
+        "부산은 바다로 유명해요."
+      ],
+      "answer": "부산은 바다로 유명해요.",
+      "why": {
+        "ru": "славится → N(으)로",
+        "en": "famous for → N(으)로",
+        "zh": "以……闻名 → N(으)로",
+        "uz": "→ 바다로",
+        "tg": "→ 바다로"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Летом жарко, а зимой тепло.»",
+        "en": "“Summers are hot, and winters are mild.”",
+        "zh": "“夏天热，冬天暖和。”",
+        "uz": "«Yozi issiq, qishi iliq.»",
+        "tg": "«Тобистон гарм, зимистон мулоим.»"
+      },
+      "options": [
+        "여름은 덥는데 겨울은 따뜻해요.",
+        "여름은 더운는데 겨울은 따뜻해요.",
+        "여름은 더운데 겨울은 따뜻해요."
+      ],
+      "answer": "여름은 더운데 겨울은 따뜻해요.",
+      "why": {
+        "ru": "прилагательное → -(으)ㄴ데",
+        "en": "adjective → -(으)ㄴ데",
+        "zh": "形容词 → -(으)ㄴ데",
+        "uz": "→ 더운데",
+        "tg": "→ 더운데"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "소식",
+      "rom": "sosik",
+      "meaning": {
+        "ru": "новость, весть",
+        "en": "news (personal)",
+        "zh": "消息",
+        "uz": "xabar",
+        "tg": "хабар"
+      },
+      "note": {
+        "ru": "좋은 소식이 있어요 — есть хорошая новость",
+        "en": "좋은 소식이 있어요 = I’ve got good news",
+        "zh": "좋은 소식이 있어요＝有好消息",
+        "uz": "yaxshi xabar bor",
+        "tg": "хабари хуш ҳаст"
+      }
+    },
+    {
+      "ko": "소문",
+      "rom": "somun",
+      "meaning": {
+        "ru": "слух",
+        "en": "rumour",
+        "zh": "传闻",
+        "uz": "mish-mish",
+        "tg": "овоза"
+      },
+      "note": {
+        "ru": "소문이 났어요 — пошёл слух",
+        "en": "소문이 났어요 = word got around",
+        "zh": "소문이 났어요＝传开了",
+        "uz": "mish-mish tarqaldi",
+        "tg": "овоза паҳн шуд"
+      }
+    },
+    {
+      "ko": "결혼하다",
+      "rom": "gyeolhonhada",
+      "meaning": {
+        "ru": "пожениться, выйти замуж, жениться",
+        "en": "to get married",
+        "zh": "结婚",
+        "uz": "turmush qurmoq",
+        "tg": "издивоҷ кардан"
+      }
+    },
+    {
+      "ko": "결혼식",
+      "rom": "gyeolhonsik",
+      "meaning": {
+        "ru": "свадьба",
+        "en": "wedding",
+        "zh": "婚礼",
+        "uz": "toʻy",
+        "tg": "тӯй"
+      }
+    },
+    {
+      "ko": "신랑",
+      "rom": "sillang",
+      "meaning": {
+        "ru": "жених",
+        "en": "groom",
+        "zh": "新郎",
+        "uz": "kuyov",
+        "tg": "домод"
+      }
+    },
+    {
+      "ko": "신부",
+      "rom": "sinbu",
+      "meaning": {
+        "ru": "невеста",
+        "en": "bride",
+        "zh": "新娘",
+        "uz": "kelin",
+        "tg": "арӯс"
+      }
+    },
+    {
+      "ko": "청첩장",
+      "rom": "cheongcheopjang",
+      "meaning": {
+        "ru": "приглашение на свадьбу",
+        "en": "wedding invitation",
+        "zh": "请柬",
+        "uz": "toʻy taklifnomasi",
+        "tg": "даъватномаи тӯй"
+      }
+    },
+    {
+      "ko": "사귀다",
+      "rom": "sagwida",
+      "meaning": {
+        "ru": "встречаться (о паре); дружить",
+        "en": "to go out with, date",
+        "zh": "交往",
+        "uz": "uchrashmoq",
+        "tg": "вохӯрдан (ошиқона)"
+      },
+      "note": {
+        "ru": "사귄 지 2년 됐어요 — встречаемся 2 года",
+        "en": "사귄 지 2년 됐어요 = we’ve been together 2 years",
+        "zh": "사귄 지 2년 됐어요＝交往两年了",
+        "uz": "2 yildan beri uchrashamiz",
+        "tg": "2 сол аст, ки вомехӯрем"
+      }
+    },
+    {
+      "ko": "헤어지다",
+      "rom": "heeojida",
+      "meaning": {
+        "ru": "расстаться",
+        "en": "to break up; to part",
+        "zh": "分手；分别",
+        "uz": "ajrashmoq",
+        "tg": "ҷудо шудан"
+      }
+    },
+    {
+      "ko": "태어나다",
+      "rom": "taeeonada",
+      "meaning": {
+        "ru": "родиться",
+        "en": "to be born",
+        "zh": "出生",
+        "uz": "tugʻilmoq",
+        "tg": "таваллуд шудан"
+      },
+      "note": {
+        "ru": "아기가 태어났어요 — родился малыш",
+        "en": "아기가 태어났어요 = the baby was born",
+        "zh": "아기가 태어났어요＝孩子出生了",
+        "uz": "chaqaloq tugʻildi",
+        "tg": "кӯдак таваллуд шуд"
+      }
+    },
+    {
+      "ko": "이사",
+      "rom": "isa",
+      "meaning": {
+        "ru": "переезд",
+        "en": "moving house",
+        "zh": "搬家",
+        "uz": "koʻchish",
+        "tg": "кӯч"
+      },
+      "note": {
+        "ru": "이사하다 / 이사 가다 — переезжать",
+        "en": "이사하다 / 이사 가다 = to move",
+        "zh": "이사하다／이사 가다＝搬家",
+        "uz": "koʻchmoq",
+        "tg": "кӯчидан"
+      }
+    },
+    {
+      "ko": "입사하다",
+      "rom": "ipsahada",
+      "meaning": {
+        "ru": "поступить на работу (в компанию)",
+        "en": "to join a company",
+        "zh": "入职",
+        "uz": "kompaniyaga kirmoq",
+        "tg": "ба ширкат даромадан"
+      }
+    },
+    {
+      "ko": "퇴사하다",
+      "rom": "toesahada",
+      "meaning": {
+        "ru": "уволиться (из компании)",
+        "en": "to leave a company",
+        "zh": "辞职，离职",
+        "uz": "kompaniyadan ketmoq",
+        "tg": "аз ширкат рафтан"
+      }
+    },
+    {
+      "ko": "송별회",
+      "rom": "songbyeolhoe",
+      "meaning": {
+        "ru": "прощальная вечеринка",
+        "en": "farewell party",
+        "zh": "欢送会",
+        "uz": "xayrlashuv kechasi",
+        "tg": "базми хайрбод"
+      },
+      "note": {
+        "ru": "환영회 — приветственная вечеринка",
+        "en": "환영회 = welcome party",
+        "zh": "환영회＝欢迎会",
+        "uz": "xush kelibsiz kechasi",
+        "tg": "базми истиқбол"
+      }
+    },
+    {
+      "ko": "전하다",
+      "rom": "jeonhada",
+      "meaning": {
+        "ru": "передавать (слова)",
+        "en": "to pass on (a message)",
+        "zh": "转达",
+        "uz": "yetkazmoq",
+        "tg": "расондан"
+      },
+      "note": {
+        "ru": "안부 전해 주세요 — передавайте привет",
+        "en": "안부 전해 주세요 = give them my regards",
+        "zh": "안부 전해 주세요＝请代我问好",
+        "uz": "salom ayting",
+        "tg": "салом расонед"
+      }
+    },
+    {
+      "ko": "사실",
+      "rom": "sasil",
+      "meaning": {
+        "ru": "правда, факт",
+        "en": "truth, fact",
+        "zh": "事实",
+        "uz": "haqiqat",
+        "tg": "ҳақиқат"
+      },
+      "note": {
+        "ru": "사실이에요? — это правда?",
+        "en": "사실이에요? = is it true?",
+        "zh": "사실이에요?＝是真的吗？",
+        "uz": "rostmi?",
+        "tg": "ростӣ?"
+      }
+    },
+    {
+      "ko": "거짓말",
+      "rom": "geojinmal",
+      "meaning": {
+        "ru": "ложь",
+        "en": "a lie",
+        "zh": "谎话",
+        "uz": "yolgʻon",
+        "tg": "дурӯғ"
+      },
+      "note": {
+        "ru": "거짓말하지 마세요 — не врите",
+        "en": "거짓말하지 마세요 = don’t lie",
+        "zh": "거짓말하지 마세요＝别说谎",
+        "uz": "yolgʻon gapirmang",
+        "tg": "дурӯғ нагӯед"
+      }
+    },
+    {
+      "ko": "비밀",
+      "rom": "bimil",
+      "meaning": {
+        "ru": "секрет",
+        "en": "secret",
+        "zh": "秘密",
+        "uz": "sir",
+        "tg": "сир"
+      }
+    },
+    {
+      "ko": "깜짝",
+      "rom": "kkamjjak",
+      "meaning": {
+        "ru": "вдруг (от удивления)",
+        "en": "with a start, surprise",
+        "zh": "吓一跳",
+        "uz": "birdan",
+        "tg": "ногаҳон"
+      },
+      "note": {
+        "ru": "깜짝 놀랐어요 — очень удивился",
+        "en": "깜짝 놀랐어요 = I was really surprised",
+        "zh": "깜짝 놀랐어요＝吓了一跳",
+        "uz": "hayron qoldim",
+        "tg": "ҳайрон шудам"
+      }
+    },
+    {
+      "ko": "드디어",
+      "rom": "deudieo",
+      "meaning": {
+        "ru": "наконец-то",
+        "en": "finally, at last",
+        "zh": "终于",
+        "uz": "nihoyat",
+        "tg": "ниҳоят"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(느)ㄴ대요 — говорит, что (действие)",
+          "en": "1. -(느)ㄴ대요 — he says (action)",
+          "zh": "1. -(느)ㄴ대요 —— 他说（动作）",
+          "uz": "1. -(느)ㄴ대요 — …yapti ekan",
+          "tg": "1. -(느)ㄴ대요 — мегӯяд, ки (амал)"
+        },
+        "body": {
+          "ru": "Чужие слова в корейском передают окончанием -대요 («говорит, что; говорят, что»). Для глагола в настоящем: после гласной -ㄴ대요, после согласной -는대요: 민준 씨가 이사한대요 — Минджун говорит, что переезжает; 수아 씨가 김치를 만든대요 (만들다 → 만든대요); 리웨이 씨가 매일 운동한대요. Прошлое: -았/었대요 — 합격했대요 — говорят, прошёл. Будущее: -(으)ㄹ 거래요 — 내일 올 거래요.",
+          "en": "In Korean, other people’s words are reported with -대요, “he says / they say”. For a verb in the present: after a vowel -ㄴ대요, after a consonant -는대요: 민준 씨가 이사한대요 = Minjun says he’s moving; 수아 씨가 김치를 만든대요 (만들다 → 만든대요); 리웨이 씨가 매일 운동한대요. Past: -았/었대요 — 합격했대요 = apparently he passed. Future: -(으)ㄹ 거래요 — 내일 올 거래요.",
+          "zh": "韩语里转述别人的话用 -대요（“他说／听说”）。动词现在时：元音后 -ㄴ대요，辅音后 -는대요：민준 씨가 이사한대요＝民俊说他要搬家；수아 씨가 김치를 만든대요（만들다 → 만든대요）；리웨이 씨가 매일 운동한대요。过去时：-았/었대요 —— 합격했대요＝听说他通过了。将来时：-(으)ㄹ 거래요 —— 내일 올 거래요。",
+          "uz": "Feʼl: unli -ㄴ대요, undosh -는대요 (이사한대요, 먹는대요). Oʻtgan: -았/었대요. Kelajak: -(으)ㄹ 거래요.",
+          "tg": "Феъл: садонок -ㄴ대요, ҳамсадо -는대요 (이사한대요, 먹는대요). Гузашта: -았/었대요. Оянда: -(으)ㄹ 거래요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -대요 / -(이)래요 — говорят, что (какой / кто)",
+          "en": "2. -대요 / -(이)래요 — they say (adjective / noun)",
+          "zh": "2. -대요／-(이)래요 —— 听说（形容词／名词）",
+          "uz": "2. -대요 / -(이)래요 — …ekan",
+          "tg": "2. -대요 / -(이)래요 — мегӯянд …"
+        },
+        "body": {
+          "ru": "С прилагательным всё проще — основа + 대요, без изменений: 요즘 민준 씨가 바쁘대요 — говорят, Минджун сейчас занят; 그 식당이 맛있대요 — говорят, этот ресторан вкусный. С существительным — -(이)래요: 신부가 선생님이래요 — говорят, невеста — учительница; 내일이 수아 씨 생일이래요. Отрицание: 아니래요. Это разговорное сокращение от -다고 해요 (см. п. 4).",
+          "en": "With adjectives it’s simpler — stem + 대요, unchanged: 요즘 민준 씨가 바쁘대요 = they say Minjun’s busy these days; 그 식당이 맛있대요 = apparently that restaurant is good. With nouns: -(이)래요: 신부가 선생님이래요 = they say the bride is a teacher; 내일이 수아 씨 생일이래요. Negative: 아니래요. It’s the spoken short form of -다고 해요 (see point 4).",
+          "zh": "形容词更简单——词干 + 대요，不变形：요즘 민준 씨가 바쁘대요＝听说民俊最近很忙；그 식당이 맛있대요＝听说那家饭馆好吃。名词用 -(이)래요：신부가 선생님이래요＝听说新娘是老师；내일이 수아 씨 생일이래요。否定：아니래요。这是 -다고 해요 的口语缩略形式（见第4点）。",
+          "uz": "Sifat: 바쁘대요, 맛있대요. Ot: 선생님이래요, 생일이래요.",
+          "tg": "Сифат: 바쁘대요, 맛있대요. Исм: 선생님이래요, 생일이래요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -재요 / -(으)래요 — предлагает / велит",
+          "en": "3. -재요 / -(으)래요 — suggests / tells to",
+          "zh": "3. -재요／-(으)래요 —— 他说一起……／让……",
+          "uz": "3. -재요 / -(으)래요 — taklif / buyruq",
+          "tg": "3. -재요 / -(으)래요 — пешниҳод / амр"
+        },
+        "body": {
+          "ru": "Передаём предложение «давайте» (-아/어요, -(으)ㅂ시다) — -자고 해요, коротко -재요: 민준 씨가 같이 저녁 먹재요 — Минджун предлагает вместе поужинать. Передаём просьбу или приказ (-(으)세요) — -(으)라고 해요, коротко -(으)래요: 엄마가 일찍 오래요 — мама велит прийти пораньше; 선생님이 숙제를 하래요. «Не делай» — -지 말래요: 걱정하지 말래요.",
+          "en": "To report “let’s” (-아/어요, -(으)ㅂ시다) use -자고 해요, short -재요: 민준 씨가 같이 저녁 먹재요 = Minjun suggests having dinner together. To report a request or order (-(으)세요): -(으)라고 해요, short -(으)래요: 엄마가 일찍 오래요 = Mum says to come home early; 선생님이 숙제를 하래요. “Don’t” becomes -지 말래요: 걱정하지 말래요.",
+          "zh": "转述“一起……吧”（-아/어요、-(으)ㅂ시다）用 -자고 해요，缩略为 -재요：민준 씨가 같이 저녁 먹재요＝民俊说一起吃晚饭。转述请求或命令（-(으)세요）用 -(으)라고 해요，缩略为 -(으)래요：엄마가 일찍 오래요＝妈妈让早点回来；선생님이 숙제를 하래요。“别……”变成 -지 말래요：걱정하지 말래요。",
+          "uz": "«Keling»: -재요 (먹재요). Buyruq: -(으)래요 (오래요). «Qilmang»: -지 말래요.",
+          "tg": "«Биёед»: -재요 (먹재요). Амр: -(으)래요 (오래요). «Накунед»: -지 말래요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -다고 했어요 / 들었어요 — сказал / слышал, что",
+          "en": "4. -다고 했어요 / 들었어요 — said / heard that",
+          "zh": "4. -다고 했어요／들었어요 —— 说过／听说",
+          "uz": "4. -다고 했어요 / 들었어요 — dedi / eshitdim",
+          "tg": "4. -다고 했어요 / 들었어요 — гуфт / шунидам"
+        },
+        "body": {
+          "ru": "Полная форма передачи: -다고 했어요 «сказал, что». Окончания те же, что в -대요: глагол -(느)ㄴ다고 (간다고, 먹는다고), прилагательное -다고 (바쁘다고), существительное -(이)라고 (학생이라고), прошлое -았/었다고. 수아 씨가 내일 바쁘다고 했어요 — Суа сказала, что завтра занята. Чтобы сказать «я слышал, что…» — -다고 들었어요: 그 영화가 재미있다고 들었어요 — слышал, что фильм интересный.",
+          "en": "The full reporting form: -다고 했어요, “said that”. The endings match -대요: verb -(느)ㄴ다고 (간다고, 먹는다고), adjective -다고 (바쁘다고), noun -(이)라고 (학생이라고), past -았/었다고. 수아 씨가 내일 바쁘다고 했어요 = Sua said she’s busy tomorrow. To say “I heard that…” use -다고 들었어요: 그 영화가 재미있다고 들었어요 = I heard that film’s good.",
+          "zh": "完整的转述形式：-다고 했어요“说……”。词尾和 -대요 一样：动词 -(느)ㄴ다고（간다고、먹는다고），形容词 -다고（바쁘다고），名词 -(이)라고（학생이라고），过去 -았/었다고。수아 씨가 내일 바쁘다고 했어요＝秀雅说她明天忙。“我听说……”用 -다고 들었어요：그 영화가 재미있다고 들었어요＝听说那部电影很好看。",
+          "uz": "Toʻliq shakl: -다고 했어요 (바쁘다고 했어요). «Eshitdim»: -다고 들었어요.",
+          "tg": "Шакли пурра: -다고 했어요 (바쁘다고 했어요). «Шунидам»: -다고 들었어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-ㄴ대요",
+          "examples": "간대요 · 이사한대요",
+          "label": {
+            "ru": "сейчас, после гласной",
+            "en": "now, after a vowel",
+            "zh": "现在，元音后",
+            "uz": "hozir, unli",
+            "tg": "ҳозир, садонок"
+          }
+        },
+        {
+          "form": "V-는대요",
+          "examples": "먹는대요 · 읽는대요",
+          "label": {
+            "ru": "сейчас, после согласной",
+            "en": "now, after a consonant",
+            "zh": "现在，辅音后",
+            "uz": "hozir, undosh",
+            "tg": "ҳозир, ҳамсадо"
+          }
+        },
+        {
+          "form": "-았/었대요 · -(으)ㄹ 거래요",
+          "examples": "합격했대요 · 올 거래요",
+          "label": {
+            "ru": "прошлое / будущее",
+            "en": "past / future",
+            "zh": "过去／将来",
+            "uz": "oʻtgan / kelajak",
+            "tg": "гузашта / оянда"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "A-대요",
+          "examples": "바쁘대요 · 맛있대요",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        },
+        {
+          "form": "N(이)래요",
+          "examples": "선생님이래요 · 친구래요",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-재요 (= -자고 해요)",
+          "examples": "먹재요 · 가재요",
+          "label": {
+            "ru": "предлагает",
+            "en": "suggests",
+            "zh": "提议",
+            "uz": "taklif",
+            "tg": "пешниҳод"
+          }
+        },
+        {
+          "form": "V-(으)래요 (= -(으)라고 해요)",
+          "examples": "오래요 · 읽으래요",
+          "label": {
+            "ru": "велит",
+            "en": "tells to",
+            "zh": "让",
+            "uz": "buyurdi",
+            "tg": "амр"
+          }
+        },
+        {
+          "form": "V-지 말래요",
+          "examples": "걱정하지 말래요",
+          "label": {
+            "ru": "велит не",
+            "en": "tells not to",
+            "zh": "让别",
+            "uz": "qilmang dedi",
+            "tg": "гуфт накунед"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-(느)ㄴ다고 / -다고 / -(이)라고 했어요",
+          "examples": "바쁘다고 했어요 · 간다고 했어요",
+          "label": {
+            "ru": "сказал, что",
+            "en": "said that",
+            "zh": "说",
+            "uz": "dedi",
+            "tg": "гуфт"
+          }
+        },
+        {
+          "form": "-다고 들었어요",
+          "examples": "재미있다고 들었어요",
+          "label": {
+            "ru": "слышал, что",
+            "en": "heard that",
+            "zh": "听说",
+            "uz": "eshitdim",
+            "tg": "шунидам"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "민준 씨가 다음 달에 회사를 옮긴대요.",
+        "rom": "Minjun ssiga daeum dare hoesareul omgindaeyo.",
+        "tr": {
+          "ru": "Говорят, Минджун в следующем месяце меняет компанию.",
+          "en": "Apparently Minjun is moving to another company next month.",
+          "zh": "听说民俊下个月要换公司。",
+          "uz": "Minjun keyingi oy kompaniyasini almashtirar ekan.",
+          "tg": "Мегӯянд, Минҷун моҳи оянда ширкаташро иваз мекунад."
+        },
+        "note": {
+          "ru": "옮기다 — переносить, переходить",
+          "en": "옮기다 = to move, transfer",
+          "zh": "옮기다＝挪，换",
+          "uz": "koʻchirmoq",
+          "tg": "кӯчондан"
+        }
+      },
+      {
+        "ko": "일기예보에서 내일 아주 춥대요.",
+        "rom": "Ilgiyeboeseo naeil aju chupdaeyo.",
+        "tr": {
+          "ru": "Прогноз говорит, что завтра будет очень холодно.",
+          "en": "The forecast says it’ll be very cold tomorrow.",
+          "zh": "天气预报说明天很冷。",
+          "uz": "Ob-havo maʼlumotiga koʻra ertaga juda sovuq ekan.",
+          "tg": "Пешгӯии ҳаво мегӯяд, ки фардо хеле хунук."
+        },
+        "note": {
+          "ru": "일기예보 — прогноз погоды",
+          "en": "일기예보 = weather forecast",
+          "zh": "일기예보＝天气预报",
+          "uz": "ob-havo maʼlumoti",
+          "tg": "пешгӯии ҳаво"
+        }
+      },
+      {
+        "ko": "수아 씨 남자 친구가 의사래요.",
+        "rom": "Sua ssi namja chinguga uisaraeyo.",
+        "tr": {
+          "ru": "Говорят, парень Суа — врач.",
+          "en": "Apparently Sua’s boyfriend is a doctor.",
+          "zh": "听说秀雅的男朋友是医生。",
+          "uz": "Suaning yigiti shifokor ekan.",
+          "tg": "Мегӯянд, дӯстписари Суа духтур аст."
+        }
+      },
+      {
+        "ko": "민준 씨가 주말에 같이 등산 가재요.",
+        "rom": "Minjun ssiga jumare gachi deungsan gajaeyo.",
+        "tr": {
+          "ru": "Минджун предлагает в выходные вместе сходить в горы.",
+          "en": "Minjun suggests going hiking together at the weekend.",
+          "zh": "民俊说周末一起去爬山。",
+          "uz": "Minjun dam olish kuni birga togʻga chiqishni taklif qilyapti.",
+          "tg": "Минҷун пешниҳод мекунад, ки охири ҳафта якҷоя ба кӯҳ равем."
+        }
+      },
+      {
+        "ko": "의사 선생님이 술을 마시지 말래요.",
+        "rom": "Uisa seonsaengnimi sureul masiji mallaeyo.",
+        "tr": {
+          "ru": "Врач велел не пить алкоголь.",
+          "en": "The doctor told me not to drink.",
+          "zh": "医生让我别喝酒。",
+          "uz": "Shifokor ichimlik ichmang dedi.",
+          "tg": "Духтур гуфт, ки май нанӯшам."
+        }
+      },
+      {
+        "ko": "그 카페 케이크가 정말 맛있다고 들었어요.",
+        "rom": "Geu kape keikeuga jeongmal masitdago deureosseoyo.",
+        "tr": {
+          "ru": "Я слышал, что в том кафе очень вкусный торт.",
+          "en": "I heard the cake at that café is really good.",
+          "zh": "听说那家咖啡厅的蛋糕特别好吃。",
+          "uz": "U kafening torti juda mazali deb eshitdim.",
+          "tg": "Шунидам, ки торти он қаҳвахона хеле болаззат аст."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "리웨이 씨가 내년에 대학원에 __.",
+        "options": [
+          "가대요",
+          "간대요"
+        ],
+        "answer": "간대요",
+        "why": {
+          "ru": "глагол, гласная → -ㄴ대요",
+          "en": "verb, vowel → -ㄴ대요",
+          "zh": "动词，元音 → -ㄴ대요",
+          "uz": "→ 간대요",
+          "tg": "→ 간대요"
+        }
+      },
+      {
+        "question": "수아 씨는 매일 아침에 빵을 __.",
+        "options": [
+          "먹대요",
+          "먹는대요"
+        ],
+        "answer": "먹는대요",
+        "why": {
+          "ru": "глагол, согласная → -는대요",
+          "en": "verb, consonant → -는대요",
+          "zh": "动词，辅音 → -는대요",
+          "uz": "→ 먹는대요",
+          "tg": "→ 먹는대요"
+        }
+      },
+      {
+        "question": "민준 씨가 면접에 __.",
+        "options": [
+          "합격했대요",
+          "합격한대요했어요"
+        ],
+        "answer": "합격했대요",
+        "why": {
+          "ru": "прошлое → -았/었대요",
+          "en": "past → -았/었대요",
+          "zh": "过去 → -았/었대요",
+          "uz": "→ 합격했대요",
+          "tg": "→ 합격했대요"
+        }
+      },
+      {
+        "question": "그 영화가 아주 __.",
+        "options": [
+          "재미있는대요",
+          "재미있대요"
+        ],
+        "answer": "재미있대요",
+        "why": {
+          "ru": "прилагательное → -대요",
+          "en": "adjective → -대요",
+          "zh": "形容词 → -대요",
+          "uz": "→ 재미있대요",
+          "tg": "→ 재미있대요"
+        }
+      },
+      {
+        "question": "신랑이 수아 씨 대학교 __.",
+        "options": [
+          "선배대요",
+          "선배래요"
+        ],
+        "answer": "선배래요",
+        "why": {
+          "ru": "существительное → -(이)래요",
+          "en": "noun → -(이)래요",
+          "zh": "名词 → -(이)래요",
+          "uz": "→ 선배래요",
+          "tg": "→ 선배래요"
+        }
+      },
+      {
+        "question": "민준 씨가 오늘 저녁에 같이 __.",
+        "options": [
+          "먹재요",
+          "먹으재요"
+        ],
+        "answer": "먹재요",
+        "why": {
+          "ru": "«давайте» → -재요",
+          "en": "“let’s” → -재요",
+          "zh": "“一起吧” → -재요",
+          "uz": "→ 먹재요",
+          "tg": "→ 먹재요"
+        }
+      },
+      {
+        "question": "선생님이 내일 일찍 __.",
+        "options": [
+          "온대요",
+          "오래요"
+        ],
+        "answer": "오래요",
+        "why": {
+          "ru": "«приходите» → -(으)래요",
+          "en": "“come” → -(으)래요",
+          "zh": "“来吧”（命令） → -(으)래요",
+          "uz": "→ 오래요",
+          "tg": "→ 오래요"
+        }
+      },
+      {
+        "question": "리나 씨가 다음 주에 바쁘__ 했어요.",
+        "options": [
+          "라고",
+          "다고"
+        ],
+        "answer": "다고",
+        "why": {
+          "ru": "прилагательное → -다고 했어요",
+          "en": "adjective → -다고 했어요",
+          "zh": "形容词 → -다고 했어요",
+          "uz": "→ 바쁘다고",
+          "tg": "→ 바쁘다고"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "누나, 잘 지내? 이번 주에 소식이 정말 많아. 다 전해 줄게!",
+      "rom": "Nuna, jal jinae? Ibeon jue sosigi jeongmal mana. Da jeonhae julge!",
+      "tr": {
+        "ru": "Сестрёнка, как ты? На этой неделе столько новостей. Сейчас всё расскажу!",
+        "en": "Hey sis, how are you? There’s so much news this week. I’ll fill you in!",
+        "zh": "姐，你好吗？这周消息特别多。我全告诉你！",
+        "uz": "Opa, yaxshimisan? Bu hafta yangilik koʻp. Hammasini aytaman!",
+        "tg": "Хоҳарҷон, чӣ хел? Ин ҳафта хабар бисёр. Ҳамаашро мегӯям!"
+      },
+      "note": {
+        "ru": "반말 — с родными на «ты»",
+        "en": "반말 = casual speech with family",
+        "zh": "반말＝对家人说的非敬语",
+        "uz": "samimiy uslub",
+        "tg": "услуби самимӣ"
+      }
+    },
+    {
+      "ko": "첫째, 민준 씨가 게임 회사 면접에 합격했대! 다음 달에 새 회사에 입사한대.",
+      "rom": "Cheotjjae, Minjun ssiga geim hoesa myeonjeobe hapgyeokaetdae! Daeum dare sae hoesae ipsahandae.",
+      "tr": {
+        "ru": "Во-первых, Минджун прошёл собеседование в игровую компанию! В следующем месяце выходит на новую работу.",
+        "en": "First, Minjun passed the interview at the game company! He starts at the new company next month.",
+        "zh": "第一，民俊通过了游戏公司的面试！下个月就入职新公司。",
+        "uz": "Birinchi, Minjun oʻyin kompaniyasi suhbatidan oʻtibdi! Keyingi oy yangi kompaniyaga kiradi.",
+        "tg": "Якум, Минҷун аз мусоҳибаи ширкати бозӣ гузашт! Моҳи оянда ба ширкати нав медарояд."
+      },
+      "note": {
+        "ru": "в 반말 -대요 → -대",
+        "en": "in casual speech -대요 → -대",
+        "zh": "非敬语里 -대요 → -대",
+        "uz": "-대요 → -대",
+        "tg": "-대요 → -대"
+      }
+    },
+    {
+      "ko": "지금 회사 사람들이 다음 주 금요일에 송별회를 해 준대. 부장님이 많이 아쉬워하신대.",
+      "rom": "Jigeum hoesa saramdeuri daeum ju geumyoire songbyeolhoereul hae jundae. Bujangnimi mani aswiwohasindae.",
+      "tr": {
+        "ru": "Коллеги с нынешней работы в пятницу устраивают ему прощальную вечеринку. Говорят, начальник очень расстроен.",
+        "en": "His current colleagues are throwing him a farewell party next Friday. Apparently his manager is really sorry to see him go.",
+        "zh": "现在公司的同事们下周五给他办欢送会。听说部长很舍不得。",
+        "uz": "Hozirgi hamkasblari keyingi juma xayrlashuv kechasi qilishadi. Boshligʻi juda afsuslanyapti ekan.",
+        "tg": "Ҳамкорони ҳозира ҷумъаи оянда базми хайрбод мегузаронанд. Мегӯянд, сардораш хеле афсӯс мехӯрад."
+      },
+      "note": {
+        "ru": "아쉬워하다 — сожалеть (о другом)",
+        "en": "아쉬워하다 = to feel sorry (about someone else)",
+        "zh": "아쉬워하다＝（别人）觉得可惜",
+        "uz": "afsuslanmoq",
+        "tg": "афсӯс хӯрдан"
+      }
+    },
+    {
+      "ko": "둘째, 우리 어학당 선생님이 다음 달에 결혼하신대. 신랑이 고등학교 선생님이래.",
+      "rom": "Duljjae, uri eohakdang seonsaengnimi daeum dare gyeolhonhasindae. Sillangi godeunghakgyo seonsaengnimirae.",
+      "tr": {
+        "ru": "Во-вторых, наша учительница в 어학당 в следующем месяце выходит замуж. Говорят, жених — школьный учитель.",
+        "en": "Second, our teacher at the language school is getting married next month. Apparently the groom is a high school teacher.",
+        "zh": "第二，我们语学堂的老师下个月结婚。听说新郎是高中老师。",
+        "uz": "Ikkinchi, til maktabi oʻqituvchimiz keyingi oy turmushga chiqadi. Kuyov litsey oʻqituvchisi ekan.",
+        "tg": "Дуюм, муаллимаи мактаби забони мо моҳи оянда шавҳар мекунад. Домод муаллими мактаб будааст."
+      },
+      "note": {
+        "ru": "-신대 — о старших с уважением",
+        "en": "-신대 = honorific for elders",
+        "zh": "-신대＝对长辈的敬语",
+        "uz": "hurmat shakli",
+        "tg": "шакли эҳтиромӣ"
+      }
+    },
+    {
+      "ko": "선생님이 우리 반 학생들도 결혼식에 오래. 청첩장도 받았어!",
+      "rom": "Seonsaengnimi uri ban haksaengdeuldo gyeolhonsige orae. Cheongcheopjangdo badasseo!",
+      "tr": {
+        "ru": "Учительница зовёт на свадьбу и всех из нашей группы. Я даже приглашение получил!",
+        "en": "The teacher says our whole class should come to the wedding. I even got an invitation!",
+        "zh": "老师让我们班的同学也去参加婚礼。我还收到了请柬！",
+        "uz": "Oʻqituvchi guruhimizni ham toʻyga chaqiryapti. Taklifnoma ham oldim!",
+        "tg": "Муаллима гурӯҳи моро ҳам ба тӯй даъват мекунад. Даъватнома ҳам гирифтам!"
+      }
+    },
+    {
+      "ko": "셋째, 민준 씨가 토요일에 한턱낸대. 누나도 다음에 서울에 오면 같이 먹재.",
+      "rom": "Setjjae, Minjun ssiga toyoire hanteongnaendae. Nunado daeume Seoule omyeon gachi meokjae.",
+      "tr": {
+        "ru": "В-третьих, в субботу Минджун угощает. Говорит, когда ты в следующий раз приедешь в Сеул, поедим вместе.",
+        "en": "Third, Minjun is treating us on Saturday. He says next time you’re in Seoul, we should all eat together.",
+        "zh": "第三，民俊周六请客。他说你下次来首尔一起吃饭。",
+        "uz": "Uchinchi, shanba kuni Minjun mehmon qiladi. Keyingi safar Seulga kelsang, birga ovqatlanaylik deydi.",
+        "tg": "Сеюм, шанбе Минҷун зиёфат медиҳад. Мегӯяд, дафъаи оянда ба Сеул оӣ, якҷоя мехӯрем."
+      }
+    },
+    {
+      "ko": "아, 엄마가 나한테 밥 잘 챙겨 먹으래. 누나가 엄마한테 나 잘 지낸다고 전해 줘!",
+      "rom": "A, eommaga nahante bap jal chaenggyeo meogeurae. Nunaga eommahante na jal jinaendago jeonhae jwo!",
+      "tr": {
+        "ru": "А, мама велит мне нормально питаться. Передай ей, что у меня всё хорошо!",
+        "en": "Oh, and Mum says I should eat properly. Tell her I’m doing fine!",
+        "zh": "啊，妈妈让我好好吃饭。你跟妈妈说我过得很好！",
+        "uz": "Aytgancha, onam yaxshi ovqatlan deydi. Onamga yaxshi yuribdi deb ayt!",
+        "tg": "Ҳа, модар мегӯяд хуб хӯрок хӯр. Ба модар гӯй, ки ман хубам!"
+      },
+      "note": {
+        "ru": "챙겨 먹다 — нормально, вовремя есть",
+        "en": "챙겨 먹다 = to eat properly",
+        "zh": "챙겨 먹다＝按时好好吃饭",
+        "uz": "vaqtida yemoq",
+        "tg": "сари вақт хӯрдан"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨! 수아 씨가 그러는데 회사를 그만둔대요. 사실이에요?",
+        "rom": "Minjun ssi! Sua ssiga geureoneunde hoesareul geumandundaeyo. Sasirieyo?",
+        "tr": {
+          "ru": "Минджун! Суа говорит, вы уходите из компании. Это правда?",
+          "en": "Minjun! Sua says you’re quitting your company. Is it true?",
+          "zh": "民俊！秀雅说你要辞职了。是真的吗？",
+          "uz": "Minjun! Sua aytishicha, kompaniyadan ketyapsiz. Rostmi?",
+          "tg": "Минҷун! Суа мегӯяд, аз ширкат меравед. Ростӣ?"
+        },
+        "note": {
+          "ru": "그러는데 — «говорит (так), что»",
+          "en": "그러는데 = “says that”",
+          "zh": "그러는데＝“他说”",
+          "uz": "aytishicha",
+          "tg": "мегӯяд, ки"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 소문이 정말 빠르네요. 네, 사실이에요. 게임 회사에 합격했어요!",
+        "rom": "Haha, somuni jeongmal ppareuneyo. Ne, sasirieyo. Geim hoesae hapgyeokaesseoyo!",
+        "tr": {
+          "ru": "Ха-ха, слухи и правда быстро расходятся. Да, это правда. Меня взяли в игровую компанию!",
+          "en": "Ha ha, news really travels fast. Yes, it’s true. I got the job at the game company!",
+          "zh": "哈哈，消息传得真快。是的，是真的。我被游戏公司录用了！",
+          "uz": "Ha-ha, mish-mish tez tarqaladi. Ha, rost. Oʻyin kompaniyasiga qabul qilindim!",
+          "tg": "Ҳа-ҳа, овоза зуд паҳн мешавад. Ҳа, рост. Ба ширкати бозӣ қабул шудам!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 축하해요! 드디어 꿈을 이뤘네요. 언제부터 새 회사에 다녀요?",
+        "rom": "Wa, chukahaeyo! Deudieo kkumeul irwonneyo. Eonjebuteo sae hoesae danyeoyo?",
+        "tr": {
+          "ru": "Ура, поздравляю! Наконец-то мечта сбылась. С какого числа на новую работу?",
+          "en": "Wow, congratulations! You’ve finally achieved your dream. When do you start at the new company?",
+          "zh": "哇，恭喜！终于实现梦想了。什么时候开始去新公司上班？",
+          "uz": "Voy, tabriklayman! Nihoyat orzuingizga erishdingiz. Qachondan yangi ishga borasiz?",
+          "tg": "Во, табрик! Ниҳоят ба орзуятон расидед. Аз кай ба кори нав меравед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "다음 달 1일부터요. 그런데 부장님한테 말했는데 깜짝 놀라셨어요.",
+        "rom": "Daeum dal 1ilbuteoyo. Geureonde bujangnimhante malhaenneunde kkamjjak nollasyeosseoyo.",
+        "tr": {
+          "ru": "С первого числа следующего месяца. Я сказал начальнику — он был поражён.",
+          "en": "From the 1st of next month. I told my manager, and he was really surprised.",
+          "zh": "下个月1号开始。不过我跟部长说了，他吓了一跳。",
+          "uz": "Keyingi oyning 1-sanasidan. Boshligʻimga aytdim, juda hayron boʻldi.",
+          "tg": "Аз якуми моҳи оянда. Ба сардорам гуфтам, хеле ҳайрон шуд."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "부장님이 뭐라고 하셨어요?",
+        "rom": "Bujangnimi mworago hasyeosseoyo?",
+        "tr": {
+          "ru": "А что сказал начальник?",
+          "en": "What did your manager say?",
+          "zh": "部长说什么了？",
+          "uz": "Boshligʻingiz nima dedi?",
+          "tg": "Сардоратон чӣ гуфт?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아쉽지만 새 회사에서도 열심히 하래요. 그리고 다음 주에 송별회를 하재요.",
+        "rom": "Aswipjiman sae hoesaeseodo yeolsimhi haraeyo. Geurigo daeum jue songbyeolhoereul hajaeyo.",
+        "tr": {
+          "ru": "Сказал, что жаль, но велел и на новом месте стараться. И предложил на следующей неделе устроить прощальную вечеринку.",
+          "en": "He said it’s a shame, but told me to work hard at the new place too. And he suggested a farewell party next week.",
+          "zh": "他说虽然可惜，但让我在新公司也好好干。还说下周办个欢送会。",
+          "uz": "Afsus dedi, lekin yangi joyda ham yaxshi ishla dedi. Keyingi hafta xayrlashuv kechasi qilaylik dedi.",
+          "tg": "Гуфт афсӯс, аммо дар ҷои нав ҳам хуб кор кун. Ва пешниҳод кард ҳафтаи оянда базми хайрбод гузаронем."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋은 부장님이네요. 아, 수아 씨가 그러는데 민준 씨가 한턱낸다고 했대요. 그것도 사실이에요?",
+        "rom": "Joeun bujangnimineyo. A, Sua ssiga geureoneunde Minjun ssiga hanteongnaendago haetdaeyo. Geugeotdo sasirieyo?",
+        "tr": {
+          "ru": "Хороший у вас начальник. Ах да, Суа говорит, что вы обещали всех угостить. Это тоже правда?",
+          "en": "What a nice manager. Oh, and Sua says you promised to treat everyone. Is that true too?",
+          "zh": "部长人真好。啊，秀雅说你说过要请客。这也是真的吗？",
+          "uz": "Yaxshi boshliq ekan. Sua aytishicha, mehmon qilaman degan ekansiz. Bu ham rostmi?",
+          "tg": "Сардори хуб будааст. Ҳа, Суа мегӯяд, шумо ваъда додед зиёфат медиҳед. Ин ҳам рост?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 합격하면 한턱낸다고 했잖아요. 거짓말 안 해요. 토요일 어때요?",
+        "rom": "Ne, hapgyeokamyeon hanteongnaendago haetjanayo. Geojinmal an haeyo. Toyoil eottaeyo?",
+        "tr": {
+          "ru": "Да, я же говорил, что угощу, если возьмут. Я не вру. Как насчёт субботы?",
+          "en": "Yes, I did say I’d treat you if I got it. I don’t lie. How about Saturday?",
+          "zh": "是啊，我不是说过通过了就请客嘛。我不说谎。周六怎么样？",
+          "uz": "Ha, oʻtsam mehmon qilaman degandim-ku. Yolgʻon gapirmayman. Shanba qanday?",
+          "tg": "Ҳа, охир гуфта будам, ки агар гузарам зиёфат медиҳам. Дурӯғ намегӯям. Шанбе чӣ?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 수아 씨한테 토요일에 시간 있냐고 물어볼게요.",
+        "rom": "Joayo! Sua ssihante toyoire sigan innyago mureobolgeyo.",
+        "tr": {
+          "ru": "Отлично! Спрошу у Суа, свободна ли она в субботу.",
+          "en": "Great! I’ll ask Sua if she’s free on Saturday.",
+          "zh": "好啊！我问问秀雅周六有没有时间。",
+          "uz": "Zoʻr! Suadan shanba boʻshmi deb soʻrayman.",
+          "tg": "Олӣ! Аз Суа мепурсам, ки шанбе вақт дорад ё не."
+        },
+        "note": {
+          "ru": "-냐고 묻다 — спросить, … ли",
+          "en": "-냐고 묻다 = to ask whether",
+          "zh": "-냐고 묻다＝问是否",
+          "uz": "…mi deb soʻramoq",
+          "tg": "пурсидан, ки … ё не"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "소문 들었어요?",
+    "fact": {
+      "ru": "В Корее говорят «발 없는 말이 천 리 간다» — «слово без ног проходит тысячу ли»: слухи разносятся мгновенно, особенно через групповые чаты в 카카오톡. Свадебные приглашения 청첩장 теперь часто присылают в мессенджер как «мобильный 청첩장» со ссылкой на карту и номером счёта для подарка: на корейских свадьбах принято дарить деньги в белом конверте (축의금).",
+      "en": "Koreans say “발 없는 말이 천 리 간다” — “words without feet travel a thousand li”: rumours spread instantly, especially in 카카오톡 group chats. Wedding invitations (청첩장) now often arrive as a “mobile 청첩장” with a map link and a bank account for gifts: at Korean weddings guests give money in a white envelope (축의금).",
+      "zh": "韩国俗话说“발 없는 말이 천 리 간다”——“没长脚的话能传千里”：传闻传得飞快，尤其是在 카카오톡 群聊里。现在请柬 청첩장 常做成“手机请柬”发到聊天软件里，附上地图链接和收礼金的账号：在韩国婚礼上送的是装在白信封里的礼金（축의금）。",
+      "uz": "Koreyslar «발 없는 말이 천 리 간다» — «oyogʻi yoʻq soʻz ming li yuradi» deydi. Toʻy taklifnomasi endi telefonga keladi, toʻyda oq konvertda pul beriladi (축의금).",
+      "tg": "Кореягиҳо мегӯянд «발 없는 말이 천 리 간다» — «сухани бепо ҳазор ли меравад». Даъватномаи тӯй ҳоло ба телефон меояд, дар тӯй дар лифофаи сафед пул медиҳанд (축의금)."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Перескажите новости друзей или семьи. Шаблоны: {name} 씨가 {action}-(느)ㄴ대요 — 수아 씨가 이사한대요, Суа, говорят, переезжает; {name} 씨가 …-았/었대요 — 형이 결혼했대요, брат, говорят, женился; {name} 씨가 같이 {action}-재요 — 친구가 같이 영화 보재요, друг предлагает сходить в кино; …-다고 들었어요 — 그 식당이 맛있다고 들었어요.",
+      "en": "Pass on news about friends or family. Patterns: {name} 씨가 {action}-(느)ㄴ대요 — 수아 씨가 이사한대요, Sua is moving apparently; {name} 씨가 …-았/었대요 — 형이 결혼했대요, my brother got married, they say; {name} 씨가 같이 {action}-재요 — 친구가 같이 영화 보재요, my friend suggests seeing a film; …-다고 들었어요 — 그 식당이 맛있다고 들었어요.",
+      "zh": "转述朋友或家人的消息。句型：{name} 씨가 {action}-(느)ㄴ대요 —— 수아 씨가 이사한대요，听说秀雅要搬家；{name} 씨가 …-았/었대요 —— 형이 결혼했대요，听说哥哥结婚了；{name} 씨가 같이 {action}-재요 —— 친구가 같이 영화 보재요，朋友说一起看电影；…-다고 들었어요 —— 그 식당이 맛있다고 들었어요。",
+      "uz": "Doʻst yoki oila yangiliklarini ayting: {name} 씨가 {action}-(느)ㄴ대요; …-았/었대요; 같이 {action}-재요; …-다고 들었어요.",
+      "tg": "Хабарҳои дӯстон ё оиларо гӯед: {name} 씨가 {action}-(느)ㄴ대요; …-았/었대요; 같이 {action}-재요; …-다고 들었어요."
+    },
+    "summary": [
+      {
+        "ru": "-(느)ㄴ대요 — говорит, что (глагол); -았/었대요 — прошлое",
+        "en": "-(느)ㄴ대요 — says that (verb); -았/었대요 — past",
+        "zh": "-(느)ㄴ대요 —— 说（动词）；-았/었대요 —— 过去",
+        "uz": "-(느)ㄴ대요",
+        "tg": "-(느)ㄴ대요"
+      },
+      {
+        "ru": "A-대요 / N(이)래요 — говорят, что (какой / кто)",
+        "en": "A-대요 / N(이)래요 — they say (adjective / noun)",
+        "zh": "A-대요／N(이)래요 —— 听说（形容词／名词）",
+        "uz": "-대요 / -(이)래요",
+        "tg": "-대요 / -(이)래요"
+      },
+      {
+        "ru": "-재요 — предлагает; -(으)래요 — велит; -지 말래요 — велит не",
+        "en": "-재요 — suggests; -(으)래요 — tells to; -지 말래요 — tells not to",
+        "zh": "-재요 —— 提议；-(으)래요 —— 让；-지 말래요 —— 让别",
+        "uz": "-재요 / -(으)래요",
+        "tg": "-재요 / -(으)래요"
+      },
+      {
+        "ru": "-다고 했어요 — сказал, что; -다고 들었어요 — слышал, что",
+        "en": "-다고 했어요 — said that; -다고 들었어요 — heard that",
+        "zh": "-다고 했어요 —— 说过；-다고 들었어요 —— 听说",
+        "uz": "-다고 했어요",
+        "tg": "-다고 했어요"
+      }
+    ]
+  }
+}

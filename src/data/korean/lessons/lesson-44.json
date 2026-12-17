@@ -1,0 +1,1228 @@
+{
+  "id": "lesson-44",
+  "slug": "lesson-44",
+  "number": 44,
+  "status": "ready",
+  "track": "learn",
+  "hz": "변화",
+  "title": {
+    "ru": "Урок 44. Перемены",
+    "en": "Lesson 44. Changes",
+    "zh": "第44课 · 变化",
+    "uz": "44-dars. Oʻzgarishlar",
+    "tg": "Дарси 44. Тағйирот"
+  },
+  "subtitle": {
+    "ru": "Рассказать, что изменилось и что будет: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, три формы 것 같아요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Say what has changed and what will happen: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, the three forms of 것 같아요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说说变化和预测：-아/어지다、-(으)ㄹ 것 같아요、점점／갈수록／훨씬、것 같아요的三种形式。20个单词、4个语法、课文和对话。",
+    "uz": "Nima oʻzgardi va nima boʻladi: -아/어지다, -(으)ㄹ 것 같아요, 점점, 훨씬. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Чӣ тағйир ёфт ва чӣ мешавад: -아/어지다, -(으)ㄹ 것 같아요, 점점, 훨씬. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 43",
+      "en": "Review of lesson 43",
+      "zh": "复习第43课",
+      "uz": "43-darsni takrorlash",
+      "tg": "Такрори дарси 43"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, -는 / -(으)ㄴ / -(으)ㄹ 것 같아요",
+      "en": "Grammar: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, -는 / -(으)ㄴ / -(으)ㄹ 것 같아요",
+      "zh": "语法：-아/어지다、-(으)ㄹ 것 같아요、점점 / 갈수록 / 훨씬、-는 / -(으)ㄴ / -(으)ㄹ 것 같아요",
+      "uz": "Grammatika: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, -는 / -(으)ㄴ / -(으)ㄹ 것 같아요",
+      "tg": "Грамматика: -아/어지다, -(으)ㄹ 것 같아요, 점점 / 갈수록 / 훨씬, -는 / -(으)ㄴ / -(으)ㄹ 것 같아요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним мечты: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다.",
+      "en": "Recall dreams: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다.",
+      "zh": "复习梦想：-(으)면 좋겠어요、N이/가 되다、-게 되다、-고 싶어 하다。",
+      "uz": "Orzularni eslang: -(으)면 좋겠어요, N이/가 되다, -게 되다.",
+      "tg": "Орзуҳоро ёд кунед: -(으)면 좋겠어요, N이/가 되다, -게 되다."
+    },
+    "words": {
+      "ru": "20 слов о переменах: «раньше», «всё больше», «намного», «цены», «расти», «привыкать», «появиться», «исчезнуть».",
+      "en": "20 words about change: “before”, “more and more”, “much more”, “prices”, “to rise”, “to adapt”, “to appear”, “to disappear”.",
+      "zh": "20个关于变化的词：“以前”“越来越”“……得多”“物价”“上涨”“适应”“出现”“消失”。",
+      "uz": "Oʻzgarish haqida 20 soʻz: «avval», «tobora», «ancha», «narxlar», «oshmoq», «moslashmoq».",
+      "tg": "20 калима дар бораи тағйирот: «пештар», «торафт», «хеле», «нархҳо», «боло рафтан», «мутобиқ шудан»."
+    },
+    "gram": {
+      "ru": "Сравниваем «раньше» и «теперь»: «стало теплее», «похоже, пойдёт дождь», «чем дальше, тем дороже», «кажется, он ушёл / уходит / уйдёт».",
+      "en": "Comparing “before” and “now”: “it’s got warmer”, “it looks like it’ll rain”, “the further you go, the pricier it gets”, “I think he left / is leaving / will leave”.",
+      "zh": "比较“以前”和“现在”：“变暖和了”“好像要下雨”“越来越贵”“他好像走了／在走／要走”。",
+      "uz": "«Avval» va «hozir»: «isib ketdi», «yomgʻir yogʻadiganga oʻxshaydi».",
+      "tg": "«Пештар» ва «ҳозир»: «гарм шуд», «гӯё борон меборад»."
+    },
+    "text": {
+      "ru": "Ли Вэй живёт в Сеуле уже больше года и пишет, что изменилось — в городе и в нём самом. Найдите все -아/어지다.",
+      "en": "Li Wei has lived in Seoul for over a year and writes about what has changed — in the city and in himself. Find every -아/어지다.",
+      "zh": "李伟在首尔住了一年多，他写了城市和自己的变化。找出所有的 -아/어지다。",
+      "uz": "Li Vey Seulda bir yildan koʻproq yashaydi va oʻzgarishlar haqida yozadi.",
+      "tg": "Ли Вей зиёда аз як сол дар Сеул зиндагӣ мекунад ва дар бораи тағйирот менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун только что вышел с собеседования. Ли Вэй ждёт его в кафе. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun has just come out of the interview. Li Wei is waiting for him at a café. Listen first, then pick a role.",
+      "zh": "民俊刚面试完出来，李伟在咖啡厅等他。先听，再选一个角色。",
+      "uz": "Minjun suhbatdan chiqdi. Li Vey uni kafeda kutyapti.",
+      "tg": "Минҷун аз мусоҳиба баромад. Ли Вей ӯро дар қаҳвахона интизор аст."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Хорошо бы завтра была хорошая погода.»",
+        "en": "“I hope the weather’s nice tomorrow.”",
+        "zh": "“希望明天天气好。”",
+        "uz": "«Ertaga havo yaxshi boʻlsa yaxshi boʻlardi.»",
+        "tg": "«Кошки фардо ҳаво хуб бошад.»"
+      },
+      "options": [
+        "내일 날씨가 좋으면 좋겠어요.",
+        "내일 날씨가 좋고 좋겠어요.",
+        "내일 날씨가 좋으면 좋을까요겠어요."
+      ],
+      "answer": "내일 날씨가 좋으면 좋겠어요.",
+      "why": {
+        "ru": "пожелание → -(으)면 좋겠어요",
+        "en": "wish → -(으)면 좋겠어요",
+        "zh": "愿望 → -(으)면 좋겠어요",
+        "uz": "→ 좋으면 좋겠어요",
+        "tg": "→ 좋으면 좋겠어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я хочу стать врачом.»",
+        "en": "“I want to become a doctor.”",
+        "zh": "“我想当医生。”",
+        "uz": "«Shifokor boʻlmoqchiman.»",
+        "tg": "«Мехоҳам духтур шавам.»"
+      },
+      "options": [
+        "의사에 되고 싶어요.",
+        "의사가 되고 싶어요.",
+        "의사를 되고 싶어요."
+      ],
+      "answer": "의사가 되고 싶어요.",
+      "why": {
+        "ru": "стать → N이/가 되다",
+        "en": "become → N이/가 되다",
+        "zh": "成为 → N이/가 되다",
+        "uz": "→ 의사가",
+        "tg": "→ 의사가"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Моя мечта — открыть кафе.»",
+        "en": "“My dream is to open a café.”",
+        "zh": "“我的梦想是开咖啡店。”",
+        "uz": "«Orzuim — kafe ochish.»",
+        "tg": "«Орзуи ман — қаҳвахона кушодан.»"
+      },
+      "options": [
+        "제 꿈은 카페를 여는 거예요.",
+        "제 꿈은 카페를 열 거예요.",
+        "제 꿈은 카페를 열게 돼요."
+      ],
+      "answer": "제 꿈은 카페를 여는 거예요.",
+      "why": {
+        "ru": "мечта → V-는 거예요",
+        "en": "dream → V-는 거예요",
+        "zh": "梦想 → V-는 거예요",
+        "uz": "→ 여는 거예요",
+        "tg": "→ 여는 거예요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Так получилось, что я переезжаю в Пусан.»",
+        "en": "“It turns out I’m moving to Busan.”",
+        "zh": "“我要搬到釜山去了。”",
+        "uz": "«Pusanga koʻchadigan boʻldim.»",
+        "tg": "«Маълум шуд, ки ба Пусан кӯч мебандам.»"
+      },
+      "options": [
+        "부산으로 이사하기 됐어요.",
+        "부산으로 이사하게 됐어요.",
+        "부산으로 이사하고 됐어요."
+      ],
+      "answer": "부산으로 이사하게 됐어요.",
+      "why": {
+        "ru": "так вышло → -게 되다",
+        "en": "ended up → -게 되다",
+        "zh": "结果 → -게 되다",
+        "uz": "→ 이사하게",
+        "tg": "→ 이사하게"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Суа хочет стать поваром.»",
+        "en": "“Sua wants to become a chef.”",
+        "zh": "“秀雅想当厨师。”",
+        "uz": "«Sua oshpaz boʻlmoqchi.»",
+        "tg": "«Суа мехоҳад ошпаз шавад.»"
+      },
+      "options": [
+        "수아 씨는 요리사가 되고 싶어요해요.",
+        "수아 씨는 요리사가 되고 싶어 해요.",
+        "수아 씨는 요리사가 되게 싶어 해요."
+      ],
+      "answer": "수아 씨는 요리사가 되고 싶어 해요.",
+      "why": {
+        "ru": "о другом → -고 싶어 해요",
+        "en": "someone else → -고 싶어 해요",
+        "zh": "说别人 → -고 싶어 해요",
+        "uz": "→ 싶어 해요",
+        "tg": "→ 싶어 해요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "변화",
+      "rom": "byeonhwa",
+      "meaning": {
+        "ru": "перемена, изменение",
+        "en": "change",
+        "zh": "变化",
+        "uz": "oʻzgarish",
+        "tg": "тағйирот"
+      }
+    },
+    {
+      "ko": "예전",
+      "rom": "yejeon",
+      "meaning": {
+        "ru": "раньше, прежние времена",
+        "en": "the past, before",
+        "zh": "以前",
+        "uz": "avval, ilgari",
+        "tg": "пештар"
+      },
+      "note": {
+        "ru": "예전에는 — раньше",
+        "en": "예전에는 = in the past",
+        "zh": "예전에는＝以前",
+        "uz": "ilgari",
+        "tg": "пештар"
+      }
+    },
+    {
+      "ko": "요즘",
+      "rom": "yojeum",
+      "meaning": {
+        "ru": "в последнее время",
+        "en": "these days",
+        "zh": "最近",
+        "uz": "hozir, shu kunlarda",
+        "tg": "ин рӯзҳо"
+      }
+    },
+    {
+      "ko": "점점",
+      "rom": "jeomjeom",
+      "meaning": {
+        "ru": "постепенно, всё (больше)",
+        "en": "gradually, more and more",
+        "zh": "渐渐，越来越",
+        "uz": "asta-sekin",
+        "tg": "оҳиста-оҳиста"
+      },
+      "note": {
+        "ru": "점점 추워져요 — становится всё холоднее",
+        "en": "점점 추워져요 = it’s getting colder and colder",
+        "zh": "점점 추워져요＝越来越冷",
+        "uz": "tobora sovuq",
+        "tg": "торафт хунук"
+      }
+    },
+    {
+      "ko": "훨씬",
+      "rom": "hwolssin",
+      "meaning": {
+        "ru": "намного (с сравнением)",
+        "en": "much (more)",
+        "zh": "……得多",
+        "uz": "ancha",
+        "tg": "хеле"
+      },
+      "note": {
+        "ru": "훨씬 싸요 — намного дешевле",
+        "en": "훨씬 싸요 = much cheaper",
+        "zh": "훨씬 싸요＝便宜得多",
+        "uz": "ancha arzon",
+        "tg": "хеле арзон"
+      }
+    },
+    {
+      "ko": "갈수록",
+      "rom": "galsurok",
+      "meaning": {
+        "ru": "чем дальше, тем…",
+        "en": "the more time goes on",
+        "zh": "越来越",
+        "uz": "borgan sari",
+        "tg": "ҳар қадар ки"
+      }
+    },
+    {
+      "ko": "물가",
+      "rom": "mulga",
+      "meaning": {
+        "ru": "цены (уровень цен)",
+        "en": "cost of living, prices",
+        "zh": "物价",
+        "uz": "narxlar",
+        "tg": "нархҳо"
+      }
+    },
+    {
+      "ko": "오르다",
+      "rom": "oreuda",
+      "meaning": {
+        "ru": "подниматься, расти",
+        "en": "to go up, rise",
+        "zh": "上涨，上升",
+        "uz": "oshmoq",
+        "tg": "боло рафтан"
+      },
+      "note": {
+        "ru": "르: 올라요",
+        "en": "르: 올라요",
+        "zh": "르：올라요",
+        "uz": "→ 올라요",
+        "tg": "→ 올라요"
+      }
+    },
+    {
+      "ko": "적응하다",
+      "rom": "jeogeunghada",
+      "meaning": {
+        "ru": "привыкать, адаптироваться",
+        "en": "to adapt, get used to",
+        "zh": "适应",
+        "uz": "moslashmoq",
+        "tg": "мутобиқ шудан"
+      },
+      "note": {
+        "ru": "한국 생활에 적응했어요 — привык к жизни в Корее",
+        "en": "한국 생활에 적응했어요 = I’ve adapted to life in Korea",
+        "zh": "한국 생활에 적응했어요＝适应了韩国生活",
+        "uz": "Koreya hayotiga moslashdim",
+        "tg": "ба зиндагии Корея мутобиқ шудам"
+      }
+    },
+    {
+      "ko": "달라지다",
+      "rom": "dallajida",
+      "meaning": {
+        "ru": "измениться, стать другим",
+        "en": "to change, become different",
+        "zh": "变了",
+        "uz": "oʻzgarmoq",
+        "tg": "дигар шудан"
+      }
+    },
+    {
+      "ko": "늘다",
+      "rom": "neulda",
+      "meaning": {
+        "ru": "увеличиваться, улучшаться",
+        "en": "to increase, improve",
+        "zh": "增加，进步",
+        "uz": "koʻpaymoq",
+        "tg": "зиёд шудан"
+      },
+      "note": {
+        "ru": "ㄹ: 늘어요",
+        "en": "ㄹ: 늘어요",
+        "zh": "ㄹ：늘어요",
+        "uz": "→ 늘어요",
+        "tg": "→ 늘어요"
+      }
+    },
+    {
+      "ko": "줄다",
+      "rom": "julda",
+      "meaning": {
+        "ru": "уменьшаться",
+        "en": "to decrease",
+        "zh": "减少",
+        "uz": "kamaymoq",
+        "tg": "кам шудан"
+      }
+    },
+    {
+      "ko": "인구",
+      "rom": "ingu",
+      "meaning": {
+        "ru": "население",
+        "en": "population",
+        "zh": "人口",
+        "uz": "aholi",
+        "tg": "аҳолӣ"
+      }
+    },
+    {
+      "ko": "동네",
+      "rom": "dongne",
+      "meaning": {
+        "ru": "район, квартал",
+        "en": "neighbourhood",
+        "zh": "小区，街坊",
+        "uz": "mahalla",
+        "tg": "маҳалла"
+      }
+    },
+    {
+      "ko": "발전하다",
+      "rom": "baljeonhada",
+      "meaning": {
+        "ru": "развиваться",
+        "en": "to develop",
+        "zh": "发展",
+        "uz": "rivojlanmoq",
+        "tg": "рушд кардан"
+      }
+    },
+    {
+      "ko": "환경",
+      "rom": "hwangyeong",
+      "meaning": {
+        "ru": "окружающая среда, обстановка",
+        "en": "environment",
+        "zh": "环境",
+        "uz": "muhit",
+        "tg": "муҳит"
+      }
+    },
+    {
+      "ko": "생기다",
+      "rom": "saenggida",
+      "meaning": {
+        "ru": "появиться",
+        "en": "to appear, come into being",
+        "zh": "出现，有了",
+        "uz": "paydo boʻlmoq",
+        "tg": "пайдо шудан"
+      },
+      "note": {
+        "ru": "카페가 생겼어요 — открылось кафе",
+        "en": "카페가 생겼어요 = a café has opened",
+        "zh": "카페가 생겼어요＝开了一家咖啡厅",
+        "uz": "kafe ochildi",
+        "tg": "қаҳвахона пайдо шуд"
+      }
+    },
+    {
+      "ko": "사라지다",
+      "rom": "sarajida",
+      "meaning": {
+        "ru": "исчезнуть",
+        "en": "to disappear",
+        "zh": "消失",
+        "uz": "yoʻqolmoq",
+        "tg": "нопадид шудан"
+      }
+    },
+    {
+      "ko": "편리하다",
+      "rom": "pyeollihada",
+      "meaning": {
+        "ru": "удобный",
+        "en": "convenient",
+        "zh": "方便",
+        "uz": "qulay",
+        "tg": "қулай"
+      }
+    },
+    {
+      "ko": "월세",
+      "rom": "wolse",
+      "meaning": {
+        "ru": "помесячная аренда",
+        "en": "monthly rent",
+        "zh": "月租",
+        "uz": "oylik ijara",
+        "tg": "иҷораи моҳона"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어지다 — становиться",
+          "en": "1. -아/어지다 — to become, get",
+          "zh": "1. -아/어지다 —— 变得",
+          "uz": "1. -아/어지다 — …boʻlib qolmoq",
+          "tg": "1. -아/어지다 — … шудан"
+        },
+        "body": {
+          "ru": "Прилагательное + -아/어지다 = «становиться каким-то»: 춥다 → 추워지다 — холодать; 좋다 → 좋아지다 — улучшаться; 비싸다 → 비싸지다 — дорожать. Чаще всего в прошедшем или настоящем: 날씨가 따뜻해졌어요 — потеплело; 요즘 물가가 비싸져요 — цены растут. Сравните с -게 되다 (урок 43): он о событиях с глаголами, а -아/어지다 — о качествах с прилагательными.",
+          "en": "Adjective + -아/어지다 = “to become (something)”: 춥다 → 추워지다 = to get cold; 좋다 → 좋아지다 = to get better; 비싸다 → 비싸지다 = to get expensive. Mostly in the past or present: 날씨가 따뜻해졌어요 = it’s got warmer; 요즘 물가가 비싸져요 = prices are going up. Compare -게 되다 (lesson 43): that one is about events, with verbs; -아/어지다 is about qualities, with adjectives.",
+          "zh": "形容词 + -아/어지다＝“变得……”：춥다 → 추워지다＝变冷；좋다 → 좋아지다＝变好；비싸다 → 비싸지다＝变贵。常用过去式或现在式：날씨가 따뜻해졌어요＝天气变暖了；요즘 물가가 비싸져요＝最近物价在涨。和 -게 되다（第43课）比较：-게 되다 用于动词、事情；-아/어지다 用于形容词、性质。",
+          "uz": "Sifat + -아/어지다 — …boʻlib qolmoq: 추워졌어요, 좋아졌어요.",
+          "tg": "Сифат + -아/어지다 — … шудан: 추워졌어요, 좋아졌어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)ㄹ 것 같아요 — похоже, будет",
+          "en": "2. -(으)ㄹ 것 같아요 — it looks like it will",
+          "zh": "2. -(으)ㄹ 것 같아요 —— 好像会",
+          "uz": "2. -(으)ㄹ 것 같아요 — …sa kerak",
+          "tg": "2. -(으)ㄹ 것 같아요 — гӯё … мешавад"
+        },
+        "body": {
+          "ru": "Догадку о будущем строим через -(으)ㄹ 것 같아요: 비가 올 것 같아요 — похоже, будет дождь; 시험이 어려울 것 같아요 — кажется, экзамен будет трудным. Так же мягко говорят о своих планах: 오늘은 좀 늦을 것 같아요 — я, наверное, сегодня немного опоздаю. Отличие от -(으)ㄹ 거예요: там увереннее, «будет».",
+          "en": "A guess about the future is -(으)ㄹ 것 같아요: 비가 올 것 같아요 = it looks like it’ll rain; 시험이 어려울 것 같아요 = I think the exam will be hard. It also softens your own plans: 오늘은 좀 늦을 것 같아요 = I think I’ll be a bit late today. Compare -(으)ㄹ 거예요, which is more certain: “will”.",
+          "zh": "对将来的推测用 -(으)ㄹ 것 같아요：비가 올 것 같아요＝好像要下雨；시험이 어려울 것 같아요＝考试好像会很难。也能委婉地说自己的打算：오늘은 좀 늦을 것 같아요＝我今天可能会晚一点。-(으)ㄹ 거예요 更肯定：“会”。",
+          "uz": "Kelajak haqida taxmin: 비가 올 것 같아요. Ishonchliroq: -(으)ㄹ 거예요.",
+          "tg": "Тахмин дар бораи оянда: 비가 올 것 같아요. Бо боварии бештар: -(으)ㄹ 거예요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. 점점, 갈수록, 훨씬 — всё больше, намного",
+          "en": "3. 점점, 갈수록, 훨씬 — more and more, much",
+          "zh": "3. 점점、갈수록、훨씬 —— 越来越、……得多",
+          "uz": "3. 점점, 갈수록, 훨씬 — tobora, ancha",
+          "tg": "3. 점점, 갈수록, 훨씬 — торафт, хеле"
+        },
+        "body": {
+          "ru": "С -아/어지다 дружат наречия перемен: 점점 — «постепенно, всё»: 점점 더워져요 — становится всё жарче; 갈수록 — «чем дальше, тем»: 갈수록 물가가 올라요 — чем дальше, тем выше цены. Для сравнения «раньше — теперь» — 훨씬 «намного» + 보다 (урок 8): 예전보다 훨씬 편리해졌어요 — стало намного удобнее, чем раньше. Важно: 훨씬 только в сравнении, «очень» без сравнения — 아주 / 정말.",
+          "en": "Adverbs of change go well with -아/어지다: 점점 = “gradually, more and more”: 점점 더워져요 = it’s getting hotter and hotter; 갈수록 = “the more time goes on”: 갈수록 물가가 올라요 = prices keep rising. To compare before and now: 훨씬 “much” + 보다 (lesson 8): 예전보다 훨씬 편리해졌어요 = it’s become much more convenient than before. Note: 훨씬 only in comparisons; plain “very” is 아주 / 정말.",
+          "zh": "和 -아/어지다 搭配的变化副词：점점＝“渐渐、越来越”：점점 더워져요＝越来越热；갈수록＝“越……越”：갈수록 물가가 올라요＝物价越来越高。比较“以前和现在”：훨씬“……得多”+ 보다（第8课）：예전보다 훨씬 편리해졌어요＝比以前方便多了。注意：훨씬 只用于比较，单纯的“很”用 아주／정말。",
+          "uz": "점점 — tobora; 갈수록 — borgan sari; 훨씬 — ancha (faqat taqqoslashda): 예전보다 훨씬 편리해졌어요.",
+          "tg": "점점 — торафт; 갈수록 — ҳар қадар; 훨씬 — хеле (танҳо дар муқоиса): 예전보다 훨씬 편리해졌어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -는 / -(으)ㄴ / -(으)ㄹ 것 같아요 — три времени догадки",
+          "en": "4. -는 / -(으)ㄴ / -(으)ㄹ 것 같아요 — three tenses of guessing",
+          "zh": "4. -는／-(으)ㄴ／-(으)ㄹ 것 같아요 —— 推测的三个时态",
+          "uz": "4. Uch zamon: -는 / -(으)ㄴ / -(으)ㄹ 것 같아요",
+          "tg": "4. Се замон: -는 / -(으)ㄴ / -(으)ㄹ 것 같아요"
+        },
+        "body": {
+          "ru": "Соберём вместе уроки 35, 40 и этот. Для глаголов время выбирают по определению: сейчас -는 — 민준 씨가 지금 오는 것 같아요 — кажется, Минджун идёт; прошлое -(으)ㄴ — 벌써 간 것 같아요 — кажется, уже ушёл; будущее -(으)ㄹ — 곧 올 것 같아요 — похоже, скоро придёт. Прилагательные в настоящем — -(으)ㄴ: 바쁜 것 같아요 — кажется, занят.",
+          "en": "Let’s put lessons 35, 40 and this one together. For verbs, the tense follows the modifier: now -는 — 민준 씨가 지금 오는 것 같아요 = I think Minjun is coming; past -(으)ㄴ — 벌써 간 것 같아요 = I think he’s already left; future -(으)ㄹ — 곧 올 것 같아요 = looks like he’ll come soon. Adjectives in the present take -(으)ㄴ: 바쁜 것 같아요 = he seems busy.",
+          "zh": "把第35课、第40课和本课放在一起。动词的时态看定语：现在 -는 —— 민준 씨가 지금 오는 것 같아요＝民俊好像正在来；过去 -(으)ㄴ —— 벌써 간 것 같아요＝好像已经走了；将来 -(으)ㄹ —— 곧 올 것 같아요＝好像快来了。形容词现在时用 -(으)ㄴ：바쁜 것 같아요＝好像很忙。",
+          "uz": "Hozir -는, oʻtgan -(으)ㄴ, kelajak -(으)ㄹ: 오는 / 간 / 올 것 같아요. Sifat: 바쁜 것 같아요.",
+          "tg": "Ҳозир -는, гузашта -(으)ㄴ, оянда -(으)ㄹ: 오는 / 간 / 올 것 같아요. Сифат: 바쁜 것 같아요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "A-아/어지다",
+          "examples": "추워졌어요 · 좋아졌어요 · 비싸졌어요",
+          "label": {
+            "ru": "становиться",
+            "en": "to become",
+            "zh": "变得",
+            "uz": "boʻlmoq",
+            "tg": "шудан"
+          }
+        },
+        {
+          "form": "덥다 → 더워지다",
+          "examples": "날씨가 더워졌어요",
+          "label": {
+            "ru": "ㅂ-прилагательные",
+            "en": "ㅂ adjectives",
+            "zh": "ㅂ不规则",
+            "uz": "ㅂ-sifatlar",
+            "tg": "сифатҳои ㅂ"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V/A-(으)ㄹ 것 같아요",
+          "examples": "비가 올 것 같아요 · 늦을 것 같아요",
+          "label": {
+            "ru": "похоже, будет",
+            "en": "looks like it will",
+            "zh": "好像会",
+            "uz": "…sa kerak",
+            "tg": "гӯё мешавад"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "점점 / 갈수록 + -아/어져요",
+          "examples": "점점 더워져요",
+          "label": {
+            "ru": "всё больше",
+            "en": "more and more",
+            "zh": "越来越",
+            "uz": "tobora",
+            "tg": "торафт"
+          }
+        },
+        {
+          "form": "N보다 훨씬",
+          "examples": "예전보다 훨씬 편리해요",
+          "label": {
+            "ru": "намного",
+            "en": "much more",
+            "zh": "……得多",
+            "uz": "ancha",
+            "tg": "хеле"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-는 것 같아요",
+          "examples": "오는 것 같아요",
+          "label": {
+            "ru": "сейчас",
+            "en": "now",
+            "zh": "现在",
+            "uz": "hozir",
+            "tg": "ҳозир"
+          }
+        },
+        {
+          "form": "V-(으)ㄴ 것 같아요",
+          "examples": "간 것 같아요",
+          "label": {
+            "ru": "прошлое",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        },
+        {
+          "form": "V-(으)ㄹ 것 같아요",
+          "examples": "올 것 같아요",
+          "label": {
+            "ru": "будущее",
+            "en": "future",
+            "zh": "将来",
+            "uz": "kelajak",
+            "tg": "оянда"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "3월이 되니까 날씨가 많이 따뜻해졌어요.",
+        "rom": "3wori doenikka nalssiga mani ttatteuthaejyeosseoyo.",
+        "tr": {
+          "ru": "Наступил март, и сильно потеплело.",
+          "en": "Now that it’s March, it’s got a lot warmer.",
+          "zh": "到了三月，天气暖和多了。",
+          "uz": "Mart keldi, havo ancha isidi.",
+          "tg": "Март омад, ҳаво хеле гарм шуд."
+        }
+      },
+      {
+        "ko": "한국에 온 후에 한국어 실력이 많이 좋아졌어요.",
+        "rom": "Hanguke on hue Hangukeo sillyeogi mani joajyeosseoyo.",
+        "tr": {
+          "ru": "После приезда в Корею мой корейский сильно улучшился.",
+          "en": "Since coming to Korea, my Korean has got much better.",
+          "zh": "来韩国以后韩语水平提高了很多。",
+          "uz": "Koreyaga kelgach koreys tilim ancha yaxshilandi.",
+          "tg": "Пас аз омадан ба Корея кореягиам хеле беҳтар шуд."
+        }
+      },
+      {
+        "ko": "하늘이 어두워요. 곧 비가 올 것 같아요.",
+        "rom": "Haneuri eoduwoyo. Got biga ol geot gatayo.",
+        "tr": {
+          "ru": "Небо тёмное. Похоже, скоро пойдёт дождь.",
+          "en": "The sky’s dark. It looks like it’ll rain soon.",
+          "zh": "天很暗。好像快要下雨了。",
+          "uz": "Osmon qorongʻi. Tez orada yomgʻir yogʻsa kerak.",
+          "tg": "Осмон торик. Гӯё ба зудӣ борон меборад."
+        }
+      },
+      {
+        "ko": "서울은 갈수록 월세가 비싸져요.",
+        "rom": "Seouleun galsurok wolsega bissajyeoyo.",
+        "tr": {
+          "ru": "В Сеуле аренда чем дальше, тем дороже.",
+          "en": "In Seoul, rent keeps getting more expensive.",
+          "zh": "首尔的月租越来越贵。",
+          "uz": "Seulda ijara borgan sari qimmatlashyapti.",
+          "tg": "Дар Сеул иҷора торафт гарон мешавад."
+        }
+      },
+      {
+        "ko": "지하철이 생겨서 예전보다 훨씬 편리해졌어요.",
+        "rom": "Jihacheori saenggyeoseo yejeonboda hwolssin pyeollihaejyeosseoyo.",
+        "tr": {
+          "ru": "Появилось метро, и стало намного удобнее, чем раньше.",
+          "en": "The subway opened, so it’s much more convenient than before.",
+          "zh": "有了地铁，比以前方便多了。",
+          "uz": "Metro paydo boʻlib, avvalgidan ancha qulay boʻldi.",
+          "tg": "Метро пайдо шуда, нисбат ба пештар хеле қулай шуд."
+        }
+      },
+      {
+        "ko": "불이 꺼져 있어요. 다들 벌써 퇴근한 것 같아요.",
+        "rom": "Buri kkeojyeo isseoyo. Dadeul beolsseo toegeunhan geot gatayo.",
+        "tr": {
+          "ru": "Свет выключен. Кажется, все уже ушли с работы.",
+          "en": "The lights are off. Looks like everyone’s already gone home.",
+          "zh": "灯关着。大家好像都已经下班了。",
+          "uz": "Chiroq oʻchiq. Hamma ketgan shekilli.",
+          "tg": "Чароғ хомӯш. Гӯё ҳама аллакай рафтанд."
+        },
+        "note": {
+          "ru": "퇴근하다 — уходить с работы",
+          "en": "퇴근하다 = to leave work",
+          "zh": "퇴근하다＝下班",
+          "uz": "ishdan chiqmoq",
+          "tg": "аз кор рафтан"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "요즘 날씨가 많이 추__.",
+        "options": [
+          "워졌어요",
+          "게 됐어요"
+        ],
+        "answer": "워졌어요",
+        "why": {
+          "ru": "прилагательное → -아/어지다",
+          "en": "adjective → -아/어지다",
+          "zh": "形容词 → -아/어지다",
+          "uz": "→ 추워졌어요",
+          "tg": "→ 추워졌어요"
+        }
+      },
+      {
+        "question": "운동을 시작한 후에 건강이 좋__.",
+        "options": [
+          "아졌어요",
+          "어졌어요"
+        ],
+        "answer": "아졌어요",
+        "why": {
+          "ru": "좋다 (ㅗ) → 좋아지다",
+          "en": "좋다 (ㅗ) → 좋아지다",
+          "zh": "좋다（ㅗ）→ 좋아지다",
+          "uz": "→ 좋아졌어요",
+          "tg": "→ 좋아졌어요"
+        }
+      },
+      {
+        "question": "길이 많이 막혀요. 약속에 좀 늦__ 것 같아요.",
+        "options": [
+          "은",
+          "을"
+        ],
+        "answer": "을",
+        "why": {
+          "ru": "будущее → -(으)ㄹ 것 같아요",
+          "en": "future → -(으)ㄹ 것 같아요",
+          "zh": "将来 → -(으)ㄹ 것 같아요",
+          "uz": "→ 늦을",
+          "tg": "→ 늦을"
+        }
+      },
+      {
+        "question": "구름이 많네요. 내일 눈이 __ 것 같아요.",
+        "options": [
+          "온",
+          "올"
+        ],
+        "answer": "올",
+        "why": {
+          "ru": "завтра → -(으)ㄹ",
+          "en": "tomorrow → -(으)ㄹ",
+          "zh": "明天 → -(으)ㄹ",
+          "uz": "→ 올",
+          "tg": "→ 올"
+        }
+      },
+      {
+        "question": "이 동네는 예전보다 __ 깨끗해졌어요.",
+        "options": [
+          "훨씬",
+          "점점도"
+        ],
+        "answer": "훨씬",
+        "why": {
+          "ru": "сравнение → 훨씬",
+          "en": "comparison → 훨씬",
+          "zh": "比较 → 훨씬",
+          "uz": "→ 훨씬",
+          "tg": "→ 훨씬"
+        }
+      },
+      {
+        "question": "날씨가 __ 더워져요.",
+        "options": [
+          "점점",
+          "훨씬보다"
+        ],
+        "answer": "점점",
+        "why": {
+          "ru": "постепенно → 점점",
+          "en": "gradually → 점점",
+          "zh": "渐渐 → 점점",
+          "uz": "→ 점점",
+          "tg": "→ 점점"
+        }
+      },
+      {
+        "question": "민준 씨가 전화를 안 받아요. 지금 회의를 하__ 것 같아요.",
+        "options": [
+          "ㄹ",
+          "는"
+        ],
+        "answer": "는",
+        "why": {
+          "ru": "сейчас → -는 것 같아요",
+          "en": "now → -는 것 같아요",
+          "zh": "现在 → -는 것 같아요",
+          "uz": "→ 하는",
+          "tg": "→ 하는"
+        }
+      },
+      {
+        "question": "가방이 없어요. 리웨이 씨는 벌써 __ 것 같아요.",
+        "options": [
+          "간",
+          "갈"
+        ],
+        "answer": "간",
+        "why": {
+          "ru": "уже → -(으)ㄴ 것 같아요",
+          "en": "already → -(으)ㄴ 것 같아요",
+          "zh": "已经 → -(으)ㄴ 것 같아요",
+          "uz": "→ 간",
+          "tg": "→ 간"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "한국에 온 지 1년이 넘었어요. 그동안 많은 것이 달라졌어요.",
+      "rom": "Hanguke on ji 1nyeoni neomeosseoyo. Geudongan maneun geosi dallajyeosseoyo.",
+      "tr": {
+        "ru": "Я в Корее уже больше года. За это время многое изменилось.",
+        "en": "I’ve been in Korea for over a year. A lot has changed in that time.",
+        "zh": "来韩国一年多了。这段时间很多事情都变了。",
+        "uz": "Koreyaga kelganimga bir yildan oshdi. Koʻp narsa oʻzgardi.",
+        "tg": "Аз омадан ба Корея зиёда аз як сол гузашт. Бисёр чиз дигар шуд."
+      },
+      "note": {
+        "ru": "그동안 — за это время",
+        "en": "그동안 = in that time",
+        "zh": "그동안＝这段时间",
+        "uz": "shu vaqt ichida",
+        "tg": "дар ин муддат"
+      }
+    },
+    {
+      "ko": "먼저 우리 동네가 변했어요. 집 앞에 큰 카페가 생기고, 작은 서점은 사라졌어요.",
+      "rom": "Meonjeo uri dongnega byeonhaesseoyo. Jip ape keun kapega saenggigo, jageun seojeomeun sarajyeosseoyo.",
+      "tr": {
+        "ru": "Сначала изменился мой район. У дома появилось большое кафе, а маленький книжный исчез.",
+        "en": "First, my neighbourhood changed. A big café opened in front of my building, and the little bookshop disappeared.",
+        "zh": "首先我们小区变了。家门口开了一家大咖啡厅，小书店消失了。",
+        "uz": "Avval mahallam oʻzgardi. Uy oldida katta kafe ochildi, kichik kitob doʻkoni yoʻqoldi.",
+        "tg": "Аввал маҳаллаам дигар шуд. Назди хона қаҳвахонаи калон пайдо шуд, китобфурӯшии хурд нопадид шуд."
+      },
+      "note": {
+        "ru": "변하다 — меняться",
+        "en": "변하다 = to change",
+        "zh": "변하다＝变",
+        "uz": "oʻzgarmoq",
+        "tg": "тағйир ёфтан"
+      }
+    },
+    {
+      "ko": "물가도 갈수록 올라요. 작년보다 커피 값이 훨씬 비싸졌어요.",
+      "rom": "Mulgado galsurok ollayo. Jangnyeonboda keopi gapsi hwolssin bissajyeosseoyo.",
+      "tr": {
+        "ru": "Цены тоже всё растут. Кофе стал намного дороже, чем в прошлом году.",
+        "en": "Prices keep going up, too. Coffee is much more expensive than last year.",
+        "zh": "物价也越来越高。咖啡比去年贵多了。",
+        "uz": "Narxlar ham oshib boryapti. Qahva oʻtgan yildan ancha qimmatlashdi.",
+        "tg": "Нархҳо ҳам торафт боло мераванд. Қаҳва аз соли гузашта хеле гарон шуд."
+      },
+      "note": {
+        "ru": "값 — цена",
+        "en": "값 = price",
+        "zh": "값＝价格",
+        "uz": "narx",
+        "tg": "нарх"
+      }
+    },
+    {
+      "ko": "저도 많이 변했어요. 처음에는 매운 음식을 못 먹었는데 지금은 떡볶이를 제일 좋아해요.",
+      "rom": "Jeodo mani byeonhaesseoyo. Cheoeumeneun maeun eumsigeul mot meogeonneunde jigeumeun tteokbokkireul jeil joahaeyo.",
+      "tr": {
+        "ru": "Я тоже сильно изменился. Сначала я не мог есть острое, а теперь больше всего люблю ттокпокки.",
+        "en": "I’ve changed a lot too. At first I couldn’t eat spicy food, but now tteokbokki is my favourite.",
+        "zh": "我也变了很多。一开始我不能吃辣，现在最喜欢吃炒年糕。",
+        "uz": "Men ham koʻp oʻzgardim. Avval achchiq yeya olmasdim, endi tteokbokkini eng yaxshi koʻraman.",
+        "tg": "Ман ҳам хеле дигар шудам. Аввал хӯроки тунд хӯрда наметавонистам, ҳоло ттокпоккиро бештар дӯст медорам."
+      }
+    },
+    {
+      "ko": "한국 생활에 적응해서 마음도 편해졌어요. 친구도 많이 늘었어요.",
+      "rom": "Hanguk saenghware jeogeunghaeseo maeumdo pyeonhaejyeosseoyo. Chingudo mani neureosseoyo.",
+      "tr": {
+        "ru": "Я привык к жизни в Корее, и на душе стало спокойнее. И друзей стало гораздо больше.",
+        "en": "I’ve adapted to life in Korea and feel more at ease. I’ve made lots more friends, too.",
+        "zh": "适应了韩国生活，心里也踏实了。朋友也多了很多。",
+        "uz": "Koreya hayotiga moslashib, koʻnglim tinchidi. Doʻstlarim ham koʻpaydi.",
+        "tg": "Ба зиндагии Корея мутобиқ шуда, дилам ором шуд. Дӯстонам ҳам зиёд шуданд."
+      },
+      "note": {
+        "ru": "마음이 편하다 — спокойно на душе",
+        "en": "마음이 편하다 = to feel at ease",
+        "zh": "마음이 편하다＝心里踏实",
+        "uz": "koʻngli tinch",
+        "tg": "дили ором"
+      }
+    },
+    {
+      "ko": "그런데 베이징에 있는 친구들하고 연락이 점점 줄었어요. 그건 좀 아쉬워요.",
+      "rom": "Geureonde Beijinge inneun chingudeulhago yeollagi jeomjeom jureosseoyo. Geugeon jom aswiwoyo.",
+      "tr": {
+        "ru": "Но связь с друзьями в Пекине постепенно стала реже. Вот это немного жаль.",
+        "en": "But I’m in touch with my friends in Beijing less and less. That’s a bit of a shame.",
+        "zh": "不过和北京朋友的联系渐渐少了。这有点儿遗憾。",
+        "uz": "Lekin Pekindagi doʻstlar bilan aloqa kamaydi. Bu biroz achinarli.",
+        "tg": "Аммо робита бо дӯстони Пекин камтар шуд. Ин каме афсӯс аст."
+      }
+    },
+    {
+      "ko": "내년에는 또 무엇이 달라질까요? 아마 제 한국어가 훨씬 더 좋아질 것 같아요!",
+      "rom": "Naenyeoneneun tto mueosi dallajilkkayo? Ama je Hangukeoga hwolssin deo joajil geot gatayo!",
+      "tr": {
+        "ru": "Что изменится в следующем году? Наверное, мой корейский станет намного лучше!",
+        "en": "What will change next year? I think my Korean will get much better!",
+        "zh": "明年又会有什么变化呢？我的韩语可能会好得多！",
+        "uz": "Kelasi yili nima oʻzgaradi? Koreys tilim ancha yaxshilanadi shekilli!",
+        "tg": "Соли оянда чӣ дигар мешавад? Гӯё кореягиам хеле беҳтар мешавад!"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 여기요! 면접은 어땠어요?",
+        "rom": "Minjun ssi, yeogiyo! Myeonjeobeun eottaesseoyo?",
+        "tr": {
+          "ru": "Минджун, я здесь! Как прошло собеседование?",
+          "en": "Minjun, over here! How did the interview go?",
+          "zh": "民俊，这儿！面试怎么样？",
+          "uz": "Minjun, bu yerda! Suhbat qanday oʻtdi?",
+          "tg": "Минҷун, ин ҷо! Мусоҳиба чӣ хел гузашт?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "휴, 처음에는 너무 떨렸는데 점점 괜찮아졌어요.",
+        "rom": "Hyu, cheoeumeneun neomu tteollyeonneunde jeomjeom gwaenchanajyeosseoyo.",
+        "tr": {
+          "ru": "Фух, сначала я ужасно волновался, но потом стало легче.",
+          "en": "Phew, at first I was really nervous, but it gradually got better.",
+          "zh": "呼，一开始特别紧张，后来渐渐好了。",
+          "uz": "Uf, avval juda hayajonlandim, keyin yengillashdi.",
+          "tg": "Уф, аввал хеле ҳаяҷон доштам, баъд беҳтар шуд."
+        },
+        "note": {
+          "ru": "떨리다 — волноваться, дрожать",
+          "en": "떨리다 = to be nervous, tremble",
+          "zh": "떨리다＝紧张，发抖",
+          "uz": "hayajonlanmoq",
+          "tg": "ҳаяҷон кашидан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "다행이에요. 질문은 어려웠어요?",
+        "rom": "Dahaengieyo. Jilmuneun eoryeowosseoyo?",
+        "tr": {
+          "ru": "Слава богу. Вопросы были трудные?",
+          "en": "That’s a relief. Were the questions hard?",
+          "zh": "太好了。问题难吗？",
+          "uz": "Yaxshi. Savollar qiyinmidi?",
+          "tg": "Хуб. Саволҳо душвор буданд?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 생각보다 쉬웠어요. 면접관들도 친절한 것 같았어요.",
+        "rom": "Aniyo, saenggakboda swiwosseoyo. Myeonjeopgwandeuldo chinjeolhan geot gatasseoyo.",
+        "tr": {
+          "ru": "Нет, легче, чем я думал. И интервьюеры, кажется, были доброжелательные.",
+          "en": "No, easier than I expected. The interviewers seemed friendly too.",
+          "zh": "不难，比想象的简单。面试官好像也挺亲切的。",
+          "uz": "Yoʻq, oʻylaganimdan oson edi. Suhbatchilar ham mehribon ekan.",
+          "tg": "Не, аз он ки фикр мекардам осонтар. Мусоҳибакунандагон ҳам меҳрубон буданд."
+        },
+        "note": {
+          "ru": "면접관 — интервьюер",
+          "en": "면접관 = interviewer",
+          "zh": "면접관＝面试官",
+          "uz": "suhbatchi",
+          "tg": "мусоҳибакунанда"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 합격할 것 같아요?",
+        "rom": "Geureom hapgyeokal geot gatayo?",
+        "tr": {
+          "ru": "Значит, думаете, возьмут?",
+          "en": "So do you think you’ll get it?",
+          "zh": "那你觉得能通过吗？",
+          "uz": "Demak, oʻtasizmi?",
+          "tg": "Пас, гумон мекунед мегузаред?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "잘 모르겠어요. 그래도 예전의 저보다 훨씬 자신감이 생겼어요.",
+        "rom": "Jal moreugesseoyo. Geuraedo yejeonui jeoboda hwolssin jasingami saenggyeosseoyo.",
+        "tr": {
+          "ru": "Не знаю. Но уверенности у меня стало намного больше, чем раньше.",
+          "en": "I don’t know. But I’ve got much more confidence than I used to.",
+          "zh": "不太清楚。不过比以前的我自信多了。",
+          "uz": "Bilmayman. Lekin avvalgidan ancha ishonch paydo boʻldi.",
+          "tg": "Намедонам. Аммо нисбат ба пештара хеле боваринокам."
+        },
+        "note": {
+          "ru": "자신감 — уверенность в себе",
+          "en": "자신감 = self-confidence",
+          "zh": "자신감＝自信",
+          "uz": "oʻziga ishonch",
+          "tg": "эътимод ба худ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 민준 씨 정말 달라졌어요. 결과는 언제 나와요?",
+        "rom": "Wa, Minjun ssi jeongmal dallajyeosseoyo. Gyeolgwaneun eonje nawayo?",
+        "tr": {
+          "ru": "Ого, вы правда изменились. Когда будут результаты?",
+          "en": "Wow, you really have changed. When do the results come out?",
+          "zh": "哇，民俊你真的变了。结果什么时候出来？",
+          "uz": "Voy, siz rostdan oʻzgardingiz. Natija qachon chiqadi?",
+          "tg": "Во, шумо воқеан дигар шудед. Натиҷа кай мебарояд?"
+        },
+        "note": {
+          "ru": "결과 — результат",
+          "en": "결과 = result",
+          "zh": "결과＝结果",
+          "uz": "natija",
+          "tg": "натиҷа"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "다음 주에 연락이 올 것 같아요. 아, 하늘 좀 보세요. 비가 올 것 같아요.",
+        "rom": "Daeum jue yeollagi ol geot gatayo. A, haneul jom boseyo. Biga ol geot gatayo.",
+        "tr": {
+          "ru": "Похоже, сообщат на следующей неделе. Ой, посмотрите на небо. Кажется, будет дождь.",
+          "en": "I think they’ll get in touch next week. Oh, look at the sky. It looks like rain.",
+          "zh": "好像下周会通知。啊，你看天。好像要下雨了。",
+          "uz": "Keyingi hafta xabar berishsa kerak. Osmonga qarang, yomgʻir yogʻadiganga oʻxshaydi.",
+          "tg": "Гӯё ҳафтаи оянда хабар медиҳанд. Ба осмон нигоҳ кунед, гӯё борон меборад."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "그럼 빨리 들어가요. 오늘은 제가 커피 살게요!",
+        "rom": "Geureom ppalli deureogayo. Oneureun jega keopi salgeyo!",
+        "tr": {
+          "ru": "Тогда быстрее заходим. Сегодня кофе за мной!",
+          "en": "Let’s head inside, then. Coffee’s on me today!",
+          "zh": "那快进去吧。今天我请你喝咖啡！",
+          "uz": "Unda tezroq kiraylik. Bugun qahva mendan!",
+          "tg": "Пас зуд дароем. Имрӯз қаҳва аз ман!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "빨리빨리!",
+    "fact": {
+      "ru": "За полвека Корея из одной из беднейших стран стала одной из самых развитых — этот рывок называют «чудом на реке Ханган» (한강의 기적). Отсюда и знаменитое 빨리빨리 — «быстрей-быстрей»: доставка за полчаса, ремонт телефона за час, кафе на месте вчерашнего магазина. Сеул меняется так быстро, что за год любимый район может стать совсем другим.",
+      "en": "In half a century Korea went from one of the poorest countries to one of the most developed — a leap known as the “Miracle on the Han River” (한강의 기적). Hence the famous 빨리빨리, “hurry, hurry”: delivery in half an hour, phone repairs in an hour, a café where yesterday’s shop stood. Seoul changes so fast that your favourite neighbourhood can look completely different in a year.",
+      "zh": "半个世纪里，韩国从最贫穷的国家之一变成了发达国家之一，这被称为“汉江奇迹”（한강의 기적）。著名的 빨리빨리（快点快点）也由此而来：半小时送到的外卖、一小时修好的手机、昨天的小店今天变成咖啡厅。首尔变化快得一年后你熟悉的街区就可能认不出来了。",
+      "uz": "Yarim asrda Koreya eng kambagʻal mamlakatlardan biridan eng rivojlanganlardan biriga aylandi — «Xangang moʻjizasi» (한강의 기적). Shundan mashhur 빨리빨리 — «tezroq-tezroq».",
+      "tg": "Дар ним аср Корея аз кишварҳои камбағал ба яке аз пешрафтатаринҳо табдил ёфт — «мӯъҷизаи дарёи Ханган» (한강의 기적). Аз ин ҷо 빨리빨리 — «тезтар-тезтар»."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, что изменилось в вашей жизни или городе. Шаблоны: 예전에는 …았/었는데 지금은 … — 예전에는 매운 음식을 못 먹었는데 지금은 잘 먹어요; {place}이/가 훨씬 …-아/어졌어요 — 우리 동네가 훨씬 편리해졌어요, наш район стал намного удобнее; 내년에는 {action}-(으)ㄹ 것 같아요 — 내년에는 한국에 갈 것 같아요, в следующем году, похоже, поеду в Корею.",
+      "en": "Say what has changed in your life or city. Patterns: 예전에는 …았/었는데 지금은 … — 예전에는 매운 음식을 못 먹었는데 지금은 잘 먹어요; {place}이/가 훨씬 …-아/어졌어요 — 우리 동네가 훨씬 편리해졌어요, my neighbourhood has got much more convenient; 내년에는 {action}-(으)ㄹ 것 같아요 — 내년에는 한국에 갈 것 같아요, I think I’ll go to Korea next year.",
+      "zh": "说说你的生活或城市有什么变化。句型：예전에는 …았/었는데 지금은 … —— 예전에는 매운 음식을 못 먹었는데 지금은 잘 먹어요；{place}이/가 훨씬 …-아/어졌어요 —— 우리 동네가 훨씬 편리해졌어요，我们小区方便多了；내년에는 {action}-(으)ㄹ 것 같아요 —— 내년에는 한국에 갈 것 같아요，明年可能会去韩国。",
+      "uz": "Hayotingiz yoki shahringizda nima oʻzgardi: 예전에는 …지금은 …; {place}이/가 훨씬 …-아/어졌어요; 내년에는 {action}-(으)ㄹ 것 같아요.",
+      "tg": "Дар зиндагӣ ё шаҳратон чӣ дигар шуд: 예전에는 …지금은 …; {place}이/가 훨씬 …-아/어졌어요; 내년에는 {action}-(으)ㄹ 것 같아요."
+    },
+    "summary": [
+      {
+        "ru": "A-아/어지다 — становиться (추워졌어요)",
+        "en": "A-아/어지다 — to become (추워졌어요)",
+        "zh": "A-아/어지다 —— 变得（추워졌어요）",
+        "uz": "A-아/어지다",
+        "tg": "A-아/어지다"
+      },
+      {
+        "ru": "-(으)ㄹ 것 같아요 — похоже, будет",
+        "en": "-(으)ㄹ 것 같아요 — it looks like it will",
+        "zh": "-(으)ㄹ 것 같아요 —— 好像会",
+        "uz": "-(으)ㄹ 것 같아요",
+        "tg": "-(으)ㄹ 것 같아요"
+      },
+      {
+        "ru": "점점 / 갈수록 — всё больше; 훨씬 — намного",
+        "en": "점점 / 갈수록 — more and more; 훨씬 — much",
+        "zh": "점점／갈수록 —— 越来越；훨씬 —— ……得多",
+        "uz": "점점, 갈수록, 훨씬",
+        "tg": "점점, 갈수록, 훨씬"
+      },
+      {
+        "ru": "-는 / -(으)ㄴ / -(으)ㄹ 것 같아요 — сейчас / прошлое / будущее",
+        "en": "-는 / -(으)ㄴ / -(으)ㄹ 것 같아요 — now / past / future",
+        "zh": "-는／-(으)ㄴ／-(으)ㄹ 것 같아요 —— 现在／过去／将来",
+        "uz": "-는 / -(으)ㄴ / -(으)ㄹ",
+        "tg": "-는 / -(으)ㄴ / -(으)ㄹ"
+      }
+    ]
+  }
+}
