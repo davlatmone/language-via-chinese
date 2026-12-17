@@ -1,0 +1,1174 @@
+{
+  "id": "lesson-52",
+  "slug": "lesson-52",
+  "number": 52,
+  "status": "ready",
+  "track": "learn",
+  "hz": "접속사",
+  "title": {
+    "ru": "Урок 52. Связываем предложения",
+    "en": "Lesson 52. Linking sentences",
+    "zh": "第52课 · 连接句子",
+    "uz": "52-dars. Gaplarni bogʻlaymiz",
+    "tg": "Дарси 52. Ҷумлаҳоро мепайвандем"
+  },
+  "subtitle": {
+    "ru": "Читать и писать связный текст из 8–10 предложений: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 и порядок предложений. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Read and write a connected text of 8–10 sentences: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 and sentence order. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "读写8—10句的连贯短文：그리고／그래서、그런데／하지만、그러면／그러니까、그래도 和句子顺序。20个单词、4个语法、课文和对话。",
+    "uz": "8–10 gapli bogʻlangan matn: 그리고, 그래서, 그런데, 하지만, 그러면, 그래도. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Матни пайваста аз 8–10 ҷумла: 그리고, 그래서, 그런데, 하지만, 그러면, 그래도. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 51",
+      "en": "Review of lesson 51",
+      "zh": "复习第51课",
+      "uz": "51-darsni takrorlash",
+      "tg": "Такрори дарси 51"
+    },
+    "gram": {
+      "ru": "Грамматика: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 и порядок предложений",
+      "en": "Grammar: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 и порядок предложений",
+      "zh": "语法：그리고 / 그래서、그런데 / 하지만、그러면 / 그러니까、그래도 и порядок предложений",
+      "uz": "Grammatika: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 и порядок предложений",
+      "tg": "Грамматика: 그리고 / 그래서, 그런데 / 하지만, 그러면 / 그러니까, 그래도 и порядок предложений"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним письма: -기를 바라요, пожелания -(으)세요, N께 … 올림, дата и адрес.",
+      "en": "Recall letters: -기를 바라요, wishes with -(으)세요, N께 … 올림, dates and addresses.",
+      "zh": "复习写信：-기를 바라요、-(으)세요 祝愿、N께 … 올림、日期和地址。",
+      "uz": "Xatlarni eslang: -기를 바라요, -(으)세요, N께 … 올림.",
+      "tg": "Номаҳоро ёд кунед: -기를 바라요, -(으)세요, N께 … 올림."
+    },
+    "words": {
+      "ru": "20 связок и слов-«указателей»: «и», «поэтому», «но», «тогда», «так что», «всё равно», «к тому же», «например», «наконец», «в итоге», «особенно».",
+      "en": "20 connectors and signpost words: “and”, “so”, “but”, “then”, “so (please)”, “still”, “what’s more”, “for example”, “finally”, “in the end”, “especially”.",
+      "zh": "20个连接词和“路标”词：“而且”“所以”“但是”“那么”“所以（请）”“即便如此”“再加上”“例如”“最后”“结果”“特别是”。",
+      "uz": "20 bogʻlovchi: «va», «shuning uchun», «lekin», «unda», «baribir», «masalan», «nihoyat».",
+      "tg": "20 пайвандак: «ва», «барои ҳамин», «аммо», «пас», «бо вуҷуди ин», «масалан», «ниҳоят»."
+    },
+    "gram": {
+      "ru": "Связываем мысли: «было холодно, поэтому я остался дома», «дорого, но вкусно», «устали? тогда отдохните», «было трудно, но я всё равно не сдался».",
+      "en": "Linking ideas: “it was cold, so I stayed in”, “it’s pricey but tasty”, “tired? then rest”, “it was hard, but I still didn’t give up”.",
+      "zh": "连接想法：“天冷，所以我待在家里”“贵，但是好吃”“累了吗？那就休息吧”“很难，但我还是没放弃”。",
+      "uz": "Fikrlarni bogʻlash: «sovuq edi, shuning uchun uyda qoldim», «qimmat, lekin mazali».",
+      "tg": "Пайвасти фикрҳо: «хунук буд, барои ҳамин дар хона мондам», «гарон, аммо болаззат»."
+    },
+    "text": {
+      "ru": "Сочинение Ли Вэя для пробного TOPIK: «Мой год в Корее». В нём слова из всех блоков курса. Найдите все связки и подумайте, зачем каждая нужна.",
+      "en": "Li Wei’s essay for a practice TOPIK: “My year in Korea”, with words from every unit of the course. Find all the connectors and think about what each one does.",
+      "zh": "李伟为模拟TOPIK写的作文《我在韩国的一年》，用到了课程各单元的词。找出所有的连接词，想想每个的作用。",
+      "uz": "Li Veyning «Koreyadagi bir yilim» inshosi. Barcha bogʻlovchilarni toping.",
+      "tg": "Иншои Ли Вей «Як соли ман дар Корея». Ҳамаи пайвандакҳоро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун даёт Ли Вэю задание TOPIK «расставьте предложения по порядку», и они спорят, какое идёт первым. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun gives Li Wei a TOPIK “put the sentences in order” task, and they argue about which comes first. Listen first, then pick a role.",
+      "zh": "民俊给李伟出了一道TOPIK“排列句子顺序”的题，两人争论哪句在前。先听，再选一个角色。",
+      "uz": "Minjun TOPIKning «gaplarni tartiblang» topshirigʻini beradi.",
+      "tg": "Минҷун супориши TOPIK «ҷумлаҳоро тартиб диҳед»-ро медиҳад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Желаю обязательно сдать экзамен.»",
+        "en": "“I hope you pass the exam.”",
+        "zh": "“祝你一定考过。”",
+        "uz": "«Imtihondan albatta oʻtishingizni tilayman.»",
+        "tg": "«Орзу дорам, ки ҳатман аз имтиҳон гузаред.»"
+      },
+      "options": [
+        "시험에 꼭 합격하게를 바라요.",
+        "시험에 꼭 합격하기가 바라요.",
+        "시험에 꼭 합격하기를 바라요."
+      ],
+      "answer": "시험에 꼭 합격하기를 바라요.",
+      "why": {
+        "ru": "желаю → -기를 바라요",
+        "en": "I wish → -기를 바라요",
+        "zh": "祝 → -기를 바라요",
+        "uz": "→ 합격하기를",
+        "tg": "→ 합격하기를"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Дорогой бабушке» (начало письма)",
+        "en": "“To dear Grandma” (letter opening)",
+        "zh": "“亲爱的奶奶”（信的开头）",
+        "uz": "«Aziz buvijonga»",
+        "tg": "«Ба бибиҷони азиз»"
+      },
+      "options": [
+        "사랑하는 할머니께서는요",
+        "사랑하는 할머니께",
+        "사랑하는 할머니에서"
+      ],
+      "answer": "사랑하는 할머니께",
+      "why": {
+        "ru": "старшему → 께",
+        "en": "to an elder → 께",
+        "zh": "给长辈 → 께",
+        "uz": "→ 할머니께",
+        "tg": "→ 할머니께"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«С Новым годом!»",
+        "en": "“Happy New Year!”",
+        "zh": "“新年快乐！”",
+        "uz": "«Yangi yilingiz bilan!»",
+        "tg": "«Соли нав муборак!»"
+      },
+      "options": [
+        "새해 복 많이 받으세요!",
+        "새해 복 많이 받아 드릴까요!",
+        "새해 복 많이 주세요!"
+      ],
+      "answer": "새해 복 많이 받으세요!",
+      "why": {
+        "ru": "формула → 새해 복 많이 받으세요",
+        "en": "set phrase → 새해 복 많이 받으세요",
+        "zh": "固定说法 → 새해 복 많이 받으세요",
+        "uz": "→ 받으세요",
+        "tg": "→ 받으세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Благодаря вам корейский стал лучше.»",
+        "en": "“Thanks to you, my Korean has improved.”",
+        "zh": "“多亏了您，我的韩语进步了。”",
+        "uz": "«Sizning tufayli koreys tilim yaxshilandi.»",
+        "tg": "«Ба шарофати шумо кореягиам беҳтар шуд.»"
+      },
+      "options": [
+        "선생님 덕분을 한국어가 늘었어요.",
+        "선생님 덕분에 한국어가 늘었어요.",
+        "선생님 때문에서 한국어가 늘었어요."
+      ],
+      "answer": "선생님 덕분에 한국어가 늘었어요.",
+      "why": {
+        "ru": "благодаря → 덕분에",
+        "en": "thanks to → 덕분에",
+        "zh": "多亏 → 덕분에",
+        "uz": "→ 덕분에",
+        "tg": "→ 덕분에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«3 мая 2027 года»",
+        "en": "“3 May 2027”",
+        "zh": "“2027年5月3日”",
+        "uz": "«2027-yil 3-may»",
+        "tg": "«3 майи 2027»"
+      },
+      "options": [
+        "3일 5월 2027년",
+        "2027년 5월 3일",
+        "5월 3일 2027년"
+      ],
+      "answer": "2027년 5월 3일",
+      "why": {
+        "ru": "от большего к меньшему",
+        "en": "big to small",
+        "zh": "从大到小",
+        "uz": "kattadan kichikka",
+        "tg": "аз калон ба хурд"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "그리고",
+      "rom": "geurigo",
+      "meaning": {
+        "ru": "и, а также",
+        "en": "and, also",
+        "zh": "而且，还有",
+        "uz": "va",
+        "tg": "ва"
+      }
+    },
+    {
+      "ko": "그래서",
+      "rom": "geuraeseo",
+      "meaning": {
+        "ru": "поэтому",
+        "en": "so, therefore",
+        "zh": "所以",
+        "uz": "shuning uchun",
+        "tg": "барои ҳамин"
+      }
+    },
+    {
+      "ko": "그런데",
+      "rom": "geureonde",
+      "meaning": {
+        "ru": "но; кстати",
+        "en": "but; by the way",
+        "zh": "可是；对了",
+        "uz": "lekin; aytgancha",
+        "tg": "аммо; дарвоқеъ"
+      }
+    },
+    {
+      "ko": "하지만",
+      "rom": "hajiman",
+      "meaning": {
+        "ru": "но, однако",
+        "en": "but, however",
+        "zh": "但是",
+        "uz": "lekin",
+        "tg": "аммо"
+      }
+    },
+    {
+      "ko": "그렇지만",
+      "rom": "geureochiman",
+      "meaning": {
+        "ru": "однако (книжнее)",
+        "en": "however (more formal)",
+        "zh": "然而，可是",
+        "uz": "biroq",
+        "tg": "вале"
+      }
+    },
+    {
+      "ko": "그러면",
+      "rom": "geureomyeon",
+      "meaning": {
+        "ru": "тогда, в таком случае",
+        "en": "then, in that case",
+        "zh": "那么",
+        "uz": "unda",
+        "tg": "пас"
+      },
+      "note": {
+        "ru": "разг. 그럼",
+        "en": "spoken: 그럼",
+        "zh": "口语：그럼",
+        "uz": "ogʻzaki: 그럼",
+        "tg": "гуфтугӯӣ: 그럼"
+      }
+    },
+    {
+      "ko": "그러니까",
+      "rom": "geureonikka",
+      "meaning": {
+        "ru": "так что, поэтому (с просьбой)",
+        "en": "so (with a request)",
+        "zh": "所以（后接请求）",
+        "uz": "shuning uchun (iltimos bilan)",
+        "tg": "барои ҳамин (бо хоҳиш)"
+      }
+    },
+    {
+      "ko": "그래도",
+      "rom": "geuraedo",
+      "meaning": {
+        "ru": "всё равно, и всё же",
+        "en": "still, even so",
+        "zh": "即便如此，还是",
+        "uz": "baribir",
+        "tg": "бо вуҷуди ин"
+      }
+    },
+    {
+      "ko": "게다가",
+      "rom": "gedaga",
+      "meaning": {
+        "ru": "к тому же",
+        "en": "what’s more, besides",
+        "zh": "再加上，而且",
+        "uz": "buning ustiga",
+        "tg": "ғайр аз ин"
+      }
+    },
+    {
+      "ko": "예를 들면",
+      "rom": "yereul deulmyeon",
+      "meaning": {
+        "ru": "например",
+        "en": "for example",
+        "zh": "例如",
+        "uz": "masalan",
+        "tg": "масалан"
+      }
+    },
+    {
+      "ko": "먼저",
+      "rom": "meonjeo",
+      "meaning": {
+        "ru": "сначала",
+        "en": "first",
+        "zh": "首先",
+        "uz": "avval",
+        "tg": "аввал"
+      }
+    },
+    {
+      "ko": "우선",
+      "rom": "useon",
+      "meaning": {
+        "ru": "прежде всего",
+        "en": "first of all",
+        "zh": "首先，优先",
+        "uz": "birinchi navbatda",
+        "tg": "пеш аз ҳама"
+      }
+    },
+    {
+      "ko": "마지막으로",
+      "rom": "majimageuro",
+      "meaning": {
+        "ru": "наконец, в последнюю очередь",
+        "en": "finally, lastly",
+        "zh": "最后",
+        "uz": "nihoyat, oxirida",
+        "tg": "дар охир"
+      }
+    },
+    {
+      "ko": "결국",
+      "rom": "gyeolguk",
+      "meaning": {
+        "ru": "в итоге",
+        "en": "in the end",
+        "zh": "结果，最终",
+        "uz": "oxir-oqibat",
+        "tg": "дар натиҷа"
+      }
+    },
+    {
+      "ko": "특히",
+      "rom": "teuki",
+      "meaning": {
+        "ru": "особенно",
+        "en": "especially",
+        "zh": "特别是",
+        "uz": "ayniqsa",
+        "tg": "махсусан"
+      }
+    },
+    {
+      "ko": "즉",
+      "rom": "jeuk",
+      "meaning": {
+        "ru": "то есть",
+        "en": "that is, namely",
+        "zh": "即，也就是说",
+        "uz": "yaʼni",
+        "tg": "яъне"
+      }
+    },
+    {
+      "ko": "반면에",
+      "rom": "banmyeone",
+      "meaning": {
+        "ru": "зато, в то время как",
+        "en": "on the other hand",
+        "zh": "相反，而",
+        "uz": "aksincha",
+        "tg": "баръакс"
+      }
+    },
+    {
+      "ko": "처음에는",
+      "rom": "cheoeumeneun",
+      "meaning": {
+        "ru": "сначала, поначалу",
+        "en": "at first",
+        "zh": "一开始",
+        "uz": "avvaliga",
+        "tg": "аввал"
+      }
+    },
+    {
+      "ko": "그러므로",
+      "rom": "geureomeuro",
+      "meaning": {
+        "ru": "следовательно (книжн.)",
+        "en": "therefore (formal)",
+        "zh": "因此",
+        "uz": "demak",
+        "tg": "бинобар ин"
+      }
+    },
+    {
+      "ko": "또는",
+      "rom": "ttoneun",
+      "meaning": {
+        "ru": "или",
+        "en": "or",
+        "zh": "或者",
+        "uz": "yoki",
+        "tg": "ё"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. 그리고, 그래서 — и, поэтому",
+          "en": "1. 그리고, 그래서 — and, so",
+          "zh": "1. 그리고、그래서 —— 而且、所以",
+          "uz": "1. 그리고, 그래서 — va, shuning uchun",
+          "tg": "1. 그리고, 그래서 — ва, барои ҳамин"
+        },
+        "body": {
+          "ru": "Связка стоит в начале нового предложения. 그리고 — «и, ещё» (добавляем): 아침을 먹었어요. 그리고 학교에 갔어요. 그래서 — «поэтому» (следствие): 비가 왔어요. 그래서 집에 있었어요. Это то же, что окончания -고 и -아/어서 внутри одного предложения: 비가 와서 집에 있었어요. На TOPIK часто нужно выбрать связку в пропуск — спросите себя: второе предложение добавляет, объясняет или спорит с первым?",
+          "en": "A connector starts a new sentence. 그리고 = “and, also” (adding): 아침을 먹었어요. 그리고 학교에 갔어요. 그래서 = “so” (result): 비가 왔어요. 그래서 집에 있었어요. They match the endings -고 and -아/어서 inside one sentence: 비가 와서 집에 있었어요. TOPIK often asks you to fill a gap with a connector — ask yourself: does the second sentence add, explain or contradict?",
+          "zh": "连接词放在新句子的开头。그리고＝“而且，还有”（补充）：아침을 먹었어요. 그리고 학교에 갔어요。그래서＝“所以”（结果）：비가 왔어요. 그래서 집에 있었어요。它们相当于句中的词尾 -고 和 -아/어서：비가 와서 집에 있었어요。TOPIK常让你在空格里填连接词——先问自己：后一句是补充、结果还是转折？",
+          "uz": "그리고 — qoʻshish, 그래서 — natija. Gap ichida: -고, -아/어서.",
+          "tg": "그리고 — илова, 그래서 — натиҷа. Дар ҷумла: -고, -아/어서."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. 그런데, 하지만 — но; кстати",
+          "en": "2. 그런데, 하지만 — but; by the way",
+          "zh": "2. 그런데、하지만 —— 但是；对了",
+          "uz": "2. 그런데, 하지만 — lekin; aytgancha",
+          "tg": "2. 그런데, 하지만 — аммо; дарвоқеъ"
+        },
+        "body": {
+          "ru": "하지만 / 그렇지만 — чистый контраст «но»: 이 식당은 비싸요. 하지만 정말 맛있어요. 그런데 — тоже «но», только мягче (= -(으)ㄴ/는데, урок 46), а ещё «кстати», когда меняем тему: 오늘 날씨 좋네요. 그런데 내일 시간 있어요? Отличить просто: если второе предложение не спорит с первым, а начинает новую тему — это «кстати».",
+          "en": "하지만 / 그렇지만 = a plain contrast, “but”: 이 식당은 비싸요. 하지만 정말 맛있어요. 그런데 is also “but”, just softer (= -(으)ㄴ/는데, lesson 46), and also “by the way” when changing the subject: 오늘 날씨 좋네요. 그런데 내일 시간 있어요? Easy test: if the second sentence doesn’t contradict but starts a new topic, it’s “by the way”.",
+          "zh": "하지만／그렇지만＝单纯的转折“但是”：이 식당은 비싸요. 하지만 정말 맛있어요。그런데 也是“但是”，只是更委婉（＝-(으)ㄴ/는데，第46课），换话题时还表示“对了”：오늘 날씨 좋네요. 그런데 내일 시간 있어요? 简单判断：后一句不是反驳，而是开新话题，那就是“对了”。",
+          "uz": "하지만 — lekin; 그런데 — lekin yoki «aytgancha» (yangi mavzu).",
+          "tg": "하지만 — аммо; 그런데 — аммо ё «дарвоқеъ» (мавзӯи нав)."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. 그러면, 그러니까 — тогда; так что",
+          "en": "3. 그러면, 그러니까 — then; so",
+          "zh": "3. 그러면、그러니까 —— 那么；所以",
+          "uz": "3. 그러면, 그러니까 — unda; shuning uchun",
+          "tg": "3. 그러면, 그러니까 — пас; барои ҳамин"
+        },
+        "body": {
+          "ru": "그러면 (разг. 그럼) — «тогда, в таком случае»: 피곤해요? 그러면 좀 쉬세요. 그러니까 — тоже «поэтому», но после него часто идёт просьба или совет: 내일 시험이에요. 그러니까 일찍 주무세요. С 그래서 так нельзя: ✗ 그래서 일찍 주무세요. Это то же правило, что -아/어서 и -(으)니까 (урок 17): после -아/어서 не бывает просьбы.",
+          "en": "그러면 (spoken 그럼) = “then, in that case”: 피곤해요? 그러면 좀 쉬세요. 그러니까 is also “so”, but it’s often followed by a request or advice: 내일 시험이에요. 그러니까 일찍 주무세요. You can’t do that with 그래서: ✗ 그래서 일찍 주무세요. Same rule as -아/어서 vs -(으)니까 (lesson 17): no requests after -아/어서.",
+          "zh": "그러면（口语 그럼）＝“那么，那样的话”：피곤해요? 그러면 좀 쉬세요。그러니까 也是“所以”，但后面常接请求或建议：내일 시험이에요. 그러니까 일찍 주무세요。그래서 不能这么用：✗ 그래서 일찍 주무세요。这和 -아/어서 与 -(으)니까（第17课）的规则一样：-아/어서 后面不能接请求。",
+          "uz": "그러면 — unda; 그러니까 — iltimos/maslahat oldidan. 그래서dan keyin iltimos boʻlmaydi.",
+          "tg": "그러면 — пас; 그러니까 — пеш аз хоҳиш/маслиҳат. Баъди 그래서 хоҳиш намеояд."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. 그래도 и порядок предложений",
+          "en": "4. 그래도 and sentence order",
+          "zh": "4. 그래도 和句子顺序",
+          "uz": "4. 그래도 va gaplar tartibi",
+          "tg": "4. 그래도 ва тартиби ҷумлаҳо"
+        },
+        "body": {
+          "ru": "그래도 — «и всё же, всё равно» (= -아/어도, урок 38): 많이 피곤했어요. 그래도 운동을 했어요. В задании TOPIK «расставьте предложения» помогают связки: предложение со связкой (그래서, 그런데, 그래도…) почти никогда не стоит первым — ему нужно что-то перед ним. Первым идёт предложение, которое вводит тему: 저는 요즘 ~을/를 배우고 있습니다. Слова 먼저, 그다음에, 마지막으로 показывают порядок.",
+          "en": "그래도 = “still, even so” (= -아/어도, lesson 38): 많이 피곤했어요. 그래도 운동을 했어요. In the TOPIK “put the sentences in order” task, connectors are your friends: a sentence starting with a connector (그래서, 그런데, 그래도…) is almost never first — it needs something before it. The first sentence introduces the topic: 저는 요즘 ~을/를 배우고 있습니다. Words like 먼저, 그다음에, 마지막으로 show the order.",
+          "zh": "그래도＝“即便如此，还是”（＝-아/어도，第38课）：많이 피곤했어요. 그래도 운동을 했어요。TOPIK“排列句子顺序”题里，连接词是好帮手：以连接词（그래서、그런데、그래도……）开头的句子几乎不会是第一句——它前面得有东西。第一句一般是引出话题的：저는 요즘 ~을/를 배우고 있습니다。먼저、그다음에、마지막으로 表示顺序。",
+          "uz": "그래도 — baribir. Bogʻlovchi bilan boshlanadigan gap birinchi boʻlmaydi.",
+          "tg": "그래도 — бо вуҷуди ин. Ҷумлае, ки бо пайвандак сар мешавад, аввал намеояд."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "A. 그리고 B. = A-고 B",
+          "examples": "밥을 먹었어요. 그리고 커피를 마셨어요.",
+          "label": {
+            "ru": "добавление",
+            "en": "adding",
+            "zh": "补充",
+            "uz": "qoʻshish",
+            "tg": "илова"
+          }
+        },
+        {
+          "form": "A. 그래서 B. = A-아/어서 B",
+          "examples": "비가 왔어요. 그래서 집에 있었어요.",
+          "label": {
+            "ru": "следствие",
+            "en": "result",
+            "zh": "结果",
+            "uz": "natija",
+            "tg": "натиҷа"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "A. 하지만 / 그렇지만 B.",
+          "examples": "비싸요. 하지만 맛있어요.",
+          "label": {
+            "ru": "контраст",
+            "en": "contrast",
+            "zh": "转折",
+            "uz": "qarama-qarshilik",
+            "tg": "муқобил"
+          }
+        },
+        {
+          "form": "A. 그런데 B?",
+          "examples": "날씨 좋네요. 그런데 내일 시간 있어요?",
+          "label": {
+            "ru": "смена темы",
+            "en": "changing topic",
+            "zh": "换话题",
+            "uz": "mavzuni almashtirish",
+            "tg": "иваз кардани мавзӯъ"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "A? 그러면(그럼) B.",
+          "examples": "피곤해요? 그럼 쉬세요.",
+          "label": {
+            "ru": "тогда",
+            "en": "then",
+            "zh": "那么",
+            "uz": "unda",
+            "tg": "пас"
+          }
+        },
+        {
+          "form": "A. 그러니까 B-(으)세요.",
+          "examples": "시험이에요. 그러니까 일찍 주무세요.",
+          "label": {
+            "ru": "так что (+ просьба)",
+            "en": "so (+ request)",
+            "zh": "所以（+请求）",
+            "uz": "shuning uchun (+iltimos)",
+            "tg": "барои ҳамин (+хоҳиш)"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "A. 그래도 B. = A-아/어도 B",
+          "examples": "피곤했어요. 그래도 운동했어요.",
+          "label": {
+            "ru": "и всё же",
+            "en": "still",
+            "zh": "即便如此",
+            "uz": "baribir",
+            "tg": "бо вуҷуди ин"
+          }
+        },
+        {
+          "form": "먼저 → 그다음에 → 마지막으로",
+          "examples": "먼저 손을 씻으세요. 그다음에 …",
+          "label": {
+            "ru": "порядок",
+            "en": "order",
+            "zh": "顺序",
+            "uz": "tartib",
+            "tg": "тартиб"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "어제 친구 생일 파티에 갔어요. 그리고 노래방에도 갔어요.",
+        "rom": "Eoje chingu saengil patie gasseoyo. Geurigo noraebangedo gasseoyo.",
+        "tr": {
+          "ru": "Вчера я ходил на день рождения друга. А ещё мы сходили в караоке.",
+          "en": "Yesterday I went to a friend’s birthday party. And we went to karaoke too.",
+          "zh": "昨天我去参加了朋友的生日派对，还去了KTV。",
+          "uz": "Kecha doʻstimning tugʻilgan kuniga bordim. Karaokega ham bordik.",
+          "tg": "Дирӯз ба зодрӯзи дӯстам рафтам. Ва ба караоке ҳам рафтем."
+        }
+      },
+      {
+        "ko": "길이 많이 막혔어요. 그래서 약속에 늦었어요.",
+        "rom": "Giri mani makyeosseoyo. Geuraeseo yaksoge neujeosseoyo.",
+        "tr": {
+          "ru": "Были большие пробки. Поэтому я опоздал на встречу.",
+          "en": "The traffic was terrible. So I was late for my appointment.",
+          "zh": "路上很堵，所以约会迟到了。",
+          "uz": "Yoʻl juda tirband edi. Shuning uchun uchrashuvga kechikdim.",
+          "tg": "Роҳ хеле банд буд. Барои ҳамин ба вохӯрӣ дер кардам."
+        }
+      },
+      {
+        "ko": "한국어는 어려워요. 하지만 정말 재미있어요.",
+        "rom": "Hangukeoneun eoryeowoyo. Hajiman jeongmal jaemiisseoyo.",
+        "tr": {
+          "ru": "Корейский трудный. Но очень интересный.",
+          "en": "Korean is hard. But it’s really fun.",
+          "zh": "韩语很难，但是真的很有意思。",
+          "uz": "Koreys tili qiyin. Lekin juda qiziq.",
+          "tg": "Кореягӣ душвор. Аммо хеле шавқовар."
+        }
+      },
+      {
+        "ko": "수업이 끝났네요. 그런데 오늘 저녁에 뭐 해요?",
+        "rom": "Sueobi kkeunnanneyo. Geureonde oneul jeonyeoge mwo haeyo?",
+        "tr": {
+          "ru": "Урок закончился. Кстати, что делаете сегодня вечером?",
+          "en": "Class is over. By the way, what are you doing this evening?",
+          "zh": "下课了。对了，今天晚上你干什么？",
+          "uz": "Dars tugadi. Aytgancha, bugun kechqurun nima qilasiz?",
+          "tg": "Дарс тамом шуд. Дарвоқеъ, имшаб чӣ кор мекунед?"
+        }
+      },
+      {
+        "ko": "내일 날씨가 춥대요. 그러니까 따뜻하게 입으세요.",
+        "rom": "Naeil nalssiga chupdaeyo. Geureonikka ttatteuthage ibeuseyo.",
+        "tr": {
+          "ru": "Говорят, завтра будет холодно. Так что одевайтесь теплее.",
+          "en": "They say it’ll be cold tomorrow. So dress warmly.",
+          "zh": "听说明天很冷，所以穿暖和点。",
+          "uz": "Ertaga sovuq ekan. Shuning uchun issiq kiyining.",
+          "tg": "Мегӯянд фардо хунук. Барои ҳамин гарм пӯшед."
+        }
+      },
+      {
+        "ko": "시험이 정말 어려웠어요. 그래도 끝까지 포기하지 않았어요.",
+        "rom": "Siheomi jeongmal eoryeowosseoyo. Geuraedo kkeutkkaji pogihaji anasseoyo.",
+        "tr": {
+          "ru": "Экзамен был очень трудный. И всё же я не сдался до самого конца.",
+          "en": "The exam was really hard. Still, I didn’t give up until the end.",
+          "zh": "考试真的很难。但我还是坚持到了最后。",
+          "uz": "Imtihon juda qiyin edi. Baribir oxirigacha taslim boʻlmadim.",
+          "tg": "Имтиҳон хеле душвор буд. Бо вуҷуди ин то охир даст накашидам."
+        },
+        "note": {
+          "ru": "끝까지 — до конца",
+          "en": "끝까지 = to the end",
+          "zh": "끝까지＝到最后",
+          "uz": "oxirigacha",
+          "tg": "то охир"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "배가 너무 고팠어요. __ 라면을 두 개 먹었어요.",
+        "options": [
+          "하지만",
+          "그래서"
+        ],
+        "answer": "그래서",
+        "why": {
+          "ru": "следствие → 그래서",
+          "en": "result → 그래서",
+          "zh": "结果 → 그래서",
+          "uz": "→ 그래서",
+          "tg": "→ 그래서"
+        }
+      },
+      {
+        "question": "이 옷은 예뻐요. __ 너무 비싸요.",
+        "options": [
+          "하지만",
+          "그래서"
+        ],
+        "answer": "하지만",
+        "why": {
+          "ru": "контраст → 하지만",
+          "en": "contrast → 하지만",
+          "zh": "转折 → 하지만",
+          "uz": "→ 하지만",
+          "tg": "→ 하지만"
+        }
+      },
+      {
+        "question": "저는 운동을 좋아해요. __ 요리도 좋아해요.",
+        "options": [
+          "그리고",
+          "그래도"
+        ],
+        "answer": "그리고",
+        "why": {
+          "ru": "добавление → 그리고",
+          "en": "adding → 그리고",
+          "zh": "补充 → 그리고",
+          "uz": "→ 그리고",
+          "tg": "→ 그리고"
+        }
+      },
+      {
+        "question": "머리가 아파요? __ 이 약을 드세요.",
+        "options": [
+          "그러면",
+          "그런데"
+        ],
+        "answer": "그러면",
+        "why": {
+          "ru": "«тогда» → 그러면",
+          "en": "“then” → 그러면",
+          "zh": "“那么” → 그러면",
+          "uz": "→ 그러면",
+          "tg": "→ 그러면"
+        }
+      },
+      {
+        "question": "곧 시험이에요. __ 열심히 공부하세요.",
+        "options": [
+          "그러니까",
+          "그래서"
+        ],
+        "answer": "그러니까",
+        "why": {
+          "ru": "с просьбой → 그러니까 (не 그래서)",
+          "en": "with a request → 그러니까 (not 그래서)",
+          "zh": "后接请求 → 그러니까（不用 그래서）",
+          "uz": "→ 그러니까",
+          "tg": "→ 그러니까"
+        }
+      },
+      {
+        "question": "비가 많이 왔어요. __ 축구를 했어요.",
+        "options": [
+          "그래서",
+          "그래도"
+        ],
+        "answer": "그래도",
+        "why": {
+          "ru": "вопреки → 그래도",
+          "en": "despite → 그래도",
+          "zh": "尽管 → 그래도",
+          "uz": "→ 그래도",
+          "tg": "→ 그래도"
+        }
+      },
+      {
+        "question": "오늘 수업 재미있었어요. __ 민준 씨는 요즘 어떻게 지내요?",
+        "options": [
+          "그러니까",
+          "그런데"
+        ],
+        "answer": "그런데",
+        "why": {
+          "ru": "новая тема → 그런데",
+          "en": "new topic → 그런데",
+          "zh": "换话题 → 그런데",
+          "uz": "→ 그런데",
+          "tg": "→ 그런데"
+        }
+      },
+      {
+        "question": "__ 손을 씻으세요. 그다음에 요리를 시작하세요.",
+        "options": [
+          "마지막으로",
+          "먼저"
+        ],
+        "answer": "먼저",
+        "why": {
+          "ru": "порядок → 먼저",
+          "en": "order → 먼저",
+          "zh": "顺序 → 먼저",
+          "uz": "→ 먼저",
+          "tg": "→ 먼저"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "나는 1년 전에 한국에 왔다. 처음에는 한국어를 거의 못했다. 그래서 식당에서 주문하는 것도 어려웠다.",
+      "rom": "Naneun 1nyeon jeone Hanguke watda. Cheoeumeneun Hangukeoreul geoui mothaetda. Geuraeseo sikdangeseo jumunhaneun geotdo eoryeowotda.",
+      "tr": {
+        "ru": "Я приехал в Корею год назад. Поначалу почти не говорил по-корейски. Поэтому даже заказать в ресторане было трудно.",
+        "en": "I came to Korea a year ago. At first I could hardly speak Korean. So even ordering at a restaurant was hard.",
+        "zh": "我一年前来到韩国。一开始几乎不会说韩语，所以连在饭店点菜都很难。",
+        "uz": "Bir yil oldin Koreyaga keldim. Avval koreyscha deyarli bilmasdim. Shuning uchun ovqat buyurtma qilish ham qiyin edi.",
+        "tg": "Як сол пеш ба Корея омадам. Аввал қариб кореягӣ намедонистам. Барои ҳамин фармоиш додан ҳам душвор буд."
+      },
+      "note": {
+        "ru": "сочинение в стиле -다",
+        "en": "essay in the -다 style",
+        "zh": "作文用 -다 体",
+        "uz": "-다 uslubidagi insho",
+        "tg": "иншо бо услуби -다"
+      }
+    },
+    {
+      "ko": "그런데 좋은 친구 민준 씨를 만났다. 민준 씨는 회사원이었지만 시간이 있을 때마다 나를 도와주었다.",
+      "rom": "Geureonde joeun chingu Minjun ssireul mannatda. Minjun ssineun hoesawonieotjiman sigani isseul ttaemada nareul dowajueotda.",
+      "tr": {
+        "ru": "Но я встретил хорошего друга — Минджуна. Он работал в офисе, но каждый раз, когда было время, помогал мне.",
+        "en": "But I met a good friend, Minjun. He was an office worker, but whenever he had time he helped me.",
+        "zh": "但是我遇到了好朋友民俊。他是上班族，但只要有时间就来帮我。",
+        "uz": "Lekin yaxshi doʻst — Minjunni uchratdim. U ofisda ishlardi, lekin vaqt topsa, menga yordam berardi.",
+        "tg": "Аммо дӯсти хуб — Минҷунро вохӯрдам. Ӯ дар идора кор мекард, аммо ҳар вақт фурсат дошт, ба ман кӯмак мекард."
+      },
+      "note": {
+        "ru": "-(으)ㄹ 때마다 — каждый раз, когда",
+        "en": "-(으)ㄹ 때마다 = every time",
+        "zh": "-(으)ㄹ 때마다＝每当",
+        "uz": "har safar",
+        "tg": "ҳар дафъа"
+      }
+    },
+    {
+      "ko": "우리는 같이 한강에서 달리기를 하고, 시장에서 장을 보고, 부산으로 여행도 갔다. 특히 부산의 바다는 잊을 수 없다.",
+      "rom": "Urineun gachi hangangeseo dalligireul hago, sijangeseo jangeul bogo, Busaneuro yeohaengdo gatda. Teuki Busanui badaneun ijeul su eopda.",
+      "tr": {
+        "ru": "Мы вместе бегали у Ханган, ходили за продуктами на рынок и даже съездили в Пусан. Особенно не забыть пусанское море.",
+        "en": "Together we ran by the Han River, went shopping at the market and even took a trip to Busan. I’ll especially never forget the sea in Busan.",
+        "zh": "我们一起在汉江边跑步，在市场买菜，还去釜山旅行了。特别是釜山的大海，让我难以忘怀。",
+        "uz": "Birga Xangangda yugurdik, bozorga bordik, Pusanga sayohat qildik. Ayniqsa Pusan dengizini unutolmayman.",
+        "tg": "Якҷоя дар Ханган давидем, ба бозор рафтем, ба Пусан сафар кардем. Махсусан баҳри Пусанро фаромӯш карда наметавонам."
+      },
+      "note": {
+        "ru": "장을 보다 — ходить за продуктами",
+        "en": "장을 보다 = to do the grocery shopping",
+        "zh": "장을 보다＝买菜",
+        "uz": "xarid qilmoq",
+        "tg": "харид кардан"
+      }
+    },
+    {
+      "ko": "물론 힘든 일도 있었다. 예를 들면 지갑을 잃어버린 날이나 감기에 걸려서 혼자 아팠던 날이다.",
+      "rom": "Mullon himdeun ildo isseotda. Yereul deulmyeon jigabeul ireobeorin narina gamgie geollyeoseo honja apatdeon narida.",
+      "tr": {
+        "ru": "Конечно, бывало и тяжело. Например, день, когда я потерял кошелёк, или когда заболел и лежал один.",
+        "en": "Of course, there were hard times too. For example, the day I lost my wallet, or the days I was ill on my own.",
+        "zh": "当然也有辛苦的时候。比如丢了钱包的那天，或者感冒一个人难受的日子。",
+        "uz": "Albatta, qiyin kunlar ham boʻldi. Masalan, hamyonni yoʻqotgan kun yoki yolgʻiz kasal yotgan kunlar.",
+        "tg": "Албатта, рӯзҳои душвор ҳам буданд. Масалан, рӯзе ки ҳамёнро гум кардам ё танҳо бемор будам."
+      },
+      "note": {
+        "ru": "-았/었던 — тот, который был (воспоминание)",
+        "en": "-았/었던 = that was (recollection)",
+        "zh": "-았/었던＝（回忆）曾经的",
+        "uz": "…gan (xotira)",
+        "tg": "…буд (ёд)"
+      }
+    },
+    {
+      "ko": "그래도 나는 포기하지 않았다. 매일 조금씩 공부했고, 결국 한국 생활에 적응하게 되었다.",
+      "rom": "Geuraedo naneun pogihaji anatda. Maeil jogeumssik gongbuhaetgo, gyeolguk Hanguk saenghware jeogeunghage doeeotda.",
+      "tr": {
+        "ru": "И всё же я не сдался. Каждый день понемногу занимался и в итоге привык к жизни в Корее.",
+        "en": "Even so, I didn’t give up. I studied a little every day, and in the end I got used to life in Korea.",
+        "zh": "即便如此我也没有放弃。每天学一点，最终适应了韩国生活。",
+        "uz": "Baribir taslim boʻlmadim. Har kuni ozgina oʻqidim va oxir-oqibat Koreya hayotiga moslashdim.",
+        "tg": "Бо вуҷуди ин даст накашидам. Ҳар рӯз каме хондам ва дар натиҷа ба зиндагии Корея мутобиқ шудам."
+      }
+    },
+    {
+      "ko": "이제 나는 한 달 후에 TOPIK 시험을 본다. 게다가 대학원에도 지원했다. 즉, 새로운 시작이 기다리고 있다.",
+      "rom": "Ije naneun han dal hue TOPIK siheomeul bonda. Gedaga daehagwonedo jiwonhaetda. Jeuk, saeroun sijagi gidarigo itda.",
+      "tr": {
+        "ru": "Теперь через месяц я сдаю TOPIK. К тому же подал документы в магистратуру. То есть меня ждёт новое начало.",
+        "en": "Now, in a month, I take TOPIK. What’s more, I’ve applied to grad school. In other words, a new beginning awaits me.",
+        "zh": "现在一个月后我要考TOPIK。而且还申请了研究生。也就是说，新的开始正在等着我。",
+        "uz": "Endi bir oydan keyin TOPIK topshiraman. Buning ustiga magistraturaga hujjat topshirdim. Yaʼni yangi boshlanish kutmoqda.",
+        "tg": "Акнун пас аз як моҳ TOPIK месупорам. Ғайр аз ин ба магистратура ҳуҷҷат додам. Яъне оғози нав интизор аст."
+      },
+      "note": {
+        "ru": "지원하다 — подавать заявление",
+        "en": "지원하다 = to apply",
+        "zh": "지원하다＝申请",
+        "uz": "ariza bermoq",
+        "tg": "ариза додан"
+      }
+    },
+    {
+      "ko": "마지막으로 나를 도와준 모든 사람에게 감사하고 싶다. 그러므로 이 글의 제목은 \"고마운 1년\"이다.",
+      "rom": "Majimageuro nareul dowajun modeun saramege gamsahago sipda. Geureomeuro i geurui jemogeun \"gomaun 1nyeon\"ida.",
+      "tr": {
+        "ru": "Наконец, хочу поблагодарить всех, кто мне помогал. Поэтому у этого сочинения такое название: «Год, за который я благодарен».",
+        "en": "Lastly, I want to thank everyone who helped me. That’s why this essay is called “A year to be thankful for”.",
+        "zh": "最后，我想感谢所有帮助过我的人。因此这篇文章的题目是《感恩的一年》。",
+        "uz": "Nihoyat, menga yordam bergan hammaga rahmat aytmoqchiman. Shuning uchun inshoning nomi — «Minnatdor bir yil».",
+        "tg": "Дар охир мехоҳам ба ҳамаи онҳое, ки кӯмак карданд, ташаккур гӯям. Бинобар ин номи иншо «Соли шукргузорӣ» аст."
+      },
+      "note": {
+        "ru": "제목 — заголовок",
+        "en": "제목 = title",
+        "zh": "제목＝题目",
+        "uz": "sarlavha",
+        "tg": "сарлавҳа"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, TOPIK 읽기 문제예요. 이 네 문장을 순서대로 놓아 보세요.",
+        "rom": "Riwei ssi, TOPIK ikgi munjeyeyo. I ne munjangeul sunseodaero noa boseyo.",
+        "tr": {
+          "ru": "Ли Вэй, вот задание на чтение из TOPIK. Расставьте эти четыре предложения по порядку.",
+          "en": "Li Wei, here’s a TOPIK reading question. Put these four sentences in order.",
+          "zh": "李伟，这是TOPIK阅读题。把这四个句子按顺序排一排。",
+          "uz": "Li Vey, mana TOPIK oʻqish savoli. Bu toʻrt gapni tartiblang.",
+          "tg": "Ли Вей, ин саволи хониши TOPIK. Ин чор ҷумларо бо тартиб гузоред."
+        },
+        "note": {
+          "ru": "순서대로 — по порядку",
+          "en": "순서대로 = in order",
+          "zh": "순서대로＝按顺序",
+          "uz": "tartib bilan",
+          "tg": "бо тартиб"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네. \"(가) 그래서 매일 아침 30분씩 걷습니다. (나) 저는 요즘 건강에 관심이 많습니다. (다) 그런데 비가 오는 날은 걷기 힘듭니다. (라) 그럴 때는 집에서 요가를 합니다.\"",
+        "rom": "Ne. \"(ga) geuraeseo maeil achim 30bunssik geotseumnida. (na) jeoneun yojeum geongange gwansimi mansseumnida. (da) geureonde biga oneun nareun geotgi himdeumnida. (ra) geureol ttaeneun jibeseo yogareul hamnida.\"",
+        "tr": {
+          "ru": "Так. «(А) Поэтому каждое утро гуляю по 30 минут. (Б) В последнее время я много думаю о здоровье. (В) Но в дождливые дни гулять трудно. (Г) Тогда я делаю дома йогу».",
+          "en": "OK. “(A) So I walk for 30 minutes every morning. (B) These days I’m very interested in health. (C) But it’s hard to walk on rainy days. (D) On those days I do yoga at home.”",
+          "zh": "好。“(가) 所以每天早上走30分钟。(나) 我最近很关心健康。(다) 可是下雨天很难走路。(라) 那种时候我在家做瑜伽。”",
+          "uz": "Mayli. «(A) Shuning uchun har tong 30 daqiqa yuraman. (B) Hozir sogʻligʻimga koʻp eʼtibor beraman. (V) Lekin yomgʻirli kunlarda yurish qiyin. (G) Unda uyda yoga qilaman».",
+          "tg": "Хуб. «(А) Барои ҳамин ҳар субҳ 30 дақиқа роҳ меравам. (Б) Ҳозир ба саломатӣ таваҷҷӯҳ дорам. (В) Аммо дар рӯзи боронӣ роҳ рафтан душвор. (Г) Он вақт дар хона йога мекунам»."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "어떤 문장이 처음이에요?",
+        "rom": "Eotteon munjangi cheoeumieyo?",
+        "tr": {
+          "ru": "Какое предложение первое?",
+          "en": "Which sentence comes first?",
+          "zh": "哪个句子是第一句？",
+          "uz": "Qaysi gap birinchi?",
+          "tg": "Кадом ҷумла аввал аст?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "(가)요? \"걷습니다\"가 중요하니까요.",
+        "rom": "(ga)yo? \"geotseumnida\"ga jungyohanikkayo.",
+        "tr": {
+          "ru": "(А)? Ведь «гуляю» — главное.",
+          "en": "(A)? Because “I walk” is the main point.",
+          "zh": "(가)吗？因为“走路”最重要。",
+          "uz": "(A)mi? «Yuraman» muhim-ku.",
+          "tg": "(А)? Чунки «роҳ меравам» муҳим аст."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "글쎄요. (가)는 \"그래서\"로 시작하잖아요. 그래서 앞에 이유가 필요해요.",
+        "rom": "Geulsseyo. (ga)neun \"geuraeseo\"ro sijakajanayo. Geuraeseo ape iyuga piryohaeyo.",
+        "tr": {
+          "ru": "Ну, не знаю. (А) же начинается с «그래서». Значит, перед ним нужна причина.",
+          "en": "Hmm, I don’t think so. (A) starts with “그래서”, after all. So it needs a reason before it.",
+          "zh": "不一定吧。(가)不是以“그래서”开头嘛。所以前面需要有原因。",
+          "uz": "Bilmadim. (A) «그래서» bilan boshlanadi-ku. Demak, oldida sabab kerak.",
+          "tg": "Намедонам. Охир (А) бо «그래서» сар мешавад. Пас пеш аз он сабаб лозим."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "아, 그렇군요! 그럼 (나)가 처음이에요. 건강 이야기를 시작하니까요. 그다음에 (가), (다), (라)!",
+        "rom": "A, geureokunyo! Geureom (na)ga cheoeumieyo. Geongang iyagireul sijakanikkayo. Geudaeume (ga), (da), (ra)!",
+        "tr": {
+          "ru": "А, вот как! Тогда первое — (Б): оно начинает тему здоровья. Потом (А), (В), (Г)!",
+          "en": "Ah, I see! Then (B) comes first, because it introduces the topic of health. Then (A), (C), (D)!",
+          "zh": "啊，原来如此！那(나)是第一句，因为它开始讲健康。然后是(가)、(다)、(라)！",
+          "uz": "Tushunarli! Unda (B) birinchi, chunki sogʻliq mavzusini boshlaydi. Keyin (A), (V), (G)!",
+          "tg": "Фаҳмидам! Пас (Б) аввал, чунки мавзӯи саломатиро сар мекунад. Баъд (А), (В), (Г)!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "정답이에요! \"그런데\"하고 \"그럴 때는\"도 힌트였어요.",
+        "rom": "Jeongdabieyo! \"geureonde\"hago \"geureol ttaeneun\"do hinteuyeosseoyo.",
+        "tr": {
+          "ru": "Правильно! «그런데» и «그럴 때는» тоже были подсказками.",
+          "en": "Correct! “그런데” and “그럴 때는” were hints too.",
+          "zh": "答对了！“그런데”和“그럴 때는”也是提示。",
+          "uz": "Toʻgʻri! «그런데» va «그럴 때는» ham ishora edi.",
+          "tg": "Дуруст! «그런데» ва «그럴 때는» ҳам ишора буданд."
+        },
+        "note": {
+          "ru": "정답 — правильный ответ",
+          "en": "정답 = correct answer",
+          "zh": "정답＝正确答案",
+          "uz": "toʻgʻri javob",
+          "tg": "ҷавоби дуруст"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "접속사를 보면 순서가 보이네요. 하나 더 해 봐요!",
+        "rom": "Jeopsoksareul bomyeon sunseoga boineyo. Hana deo hae bwayo!",
+        "tr": {
+          "ru": "Смотришь на связки — и порядок виден. Давайте ещё одно!",
+          "en": "If you look at the connectors, you can see the order. Let’s do another one!",
+          "zh": "看连接词就能看出顺序了。再来一道吧！",
+          "uz": "Bogʻlovchilarga qarasangiz, tartib koʻrinadi. Yana bittasini qilaylik!",
+          "tg": "Ба пайвандакҳо нигоҳ кунӣ, тартиб намоён мешавад. Боз якто кунем!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "기승전결",
+    "fact": {
+      "ru": "Корейских школьников учат строить текст по схеме 기승전결 (起承轉結): 기 — начало, 승 — развитие, 전 — поворот, 결 — вывод. Связки подсказывают, где какая часть: 그런데 и 하지만 часто открывают «поворот», а 그래서, 결국, 그러므로 — вывод. Даже сюжеты дорам и вебтунов часто строят так же.",
+      "en": "Korean schoolchildren learn to build a text using 기승전결: 기 — opening, 승 — development, 전 — twist, 결 — conclusion. Connectors tell you which part is which: 그런데 and 하지만 often open the “twist”, while 그래서, 결국 and 그러므로 bring the conclusion. Even K-drama and webtoon plots are often built this way.",
+      "zh": "韩国学生学习按 기승전결（起承转合）的结构写文章：기——开头，승——展开，전——转折，결——结论。连接词能提示各部分：그런데 和 하지만 常开启“转折”，그래서、결국、그러므로 引出结论。连韩剧和网漫的情节也常这样安排。",
+      "uz": "Koreya maktablarida matn 기승전결 sxemasi boʻyicha tuziladi: boshlanish, rivoj, burilish, xulosa. 그런데, 하지만 — burilish; 그래서, 결국 — xulosa.",
+      "tg": "Дар мактабҳои Корея матн бо нақшаи 기승전결 сохта мешавад: оғоз, рушд, гардиш, хулоса. 그런데, 하지만 — гардиш; 그래서, 결국 — хулоса."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Напишите 6–8 предложений о своём годе изучения корейского со связками. Шаблоны: 처음에는 … . 그래서 … . 그런데 … . 그래도 … . 결국 … . — 처음에는 한글도 몰랐어요. 그래서 매일 공부했어요. 그런데 문법이 어려웠어요. 그래도 포기하지 않았어요. 결국 {action}-게 됐어요.",
+      "en": "Write 6–8 sentences about your year of learning Korean, using connectors. Patterns: 처음에는 … . 그래서 … . 그런데 … . 그래도 … . 결국 … . — 처음에는 한글도 몰랐어요. 그래서 매일 공부했어요. 그런데 문법이 어려웠어요. 그래도 포기하지 않았어요. 결국 {action}-게 됐어요.",
+      "zh": "用连接词写6—8句话，讲讲你学韩语的这一年。句型：처음에는 … . 그래서 … . 그런데 … . 그래도 … . 결국 … . —— 처음에는 한글도 몰랐어요. 그래서 매일 공부했어요. 그런데 문법이 어려웠어요. 그래도 포기하지 않았어요. 결국 {action}-게 됐어요。",
+      "uz": "Bogʻlovchilar bilan 6–8 gap yozing: 처음에는 …. 그래서 …. 그런데 …. 그래도 …. 결국 {action}-게 됐어요.",
+      "tg": "Бо пайвандакҳо 6–8 ҷумла нависед: 처음에는 …. 그래서 …. 그런데 …. 그래도 …. 결국 {action}-게 됐어요."
+    },
+    "summary": [
+      {
+        "ru": "그리고 — и; 그래서 — поэтому",
+        "en": "그리고 — and; 그래서 — so",
+        "zh": "그리고 —— 而且；그래서 —— 所以",
+        "uz": "그리고, 그래서",
+        "tg": "그리고, 그래서"
+      },
+      {
+        "ru": "하지만 — но; 그런데 — но / кстати",
+        "en": "하지만 — but; 그런데 — but / by the way",
+        "zh": "하지만 —— 但是；그런데 —— 但是／对了",
+        "uz": "하지만, 그런데",
+        "tg": "하지만, 그런데"
+      },
+      {
+        "ru": "그러면 — тогда; 그러니까 — так что (+ просьба)",
+        "en": "그러면 — then; 그러니까 — so (+ request)",
+        "zh": "그러면 —— 那么；그러니까 —— 所以（+请求）",
+        "uz": "그러면, 그러니까",
+        "tg": "그러면, 그러니까"
+      },
+      {
+        "ru": "그래도 — всё равно; со связкой предложение не первое",
+        "en": "그래도 — still; a sentence with a connector isn’t first",
+        "zh": "그래도 —— 即便如此；带连接词的句子不是第一句",
+        "uz": "그래도",
+        "tg": "그래도"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1295 @@
+{
+  "id": "lesson-49",
+  "slug": "lesson-49",
+  "number": 49,
+  "status": "ready",
+  "track": "learn",
+  "hz": "안내문",
+  "title": {
+    "ru": "Урок 49. Читаем объявления и вывески",
+    "en": "Lesson 49. Reading notices and signs",
+    "zh": "第49课 · 看通知和招牌",
+    "uz": "49-dars. Eʼlon va lavhalarni oʻqiymiz",
+    "tg": "Дарси 49. Эълонҳо ва лавҳаҳоро мехонем"
+  },
+  "subtitle": {
+    "ru": "Понимать объявления, вывески и короткие письменные тексты: -ㅂ/습니다, -(으)십시오, -기 바랍니다, письменный стиль -다. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Understand notices, signs and short written texts: -ㅂ/습니다, -(으)십시오, -기 바랍니다, the written -다 style. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "看懂通知、招牌和简短的书面文字：-ㅂ/습니다、-(으)십시오、-기 바랍니다、书面语 -다 体。20个单词、4个语法、课文和对话。",
+    "uz": "Eʼlon va lavhalarni tushunish: -ㅂ/습니다, -(으)십시오, -기 바랍니다, -다 uslubi. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Фаҳмидани эълонҳо: -ㅂ/습니다, -(으)십시오, -기 바랍니다, услуби -다. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 8",
+      "en": "Review of unit 8",
+      "zh": "复习第8单元",
+      "uz": "8-blokni takrorlash",
+      "tg": "Такрори блоки 8"
+    },
+    "gram": {
+      "ru": "Грамматика: -ㅂ/습니다, -(으)십시오 / -지 마십시오, -기 바랍니다, письменный стиль -다",
+      "en": "Grammar: -ㅂ/습니다, -(으)십시오 / -지 마십시오, -기 바랍니다, письменный стиль -다",
+      "zh": "语法：-ㅂ/습니다、-(으)십시오 / -지 마십시오、-기 바랍니다、письменный стиль -다",
+      "uz": "Grammatika: -ㅂ/습니다, -(으)십시오 / -지 마십시오, -기 바랍니다, письменный стиль -다",
+      "tg": "Грамматика: -ㅂ/습니다, -(으)십시오 / -지 마십시오, -기 바랍니다, письменный стиль -다"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 8: мечты, перемены, советы, родной город и пересказ.",
+      "en": "Recall unit 8: dreams, changes, advice, hometowns and reported speech.",
+      "zh": "复习第8单元：梦想、变化、建议、家乡和转述。",
+      "uz": "8-blokni eslang: orzu, oʻzgarish, maslahat, ona shahar, gap yetkazish.",
+      "tg": "Блоки 8-ро ёд кунед: орзу, тағйирот, маслиҳат, зодгоҳ, нақли сухан."
+    },
+    "words": {
+      "ru": "20 слов из объявлений: «часы работы», «выходной», «мероприятие», «приём заявок», «срок», «осторожно», «по мере поступления», «справки», «прокат», «возврат», «ремонт».",
+      "en": "20 words from notices: “opening hours”, “closed”, “event”, “registration”, “deadline”, “caution”, “first come, first served”, “enquiries”, “rental”, “return”, “maintenance”.",
+      "zh": "20个通知里的词：“营业时间”“休息”“活动”“受理”“截止”“注意”“先到先得”“咨询”“租借”“归还”“施工”。",
+      "uz": "Eʼlonlardan 20 soʻz: «ish vaqti», «dam olish», «tadbir», «qabul», «muddat», «ehtiyot boʻling».",
+      "tg": "20 калима аз эълонҳо: «соатҳои корӣ», «рӯзи истироҳат», «чорабинӣ», «қабул», «мӯҳлат», «эҳтиёт шавед»."
+    },
+    "gram": {
+      "ru": "Язык объявлений: «магазин работает с 9 до 21 часа», «не курите», «просим соблюдать тишину», «экзамен проходит в субботу».",
+      "en": "The language of notices: “the shop is open 9 a.m. to 9 p.m.”, “do not smoke”, “please keep quiet”, “the exam is held on Saturday”.",
+      "zh": "通知用语：“营业时间9点到21点”“请勿吸烟”“请保持安静”“考试在周六举行”。",
+      "uz": "Eʼlon tili: «doʻkon 9 dan 21 gacha ishlaydi», «chekmang», «jim boʻlishingizni soʻraymiz».",
+      "tg": "Забони эълон: «мағоза аз 9 то 21 кор мекунад», «тамоку накашед», «хоҳиш мекунем ором бошед»."
+    },
+    "text": {
+      "ru": "Ли Вэй фотографирует объявления в своём районе, чтобы тренироваться к TOPIK. Прочитайте четыре объявления и найдите время, место и цену.",
+      "en": "Li Wei photographs notices in his neighbourhood to practise for TOPIK. Read four notices and find the time, place and price.",
+      "zh": "李伟为了准备TOPIK，在小区里拍通知来练习。读四个通知，找出时间、地点和价格。",
+      "uz": "Li Vey TOPIK uchun mahalladagi eʼlonlarni suratga oladi. Vaqt, joy va narxni toping.",
+      "tg": "Ли Вей барои TOPIK эълонҳои маҳаллаашро акс мегирад. Вақт, ҷой ва нархро ёбед."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Ли Вэй и Минджун идут подавать заявку на TOPIK и читают объявление в центре. Сначала послушайте, потом выберите роль.",
+      "en": "Li Wei and Minjun go to register for TOPIK and read a notice at the test centre. Listen first, then pick a role.",
+      "zh": "李伟和民俊去报名TOPIK，在中心看通知。先听，再选一个角色。",
+      "uz": "Li Vey va Minjun TOPIKga roʻyxatdan oʻtishga boradi va eʼlonni oʻqiydi.",
+      "tg": "Ли Вей ва Минҷун барои сабти ном ба TOPIK мераванд ва эълонро мехонанд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Хорошо бы сдать экзамен.»",
+        "en": "“I hope I pass the exam.”",
+        "zh": "“希望考试能通过。”",
+        "uz": "«Imtihondan oʻtsam yaxshi boʻlardi.»",
+        "tg": "«Кошки аз имтиҳон гузарам.»"
+      },
+      "options": [
+        "시험에 합격하게 좋겠어요.",
+        "시험에 합격하면 좋겠어요.",
+        "시험에 합격하고 좋겠어요."
+      ],
+      "answer": "시험에 합격하면 좋겠어요.",
+      "why": {
+        "ru": "пожелание → -(으)면 좋겠어요",
+        "en": "wish → -(으)면 좋겠어요",
+        "zh": "愿望 → -(으)면 좋겠어요",
+        "uz": "→ 합격하면",
+        "tg": "→ 합격하면"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Стало намного теплее.»",
+        "en": "“It’s got much warmer.”",
+        "zh": "“暖和多了。”",
+        "uz": "«Ancha isib ketdi.»",
+        "tg": "«Хеле гарм шуд.»"
+      },
+      "options": [
+        "훨씬 따뜻해졌어요.",
+        "훨씬 따뜻하게 졌어요.",
+        "훨씬 따뜻하졌어요."
+      ],
+      "answer": "훨씬 따뜻해졌어요.",
+      "why": {
+        "ru": "하다 → 해지다",
+        "en": "하다 → 해지다",
+        "zh": "하다 → 해지다",
+        "uz": "→ 따뜻해졌어요",
+        "tg": "→ 따뜻해졌어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Попробуйте выпить тёплого молока.»",
+        "en": "“Try drinking warm milk.”",
+        "zh": "“试试喝热牛奶。”",
+        "uz": "«Iliq sut ichib koʻring.»",
+        "tg": "«Шири гарм нӯшида бинед.»"
+      },
+      "options": [
+        "따뜻한 우유를 마시 보세요.",
+        "따뜻한 우유를 마셔 봐요세요.",
+        "따뜻한 우유를 마셔 보세요."
+      ],
+      "answer": "따뜻한 우유를 마셔 보세요.",
+      "why": {
+        "ru": "попробуйте → -아/어 보세요",
+        "en": "try → -아/어 보세요",
+        "zh": "试试 → -아/어 보세요",
+        "uz": "→ 마셔 보세요",
+        "tg": "→ 마셔 보세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я довольно рано ложусь.»",
+        "en": "“I tend to go to bed early.”",
+        "zh": "“我算是睡得早的。”",
+        "uz": "«Ertaroq yotaman.»",
+        "tg": "«Нисбатан барвақт хоб меравам.»"
+      },
+      "options": [
+        "저는 일찍 자는 편이에요.",
+        "저는 일찍 잔 편이에요.",
+        "저는 일찍 자는 편해요."
+      ],
+      "answer": "저는 일찍 자는 편이에요.",
+      "why": {
+        "ru": "глагол → -는 편이에요",
+        "en": "verb → -는 편이에요",
+        "zh": "动词 → -는 편이에요",
+        "uz": "→ 자는 편이에요",
+        "tg": "→ 자는 편이에요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Говорят, завтра будет дождь.»",
+        "en": "“They say it’ll rain tomorrow.”",
+        "zh": "“听说明天下雨。”",
+        "uz": "«Ertaga yomgʻir yogʻar ekan.»",
+        "tg": "«Мегӯянд, фардо борон меборад.»"
+      },
+      "options": [
+        "내일 비가 온대요.",
+        "내일 비가 온래요.",
+        "내일 비가 오대요."
+      ],
+      "answer": "내일 비가 온대요.",
+      "why": {
+        "ru": "глагол, гласная → -ㄴ대요",
+        "en": "verb, vowel → -ㄴ대요",
+        "zh": "动词，元音 → -ㄴ대요",
+        "uz": "→ 온대요",
+        "tg": "→ 온대요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "안내문",
+      "rom": "annaemun",
+      "meaning": {
+        "ru": "объявление, памятка",
+        "en": "notice, information sheet",
+        "zh": "通知，告示",
+        "uz": "eʼlon",
+        "tg": "эълон"
+      },
+      "note": {
+        "ru": "안내 — информация, справка",
+        "en": "안내 = information",
+        "zh": "안내＝介绍，指南",
+        "uz": "maʼlumot",
+        "tg": "маълумот"
+      }
+    },
+    {
+      "ko": "영업시간",
+      "rom": "yeongeopsigan",
+      "meaning": {
+        "ru": "часы работы",
+        "en": "opening hours",
+        "zh": "营业时间",
+        "uz": "ish vaqti",
+        "tg": "соатҳои корӣ"
+      }
+    },
+    {
+      "ko": "휴무",
+      "rom": "hyumu",
+      "meaning": {
+        "ru": "выходной (у магазина)",
+        "en": "closed (day off)",
+        "zh": "休息，停业",
+        "uz": "dam olish kuni",
+        "tg": "рӯзи истироҳат"
+      },
+      "note": {
+        "ru": "매주 월요일 휴무 — выходной каждый понедельник",
+        "en": "매주 월요일 휴무 = closed every Monday",
+        "zh": "매주 월요일 휴무＝每周一休息",
+        "uz": "har dushanba dam",
+        "tg": "ҳар душанбе истироҳат"
+      }
+    },
+    {
+      "ko": "휴관",
+      "rom": "hyugwan",
+      "meaning": {
+        "ru": "выходной (музея, библиотеки)",
+        "en": "closed (museum, library)",
+        "zh": "闭馆",
+        "uz": "yopiq kun",
+        "tg": "рӯзи баста"
+      }
+    },
+    {
+      "ko": "행사",
+      "rom": "haengsa",
+      "meaning": {
+        "ru": "мероприятие",
+        "en": "event",
+        "zh": "活动",
+        "uz": "tadbir",
+        "tg": "чорабинӣ"
+      }
+    },
+    {
+      "ko": "접수",
+      "rom": "jeopsu",
+      "meaning": {
+        "ru": "приём (заявок), регистрация",
+        "en": "registration, reception",
+        "zh": "受理，报名",
+        "uz": "qabul",
+        "tg": "қабул"
+      },
+      "note": {
+        "ru": "접수하다 — подавать заявку, принимать",
+        "en": "접수하다 = to register, accept",
+        "zh": "접수하다＝报名，受理",
+        "uz": "qabul qilmoq",
+        "tg": "қабул кардан"
+      }
+    },
+    {
+      "ko": "마감",
+      "rom": "magam",
+      "meaning": {
+        "ru": "окончание приёма, крайний срок",
+        "en": "deadline, closing",
+        "zh": "截止",
+        "uz": "muddat tugashi",
+        "tg": "мӯҳлати охир"
+      }
+    },
+    {
+      "ko": "참가",
+      "rom": "chamga",
+      "meaning": {
+        "ru": "участие",
+        "en": "participation",
+        "zh": "参加",
+        "uz": "ishtirok",
+        "tg": "иштирок"
+      },
+      "note": {
+        "ru": "참가비 — плата за участие",
+        "en": "참가비 = entry fee",
+        "zh": "참가비＝参加费",
+        "uz": "ishtirok haqi",
+        "tg": "пардохти иштирок"
+      }
+    },
+    {
+      "ko": "유료",
+      "rom": "yuryo",
+      "meaning": {
+        "ru": "платный",
+        "en": "paid, with a fee",
+        "zh": "收费",
+        "uz": "pullik",
+        "tg": "пулакӣ"
+      },
+      "note": {
+        "ru": "무료 — бесплатный",
+        "en": "무료 = free",
+        "zh": "무료＝免费",
+        "uz": "bepul",
+        "tg": "ройгон"
+      }
+    },
+    {
+      "ko": "선착순",
+      "rom": "seonchaksun",
+      "meaning": {
+        "ru": "по мере поступления, кто первый",
+        "en": "first come, first served",
+        "zh": "先到先得",
+        "uz": "birinchi kelganga",
+        "tg": "навбати аввал"
+      }
+    },
+    {
+      "ko": "문의",
+      "rom": "munui",
+      "meaning": {
+        "ru": "вопросы, справки",
+        "en": "enquiries",
+        "zh": "咨询",
+        "uz": "murojaat",
+        "tg": "пурсиш"
+      },
+      "note": {
+        "ru": "문의: 02-123-4567 — справки по телефону",
+        "en": "문의: 02-123-4567 = enquiries: 02-123-4567",
+        "zh": "문의：02-123-4567＝咨询电话",
+        "uz": "murojaat uchun",
+        "tg": "барои пурсиш"
+      }
+    },
+    {
+      "ko": "공지",
+      "rom": "gongji",
+      "meaning": {
+        "ru": "официальное объявление",
+        "en": "announcement",
+        "zh": "公告",
+        "uz": "rasmiy eʼlon",
+        "tg": "эълони расмӣ"
+      }
+    },
+    {
+      "ko": "주의",
+      "rom": "juui",
+      "meaning": {
+        "ru": "внимание, осторожно",
+        "en": "caution",
+        "zh": "注意",
+        "uz": "ehtiyot",
+        "tg": "эҳтиёт"
+      },
+      "note": {
+        "ru": "주의하세요 — будьте осторожны",
+        "en": "주의하세요 = be careful",
+        "zh": "주의하세요＝请注意",
+        "uz": "ehtiyot boʻling",
+        "tg": "эҳтиёт шавед"
+      }
+    },
+    {
+      "ko": "협조",
+      "rom": "hyeopjo",
+      "meaning": {
+        "ru": "содействие, сотрудничество",
+        "en": "cooperation",
+        "zh": "协助，配合",
+        "uz": "hamkorlik",
+        "tg": "ҳамкорӣ"
+      },
+      "note": {
+        "ru": "협조 부탁드립니다 — просим отнестись с пониманием",
+        "en": "협조 부탁드립니다 = we ask for your cooperation",
+        "zh": "협조 부탁드립니다＝请予以配合",
+        "uz": "hamkorlik soʻraymiz",
+        "tg": "хоҳиши ҳамкорӣ"
+      }
+    },
+    {
+      "ko": "대여",
+      "rom": "daeyeo",
+      "meaning": {
+        "ru": "прокат, выдача на время",
+        "en": "rental, lending",
+        "zh": "租借",
+        "uz": "ijara",
+        "tg": "иҷора"
+      },
+      "note": {
+        "ru": "자전거 대여 — прокат велосипедов",
+        "en": "자전거 대여 = bike rental",
+        "zh": "자전거 대여＝自行车租借",
+        "uz": "velosiped ijarasi",
+        "tg": "иҷораи велосипед"
+      }
+    },
+    {
+      "ko": "반납",
+      "rom": "bannap",
+      "meaning": {
+        "ru": "возврат (взятого)",
+        "en": "return (of something borrowed)",
+        "zh": "归还",
+        "uz": "qaytarish",
+        "tg": "баргардондан"
+      }
+    },
+    {
+      "ko": "흡연",
+      "rom": "heubyeon",
+      "meaning": {
+        "ru": "курение",
+        "en": "smoking",
+        "zh": "吸烟",
+        "uz": "chekish",
+        "tg": "тамокукашӣ"
+      },
+      "note": {
+        "ru": "금연 — не курить",
+        "en": "금연 = no smoking",
+        "zh": "금연＝禁烟",
+        "uz": "chekilmaydi",
+        "tg": "тамоку накашед"
+      }
+    },
+    {
+      "ko": "주차",
+      "rom": "jucha",
+      "meaning": {
+        "ru": "парковка",
+        "en": "parking",
+        "zh": "停车",
+        "uz": "avtoturargoh",
+        "tg": "таваққуфгоҳ"
+      },
+      "note": {
+        "ru": "주차장 — стоянка",
+        "en": "주차장 = car park",
+        "zh": "주차장＝停车场",
+        "uz": "avtoturargoh",
+        "tg": "таваққуфгоҳ"
+      }
+    },
+    {
+      "ko": "점검",
+      "rom": "jeomgeom",
+      "meaning": {
+        "ru": "проверка, техобслуживание",
+        "en": "inspection, maintenance",
+        "zh": "检修",
+        "uz": "tekshiruv",
+        "tg": "санҷиш"
+      }
+    },
+    {
+      "ko": "공사",
+      "rom": "gongsa",
+      "meaning": {
+        "ru": "строительные работы, ремонт",
+        "en": "construction work",
+        "zh": "施工",
+        "uz": "qurilish ishlari",
+        "tg": "корҳои сохтмон"
+      },
+      "note": {
+        "ru": "공사 중 — идут работы",
+        "en": "공사 중 = under construction",
+        "zh": "공사 중＝施工中",
+        "uz": "qurilish davom etmoqda",
+        "tg": "дар таъмир"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -ㅂ/습니다 — официальный стиль",
+          "en": "1. -ㅂ/습니다 — the formal style",
+          "zh": "1. -ㅂ/습니다 —— 正式体",
+          "uz": "1. -ㅂ/습니다 — rasmiy uslub",
+          "tg": "1. -ㅂ/습니다 — услуби расмӣ"
+        },
+        "body": {
+          "ru": "В объявлениях, новостях и на экзамене главный стиль — официальный. После гласной -ㅂ니다, после согласной -습니다: 영업합니다 — работаем; 문을 닫습니다 — закрываемся. Вопрос — -ㅂ/습니까?: 참가하시겠습니까? Прошлое — -았/었습니다: 끝났습니다. Это тот же смысл, что -아/어요, только строже.",
+          "en": "In notices, the news and the exam, the main style is the formal one. After a vowel -ㅂ니다, after a consonant -습니다: 영업합니다 = we are open; 문을 닫습니다 = we are closing. Question: -ㅂ/습니까?: 참가하시겠습니까? Past: -았/었습니다: 끝났습니다. Same meaning as -아/어요, just more formal.",
+          "zh": "通知、新闻和考试里主要用正式体。元音后 -ㅂ니다，辅音后 -습니다：영업합니다＝营业；문을 닫습니다＝关门。疑问 -ㅂ/습니까?：참가하시겠습니까? 过去 -았/었습니다：끝났습니다。意思和 -아/어요 一样，只是更正式。",
+          "uz": "Unli -ㅂ니다, undosh -습니다: 영업합니다, 닫습니다. Savol: -ㅂ/습니까?",
+          "tg": "Садонок -ㅂ니다, ҳамсадо -습니다: 영업합니다, 닫습니다. Савол: -ㅂ/습니까?"
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)십시오 / -지 마십시오 — прошу / не делайте",
+          "en": "2. -(으)십시오 / -지 마십시오 — please do / do not",
+          "zh": "2. -(으)십시오／-지 마십시오 —— 请／请勿",
+          "uz": "2. -(으)십시오 / -지 마십시오 — …ing / …mang",
+          "tg": "2. -(으)십시오 / -지 마십시오 — … кунед / накунед"
+        },
+        "body": {
+          "ru": "Официальная просьба — -(으)십시오, самая вежливая форма -(으)세요: 줄을 서 주십시오 — пожалуйста, встаньте в очередь; 신분증을 가져오십시오 — возьмите удостоверение. Запрет — -지 마십시오: 여기에서 사진을 찍지 마십시오 — здесь не фотографируйте. На табличках часто без глагола: 금연, 출입 금지 — вход запрещён, 주차 금지.",
+          "en": "A formal request is -(으)십시오, the most polite form of -(으)세요: 줄을 서 주십시오 = please queue; 신분증을 가져오십시오 = bring your ID. A ban: -지 마십시오: 여기에서 사진을 찍지 마십시오 = do not take photos here. Signs often drop the verb: 금연, 출입 금지 = no entry, 주차 금지.",
+          "zh": "正式请求用 -(으)십시오，是 -(으)세요 最客气的形式：줄을 서 주십시오＝请排队；신분증을 가져오십시오＝请带身份证。禁止用 -지 마십시오：여기에서 사진을 찍지 마십시오＝请勿在此拍照。告示牌上常省略动词：금연、출입 금지＝禁止入内、주차 금지。",
+          "uz": "Iltimos: -(으)십시오 (가져오십시오). Taqiq: -지 마십시오. Lavhalarda: 금연, 출입 금지.",
+          "tg": "Хоҳиш: -(으)십시오 (가져오십시오). Манъ: -지 마십시오. Дар лавҳаҳо: 금연, 출입 금지."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -기 바랍니다 — просим, желаем",
+          "en": "3. -기 바랍니다 — we ask that, please",
+          "zh": "3. -기 바랍니다 —— 希望，请",
+          "uz": "3. -기 바랍니다 — soʻraymiz",
+          "tg": "3. -기 바랍니다 — хоҳиш мекунем"
+        },
+        "body": {
+          "ru": "Ещё один вежливый «приказ» объявлений — -기 바랍니다, буквально «надеемся, что вы…»: 조용히 해 주시기 바랍니다 — просим соблюдать тишину; 미리 신청하시기 바랍니다 — просим записаться заранее. Рядом часто стоит 협조 부탁드립니다 — «просим отнестись с пониманием». В письмах та же форма — пожелание (урок 51): 행복하시기 바랍니다.",
+          "en": "Another polite notice “order” is -기 바랍니다, literally “we hope that you…”: 조용히 해 주시기 바랍니다 = please keep quiet; 미리 신청하시기 바랍니다 = please register in advance. It often comes with 협조 부탁드립니다, “we ask for your cooperation”. In letters, the same form is a wish (lesson 51): 행복하시기 바랍니다.",
+          "zh": "通知里另一种客气的“命令”是 -기 바랍니다，字面意思“希望您……”：조용히 해 주시기 바랍니다＝请保持安静；미리 신청하시기 바랍니다＝请提前报名。旁边常写 협조 부탁드립니다“请予以配合”。在信里同样的形式是祝愿（第51课）：행복하시기 바랍니다。",
+          "uz": "-기 바랍니다 — soʻraymiz: 조용히 해 주시기 바랍니다.",
+          "tg": "-기 바랍니다 — хоҳиш мекунем: 조용히 해 주시기 바랍니다."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. Письменный стиль -다",
+          "en": "4. The written -다 style",
+          "zh": "4. 书面语 -다 体",
+          "uz": "4. Yozma -다 uslubi",
+          "tg": "4. Услуби хаттии -다"
+        },
+        "body": {
+          "ru": "Дневники, статьи, сочинения и тексты TOPIK написаны в стиле -다 — это «словарная» форма без вежливости. Глагол: -ㄴ다 / -는다 (간다, 먹는다); прилагательное: -다 (좋다, 바쁘다); существительное: -(이)다 (학생이다); прошлое: -았/었다 (갔다); будущее: -(으)ㄹ 것이다. Те же окончания, что в -대요 (урок 47): 간대요 ← 간다고 해요. Говорить так со взрослыми нельзя — это стиль для текстов.",
+          "en": "Diaries, articles, essays and TOPIK texts are written in the -다 style, the plain “dictionary” form with no politeness. Verb: -ㄴ다 / -는다 (간다, 먹는다); adjective: -다 (좋다, 바쁘다); noun: -(이)다 (학생이다); past: -았/었다 (갔다); future: -(으)ㄹ 것이다. The endings are the same as in -대요 (lesson 47): 간대요 ← 간다고 해요. Don’t speak like this to adults — it’s for writing.",
+          "zh": "日记、文章、作文和TOPIK的阅读文都用 -다 体，即不带敬语的“原形”书面语。动词：-ㄴ다／-는다（간다、먹는다）；形容词：-다（좋다、바쁘다）；名词：-(이)다（학생이다）；过去：-았/었다（갔다）；将来：-(으)ㄹ 것이다。词尾和 -대요（第47课）一样：간대요 ← 간다고 해요。对长辈不能这样说话——这是书面语。",
+          "uz": "Feʼl -ㄴ다/-는다, sifat -다, ot -(이)다, oʻtgan -았/었다. Faqat yozuvda.",
+          "tg": "Феъл -ㄴ다/-는다, сифат -다, исм -(이)다, гузашта -았/었다. Танҳо дар навишт."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V/A-ㅂ니다",
+          "examples": "영업합니다 · 갑니다",
+          "label": {
+            "ru": "после гласной",
+            "en": "after a vowel",
+            "zh": "元音后",
+            "uz": "unli",
+            "tg": "садонок"
+          }
+        },
+        {
+          "form": "V/A-습니다",
+          "examples": "닫습니다 · 있습니다",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undosh",
+            "tg": "ҳамсадо"
+          }
+        },
+        {
+          "form": "-ㅂ/습니까? · -았/었습니다",
+          "examples": "참가하시겠습니까? · 끝났습니다",
+          "label": {
+            "ru": "вопрос / прошлое",
+            "en": "question / past",
+            "zh": "疑问／过去",
+            "uz": "savol / oʻtgan",
+            "tg": "савол / гузашта"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-(으)십시오",
+          "examples": "가져오십시오 · 앉으십시오",
+          "label": {
+            "ru": "просьба",
+            "en": "request",
+            "zh": "请",
+            "uz": "iltimos",
+            "tg": "хоҳиш"
+          }
+        },
+        {
+          "form": "V-지 마십시오 · N 금지",
+          "examples": "찍지 마십시오 · 주차 금지",
+          "label": {
+            "ru": "запрет",
+            "en": "ban",
+            "zh": "请勿",
+            "uz": "taqiq",
+            "tg": "манъ"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-(으)시기 바랍니다",
+          "examples": "신청하시기 바랍니다",
+          "label": {
+            "ru": "просим",
+            "en": "please, we ask",
+            "zh": "请",
+            "uz": "soʻraymiz",
+            "tg": "хоҳиш мекунем"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-ㄴ다 / -는다",
+          "examples": "간다 · 먹는다",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "A-다 · N(이)다",
+          "examples": "바쁘다 · 학생이다",
+          "label": {
+            "ru": "прилагательное / существительное",
+            "en": "adjective / noun",
+            "zh": "形容词／名词",
+            "uz": "sifat / ot",
+            "tg": "сифат / исм"
+          }
+        },
+        {
+          "form": "-았/었다 · -(으)ㄹ 것이다",
+          "examples": "갔다 · 갈 것이다",
+          "label": {
+            "ru": "прошлое / будущее",
+            "en": "past / future",
+            "zh": "过去／将来",
+            "uz": "oʻtgan / kelajak",
+            "tg": "гузашта / оянда"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "저희 가게는 오전 10시부터 오후 9시까지 영업합니다.",
+        "rom": "Jeohui gageneun ojeon 10sibuteo ohu 9sikkaji yeongeophamnida.",
+        "tr": {
+          "ru": "Наш магазин работает с 10 утра до 9 вечера.",
+          "en": "Our shop is open from 10 a.m. to 9 p.m.",
+          "zh": "本店营业时间为上午10点到晚上9点。",
+          "uz": "Doʻkonimiz ertalab 10 dan kechqurun 9 gacha ishlaydi.",
+          "tg": "Мағозаи мо аз соати 10 то 21 кор мекунад."
+        },
+        "note": {
+          "ru": "저희 — мы (скромно)",
+          "en": "저희 = we (humble)",
+          "zh": "저희＝我们（谦称）",
+          "uz": "biz (kamtarona)",
+          "tg": "мо (фурӯтанона)"
+        }
+      },
+      {
+        "ko": "도서관 안에서는 음식을 드시지 마십시오.",
+        "rom": "Doseogwan aneseoneun eumsigeul deusiji masipsio.",
+        "tr": {
+          "ru": "В библиотеке не ешьте, пожалуйста.",
+          "en": "Please do not eat inside the library.",
+          "zh": "请勿在图书馆内饮食。",
+          "uz": "Kutubxonada ovqatlanmang.",
+          "tg": "Дар китобхона хӯрок нахӯред."
+        }
+      },
+      {
+        "ko": "엘리베이터 점검 중입니다. 계단을 이용해 주십시오.",
+        "rom": "Ellibeiteo jeomgeom jungimnida. Gyedaneul iyonghae jusipsio.",
+        "tr": {
+          "ru": "Идёт техобслуживание лифта. Пожалуйста, пользуйтесь лестницей.",
+          "en": "The lift is under maintenance. Please use the stairs.",
+          "zh": "电梯检修中，请走楼梯。",
+          "uz": "Lift tekshirilmoqda. Zinadan foydalaning.",
+          "tg": "Лифт дар санҷиш аст. Аз зина истифода баред."
+        },
+        "note": {
+          "ru": "계단 — лестница",
+          "en": "계단 = stairs",
+          "zh": "계단＝楼梯",
+          "uz": "zina",
+          "tg": "зина"
+        }
+      },
+      {
+        "ko": "참가를 원하시는 분은 이번 주 금요일까지 신청하시기 바랍니다.",
+        "rom": "Chamgareul wonhasineun buneun ibeon ju geumyoilkkaji sincheonghasigi baramnida.",
+        "tr": {
+          "ru": "Желающих участвовать просим записаться до пятницы этой недели.",
+          "en": "Anyone who wishes to take part, please sign up by this Friday.",
+          "zh": "希望参加的人请于本周五前报名。",
+          "uz": "Ishtirok etmoqchi boʻlganlar shu juma kunigacha roʻyxatdan oʻtsin.",
+          "tg": "Хоҳишмандони иштирок то ҷумъаи ҳамин ҳафта сабти ном кунанд."
+        },
+        "note": {
+          "ru": "분 — человек (вежливо)",
+          "en": "분 = person (polite)",
+          "zh": "분＝位",
+          "uz": "kishi (hurmat)",
+          "tg": "кас (эҳтиромӣ)"
+        }
+      },
+      {
+        "ko": "오늘은 날씨가 맑다. 나는 친구와 공원에 갔다.",
+        "rom": "Oneureun nalssiga makda. Naneun chinguwa gongwone gatda.",
+        "tr": {
+          "ru": "Сегодня ясно. Я ходил с другом в парк.",
+          "en": "Today is sunny. I went to the park with a friend.",
+          "zh": "今天天气晴朗。我和朋友去了公园。",
+          "uz": "Bugun havo ochiq. Doʻstim bilan bogʻga bordim.",
+          "tg": "Имрӯз ҳаво соф. Ман бо дӯстам ба боғ рафтам."
+        },
+        "note": {
+          "ru": "-다 стиль, 나 вместо 저",
+          "en": "-다 style, 나 instead of 저",
+          "zh": "-다 体，用 나 不用 저",
+          "uz": "-다 uslubi, 나",
+          "tg": "услуби -다, 나"
+        }
+      },
+      {
+        "ko": "공사 중이니까 이 길로 다니지 마십시오.",
+        "rom": "Gongsa junginikka i gillo daniji masipsio.",
+        "tr": {
+          "ru": "Идут работы, поэтому не ходите по этой дороге.",
+          "en": "Construction is under way, so please do not use this path.",
+          "zh": "正在施工，请勿走这条路。",
+          "uz": "Qurilish ketyapti, bu yoʻldan yurmang.",
+          "tg": "Корҳои сохтмон мераванд, аз ин роҳ нагардед."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "이 식당은 매주 월요일에 쉽__.",
+        "options": [
+          "니다",
+          "습니다"
+        ],
+        "answer": "니다",
+        "why": {
+          "ru": "после гласной → -ㅂ니다",
+          "en": "after a vowel → -ㅂ니다",
+          "zh": "元音后 → -ㅂ니다",
+          "uz": "→ 쉽니다",
+          "tg": "→ 쉽니다"
+        }
+      },
+      {
+        "question": "박물관은 오후 6시에 문을 닫__.",
+        "options": [
+          "ㅂ니다",
+          "습니다"
+        ],
+        "answer": "습니다",
+        "why": {
+          "ru": "после согласной → -습니다",
+          "en": "after a consonant → -습니다",
+          "zh": "辅音后 → -습니다",
+          "uz": "→ 닫습니다",
+          "tg": "→ 닫습니다"
+        }
+      },
+      {
+        "question": "시험 날에는 신분증을 꼭 가져오__.",
+        "options": [
+          "십시오",
+          "으십시오"
+        ],
+        "answer": "십시오",
+        "why": {
+          "ru": "после гласной → -십시오",
+          "en": "after a vowel → -십시오",
+          "zh": "元音后 → -십시오",
+          "uz": "→ 가져오십시오",
+          "tg": "→ 가져오십시오"
+        }
+      },
+      {
+        "question": "공연 중에는 사진을 찍지 __.",
+        "options": [
+          "않으십시오",
+          "마십시오"
+        ],
+        "answer": "마십시오",
+        "why": {
+          "ru": "запрет → -지 마십시오",
+          "en": "ban → -지 마십시오",
+          "zh": "禁止 → -지 마십시오",
+          "uz": "→ 마십시오",
+          "tg": "→ 마십시오"
+        }
+      },
+      {
+        "question": "늦지 않게 미리 와 주시기 __.",
+        "options": [
+          "바랍니다",
+          "바라요니다"
+        ],
+        "answer": "바랍니다",
+        "why": {
+          "ru": "просим → -기 바랍니다",
+          "en": "please → -기 바랍니다",
+          "zh": "请 → -기 바랍니다",
+          "uz": "→ 바랍니다",
+          "tg": "→ 바랍니다"
+        }
+      },
+      {
+        "question": "신청은 선착순으로 받으니까 빨리 접수하시__ 바랍니다.",
+        "options": [
+          "게",
+          "기"
+        ],
+        "answer": "기",
+        "why": {
+          "ru": "просим → -기 바랍니다",
+          "en": "please → -기 바랍니다",
+          "zh": "请 → -기 바랍니다",
+          "uz": "→ 접수하시기",
+          "tg": "→ 접수하시기"
+        }
+      },
+      {
+        "question": "나는 매일 아침 신문을 __.",
+        "options": [
+          "읽다",
+          "읽는다"
+        ],
+        "answer": "읽는다",
+        "why": {
+          "ru": "стиль -다, глагол → -는다",
+          "en": "-다 style, verb → -는다",
+          "zh": "-다 体，动词 → -는다",
+          "uz": "→ 읽는다",
+          "tg": "→ 읽는다"
+        }
+      },
+      {
+        "question": "어제는 정말 __.",
+        "options": [
+          "바빴다",
+          "바빴는다"
+        ],
+        "answer": "바빴다",
+        "why": {
+          "ru": "прошлое → -았/었다",
+          "en": "past → -았/었다",
+          "zh": "过去 → -았/었다",
+          "uz": "→ 바빴다",
+          "tg": "→ 바빴다"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "[도서관 안내] 매주 월요일은 휴관입니다. 화요일부터 일요일까지 오전 9시부터 오후 10시까지 이용하실 수 있습니다.",
+      "rom": "[doseogwan annae] maeju woryoireun hyugwanimnida. Hwayoilbuteo iryoilkkaji ojeon 9sibuteo ohu 10sikkaji iyonghasil su itseumnida.",
+      "tr": {
+        "ru": "[Библиотека] Каждый понедельник — выходной. Со вторника по воскресенье можно приходить с 9 утра до 10 вечера.",
+        "en": "[Library notice] Closed every Monday. Open Tuesday to Sunday, 9 a.m. to 10 p.m.",
+        "zh": "【图书馆通知】每周一闭馆。周二到周日上午9点至晚上10点开放。",
+        "uz": "[Kutubxona] Har dushanba yopiq. Seshanbadan yakshanbagacha 9:00–22:00.",
+        "tg": "[Китобхона] Ҳар душанбе баста. Аз сешанбе то якшанбе 9:00–22:00."
+      }
+    },
+    {
+      "ko": "책은 한 사람이 5권까지 대여할 수 있습니다. 2주 안에 반납해 주십시오.",
+      "rom": "Chaegeun han sarami 5gwonkkaji daeyeohal su itseumnida. 2ju ane bannaphae jusipsio.",
+      "tr": {
+        "ru": "Один человек может взять до 5 книг. Пожалуйста, верните их в течение 2 недель.",
+        "en": "Each person may borrow up to 5 books. Please return them within 2 weeks.",
+        "zh": "每人最多可借5本书。请在两周内归还。",
+        "uz": "Bir kishi 5 tagacha kitob oladi. 2 hafta ichida qaytaring.",
+        "tg": "Ҳар кас то 5 китоб гирифта метавонад. Дар 2 ҳафта баргардонед."
+      },
+      "note": {
+        "ru": "권 — счётное слово для книг",
+        "en": "권 = counter for books",
+        "zh": "권＝本",
+        "uz": "kitob hisobi",
+        "tg": "шумораи китоб"
+      }
+    },
+    {
+      "ko": "[행사 안내] 5월 18일 토요일에 한강 공원에서 외국인 한국어 말하기 대회가 열립니다.",
+      "rom": "[haengsa annae] 5wol 18il toyoire hangang gongwoneseo oegugin Hangukeo malhagi daehoega yeollimnida.",
+      "tr": {
+        "ru": "[Мероприятие] В субботу, 18 мая, в парке на Ханган пройдёт конкурс корейской речи для иностранцев.",
+        "en": "[Event] On Saturday 18 May, a Korean speech contest for foreigners will be held in Han River Park.",
+        "zh": "【活动通知】5月18日（周六）在汉江公园举行外国人韩语演讲比赛。",
+        "uz": "[Tadbir] 18-may shanba kuni Xangang bogʻida chet elliklar uchun koreys tili nutq tanlovi boʻladi.",
+        "tg": "[Чорабинӣ] 18 май, шанбе, дар боғи Ханган озмуни нутқи кореягӣ барои хориҷиён мегузарад."
+      },
+      "note": {
+        "ru": "열리다 — проводиться, открываться",
+        "en": "열리다 = to be held",
+        "zh": "열리다＝举行",
+        "uz": "oʻtkazilmoq",
+        "tg": "гузаронида шудан"
+      }
+    },
+    {
+      "ko": "참가비는 무료이고 선착순 30명입니다. 신청은 5월 10일에 마감합니다. 문의: 02-123-4567",
+      "rom": "Chamgabineun muryoigo seonchaksun 30myeongimnida. Sincheongeun 5wol 10ire magamhamnida. Munui: 02-123-4567",
+      "tr": {
+        "ru": "Участие бесплатное, 30 мест — кто первый. Приём заявок заканчивается 10 мая. Справки: 02-123-4567.",
+        "en": "Entry is free, 30 places, first come first served. Registration closes on 10 May. Enquiries: 02-123-4567.",
+        "zh": "免费参加，先到先得，限30名。报名5月10日截止。咨询：02-123-4567",
+        "uz": "Ishtirok bepul, 30 kishi, birinchi kelganga. Roʻyxat 10-mayda tugaydi.",
+        "tg": "Иштирок ройгон, 30 нафар, навбати аввал. Қабул 10 май тамом мешавад."
+      }
+    },
+    {
+      "ko": "[아파트 공지] 내일 오전 10시부터 12시까지 엘리베이터 점검이 있습니다. 주민 여러분의 협조 부탁드립니다.",
+      "rom": "[apateu gongji] naeil ojeon 10sibuteo 12sikkaji ellibeiteo jeomgeomi itseumnida. Jumin yeoreobunui hyeopjo butakdeurimnida.",
+      "tr": {
+        "ru": "[Объявление в доме] Завтра с 10 до 12 часов — техобслуживание лифта. Просим жильцов отнестись с пониманием.",
+        "en": "[Apartment notice] Tomorrow from 10 a.m. to 12 noon the lift will be under maintenance. We ask residents for their cooperation.",
+        "zh": "【小区公告】明天上午10点到12点电梯检修。请各位居民配合。",
+        "uz": "[Uy eʼloni] Ertaga 10 dan 12 gacha lift tekshiriladi. Hamkorlik soʻraymiz.",
+        "tg": "[Эълони бино] Фардо аз 10 то 12 лифт санҷида мешавад. Хоҳиши ҳамкорӣ."
+      },
+      "note": {
+        "ru": "주민 — жители",
+        "en": "주민 = residents",
+        "zh": "주민＝居民",
+        "uz": "aholi",
+        "tg": "сокинон"
+      }
+    },
+    {
+      "ko": "[카페 안내] 오픈 기념 행사! 이번 주에 모든 음료를 20% 할인합니다. 주차는 2시간까지 무료입니다.",
+      "rom": "[kape annae] opeun ginyeom haengsa! Ibeon jue modeun eumryoreul 20% harinhamnida. Juchaneun 2sigankkaji muryoimnida.",
+      "tr": {
+        "ru": "[Кафе] Акция в честь открытия! На этой неделе все напитки со скидкой 20%. Парковка до 2 часов — бесплатно.",
+        "en": "[Café] Opening event! 20% off all drinks this week. Parking is free for up to 2 hours.",
+        "zh": "【咖啡厅通知】开业活动！本周所有饮品打八折。停车2小时内免费。",
+        "uz": "[Kafe] Ochilish aksiyasi! Bu hafta barcha ichimliklarga 20% chegirma. 2 soatgacha bepul toʻxtash.",
+        "tg": "[Қаҳвахона] Аксияи кушодашавӣ! Ин ҳафта ҳамаи нӯшокиҳо 20% арзон. То 2 соат таваққуф ройгон."
+      },
+      "note": {
+        "ru": "기념 — в честь",
+        "en": "기념 = to celebrate, in honour of",
+        "zh": "기념＝纪念",
+        "uz": "sharafiga",
+        "tg": "ба ифтихори"
+      }
+    },
+    {
+      "ko": "나는 이 안내문들을 매일 읽는다. 처음에는 어려웠지만 지금은 거의 다 이해한다.",
+      "rom": "Naneun i annaemundeureul maeil ingneunda. Cheoeumeneun eoryeowotjiman jigeumeun geoui da ihaehanda.",
+      "tr": {
+        "ru": "Я читаю эти объявления каждый день. Сначала было трудно, а теперь понимаю почти всё.",
+        "en": "I read these notices every day. At first they were hard, but now I understand almost everything.",
+        "zh": "我每天读这些通知。一开始很难，现在差不多都能看懂了。",
+        "uz": "Bu eʼlonlarni har kuni oʻqiyman. Avval qiyin edi, endi deyarli hammasini tushunaman.",
+        "tg": "Ман ин эълонҳоро ҳар рӯз мехонам. Аввал душвор буд, ҳоло қариб ҳамаашро мефаҳмам."
+      },
+      "note": {
+        "ru": "заметка Ли Вэя в стиле -다",
+        "en": "Li Wei’s note in the -다 style",
+        "zh": "李伟用 -다 体写的笔记",
+        "uz": "-다 uslubidagi yozuv",
+        "tg": "ёддошт бо услуби -다"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 여기 TOPIK 접수 안내문이 있어요. 같이 읽어 봐요.",
+        "rom": "Minjun ssi, yeogi TOPIK jeopsu annaemuni isseoyo. Gachi ilgeo bwayo.",
+        "tr": {
+          "ru": "Минджун, вот объявление о приёме заявок на TOPIK. Давайте прочитаем вместе.",
+          "en": "Minjun, here’s the TOPIK registration notice. Let’s read it together.",
+          "zh": "民俊，这儿有TOPIK报名通知。一起看看吧。",
+          "uz": "Minjun, mana TOPIK roʻyxati eʼloni. Birga oʻqiylik.",
+          "tg": "Минҷун, ин ҷо эълони қабули TOPIK. Якҷоя хонем."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. \"접수 기간: 3월 4일부터 3월 8일까지.\" 이번 주 금요일에 마감하네요.",
+        "rom": "Joayo. \"jeopsu gigan: 3wol 4ilbuteo 3wol 8ilkkaji.\" ibeon ju geumyoire magamhaneyo.",
+        "tr": {
+          "ru": "Давайте. «Срок подачи: с 4 по 8 марта». Значит, заканчивается в эту пятницу.",
+          "en": "OK. “Registration period: 4 to 8 March.” So it closes this Friday.",
+          "zh": "好。“报名时间：3月4日至3月8日。”这周五就截止了。",
+          "uz": "Mayli. «Qabul: 4–8-mart». Bu juma tugar ekan.",
+          "tg": "Хуб. «Мӯҳлати қабул: 4–8 март». Ҳамин ҷумъа тамом мешавад."
+        },
+        "note": {
+          "ru": "기간 — период",
+          "en": "기간 = period",
+          "zh": "기간＝期间",
+          "uz": "muddat",
+          "tg": "давра"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "다행이에요. 그다음은 \"인터넷으로 신청하시기 바랍니다.\" 방문 접수는 안 돼요?",
+        "rom": "Dahaengieyo. Geudaeumeun \"inteoneseuro sincheonghasigi baramnida.\" bangmun jeopsuneun an dwaeyo?",
+        "tr": {
+          "ru": "Повезло. Дальше: «Просим подавать заявку через интернет». А лично нельзя?",
+          "en": "Phew. Next: “Please apply online.” Can’t you register in person?",
+          "zh": "还好。下面是“请在网上报名。”不能现场报名吗？",
+          "uz": "Yaxshi. Keyin: «Internet orqali roʻyxatdan oʻting». Shaxsan boʻlmaydimi?",
+          "tg": "Хуб. Баъд: «Аз тариқи интернет сабти ном кунед». Шахсан намешавад?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 인터넷만 돼요. 그리고 \"응시료: 4만 원\"이에요.",
+        "rom": "Ne, inteonenman dwaeyo. Geurigo \"eungsiryo: 4man won\"ieyo.",
+        "tr": {
+          "ru": "Да, только через интернет. И «экзаменационный сбор — 40 000 вон».",
+          "en": "Right, online only. And “exam fee: 40,000 won”.",
+          "zh": "对，只能网上报。还有“考试费：4万韩元”。",
+          "uz": "Ha, faqat internetda. Yana «imtihon haqi: 40 000 von».",
+          "tg": "Ҳа, танҳо интернет. Ва «пардохти имтиҳон: 40 000 вон»."
+        },
+        "note": {
+          "ru": "응시료 — экзаменационный сбор (уточнить сумму на сайте)",
+          "en": "응시료 = exam fee (check the current fee online)",
+          "zh": "응시료＝报考费（以官网为准）",
+          "uz": "imtihon toʻlovi",
+          "tg": "пардохти имтиҳон"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "여기 \"시험 당일에는 신분증을 꼭 가져오십시오.\"라고 쓰여 있어요.",
+        "rom": "Yeogi \"siheom dangireneun sinbunjeungeul kkok gajyeoosipsio.\"rago sseuyeo isseoyo.",
+        "tr": {
+          "ru": "Тут написано: «В день экзамена обязательно возьмите удостоверение личности».",
+          "en": "It says here: “Be sure to bring your ID on the day of the exam.”",
+          "zh": "这儿写着：“考试当天请务必携带身份证。”",
+          "uz": "Bu yerda «Imtihon kuni shaxsni tasdiqlovchi hujjatni olib keling» deb yozilgan.",
+          "tg": "Ин ҷо навишта: «Дар рӯзи имтиҳон ҳатман шаҳодатномаро биёред»."
+        },
+        "note": {
+          "ru": "쓰여 있다 — написано",
+          "en": "쓰여 있다 = it says (written)",
+          "zh": "쓰여 있다＝写着",
+          "uz": "yozilgan",
+          "tg": "навишта шудааст"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "외국인등록증이 있잖아요. 그걸 가져가면 돼요. 아, 이것도 보세요. \"휴대폰을 사용하지 마십시오.\"",
+        "rom": "Oegugindeungrokjeungi itjanayo. Geugeol gajyeogamyeon dwaeyo. A, igeotdo boseyo. \"hyudaeponeul sayonghaji masipsio.\"",
+        "tr": {
+          "ru": "У вас же есть карта иностранца. Её и возьмёте. А, вот ещё: «Не пользуйтесь мобильным телефоном».",
+          "en": "You’ve got your residence card, after all. Just bring that. Oh, look at this too: “Do not use mobile phones.”",
+          "zh": "你不是有外国人登录证嘛。带那个就行。啊，还有这个：“请勿使用手机。”",
+          "uz": "Sizda xorijiy fuqaro kartasi bor-ku. Shuni olib borsangiz boʻladi. Mana bu ham: «Telefondan foydalanmang».",
+          "tg": "Охир шумо корти хориҷӣ доред. Ҳамонро баред. Ин ҳам: «Аз телефон истифода набаред»."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알겠어요. 시험 전에 휴대폰을 꺼 놓을게요. 시험 장소는 어디예요?",
+        "rom": "Algesseoyo. Siheom jeone hyudaeponeul kkeo noeulgeyo. Siheom jangsoneun eodiyeyo?",
+        "tr": {
+          "ru": "Понял. Перед экзаменом выключу телефон. А где проходит экзамен?",
+          "en": "Got it. I’ll switch my phone off before the exam. Where’s the exam held?",
+          "zh": "知道了。考试前我会把手机关掉。考场在哪儿？",
+          "uz": "Tushundim. Imtihondan oldin telefonni oʻchirib qoʻyaman. Imtihon qayerda?",
+          "tg": "Фаҳмидам. Пеш аз имтиҳон телефонро хомӯш мекунам. Имтиҳон дар куҷо?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "신청할 때 고를 수 있대요. 리웨이 씨 집에서 가까운 학교를 고르는 게 좋겠어요.",
+        "rom": "Sincheonghal ttae goreul su itdaeyo. Riwei ssi jibeseo gakkaun hakgyoreul goreuneun ge jokesseoyo.",
+        "tr": {
+          "ru": "Говорят, его можно выбрать при подаче заявки. Лучше выбрать школу поближе к вашему дому.",
+          "en": "Apparently you can choose when you apply. You’d better pick a school close to your home.",
+          "zh": "听说报名的时候可以选。你最好选离家近的学校。",
+          "uz": "Roʻyxatdan oʻtishda tanlash mumkin ekan. Uyingizga yaqin maktabni tanlaganingiz maʼqul.",
+          "tg": "Мегӯянд ҳангоми сабти ном интихоб кардан мумкин. Беҳтар аст мактаби наздики хонаатонро интихоб кунед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋은 생각이에요. 오늘 밤에 바로 신청할게요!",
+        "rom": "Joeun saenggagieyo. Oneul bame baro sincheonghalgeyo!",
+        "tr": {
+          "ru": "Хорошая идея. Сегодня же вечером и подам!",
+          "en": "Good idea. I’ll apply tonight!",
+          "zh": "好主意。今晚就报名！",
+          "uz": "Yaxshi fikr. Bugun kechqurun roʻyxatdan oʻtaman!",
+          "tg": "Фикри хуб. Имшаб сабти ном мекунам!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "출입 금지!",
+    "fact": {
+      "ru": "Корейские вывески и таблички легко узнать по коротким словам из двух-трёх слогов: 금연 «не курить», 출입 금지 «вход запрещён», 공사 중 «идут работы», 영업 중 «открыто», 준비 중 «готовимся (закрыто)». На TOPIK I в разделе чтения такие объявления встречаются постоянно: нужно понять, где висит табличка и что она сообщает.",
+      "en": "Korean signs are easy to spot by their short two- or three-syllable words: 금연 “no smoking”, 출입 금지 “no entry”, 공사 중 “under construction”, 영업 중 “open”, 준비 중 “getting ready (closed)”. In the TOPIK I reading section such notices come up all the time: you need to work out where the sign hangs and what it’s telling you.",
+      "zh": "韩国的告示牌很好认，都是两三个字的短词：금연“禁烟”、출입 금지“禁止入内”、공사 중“施工中”、영업 중“营业中”、준비 중“准备中（未营业）”。TOPIK I 阅读部分经常出现这类通知：要看懂牌子挂在哪儿、说的是什么。",
+      "uz": "Koreya lavhalari qisqa soʻzlardan iborat: 금연, 출입 금지, 공사 중, 영업 중, 준비 중. TOPIK I oʻqish qismida bunday eʼlonlar koʻp uchraydi.",
+      "tg": "Лавҳаҳои Корея аз калимаҳои кӯтоҳ иборатанд: 금연, 출입 금지, 공사 중, 영업 중, 준비 중. Дар қисми хониши TOPIK I чунин эълонҳо зиёданд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Напишите короткое объявление для своего дома, кафе или школы. Шаблоны: {place}은/는 …부터 …까지 영업합니다 — 저희 카페는 9시부터 10시까지 영업합니다; 매주 {day}은/는 휴무입니다; {action}-지 마십시오 — 여기에서 담배를 피우지 마십시오; {action}-(으)시기 바랍니다 — 미리 신청하시기 바랍니다.",
+      "en": "Write a short notice for your building, café or school. Patterns: {place}은/는 …부터 …까지 영업합니다 — 저희 카페는 9시부터 10시까지 영업합니다; 매주 {day}은/는 휴무입니다; {action}-지 마십시오 — 여기에서 담배를 피우지 마십시오; {action}-(으)시기 바랍니다 — 미리 신청하시기 바랍니다.",
+      "zh": "给你的楼、咖啡厅或学校写一则简短通知。句型：{place}은/는 …부터 …까지 영업합니다 —— 저희 카페는 9시부터 10시까지 영업합니다；매주 {day}은/는 휴무입니다；{action}-지 마십시오 —— 여기에서 담배를 피우지 마십시오；{action}-(으)시기 바랍니다 —— 미리 신청하시기 바랍니다。",
+      "uz": "Qisqa eʼlon yozing: …부터 …까지 영업합니다; 매주 {day} 휴무입니다; {action}-지 마십시오; {action}-(으)시기 바랍니다.",
+      "tg": "Эълони кӯтоҳ нависед: …부터 …까지 영업합니다; 매주 {day} 휴무입니다; {action}-지 마십시오; {action}-(으)시기 바랍니다."
+    },
+    "summary": [
+      {
+        "ru": "-ㅂ니다 / -습니다, -ㅂ/습니까? — официальный стиль",
+        "en": "-ㅂ니다 / -습니다, -ㅂ/습니까? — formal style",
+        "zh": "-ㅂ니다／-습니다、-ㅂ/습니까? —— 正式体",
+        "uz": "-ㅂ/습니다",
+        "tg": "-ㅂ/습니다"
+      },
+      {
+        "ru": "-(으)십시오 — прошу; -지 마십시오 — не делайте",
+        "en": "-(으)십시오 — please; -지 마십시오 — do not",
+        "zh": "-(으)십시오 —— 请；-지 마십시오 —— 请勿",
+        "uz": "-(으)십시오",
+        "tg": "-(으)십시오"
+      },
+      {
+        "ru": "-기 바랍니다 — просим",
+        "en": "-기 바랍니다 — please, we ask",
+        "zh": "-기 바랍니다 —— 请，希望",
+        "uz": "-기 바랍니다",
+        "tg": "-기 바랍니다"
+      },
+      {
+        "ru": "-ㄴ다 / -는다 / -다 / -(이)다 — письменный стиль",
+        "en": "-ㄴ다 / -는다 / -다 / -(이)다 — written style",
+        "zh": "-ㄴ다／-는다／-다／-(이)다 —— 书面语",
+        "uz": "-다",
+        "tg": "-다"
+      }
+    ]
+  }
+}
