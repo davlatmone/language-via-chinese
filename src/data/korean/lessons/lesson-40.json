@@ -1,0 +1,1248 @@
+{
+  "id": "lesson-40",
+  "slug": "lesson-40",
+  "number": 40,
+  "status": "ready",
+  "track": "learn",
+  "hz": "분실물",
+  "title": {
+    "ru": "Урок 40. Я потерял вещь",
+    "en": "Lesson 40. I lost something",
+    "zh": "第40课 · 我丢东西了",
+    "uz": "40-dars. Narsamni yoʻqotdim",
+    "tg": "Дарси 40. Чизамро гум кардам"
+  },
+  "subtitle": {
+    "ru": "Описать потерянную вещь и где её оставили, сказать о состоянии и о времени: -아/어 있어요, -(으)ㄴ 것 같아요, описание вещи (어떤 …? -고, -(으)ㄴ), -(으)ㄴ 지 … 됐어요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Describe a lost item and where you left it, talk about states and time since: -아/어 있어요, -(으)ㄴ 것 같아요, describing things (어떤 …? -고, -(으)ㄴ), -(으)ㄴ 지 … 됐어요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "描述丢失的东西和丢在哪里，说状态和时间：-아/어 있어요、-(으)ㄴ 것 같아요、描述物品（어떤 …? -고、-(으)ㄴ）、-(으)ㄴ 지 … 됐어요。20个单词、4个语法、课文和对话。",
+    "uz": "Yoʻqolgan narsani tasvirlash: -아/어 있어요, -(으)ㄴ 것 같아요, -(으)ㄴ 지 … 됐어요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Тасвири чизи гумшуда: -아/어 있어요, -(으)ㄴ 것 같아요, -(으)ㄴ 지 … 됐어요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 39",
+      "en": "Review of lesson 39",
+      "zh": "复习第39课",
+      "uz": "39-darsni takrorlash",
+      "tg": "Такрори дарси 39"
+    },
+    "gram": {
+      "ru": "Грамматика: -아/어 있어요, -(으)ㄴ 것 같아요, 어떤 …? — -고 / -(으)ㄴ, -(으)ㄴ 지 … 됐어요",
+      "en": "Grammar: -아/어 있어요, -(으)ㄴ 것 같아요, 어떤 …? — -고 / -(으)ㄴ, -(으)ㄴ 지 … 됐어요",
+      "zh": "语法：-아/어 있어요、-(으)ㄴ 것 같아요、어떤 …? — -고 / -(으)ㄴ、-(으)ㄴ 지 … 됐어요",
+      "uz": "Grammatika: -아/어 있어요, -(으)ㄴ 것 같아요, 어떤 …? — -고 / -(으)ㄴ, -(으)ㄴ 지 … 됐어요",
+      "tg": "Грамматика: -아/어 있어요, -(으)ㄴ 것 같아요, 어떤 …? — -고 / -(으)ㄴ, -(으)ㄴ 지 … 됐어요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним кухню: -(으)ㄴ 다음에, -게, -아/어서 и -고, -아/어 놓다.",
+      "en": "Recall cooking: -(으)ㄴ 다음에, -게, -아/어서 vs -고, -아/어 놓다.",
+      "zh": "复习做饭：-(으)ㄴ 다음에、-게、-아/어서 和 -고、-아/어 놓다。",
+      "uz": "Oshxonani eslang: -(으)ㄴ 다음에, -게, -아/어 놓다.",
+      "tg": "Ошхонаро ёд кунед: -(으)ㄴ 다음에, -게, -아/어 놓다."
+    },
+    "words": {
+      "ru": "20 слов для потерь и находок: «бюро находок», «уронить», «оставить», «подобрать», «удостоверение», «хозяин», «узор».",
+      "en": "20 words for lost and found: “lost property office”, “to drop”, “to leave behind”, “to pick up”, “ID card”, “owner”, “pattern”.",
+      "zh": "20个失物招领用词：“失物招领处”“掉”“落下”“捡”“身份证”“失主”“图案”。",
+      "uz": "Yoʻqotish va topish uchun 20 soʻz: «topilmalar byurosi», «tushirib yubormoq», «egasi».",
+      "tg": "20 калима барои гум ва ёфтан: «бюрои ёфтаҳо», «афтондан», «соҳиб»."
+    },
+    "gram": {
+      "ru": "Чтобы найти потерянное, нужно описать вещь («чёрная, маленькая, в клетку»), сказать, где она лежит или висит, и когда вы её потеряли.",
+      "en": "To find something you’ve lost, you need to describe it (“black, small, checked”), say where it’s lying or hanging, and when you lost it.",
+      "zh": "想找回丢失的东西，就要描述它（“黑色的、小的、格子的”），说出它放在哪里、挂在哪里，以及什么时候丢的。",
+      "uz": "Yoʻqotganingizni topish uchun uni tasvirlash va qayerda yotganini aytish kerak.",
+      "tg": "Барои ёфтани гумшуда онро тасвир кардан ва гуфтан лозим, ки дар куҷо хобидааст."
+    },
+    "text": {
+      "ru": "Ли Вэй рассказывает, как потерял в метро кошелёк — и как его нашли. Найдите все -아/어 있어요.",
+      "en": "Li Wei tells how he lost his wallet on the subway — and how it was found. Find every -아/어 있어요.",
+      "zh": "李伟讲他在地铁上丢了钱包，后来又找到了的经过。找出所有的 -아/어 있어요。",
+      "uz": "Li Vey metroda hamyonini yoʻqotgani va topilgani haqida hikoya qiladi.",
+      "tg": "Ли Вей нақл мекунад, ки чӣ тавр ҳамёнашро дар метро гум кард ва ёфт."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "После футбола Минджун не может найти свою сумку с ноутбуком. Сначала послушайте, потом выберите роль.",
+      "en": "After football Minjun can’t find his bag with his laptop. Listen first, then pick a role.",
+      "zh": "踢完足球后，民俊找不到装着笔记本电脑的包了。先听，再选一个角色。",
+      "uz": "Futboldan keyin Minjun noutbukli sumkasini topa olmaydi.",
+      "tg": "Баъди футбол Минҷун сумкаи бо ноутбукашро ёфта наметавонад."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Когда вода закипит, положите рамён.»",
+        "en": "“Once the water boils, add the ramyeon.”",
+        "zh": "“水开了以后放方便面。”",
+        "uz": "«Suv qaynagach, ramyon soling.»",
+        "tg": "«Баъди ҷӯшидани об рамён андозед.»"
+      },
+      "options": [
+        "물이 끓는 다음에 라면을 넣으세요.",
+        "물이 끓은 다음에 라면을 넣으세요.",
+        "물이 끓을 다음에 라면을 넣으세요."
+      ],
+      "answer": "물이 끓은 다음에 라면을 넣으세요.",
+      "why": {
+        "ru": "после → -(으)ㄴ 다음에",
+        "en": "after → -(으)ㄴ 다음에",
+        "zh": "之后 → -(으)ㄴ 다음에",
+        "uz": "→ 끓은 다음에",
+        "tg": "→ 끓은 다음에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Нарежьте лук мелко.»",
+        "en": "“Chop the onion finely.”",
+        "zh": "“把洋葱切小一点。”",
+        "uz": "«Piyozni mayda toʻgʻrang.»",
+        "tg": "«Пиёзро майда буред.»"
+      },
+      "options": [
+        "양파를 작게 썰으세요.",
+        "양파를 작은 써세요.",
+        "양파를 작게 써세요."
+      ],
+      "answer": "양파를 작게 써세요.",
+      "why": {
+        "ru": "наречие → -게; 썰다 → 써세요",
+        "en": "adverb → -게; 썰다 → 써세요",
+        "zh": "副词 → -게；썰다 → 써세요",
+        "uz": "→ 작게 써세요",
+        "tg": "→ 작게 써세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Нарежьте картошку и положите в кастрюлю.»",
+        "en": "“Cut the potatoes and put them in the pot.”",
+        "zh": "“把土豆切好放进锅里。”",
+        "uz": "«Kartoshkani kesib, qozonga soling.»",
+        "tg": "«Картошкаро бурида, ба дег андозед.»"
+      },
+      "options": [
+        "감자를 잘라고 냄비에 넣으세요.",
+        "감자를 잘라서 냄비에 넣으세요.",
+        "감자를 자르서 냄비에 넣으세요."
+      ],
+      "answer": "감자를 잘라서 냄비에 넣으세요.",
+      "why": {
+        "ru": "자르다 → 잘라서 (тот же продукт)",
+        "en": "자르다 → 잘라서 (same ingredient)",
+        "zh": "자르다 → 잘라서（同一食材）",
+        "uz": "→ 잘라서",
+        "tg": "→ 잘라서"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я заранее забронировал ресторан.»",
+        "en": "“I booked the restaurant in advance.”",
+        "zh": "“我提前订好了饭店。”",
+        "uz": "«Restoranni oldindan bron qilib qoʻydim.»",
+        "tg": "«Тарабхонаро пешакӣ брон кардам.»"
+      },
+      "options": [
+        "식당을 미리 예약해 있었어요.",
+        "식당을 미리 예약하고 놓았어요.",
+        "식당을 미리 예약해 놓았어요."
+      ],
+      "answer": "식당을 미리 예약해 놓았어요.",
+      "why": {
+        "ru": "заранее → -아/어 놓다",
+        "en": "in advance → -아/어 놓다",
+        "zh": "事先 → -아/어 놓다",
+        "uz": "→ 예약해 놓았어요",
+        "tg": "→ 예약해 놓았어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Суп пресноват.»",
+        "en": "“The soup is a bit bland.”",
+        "zh": "“汤有点淡。”",
+        "uz": "«Shoʻrva biroz tuzsiz.»",
+        "tg": "«Шӯрбо каме бенамак.»"
+      },
+      "options": [
+        "국이 좀 싱겁어요.",
+        "국이 좀 싱거와요.",
+        "국이 좀 싱거워요."
+      ],
+      "answer": "국이 좀 싱거워요.",
+      "why": {
+        "ru": "싱겁다: ㅂ → 워요",
+        "en": "싱겁다: ㅂ → 워요",
+        "zh": "싱겁다：ㅂ → 워요",
+        "uz": "→ 싱거워요",
+        "tg": "→ 싱거워요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "분실물",
+      "rom": "bunsilmul",
+      "meaning": {
+        "ru": "потерянная вещь",
+        "en": "lost item",
+        "zh": "失物",
+        "uz": "yoʻqolgan narsa",
+        "tg": "чизи гумшуда"
+      },
+      "note": {
+        "ru": "분실물 센터 — бюро находок",
+        "en": "분실물 센터 = lost and found",
+        "zh": "분실물 센터＝失物招领处",
+        "uz": "topilmalar byurosi",
+        "tg": "бюрои ёфтаҳо"
+      }
+    },
+    {
+      "ko": "유실물 센터",
+      "rom": "yusilmul senteo",
+      "meaning": {
+        "ru": "бюро находок (на транспорте)",
+        "en": "lost property office (transport)",
+        "zh": "（交通）失物招领中心",
+        "uz": "topilmalar markazi",
+        "tg": "маркази ёфтаҳо"
+      },
+      "note": {
+        "ru": "есть у метро и автобусов",
+        "en": "for the subway and buses",
+        "zh": "地铁和公交都有",
+        "uz": "metro va avtobusda",
+        "tg": "дар метро ва автобус"
+      }
+    },
+    {
+      "ko": "잃어버리다",
+      "rom": "ireobeorida",
+      "meaning": {
+        "ru": "потерять",
+        "en": "to lose",
+        "zh": "丢，丢失",
+        "uz": "yoʻqotmoq",
+        "tg": "гум кардан"
+      },
+      "note": {
+        "ru": "지갑을 잃어버렸어요 — потерял кошелёк",
+        "en": "지갑을 잃어버렸어요 = I lost my wallet",
+        "zh": "지갑을 잃어버렸어요＝钱包丢了",
+        "uz": "hamyonni yoʻqotdim",
+        "tg": "ҳамёнро гум кардам"
+      }
+    },
+    {
+      "ko": "떨어뜨리다",
+      "rom": "tteoreotteurida",
+      "meaning": {
+        "ru": "уронить",
+        "en": "to drop",
+        "zh": "掉，弄掉",
+        "uz": "tushirib yubormoq",
+        "tg": "афтондан"
+      }
+    },
+    {
+      "ko": "두고 오다",
+      "rom": "dugo oda",
+      "meaning": {
+        "ru": "оставить (и уйти)",
+        "en": "to leave behind",
+        "zh": "落下，忘带",
+        "uz": "qoldirib kelmoq",
+        "tg": "монда омадан"
+      },
+      "note": {
+        "ru": "택시에 두고 왔어요 — оставил в такси",
+        "en": "택시에 두고 왔어요 = I left it in the taxi",
+        "zh": "택시에 두고 왔어요＝落在出租车上了",
+        "uz": "taksida qoldirdim",
+        "tg": "дар таксӣ мондам"
+      }
+    },
+    {
+      "ko": "줍다",
+      "rom": "jupda",
+      "meaning": {
+        "ru": "подбирать",
+        "en": "to pick up (from the ground)",
+        "zh": "捡",
+        "uz": "terib olmoq",
+        "tg": "бардоштан"
+      },
+      "note": {
+        "ru": "ㅂ: 주워요",
+        "en": "ㅂ: 주워요",
+        "zh": "ㅂ：주워요",
+        "uz": "→ 주워요",
+        "tg": "→ 주워요"
+      }
+    },
+    {
+      "ko": "돌려주다",
+      "rom": "dollyeojuda",
+      "meaning": {
+        "ru": "возвращать",
+        "en": "to give back",
+        "zh": "还，归还",
+        "uz": "qaytarib bermoq",
+        "tg": "баргардонидан"
+      }
+    },
+    {
+      "ko": "주인",
+      "rom": "juin",
+      "meaning": {
+        "ru": "хозяин, владелец",
+        "en": "owner",
+        "zh": "主人，失主",
+        "uz": "egasi",
+        "tg": "соҳиб"
+      }
+    },
+    {
+      "ko": "신고하다",
+      "rom": "singohada",
+      "meaning": {
+        "ru": "сообщать, заявлять",
+        "en": "to report",
+        "zh": "报案，申报",
+        "uz": "xabar bermoq",
+        "tg": "хабар додан"
+      },
+      "note": {
+        "ru": "경찰에 신고했어요 — заявил в полицию",
+        "en": "경찰에 신고했어요 = I reported it to the police",
+        "zh": "경찰에 신고했어요＝报了警",
+        "uz": "politsiyaga xabar berdim",
+        "tg": "ба полис хабар додам"
+      }
+    },
+    {
+      "ko": "경찰서",
+      "rom": "gyeongchalseo",
+      "meaning": {
+        "ru": "полицейский участок",
+        "en": "police station",
+        "zh": "警察局",
+        "uz": "politsiya boʻlimi",
+        "tg": "шӯъбаи полис"
+      },
+      "note": {
+        "ru": "파출소 — маленький участок",
+        "en": "파출소 = police box",
+        "zh": "파출소＝派出所",
+        "uz": "kichik politsiya posti",
+        "tg": "посгоҳи полис"
+      }
+    },
+    {
+      "ko": "신분증",
+      "rom": "sinbunjeung",
+      "meaning": {
+        "ru": "удостоверение личности",
+        "en": "ID card",
+        "zh": "身份证件",
+        "uz": "shaxsiy guvohnoma",
+        "tg": "шаҳодатнома"
+      }
+    },
+    {
+      "ko": "외국인등록증",
+      "rom": "oegugindeungrokjeung",
+      "meaning": {
+        "ru": "карта иностранца (ID-карта)",
+        "en": "residence card for foreigners",
+        "zh": "外国人登录证",
+        "uz": "chet ellik guvohnomasi",
+        "tg": "корти хориҷӣ"
+      }
+    },
+    {
+      "ko": "연락처",
+      "rom": "yeollakcheo",
+      "meaning": {
+        "ru": "контакты",
+        "en": "contact details",
+        "zh": "联系方式",
+        "uz": "aloqa maʼlumoti",
+        "tg": "тамос"
+      }
+    },
+    {
+      "ko": "색깔",
+      "rom": "saekkkal",
+      "meaning": {
+        "ru": "цвет",
+        "en": "colour",
+        "zh": "颜色",
+        "uz": "rang",
+        "tg": "ранг"
+      },
+      "note": {
+        "ru": "무슨 색깔이에요? — какого цвета?",
+        "en": "무슨 색깔이에요? = what colour is it?",
+        "zh": "무슨 색깔이에요?＝什么颜色？",
+        "uz": "qanday rang?",
+        "tg": "чӣ ранг?"
+      }
+    },
+    {
+      "ko": "무늬",
+      "rom": "munui",
+      "meaning": {
+        "ru": "узор",
+        "en": "pattern",
+        "zh": "图案，花纹",
+        "uz": "naqsh",
+        "tg": "нақш"
+      },
+      "note": {
+        "ru": "줄무늬 — полоска",
+        "en": "줄무늬 = stripes",
+        "zh": "줄무늬＝条纹",
+        "uz": "chiziqli",
+        "tg": "рахдор"
+      }
+    },
+    {
+      "ko": "놓이다",
+      "rom": "noida",
+      "meaning": {
+        "ru": "лежать, быть положенным",
+        "en": "to be placed",
+        "zh": "被放着",
+        "uz": "qoʻyilgan boʻlmoq",
+        "tg": "гузошта шудан"
+      }
+    },
+    {
+      "ko": "붙다",
+      "rom": "butda",
+      "meaning": {
+        "ru": "быть приклеенным",
+        "en": "to be stuck (on)",
+        "zh": "贴着",
+        "uz": "yopishmoq",
+        "tg": "часпидан"
+      },
+      "note": {
+        "ru": "이름표가 붙어 있어요 — приклеена бирка",
+        "en": "이름표가 붙어 있어요 = there’s a name tag on it",
+        "zh": "이름표가 붙어 있어요＝贴着名牌",
+        "uz": "yorliq bor",
+        "tg": "тамға часпида"
+      }
+    },
+    {
+      "ko": "떨어지다",
+      "rom": "tteoreojida",
+      "meaning": {
+        "ru": "падать, упасть",
+        "en": "to fall",
+        "zh": "掉，落",
+        "uz": "tushmoq",
+        "tg": "афтидан"
+      },
+      "note": {
+        "ru": "바닥에 떨어져 있어요 — лежит на полу",
+        "en": "바닥에 떨어져 있어요 = it’s on the floor",
+        "zh": "바닥에 떨어져 있어요＝掉在地上",
+        "uz": "polda yotibdi",
+        "tg": "дар фарш афтода"
+      }
+    },
+    {
+      "ko": "켜지다",
+      "rom": "kyeojida",
+      "meaning": {
+        "ru": "включаться",
+        "en": "to come on",
+        "zh": "开着，亮",
+        "uz": "yonmoq",
+        "tg": "даргирон шудан"
+      },
+      "note": {
+        "ru": "불이 켜져 있어요 — свет включён",
+        "en": "불이 켜져 있어요 = the light is on",
+        "zh": "불이 켜져 있어요＝灯开着",
+        "uz": "chiroq yoniq",
+        "tg": "чароғ даргирон"
+      }
+    },
+    {
+      "ko": "꺼지다",
+      "rom": "kkeojida",
+      "meaning": {
+        "ru": "выключаться",
+        "en": "to go off",
+        "zh": "关着，熄",
+        "uz": "oʻchmoq",
+        "tg": "хомӯш шудан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -아/어 있어요 — состояние",
+          "en": "1. -아/어 있어요 — a resulting state",
+          "zh": "1. -아/어 있어요 —— 状态",
+          "uz": "1. -아/어 있어요 — holat",
+          "tg": "1. -아/어 있어요 — ҳолат"
+        },
+        "body": {
+          "ru": "-아/어 있어요 описывает состояние после действия: дверь открылась → 문이 열려 있어요 — дверь открыта; кошелёк упал → 지갑이 바닥에 떨어져 있어요 — кошелёк лежит на полу; 불이 켜져 있어요 — свет включён. Чаще всего с глаголами «само произошло» (열리다, 닫히다, 켜지다, 놓이다, 붙다) и движения (앉다, 서다, 가다, 오다): 의자에 앉아 있어요 — сидит. Отличие от -고 있어요 (урок 15): 앉고 있어요 — садится (процесс), 앉아 있어요 — сидит (результат).",
+          "en": "-아/어 있어요 describes the state left after an action: the door opened → 문이 열려 있어요 = the door is open; the wallet fell → 지갑이 바닥에 떨어져 있어요 = the wallet is on the floor; 불이 켜져 있어요 = the light is on. Most often with “it happened by itself” verbs (열리다, 닫히다, 켜지다, 놓이다, 붙다) and movement verbs (앉다, 서다, 가다, 오다): 의자에 앉아 있어요 = (he’s) sitting on a chair. The difference from -고 있어요 (lesson 15): 앉고 있어요 = is sitting down (process), 앉아 있어요 = is seated (result).",
+          "zh": "-아/어 있어요 表示动作完成后留下的状态：门开了 → 문이 열려 있어요＝门开着；钱包掉了 → 지갑이 바닥에 떨어져 있어요＝钱包掉在地上；불이 켜져 있어요＝灯开着。最常和“自己发生”的动词（열리다、닫히다、켜지다、놓이다、붙다）以及移动动词（앉다、서다、가다、오다）连用：의자에 앉아 있어요＝坐在椅子上。和 -고 있어요（第15课）的区别：앉고 있어요＝正在坐下（过程），앉아 있어요＝坐着（结果）。",
+          "uz": "Natija holati: 문이 열려 있어요, 떨어져 있어요, 앉아 있어요. -고 있어요 — jarayon.",
+          "tg": "Ҳолати натиҷа: 문이 열려 있어요, 떨어져 있어요, 앉아 있어요. -고 있어요 — раванд."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)ㄴ 것 같아요 — наверное, я…",
+          "en": "2. -(으)ㄴ 것 같아요 — I think I (did)…",
+          "zh": "2. -(으)ㄴ 것 같아요 —— 好像（做了）",
+          "uz": "2. -(으)ㄴ 것 같아요 — …gan shekilli",
+          "tg": "2. -(으)ㄴ 것 같아요 — гумон мекунам …кардам"
+        },
+        "body": {
+          "ru": "Вы знаете этот оборот из урока 35. Когда что-то потерял, он особенно нужен — ведь вы не уверены: 택시에 두고 내린 것 같아요 — кажется, я оставил в такси; 지하철에서 떨어뜨린 것 같아요 — наверное, уронил в метро; 누가 가져간 것 같아요 — похоже, кто-то взял. Вопрос: 어디에서 잃어버린 것 같아요? — где, как вам кажется, вы потеряли?",
+          "en": "You know this from lesson 35. It’s especially handy when you lose something, because you’re not sure: 택시에 두고 내린 것 같아요 = I think I left it in the taxi; 지하철에서 떨어뜨린 것 같아요 = I must have dropped it on the subway; 누가 가져간 것 같아요 = it looks like someone took it. As a question: 어디에서 잃어버린 것 같아요? = where do you think you lost it?",
+          "zh": "这个句型你在第35课学过。丢东西的时候特别有用，因为你不确定：택시에 두고 내린 것 같아요＝好像落在出租车上了；지하철에서 떨어뜨린 것 같아요＝可能掉在地铁里了；누가 가져간 것 같아요＝好像被人拿走了。疑问：어디에서 잃어버린 것 같아요?＝你觉得是在哪儿丢的？",
+          "uz": "Ishonchsiz taxmin: 택시에 두고 내린 것 같아요, 떨어뜨린 것 같아요.",
+          "tg": "Тахмини номуайян: 택시에 두고 내린 것 같아요, 떨어뜨린 것 같아요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. Описание вещи: 어떤 …? — -고, -(으)ㄴ",
+          "en": "3. Describing an item: 어떤 …? — -고, -(으)ㄴ",
+          "zh": "3. 描述物品：어떤 …? —— -고、-(으)ㄴ",
+          "uz": "3. Narsani tasvirlash: 어떤 …? — -고, -(으)ㄴ",
+          "tg": "3. Тасвири чиз: 어떤 …? — -고, -(으)ㄴ"
+        },
+        "body": {
+          "ru": "В бюро находок спросят: 어떤 가방이에요? — какая сумка?; 무슨 색깔이에요? — какого цвета?; 안에 뭐가 들어 있어요? — что внутри? Отвечаем, связывая признаки через -고, а последний признак ставим перед словом через -(으)ㄴ: 검은색이고 작은 가방이에요 — чёрная маленькая сумка; 줄무늬가 있고 긴 우산이에요 — длинный зонт в полоску. Внутри: 지갑 안에 카드하고 신분증이 들어 있어요.",
+          "en": "At lost property you’ll be asked: 어떤 가방이에요? = what kind of bag?; 무슨 색깔이에요? = what colour?; 안에 뭐가 들어 있어요? = what’s inside? Answer by linking features with -고 and putting the last one before the noun with -(으)ㄴ: 검은색이고 작은 가방이에요 = a small black bag; 줄무늬가 있고 긴 우산이에요 = a long striped umbrella. Contents: 지갑 안에 카드하고 신분증이 들어 있어요.",
+          "zh": "在失物招领处会被问：어떤 가방이에요?＝什么样的包？；무슨 색깔이에요?＝什么颜色？；안에 뭐가 들어 있어요?＝里面有什么？回答时用 -고 把特征连起来，最后一个特征用 -(으)ㄴ 放在名词前：검은색이고 작은 가방이에요＝黑色的小包；줄무늬가 있고 긴 우산이에요＝有条纹的长伞。里面的东西：지갑 안에 카드하고 신분증이 들어 있어요。",
+          "uz": "어떤 가방이에요? — 검은색이고 작은 가방이에요. 안에 … 들어 있어요.",
+          "tg": "어떤 가방이에요? — 검은색이고 작은 가방이에요. Дарун … ҳаст."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -(으)ㄴ 지 … 됐어요 — прошло … с тех пор",
+          "en": "4. -(으)ㄴ 지 … 됐어요 — it’s been … since",
+          "zh": "4. -(으)ㄴ 지 … 됐어요 —— ……已经……了",
+          "uz": "4. -(으)ㄴ 지 … 됐어요 — …ganiga … boʻldi",
+          "tg": "4. -(으)ㄴ 지 … 됐어요 — аз … … гузашт"
+        },
+        "body": {
+          "ru": "Сколько времени прошло с какого-то момента: глагол + -(으)ㄴ 지 + срок + 됐어요 / 지났어요: 지갑을 잃어버린 지 30분 됐어요 — с тех пор как я потерял кошелёк, прошло 30 минут; 한국에 온 지 1년 됐어요 — я в Корее уже год; 밥을 먹은 지 얼마나 됐어요? — сколько прошло после еды? Очень частый вопрос при знакомстве: 한국어를 배운 지 얼마나 됐어요?",
+          "en": "How much time has passed since something: verb + -(으)ㄴ 지 + period + 됐어요 / 지났어요: 지갑을 잃어버린 지 30분 됐어요 = it’s been 30 minutes since I lost my wallet; 한국에 온 지 1년 됐어요 = I’ve been in Korea for a year; 밥을 먹은 지 얼마나 됐어요? = how long since you ate? A very common question when meeting people: 한국어를 배운 지 얼마나 됐어요?",
+          "zh": "从某个时间点起过了多久：动词 + -(으)ㄴ 지 + 时间 + 됐어요／지났어요：지갑을 잃어버린 지 30분 됐어요＝钱包丢了已经30分钟了；한국에 온 지 1년 됐어요＝来韩国一年了；밥을 먹은 지 얼마나 됐어요?＝吃完饭多久了？初次见面常问：한국어를 배운 지 얼마나 됐어요?",
+          "uz": "-(으)ㄴ 지 … 됐어요: 한국에 온 지 1년 됐어요; 배운 지 얼마나 됐어요?",
+          "tg": "-(으)ㄴ 지 … 됐어요: 한국에 온 지 1년 됐어요; 배운 지 얼마나 됐어요?"
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "-아/어 있어요",
+          "examples": "열려 있어요 · 켜져 있어요 · 놓여 있어요",
+          "label": {
+            "ru": "«само произошло»",
+            "en": "“happened by itself”",
+            "zh": "“自己发生”",
+            "uz": "oʻzi boʻldi",
+            "tg": "худ шуд"
+          }
+        },
+        {
+          "form": "-아/어 있어요",
+          "examples": "앉아 있어요 · 서 있어요",
+          "label": {
+            "ru": "движение",
+            "en": "movement",
+            "zh": "移动",
+            "uz": "harakat",
+            "tg": "ҳаракат"
+          }
+        },
+        {
+          "form": "-고 있어요 ↔ -아/어 있어요",
+          "examples": "앉고 있어요 ↔ 앉아 있어요",
+          "label": {
+            "ru": "сравните",
+            "en": "compare",
+            "zh": "比较",
+            "uz": "solishtiring",
+            "tg": "муқоиса"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-(으)ㄴ 것 같아요",
+          "examples": "두고 내린 것 같아요 · 떨어뜨린 것 같아요",
+          "label": {
+            "ru": "догадка о прошлом",
+            "en": "guess about the past",
+            "zh": "推测过去",
+            "uz": "oʻtgan haqida taxmin",
+            "tg": "тахмин дар бораи гузашта"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "어떤 N? · 무슨 색깔?",
+          "examples": "어떤 가방이에요?",
+          "label": {
+            "ru": "вопрос",
+            "en": "question",
+            "zh": "提问",
+            "uz": "savol",
+            "tg": "савол"
+          }
+        },
+        {
+          "form": "A-고 A-(으)ㄴ N",
+          "examples": "검은색이고 작은 가방",
+          "label": {
+            "ru": "ответ",
+            "en": "answer",
+            "zh": "回答",
+            "uz": "javob",
+            "tg": "ҷавоб"
+          }
+        },
+        {
+          "form": "N이/가 들어 있어요",
+          "examples": "카드가 들어 있어요",
+          "label": {
+            "ru": "внутри",
+            "en": "inside",
+            "zh": "里面",
+            "uz": "ichida",
+            "tg": "дарун"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-(으)ㄴ 지 N 됐어요",
+          "examples": "온 지 1년 됐어요",
+          "label": {
+            "ru": "сколько прошло",
+            "en": "time since",
+            "zh": "过了多久",
+            "uz": "qancha vaqt",
+            "tg": "чӣ қадар гузашт"
+          }
+        },
+        {
+          "form": "V-(으)ㄴ 지 얼마나 됐어요?",
+          "examples": "배운 지 얼마나 됐어요?",
+          "label": {
+            "ru": "вопрос",
+            "en": "question",
+            "zh": "提问",
+            "uz": "savol",
+            "tg": "савол"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "어? 문이 열려 있어요. 아까 닫았는데….",
+        "rom": "Eo? Muni yeollyeo isseoyo. Akka dadanneunde….",
+        "tr": {
+          "ru": "А? Дверь открыта. Я же только что закрыл….",
+          "en": "Huh? The door’s open. I just closed it….",
+          "zh": "咦？门开着。我刚才关了啊……",
+          "uz": "Eshik ochiq-ku. Hozirgina yopgandim….",
+          "tg": "Э? Дар кушода. Ҳозир пӯшида будам…."
+        }
+      },
+      {
+        "ko": "책상 위에 휴대폰이 놓여 있어요.",
+        "rom": "Chaeksang wie hyudaeponi noyeo isseoyo.",
+        "tr": {
+          "ru": "На столе лежит телефон.",
+          "en": "There’s a phone on the desk.",
+          "zh": "桌子上放着手机。",
+          "uz": "Stol ustida telefon yotibdi.",
+          "tg": "Дар болои миз телефон гузошта."
+        }
+      },
+      {
+        "ko": "지갑을 택시에 두고 내린 것 같아요.",
+        "rom": "Jigabeul taeksie dugo naerin geot gatayo.",
+        "tr": {
+          "ru": "Кажется, я оставил кошелёк в такси.",
+          "en": "I think I left my wallet in the taxi.",
+          "zh": "钱包好像落在出租车上了。",
+          "uz": "Hamyonni taksida qoldirdim shekilli.",
+          "tg": "Гумон мекунам, ҳамёнро дар таксӣ мондам."
+        }
+      },
+      {
+        "ko": "검은색이고 작은 지갑이에요. 안에 외국인등록증이 들어 있어요.",
+        "rom": "Geomeunsaegigo jageun jigabieyo. Ane oegugindeungrokjeungi deureo isseoyo.",
+        "tr": {
+          "ru": "Это маленький чёрный кошелёк. Внутри карта иностранца.",
+          "en": "It’s a small black wallet. My residence card is inside.",
+          "zh": "是一个黑色的小钱包，里面有外国人登录证。",
+          "uz": "Kichkina qora hamyon. Ichida guvohnomam bor.",
+          "tg": "Ҳамёни хурди сиёҳ. Дарунаш корти хориҷӣ ҳаст."
+        }
+      },
+      {
+        "ko": "한국에 온 지 벌써 1년이 됐어요.",
+        "rom": "Hanguke on ji beolsseo 1nyeoni dwaesseoyo.",
+        "tr": {
+          "ru": "Я в Корее уже целый год.",
+          "en": "It’s already been a year since I came to Korea.",
+          "zh": "来韩国已经一年了。",
+          "uz": "Koreyaga kelganimga bir yil boʻldi.",
+          "tg": "Аз омаданам ба Корея як сол гузашт."
+        }
+      },
+      {
+        "ko": "의자에 앉아 있는 사람이 지갑을 주워서 돌려줬어요.",
+        "rom": "Uijae anja inneun sarami jigabeul juwoseo dollyeojwosseoyo.",
+        "tr": {
+          "ru": "Человек, который сидел на скамейке, подобрал кошелёк и вернул.",
+          "en": "The person sitting on the bench picked up the wallet and gave it back.",
+          "zh": "坐在椅子上的人捡起钱包还给了我。",
+          "uz": "Skameykada oʻtirgan odam hamyonni olib qaytardi.",
+          "tg": "Одами дар курсӣ нишаста ҳамёнро бардошта баргардонд."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "창문이 __ 있어요. 좀 닫아 주세요.",
+        "options": [
+          "열려",
+          "열고"
+        ],
+        "answer": "열려",
+        "why": {
+          "ru": "состояние → -아/어 있어요 (열리다 → 열려)",
+          "en": "state → -아/어 있어요 (열리다 → 열려)",
+          "zh": "状态 → -아/어 있어요（열리다 → 열려）",
+          "uz": "→ 열려",
+          "tg": "→ 열려"
+        }
+      },
+      {
+        "question": "방에 불이 __ 있어요. 민준 씨가 집에 있는 것 같아요.",
+        "options": [
+          "켜고",
+          "켜져"
+        ],
+        "answer": "켜져",
+        "why": {
+          "ru": "состояние → 켜지다 → 켜져 있어요",
+          "en": "state → 켜지다 → 켜져 있어요",
+          "zh": "状态 → 켜지다 → 켜져 있어요",
+          "uz": "→ 켜져",
+          "tg": "→ 켜져"
+        }
+      },
+      {
+        "question": "저 사람은 30분째 문 앞에 __ 있어요.",
+        "options": [
+          "서고",
+          "서"
+        ],
+        "answer": "서",
+        "why": {
+          "ru": "движение + результат → 서 있어요",
+          "en": "movement + result → 서 있어요",
+          "zh": "移动 + 结果 → 서 있어요",
+          "uz": "→ 서 있어요",
+          "tg": "→ 서 있어요"
+        }
+      },
+      {
+        "question": "우산을 지하철에 두고 __ 것 같아요.",
+        "options": [
+          "내린",
+          "내리는"
+        ],
+        "answer": "내린",
+        "why": {
+          "ru": "догадка о прошлом → -(으)ㄴ 것 같아요",
+          "en": "guess about the past → -(으)ㄴ 것 같아요",
+          "zh": "推测过去 → -(으)ㄴ 것 같아요",
+          "uz": "→ 내린",
+          "tg": "→ 내린"
+        }
+      },
+      {
+        "question": "파란색__ 큰 가방이에요.",
+        "options": [
+          "이고",
+          "인데서"
+        ],
+        "answer": "이고",
+        "why": {
+          "ru": "связать признаки → -고",
+          "en": "link features → -고",
+          "zh": "连接特征 → -고",
+          "uz": "→ 이고",
+          "tg": "→ 이고"
+        }
+      },
+      {
+        "question": "지갑 안에 카드가 __ 있어요.",
+        "options": [
+          "들어",
+          "들고"
+        ],
+        "answer": "들어",
+        "why": {
+          "ru": "внутри → 들어 있어요",
+          "en": "inside → 들어 있어요",
+          "zh": "里面 → 들어 있어요",
+          "uz": "→ 들어",
+          "tg": "→ 들어"
+        }
+      },
+      {
+        "question": "한국어를 __ 지 6개월 됐어요.",
+        "options": [
+          "배운",
+          "배울"
+        ],
+        "answer": "배운",
+        "why": {
+          "ru": "с тех пор → -(으)ㄴ 지",
+          "en": "since → -(으)ㄴ 지",
+          "zh": "从……起 → -(으)ㄴ 지",
+          "uz": "→ 배운 지",
+          "tg": "→ 배운 지"
+        }
+      },
+      {
+        "question": "서울에 __ 지 얼마나 됐어요?",
+        "options": [
+          "살은",
+          "산"
+        ],
+        "answer": "산",
+        "why": {
+          "ru": "살다: ㄹ выпадает → 산 지",
+          "en": "살다: ㄹ drops → 산 지",
+          "zh": "살다：ㄹ 脱落 → 산 지",
+          "uz": "→ 산 지",
+          "tg": "→ 산 지"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "지난주 금요일에 큰일이 있었어요. 지하철에서 지갑을 잃어버렸어요.",
+      "rom": "Jinanju geumyoire keuniri isseosseoyo. Jihacheoreseo jigabeul ireobeoryeosseoyo.",
+      "tr": {
+        "ru": "В прошлую пятницу случилась беда. Я потерял кошелёк в метро.",
+        "en": "Last Friday something awful happened. I lost my wallet on the subway.",
+        "zh": "上周五出大事了。我在地铁上把钱包弄丢了。",
+        "uz": "Oʻtgan juma falokat boʻldi. Metroda hamyonni yoʻqotdim.",
+        "tg": "Ҷумъаи гузашта бало рӯй дод. Дар метро ҳамёнро гум кардам."
+      }
+    },
+    {
+      "ko": "집에 도착했을 때 가방이 열려 있었어요. 지갑이 없었어요!",
+      "rom": "Jibe dochakaesseul ttae gabangi yeollyeo isseosseoyo. Jigabi eopseosseoyo!",
+      "tr": {
+        "ru": "Когда я пришёл домой, сумка была открыта. Кошелька не было!",
+        "en": "When I got home, my bag was open. My wallet was gone!",
+        "zh": "到家的时候包是开着的，钱包不见了！",
+        "uz": "Uyga kelganimda sumka ochiq edi. Hamyon yoʻq!",
+        "tg": "Ба хона расида дидам, сумка кушода буд. Ҳамён нест!"
+      }
+    },
+    {
+      "ko": "지갑 안에는 외국인등록증하고 교통카드, 그리고 엄마 사진이 들어 있었어요.",
+      "rom": "Jigap aneneun oegugindeungrokjeunghago gyotongkadeu, geurigo eomma sajini deureo isseosseoyo.",
+      "tr": {
+        "ru": "В кошельке были карта иностранца, проездной и мамина фотография.",
+        "en": "Inside the wallet were my residence card, my transport card and a photo of my mum.",
+        "zh": "钱包里有外国人登录证、交通卡，还有妈妈的照片。",
+        "uz": "Hamyonda guvohnoma, yoʻl kartasi va onamning surati bor edi.",
+        "tg": "Дар ҳамён корти хориҷӣ, корти нақлиёт ва акси модарам буд."
+      }
+    },
+    {
+      "ko": "지하철에서 휴대폰을 꺼내다가 떨어뜨린 것 같았어요. 그래서 바로 유실물 센터에 전화했어요.",
+      "rom": "Jihacheoreseo hyudaeponeul kkeonaedaga tteoreotteurin geot gatasseoyo. Geuraeseo baro yusilmul senteoe jeonhwahaesseoyo.",
+      "tr": {
+        "ru": "Похоже, я уронил его, когда доставал телефон в метро. Поэтому сразу позвонил в бюро находок.",
+        "en": "I must have dropped it while taking out my phone on the subway. So I called the lost property office right away.",
+        "zh": "好像是在地铁上掏手机的时候掉了。所以我马上给失物招领中心打了电话。",
+        "uz": "Metroda telefon olayotib tushirib yuborgandim shekilli. Darhol topilmalar markaziga qoʻngʻiroq qildim.",
+        "tg": "Гумон кардам, дар метро телефонро бароварда истода афтондам. Фавран ба маркази ёфтаҳо занг задам."
+      },
+      "note": {
+        "ru": "꺼내다 — доставать",
+        "en": "꺼내다 = to take out",
+        "zh": "꺼내다＝掏出",
+        "uz": "chiqarmoq",
+        "tg": "баровардан"
+      }
+    },
+    {
+      "ko": "직원이 \"어떤 지갑이에요?\" 하고 물었어요. \"갈색이고 작은 지갑이에요.\" 하고 대답했어요.",
+      "rom": "Jigwoni \"eotteon jigabieyo?\" hago mureosseoyo. \"galsaegigo jageun jigabieyo.\" hago daedaphaesseoyo.",
+      "tr": {
+        "ru": "Сотрудник спросил: «Какой кошелёк?» Я ответил: «Маленький коричневый».",
+        "en": "The staff member asked, “What kind of wallet?” I answered, “A small brown one.”",
+        "zh": "工作人员问：“什么样的钱包？”我回答：“棕色的小钱包。”",
+        "uz": "Xodim «Qanday hamyon?» deb soʻradi. «Kichkina jigarrang», dedim.",
+        "tg": "Корманд пурсид: «Кадом ҳамён?» Ҷавоб додам: «Ҳамёни хурди қаҳваранг.»"
+      },
+      "note": {
+        "ru": "갈색 — коричневый",
+        "en": "갈색 = brown",
+        "zh": "갈색＝棕色",
+        "uz": "jigarrang",
+        "tg": "қаҳваранг"
+      }
+    },
+    {
+      "ko": "잃어버린 지 두 시간쯤 됐을 때 전화가 왔어요. 어떤 할머니께서 주워서 역에 맡기셨어요!",
+      "rom": "Ireobeorin ji du siganjjeum dwaesseul ttae jeonhwaga wasseoyo. Eotteon halmeonikkeseo juwoseo yeoge matgisyeosseoyo!",
+      "tr": {
+        "ru": "Часа через два после потери мне позвонили. Какая-то бабушка подобрала его и сдала на станцию!",
+        "en": "About two hours after I lost it, I got a call. An elderly lady had picked it up and handed it in at the station!",
+        "zh": "丢了大概两个小时后接到了电话。一位老奶奶捡到了，交给了车站！",
+        "uz": "Yoʻqotganimga ikki soatcha boʻlganda qoʻngʻiroq keldi. Bir buvijon topib, bekatga topshiribdi!",
+        "tg": "Тақрибан ду соат баъди гум кардан занг омад. Як бибӣ ёфта, ба истгоҳ супурдаанд!"
+      }
+    },
+    {
+      "ko": "한국 사람들은 정말 정직한 것 같아요. 그 할머니께 꼭 감사 인사를 드리고 싶어요.",
+      "rom": "Hanguk saramdeureun jeongmal jeongjikan geot gatayo. Geu halmeonikke kkok gamsa insareul deurigo sipeoyo.",
+      "tr": {
+        "ru": "Кажется, корейцы и правда очень честные. Очень хочу поблагодарить ту бабушку.",
+        "en": "Koreans really do seem honest. I really want to thank that lady.",
+        "zh": "韩国人好像真的很诚实。我很想好好谢谢那位奶奶。",
+        "uz": "Koreyslar haqiqatan halol shekilli. U buviga albatta rahmat aytmoqchiman.",
+        "tg": "Гумон мекунам, кореягиҳо воқеан ростқавланд. Мехоҳам ба он бибӣ ташаккур гӯям."
+      },
+      "note": {
+        "ru": "정직하다 — честный",
+        "en": "정직하다 = honest",
+        "zh": "정직하다＝诚实",
+        "uz": "halol",
+        "tg": "ростқавл"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 제 가방 못 봤어요? 아무리 찾아도 없어요.",
+        "rom": "Riwei ssi, je gabang mot bwasseoyo? Amuri chajado eopseoyo.",
+        "tr": {
+          "ru": "Ли Вэй, вы не видели мою сумку? Сколько ни ищу — нет.",
+          "en": "Li Wei, have you seen my bag? I can’t find it anywhere.",
+          "zh": "李伟，你看到我的包了吗？怎么找也找不到。",
+          "uz": "Li Vey, sumkamni koʻrmadingizmi? Qancha qidirsam ham yoʻq.",
+          "tg": "Ли Вей, сумкаамро надидед? Ҳар қадар ҷустам, нест."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "어떤 가방이요? 축구하기 전에 어디에 놓았어요?",
+        "rom": "Eotteon gabangiyo? Chukguhagi jeone eodie noasseoyo?",
+        "tr": {
+          "ru": "Какую сумку? Куда вы её положили перед футболом?",
+          "en": "Which bag? Where did you put it before football?",
+          "zh": "什么包？踢球前你放哪儿了？",
+          "uz": "Qanday sumka? Futboldan oldin qayerga qoʻydingiz?",
+          "tg": "Кадом сумка? Пеш аз футбол куҷо гузоштед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "검은색이고 큰 가방이에요. 안에 회사 노트북이 들어 있어요. 벤치 위에 놓은 것 같은데….",
+        "rom": "Geomeunsaegigo keun gabangieyo. Ane hoesa noteubugi deureo isseoyo. Benchi wie noeun geot gateunde….",
+        "tr": {
+          "ru": "Чёрная большая сумка. Внутри рабочий ноутбук. Кажется, я положил её на скамейку….",
+          "en": "A big black bag. My work laptop is inside. I think I put it on the bench….",
+          "zh": "黑色的大包，里面有公司的笔记本电脑。我好像放在长椅上了……",
+          "uz": "Katta qora sumka. Ichida ish noutbugi bor. Skameykaga qoʻygandim shekilli….",
+          "tg": "Сумкаи калони сиёҳ. Дарунаш ноутбуки корӣ. Гумон мекунам, дар курсӣ гузоштам…."
+        },
+        "note": {
+          "ru": "벤치 — скамейка",
+          "en": "벤치 = bench",
+          "zh": "벤치＝长椅",
+          "uz": "skameyka",
+          "tg": "курсӣ"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "벤치 위에는 수아 씨 물병만 놓여 있어요. 잃어버린 지 얼마나 됐어요?",
+        "rom": "Benchi wieneun Sua ssi mulbyeongman noyeo isseoyo. Ireobeorin ji eolmana dwaesseoyo?",
+        "tr": {
+          "ru": "На скамейке лежит только бутылка Суа. Сколько прошло с тех пор, как потеряли?",
+          "en": "There’s only 수아’s water bottle on the bench. How long has it been since you lost it?",
+          "zh": "长椅上只放着秀雅的水瓶。丢了多久了？",
+          "uz": "Skameykada faqat Suaning shishasi yotibdi. Yoʻqotganingizga qancha boʻldi?",
+          "tg": "Дар курсӣ танҳо шишаи Суа гузошта. Аз гум кардан чӣ қадар гузашт?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "한 시간쯤 됐어요. 큰일이에요. 내일 회의 자료가 다 들어 있어요!",
+        "rom": "Han siganjjeum dwaesseoyo. Keunirieyo. Naeil hoeui jaryoga da deureo isseoyo!",
+        "tr": {
+          "ru": "Где-то час. Беда. Там все материалы к завтрашнему совещанию!",
+          "en": "About an hour. This is bad. All my materials for tomorrow’s meeting are in there!",
+          "zh": "大概一个小时了。糟了，明天开会的资料全在里面！",
+          "uz": "Bir soatcha. Falokat. Ertangi yigʻilish hujjatlari hammasi ichida!",
+          "tg": "Тақрибан як соат. Бало. Ҳамаи маводи ҷаласаи фардо дарунаш!"
+        },
+        "note": {
+          "ru": "자료 — материалы",
+          "en": "자료 = materials, documents",
+          "zh": "자료＝资料",
+          "uz": "hujjatlar",
+          "tg": "мавод"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "침착하세요. 혹시 경기장 사무실에 가 봤어요? 누가 주워서 맡겼을 수도 있어요.",
+        "rom": "Chimchakaseyo. Hoksi gyeonggijang samusire ga bwasseoyo? Nuga juwoseo matgyeosseul sudo isseoyo.",
+        "tr": {
+          "ru": "Спокойно. Вы ходили в офис стадиона? Может, кто-то подобрал и сдал туда.",
+          "en": "Calm down. Have you tried the stadium office? Someone might have picked it up and handed it in.",
+          "zh": "别着急。你去球场办公室看过了吗？可能有人捡到交过去了。",
+          "uz": "Xotirjam boʻling. Stadion idorasiga bordingizmi? Kimdir topib topshirgan boʻlishi mumkin.",
+          "tg": "Ором бошед. Ба идораи стадион рафтед? Шояд касе ёфта супурдааст."
+        },
+        "note": {
+          "ru": "-았/었을 수도 있어요 — «возможно, …»",
+          "en": "-았/었을 수도 있어요 = “might have”",
+          "zh": "-았/었을 수도 있어요＝也可能",
+          "uz": "…gan boʻlishi mumkin",
+          "tg": "шояд"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "아니요, 아직이요. 지금 가 볼게요! …아, 저기 사무실 문이 열려 있어요.",
+        "rom": "Aniyo, ajigiyo. Jigeum ga bolgeyo! …a, jeogi samusil muni yeollyeo isseoyo.",
+        "tr": {
+          "ru": "Нет, ещё нет. Сейчас схожу! …О, вон дверь офиса открыта.",
+          "en": "No, not yet. I’ll go now! …Oh, the office door is open over there.",
+          "zh": "还没有。我现在去看看！……啊，那边办公室的门开着。",
+          "uz": "Yoʻq, hali emas. Hozir boraman! …Ana, idora eshigi ochiq.",
+          "tg": "Не, ҳоло не. Ҳозир меравам! …Ҳа, он ҷо дари идора кушода."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "저기 책상 위에 검은 가방이 놓여 있어요! 민준 씨 거 맞죠?",
+        "rom": "Jeogi chaeksang wie geomeun gabangi noyeo isseoyo! Minjun ssi geo matjyo?",
+        "tr": {
+          "ru": "Вон на столе лежит чёрная сумка! Ваша ведь?",
+          "en": "There’s a black bag on the desk over there! It’s yours, right?",
+          "zh": "那边桌子上放着一个黑色的包！是你的吧？",
+          "uz": "Ana stol ustida qora sumka yotibdi! Sizniki-ya?",
+          "tg": "Он ҷо дар болои миз сумкаи сиёҳ гузошта! Аз шумост-а?"
+        },
+        "note": {
+          "ru": "거 — вещь (= 것)",
+          "en": "거 = thing (= 것)",
+          "zh": "거＝东西（= 것）",
+          "uz": "narsa",
+          "tg": "чиз"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "지갑을 찾았어요!",
+    "fact": {
+      "ru": "Корея — одна из самых безопасных стран для потерянных вещей. Оставленный в кафе ноутбук или телефон часто так и лежит на столе, пока хозяин не вернётся. Найденные в метро вещи свозят в 유실물 센터, а на сайте Lost112 полиции можно найти свою вещь по фото. Отчасти дело в честности, отчасти — в камерах видеонаблюдения на каждом углу.",
+      "en": "Korea is one of the safest countries for lost property. A laptop or phone left in a café often just stays on the table until the owner comes back. Items found on the subway go to the 유실물 센터, and on the police site Lost112 you can find your item by its photo. Part of it is honesty, part of it is the CCTV cameras on every corner.",
+      "zh": "韩国是丢了东西最容易找回的国家之一。忘在咖啡馆里的笔记本电脑或手机，常常一直放在桌上等主人回来。地铁里捡到的东西会送到 유실물 센터，在警察的 Lost112 网站上还能按照片找自己的东西。一部分是因为诚实，一部分是因为到处都有监控摄像头。",
+      "uz": "Koreyada yoʻqolgan narsa koʻpincha topiladi. Politsiyaning Lost112 saytida rasm boʻyicha qidirish mumkin.",
+      "tg": "Дар Корея чизи гумшуда аксар вақт ёфт мешавад. Дар сайти Lost112-и полис аз рӯи акс ҷустуҷӯ кардан мумкин."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Опишите вещь, которую вы когда-то потеряли. Шаблоны: {place}에서 {thing}을/를 잃어버린 것 같아요 — 버스에서 우산을 잃어버린 것 같아요, кажется, я потерял зонт в автобусе; …-고 …-(으)ㄴ {thing}이에요 — 검은색이고 긴 우산이에요, это длинный чёрный зонт; 안에 {thing}이/가 들어 있어요.",
+      "en": "Describe something you once lost. Patterns: {place}에서 {thing}을/를 잃어버린 것 같아요 — 버스에서 우산을 잃어버린 것 같아요, I think I lost my umbrella on the bus; …-고 …-(으)ㄴ {thing}이에요 — 검은색이고 긴 우산이에요, it’s a long black umbrella; 안에 {thing}이/가 들어 있어요.",
+      "zh": "描述一件你曾经丢过的东西。句型：{place}에서 {thing}을/를 잃어버린 것 같아요 —— 버스에서 우산을 잃어버린 것 같아요，好像在公交车上丢了伞；…-고 …-(으)ㄴ {thing}이에요 —— 검은색이고 긴 우산이에요，是一把黑色的长伞；안에 {thing}이/가 들어 있어요。",
+      "uz": "Yoʻqotgan narsangizni tasvirlang: {place}에서 {thing}을/를 잃어버린 것 같아요; …-고 …-(으)ㄴ {thing}이에요.",
+      "tg": "Чизи гумкардаатонро тасвир кунед: {place}에서 {thing}을/를 잃어버린 것 같아요; …-고 …-(으)ㄴ {thing}이에요."
+    },
+    "summary": [
+      {
+        "ru": "-아/어 있어요 — состояние: 열려 있어요, 앉아 있어요",
+        "en": "-아/어 있어요 — state: 열려 있어요, 앉아 있어요",
+        "zh": "-아/어 있어요 —— 状态：열려 있어요、앉아 있어요",
+        "uz": "-아/어 있어요",
+        "tg": "-아/어 있어요"
+      },
+      {
+        "ru": "-(으)ㄴ 것 같아요 — наверное, я…",
+        "en": "-(으)ㄴ 것 같아요 — I think I…",
+        "zh": "-(으)ㄴ 것 같아요 —— 好像（做了）",
+        "uz": "-(으)ㄴ 것 같아요",
+        "tg": "-(으)ㄴ 것 같아요"
+      },
+      {
+        "ru": "어떤 …? — -고 -(으)ㄴ N; 들어 있어요",
+        "en": "어떤 …? — -고 -(으)ㄴ N; 들어 있어요",
+        "zh": "어떤 …? —— -고 -(으)ㄴ N；들어 있어요",
+        "uz": "어떤 …?",
+        "tg": "어떤 …?"
+      },
+      {
+        "ru": "-(으)ㄴ 지 … 됐어요 — прошло с тех пор",
+        "en": "-(으)ㄴ 지 … 됐어요 — it’s been … since",
+        "zh": "-(으)ㄴ 지 … 됐어요 —— ……已经……了",
+        "uz": "-(으)ㄴ 지 … 됐어요",
+        "tg": "-(으)ㄴ 지 … 됐어요"
+      }
+    ]
+  }
+}

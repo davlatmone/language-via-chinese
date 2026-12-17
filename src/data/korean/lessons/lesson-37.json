@@ -1,0 +1,1257 @@
+{
+  "id": "lesson-37",
+  "slug": "lesson-37",
+  "number": 37,
+  "status": "ready",
+  "track": "learn",
+  "hz": "운동",
+  "title": {
+    "ru": "Урок 37. Спорт и привычки",
+    "en": "Lesson 37. Sport and habits",
+    "zh": "第37课 · 运动和习惯",
+    "uz": "37-dars. Sport va odatlar",
+    "tg": "Дарси 37. Варзиш ва одатҳо"
+  },
+  "subtitle": {
+    "ru": "Рассказать, когда вы начали заниматься, что делаете одновременно и ради чего: -기 시작했어요, -(으)면서, -기 위해서, -기(가) 어려워요 / 쉬워요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Say when you started, what you do at the same time and why: -기 시작했어요, -(으)면서, -기 위해서, -기(가) 어려워요 / 쉬워요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "说说什么时候开始运动、同时做什么、为了什么：-기 시작했어요、-(으)면서、-기 위해서、-기(가) 어려워요／쉬워요。20个单词、4个语法、课文和对话。",
+    "uz": "Qachon boshlaganingiz, bir vaqtda nima qilishingiz va nima uchun: -기 시작했어요, -(으)면서, -기 위해서. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Кай сар кардед, ҳамзамон чӣ мекунед ва барои чӣ: -기 시작했어요, -(으)면서, -기 위해서. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 6",
+      "en": "Review of unit 6",
+      "zh": "复习第6单元",
+      "uz": "6-blokni takrorlash",
+      "tg": "Такрори блоки 6"
+    },
+    "gram": {
+      "ru": "Грамматика: -기 시작했어요, -(으)면서, -기 위해서 / N을 위해서, -기(가) 어려워요 / 쉬워요",
+      "en": "Grammar: -기 시작했어요, -(으)면서, -기 위해서 / N을 위해서, -기(가) 어려워요 / 쉬워요",
+      "zh": "语法：-기 시작했어요、-(으)면서、-기 위해서 / N을 위해서、-기(가) 어려워요 / 쉬워요",
+      "uz": "Grammatika: -기 시작했어요, -(으)면서, -기 위해서 / N을 위해서, -기(가) 어려워요 / 쉬워요",
+      "tg": "Грамматика: -기 시작했어요, -(으)면서, -기 위해서 / N을 위해서, -기(가) 어려워요 / 쉬워요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 6: планы, опыт, определения, дорога и впечатления.",
+      "en": "Recall unit 6: plans, experience, modifiers, directions and impressions.",
+      "zh": "复习第6单元：计划、经验、定语、问路和感想。",
+      "uz": "6-blokni eslang: reja, tajriba, aniqlovchilar, yoʻl, taassurot.",
+      "tg": "Блоки 6-ро ёд кунед: нақша, таҷриба, муайянкунандаҳо, роҳ, таассурот."
+    },
+    "words": {
+      "ru": "20 слов о спорте: «бег», «бассейн», «худеть», «мышцы», «выносливость», «привычка», «пот», «цель».",
+      "en": "20 sport words: “running”, “pool”, “to lose weight”, “muscles”, “stamina”, “habit”, “sweat”, “goal”.",
+      "zh": "20个运动用词：“跑步”“游泳池”“减肥”“肌肉”“体力”“习惯”“汗”“目标”。",
+      "uz": "Sport haqida 20 soʻz: «yugurish», «basseyn», «ozmoq», «mushak», «odat», «maqsad».",
+      "tg": "20 калима дар бораи варзиш: «давидан», «ҳавзи шиноварӣ», «лоғар шудан», «мушак», «одат», «мақсад»."
+    },
+    "gram": {
+      "ru": "Учимся говорить о начале привычки, о двух действиях сразу («слушаю музыку и бегу»), о цели и о том, насколько что-то трудно делать.",
+      "en": "We learn to talk about starting a habit, doing two things at once (“I run while listening to music”), about goals and how hard something is to do.",
+      "zh": "我们来学说开始一个习惯、同时做两件事（“边听音乐边跑步”）、目的，以及做某事难不难。",
+      "uz": "Odat boshlash, ikki ishni birga qilish, maqsad va qiyinlik haqida gapirishni oʻrganamiz.",
+      "tg": "Дар бораи оғози одат, ду кор якҷоя, мақсад ва душворӣ гап заданро меомӯзем."
+    },
+    "text": {
+      "ru": "После Пусана Минджун и Ли Вэй решили заняться спортом. Ли Вэй пишет об этом. Найдите все -기 시작했어요 и -(으)면서.",
+      "en": "After Busan, Minjun and Li Wei have decided to get fit. Li Wei writes about it. Find every -기 시작했어요 and -(으)면서.",
+      "zh": "从釜山回来后，民俊和李伟决定开始运动。李伟写下了这件事。找出所有的 -기 시작했어요 和 -(으)면서。",
+      "uz": "Pusandan keyin Minjun va Li Vey sport bilan shugʻullanishga qaror qildi.",
+      "tg": "Баъди Пусан Минҷун ва Ли Вей қарор доданд варзиш кунанд."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Друзья встречаются утром у реки Хан на пробежке. Сначала послушайте, потом выберите роль.",
+      "en": "The friends meet for a morning run by the Han River. Listen first, then pick a role.",
+      "zh": "两人早上在汉江边跑步碰面。先听，再选一个角色。",
+      "uz": "Doʻstlar ertalab Xan daryosi boʻyida yugurishda uchrashadi.",
+      "tg": "Дӯстон субҳ дар соҳили Ҳан ҳангоми давидан вомехӯранд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Мы решили поехать в Пусан.»",
+        "en": "“We’ve decided to go to Busan.”",
+        "zh": "“我们决定去釜山。”",
+        "uz": "«Pusanga borishga qaror qildik.»",
+        "tg": "«Қарор додем ба Пусан равем.»"
+      },
+      "options": [
+        "부산에 가기로 해요 했어요.",
+        "부산에 가기로 했어요.",
+        "부산에 가려고 했기로요."
+      ],
+      "answer": "부산에 가기로 했어요.",
+      "why": {
+        "ru": "решение → -기로 했어요",
+        "en": "decision → -기로 했어요",
+        "zh": "决定 → -기로 했어요",
+        "uz": "→ 가기로 했어요",
+        "tg": "→ 가기로 했어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я ни разу не ел сырую рыбу.»",
+        "en": "“I’ve never eaten raw fish.”",
+        "zh": "“我从没吃过生鱼片。”",
+        "uz": "«Hech qachon xom baliq yemaganman.»",
+        "tg": "«Ягон бор моҳии хом нахӯрдаам.»"
+      },
+      "options": [
+        "회를 먹은 적이 없어요.",
+        "회를 먹는 적이 없어요.",
+        "회를 먹을 적이 없어요."
+      ],
+      "answer": "회를 먹은 적이 없어요.",
+      "why": {
+        "ru": "опыт → -(으)ㄴ 적이 없어요",
+        "en": "experience → -(으)ㄴ 적이 없어요",
+        "zh": "经验 → -(으)ㄴ 적이 없어요",
+        "uz": "→ 먹은 적",
+        "tg": "→ 먹은 적"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Номер, из которого видно море.»",
+        "en": "“A room with a sea view.”",
+        "zh": "“能看到海的房间。”",
+        "uz": "«Dengiz koʻrinadigan xona.»",
+        "tg": "«Утоқи бо манзараи баҳр.»"
+      },
+      "options": [
+        "바다가 볼 방",
+        "바다가 보이는 방",
+        "바다가 보인 방이"
+      ],
+      "answer": "바다가 보이는 방",
+      "why": {
+        "ru": "сейчас → -는",
+        "en": "present → -는",
+        "zh": "现在 → -는",
+        "uz": "→ 보이는",
+        "tg": "→ 보이는"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Идите прямо, а потом поверните налево.»",
+        "en": "“Go straight, then turn left.”",
+        "zh": "“一直走，然后往左拐。”",
+        "uz": "«Toʻgʻri borib, chapga buriling.»",
+        "tg": "«Рост рафта, ба чап гардед.»"
+      },
+      "options": [
+        "쭉 가다가 왼쪽으로 도세요.",
+        "쭉 가다서 왼쪽으로 도세요.",
+        "쭉 가다가 왼쪽에 돌으세요."
+      ],
+      "answer": "쭉 가다가 왼쪽으로 도세요.",
+      "why": {
+        "ru": "-다가 + (으)로 도세요",
+        "en": "-다가 + (으)로 도세요",
+        "zh": "-다가 + (으)로 도세요",
+        "uz": "→ 가다가 … 도세요",
+        "tg": "→ 가다가 … 도세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Кажется, идёт дождь.»",
+        "en": "“It seems to be raining.”",
+        "zh": "“好像在下雨。”",
+        "uz": "«Yomgʻir yogʻayapti shekilli.»",
+        "tg": "«Гумон мекунам, борон меборад.»"
+      },
+      "options": [
+        "비가 오은 것 같아요.",
+        "비가 온는 것 같아요.",
+        "비가 오는 것 같아요."
+      ],
+      "answer": "비가 오는 것 같아요.",
+      "why": {
+        "ru": "глагол сейчас → -는 것 같아요",
+        "en": "verb now → -는 것 같아요",
+        "zh": "动词现在 → -는 것 같아요",
+        "uz": "→ 오는",
+        "tg": "→ 오는"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "축구",
+      "rom": "chukgu",
+      "meaning": {
+        "ru": "футбол",
+        "en": "football, soccer",
+        "zh": "足球",
+        "uz": "futbol",
+        "tg": "футбол"
+      },
+      "note": {
+        "ru": "축구를 해요 — играю в футбол",
+        "en": "축구를 해요 = I play football",
+        "zh": "축구를 해요＝踢足球",
+        "uz": "futbol oʻynayman",
+        "tg": "футбол бозӣ мекунам"
+      }
+    },
+    {
+      "ko": "농구",
+      "rom": "nonggu",
+      "meaning": {
+        "ru": "баскетбол",
+        "en": "basketball",
+        "zh": "篮球",
+        "uz": "basketbol",
+        "tg": "баскетбол"
+      }
+    },
+    {
+      "ko": "달리기",
+      "rom": "dalligi",
+      "meaning": {
+        "ru": "бег",
+        "en": "running",
+        "zh": "跑步",
+        "uz": "yugurish",
+        "tg": "давидан"
+      },
+      "note": {
+        "ru": "달리다 — бегать",
+        "en": "달리다 = to run",
+        "zh": "달리다＝跑",
+        "uz": "yugurmoq",
+        "tg": "давидан"
+      }
+    },
+    {
+      "ko": "줄넘기",
+      "rom": "julleomgi",
+      "meaning": {
+        "ru": "скакалка",
+        "en": "skipping rope, jump rope",
+        "zh": "跳绳",
+        "uz": "arqon sakrash",
+        "tg": "ресмонҷаҳӣ"
+      }
+    },
+    {
+      "ko": "요가",
+      "rom": "yoga",
+      "meaning": {
+        "ru": "йога",
+        "en": "yoga",
+        "zh": "瑜伽",
+        "uz": "yoga",
+        "tg": "йога"
+      }
+    },
+    {
+      "ko": "스트레칭",
+      "rom": "seuteureching",
+      "meaning": {
+        "ru": "растяжка",
+        "en": "stretching",
+        "zh": "拉伸",
+        "uz": "choʻzilish mashqi",
+        "tg": "кашиш"
+      }
+    },
+    {
+      "ko": "수영장",
+      "rom": "suyeongjang",
+      "meaning": {
+        "ru": "бассейн",
+        "en": "swimming pool",
+        "zh": "游泳池",
+        "uz": "basseyn",
+        "tg": "ҳавзи шиноварӣ"
+      }
+    },
+    {
+      "ko": "헬스장",
+      "rom": "helseujang",
+      "meaning": {
+        "ru": "тренажёрный зал",
+        "en": "gym",
+        "zh": "健身房",
+        "uz": "sport zali",
+        "tg": "толори варзиш"
+      },
+      "note": {
+        "ru": "헬스 — от английского health",
+        "en": "헬스 comes from English “health”",
+        "zh": "헬스 来自英语 health",
+        "uz": "inglizcha health",
+        "tg": "аз англисии health"
+      }
+    },
+    {
+      "ko": "근육",
+      "rom": "geunyuk",
+      "meaning": {
+        "ru": "мышцы",
+        "en": "muscle",
+        "zh": "肌肉",
+        "uz": "mushak",
+        "tg": "мушак"
+      }
+    },
+    {
+      "ko": "체력",
+      "rom": "cheryeok",
+      "meaning": {
+        "ru": "выносливость, физическая форма",
+        "en": "stamina, fitness",
+        "zh": "体力",
+        "uz": "chidamlilik",
+        "tg": "тобоварӣ"
+      },
+      "note": {
+        "ru": "체력이 좋아요 — хорошая форма",
+        "en": "체력이 좋아요 = I’m fit",
+        "zh": "체력이 좋아요＝体力好",
+        "uz": "chidamli",
+        "tg": "тобовар"
+      }
+    },
+    {
+      "ko": "땀",
+      "rom": "ttam",
+      "meaning": {
+        "ru": "пот",
+        "en": "sweat",
+        "zh": "汗",
+        "uz": "ter",
+        "tg": "арақ"
+      },
+      "note": {
+        "ru": "땀이 나요 — потею",
+        "en": "땀이 나요 = I’m sweating",
+        "zh": "땀이 나요＝出汗",
+        "uz": "terlayman",
+        "tg": "арақ мекунам"
+      }
+    },
+    {
+      "ko": "살을 빼다",
+      "rom": "sareul ppaeda",
+      "meaning": {
+        "ru": "худеть",
+        "en": "to lose weight",
+        "zh": "减肥",
+        "uz": "ozmoq",
+        "tg": "вазн кам кардан"
+      },
+      "note": {
+        "ru": "살이 빠졌어요 — похудел",
+        "en": "살이 빠졌어요 = I’ve lost weight",
+        "zh": "살이 빠졌어요＝瘦了",
+        "uz": "ozdim",
+        "tg": "лоғар шудам"
+      }
+    },
+    {
+      "ko": "살이 찌다",
+      "rom": "sari jjida",
+      "meaning": {
+        "ru": "толстеть",
+        "en": "to gain weight",
+        "zh": "长胖",
+        "uz": "semirmoq",
+        "tg": "фарбеҳ шудан"
+      },
+      "note": {
+        "ru": "살이 쪘어요 — поправился",
+        "en": "살이 쪘어요 = I’ve put on weight",
+        "zh": "살이 쪘어요＝胖了",
+        "uz": "semirdim",
+        "tg": "фарбеҳ шудам"
+      }
+    },
+    {
+      "ko": "다이어트",
+      "rom": "daieoteu",
+      "meaning": {
+        "ru": "диета",
+        "en": "diet",
+        "zh": "减肥，节食",
+        "uz": "parhez",
+        "tg": "парҳез"
+      },
+      "note": {
+        "ru": "다이어트 중이에요 — я на диете",
+        "en": "다이어트 중이에요 = I’m on a diet",
+        "zh": "다이어트 중이에요＝我在减肥",
+        "uz": "parhezdaman",
+        "tg": "дар парҳезам"
+      }
+    },
+    {
+      "ko": "습관",
+      "rom": "seupgwan",
+      "meaning": {
+        "ru": "привычка",
+        "en": "habit",
+        "zh": "习惯",
+        "uz": "odat",
+        "tg": "одат"
+      },
+      "note": {
+        "ru": "좋은 습관 — хорошая привычка",
+        "en": "좋은 습관 = a good habit",
+        "zh": "좋은 습관＝好习惯",
+        "uz": "yaxshi odat",
+        "tg": "одати хуб"
+      }
+    },
+    {
+      "ko": "꾸준히",
+      "rom": "kkujunhi",
+      "meaning": {
+        "ru": "регулярно, постоянно",
+        "en": "steadily, regularly",
+        "zh": "坚持不懈地",
+        "uz": "muntazam",
+        "tg": "мунтазам"
+      },
+      "note": {
+        "ru": "꾸준히 운동해요 — регулярно занимаюсь",
+        "en": "꾸준히 운동해요 = I exercise regularly",
+        "zh": "꾸준히 운동해요＝坚持运动",
+        "uz": "muntazam shugʻullanaman",
+        "tg": "мунтазам машқ мекунам"
+      }
+    },
+    {
+      "ko": "목표",
+      "rom": "mokpyo",
+      "meaning": {
+        "ru": "цель",
+        "en": "goal",
+        "zh": "目标",
+        "uz": "maqsad",
+        "tg": "мақсад"
+      },
+      "note": {
+        "ru": "올해 목표 — цель на этот год",
+        "en": "올해 목표 = this year’s goal",
+        "zh": "올해 목표＝今年的目标",
+        "uz": "bu yilgi maqsad",
+        "tg": "мақсади имсол"
+      }
+    },
+    {
+      "ko": "경기",
+      "rom": "gyeonggi",
+      "meaning": {
+        "ru": "матч, игра",
+        "en": "match, game",
+        "zh": "比赛",
+        "uz": "oʻyin, musobaqa",
+        "tg": "бозӣ, мусобиқа"
+      },
+      "note": {
+        "ru": "축구 경기 — футбольный матч",
+        "en": "축구 경기 = football match",
+        "zh": "축구 경기＝足球比赛",
+        "uz": "futbol oʻyini",
+        "tg": "бозии футбол"
+      }
+    },
+    {
+      "ko": "이기다",
+      "rom": "igida",
+      "meaning": {
+        "ru": "побеждать",
+        "en": "to win",
+        "zh": "赢",
+        "uz": "yutmoq",
+        "tg": "ғалаба кардан"
+      }
+    },
+    {
+      "ko": "지다",
+      "rom": "jida",
+      "meaning": {
+        "ru": "проигрывать",
+        "en": "to lose (a game)",
+        "zh": "输",
+        "uz": "yutqazmoq",
+        "tg": "мағлуб шудан"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -기 시작했어요 — начал",
+          "en": "1. -기 시작했어요 — started",
+          "zh": "1. -기 시작했어요 —— 开始……了",
+          "uz": "1. -기 시작했어요 — boshladim",
+          "tg": "1. -기 시작했어요 — сар кардам"
+        },
+        "body": {
+          "ru": "-기 превращает глагол в «делание» (как «бег», «чтение»), а 시작하다 — «начинать». Вместе: -기 시작했어요 — «начал делать»: 지난달부터 수영을 배우기 시작했어요 — с прошлого месяца начал учиться плавать; 비가 오기 시작했어요 — пошёл дождь. С существительным проще: 운동을 시작했어요. Противоположность — 그만두다 «бросить»: 담배를 그만뒀어요.",
+          "en": "-기 turns a verb into “doing” (like “running”, “reading”), and 시작하다 means “to start”. Together, -기 시작했어요 = “started doing”: 지난달부터 수영을 배우기 시작했어요 = I started learning to swim last month; 비가 오기 시작했어요 = it started raining. With a noun it’s simpler: 운동을 시작했어요. The opposite is 그만두다 “to quit”: 담배를 그만뒀어요.",
+          "zh": "-기 把动词变成“做……这件事”（像“跑步”“读书”），시작하다 是“开始”。合起来 -기 시작했어요＝“开始做……了”：지난달부터 수영을 배우기 시작했어요＝上个月开始学游泳；비가 오기 시작했어요＝开始下雨了。名词更简单：운동을 시작했어요。反义是 그만두다“放弃、不做了”：담배를 그만뒀어요。",
+          "uz": "Feʼl + -기 시작했어요 = …ni boshladim: 배우기 시작했어요. Teskarisi: 그만두다.",
+          "tg": "Феъл + -기 시작했어요 = … сар кардам: 배우기 시작했어요. Муқобил: 그만두다."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -(으)면서 — одновременно",
+          "en": "2. -(으)면서 — while (at the same time)",
+          "zh": "2. -(으)면서 —— 一边……一边",
+          "uz": "2. -(으)면서 — bir vaqtda",
+          "tg": "2. -(으)면서 — ҳамзамон"
+        },
+        "body": {
+          "ru": "-(으)면서 соединяет два действия, которые делает один и тот же человек в одно время: 음악을 들으면서 달려요 — бегу, слушая музыку; 밥을 먹으면서 텔레비전을 봐요 — ем и смотрю телевизор. Гласная и ㄹ + 면서, согласная + 으면서: 걸으면서 (걷다 → ㄷ → ㄹ), 만들면서. Важно: оба действия делает один человек. «Я готовлю, а он смотрит» так не скажешь.",
+          "en": "-(으)면서 joins two actions done by the same person at the same time: 음악을 들으면서 달려요 = I run while listening to music; 밥을 먹으면서 텔레비전을 봐요 = I watch TV while eating. Vowel and ㄹ + 면서, consonant + 으면서: 걸으면서 (걷다: ㄷ → ㄹ), 만들면서. Key point: both actions are done by one person. You can’t say “I cook while he watches” with it.",
+          "zh": "-(으)면서 连接同一个人同时做的两个动作：음악을 들으면서 달려요＝边听音乐边跑步；밥을 먹으면서 텔레비전을 봐요＝边吃饭边看电视。元音和 ㄹ + 면서，辅音 + 으면서：걸으면서（걷다：ㄷ → ㄹ）、만들면서。注意：两个动作必须是同一个人做的。“我做饭，他看电视”不能这样说。",
+          "uz": "Bir odam ikki ishni birga: 음악을 들으면서 달려요.",
+          "tg": "Як одам ду корро якҷоя: 음악을 들으면서 달려요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -기 위해서 / N을 위해서 — чтобы, ради",
+          "en": "3. -기 위해서 / N을 위해서 — in order to, for",
+          "zh": "3. -기 위해서／N을 위해서 —— 为了",
+          "uz": "3. -기 위해서 / N을 위해서 — uchun",
+          "tg": "3. -기 위해서 / N을 위해서 — барои"
+        },
+        "body": {
+          "ru": "Цель: -기 위해서 «для того чтобы»: 살을 빼기 위해서 매일 걸어요 — чтобы похудеть, хожу каждый день. С существительным — N을/를 위해서: 건강을 위해서 — ради здоровья; 가족을 위해서 — ради семьи. Похоже на -(으)려고 (урок 22), но -기 위해서 звучит серьёзнее, книжнее, и после него можно просьбу: 합격하기 위해서 열심히 공부하세요.",
+          "en": "Purpose: -기 위해서 “in order to”: 살을 빼기 위해서 매일 걸어요 = I walk every day to lose weight. With a noun: N을/를 위해서 — 건강을 위해서 = for my health; 가족을 위해서 = for my family. It’s similar to -(으)려고 (lesson 22), but -기 위해서 sounds more serious and bookish, and you can follow it with a request: 합격하기 위해서 열심히 공부하세요.",
+          "zh": "目的：-기 위해서“为了……”：살을 빼기 위해서 매일 걸어요＝为了减肥，我每天走路。名词用 N을/를 위해서：건강을 위해서＝为了健康；가족을 위해서＝为了家人。和 -(으)려고（第22课）相近，但 -기 위해서 更郑重、更书面，后面还可以接请求句：합격하기 위해서 열심히 공부하세요。",
+          "uz": "Maqsad: -기 위해서 — …ish uchun: 살을 빼기 위해서. Ot: 건강을 위해서.",
+          "tg": "Мақсад: -기 위해서 — барои: 살을 빼기 위해서. Исм: 건강을 위해서."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -기(가) 어려워요 / 쉬워요 — трудно / легко делать",
+          "en": "4. -기(가) 어려워요 / 쉬워요 — hard / easy to do",
+          "zh": "4. -기(가) 어려워요／쉬워요 —— ……很难／很容易",
+          "uz": "4. -기(가) 어려워요 / 쉬워요 — qilish qiyin / oson",
+          "tg": "4. -기(가) 어려워요 / 쉬워요 — кардан душвор / осон"
+        },
+        "body": {
+          "ru": "Тот же -기 + 이/가 + оценка: 아침에 일찍 일어나기가 힘들어요 — рано вставать тяжело; 이 운동은 집에서 하기 쉬워요 — это упражнение легко делать дома; 매운 음식은 먹기 어려워요. 가 часто опускают: 하기 쉬워요. С 좋다/싫다 будет в уроке 41: -기 좋아요, -기 싫어요.",
+          "en": "The same -기 + 이/가 + an evaluation: 아침에 일찍 일어나기가 힘들어요 = getting up early is hard; 이 운동은 집에서 하기 쉬워요 = this exercise is easy to do at home; 매운 음식은 먹기 어려워요. 가 is often dropped: 하기 쉬워요. With 좋다/싫다 it comes in lesson 41: -기 좋아요, -기 싫어요.",
+          "zh": "同样的 -기 + 이/가 + 评价：아침에 일찍 일어나기가 힘들어요＝早起很难；이 운동은 집에서 하기 쉬워요＝这个运动在家很容易做；매운 음식은 먹기 어려워요。가 常常省略：하기 쉬워요。和 좋다／싫다 连用在第41课：-기 좋아요、-기 싫어요。",
+          "uz": "-기(가) + baho: 일어나기가 힘들어요, 하기 쉬워요.",
+          "tg": "-기(가) + баҳо: 일어나기가 힘들어요, 하기 쉬워요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-기 시작했어요",
+          "examples": "배우기 시작했어요 · 오기 시작했어요",
+          "label": {
+            "ru": "начал",
+            "en": "started",
+            "zh": "开始",
+            "uz": "boshladi",
+            "tg": "сар кард"
+          }
+        },
+        {
+          "form": "N을/를 시작했어요",
+          "examples": "운동을 시작했어요",
+          "label": {
+            "ru": "с существительным",
+            "en": "with a noun",
+            "zh": "名词",
+            "uz": "ot bilan",
+            "tg": "бо исм"
+          }
+        },
+        {
+          "form": "V-는 것을 그만뒀어요 / N을 그만뒀어요",
+          "examples": "담배를 그만뒀어요",
+          "label": {
+            "ru": "бросил",
+            "en": "quit",
+            "zh": "不做了",
+            "uz": "tashladi",
+            "tg": "партофт"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "-면서",
+          "examples": "보면서 · 만들면서",
+          "label": {
+            "ru": "после гласной и ㄹ",
+            "en": "after a vowel and ㄹ",
+            "zh": "元音和 ㄹ 后",
+            "uz": "unli va ㄹdan keyin",
+            "tg": "баъди садонок ва ㄹ"
+          }
+        },
+        {
+          "form": "-으면서",
+          "examples": "먹으면서 · 들으면서",
+          "label": {
+            "ru": "после согласной",
+            "en": "after a consonant",
+            "zh": "辅音后",
+            "uz": "undoshdan keyin",
+            "tg": "баъди ҳамсадо"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-기 위해서",
+          "examples": "살을 빼기 위해서 걸어요",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "N을/를 위해서",
+          "examples": "건강을 위해서 · 가족을 위해서",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-기(가) 어려워요 / 힘들어요",
+          "examples": "일찍 일어나기가 힘들어요",
+          "label": {
+            "ru": "трудно",
+            "en": "hard",
+            "zh": "难",
+            "uz": "qiyin",
+            "tg": "душвор"
+          }
+        },
+        {
+          "form": "-기(가) 쉬워요",
+          "examples": "집에서 하기 쉬워요",
+          "label": {
+            "ru": "легко",
+            "en": "easy",
+            "zh": "容易",
+            "uz": "oson",
+            "tg": "осон"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "지난주부터 아침마다 한강에서 달리기 시작했어요.",
+        "rom": "Jinanjubuteo achimmada hangangeseo dalligi sijakaesseoyo.",
+        "tr": {
+          "ru": "С прошлой недели я каждое утро начал бегать у реки Хан.",
+          "en": "Since last week I’ve started running by the Han River every morning.",
+          "zh": "从上周开始，我每天早上在汉江边跑步。",
+          "uz": "Oʻtgan haftadan beri har tong Xan boʻyida yugurishni boshladim.",
+          "tg": "Аз ҳафтаи гузашта ҳар субҳ дар соҳили Ҳан давиданро сар кардам."
+        }
+      },
+      {
+        "ko": "저는 음악을 들으면서 달려요.",
+        "rom": "Jeoneun eumageul deureumyeonseo dallyeoyo.",
+        "tr": {
+          "ru": "Я бегаю, слушая музыку.",
+          "en": "I run while listening to music.",
+          "zh": "我边听音乐边跑步。",
+          "uz": "Musiqa tinglab yuguraman.",
+          "tg": "Мусиқӣ гӯш карда медавам."
+        }
+      },
+      {
+        "ko": "살을 빼기 위해서 밤에는 라면을 안 먹어요.",
+        "rom": "Sareul ppaegi wihaeseo bameneun ramyeoneul an meogeoyo.",
+        "tr": {
+          "ru": "Чтобы похудеть, я не ем рамён по вечерам.",
+          "en": "I don’t eat ramyeon at night so I can lose weight.",
+          "zh": "为了减肥，我晚上不吃方便面。",
+          "uz": "Ozish uchun kechasi ramyon yemayman.",
+          "tg": "Барои лоғар шудан шабона рамён намехӯрам."
+        }
+      },
+      {
+        "ko": "건강을 위해서 계단으로 다녀요.",
+        "rom": "Geongangeul wihaeseo gyedaneuro danyeoyo.",
+        "tr": {
+          "ru": "Ради здоровья хожу по лестнице.",
+          "en": "For my health I take the stairs.",
+          "zh": "为了健康我走楼梯。",
+          "uz": "Salomatlik uchun zinadan yuraman.",
+          "tg": "Барои саломатӣ аз зина меравам."
+        }
+      },
+      {
+        "ko": "운동은 시작하기는 쉬운데 꾸준히 하기가 어려워요.",
+        "rom": "Undongeun sijakagineun swiunde kkujunhi hagiga eoryeowoyo.",
+        "tr": {
+          "ru": "Начать заниматься легко, а заниматься регулярно — трудно.",
+          "en": "Starting to exercise is easy, but keeping it up is hard.",
+          "zh": "开始运动很容易，坚持下去很难。",
+          "uz": "Boshlash oson, muntazam davom ettirish qiyin.",
+          "tg": "Сар кардан осон, мунтазам давом додан душвор."
+        }
+      },
+      {
+        "ko": "어제 축구 경기에서 우리 팀이 이겼어요!",
+        "rom": "Eoje chukgu gyeonggieseo uri timi igyeosseoyo!",
+        "tr": {
+          "ru": "Вчера наша команда выиграла футбольный матч!",
+          "en": "Our team won the football match yesterday!",
+          "zh": "昨天的足球比赛我们队赢了！",
+          "uz": "Kecha futbol oʻyinida jamoamiz yutdi!",
+          "tg": "Дирӯз дастаи мо дар бозии футбол ғалаба кард!"
+        },
+        "note": {
+          "ru": "팀 — команда",
+          "en": "팀 = team",
+          "zh": "팀＝队",
+          "uz": "jamoa",
+          "tg": "даста"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "지난달부터 요가를 __ 시작했어요.",
+        "options": [
+          "배우고",
+          "배우기"
+        ],
+        "answer": "배우기",
+        "why": {
+          "ru": "«начал» → -기 시작했어요",
+          "en": "“started” → -기 시작했어요",
+          "zh": "“开始” → -기 시작했어요",
+          "uz": "→ 배우기",
+          "tg": "→ 배우기"
+        }
+      },
+      {
+        "question": "갑자기 비가 오__ 시작했어요.",
+        "options": [
+          "기",
+          "게"
+        ],
+        "answer": "기",
+        "why": {
+          "ru": "-기 시작했어요",
+          "en": "-기 시작했어요",
+          "zh": "-기 시작했어요",
+          "uz": "→ 오기",
+          "tg": "→ 오기"
+        }
+      },
+      {
+        "question": "저는 커피를 __ 책을 읽어요.",
+        "options": [
+          "마시면서",
+          "마시으면서"
+        ],
+        "answer": "마시면서",
+        "why": {
+          "ru": "гласная → 면서",
+          "en": "vowel → 면서",
+          "zh": "元音 → 면서",
+          "uz": "→ 마시면서",
+          "tg": "→ 마시면서"
+        }
+      },
+      {
+        "question": "친구하고 __ 공원을 한 바퀴 돌았어요.",
+        "options": [
+          "이야기하면",
+          "이야기하면서"
+        ],
+        "answer": "이야기하면서",
+        "why": {
+          "ru": "одновременно → -(으)면서",
+          "en": "at the same time → -(으)면서",
+          "zh": "同时 → -(으)면서",
+          "uz": "→ 하면서",
+          "tg": "→ 하면서"
+        }
+      },
+      {
+        "question": "길을 __ 휴대폰을 보지 마세요.",
+        "options": [
+          "걷으면서",
+          "걸으면서"
+        ],
+        "answer": "걸으면서",
+        "why": {
+          "ru": "걷다: ㄷ → ㄹ",
+          "en": "걷다: ㄷ → ㄹ",
+          "zh": "걷다：ㄷ → ㄹ",
+          "uz": "→ 걸으면서",
+          "tg": "→ 걸으면서"
+        }
+      },
+      {
+        "question": "근육을 __ 위해서 헬스장에 다녀요.",
+        "options": [
+          "만들기",
+          "만들어"
+        ],
+        "answer": "만들기",
+        "why": {
+          "ru": "цель → -기 위해서",
+          "en": "purpose → -기 위해서",
+          "zh": "目的 → -기 위해서",
+          "uz": "→ 만들기",
+          "tg": "→ 만들기"
+        }
+      },
+      {
+        "question": "가족__ 위해서 열심히 일해요.",
+        "options": [
+          "이",
+          "을"
+        ],
+        "answer": "을",
+        "why": {
+          "ru": "N을/를 위해서",
+          "en": "N을/를 위해서",
+          "zh": "N을/를 위해서",
+          "uz": "→ 을",
+          "tg": "→ 을"
+        }
+      },
+      {
+        "question": "이 책은 글씨가 커서 읽기 __.",
+        "options": [
+          "쉽어요",
+          "쉬워요"
+        ],
+        "answer": "쉬워요",
+        "why": {
+          "ru": "-기 쉽다: ㅂ → 워요",
+          "en": "-기 쉽다: ㅂ → 워요",
+          "zh": "-기 쉽다：ㅂ → 워요",
+          "uz": "→ 쉬워요",
+          "tg": "→ 쉬워요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "부산에서 맛있는 걸 너무 많이 먹어서 살이 3킬로그램이나 쪘어요.",
+      "rom": "Busaneseo masinneun geol neomu mani meogeoseo sari 3killogeuraemina jjyeosseoyo.",
+      "tr": {
+        "ru": "В Пусане я съел столько вкусного, что поправился на целых 3 кг.",
+        "en": "I ate so much good food in Busan that I put on a whole 3 kg.",
+        "zh": "在釜山吃了太多好吃的，胖了足足3公斤。",
+        "uz": "Pusanda juda koʻp mazali taom yeb, 3 kilo semirdim.",
+        "tg": "Дар Пусан бисёр хӯрок хӯрда, 3 кило фарбеҳ шудам."
+      },
+      "note": {
+        "ru": "N(이)나 — «целых» (больше, чем ожидал)",
+        "en": "N(이)나 = “as much as”",
+        "zh": "N(이)나＝竟然……之多",
+        "uz": "…gacha",
+        "tg": "то"
+      }
+    },
+    {
+      "ko": "그래서 민준 씨하고 같이 운동하기로 했어요. 올해 목표는 5킬로그램 빼기예요.",
+      "rom": "Geuraeseo Minjun ssihago gachi undonghagiro haesseoyo. Olhae mokpyoneun 5killogeuraem ppaegiyeyo.",
+      "tr": {
+        "ru": "Поэтому мы с Минджуном решили заниматься спортом вместе. Цель на год — сбросить 5 кг.",
+        "en": "So Minjun and I decided to exercise together. This year’s goal is to lose 5 kg.",
+        "zh": "所以我和民俊决定一起运动。今年的目标是减掉5公斤。",
+        "uz": "Shuning uchun Minjun bilan birga sport qilishga qaror qildik. Maqsad — 5 kilo ozish.",
+        "tg": "Барои ҳамин бо Минҷун қарор додем якҷоя варзиш кунем. Мақсад — 5 кило кам кардан."
+      }
+    },
+    {
+      "ko": "지난주부터 아침 여섯 시 반에 한강에서 달리기 시작했어요.",
+      "rom": "Jinanjubuteo achim yeoseot si bane hangangeseo dalligi sijakaesseoyo.",
+      "tr": {
+        "ru": "С прошлой недели начали бегать у Хангана в полседьмого утра.",
+        "en": "Since last week we’ve started running by the Han River at 6:30 in the morning.",
+        "zh": "从上周开始，早上六点半在汉江边跑步。",
+        "uz": "Oʻtgan haftadan beri ertalab olti yarimda yuguramiz.",
+        "tg": "Аз ҳафтаи гузашта соати шашуними субҳ медавем."
+      }
+    },
+    {
+      "ko": "처음에는 일찍 일어나기가 정말 힘들었어요. 지금은 조금 익숙해졌어요.",
+      "rom": "Cheoeumeneun iljjik ireonagiga jeongmal himdeureosseoyo. Jigeumeun jogeum iksukaejyeosseoyo.",
+      "tr": {
+        "ru": "Сначала рано вставать было очень тяжело. Сейчас уже немного привык.",
+        "en": "At first getting up early was really hard. Now I’m a bit more used to it.",
+        "zh": "一开始早起特别难，现在有点习惯了。",
+        "uz": "Avval erta turish juda qiyin edi. Endi biroz koʻnikdim.",
+        "tg": "Аввал барвақт хестан хеле душвор буд. Акнун каме одат кардам."
+      },
+      "note": {
+        "ru": "-아/어지다 — «стать» (урок 44)",
+        "en": "-아/어지다 = “become” (lesson 44)",
+        "zh": "-아/어지다＝变得（第44课）",
+        "uz": "…boʻlib qolmoq",
+        "tg": "шудан"
+      }
+    },
+    {
+      "ko": "민준 씨는 체력이 좋아서 빨리 달려요. 저는 음악을 들으면서 천천히 따라가요.",
+      "rom": "Minjun ssineun cheryeogi joaseo ppalli dallyeoyo. Jeoneun eumageul deureumyeonseo cheoncheonhi ttaragayo.",
+      "tr": {
+        "ru": "Минджун в хорошей форме и бегает быстро. А я трусцой бегу следом под музыку.",
+        "en": "Minjun is fit and runs fast. I follow slowly, listening to music.",
+        "zh": "民俊体力好，跑得很快。我边听音乐边慢慢跟着。",
+        "uz": "Minjun chidamli, tez yuguradi. Men musiqa tinglab sekin ergashaman.",
+        "tg": "Минҷун тобовар аст, тез медавад. Ман мусиқӣ гӯш карда оҳиста пайравӣ мекунам."
+      }
+    },
+    {
+      "ko": "주말에는 수아 씨 친구들하고 축구도 해요. 지난 토요일에는 졌지만 정말 재미있었어요.",
+      "rom": "Jumareneun Sua ssi chingudeulhago chukgudo haeyo. Jinan toyoireneun jyeotjiman jeongmal jaemiisseosseoyo.",
+      "tr": {
+        "ru": "По выходным ещё играем в футбол с друзьями Суа. В прошлую субботу проиграли, но было здорово.",
+        "en": "At weekends we also play football with 수아’s friends. Last Saturday we lost, but it was great fun.",
+        "zh": "周末还和秀雅的朋友们踢足球。上周六输了，但很好玩。",
+        "uz": "Dam olish kunlari Suaning doʻstlari bilan futbol oʻynaymiz. Yutqazdik, lekin qiziq edi.",
+        "tg": "Рӯзҳои истироҳат бо дӯстони Суа футбол бозӣ мекунем. Бохтем, аммо шавқовар буд."
+      }
+    },
+    {
+      "ko": "운동을 시작한 후에 잠도 잘 자고 기분도 좋아졌어요.",
+      "rom": "Undongeul sijakan hue jamdo jal jago gibundo joajyeosseoyo.",
+      "tr": {
+        "ru": "С тех пор как начал заниматься, и сплю лучше, и настроение стало лучше.",
+        "en": "Since I started exercising, I sleep better and I’m in a better mood.",
+        "zh": "开始运动后，睡得好了，心情也变好了。",
+        "uz": "Sportni boshlaganimdan keyin yaxshi uxlayapman, kayfiyatim ham yaxshilandi.",
+        "tg": "Баъди сар кардани варзиш хуб хоб мекунам, кайфиятам ҳам беҳ шуд."
+      }
+    },
+    {
+      "ko": "건강을 위해서 이 습관을 꾸준히 지키고 싶어요.",
+      "rom": "Geongangeul wihaeseo i seupgwaneul kkujunhi jikigo sipeoyo.",
+      "tr": {
+        "ru": "Ради здоровья хочу сохранить эту привычку надолго.",
+        "en": "For my health I want to keep this habit going.",
+        "zh": "为了健康，我想坚持这个习惯。",
+        "uz": "Salomatlik uchun bu odatni muntazam saqlamoqchiman.",
+        "tg": "Барои саломатӣ мехоҳам ин одатро мунтазам нигоҳ дорам."
+      },
+      "note": {
+        "ru": "지키다 — соблюдать, хранить",
+        "en": "지키다 = to keep",
+        "zh": "지키다＝遵守，保持",
+        "uz": "saqlamoq",
+        "tg": "нигоҳ доштан"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 좋은 아침! 오늘도 일찍 나왔네요.",
+        "rom": "Riwei ssi, joeun achim! Oneuldo iljjik nawanneyo.",
+        "tr": {
+          "ru": "Ли Вэй, доброе утро! Сегодня опять рано пришли.",
+          "en": "Morning, Li Wei! You’re out early again today.",
+          "zh": "李伟，早上好！今天又来得这么早。",
+          "uz": "Xayrli tong, Li Vey! Bugun ham erta chiqibsiz.",
+          "tg": "Субҳ ба хайр, Ли Вей! Имрӯз ҳам барвақт баромадед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "네, 이제 일찍 일어나기가 조금 쉬워졌어요. 그런데 아직 다리가 아파요.",
+        "rom": "Ne, ije iljjik ireonagiga jogeum swiwojyeosseoyo. Geureonde ajik dariga apayo.",
+        "tr": {
+          "ru": "Да, вставать рано стало чуть легче. Но ноги ещё болят.",
+          "en": "Yes, getting up early has got a bit easier. But my legs still ache.",
+          "zh": "是啊，现在早起容易一点了。不过腿还是疼。",
+          "uz": "Ha, endi erta turish biroz osonlashdi. Lekin oyogʻim hali ogʻriydi.",
+          "tg": "Ҳа, акнун барвақт хестан каме осон шуд. Аммо пойҳоям ҳоло дард мекунанд."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "처음에는 다 그래요. 달리기 전에 스트레칭을 꼭 하세요.",
+        "rom": "Cheoeumeneun da geuraeyo. Dalligi jeone seuteurechingeul kkok haseyo.",
+        "tr": {
+          "ru": "Сначала у всех так. Перед бегом обязательно делайте растяжку.",
+          "en": "Everyone feels that at first. Make sure you stretch before running.",
+          "zh": "一开始都这样。跑步前一定要拉伸。",
+          "uz": "Avvaliga hammada shunday. Yugurishdan oldin choʻziling.",
+          "tg": "Аввал ҳама ҳамин тавр. Пеш аз давидан ҳатман кашиш кунед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알겠어요. 민준 씨는 언제부터 운동하기 시작했어요?",
+        "rom": "Algesseoyo. Minjun ssineun eonjebuteo undonghagi sijakaesseoyo?",
+        "tr": {
+          "ru": "Понял. А вы с какого времени начали заниматься?",
+          "en": "Got it. When did you start exercising?",
+          "zh": "知道了。你是什么时候开始运动的？",
+          "uz": "Tushundim. Siz qachondan sport qila boshlagansiz?",
+          "tg": "Фаҳмидам. Шумо аз кай варзишро сар кардед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "대학교 때부터요. 회사에 다니면서 계속 헬스장에 다녀요.",
+        "rom": "Daehakgyo ttaebuteoyo. Hoesae danimyeonseo gyesok helseujange danyeoyo.",
+        "tr": {
+          "ru": "Ещё с университета. И работая в компании, продолжаю ходить в зал.",
+          "en": "Since university. I’ve kept going to the gym while working at the company.",
+          "zh": "从大学开始。上班以后也一直去健身房。",
+          "uz": "Universitetdan beri. Ishlab turib ham sport zaliga qatnayman.",
+          "tg": "Аз донишгоҳ. Кор карда истода ҳам ба толори варзиш меравам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 대단해요. 저는 근육을 만들기 위해서 뭘 해야 돼요?",
+        "rom": "Wa, daedanhaeyo. Jeoneun geunyugeul mandeulgi wihaeseo mwol haeya dwaeyo?",
+        "tr": {
+          "ru": "Ого, здорово. А что мне делать, чтобы нарастить мышцы?",
+          "en": "Wow, impressive. What should I do to build muscle?",
+          "zh": "哇，真厉害。我要练肌肉该做什么？",
+          "uz": "Voy, zoʻr. Mushak hosil qilish uchun nima qilishim kerak?",
+          "tg": "Во, офарин. Барои мушак сохтан чӣ кор кунам?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "일주일에 세 번쯤 헬스장에 같이 가요. 그리고 고기하고 달걀을 많이 드세요.",
+        "rom": "Iljuire se beonjjeum helseujange gachi gayo. Geurigo gogihago dalgyareul mani deuseyo.",
+        "tr": {
+          "ru": "Ходите со мной в зал раза три в неделю. И ешьте побольше мяса и яиц.",
+          "en": "Come to the gym with me about three times a week. And eat plenty of meat and eggs.",
+          "zh": "每周跟我去三次左右健身房。还有多吃肉和鸡蛋。",
+          "uz": "Haftasiga uch marta men bilan sport zaliga boring. Goʻsht va tuxum koʻp yeng.",
+          "tg": "Ҳафтае тақрибан се бор бо ман ба толор равед. Гӯшт ва тухм бисёр хӯред."
+        },
+        "note": {
+          "ru": "달걀 — яйцо",
+          "en": "달걀 = egg",
+          "zh": "달걀＝鸡蛋",
+          "uz": "tuxum",
+          "tg": "тухм"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 그런데 고기를 많이 먹으면서 살을 뺄 수 있어요?",
+        "rom": "Joayo! Geureonde gogireul mani meogeumyeonseo sareul ppael su isseoyo?",
+        "tr": {
+          "ru": "Отлично! А можно худеть и при этом есть много мяса?",
+          "en": "Great! But can I lose weight while eating lots of meat?",
+          "zh": "好啊！不过一边吃很多肉一边减肥，可以吗？",
+          "uz": "Yaxshi! Lekin koʻp goʻsht yeb ozsa boʻladimi?",
+          "tg": "Хуб! Аммо бисёр гӯшт хӯрда лоғар шудан мумкин?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 치킨하고 라면만 안 먹으면 돼요. 자, 이제 달리기 시작해요!",
+        "rom": "Haha, chikinhago ramyeonman an meogeumyeon dwaeyo. Ja, ije dalligi sijakaeyo!",
+        "tr": {
+          "ru": "Ха-ха, главное — не есть курочку и рамён. Ну всё, побежали!",
+          "en": "Ha ha, just don’t eat fried chicken and ramyeon. Right, let’s start running!",
+          "zh": "哈哈，只要不吃炸鸡和方便面就行。好，开始跑吧！",
+          "uz": "Ha-ha, tovuq va ramyon yemasangiz boʻldi. Qani, yuguramiz!",
+          "tg": "Ҳа-ҳа, фақат мурғбирён ва рамён нахӯред. Хуб, давидем!"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "오늘부터 운동 시작!",
+    "fact": {
+      "ru": "Корейцы обожают спорт «по-клубному»: в каждом районе есть бесплатные тренажёры под открытым небом, а у реки Хан по утрам бегают сотни людей. Популярен 등산 — походы в горы: по выходным в метро полно пожилых людей в яркой походной одежде. А самый смотримый спорт — бейсбол: на стадионах поют, танцуют и едят курочку с пивом 치맥.",
+      "en": "Koreans love exercise as a social thing: every neighbourhood has free outdoor fitness equipment, and hundreds of people run along the Han River each morning. 등산 — hiking — is hugely popular: at weekends the subway is full of older people in bright hiking gear. And the most-watched sport is baseball: in the stadiums people sing, dance and eat chicken with beer — 치맥.",
+      "zh": "韩国人喜欢热热闹闹地运动：每个小区都有免费的户外健身器材，早上汉江边有上百人跑步。등산（登山）特别流行：周末地铁里满是穿着鲜艳登山服的老人。最受欢迎的观赏运动是棒球：球场里大家唱歌跳舞，吃炸鸡喝啤酒——치맥。",
+      "uz": "Koreyada ochiq havoda bepul trenajyorlar bor. 등산 — togʻ sayri mashhur. Beysbol stadionida 치맥 yeyishadi.",
+      "tg": "Дар Корея тренажёрҳои ройгони кушод ҳаст. 등산 — сайри кӯҳ машҳур. Дар бейсбол 치맥 мехӯранд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своём спорте или привычке. Шаблоны: {day}부터 {action}-기 시작했어요 — 지난달부터 수영을 배우기 시작했어요, с прошлого месяца начал учиться плавать; {action}-(으)면서 {action} — 음악을 들으면서 걸어요, гуляю, слушая музыку; {thing}을/를 위해서 … — 건강을 위해서 매일 걸어요, ради здоровья хожу каждый день.",
+      "en": "Talk about your sport or habit. Patterns: {day}부터 {action}-기 시작했어요 — 지난달부터 수영을 배우기 시작했어요, I started learning to swim last month; {action}-(으)면서 {action} — 음악을 들으면서 걸어요, I walk while listening to music; {thing}을/를 위해서 … — 건강을 위해서 매일 걸어요, I walk every day for my health.",
+      "zh": "说说你的运动或习惯。句型：{day}부터 {action}-기 시작했어요 —— 지난달부터 수영을 배우기 시작했어요，上个月开始学游泳；{action}-(으)면서 {action} —— 음악을 들으면서 걸어요，边听音乐边散步；{thing}을/를 위해서 … —— 건강을 위해서 매일 걸어요，为了健康每天走路。",
+      "uz": "Sport yoki odatingiz haqida: {day}부터 {action}-기 시작했어요; {action}-(으)면서 …; {thing}을/를 위해서 ….",
+      "tg": "Дар бораи варзиш ё одататон: {day}부터 {action}-기 시작했어요; {action}-(으)면서 …; {thing}을/를 위해서 …."
+    },
+    "summary": [
+      {
+        "ru": "-기 시작했어요 — начал; 그만두다 — бросить",
+        "en": "-기 시작했어요 — started; 그만두다 — quit",
+        "zh": "-기 시작했어요 —— 开始；그만두다 —— 放弃",
+        "uz": "-기 시작했어요",
+        "tg": "-기 시작했어요"
+      },
+      {
+        "ru": "-(으)면서 — одновременно (один человек)",
+        "en": "-(으)면서 — while (same person)",
+        "zh": "-(으)면서 —— 一边……一边（同一个人）",
+        "uz": "-(으)면서",
+        "tg": "-(으)면서"
+      },
+      {
+        "ru": "-기 위해서 / N을 위해서 — чтобы, ради",
+        "en": "-기 위해서 / N을 위해서 — in order to, for",
+        "zh": "-기 위해서／N을 위해서 —— 为了",
+        "uz": "-기 위해서",
+        "tg": "-기 위해서"
+      },
+      {
+        "ru": "-기(가) 어려워요 / 쉬워요 / 힘들어요",
+        "en": "-기(가) 어려워요 / 쉬워요 / 힘들어요",
+        "zh": "-기(가) 어려워요／쉬워요／힘들어요",
+        "uz": "-기가 어려워요",
+        "tg": "-기가 어려워요"
+      }
+    ]
+  }
+}

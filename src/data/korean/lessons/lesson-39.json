@@ -1,0 +1,1200 @@
+{
+  "id": "lesson-39",
+  "slug": "lesson-39",
+  "number": 39,
+  "status": "ready",
+  "track": "learn",
+  "hz": "요리",
+  "title": {
+    "ru": "Урок 39. Готовим вместе",
+    "en": "Lesson 39. Cooking together",
+    "zh": "第39课 · 一起做饭",
+    "uz": "39-dars. Birga ovqat pishiramiz",
+    "tg": "Дарси 39. Якҷоя хӯрок мепазем"
+  },
+  "subtitle": {
+    "ru": "Прочитать и рассказать рецепт по шагам: -(으)ㄴ 다음에, -게 (как сделать), -아/어서 и -고 в рецепте, -아/어 놓다 (заранее). 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Read and explain a recipe step by step: -(으)ㄴ 다음에, -게 (how to do it), -아/어서 vs -고 in recipes, -아/어 놓다 (in advance). 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "看懂并讲解菜谱的步骤：-(으)ㄴ 다음에、-게（怎么做）、菜谱里的 -아/어서 和 -고、-아/어 놓다（事先做好）。20个单词、4个语法、课文和对话。",
+    "uz": "Retseptni qadam-baqadam aytish: -(으)ㄴ 다음에, -게, -아/어서 va -고, -아/어 놓다. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дастури пухтупазро қадам ба қадам гуфтан: -(으)ㄴ 다음에, -게, -아/어서 ва -고, -아/어 놓다. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 38",
+      "en": "Review of lesson 38",
+      "zh": "复习第38课",
+      "uz": "38-darsni takrorlash",
+      "tg": "Такрори дарси 38"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄴ 다음에, A-게, -아/어서 и -고 в рецепте, -아/어 놓다",
+      "en": "Grammar: -(으)ㄴ 다음에, A-게, -아/어서 и -고 в рецепте, -아/어 놓다",
+      "zh": "语法：-(으)ㄴ 다음에、A-게、-아/어서 и -고 в рецепте、-아/어 놓다",
+      "uz": "Grammatika: -(으)ㄴ 다음에, A-게, -아/어서 и -고 в рецепте, -아/어 놓다",
+      "tg": "Грамматика: -(으)ㄴ 다음에, A-게, -아/어서 и -고 в рецепте, -아/어 놓다"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним телефон и интернет: -(으)ㄹ 줄 알아요, 밖에, -는 방법, -아/어도.",
+      "en": "Recall phones and the internet: -(으)ㄹ 줄 알아요, 밖에, -는 방법, -아/어도.",
+      "zh": "复习手机和网络：-(으)ㄹ 줄 알아요、밖에、-는 방법、-아/어도。",
+      "uz": "Telefon va internetni eslang: -(으)ㄹ 줄 알아요, 밖에, -는 방법.",
+      "tg": "Телефон ва интернетро ёд кунед: -(으)ㄹ 줄 알아요, 밖에, -는 방법."
+    },
+    "words": {
+      "ru": "20 кухонных слов: «резать», «варить», «жарить», «соль», «сахар», «кастрюля», «сковорода», «пресный».",
+      "en": "20 kitchen words: “to slice”, “to boil”, “to stir-fry”, “salt”, “sugar”, “pot”, “frying pan”, “bland”.",
+      "zh": "20个厨房用词：“切”“煮”“炒”“盐”“糖”“锅”“平底锅”“淡”。",
+      "uz": "Oshxona uchun 20 soʻz: «toʻgʻramoq», «qaynatmoq», «qovurmoq», «tuz», «shakar», «qozon».",
+      "tg": "20 калимаи ошхона: «буридан», «ҷӯшондан», «бирён кардан», «намак», «шакар», «дег»."
+    },
+    "gram": {
+      "ru": "Рецепт — это порядок действий и способ: «после того как…», «мелко», «заранее». Учимся понимать корейские рецепты и объяснять свои.",
+      "en": "A recipe is a sequence of actions and a manner: “after…”, “finely”, “in advance”. We learn to understand Korean recipes and explain our own.",
+      "zh": "菜谱就是步骤和做法：“……之后”“切小一点”“事先”。我们来学看懂韩国菜谱，也能讲自己的菜谱。",
+      "uz": "Retsept — harakatlar tartibi: «…dan keyin», «mayda», «oldindan». Koreys retseptlarini tushunishni oʻrganamiz.",
+      "tg": "Дастур — тартиби амалҳо: «баъд аз», «майда», «пешакӣ». Фаҳмидани дастурҳои кореягиро меомӯзем."
+    },
+    "text": {
+      "ru": "Суа присылает Ли Вэю свой рецепт ттокпокки. Найдите все -(으)ㄴ 다음에 и -게.",
+      "en": "수아 sends Li Wei her tteokbokki recipe. Find every -(으)ㄴ 다음에 and -게.",
+      "zh": "秀雅把自己的炒年糕菜谱发给李伟。找出所有的 -(으)ㄴ 다음에 和 -게。",
+      "uz": "Sua Li Veyga tteokbokki retseptini yuboradi.",
+      "tg": "Суа ба Ли Вей дастури ттокпоккиашро мефиристад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун не умеет готовить, но вместе с Ли Вэем они пробуют сделать ттокпокки по рецепту Суа. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun can’t cook, but he and Li Wei try to make tteokbokki from 수아’s recipe. Listen first, then pick a role.",
+      "zh": "民俊不会做饭，但他和李伟一起照着秀雅的菜谱做炒年糕。先听，再选一个角色。",
+      "uz": "Minjun ovqat pishira olmaydi, lekin Li Vey bilan Sua retsepti boʻyicha urinib koʻradi.",
+      "tg": "Минҷун пухтан наметавонад, аммо бо Ли Вей аз рӯи дастури Суа кӯшиш мекунанд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я умею водить.»",
+        "en": "“I can drive.”",
+        "zh": "“我会开车。”",
+        "uz": "«Mashina haydashni bilaman.»",
+        "tg": "«Мошин рондан медонам.»"
+      },
+      "options": [
+        "운전할 줄 알아요.",
+        "운전하는 줄 알아요.",
+        "운전할 줄 있어요."
+      ],
+      "answer": "운전할 줄 알아요.",
+      "why": {
+        "ru": "навык → -(으)ㄹ 줄 알아요",
+        "en": "skill → -(으)ㄹ 줄 알아요",
+        "zh": "技能 → -(으)ㄹ 줄 알아요",
+        "uz": "→ 운전할 줄",
+        "tg": "→ 운전할 줄"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Заряда только 5%.»",
+        "en": "“I’ve only got 5% battery.”",
+        "zh": "“电量只有5%。”",
+        "uz": "«Batareya faqat 5%.»",
+        "tg": "«Батарея танҳо 5%.»"
+      },
+      "options": [
+        "배터리가 5%만 없어요.",
+        "배터리가 5%밖에 없어요.",
+        "배터리가 5%밖에 있어요."
+      ],
+      "answer": "배터리가 5%밖에 없어요.",
+      "why": {
+        "ru": "밖에 + отрицание",
+        "en": "밖에 + negative",
+        "zh": "밖에 + 否定",
+        "uz": "→ 밖에 없어요",
+        "tg": "→ 밖에 없어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Научите, как установить приложение.»",
+        "en": "“Show me how to install the app.”",
+        "zh": "“教我怎么安装应用。”",
+        "uz": "«Ilovani oʻrnatishni oʻrgating.»",
+        "tg": "«Тарзи насби барномаро ёд диҳед.»"
+      },
+      "options": [
+        "앱을 설치한 방법을 가르쳐 주세요.",
+        "앱을 설치하기 방법을 가르쳐 주세요.",
+        "앱을 설치하는 방법을 가르쳐 주세요."
+      ],
+      "answer": "앱을 설치하는 방법을 가르쳐 주세요.",
+      "why": {
+        "ru": "способ → -는 방법",
+        "en": "the way → -는 방법",
+        "zh": "方法 → -는 방법",
+        "uz": "→ 설치하는 방법",
+        "tg": "→ 설치하는 방법"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Сколько ни ищу, нет.»",
+        "en": "“No matter how hard I look, it isn’t there.”",
+        "zh": "“怎么找也找不到。”",
+        "uz": "«Qancha qidirsam ham yoʻq.»",
+        "tg": "«Ҳар қадар ҷустуҷӯ кунам, нест.»"
+      },
+      "options": [
+        "아무리 찾아서 없어요.",
+        "아무리 찾아도 없어요.",
+        "아무리 찾으면 없어요."
+      ],
+      "answer": "아무리 찾아도 없어요.",
+      "why": {
+        "ru": "«как ни» → 아무리 -아/어도",
+        "en": "“no matter how” → 아무리 -아/어도",
+        "zh": "“怎么……也” → 아무리 -아/어도",
+        "uz": "→ 찾아도",
+        "tg": "→ 찾아도"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Телефон сломался.»",
+        "en": "“My phone is broken.”",
+        "zh": "“手机坏了。”",
+        "uz": "«Telefon buzildi.»",
+        "tg": "«Телефон вайрон шуд.»"
+      },
+      "options": [
+        "휴대폰이 고장 났어요.",
+        "휴대폰을 고장 났어요.",
+        "휴대폰이 고장 했어요."
+      ],
+      "answer": "휴대폰이 고장 났어요.",
+      "why": {
+        "ru": "сломаться → 고장 나다",
+        "en": "break → 고장 나다",
+        "zh": "坏 → 고장 나다",
+        "uz": "→ 고장 났어요",
+        "tg": "→ 고장 났어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "재료",
+      "rom": "jaeryo",
+      "meaning": {
+        "ru": "ингредиенты",
+        "en": "ingredients",
+        "zh": "材料",
+        "uz": "masalliqlar",
+        "tg": "масолеҳ"
+      }
+    },
+    {
+      "ko": "썰다",
+      "rom": "sseolda",
+      "meaning": {
+        "ru": "нарезать",
+        "en": "to slice, chop",
+        "zh": "切",
+        "uz": "toʻgʻramoq",
+        "tg": "буридан"
+      },
+      "note": {
+        "ru": "ㄹ: 써세요, 썰어요",
+        "en": "ㄹ: 써세요, 썰어요",
+        "zh": "ㄹ：써세요、썰어요",
+        "uz": "→ 썰어요",
+        "tg": "→ 썰어요"
+      }
+    },
+    {
+      "ko": "자르다",
+      "rom": "jareuda",
+      "meaning": {
+        "ru": "резать (ножницами, ножом)",
+        "en": "to cut",
+        "zh": "剪，切断",
+        "uz": "kesmoq",
+        "tg": "буридан"
+      },
+      "note": {
+        "ru": "르: 잘라요",
+        "en": "르: 잘라요",
+        "zh": "르：잘라요",
+        "uz": "→ 잘라요",
+        "tg": "→ 잘라요"
+      }
+    },
+    {
+      "ko": "섞다",
+      "rom": "seokda",
+      "meaning": {
+        "ru": "смешивать",
+        "en": "to mix",
+        "zh": "搅拌，混合",
+        "uz": "aralashtirmoq",
+        "tg": "омехтан"
+      }
+    },
+    {
+      "ko": "끓이다",
+      "rom": "kkeurida",
+      "meaning": {
+        "ru": "кипятить, варить",
+        "en": "to boil",
+        "zh": "煮，烧开",
+        "uz": "qaynatmoq",
+        "tg": "ҷӯшондан"
+      },
+      "note": {
+        "ru": "물을 끓여요 — кипячу воду",
+        "en": "물을 끓여요 = I boil water",
+        "zh": "물을 끓여요＝烧水",
+        "uz": "suv qaynataman",
+        "tg": "об меҷӯшонам"
+      }
+    },
+    {
+      "ko": "볶다",
+      "rom": "bokda",
+      "meaning": {
+        "ru": "жарить с помешиванием",
+        "en": "to stir-fry",
+        "zh": "炒",
+        "uz": "qovurmoq",
+        "tg": "бирён кардан"
+      },
+      "note": {
+        "ru": "볶음밥 — жареный рис",
+        "en": "볶음밥 = fried rice",
+        "zh": "볶음밥＝炒饭",
+        "uz": "qovurilgan guruch",
+        "tg": "биринҷи бирён"
+      }
+    },
+    {
+      "ko": "굽다",
+      "rom": "gupda",
+      "meaning": {
+        "ru": "жарить, печь",
+        "en": "to grill, bake",
+        "zh": "烤",
+        "uz": "pishirmoq (olovda)",
+        "tg": "бирён кардан (дар оташ)"
+      },
+      "note": {
+        "ru": "ㅂ: 구워요",
+        "en": "ㅂ: 구워요",
+        "zh": "ㅂ：구워요",
+        "uz": "→ 구워요",
+        "tg": "→ 구워요"
+      }
+    },
+    {
+      "ko": "튀기다",
+      "rom": "twigida",
+      "meaning": {
+        "ru": "жарить во фритюре",
+        "en": "to deep-fry",
+        "zh": "炸",
+        "uz": "yogʻda qovurmoq",
+        "tg": "дар равған бирён кардан"
+      }
+    },
+    {
+      "ko": "소금",
+      "rom": "sogeum",
+      "meaning": {
+        "ru": "соль",
+        "en": "salt",
+        "zh": "盐",
+        "uz": "tuz",
+        "tg": "намак"
+      }
+    },
+    {
+      "ko": "설탕",
+      "rom": "seoltang",
+      "meaning": {
+        "ru": "сахар",
+        "en": "sugar",
+        "zh": "糖",
+        "uz": "shakar",
+        "tg": "шакар"
+      }
+    },
+    {
+      "ko": "간장",
+      "rom": "ganjang",
+      "meaning": {
+        "ru": "соевый соус",
+        "en": "soy sauce",
+        "zh": "酱油",
+        "uz": "soya sousi",
+        "tg": "соя"
+      }
+    },
+    {
+      "ko": "고추장",
+      "rom": "gochujang",
+      "meaning": {
+        "ru": "острая перцовая паста",
+        "en": "red pepper paste",
+        "zh": "辣椒酱",
+        "uz": "achchiq qalampir pastasi",
+        "tg": "хамираи қаламфури тунд"
+      }
+    },
+    {
+      "ko": "양파",
+      "rom": "yangpa",
+      "meaning": {
+        "ru": "лук (репчатый)",
+        "en": "onion",
+        "zh": "洋葱",
+        "uz": "piyoz",
+        "tg": "пиёз"
+      }
+    },
+    {
+      "ko": "파",
+      "rom": "pa",
+      "meaning": {
+        "ru": "зелёный лук",
+        "en": "spring onion",
+        "zh": "葱",
+        "uz": "koʻk piyoz",
+        "tg": "пиёзи сабз"
+      }
+    },
+    {
+      "ko": "마늘",
+      "rom": "maneul",
+      "meaning": {
+        "ru": "чеснок",
+        "en": "garlic",
+        "zh": "大蒜",
+        "uz": "sarimsoq",
+        "tg": "сир"
+      }
+    },
+    {
+      "ko": "냄비",
+      "rom": "naembi",
+      "meaning": {
+        "ru": "кастрюля",
+        "en": "pot, saucepan",
+        "zh": "锅",
+        "uz": "qozon",
+        "tg": "дег"
+      }
+    },
+    {
+      "ko": "프라이팬",
+      "rom": "peuraipaen",
+      "meaning": {
+        "ru": "сковорода",
+        "en": "frying pan",
+        "zh": "平底锅",
+        "uz": "tova",
+        "tg": "тоба"
+      }
+    },
+    {
+      "ko": "그릇",
+      "rom": "geureut",
+      "meaning": {
+        "ru": "миска, посуда",
+        "en": "bowl, dish",
+        "zh": "碗，器皿",
+        "uz": "idish",
+        "tg": "коса"
+      }
+    },
+    {
+      "ko": "싱겁다",
+      "rom": "singgeopda",
+      "meaning": {
+        "ru": "пресный, недосоленный",
+        "en": "bland",
+        "zh": "淡",
+        "uz": "tuzsiz",
+        "tg": "бенамак"
+      },
+      "note": {
+        "ru": "ㅂ: 싱거워요",
+        "en": "ㅂ: 싱거워요",
+        "zh": "ㅂ：싱거워요",
+        "uz": "→ 싱거워요",
+        "tg": "→ 싱거워요"
+      }
+    },
+    {
+      "ko": "달다",
+      "rom": "dalda",
+      "meaning": {
+        "ru": "сладкий",
+        "en": "sweet",
+        "zh": "甜",
+        "uz": "shirin",
+        "tg": "ширин"
+      },
+      "note": {
+        "ru": "ㄹ: 단 음식 — сладкая еда",
+        "en": "ㄹ: 단 음식 = sweet food",
+        "zh": "ㄹ：단 음식＝甜食",
+        "uz": "shirin taom",
+        "tg": "хӯроки ширин"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄴ 다음에 — после того как",
+          "en": "1. -(으)ㄴ 다음에 — after",
+          "zh": "1. -(으)ㄴ 다음에 —— ……之后",
+          "uz": "1. -(으)ㄴ 다음에 — …gandan keyin",
+          "tg": "1. -(으)ㄴ 다음에 — баъд аз"
+        },
+        "body": {
+          "ru": "다음 — «следующий», а -(으)ㄴ 다음에 = «после того как сделал»: 물이 끓은 다음에 떡을 넣으세요 — когда вода закипит, положите ттоки; 손을 씻은 다음에 요리하세요. Это близнец -(으)ㄴ 후에 (урок 22): смысл тот же, 다음에 звучит чуть разговорнее. С существительным — N 다음에: 수업 다음에, 이 다음에.",
+          "en": "다음 means “next”, and -(으)ㄴ 다음에 = “after doing”: 물이 끓은 다음에 떡을 넣으세요 = once the water boils, add the rice cakes; 손을 씻은 다음에 요리하세요. It’s a twin of -(으)ㄴ 후에 (lesson 22): same meaning, 다음에 is a bit more conversational. With a noun: N 다음에 — 수업 다음에, 이 다음에.",
+          "zh": "다음 是“下一个”，-(으)ㄴ 다음에＝“做完……之后”：물이 끓은 다음에 떡을 넣으세요＝水开了以后放年糕；손을 씻은 다음에 요리하세요。和 -(으)ㄴ 후에（第22课）意思一样，다음에 稍微口语一点。名词用 N 다음에：수업 다음에、이 다음에。",
+          "uz": "-(으)ㄴ 다음에 = …gandan keyin: 끓은 다음에 넣으세요. -(으)ㄴ 후에 bilan bir xil.",
+          "tg": "-(으)ㄴ 다음에 = баъд аз: 끓은 다음에 넣으세요. Мисли -(으)ㄴ 후에."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. A-게 — как сделать (наречие)",
+          "en": "2. A-게 — how (adverb)",
+          "zh": "2. A-게 —— ……地（副词）",
+          "uz": "2. A-게 — qanday (ravish)",
+          "tg": "2. A-게 — чӣ тавр (зарф)"
+        },
+        "body": {
+          "ru": "-게 превращает прилагательное в наречие: 맛있다 → 맛있게 — вкусно; 작다 → 작게 — мелко; 맵다 → 맵게 — остро. 양파를 작게 써세요 — нарежьте лук мелко; 맛있게 드세요! — приятного аппетита! Так же: 예쁘게, 깨끗하게, 짧게, 늦게, 쉽게. Помните 잘하게 해 주세요 (урок 28)? Там -게 значил «чтобы» — это родственное значение.",
+          "en": "-게 turns an adjective into an adverb: 맛있다 → 맛있게 = deliciously; 작다 → 작게 = small (finely); 맵다 → 맵게 = spicy. 양파를 작게 써세요 = chop the onion finely; 맛있게 드세요! = enjoy your meal! Likewise: 예쁘게, 깨끗하게, 짧게, 늦게, 쉽게. Remember 잘하게 해 주세요 (lesson 28)? There -게 meant “so that” — a related meaning.",
+          "zh": "-게 把形容词变成副词：맛있다 → 맛있게＝好吃地；작다 → 작게＝小小地；맵다 → 맵게＝辣辣地。양파를 작게 써세요＝把洋葱切小一点；맛있게 드세요!＝请慢用！同样：예쁘게、깨끗하게、짧게、늦게、쉽게。还记得 잘하게 해 주세요（第28课）吗？那里的 -게 是“让……”，意思相关。",
+          "uz": "Sifat + -게 = ravish: 작게 써세요, 맛있게 드세요.",
+          "tg": "Сифат + -게 = зарф: 작게 써세요, 맛있게 드세요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -아/어서 и -고 в рецепте",
+          "en": "3. -아/어서 vs -고 in a recipe",
+          "zh": "3. 菜谱里的 -아/어서 和 -고",
+          "uz": "3. Retseptda -아/어서 va -고",
+          "tg": "3. -아/어서 ва -고 дар дастур"
+        },
+        "body": {
+          "ru": "В рецептах обе связки встречаются постоянно, и разница понятна на кухне. -아/어서 — второе действие делается с тем же продуктом (урок 34): 양파를 썰어서 넣으세요 — нарежьте лук и положите (его же); 떡을 씻어서 물에 넣어요. -고 — просто следующий шаг, с другим продуктом: 양파를 썰고 파도 써세요 — нарежьте лук, и лук-порей тоже нарежьте; 불을 끄고 접시에 담으세요.",
+          "en": "Recipes use both linkers all the time, and the difference is easy to see in the kitchen. -아/어서 — the second action is done to the same ingredient (lesson 34): 양파를 썰어서 넣으세요 = chop the onion and add it; 떡을 씻어서 물에 넣어요. -고 — simply the next step, often with something else: 양파를 썰고 파도 써세요 = chop the onion, and chop the spring onion too; 불을 끄고 접시에 담으세요.",
+          "zh": "菜谱里两个连接词都很常见，在厨房里区别一目了然。-아/어서——后一个动作针对同一样食材（第34课）：양파를 썰어서 넣으세요＝把洋葱切好放进去；떡을 씻어서 물에 넣어요。-고——只是下一步，常常是别的东西：양파를 썰고 파도 써세요＝切洋葱，葱也切一下；불을 끄고 접시에 담으세요。",
+          "uz": "-아/어서 — oʻsha masalliq bilan: 썰어서 넣으세요. -고 — keyingi qadam: 썰고 파도 써세요.",
+          "tg": "-아/어서 — бо ҳамон масолеҳ: 썰어서 넣으세요. -고 — қадами навбатӣ: 썰고 파도 써세요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -아/어 놓다 — сделать заранее",
+          "en": "4. -아/어 놓다 — do in advance",
+          "zh": "4. -아/어 놓다 —— ……好（事先）",
+          "uz": "4. -아/어 놓다 — oldindan qilib qoʻymoq",
+          "tg": "4. -아/어 놓다 — пешакӣ кардан"
+        },
+        "body": {
+          "ru": "놓다 — «класть», а после другого глагола -아/어 놓다 значит «сделать и оставить готовым», «заранее»: 재료를 미리 썰어 놓으세요 — нарежьте продукты заранее; 물을 끓여 놓았어요 — я уже вскипятил воду; 식당을 예약해 놓았어요 — я заранее забронировал ресторан. Похожее -아/어 두다 значит почти то же. Не путайте с -아/어 있다 (урок 40): там просто состояние, а здесь — кто-то сделал это специально.",
+          "en": "놓다 means “to put”, and after another verb -아/어 놓다 means “do it and leave it ready”, “in advance”: 재료를 미리 썰어 놓으세요 = chop the ingredients in advance; 물을 끓여 놓았어요 = I’ve already boiled the water; 식당을 예약해 놓았어요 = I booked the restaurant beforehand. -아/어 두다 means nearly the same. Don’t confuse it with -아/어 있다 (lesson 40): that’s just a state, while here someone did it on purpose.",
+          "zh": "놓다 是“放”，放在别的动词后面 -아/어 놓다 表示“做好放着”“事先做好”：재료를 미리 썰어 놓으세요＝把材料提前切好；물을 끓여 놓았어요＝水已经烧好了；식당을 예약해 놓았어요＝提前订好了饭店。-아/어 두다 意思差不多。别和 -아/어 있다（第40课）混淆：那只是状态，这里是有人特意做好的。",
+          "uz": "-아/어 놓다 — oldindan qilib qoʻymoq: 썰어 놓으세요, 예약해 놓았어요.",
+          "tg": "-아/어 놓다 — пешакӣ кардан: 썰어 놓으세요, 예약해 놓았어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-(으)ㄴ 다음에",
+          "examples": "끓은 다음에 · 씻은 다음에",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "N 다음에",
+          "examples": "수업 다음에",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "A-게",
+          "examples": "작게 · 맛있게 · 맵게",
+          "label": {
+            "ru": "наречие",
+            "en": "adverb",
+            "zh": "副词",
+            "uz": "ravish",
+            "tg": "зарф"
+          }
+        },
+        {
+          "form": "맛있게 드세요",
+          "examples": "맛있게 드세요!",
+          "label": {
+            "ru": "пожелание",
+            "en": "wish",
+            "zh": "祝愿",
+            "uz": "tilak",
+            "tg": "орзу"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "-아/어서",
+          "examples": "썰어서 넣으세요",
+          "label": {
+            "ru": "тот же продукт",
+            "en": "same ingredient",
+            "zh": "同一食材",
+            "uz": "oʻsha masalliq",
+            "tg": "ҳамон масолеҳ"
+          }
+        },
+        {
+          "form": "-고",
+          "examples": "불을 끄고 담으세요",
+          "label": {
+            "ru": "следующий шаг",
+            "en": "next step",
+            "zh": "下一步",
+            "uz": "keyingi qadam",
+            "tg": "қадами навбатӣ"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-아/어 놓다",
+          "examples": "썰어 놓으세요 · 예약해 놓았어요",
+          "label": {
+            "ru": "заранее",
+            "en": "in advance",
+            "zh": "事先",
+            "uz": "oldindan",
+            "tg": "пешакӣ"
+          }
+        },
+        {
+          "form": "-아/어 두다",
+          "examples": "사 두었어요",
+          "label": {
+            "ru": "синоним",
+            "en": "synonym",
+            "zh": "近义",
+            "uz": "sinonim",
+            "tg": "ҳаммаъно"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "물이 끓은 다음에 라면을 넣으세요.",
+        "rom": "Muri kkeureun daeume ramyeoneul neoeuseyo.",
+        "tr": {
+          "ru": "Когда вода закипит, положите рамён.",
+          "en": "Once the water boils, add the ramyeon.",
+          "zh": "水开了以后放方便面。",
+          "uz": "Suv qaynagandan keyin ramyonni soling.",
+          "tg": "Баъди ҷӯшидани об рамёнро андозед."
+        }
+      },
+      {
+        "ko": "양파를 작게 썰어서 프라이팬에 볶으세요.",
+        "rom": "Yangpareul jakge sseoreoseo peuraipaene bokkeuseyo.",
+        "tr": {
+          "ru": "Мелко нарежьте лук и обжарьте на сковороде.",
+          "en": "Chop the onion finely and stir-fry it in the pan.",
+          "zh": "把洋葱切小，放到平底锅里炒。",
+          "uz": "Piyozni mayda toʻgʻrab, tovada qovuring.",
+          "tg": "Пиёзро майда бурида, дар тоба бирён кунед."
+        }
+      },
+      {
+        "ko": "저는 맵게 먹는 걸 좋아해요.",
+        "rom": "Jeoneun maepge meongneun geol joahaeyo.",
+        "tr": {
+          "ru": "Я люблю есть поострее.",
+          "en": "I like eating things spicy.",
+          "zh": "我喜欢吃辣的。",
+          "uz": "Achchiq yeyishni yaxshi koʻraman.",
+          "tg": "Тунд хӯрданро дӯст медорам."
+        }
+      },
+      {
+        "ko": "손님이 오기 전에 음식을 미리 만들어 놓았어요.",
+        "rom": "Sonnimi ogi jeone eumsigeul miri mandeureo noasseoyo.",
+        "tr": {
+          "ru": "До прихода гостей я заранее приготовил еду.",
+          "en": "I made the food in advance before the guests arrived.",
+          "zh": "客人来之前我提前把菜做好了。",
+          "uz": "Mehmonlar kelishidan oldin taomni tayyorlab qoʻydim.",
+          "tg": "Пеш аз омадани меҳмонон хӯрокро пешакӣ тайёр кардам."
+        }
+      },
+      {
+        "ko": "국이 좀 싱거워요. 소금을 조금 더 넣을까요?",
+        "rom": "Gugi jom singgeowoyo. Sogeumeul jogeum deo neoeulkkayo?",
+        "tr": {
+          "ru": "Суп пресноват. Добавить ещё немного соли?",
+          "en": "The soup is a bit bland. Shall I add a bit more salt?",
+          "zh": "汤有点淡，再放点盐吧？",
+          "uz": "Shoʻrva biroz tuzsiz. Yana tuz solaymi?",
+          "tg": "Шӯрбо каме бенамак. Боз намак андозам?"
+        }
+      },
+      {
+        "ko": "다 됐어요! 맛있게 드세요.",
+        "rom": "Da dwaesseoyo! Masitge deuseyo.",
+        "tr": {
+          "ru": "Готово! Приятного аппетита.",
+          "en": "It’s ready! Enjoy your meal.",
+          "zh": "做好了！请慢用。",
+          "uz": "Tayyor! Yoqimli ishtaha.",
+          "tg": "Тайёр! Нӯши ҷон."
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "손을 __ 다음에 요리를 시작하세요.",
+        "options": [
+          "씻는",
+          "씻은"
+        ],
+        "answer": "씻은",
+        "why": {
+          "ru": "после → -(으)ㄴ 다음에",
+          "en": "after → -(으)ㄴ 다음에",
+          "zh": "之后 → -(으)ㄴ 다음에",
+          "uz": "→ 씻은",
+          "tg": "→ 씻은"
+        }
+      },
+      {
+        "question": "밥을 __ 다음에 커피를 마셔요.",
+        "options": [
+          "먹은",
+          "먹을"
+        ],
+        "answer": "먹은",
+        "why": {
+          "ru": "после → -(으)ㄴ 다음에",
+          "en": "after → -(으)ㄴ 다음에",
+          "zh": "之后 → -(으)ㄴ 다음에",
+          "uz": "→ 먹은",
+          "tg": "→ 먹은"
+        }
+      },
+      {
+        "question": "마늘을 __ 썰어 주세요.",
+        "options": [
+          "작은",
+          "작게"
+        ],
+        "answer": "작게",
+        "why": {
+          "ru": "наречие → -게",
+          "en": "adverb → -게",
+          "zh": "副词 → -게",
+          "uz": "→ 작게",
+          "tg": "→ 작게"
+        }
+      },
+      {
+        "question": "방을 __ 청소했어요.",
+        "options": [
+          "깨끗하게",
+          "깨끗한"
+        ],
+        "answer": "깨끗하게",
+        "why": {
+          "ru": "наречие → -게",
+          "en": "adverb → -게",
+          "zh": "副词 → -게",
+          "uz": "→ 깨끗하게",
+          "tg": "→ 깨끗하게"
+        }
+      },
+      {
+        "question": "감자를 __ 냄비에 넣으세요.",
+        "options": [
+          "잘라서",
+          "자르서"
+        ],
+        "answer": "잘라서",
+        "why": {
+          "ru": "자르다: 르 → 잘라서",
+          "en": "자르다: 르 → 잘라서",
+          "zh": "자르다：르 → 잘라서",
+          "uz": "→ 잘라서",
+          "tg": "→ 잘라서"
+        }
+      },
+      {
+        "question": "고기를 __ 그릇에 담으세요.",
+        "options": [
+          "굽어서",
+          "구워서"
+        ],
+        "answer": "구워서",
+        "why": {
+          "ru": "굽다: ㅂ → 워서",
+          "en": "굽다: ㅂ → 워서",
+          "zh": "굽다：ㅂ → 워서",
+          "uz": "→ 구워서",
+          "tg": "→ 구워서"
+        }
+      },
+      {
+        "question": "내일 아침에 바쁘니까 오늘 도시락을 __ 놓을게요.",
+        "options": [
+          "만들고",
+          "만들어"
+        ],
+        "answer": "만들어",
+        "why": {
+          "ru": "заранее → -아/어 놓다",
+          "en": "in advance → -아/어 놓다",
+          "zh": "事先 → -아/어 놓다",
+          "uz": "→ 만들어",
+          "tg": "→ 만들어"
+        }
+      },
+      {
+        "question": "이 찌개는 너무 짜요. 물을 더 __.",
+        "options": [
+          "넣으세요",
+          "넣어세요"
+        ],
+        "answer": "넣으세요",
+        "why": {
+          "ru": "согласная → 으세요",
+          "en": "consonant → 으세요",
+          "zh": "有收音 → 으세요",
+          "uz": "→ 넣으세요",
+          "tg": "→ 넣으세요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "리웨이 씨, 제 떡볶이 레시피예요. 쉬워요!",
+      "rom": "Riwei ssi, je tteokbokki resipiyeyo. Swiwoyo!",
+      "tr": {
+        "ru": "Ли Вэй, вот мой рецепт ттокпокки. Это легко!",
+        "en": "Li Wei, here’s my tteokbokki recipe. It’s easy!",
+        "zh": "李伟，这是我的炒年糕菜谱，很简单！",
+        "uz": "Li Vey, mana tteokbokki retseptim. Oson!",
+        "tg": "Ли Вей, ин дастури ттокпоккии ман. Осон!"
+      },
+      "note": {
+        "ru": "레시피 — рецепт",
+        "en": "레시피 = recipe",
+        "zh": "레시피＝菜谱",
+        "uz": "retsept",
+        "tg": "дастур"
+      }
+    },
+    {
+      "ko": "재료: 떡 300그램, 어묵 두 장, 양파 반 개, 파 한 개, 고추장 두 숟가락, 설탕 한 숟가락, 간장 조금.",
+      "rom": "Jaeryo: tteok 300geuraem, eomuk du jang, yangpa ban gae, pa han gae, gochujang du sutgarak, seoltang han sutgarak, ganjang jogeum.",
+      "tr": {
+        "ru": "Ингредиенты: 300 г ттоков, два листа рыбной пасты, половина луковицы, один стебель зелёного лука, две ложки кочхуджана, ложка сахара, немного соевого соуса.",
+        "en": "Ingredients: 300 g rice cakes, two sheets of fish cake, half an onion, one spring onion, two spoons of gochujang, one spoon of sugar, a little soy sauce.",
+        "zh": "材料：年糕300克、鱼饼两片、洋葱半个、葱一根、辣椒酱两勺、糖一勺、酱油少许。",
+        "uz": "Masalliq: 300 g tteok, 2 baliq pishiriq, yarim piyoz, 1 koʻk piyoz, 2 qoshiq gochujang, 1 qoshiq shakar, ozroq soya.",
+        "tg": "Масолеҳ: 300 г ттоқ, 2 варақ хамираи моҳӣ, ним пиёз, 1 пиёзи сабз, 2 қошуқ кочуҷан, 1 қошуқ шакар, каме соя."
+      },
+      "note": {
+        "ru": "어묵 — рыбная паста; 숟가락 — ложка",
+        "en": "어묵 = fish cake; 숟가락 = spoon",
+        "zh": "어묵＝鱼饼；숟가락＝勺子",
+        "uz": "baliq pishirigʻi; qoshiq",
+        "tg": "хамираи моҳӣ; қошуқ"
+      }
+    },
+    {
+      "ko": "먼저 떡을 찬물에 10분 동안 넣어 놓으세요. 그러면 떡이 부드러워져요.",
+      "rom": "Meonjeo tteogeul chanmure 10bun dongan neoeo noeuseyo. Geureomyeon tteogi budeureowojyeoyo.",
+      "tr": {
+        "ru": "Сначала замочите ттоки в холодной воде на 10 минут. Так они станут мягче.",
+        "en": "First, leave the rice cakes in cold water for 10 minutes. That makes them softer.",
+        "zh": "先把年糕泡在冷水里10分钟，这样年糕会变软。",
+        "uz": "Avval tteokni sovuq suvga 10 daqiqa solib qoʻying. Yumshaydi.",
+        "tg": "Аввал ттоқро 10 дақиқа дар оби хунук гузоред. Нарм мешавад."
+      },
+      "note": {
+        "ru": "부드럽다 — мягкий",
+        "en": "부드럽다 = soft",
+        "zh": "부드럽다＝软",
+        "uz": "yumshoq",
+        "tg": "нарм"
+      }
+    },
+    {
+      "ko": "그동안 양파와 어묵을 먹기 좋게 썰고 파도 길게 써세요.",
+      "rom": "Geudongan yangpawa eomugeul meokgi joke sseolgo pado gilge sseoseyo.",
+      "tr": {
+        "ru": "Тем временем нарежьте лук и рыбную пасту, чтобы было удобно есть, и зелёный лук — длинно.",
+        "en": "Meanwhile, slice the onion and fish cake into bite-sized pieces, and cut the spring onion into long strips.",
+        "zh": "这期间把洋葱和鱼饼切成好入口的大小，葱也切成长段。",
+        "uz": "Shu vaqtda piyoz va baliq pishirigʻini toʻgʻrang, koʻk piyozni uzun kesing.",
+        "tg": "Дар ин вақт пиёз ва хамираи моҳиро буред, пиёзи сабзро дароз буред."
+      },
+      "note": {
+        "ru": "그동안 — тем временем",
+        "en": "그동안 = meanwhile",
+        "zh": "그동안＝这期间",
+        "uz": "shu orada",
+        "tg": "дар ин миён"
+      }
+    },
+    {
+      "ko": "냄비에 물 두 컵을 넣고 끓이세요. 물이 끓은 다음에 고추장, 설탕, 간장을 넣어서 잘 섞으세요.",
+      "rom": "Naembie mul du keobeul neoko kkeuriseyo. Muri kkeureun daeume gochujang, seoltang, ganjangeul neoeoseo jal seokkeuseyo.",
+      "tr": {
+        "ru": "Налейте в кастрюлю две чашки воды и вскипятите. Когда закипит, добавьте кочхуджан, сахар, соевый соус и хорошо перемешайте.",
+        "en": "Put two cups of water in a pot and bring to the boil. Once it boils, add the gochujang, sugar and soy sauce and stir well.",
+        "zh": "锅里放两杯水烧开。水开后放辣椒酱、糖和酱油，搅拌均匀。",
+        "uz": "Qozonga ikki stakan suv quyib qaynating. Qaynagach, gochujang, shakar, soya solib aralashtiring.",
+        "tg": "Ба дег ду пиёла об рехта ҷӯшонед. Баъди ҷӯшидан кочуҷан, шакар, соя андохта хуб омехта кунед."
+      }
+    },
+    {
+      "ko": "그다음에 떡과 어묵, 양파를 넣고 10분쯤 끓이세요. 마지막에 파를 넣으면 돼요.",
+      "rom": "Geudaeume tteokgwa eomuk, yangpareul neoko 10bunjjeum kkeuriseyo. Majimage pareul neoeumyeon dwaeyo.",
+      "tr": {
+        "ru": "Затем положите ттоки, рыбную пасту и лук и варите минут десять. В конце просто добавьте зелёный лук.",
+        "en": "Then add the rice cakes, fish cake and onion and simmer for about 10 minutes. At the end, just add the spring onion.",
+        "zh": "然后放年糕、鱼饼和洋葱，煮10分钟左右。最后放葱就行。",
+        "uz": "Keyin tteok, baliq pishirigʻi, piyoz solib 10 daqiqacha qaynating. Oxirida koʻk piyoz qoʻshsangiz boʻldi.",
+        "tg": "Баъд ттоқ, хамираи моҳӣ ва пиёз андохта тақрибан 10 дақиқа ҷӯшонед. Дар охир пиёзи сабз андозед, басанда."
+      }
+    },
+    {
+      "ko": "맵게 먹고 싶으면 고춧가루를 더 넣으세요. 맛있게 만들어서 사진 보내 주세요!",
+      "rom": "Maepge meokgo sipeumyeon gochutgarureul deo neoeuseyo. Masitge mandeureoseo sajin bonae juseyo!",
+      "tr": {
+        "ru": "Если хотите поострее, добавьте ещё молотого перца. Приготовьте вкусно и пришлите фото!",
+        "en": "If you want it spicier, add more chilli powder. Make it delicious and send me a photo!",
+        "zh": "想吃辣一点就多放点辣椒粉。做好吃了发照片给我！",
+        "uz": "Achchiqroq xohlasangiz, qalampir qoʻshing. Mazali qilib, rasm yuboring!",
+        "tg": "Агар тундтар хоҳед, қаламфур андозед. Болаззат пухта, акс фиристед!"
+      },
+      "note": {
+        "ru": "고춧가루 — молотый красный перец",
+        "en": "고춧가루 = chilli powder",
+        "zh": "고춧가루＝辣椒粉",
+        "uz": "qalampir kukuni",
+        "tg": "қаламфури кӯфта"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "W",
+        "ko": "민준 씨, 수아 씨 레시피 왔어요. 우리 오늘 떡볶이 만들어 볼까요?",
+        "rom": "Minjun ssi, Sua ssi resipi wasseoyo. Uri oneul tteokbokki mandeureo bolkkayo?",
+        "tr": {
+          "ru": "Минджун, пришёл рецепт от Суа. Попробуем сегодня приготовить ттокпокки?",
+          "en": "Minjun, 수아’s recipe has arrived. Shall we try making tteokbokki today?",
+          "zh": "民俊，秀雅的菜谱发来了。我们今天试着做炒年糕吧？",
+          "uz": "Minjun, Suaning retsepti keldi. Bugun tteokbokki qilib koʻramizmi?",
+          "tg": "Минҷун, дастури Суа омад. Имрӯз ттокпоккӣ пухта бинем?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좋아요. 그런데 저는 요리할 줄 몰라요. 라면밖에 못 끓여요.",
+        "rom": "Joayo. Geureonde jeoneun yorihal jul mollayo. Ramyeonbakke mot kkeuryeoyo.",
+        "tr": {
+          "ru": "Давайте. Только я не умею готовить. Умею варить только рамён.",
+          "en": "Sure. But I can’t cook. Ramyeon is all I can make.",
+          "zh": "好啊。不过我不会做饭，只会煮方便面。",
+          "uz": "Mayli. Lekin men ovqat pishira olmayman. Faqat ramyon qaynata olaman.",
+          "tg": "Хуб. Аммо ман пухтан намедонам. Танҳо рамён ҷӯшонда метавонам."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "괜찮아요. 제가 떡을 물에 넣어 놓았어요. 민준 씨는 양파를 썰어 주세요.",
+        "rom": "Gwaenchanayo. Jega tteogeul mure neoeo noasseoyo. Minjun ssineun yangpareul sseoreo juseyo.",
+        "tr": {
+          "ru": "Ничего. Я уже замочил ттоки. Вы нарежьте лук.",
+          "en": "No problem. I’ve already put the rice cakes in water. You slice the onion.",
+          "zh": "没关系。我已经把年糕泡上了。你来切洋葱吧。",
+          "uz": "Hechqisi yoʻq. Men tteokni suvga solib qoʻydim. Siz piyozni toʻgʻrang.",
+          "tg": "Ҳеҷ гап не. Ман ттоқро ба об гузоштам. Шумо пиёзро буред."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "이렇게요? …아, 눈물이 나요!",
+        "rom": "Ireokeyo? …a, nunmuri nayo!",
+        "tr": {
+          "ru": "Вот так? …Ой, слёзы текут!",
+          "en": "Like this? …Ah, my eyes are watering!",
+          "zh": "这样吗？……啊，流眼泪了！",
+          "uz": "Shundaymi? …Voy, koʻzimdan yosh oqyapti!",
+          "tg": "Ҳамин тавр? …Вой, ашкам мерезад!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "하하, 양파 때문이에요. 조금 더 작게 써세요. 그다음에 프라이팬… 아니, 냄비에 넣으세요.",
+        "rom": "Haha, yangpa ttaemunieyo. Jogeum deo jakge sseoseyo. Geudaeume peuraipaen… ani, naembie neoeuseyo.",
+        "tr": {
+          "ru": "Ха-ха, это от лука. Режьте чуть мельче. Потом в сковороду… ой, нет, в кастрюлю.",
+          "en": "Ha ha, it’s the onion. Chop it a bit smaller. Then put it in the pan… no, the pot.",
+          "zh": "哈哈，是洋葱的原因。再切小一点。然后放平底锅……不对，放锅里。",
+          "uz": "Ha-ha, piyoz tufayli. Maydaroq toʻgʻrang. Keyin tovaga… yoʻq, qozonga soling.",
+          "tg": "Ҳа-ҳа, аз пиёз. Майдатар буред. Баъд ба тоба… не, ба дег андозед."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "물이 끓은 다음에 고추장을 넣으면 되죠? 몇 숟가락이에요?",
+        "rom": "Muri kkeureun daeume gochujangeul neoeumyeon doejyo? Myeot sutgaragieyo?",
+        "tr": {
+          "ru": "Когда вода закипит, добавляем кочхуджан, да? Сколько ложек?",
+          "en": "Once the water boils, we add the gochujang, right? How many spoons?",
+          "zh": "水开了以后放辣椒酱，对吧？放几勺？",
+          "uz": "Suv qaynagach gochujang solamiz, toʻgʻrimi? Necha qoshiq?",
+          "tg": "Баъди ҷӯшидани об кочуҷан меандозем, дуруст? Чанд қошуқ?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "두 숟가락이요. …음, 맛 좀 보세요. 어때요?",
+        "rom": "Du sutgaragiyo. …eum, mat jom boseyo. Eottaeyo?",
+        "tr": {
+          "ru": "Две ложки. …Мм, попробуйте. Как?",
+          "en": "Two spoons. …Mm, have a taste. How is it?",
+          "zh": "两勺。……嗯，你尝尝。怎么样？",
+          "uz": "Ikki qoshiq. …Mm, tatib koʻring. Qanday?",
+          "tg": "Ду қошуқ. …Мм, чашед. Чӣ хел?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "좀 싱거운 것 같아요. 그리고 너무 달아요! 설탕을 몇 숟가락 넣었어요?",
+        "rom": "Jom singgeoun geot gatayo. Geurigo neomu darayo! Seoltangeul myeot sutgarak neoeosseoyo?",
+        "tr": {
+          "ru": "По-моему, пресновато. И слишком сладко! Сколько ложек сахара вы положили?",
+          "en": "It seems a bit bland. And way too sweet! How many spoons of sugar did you put in?",
+          "zh": "好像有点淡，而且太甜了！你放了几勺糖？",
+          "uz": "Biroz tuzsiz shekilli. Va juda shirin! Necha qoshiq shakar soldingiz?",
+          "tg": "Гумон мекунам, бенамак. Ва хеле ширин! Чанд қошуқ шакар андохтед?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "어… 세 숟가락이요. 한 숟가락이었네요! 수아 씨한테는 비밀이에요.",
+        "rom": "Eo… se sutgaragiyo. Han sutgaragieonneyo! Sua ssihanteneun bimirieyo.",
+        "tr": {
+          "ru": "Э… три. А надо было одну! Только Суа не говорите.",
+          "en": "Er… three. It was supposed to be one! Don’t tell 수아.",
+          "zh": "呃……三勺。原来是一勺啊！别告诉秀雅。",
+          "uz": "E… uch qoshiq. Bir qoshiq ekan! Suaga aytmang.",
+          "tg": "Э… се. Як қошуқ будааст! Ба Суа нагӯед."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "맛있게 드세요!",
+    "fact": {
+      "ru": "Ттокпокки — самая популярная уличная еда Кореи: рисовые цилиндрики в остром сладком соусе из кочхуджана. Его продают в палатках 포장마차 вместе с 순대 (кровяной колбасой) и 튀김 (овощами и креветками в кляре). А когда корейцы говорят «приятного аппетита», они не говорят «ешьте медленно» — просто 맛있게 드세요, «ешьте вкусно». Хозяин стола ответит гостю: 많이 드세요, «ешьте много».",
+      "en": "Tteokbokki is Korea’s favourite street food: rice cake cylinders in a sweet-spicy gochujang sauce. It’s sold at 포장마차 tents along with 순대 (blood sausage) and 튀김 (battered vegetables and shrimp). And when Koreans say “enjoy your meal”, it’s literally “eat deliciously”: 맛있게 드세요. A host will tell a guest: 많이 드세요 — “eat a lot”.",
+      "zh": "炒年糕是韩国最受欢迎的街头小吃：年糕条裹着甜辣的辣椒酱。路边的 포장마차 小摊里和 순대（米肠）、튀김（炸蔬菜和炸虾）一起卖。韩国人说“请慢用”时，字面意思是“吃得香一点”：맛있게 드세요。主人会对客人说：많이 드세요——“多吃点”。",
+      "uz": "Tteokbokki — Koreyaning eng mashhur koʻcha taomi. 맛있게 드세요 — «mazali yeng».",
+      "tg": "Ттокпоккӣ — машҳуртарин хӯроки кӯчагии Корея. 맛있게 드세요 — «болаззат хӯред»."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите рецепт простого блюда из вашей страны. Шаблоны: {thing}을/를 작게 썰어서 … — 양파를 작게 썰어서 볶으세요, мелко нарежьте лук и обжарьте; 물이 끓은 다음에 {action} — 물이 끓은 다음에 쌀을 넣으세요, когда вода закипит, положите рис; 맛있게 드세요!",
+      "en": "Explain a recipe for a simple dish from your country. Patterns: {thing}을/를 작게 썰어서 … — 양파를 작게 썰어서 볶으세요, chop the onion finely and stir-fry it; 물이 끓은 다음에 {action} — 물이 끓은 다음에 쌀을 넣으세요, once the water boils, add the rice; 맛있게 드세요!",
+      "zh": "介绍一道你们国家的家常菜的做法。句型：{thing}을/를 작게 썰어서 … —— 양파를 작게 썰어서 볶으세요，把洋葱切小炒一下；물이 끓은 다음에 {action} —— 물이 끓은 다음에 쌀을 넣으세요，水开了以后放米；맛있게 드세요!",
+      "uz": "Oddiy taom retseptini ayting: {thing}을/를 작게 썰어서 …; 물이 끓은 다음에 {action}; 맛있게 드세요!",
+      "tg": "Дастури хӯроки оддиро гӯед: {thing}을/를 작게 썰어서 …; 물이 끓은 다음에 {action}; 맛있게 드세요!"
+    },
+    "summary": [
+      {
+        "ru": "-(으)ㄴ 다음에 / N 다음에 — после",
+        "en": "-(으)ㄴ 다음에 / N 다음에 — after",
+        "zh": "-(으)ㄴ 다음에／N 다음에 —— 之后",
+        "uz": "-(으)ㄴ 다음에",
+        "tg": "-(으)ㄴ 다음에"
+      },
+      {
+        "ru": "A-게 — наречие: 작게, 맛있게, 맵게",
+        "en": "A-게 — adverb: 작게, 맛있게, 맵게",
+        "zh": "A-게 —— 副词：작게、맛있게、맵게",
+        "uz": "A-게",
+        "tg": "A-게"
+      },
+      {
+        "ru": "-아/어서 (тот же продукт) и -고 (следующий шаг)",
+        "en": "-아/어서 (same ingredient) vs -고 (next step)",
+        "zh": "-아/어서（同一食材）和 -고（下一步）",
+        "uz": "-아/어서, -고",
+        "tg": "-아/어서, -고"
+      },
+      {
+        "ru": "-아/어 놓다 / 두다 — сделать заранее",
+        "en": "-아/어 놓다 / 두다 — do in advance",
+        "zh": "-아/어 놓다／두다 —— 事先做好",
+        "uz": "-아/어 놓다",
+        "tg": "-아/어 놓다"
+      }
+    ]
+  }
+}

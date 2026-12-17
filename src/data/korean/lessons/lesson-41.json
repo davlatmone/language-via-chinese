@@ -1,0 +1,1291 @@
+{
+  "id": "lesson-41",
+  "slug": "lesson-41",
+  "number": 41,
+  "status": "ready",
+  "track": "learn",
+  "hz": "집안일",
+  "title": {
+    "ru": "Урок 41. Домашние дела",
+    "en": "Lesson 41. Housework",
+    "zh": "第41课 · 家务",
+    "uz": "41-dars. Uy ishlari",
+    "tg": "Дарси 41. Корҳои хона"
+  },
+  "subtitle": {
+    "ru": "Договориться о домашних делах, сказать «или», «пока», «не хочется» и «вместо»: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Share out the housework and say “or”, “while”, “don’t feel like” and “instead of”: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "分配家务，学说“或者”“在……的时候”“不想”和“别……而是”：-거나、-는 동안、-기 싫어요／-기 좋아요、-지 말고。20个单词、4个语法、课文和对话。",
+    "uz": "Uy ishlarini taqsimlash: -거나, -는 동안, -기 싫어요, -지 말고. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Тақсими корҳои хона: -거나, -는 동안, -기 싫어요, -지 말고. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 40",
+      "en": "Review of lesson 40",
+      "zh": "复习第40课",
+      "uz": "40-darsni takrorlash",
+      "tg": "Такрори дарси 40"
+    },
+    "gram": {
+      "ru": "Грамматика: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고",
+      "en": "Grammar: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고",
+      "zh": "语法：-거나、-는 동안、-기 싫어요 / -기 좋아요、-지 말고",
+      "uz": "Grammatika: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고",
+      "tg": "Грамматика: -거나, -는 동안, -기 싫어요 / -기 좋아요, -지 말고"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним потерянные вещи: -아/어 있어요, -(으)ㄴ 것 같아요, описание вещи, -(으)ㄴ 지 … 됐어요.",
+      "en": "Recall lost property: -아/어 있어요, -(으)ㄴ 것 같아요, describing items, -(으)ㄴ 지 … 됐어요.",
+      "zh": "复习失物招领：-아/어 있어요、-(으)ㄴ 것 같아요、描述物品、-(으)ㄴ 지 … 됐어요。",
+      "uz": "Yoʻqolgan narsalarni eslang: -아/어 있어요, -(으)ㄴ 지 … 됐어요.",
+      "tg": "Чизҳои гумшударо ёд кунед: -아/어 있어요, -(으)ㄴ 지 … 됐어요."
+    },
+    "words": {
+      "ru": "20 слов о доме: «стирка», «развешивать бельё», «мыть посуду», «сортировка мусора», «пыль», «проветривать», «лень».",
+      "en": "20 home words: “laundry”, “to hang out washing”, “washing up”, “recycling”, “dust”, “to air a room”, “a hassle”.",
+      "zh": "20个关于家务的词：“洗衣服”“晾衣服”“洗碗”“垃圾分类”“灰尘”“通风”“懒得”。",
+      "uz": "Uy haqida 20 soʻz: «kir», «kir yoymoq», «idish yuvish», «chiqindini ajratish», «chang».",
+      "tg": "20 калима дар бораи хона: «ҷомашӯӣ», «овехтани ҷома», «зарфшӯӣ», «ҷудо кардани партов», «чанг»."
+    },
+    "gram": {
+      "ru": "Делим дела: «пропылесось или вымой посуду», «пока ты убираешь, я постираю», «не хочется гладить», «не выбрасывай, а сортируй».",
+      "en": "Sharing chores: “hoover or do the dishes”, “while you clean, I’ll do the laundry”, “I don’t feel like ironing”, “don’t just throw it away — sort it”.",
+      "zh": "分家务：“吸尘或者洗碗”“你打扫的时候我洗衣服”“不想熨衣服”“别直接扔，要分类”。",
+      "uz": "Ishlarni boʻlish: «changyutgich yoki idish», «sen tozalayotganda men kir yuvaman».",
+      "tg": "Тақсими корҳо: «чангкашак ё зарфшӯӣ», «вақте ту тоза мекунӣ, ман ҷома мешӯям»."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет, как привыкал к корейским правилам сортировки мусора. Найдите все -거나 и -는 동안.",
+      "en": "Li Wei writes about getting used to Korea’s recycling rules. Find every -거나 and -는 동안.",
+      "zh": "李伟写他怎么适应韩国的垃圾分类规定。找出所有的 -거나 和 -는 동안。",
+      "uz": "Li Vey Koreyadagi chiqindi ajratish qoidalariga koʻnikishi haqida yozadi.",
+      "tg": "Ли Вей дар бораи одат кардан ба қоидаҳои ҷудо кардани партов менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Через два дня приезжает Ли На, а в комнате Ли Вэя беспорядок. Минджун приходит помочь. Сначала послушайте, потом выберите роль.",
+      "en": "Li Na arrives in two days, and Li Wei’s room is a mess. Minjun comes to help. Listen first, then pick a role.",
+      "zh": "李娜两天后就到了，可李伟的房间一团乱。民俊来帮忙。先听，再选一个角色。",
+      "uz": "Ikki kundan keyin Li Na keladi, Li Veyning xonasi tartibsiz. Minjun yordamga keladi.",
+      "tg": "Ду рӯз баъд Ли На меояд, утоқи Ли Вей бетартиб. Минҷун ба кӯмак меояд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Дверь открыта.»",
+        "en": "“The door is open.”",
+        "zh": "“门开着。”",
+        "uz": "«Eshik ochiq.»",
+        "tg": "«Дар кушода.»"
+      },
+      "options": [
+        "문이 열려 있어요.",
+        "문이 열어 있어요.",
+        "문이 열고 있어요."
+      ],
+      "answer": "문이 열려 있어요.",
+      "why": {
+        "ru": "состояние → 열리다 → 열려 있어요",
+        "en": "state → 열리다 → 열려 있어요",
+        "zh": "状态 → 열리다 → 열려 있어요",
+        "uz": "→ 열려 있어요",
+        "tg": "→ 열려 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Кажется, я оставил зонт в автобусе.»",
+        "en": "“I think I left my umbrella on the bus.”",
+        "zh": "“我好像把伞落在公交车上了。”",
+        "uz": "«Soyabonni avtobusda qoldirdim shekilli.»",
+        "tg": "«Гумон мекунам, чатрро дар автобус мондам.»"
+      },
+      "options": [
+        "우산을 버스에 두고 내리는 것 같아요.",
+        "우산을 버스에 두고 내릴 것 같았어요요.",
+        "우산을 버스에 두고 내린 것 같아요."
+      ],
+      "answer": "우산을 버스에 두고 내린 것 같아요.",
+      "why": {
+        "ru": "догадка о прошлом → -(으)ㄴ 것 같아요",
+        "en": "guess about the past → -(으)ㄴ 것 같아요",
+        "zh": "推测过去 → -(으)ㄴ 것 같아요",
+        "uz": "→ 내린 것 같아요",
+        "tg": "→ 내린 것 같아요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Это маленькая чёрная сумка.»",
+        "en": "“It’s a small black bag.”",
+        "zh": "“是黑色的小包。”",
+        "uz": "«Kichkina qora sumka.»",
+        "tg": "«Сумкаи хурди сиёҳ.»"
+      },
+      "options": [
+        "검은색이고 작는 가방이에요.",
+        "검은색이고 작은 가방이에요.",
+        "검은색인데 작다 가방이에요."
+      ],
+      "answer": "검은색이고 작은 가방이에요.",
+      "why": {
+        "ru": "-고 + -(으)ㄴ N",
+        "en": "-고 + -(으)ㄴ N",
+        "zh": "-고 + -(으)ㄴ N",
+        "uz": "→ 작은 가방",
+        "tg": "→ 작은 가방"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Внутри лежит карта.»",
+        "en": "“There’s a card inside.”",
+        "zh": "“里面有卡。”",
+        "uz": "«Ichida karta bor.»",
+        "tg": "«Дарун корт ҳаст.»"
+      },
+      "options": [
+        "안에 카드가 들고 있어요.",
+        "안에 카드가 들어 있어요.",
+        "안에 카드를 들어 있어요."
+      ],
+      "answer": "안에 카드가 들어 있어요.",
+      "why": {
+        "ru": "внутри → 들어 있어요",
+        "en": "inside → 들어 있어요",
+        "zh": "里面 → 들어 있어요",
+        "uz": "→ 들어 있어요",
+        "tg": "→ 들어 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я в Корее уже год.»",
+        "en": "“I’ve been in Korea for a year.”",
+        "zh": "“我来韩国一年了。”",
+        "uz": "«Koreyaga kelganimga bir yil boʻldi.»",
+        "tg": "«Як сол аст, ки дар Кореяям.»"
+      },
+      "options": [
+        "한국에 올 지 1년 됐어요.",
+        "한국에 오는 지 1년 됐어요.",
+        "한국에 온 지 1년 됐어요."
+      ],
+      "answer": "한국에 온 지 1년 됐어요.",
+      "why": {
+        "ru": "с тех пор → -(으)ㄴ 지",
+        "en": "since → -(으)ㄴ 지",
+        "zh": "从……起 → -(으)ㄴ 지",
+        "uz": "→ 온 지",
+        "tg": "→ 온 지"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "집안일",
+      "rom": "jibanil",
+      "meaning": {
+        "ru": "домашние дела",
+        "en": "housework",
+        "zh": "家务",
+        "uz": "uy ishlari",
+        "tg": "корҳои хона"
+      }
+    },
+    {
+      "ko": "청소기",
+      "rom": "cheongsogi",
+      "meaning": {
+        "ru": "пылесос",
+        "en": "vacuum cleaner",
+        "zh": "吸尘器",
+        "uz": "changyutgich",
+        "tg": "чангкашак"
+      },
+      "note": {
+        "ru": "청소기를 돌려요 — пылесошу",
+        "en": "청소기를 돌려요 = I vacuum",
+        "zh": "청소기를 돌려요＝用吸尘器吸尘",
+        "uz": "changyutgich yurgizaman",
+        "tg": "чангкашак мегардонам"
+      }
+    },
+    {
+      "ko": "빨래",
+      "rom": "ppallae",
+      "meaning": {
+        "ru": "стирка, бельё",
+        "en": "laundry",
+        "zh": "洗衣服，待洗的衣服",
+        "uz": "kir",
+        "tg": "ҷомашӯӣ"
+      },
+      "note": {
+        "ru": "빨래를 해요 — стираю",
+        "en": "빨래를 해요 = I do the laundry",
+        "zh": "빨래를 해요＝洗衣服",
+        "uz": "kir yuvaman",
+        "tg": "ҷома мешӯям"
+      }
+    },
+    {
+      "ko": "세탁기",
+      "rom": "setakgi",
+      "meaning": {
+        "ru": "стиральная машина",
+        "en": "washing machine",
+        "zh": "洗衣机",
+        "uz": "kir yuvish mashinasi",
+        "tg": "мошини ҷомашӯӣ"
+      }
+    },
+    {
+      "ko": "널다",
+      "rom": "neolda",
+      "meaning": {
+        "ru": "развешивать (бельё)",
+        "en": "to hang out (washing)",
+        "zh": "晾",
+        "uz": "yoymoq",
+        "tg": "овехтан"
+      },
+      "note": {
+        "ru": "ㄹ: 너세요, 널어요",
+        "en": "ㄹ: 너세요, 널어요",
+        "zh": "ㄹ：너세요、널어요",
+        "uz": "→ 널어요",
+        "tg": "→ 널어요"
+      }
+    },
+    {
+      "ko": "개다",
+      "rom": "gaeda",
+      "meaning": {
+        "ru": "складывать (бельё)",
+        "en": "to fold (clothes)",
+        "zh": "叠",
+        "uz": "taxlamoq",
+        "tg": "қат кардан"
+      },
+      "note": {
+        "ru": "빨래를 개요 — складываю бельё",
+        "en": "빨래를 개요 = I fold the laundry",
+        "zh": "빨래를 개요＝叠衣服",
+        "uz": "kirni taxlayman",
+        "tg": "ҷомаро қат мекунам"
+      }
+    },
+    {
+      "ko": "설거지",
+      "rom": "seolgeoji",
+      "meaning": {
+        "ru": "мытьё посуды",
+        "en": "washing up, dishes",
+        "zh": "洗碗",
+        "uz": "idish yuvish",
+        "tg": "зарфшӯӣ"
+      },
+      "note": {
+        "ru": "설거지를 해요 — мою посуду",
+        "en": "설거지를 해요 = I do the dishes",
+        "zh": "설거지를 해요＝洗碗",
+        "uz": "idish yuvaman",
+        "tg": "зарф мешӯям"
+      }
+    },
+    {
+      "ko": "분리수거",
+      "rom": "bullisugeo",
+      "meaning": {
+        "ru": "сортировка мусора",
+        "en": "recycling, sorting rubbish",
+        "zh": "垃圾分类",
+        "uz": "chiqindini ajratish",
+        "tg": "ҷудо кардани партов"
+      }
+    },
+    {
+      "ko": "재활용",
+      "rom": "jaehwaryong",
+      "meaning": {
+        "ru": "переработка",
+        "en": "recycling",
+        "zh": "回收利用",
+        "uz": "qayta ishlash",
+        "tg": "коркарди дубора"
+      },
+      "note": {
+        "ru": "재활용 쓰레기 — мусор на переработку",
+        "en": "재활용 쓰레기 = recyclables",
+        "zh": "재활용 쓰레기＝可回收垃圾",
+        "uz": "qayta ishlanadigan chiqindi",
+        "tg": "партови коркардшаванда"
+      }
+    },
+    {
+      "ko": "음식물 쓰레기",
+      "rom": "eumsingmul sseuregi",
+      "meaning": {
+        "ru": "пищевые отходы",
+        "en": "food waste",
+        "zh": "厨余垃圾",
+        "uz": "oziq-ovqat chiqindisi",
+        "tg": "партови хӯрок"
+      }
+    },
+    {
+      "ko": "먼지",
+      "rom": "meonji",
+      "meaning": {
+        "ru": "пыль",
+        "en": "dust",
+        "zh": "灰尘",
+        "uz": "chang",
+        "tg": "чанг"
+      },
+      "note": {
+        "ru": "미세먼지 — мелкая пыль (смог)",
+        "en": "미세먼지 = fine dust (smog)",
+        "zh": "미세먼지＝雾霾，细颗粒物",
+        "uz": "mayda chang (smog)",
+        "tg": "чанги майда (смог)"
+      }
+    },
+    {
+      "ko": "닦다",
+      "rom": "dakda",
+      "meaning": {
+        "ru": "протирать, мыть",
+        "en": "to wipe, clean",
+        "zh": "擦",
+        "uz": "artmoq",
+        "tg": "пок кардан"
+      },
+      "note": {
+        "ru": "창문을 닦아요 — мою окна",
+        "en": "창문을 닦아요 = I clean the windows",
+        "zh": "창문을 닦아요＝擦窗户",
+        "uz": "derazani artaman",
+        "tg": "тирезаро пок мекунам"
+      }
+    },
+    {
+      "ko": "치우다",
+      "rom": "chiuda",
+      "meaning": {
+        "ru": "убирать, прибирать",
+        "en": "to tidy up, clear away",
+        "zh": "收拾",
+        "uz": "yigʻishtirmoq",
+        "tg": "ҷамъ кардан"
+      },
+      "note": {
+        "ru": "상을 치워요 — убираю со стола",
+        "en": "상을 치워요 = I clear the table",
+        "zh": "상을 치워요＝收拾桌子",
+        "uz": "dasturxonni yigʻishtiraman",
+        "tg": "дастурхонро ҷамъ мекунам"
+      }
+    },
+    {
+      "ko": "정리하다",
+      "rom": "jeongrihada",
+      "meaning": {
+        "ru": "приводить в порядок",
+        "en": "to organise, put in order",
+        "zh": "整理",
+        "uz": "tartibga solmoq",
+        "tg": "тартиб додан"
+      }
+    },
+    {
+      "ko": "깨끗이",
+      "rom": "kkaekkeusi",
+      "meaning": {
+        "ru": "чисто",
+        "en": "cleanly, neatly",
+        "zh": "干净地",
+        "uz": "toza",
+        "tg": "тоза"
+      },
+      "note": {
+        "ru": "깨끗이 닦으세요 — протрите начисто",
+        "en": "깨끗이 닦으세요 = wipe it clean",
+        "zh": "깨끗이 닦으세요＝擦干净",
+        "uz": "toza arting",
+        "tg": "тоза пок кунед"
+      }
+    },
+    {
+      "ko": "더럽다",
+      "rom": "deoreopda",
+      "meaning": {
+        "ru": "грязный",
+        "en": "dirty",
+        "zh": "脏",
+        "uz": "iflos",
+        "tg": "ифлос"
+      },
+      "note": {
+        "ru": "ㅂ: 더러워요",
+        "en": "ㅂ: 더러워요",
+        "zh": "ㅂ：더러워요",
+        "uz": "→ 더러워요",
+        "tg": "→ 더러워요"
+      }
+    },
+    {
+      "ko": "이불",
+      "rom": "ibul",
+      "meaning": {
+        "ru": "одеяло",
+        "en": "duvet, blanket",
+        "zh": "被子",
+        "uz": "koʻrpa",
+        "tg": "кӯрпа"
+      }
+    },
+    {
+      "ko": "환기하다",
+      "rom": "hwangihada",
+      "meaning": {
+        "ru": "проветривать",
+        "en": "to air (a room)",
+        "zh": "通风",
+        "uz": "shamollatmoq",
+        "tg": "ҳаво додан"
+      },
+      "note": {
+        "ru": "창문을 열고 환기해요 — открываю окно и проветриваю",
+        "en": "창문을 열고 환기해요 = I open the window to air the room",
+        "zh": "창문을 열고 환기해요＝开窗通风",
+        "uz": "deraza ochib shamollataman",
+        "tg": "тирезаро кушода ҳаво медиҳам"
+      }
+    },
+    {
+      "ko": "룸메이트",
+      "rom": "rummeiteu",
+      "meaning": {
+        "ru": "сосед по комнате",
+        "en": "roommate",
+        "zh": "室友",
+        "uz": "xonadosh",
+        "tg": "ҳамутоқ"
+      }
+    },
+    {
+      "ko": "귀찮다",
+      "rom": "gwichanta",
+      "meaning": {
+        "ru": "лень, хлопотно",
+        "en": "to be a hassle, can’t be bothered",
+        "zh": "懒得，麻烦",
+        "uz": "erinmoq",
+        "tg": "танбалӣ"
+      },
+      "note": {
+        "ru": "귀찮아요 — лень",
+        "en": "귀찮아요 = I can’t be bothered",
+        "zh": "귀찮아요＝好麻烦",
+        "uz": "erinaman",
+        "tg": "танбалиам меояд"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -거나 — или",
+          "en": "1. -거나 — or",
+          "zh": "1. -거나 —— 或者",
+          "uz": "1. -거나 — yoki",
+          "tg": "1. -거나 — ё"
+        },
+        "body": {
+          "ru": "«Или» между существительными — (이)나 (урок 13): 커피나 차. Между глаголами — -거나: 주말에는 청소하거나 빨래를 해요 — на выходных убираюсь или стираю; 심심하면 음악을 듣거나 산책해요 — когда скучно, слушаю музыку или гуляю. Основа + 거나 без изменений: 먹거나, 듣거나, 만들거나. Можно и в просьбе: 청소기를 돌리거나 설거지를 해 주세요.",
+          "en": "“Or” between nouns is (이)나 (lesson 13): 커피나 차. Between verbs it’s -거나: 주말에는 청소하거나 빨래를 해요 = at weekends I clean or do the laundry; 심심하면 음악을 듣거나 산책해요 = when I’m bored I listen to music or go for a walk. Stem + 거나, unchanged: 먹거나, 듣거나, 만들거나. Works in requests too: 청소기를 돌리거나 설거지를 해 주세요.",
+          "zh": "名词之间的“或者”是 (이)나（第13课）：커피나 차。动词之间用 -거나：주말에는 청소하거나 빨래를 해요＝周末打扫或者洗衣服；심심하면 음악을 듣거나 산책해요＝无聊的时候听音乐或者散步。词干 + 거나，不变形：먹거나、듣거나、만들거나。请求句也能用：청소기를 돌리거나 설거지를 해 주세요。",
+          "uz": "Feʼllar orasida «yoki» — -거나: 청소하거나 빨래를 해요. Otlar orasida — (이)나.",
+          "tg": "Байни феълҳо «ё» — -거나: 청소하거나 빨래를 해요. Байни исмҳо — (이)나."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -는 동안 — пока, в то время как",
+          "en": "2. -는 동안 — while",
+          "zh": "2. -는 동안 —— 在……的时候",
+          "uz": "2. -는 동안 — …ayotgan paytda",
+          "tg": "2. -는 동안 — вақте ки"
+        },
+        "body": {
+          "ru": "동안 вы знаете с существительными (урок 31: 일주일 동안). С глаголом — определение -는 + 동안: 제가 청소하는 동안 민준 씨는 설거지를 했어요 — пока я убирался, Минджун мыл посуду; 빨래가 마르는 동안 낮잠을 잤어요 — пока сохло бельё, я поспал. В отличие от -(으)면서 (урок 37), здесь могут быть два разных человека.",
+          "en": "You know 동안 with nouns (lesson 31: 일주일 동안). With a verb it’s the modifier -는 + 동안: 제가 청소하는 동안 민준 씨는 설거지를 했어요 = while I was cleaning, Minjun did the dishes; 빨래가 마르는 동안 낮잠을 잤어요 = while the laundry dried, I had a nap. Unlike -(으)면서 (lesson 37), the two actions can be done by different people.",
+          "zh": "동안 你学过和名词连用（第31课：일주일 동안）。和动词连用就是定语 -는 + 동안：제가 청소하는 동안 민준 씨는 설거지를 했어요＝我打扫的时候，民俊洗了碗；빨래가 마르는 동안 낮잠을 잤어요＝晾衣服的时候我睡了个午觉。和 -(으)면서（第37课）不同，这里可以是两个不同的人。",
+          "uz": "-는 동안 — …ayotganda (ikki xil odam boʻlishi mumkin): 청소하는 동안 설거지를 했어요.",
+          "tg": "-는 동안 — вақте ки (ду одами гуногун мумкин): 청소하는 동안 설거지를 했어요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -기 싫어요 / -기 좋아요 — не хочется / удобно",
+          "en": "3. -기 싫어요 / -기 좋아요 — don’t feel like / good for",
+          "zh": "3. -기 싫어요／-기 좋아요 —— 不想／便于",
+          "uz": "3. -기 싫어요 / -기 좋아요 — xohlamayman / qulay",
+          "tg": "3. -기 싫어요 / -기 좋아요 — намехоҳам / қулай"
+        },
+        "body": {
+          "ru": "Снова -기 (урок 37) + оценка. -기 싫어요 — «не хочется делать», «терпеть не могу»: 설거지하기 싫어요 — не хочу мыть посуду; 아침에 일어나기 싫어요. -기 좋아요 — «удобно, хорошо для…»: 이 방은 공부하기 좋아요 — в этой комнате удобно заниматься; 오늘은 빨래하기 좋은 날씨예요 — сегодня отличная погода для стирки. Близкое по смыслу 귀찮아요 — «лень, хлопотно».",
+          "en": "Again -기 (lesson 37) + an evaluation. -기 싫어요 = “don’t want to”, “hate doing”: 설거지하기 싫어요 = I don’t want to do the dishes; 아침에 일어나기 싫어요. -기 좋아요 = “good/convenient for”: 이 방은 공부하기 좋아요 = this room is good for studying; 오늘은 빨래하기 좋은 날씨예요 = today’s perfect weather for laundry. A close word is 귀찮아요, “it’s a hassle”.",
+          "zh": "还是 -기（第37课）+ 评价。-기 싫어요＝“不想做、讨厌做”：설거지하기 싫어요＝不想洗碗；아침에 일어나기 싫어요。-기 좋아요＝“适合、便于”：이 방은 공부하기 좋아요＝这个房间适合学习；오늘은 빨래하기 좋은 날씨예요＝今天是洗衣服的好天气。近义词：귀찮아요“好麻烦、懒得”。",
+          "uz": "-기 싫어요 — xohlamayman: 설거지하기 싫어요. -기 좋아요 — qulay: 공부하기 좋아요.",
+          "tg": "-기 싫어요 — намехоҳам: 설거지하기 싫어요. -기 좋아요 — қулай: 공부하기 좋아요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -지 말고 — не …, а …",
+          "en": "4. -지 말고 — don’t …, (but) …",
+          "zh": "4. -지 말고 —— 别……，要……",
+          "uz": "4. -지 말고 — …mang, …ing",
+          "tg": "4. -지 말고 — …накунед, балки …"
+        },
+        "body": {
+          "ru": "-지 마세요 «не делайте» вы знаете (урок 10). Если сразу сказать, что делать вместо этого, получается -지 말고: 그냥 버리지 말고 분리수거하세요 — не выбрасывайте просто так, а сортируйте; 혼자 하지 말고 같이 해요 — не делай один, давай вместе. С существительным «вместо» — N 대신(에): 청소 대신에 빨래를 했어요 — вместо уборки постирал.",
+          "en": "You know -지 마세요 “don’t” (lesson 10). If you immediately say what to do instead, it becomes -지 말고: 그냥 버리지 말고 분리수거하세요 = don’t just throw it away — sort it; 혼자 하지 말고 같이 해요 = don’t do it alone, let’s do it together. With a noun, “instead of” is N 대신(에): 청소 대신에 빨래를 했어요 = I did the laundry instead of cleaning.",
+          "zh": "-지 마세요“请不要”你学过（第10课）。如果马上说出该做什么，就用 -지 말고：그냥 버리지 말고 분리수거하세요＝别直接扔，要分类；혼자 하지 말고 같이 해요＝别一个人做，一起做吧。名词的“代替”用 N 대신(에)：청소 대신에 빨래를 했어요＝没打扫，洗了衣服。",
+          "uz": "-지 말고 — …mang, …ing: 버리지 말고 분리수거하세요. Ot: N 대신에.",
+          "tg": "-지 말고 — …накунед, балки: 버리지 말고 분리수거하세요. Исм: N 대신에."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-거나",
+          "examples": "청소하거나 빨래를 해요",
+          "label": {
+            "ru": "глаголы",
+            "en": "verbs",
+            "zh": "动词",
+            "uz": "feʼllar",
+            "tg": "феълҳо"
+          }
+        },
+        {
+          "form": "N(이)나",
+          "examples": "커피나 차",
+          "label": {
+            "ru": "существительные",
+            "en": "nouns",
+            "zh": "名词",
+            "uz": "otlar",
+            "tg": "исмҳо"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "V-는 동안",
+          "examples": "청소하는 동안 · 자는 동안",
+          "label": {
+            "ru": "пока",
+            "en": "while",
+            "zh": "在……时",
+            "uz": "…ayotganda",
+            "tg": "вақте ки"
+          }
+        },
+        {
+          "form": "-(으)면서",
+          "examples": "음악을 들으면서 청소해요",
+          "label": {
+            "ru": "один человек",
+            "en": "one person",
+            "zh": "同一个人",
+            "uz": "bir odam",
+            "tg": "як одам"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-기 싫어요",
+          "examples": "설거지하기 싫어요",
+          "label": {
+            "ru": "не хочется",
+            "en": "don’t want to",
+            "zh": "不想",
+            "uz": "xohlamayman",
+            "tg": "намехоҳам"
+          }
+        },
+        {
+          "form": "V-기 좋아요",
+          "examples": "공부하기 좋아요 · 빨래하기 좋은 날씨",
+          "label": {
+            "ru": "удобно, хорошо для",
+            "en": "good for",
+            "zh": "适合",
+            "uz": "qulay",
+            "tg": "қулай"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "V-지 말고",
+          "examples": "버리지 말고 분리수거하세요",
+          "label": {
+            "ru": "не …, а …",
+            "en": "don’t …, but …",
+            "zh": "别……，要……",
+            "uz": "…mang, …ing",
+            "tg": "…накунед, балки"
+          }
+        },
+        {
+          "form": "N 대신(에)",
+          "examples": "청소 대신에 빨래를 했어요",
+          "label": {
+            "ru": "вместо",
+            "en": "instead of",
+            "zh": "代替",
+            "uz": "oʻrniga",
+            "tg": "ба ҷои"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "주말에는 보통 청소하거나 빨래를 해요.",
+        "rom": "Jumareneun botong cheongsohageona ppallaereul haeyo.",
+        "tr": {
+          "ru": "По выходным я обычно убираюсь или стираю.",
+          "en": "At weekends I usually clean or do the laundry.",
+          "zh": "周末我一般打扫或者洗衣服。",
+          "uz": "Dam olish kunlari odatda tozalayman yoki kir yuvaman.",
+          "tg": "Рӯзҳои истироҳат одатан тоза мекунам ё ҷома мешӯям."
+        }
+      },
+      {
+        "ko": "세탁기가 돌아가는 동안 설거지를 했어요.",
+        "rom": "Setakgiga doraganeun dongan seolgeojireul haesseoyo.",
+        "tr": {
+          "ru": "Пока работала стиральная машина, я помыл посуду.",
+          "en": "While the washing machine was running, I did the dishes.",
+          "zh": "洗衣机转的时候，我洗了碗。",
+          "uz": "Kir mashinasi ishlayotganda idish yuvdim.",
+          "tg": "Вақте мошини ҷомашӯӣ кор мекард, зарф шустам."
+        },
+        "note": {
+          "ru": "돌아가다 — работать, крутиться",
+          "en": "돌아가다 = to run, spin",
+          "zh": "돌아가다＝运转",
+          "uz": "aylanmoq",
+          "tg": "гаштан"
+        }
+      },
+      {
+        "ko": "추운 날에는 이불 밖으로 나가기 싫어요.",
+        "rom": "Chuun nareneun ibul bakkeuro nagagi sireoyo.",
+        "tr": {
+          "ru": "В холодные дни не хочется вылезать из-под одеяла.",
+          "en": "On cold days I don’t want to get out from under the duvet.",
+          "zh": "冷天的时候不想离开被窝。",
+          "uz": "Sovuq kunlarda koʻrpadan chiqqim kelmaydi.",
+          "tg": "Дар рӯзҳои хунук аз зери кӯрпа баромадан намехоҳам."
+        }
+      },
+      {
+        "ko": "오늘은 해가 좋아서 빨래를 널기 좋아요.",
+        "rom": "Oneureun haega joaseo ppallaereul neolgi joayo.",
+        "tr": {
+          "ru": "Сегодня солнечно — отлично для того, чтобы развесить бельё.",
+          "en": "It’s sunny today — great for hanging out the washing.",
+          "zh": "今天太阳好，很适合晾衣服。",
+          "uz": "Bugun quyosh — kir yoyish uchun qulay.",
+          "tg": "Имрӯз офтобӣ — барои овехтани ҷома хуб."
+        }
+      },
+      {
+        "ko": "플라스틱은 그냥 버리지 말고 재활용 통에 넣으세요.",
+        "rom": "Peullaseutigeun geunyang beoriji malgo jaehwaryong tonge neoeuseyo.",
+        "tr": {
+          "ru": "Пластик не выбрасывайте просто так, а кладите в контейнер для переработки.",
+          "en": "Don’t just throw plastic away — put it in the recycling bin.",
+          "zh": "塑料别直接扔，要放进回收桶。",
+          "uz": "Plastikni tashlamang, qayta ishlash qutisiga soling.",
+          "tg": "Пластикро напартоед, ба қуттии коркард андозед."
+        },
+        "note": {
+          "ru": "통 — контейнер, бак",
+          "en": "통 = bin, container",
+          "zh": "통＝桶",
+          "uz": "quti",
+          "tg": "қуттӣ"
+        }
+      },
+      {
+        "ko": "오늘은 요리 대신에 배달 음식을 시켰어요.",
+        "rom": "Oneureun yori daesine baedal eumsigeul sikyeosseoyo.",
+        "tr": {
+          "ru": "Сегодня вместо готовки заказали еду с доставкой.",
+          "en": "Instead of cooking today, we ordered delivery.",
+          "zh": "今天没做饭，点了外卖。",
+          "uz": "Bugun pishirish oʻrniga ovqat buyurtma qildik.",
+          "tg": "Имрӯз ба ҷои пухтан хӯрок фармоиш додем."
+        },
+        "note": {
+          "ru": "시키다 — заказывать (разг.)",
+          "en": "시키다 = to order (casual)",
+          "zh": "시키다＝点（菜）",
+          "uz": "buyurtma qilmoq",
+          "tg": "фармоиш додан"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "저녁에는 책을 __ 드라마를 봐요.",
+        "options": [
+          "읽고나",
+          "읽거나"
+        ],
+        "answer": "읽거나",
+        "why": {
+          "ru": "«или» между глаголами → -거나",
+          "en": "“or” between verbs → -거나",
+          "zh": "动词之间的“或者” → -거나",
+          "uz": "→ 읽거나",
+          "tg": "→ 읽거나"
+        }
+      },
+      {
+        "question": "주말에 등산을 __ 자전거를 타요.",
+        "options": [
+          "가거나",
+          "가나"
+        ],
+        "answer": "가거나",
+        "why": {
+          "ru": "глагол → -거나",
+          "en": "verb → -거나",
+          "zh": "动词 → -거나",
+          "uz": "→ 가거나",
+          "tg": "→ 가거나"
+        }
+      },
+      {
+        "question": "제가 요리하는 __ 상을 차려 주세요.",
+        "options": [
+          "동안",
+          "동안에서"
+        ],
+        "answer": "동안",
+        "why": {
+          "ru": "«пока» → -는 동안",
+          "en": "“while” → -는 동안",
+          "zh": "“在……的时候” → -는 동안",
+          "uz": "→ 동안",
+          "tg": "→ 동안"
+        }
+      },
+      {
+        "question": "아기가 __ 동안 조용히 하세요.",
+        "options": [
+          "잔",
+          "자는"
+        ],
+        "answer": "자는",
+        "why": {
+          "ru": "сейчас → -는 동안",
+          "en": "now → -는 동안",
+          "zh": "现在 → -는 동안",
+          "uz": "→ 자는",
+          "tg": "→ 자는"
+        }
+      },
+      {
+        "question": "너무 피곤해서 오늘은 청소하__ 싫어요.",
+        "options": [
+          "게",
+          "기"
+        ],
+        "answer": "기",
+        "why": {
+          "ru": "не хочется → -기 싫어요",
+          "en": "don’t want to → -기 싫어요",
+          "zh": "不想 → -기 싫어요",
+          "uz": "→ 하기",
+          "tg": "→ 하기"
+        }
+      },
+      {
+        "question": "이 카페는 조용해서 공부하기 __.",
+        "options": [
+          "좋아해요",
+          "좋아요"
+        ],
+        "answer": "좋아요",
+        "why": {
+          "ru": "удобно для → -기 좋아요",
+          "en": "good for → -기 좋아요",
+          "zh": "适合 → -기 좋아요",
+          "uz": "→ 좋아요",
+          "tg": "→ 좋아요"
+        }
+      },
+      {
+        "question": "음식물 쓰레기를 일반 쓰레기에 넣지 __ 따로 버리세요.",
+        "options": [
+          "말고",
+          "마고"
+        ],
+        "answer": "말고",
+        "why": {
+          "ru": "не …, а … → -지 말고",
+          "en": "don’t …, but … → -지 말고",
+          "zh": "别……，要…… → -지 말고",
+          "uz": "→ 말고",
+          "tg": "→ 말고"
+        }
+      },
+      {
+        "question": "오늘은 운동 __ 집안일을 했어요.",
+        "options": [
+          "동안에",
+          "대신에"
+        ],
+        "answer": "대신에",
+        "why": {
+          "ru": "вместо → N 대신에",
+          "en": "instead of → N 대신에",
+          "zh": "代替 → N 대신에",
+          "uz": "→ 대신에",
+          "tg": "→ 대신에"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "한국에 처음 왔을 때 제일 어려웠던 건 한국어가 아니었어요. 분리수거였어요!",
+      "rom": "Hanguke cheoeum wasseul ttae jeil eoryeowotdeon geon Hangukeoga anieosseoyo. Bullisugeoyeosseoyo!",
+      "tr": {
+        "ru": "Когда я приехал в Корею, труднее всего был не корейский язык. А сортировка мусора!",
+        "en": "When I first came to Korea, the hardest thing wasn’t Korean. It was sorting the rubbish!",
+        "zh": "刚来韩国的时候，最难的不是韩语，而是垃圾分类！",
+        "uz": "Koreyaga ilk kelganimda eng qiyini koreys tili emas, chiqindi ajratish edi!",
+        "tg": "Вақте ба Корея омадам, душвортарин чиз забон набуд. Ҷудо кардани партов буд!"
+      },
+      "note": {
+        "ru": "어려웠던 건 — «то, что было трудным»",
+        "en": "어려웠던 건 = “what was hard”",
+        "zh": "어려웠던 건＝难的是",
+        "uz": "qiyin boʻlgani",
+        "tg": "он чи душвор буд"
+      }
+    },
+    {
+      "ko": "한국에서는 쓰레기를 그냥 버리지 말고 종류별로 나눠야 해요.",
+      "rom": "Hangukeseoneun sseuregireul geunyang beoriji malgo jongryubyeollo nanwoya haeyo.",
+      "tr": {
+        "ru": "В Корее мусор нельзя просто выкидывать — его нужно разделять по видам.",
+        "en": "In Korea you can’t just throw rubbish away — you have to separate it by type.",
+        "zh": "在韩国垃圾不能直接扔，要按种类分开。",
+        "uz": "Koreyada chiqindini tashlamay, turlarga ajratish kerak.",
+        "tg": "Дар Корея партовро напартофта, аз рӯи навъ ҷудо кардан лозим."
+      },
+      "note": {
+        "ru": "종류별로 — по видам",
+        "en": "종류별로 = by type",
+        "zh": "종류별로＝按种类",
+        "uz": "turlar boʻyicha",
+        "tg": "аз рӯи навъ"
+      }
+    },
+    {
+      "ko": "플라스틱, 종이, 캔, 병은 재활용 통에 넣고, 음식물 쓰레기는 따로 버려요.",
+      "rom": "Peullaseutik, jongi, kaen, byeongeun jaehwaryong tonge neoko, eumsingmul sseuregineun ttaro beoryeoyo.",
+      "tr": {
+        "ru": "Пластик, бумагу, банки и бутылки — в контейнеры для переработки, а пищевые отходы выбрасывают отдельно.",
+        "en": "Plastic, paper, cans and bottles go in recycling bins, and food waste is thrown away separately.",
+        "zh": "塑料、纸、易拉罐和瓶子放进回收桶，厨余垃圾单独扔。",
+        "uz": "Plastik, qogʻoz, banka, shisha — qayta ishlashga, ovqat chiqindisi alohida.",
+        "tg": "Пластик, коғаз, банка, шиша — ба коркард, партови хӯрок алоҳида."
+      }
+    },
+    {
+      "ko": "일반 쓰레기는 꼭 종량제 봉투에 넣어야 해요. 봉투는 편의점에서 사거나 마트에서 사요.",
+      "rom": "Ilban sseuregineun kkok jongryangje bongtue neoeoya haeyo. Bongtuneun pyeonuijeomeseo sageona mateueseo sayo.",
+      "tr": {
+        "ru": "Обычный мусор нужно класть в специальные платные пакеты. Их покупают в магазине у дома или в супермаркете.",
+        "en": "General rubbish must go in special paid bags. You buy them at a convenience store or supermarket.",
+        "zh": "一般垃圾一定要装进计量收费垃圾袋。袋子在便利店或超市买。",
+        "uz": "Oddiy chiqindi maxsus pullik paketga solinadi. Paketni doʻkon yoki supermarketdan olasiz.",
+        "tg": "Партови оддиро ба халтаи махсуси пулакӣ мегузоранд. Халтаро аз мағоза ё супермаркет мехаранд."
+      },
+      "note": {
+        "ru": "종량제 봉투 — пакет с оплатой по объёму",
+        "en": "종량제 봉투 = pay-per-bag rubbish bag",
+        "zh": "종량제 봉투＝计量收费垃圾袋",
+        "uz": "pullik paket",
+        "tg": "халтаи пулакӣ"
+      }
+    },
+    {
+      "ko": "처음에는 너무 복잡하고 귀찮아서 분리수거하기 싫었어요.",
+      "rom": "Cheoeumeneun neomu bokjaphago gwichanaseo bullisugeohagi sireosseoyo.",
+      "tr": {
+        "ru": "Сначала всё было так сложно и хлопотно, что сортировать не хотелось.",
+        "en": "At first it was so complicated and such a hassle that I didn’t want to sort anything.",
+        "zh": "一开始觉得太复杂太麻烦了，不想分类。",
+        "uz": "Avval juda murakkab va zerikarli edi, ajratgim kelmasdi.",
+        "tg": "Аввал хеле мураккаб ва танбалона буд, ҷудо кардан намехостам."
+      },
+      "note": {
+        "ru": "복잡하다 — сложный",
+        "en": "복잡하다 = complicated",
+        "zh": "복잡하다＝复杂",
+        "uz": "murakkab",
+        "tg": "мураккаб"
+      }
+    },
+    {
+      "ko": "그런데 지금은 익숙해졌어요. 음악을 듣는 동안 금방 끝나요.",
+      "rom": "Geureonde jigeumeun iksukaejyeosseoyo. Eumageul deunneun dongan geumbang kkeunnayo.",
+      "tr": {
+        "ru": "Но теперь я привык. Пока слушаю музыку, всё быстро заканчивается.",
+        "en": "But now I’m used to it. It’s done in no time while I listen to music.",
+        "zh": "不过现在习惯了。听音乐的工夫很快就弄完了。",
+        "uz": "Lekin endi koʻnikdim. Musiqa tinglayotganda tez tugaydi.",
+        "tg": "Аммо акнун одат кардам. Вақте мусиқӣ гӯш мекунам, зуд тамом мешавад."
+      }
+    },
+    {
+      "ko": "깨끗한 거리를 보면 기분이 좋아요. 이제 베이징에 가도 분리수거할 것 같아요!",
+      "rom": "Kkaekkeuthan georireul bomyeon gibuni joayo. Ije Beijinge gado bullisugeohal geot gatayo!",
+      "tr": {
+        "ru": "Когда видишь чистые улицы, настроение поднимается. Кажется, теперь я и в Пекине буду сортировать мусор!",
+        "en": "Seeing clean streets puts me in a good mood. I think I’ll keep sorting my rubbish even in Beijing now!",
+        "zh": "看到干净的街道心情就很好。我现在回北京好像也会分类了！",
+        "uz": "Toza koʻchalarni koʻrsam, kayfiyatim koʻtariladi. Endi Pekinda ham ajrataman shekilli!",
+        "tg": "Кӯчаҳои тозаро дида, кайфиятам хуб мешавад. Гумон мекунам, дар Пекин ҳам ҷудо мекунам!"
+      },
+      "note": {
+        "ru": "-(으)ㄹ 것 같아요 — «кажется, буду» (урок 44)",
+        "en": "-(으)ㄹ 것 같아요 = “I think I will” (lesson 44)",
+        "zh": "-(으)ㄹ 것 같아요＝“好像会”（第44课）",
+        "uz": "…sam kerak",
+        "tg": "гумон мекунам …"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "와, 리웨이 씨 방… 정말 정리가 필요하네요.",
+        "rom": "Wa, Riwei ssi bang… jeongmal jeongriga piryohaneyo.",
+        "tr": {
+          "ru": "Ого, ваша комната… и правда требует уборки.",
+          "en": "Wow, your room… really needs tidying.",
+          "zh": "哇，李伟你的房间……真该整理一下了。",
+          "uz": "Voy, xonangiz… haqiqatan tartibga muhtoj.",
+          "tg": "Во, утоқатон… воқеан тартиб лозим."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알아요…. 누나가 모레 와요. 그런데 청소하기 너무 싫어요.",
+        "rom": "Arayo…. Nunaga more wayo. Geureonde cheongsohagi neomu sireoyo.",
+        "tr": {
+          "ru": "Знаю…. Послезавтра приезжает сестра. А убираться так не хочется.",
+          "en": "I know…. My sister arrives the day after tomorrow. But I really don’t feel like cleaning.",
+          "zh": "我知道……姐姐后天就来了。可是我真不想打扫。",
+          "uz": "Bilaman…. Opam indinga keladi. Lekin tozalagim kelmaydi.",
+          "tg": "Медонам…. Хоҳарам пасфардо меояд. Аммо тоза кардан намехоҳам."
+        },
+        "note": {
+          "ru": "모레 — послезавтра",
+          "en": "모레 = the day after tomorrow",
+          "zh": "모레＝后天",
+          "uz": "indinga",
+          "tg": "пасфардо"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "혼자 하지 말고 같이 해요. 제가 청소기를 돌리는 동안 리웨이 씨는 설거지를 하세요.",
+        "rom": "Honja haji malgo gachi haeyo. Jega cheongsogireul dollineun dongan Riwei ssineun seolgeojireul haseyo.",
+        "tr": {
+          "ru": "Не делайте один — давайте вместе. Пока я пылесошу, вы помойте посуду.",
+          "en": "Don’t do it alone — let’s do it together. While I vacuum, you do the dishes.",
+          "zh": "别一个人做，一起来吧。我吸尘的时候，你去洗碗。",
+          "uz": "Yolgʻiz qilmang, birga qilamiz. Men changyutgich yurgizayotganda, siz idish yuving.",
+          "tg": "Танҳо накунед, якҷоя мекунем. Вақте ман чангкашак мегардонам, шумо зарф шӯед."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요. 빨래는요? 세탁기에 넣거나 내일 할까요?",
+        "rom": "Joayo. Ppallaeneunyo? Setakgie neokeona naeil halkkayo?",
+        "tr": {
+          "ru": "Хорошо. А стирка? Закинуть в машинку или завтра?",
+          "en": "Okay. What about the laundry? Shall I put it in the machine, or do it tomorrow?",
+          "zh": "好。衣服呢？放进洗衣机还是明天再洗？",
+          "uz": "Mayli. Kir-chi? Mashinaga solaymi yoki ertaga?",
+          "tg": "Хуб. Ҷома-чӣ? Ба мошин андозам ё фардо?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "내일 말고 지금 돌리세요. 오늘 해가 좋아서 빨래 말리기 좋아요.",
+        "rom": "Naeil malgo jigeum dolliseyo. Oneul haega joaseo ppallae malligi joayo.",
+        "tr": {
+          "ru": "Не завтра, а сейчас запускайте. Сегодня солнце — отличная погода, чтобы сушить бельё.",
+          "en": "Not tomorrow — run it now. It’s sunny today, perfect for drying laundry.",
+          "zh": "别明天，现在就洗。今天太阳好，很适合晾衣服。",
+          "uz": "Ertaga emas, hozir yurgizing. Bugun quyosh, kir quritish uchun qulay.",
+          "tg": "Фардо не, ҳозир гардонед. Имрӯз офтобӣ, барои хушк кардан хуб."
+        },
+        "note": {
+          "ru": "말리다 — сушить",
+          "en": "말리다 = to dry",
+          "zh": "말리다＝晾干",
+          "uz": "quritmoq",
+          "tg": "хушк кардан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "알겠어요. 아, 이 상자들은 어떻게 해요? 그냥 버려요?",
+        "rom": "Algesseoyo. A, i sangjadeureun eotteoke haeyo? Geunyang beoryeoyo?",
+        "tr": {
+          "ru": "Понял. А что с этими коробками? Просто выбросить?",
+          "en": "Got it. Oh, what about these boxes? Just throw them out?",
+          "zh": "知道了。啊，这些箱子怎么办？直接扔吗？",
+          "uz": "Tushundim. Bu qutilar-chi? Tashlab yuboraymi?",
+          "tg": "Фаҳмидам. Ин қуттиҳо-чӣ? Партоям?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그냥 버리지 말고 테이프를 떼고 접어서 종이 쪽에 내놓으세요.",
+        "rom": "Geunyang beoriji malgo teipeureul ttego jeobeoseo jongi jjoge naenoeuseyo.",
+        "tr": {
+          "ru": "Не просто так: снимите скотч, сложите и выставьте к бумаге.",
+          "en": "Don’t just throw them out: peel off the tape, flatten them and put them out with the paper.",
+          "zh": "别直接扔。把胶带撕掉，折好，放到纸类那边。",
+          "uz": "Shunchaki tashlamang: skotchni olib, buklab, qogʻoz tomonga qoʻying.",
+          "tg": "Ҳамин тавр напартоед: скочро канда, қат карда, ба тарафи коғаз гузоред."
+        },
+        "note": {
+          "ru": "떼다 — отрывать; 접다 — складывать",
+          "en": "떼다 = to peel off; 접다 = to fold",
+          "zh": "떼다＝撕掉；접다＝折",
+          "uz": "olib tashlamoq; buklamoq",
+          "tg": "кандан; қат кардан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "휴, 한국 생활은 공부보다 분리수거가 더 어려운 것 같아요.",
+        "rom": "Hyu, Hanguk saenghwareun gongbuboda bullisugeoga deo eoryeoun geot gatayo.",
+        "tr": {
+          "ru": "Фух, кажется, в корейской жизни сортировка мусора сложнее учёбы.",
+          "en": "Phew, it seems sorting rubbish in Korea is harder than studying.",
+          "zh": "呼，在韩国生活，垃圾分类好像比学习还难。",
+          "uz": "Uf, Koreyada chiqindi ajratish oʻqishdan qiyinroq shekilli.",
+          "tg": "Уф, гумон мекунам дар Корея ҷудо кардани партов аз таҳсил душвортар аст."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하. 다 끝나면 제가 맛있는 거 사 줄게요. 대신 배달 말고 식당에서 먹어요!",
+        "rom": "Haha. Da kkeunnamyeon jega masinneun geo sa julgeyo. Daesin baedal malgo sikdangeseo meogeoyo!",
+        "tr": {
+          "ru": "Ха-ха. Когда закончим, я угощу чем-нибудь вкусным. Только не доставка, а в ресторане!",
+          "en": "Ha ha. When we’re done, I’ll buy you something tasty. But not delivery — let’s eat at a restaurant!",
+          "zh": "哈哈。弄完了我请你吃好吃的。不过别点外卖，去饭店吃！",
+          "uz": "Ha-ha. Tugatsak, mazali narsa olib beraman. Lekin yetkazib berish emas, restoranda!",
+          "tg": "Ҳа-ҳа. Тамом кунем, чизи болаззат мехарам. Аммо на расонидан, дар тарабхона!"
+        },
+        "note": {
+          "ru": "N 말고 — «не N, а…»",
+          "en": "N 말고 = “not N, but…”",
+          "zh": "N 말고＝不要N，而是……",
+          "uz": "…emas",
+          "tg": "… не"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "분리수거하세요!",
+    "fact": {
+      "ru": "В Корее платят за мусор: обычные отходы выбрасывают только в специальных пакетах 종량제 봉투, которые продаются по районам. Пищевые отходы в многоэтажках сдают в умные контейнеры, которые взвешивают мусор и списывают плату по карточке. За неправильную сортировку могут оштрафовать — а соседи обязательно заметят. Зато Корея перерабатывает больше половины своих отходов.",
+      "en": "In Korea you pay for your rubbish: general waste can only go out in special 종량제 봉투 bags sold by district. In apartment blocks food waste goes into smart bins that weigh it and charge you by card. You can be fined for sorting it wrong — and the neighbours will definitely notice. As a result, Korea recycles more than half of its waste.",
+      "zh": "在韩国扔垃圾要付钱：一般垃圾只能装在按区出售的 종량제 봉투 里扔。公寓里的厨余垃圾要投进智能垃圾桶，它会称重并通过卡片扣费。分类错了可能会被罚款——邻居也一定会注意到。所以韩国一半以上的垃圾都能回收利用。",
+      "uz": "Koreyada chiqindi uchun toʻlanadi: maxsus 종량제 봉투 paketlari. Notoʻgʻri ajratishga jarima bor.",
+      "tg": "Дар Корея барои партов пул медиҳанд: халтаҳои махсуси 종량제 봉투. Барои ҷудо накардан ҷарима ҳаст."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите, как у вас распределены домашние дела. Шаблоны: 주말에는 {action}-거나 {action} — 주말에는 청소하거나 빨래를 해요, на выходных убираюсь или стираю; 제가 {action}-는 동안 {person}은/는 … — 제가 요리하는 동안 동생은 설거지를 해요, пока я готовлю, брат моет посуду; {action}-기 싫어요 — 다림질하기 싫어요, не люблю гладить.",
+      "en": "Say how the housework is shared at your home. Patterns: 주말에는 {action}-거나 {action} — 주말에는 청소하거나 빨래를 해요, at weekends I clean or do the laundry; 제가 {action}-는 동안 {person}은/는 … — 제가 요리하는 동안 동생은 설거지를 해요, while I cook, my brother does the dishes; {action}-기 싫어요 — 다림질하기 싫어요, I hate ironing.",
+      "zh": "说说你们家的家务怎么分工。句型：주말에는 {action}-거나 {action} —— 주말에는 청소하거나 빨래를 해요，周末打扫或者洗衣服；제가 {action}-는 동안 {person}은/는 … —— 제가 요리하는 동안 동생은 설거지를 해요，我做饭的时候弟弟洗碗；{action}-기 싫어요 —— 다림질하기 싫어요，不想熨衣服。",
+      "uz": "Uy ishlari qanday taqsimlangan: 주말에는 {action}-거나 …; 제가 {action}-는 동안 …; {action}-기 싫어요.",
+      "tg": "Корҳои хона чӣ тавр тақсим шудаанд: 주말에는 {action}-거나 …; 제가 {action}-는 동안 …; {action}-기 싫어요."
+    },
+    "summary": [
+      {
+        "ru": "-거나 — или (глаголы); (이)나 — или (существительные)",
+        "en": "-거나 — or (verbs); (이)나 — or (nouns)",
+        "zh": "-거나 —— 或者（动词）；(이)나 —— 或者（名词）",
+        "uz": "-거나",
+        "tg": "-거나"
+      },
+      {
+        "ru": "-는 동안 — пока (могут быть разные люди)",
+        "en": "-는 동안 — while (different people possible)",
+        "zh": "-는 동안 —— 在……的时候（可以是不同的人）",
+        "uz": "-는 동안",
+        "tg": "-는 동안"
+      },
+      {
+        "ru": "-기 싫어요 / -기 좋아요",
+        "en": "-기 싫어요 / -기 좋아요",
+        "zh": "-기 싫어요／-기 좋아요",
+        "uz": "-기 싫어요",
+        "tg": "-기 싫어요"
+      },
+      {
+        "ru": "-지 말고 — не …, а …; N 대신(에) — вместо",
+        "en": "-지 말고 — don’t …, but …; N 대신(에) — instead of",
+        "zh": "-지 말고 —— 别……，要……；N 대신(에) —— 代替",
+        "uz": "-지 말고",
+        "tg": "-지 말고"
+      }
+    ]
+  }
+}
