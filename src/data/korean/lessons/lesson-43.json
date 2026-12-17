@@ -1,0 +1,1280 @@
+{
+  "id": "lesson-43",
+  "slug": "lesson-43",
+  "number": 43,
+  "status": "ready",
+  "track": "learn",
+  "hz": "꿈",
+  "title": {
+    "ru": "Урок 43. Мечты и цели",
+    "en": "Lesson 43. Dreams and goals",
+    "zh": "第43课 · 梦想和目标",
+    "uz": "43-dars. Orzu va maqsadlar",
+    "tg": "Дарси 43. Орзуҳо ва мақсадҳо"
+  },
+  "subtitle": {
+    "ru": "Рассказать о мечте и планах на будущее: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Talk about dreams and plans for the future: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "谈梦想和未来的计划：-(으)면 좋겠어요、N이/가 되다、-게 되다、-고 싶어 하다。20个单词、4个语法、课文和对话。",
+    "uz": "Orzu va kelajak rejalari: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Орзу ва нақшаҳои оянда: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение блока 7",
+      "en": "Review of unit 7",
+      "zh": "复习第7单元",
+      "uz": "7-blokni takrorlash",
+      "tg": "Такрори блоки 7"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다",
+      "en": "Grammar: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다",
+      "zh": "语法：-(으)면 좋겠어요、N이/가 되다、-게 되다、-고 싶어 하다",
+      "uz": "Grammatika: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다",
+      "tg": "Грамматика: -(으)면 좋겠어요, N이/가 되다, -게 되다, -고 싶어 하다"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним блок 7: начало действия, умения, порядок действий, состояния и «пока».",
+      "en": "Recall unit 7: starting something, skills, order of actions, states and “while”.",
+      "zh": "复习第7单元：开始做某事、会不会、动作顺序、状态和“在……的时候”。",
+      "uz": "7-blokni eslang: boshlash, mahorat, tartib, holat, «…ayotganda».",
+      "tg": "Блоки 7-ро ёд кунед: оғоз, маҳорат, тартиб, ҳолат, «вақте ки»."
+    },
+    "words": {
+      "ru": "20 слов о будущем: «мечта», «профессия», «специальность», «магистратура», «устроиться на работу», «переводчик», «добиться».",
+      "en": "20 words about the future: “dream”, “job”, “major”, “graduate school”, “to get a job”, “interpreter”, “to achieve”.",
+      "zh": "20个关于未来的词：“梦想”“职业”“专业”“研究生院”“就业”“口译员”“实现”。",
+      "uz": "Kelajak haqida 20 soʻz: «orzu», «kasb», «mutaxassislik», «magistratura», «ishga kirmoq», «tarjimon».",
+      "tg": "20 калима дар бораи оянда: «орзу», «касб», «ихтисос», «магистратура», «ба кор даромадан», «тарҷумон»."
+    },
+    "gram": {
+      "ru": "Мечтаем вслух: «хорошо бы сдать экзамен», «хочу стать переводчиком», «так получилось, что я переезжаю», «мама хочет, чтобы…».",
+      "en": "Dreaming out loud: “I hope I pass the exam”, “I want to become an interpreter”, “it turns out I’m moving”, “Mum wants to…”.",
+      "zh": "说出梦想：“要是考试能通过就好了”“我想成为口译员”“我要搬家了”“妈妈想……”。",
+      "uz": "Orzular: «imtihondan oʻtsam yaxshi boʻlardi», «tarjimon boʻlmoqchiman», «koʻchadigan boʻldim».",
+      "tg": "Орзуҳо: «кошки аз имтиҳон гузарам», «мехоҳам тарҷумон шавам», «маълум шуд, ки кӯч мебандам»."
+    },
+    "text": {
+      "ru": "Ли Вэй пишет сочинение для 어학당 «Моя мечта». Найдите все -(으)면 좋겠어요 и -게 되다.",
+      "en": "Li Wei writes an essay for his language school: “My dream”. Find every -(으)면 좋겠어요 and -게 되다.",
+      "zh": "李伟给语学堂写作文《我的梦想》。找出所有的 -(으)면 좋겠어요 和 -게 되다。",
+      "uz": "Li Vey til maktabi uchun «Mening orzuim» inshosini yozadi.",
+      "tg": "Ли Вей барои мактаби забон иншои «Орзуи ман»-ро менависад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "Минджун позвали на собеседование в другую компанию. Он делится новостью с Ли Вэем. Сначала послушайте, потом выберите роль.",
+      "en": "Minjun has been invited to a job interview at another company. He shares the news with Li Wei. Listen first, then pick a role.",
+      "zh": "民俊收到了另一家公司的面试通知，他把消息告诉李伟。先听，再选一个角色。",
+      "uz": "Minjunni boshqa kompaniyaga suhbatga chaqirishdi. U Li Veyga aytadi.",
+      "tg": "Минҷунро ба мусоҳиба дар ширкати дигар даъват карданд. Ӯ ба Ли Вей мегӯяд."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Я начал бегать с прошлой недели.»",
+        "en": "“I started running last week.”",
+        "zh": "“我从上周开始跑步了。”",
+        "uz": "«Oʻtgan haftadan yugurishni boshladim.»",
+        "tg": "«Аз ҳафтаи гузашта давиданро сар кардам.»"
+      },
+      "options": [
+        "지난주부터 달리기 시작했어요.",
+        "지난주부터 달리게 시작했어요.",
+        "지난주부터 달리고 시작했어요."
+      ],
+      "answer": "지난주부터 달리기 시작했어요.",
+      "why": {
+        "ru": "начало → -기 시작했어요",
+        "en": "start → -기 시작했어요",
+        "zh": "开始 → -기 시작했어요",
+        "uz": "→ 달리기 시작했어요",
+        "tg": "→ 달리기 시작했어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Я не умею пользоваться этим приложением.»",
+        "en": "“I don’t know how to use this app.”",
+        "zh": "“我不会用这个应用。”",
+        "uz": "«Bu ilovadan foydalanishni bilmayman.»",
+        "tg": "«Аз ин барнома истифода бурданро намедонам.»"
+      },
+      "options": [
+        "이 앱을 쓰는 줄 몰라요.",
+        "이 앱을 쓸 수 몰라요.",
+        "이 앱을 쓸 줄 몰라요."
+      ],
+      "answer": "이 앱을 쓸 줄 몰라요.",
+      "why": {
+        "ru": "навык → -(으)ㄹ 줄 몰라요",
+        "en": "skill → -(으)ㄹ 줄 몰라요",
+        "zh": "技能 → -(으)ㄹ 줄 몰라요",
+        "uz": "→ 쓸 줄 몰라요",
+        "tg": "→ 쓸 줄 몰라요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Когда вода закипит, положите пасту.»",
+        "en": "“After the water boils, add the paste.”",
+        "zh": "“水开了以后，放酱。”",
+        "uz": "«Suv qaynagandan keyin pastani soling.»",
+        "tg": "«Пас аз ҷӯшидани об, пастаро андозед.»"
+      },
+      "options": [
+        "물이 끓는 다음에 고추장을 넣으세요.",
+        "물이 끓을 다음에 고추장을 넣으세요.",
+        "물이 끓은 다음에 고추장을 넣으세요."
+      ],
+      "answer": "물이 끓은 다음에 고추장을 넣으세요.",
+      "why": {
+        "ru": "после → -(으)ㄴ 다음에",
+        "en": "after → -(으)ㄴ 다음에",
+        "zh": "以后 → -(으)ㄴ 다음에",
+        "uz": "→ 끓은 다음에",
+        "tg": "→ 끓은 다음에"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«На стене висит фотография.»",
+        "en": "“There’s a photo on the wall.”",
+        "zh": "“墙上贴着照片。”",
+        "uz": "«Devorda rasm osilgan.»",
+        "tg": "«Дар девор акс часпидааст.»"
+      },
+      "options": [
+        "벽에 사진을 붙어 있어요.",
+        "벽에 사진이 붙어 있어요.",
+        "벽에 사진이 붙고 있어요."
+      ],
+      "answer": "벽에 사진이 붙어 있어요.",
+      "why": {
+        "ru": "состояние → -아/어 있어요",
+        "en": "state → -아/어 있어요",
+        "zh": "状态 → -아/어 있어요",
+        "uz": "→ 붙어 있어요",
+        "tg": "→ 붙어 있어요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Пока я готовлю, протри стол.»",
+        "en": "“While I cook, wipe the table.”",
+        "zh": "“我做饭的时候，你擦一下桌子。”",
+        "uz": "«Men ovqat pishirayotganda stolni arting.»",
+        "tg": "«Вақте ман хӯрок мепазам, мизро пок кунед.»"
+      },
+      "options": [
+        "제가 요리한 동안 상을 닦아 주세요.",
+        "제가 요리하면서 동안 상을 닦아 주세요.",
+        "제가 요리하는 동안 상을 닦아 주세요."
+      ],
+      "answer": "제가 요리하는 동안 상을 닦아 주세요.",
+      "why": {
+        "ru": "пока → -는 동안",
+        "en": "while → -는 동안",
+        "zh": "在……时 → -는 동안",
+        "uz": "→ 요리하는 동안",
+        "tg": "→ 요리하는 동안"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "꿈",
+      "rom": "kkum",
+      "meaning": {
+        "ru": "мечта; сон",
+        "en": "dream",
+        "zh": "梦想；梦",
+        "uz": "orzu; tush",
+        "tg": "орзу; хоб"
+      },
+      "note": {
+        "ru": "꿈을 꿨어요 — мне приснился сон",
+        "en": "꿈을 꿨어요 = I had a dream (asleep)",
+        "zh": "꿈을 꿨어요＝做了个梦",
+        "uz": "tush koʻrdim",
+        "tg": "хоб дидам"
+      }
+    },
+    {
+      "ko": "미래",
+      "rom": "mirae",
+      "meaning": {
+        "ru": "будущее",
+        "en": "the future",
+        "zh": "未来",
+        "uz": "kelajak",
+        "tg": "оянда"
+      }
+    },
+    {
+      "ko": "직업",
+      "rom": "jigeop",
+      "meaning": {
+        "ru": "профессия",
+        "en": "job, occupation",
+        "zh": "职业",
+        "uz": "kasb",
+        "tg": "касб"
+      },
+      "note": {
+        "ru": "직업이 뭐예요? — кем вы работаете?",
+        "en": "직업이 뭐예요? = what do you do?",
+        "zh": "직업이 뭐예요?＝您做什么工作？",
+        "uz": "kasbingiz nima?",
+        "tg": "касбатон чист?"
+      }
+    },
+    {
+      "ko": "전공",
+      "rom": "jeongong",
+      "meaning": {
+        "ru": "специальность (в вузе)",
+        "en": "major (subject)",
+        "zh": "专业",
+        "uz": "mutaxassislik",
+        "tg": "ихтисос"
+      },
+      "note": {
+        "ru": "전공이 뭐예요? — на кого учитесь?",
+        "en": "전공이 뭐예요? = what’s your major?",
+        "zh": "전공이 뭐예요?＝你是什么专业？",
+        "uz": "mutaxassisligingiz nima?",
+        "tg": "ихтисосатон чист?"
+      }
+    },
+    {
+      "ko": "졸업하다",
+      "rom": "joreophada",
+      "meaning": {
+        "ru": "окончить (учёбу)",
+        "en": "to graduate",
+        "zh": "毕业",
+        "uz": "bitirmoq",
+        "tg": "хатм кардан"
+      },
+      "note": {
+        "ru": "대학교를 졸업했어요 — окончил университет",
+        "en": "대학교를 졸업했어요 = I graduated from university",
+        "zh": "대학교를 졸업했어요＝大学毕业了",
+        "uz": "universitetni bitirdim",
+        "tg": "донишгоҳро хатм кардам"
+      }
+    },
+    {
+      "ko": "대학원",
+      "rom": "daehagwon",
+      "meaning": {
+        "ru": "магистратура, аспирантура",
+        "en": "graduate school",
+        "zh": "研究生院",
+        "uz": "magistratura",
+        "tg": "магистратура"
+      }
+    },
+    {
+      "ko": "유학",
+      "rom": "yuhak",
+      "meaning": {
+        "ru": "учёба за границей",
+        "en": "studying abroad",
+        "zh": "留学",
+        "uz": "chet elda oʻqish",
+        "tg": "таҳсил дар хориҷа"
+      },
+      "note": {
+        "ru": "유학생 — иностранный студент",
+        "en": "유학생 = international student",
+        "zh": "유학생＝留学生",
+        "uz": "xorijiy talaba",
+        "tg": "донишҷӯи хориҷӣ"
+      }
+    },
+    {
+      "ko": "취직하다",
+      "rom": "chwijikada",
+      "meaning": {
+        "ru": "устроиться на работу",
+        "en": "to get a job",
+        "zh": "就业，找到工作",
+        "uz": "ishga kirmoq",
+        "tg": "ба кор даромадан"
+      },
+      "note": {
+        "ru": "회사에 취직했어요 — устроился в компанию",
+        "en": "회사에 취직했어요 = I got a job at a company",
+        "zh": "회사에 취직했어요＝进了公司工作",
+        "uz": "kompaniyaga ishga kirdim",
+        "tg": "ба ширкат ба кор даромадам"
+      }
+    },
+    {
+      "ko": "이직",
+      "rom": "ijik",
+      "meaning": {
+        "ru": "смена работы",
+        "en": "changing jobs",
+        "zh": "跳槽，换工作",
+        "uz": "ish almashtirish",
+        "tg": "иваз кардани кор"
+      },
+      "note": {
+        "ru": "이직하다 — сменить работу",
+        "en": "이직하다 = to change jobs",
+        "zh": "이직하다＝跳槽",
+        "uz": "ish almashtirmoq",
+        "tg": "кор иваз кардан"
+      }
+    },
+    {
+      "ko": "통역사",
+      "rom": "tongyeoksa",
+      "meaning": {
+        "ru": "устный переводчик",
+        "en": "interpreter",
+        "zh": "口译员",
+        "uz": "tarjimon (ogʻzaki)",
+        "tg": "тарҷумони шифоҳӣ"
+      },
+      "note": {
+        "ru": "번역가 — письменный переводчик",
+        "en": "번역가 = translator (written)",
+        "zh": "번역가＝笔译",
+        "uz": "yozma tarjimon",
+        "tg": "тарҷумони хаттӣ"
+      }
+    },
+    {
+      "ko": "외교관",
+      "rom": "oegyogwan",
+      "meaning": {
+        "ru": "дипломат",
+        "en": "diplomat",
+        "zh": "外交官",
+        "uz": "diplomat",
+        "tg": "дипломат"
+      }
+    },
+    {
+      "ko": "실력",
+      "rom": "sillyeok",
+      "meaning": {
+        "ru": "уровень, мастерство",
+        "en": "skill, ability",
+        "zh": "实力，水平",
+        "uz": "mahorat",
+        "tg": "маҳорат"
+      },
+      "note": {
+        "ru": "한국어 실력이 늘었어요 — корейский стал лучше",
+        "en": "한국어 실력이 늘었어요 = my Korean has improved",
+        "zh": "한국어 실력이 늘었어요＝韩语水平提高了",
+        "uz": "koreys tilim yaxshilandi",
+        "tg": "кореягиам беҳтар шуд"
+      }
+    },
+    {
+      "ko": "자격증",
+      "rom": "jagyeokjeung",
+      "meaning": {
+        "ru": "сертификат, диплом (о квалификации)",
+        "en": "certificate, licence",
+        "zh": "资格证",
+        "uz": "sertifikat",
+        "tg": "шаҳодатнома"
+      },
+      "note": {
+        "ru": "자격증을 따다 — получить сертификат",
+        "en": "자격증을 따다 = to get a certificate",
+        "zh": "자격증을 따다＝考取资格证",
+        "uz": "sertifikat olmoq",
+        "tg": "шаҳодатнома гирифтан"
+      }
+    },
+    {
+      "ko": "노력하다",
+      "rom": "noryeokada",
+      "meaning": {
+        "ru": "стараться",
+        "en": "to make an effort",
+        "zh": "努力",
+        "uz": "harakat qilmoq",
+        "tg": "кӯшиш кардан"
+      }
+    },
+    {
+      "ko": "성공하다",
+      "rom": "seonggonghada",
+      "meaning": {
+        "ru": "добиться успеха",
+        "en": "to succeed",
+        "zh": "成功",
+        "uz": "muvaffaq boʻlmoq",
+        "tg": "муваффақ шудан"
+      }
+    },
+    {
+      "ko": "포기하다",
+      "rom": "pogihada",
+      "meaning": {
+        "ru": "сдаться, бросить",
+        "en": "to give up",
+        "zh": "放弃",
+        "uz": "voz kechmoq",
+        "tg": "даст кашидан"
+      },
+      "note": {
+        "ru": "포기하지 마세요! — не сдавайтесь!",
+        "en": "포기하지 마세요! = don’t give up!",
+        "zh": "포기하지 마세요!＝别放弃！",
+        "uz": "taslim boʻlmang!",
+        "tg": "таслим нашавед!"
+      }
+    },
+    {
+      "ko": "이루다",
+      "rom": "iruda",
+      "meaning": {
+        "ru": "осуществить (мечту)",
+        "en": "to achieve, realise",
+        "zh": "实现",
+        "uz": "amalga oshirmoq",
+        "tg": "ба амал баровардан"
+      },
+      "note": {
+        "ru": "꿈을 이뤘어요 — мечта сбылась",
+        "en": "꿈을 이뤘어요 = I achieved my dream",
+        "zh": "꿈을 이뤘어요＝实现了梦想",
+        "uz": "orzuimga erishdim",
+        "tg": "ба орзуям расидам"
+      }
+    },
+    {
+      "ko": "승진하다",
+      "rom": "seungjinhada",
+      "meaning": {
+        "ru": "получить повышение",
+        "en": "to be promoted",
+        "zh": "升职",
+        "uz": "lavozimi oshmoq",
+        "tg": "вазифааш баланд шудан"
+      }
+    },
+    {
+      "ko": "언젠가",
+      "rom": "eonjenga",
+      "meaning": {
+        "ru": "когда-нибудь",
+        "en": "someday",
+        "zh": "总有一天",
+        "uz": "qachondir",
+        "tg": "рӯзе"
+      }
+    },
+    {
+      "ko": "고민하다",
+      "rom": "gominhada",
+      "meaning": {
+        "ru": "раздумывать, переживать",
+        "en": "to agonise over, think hard",
+        "zh": "苦恼，犹豫",
+        "uz": "oʻylanmoq",
+        "tg": "андеша кардан"
+      },
+      "note": {
+        "ru": "고민이 있어요 — у меня есть проблема (о чём думаю)",
+        "en": "고민이 있어요 = I’ve got something on my mind",
+        "zh": "고민이 있어요＝我有烦恼",
+        "uz": "tashvishim bor",
+        "tg": "ғаме дорам"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)면 좋겠어요 — хорошо бы, хочу, чтобы",
+          "en": "1. -(으)면 좋겠어요 — I hope, it would be nice if",
+          "zh": "1. -(으)면 좋겠어요 —— 要是……就好了",
+          "uz": "1. -(으)면 좋겠어요 — …sa yaxshi boʻlardi",
+          "tg": "1. -(으)면 좋겠어요 — кошки …"
+        },
+        "body": {
+          "ru": "«Если» -(으)면 + 좋겠어요 «было бы хорошо» = мечта или пожелание: 시험에 합격하면 좋겠어요 — хорошо бы сдать экзамен; 내일 날씨가 좋으면 좋겠어요 — хорошо бы завтра была хорошая погода. Желание может касаться другого человека: 누나가 한국에 자주 오면 좋겠어요 — хочу, чтобы сестра чаще приезжала. Ещё сильнее мечта: -았/었으면 좋겠어요 — 돈이 많았으면 좋겠어요.",
+          "en": "“If” -(으)면 + 좋겠어요 “would be good” = a hope or wish: 시험에 합격하면 좋겠어요 = I hope I pass the exam; 내일 날씨가 좋으면 좋겠어요 = I hope the weather’s nice tomorrow. The wish can be about someone else: 누나가 한국에 자주 오면 좋겠어요 = I wish my sister came to Korea more often. A stronger, dreamier version: -았/었으면 좋겠어요 — 돈이 많았으면 좋겠어요.",
+          "zh": "“如果”-(으)면 + 좋겠어요“会很好”＝愿望：시험에 합격하면 좋겠어요＝要是考试能通过就好了；내일 날씨가 좋으면 좋겠어요＝希望明天天气好。愿望也可以是关于别人的：누나가 한국에 자주 오면 좋겠어요＝希望姐姐常来韩国。更强烈的愿望：-았/었으면 좋겠어요 —— 돈이 많았으면 좋겠어요。",
+          "uz": "-(으)면 좋겠어요 — orzu, istak: 합격하면 좋겠어요. Kuchliroq: -았/었으면 좋겠어요.",
+          "tg": "-(으)면 좋겠어요 — орзу: 합격하면 좋겠어요. Қавитар: -았/었으면 좋겠어요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. N이/가 되다 — стать",
+          "en": "2. N이/가 되다 — to become",
+          "zh": "2. N이/가 되다 —— 成为",
+          "uz": "2. N이/가 되다 — …boʻlmoq",
+          "tg": "2. N이/가 되다 — … шудан"
+        },
+        "body": {
+          "ru": "«Стать кем-то» — N이/가 되다, с частицей 이/가 (не 을/를!): 통역사가 되고 싶어요 — хочу стать переводчиком; 의사가 됐어요 — стал врачом. Мечту описывают так: 제 꿈은 + V-는 거예요 — 제 꿈은 세계 여행을 하는 거예요 — моя мечта — путешествовать по миру. После существительного: 제 꿈은 선생님이에요.",
+          "en": "“To become someone” is N이/가 되다, with 이/가 (not 을/를!): 통역사가 되고 싶어요 = I want to become an interpreter; 의사가 됐어요 = became a doctor. To describe a dream: 제 꿈은 + V-는 거예요 — 제 꿈은 세계 여행을 하는 거예요 = my dream is to travel the world. With a noun: 제 꿈은 선생님이에요.",
+          "zh": "“成为某人”是 N이/가 되다，用 이/가（不是 을/를！）：통역사가 되고 싶어요＝我想成为口译员；의사가 됐어요＝成了医生。描述梦想：제 꿈은 + V-는 거예요 —— 제 꿈은 세계 여행을 하는 거예요＝我的梦想是环游世界。名词：제 꿈은 선생님이에요。",
+          "uz": "N이/가 되다 — …boʻlmoq: 통역사가 되고 싶어요. 제 꿈은 V-는 거예요.",
+          "tg": "N이/가 되다 — … шудан: 통역사가 되고 싶어요. 제 꿈은 V-는 거예요."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -게 되다 — так получилось, что…",
+          "en": "3. -게 되다 — to end up, come to",
+          "zh": "3. -게 되다 —— 变得，结果要……",
+          "uz": "3. -게 되다 — …adigan boʻlmoq",
+          "tg": "3. -게 되다 — … шуд, ки"
+        },
+        "body": {
+          "ru": "-게 되다 говорит о переменах, которые случились «сами» — из-за обстоятельств, а не по одному лишь желанию: 회사 때문에 부산에 살게 됐어요 — из-за работы пришлось жить в Пусане; 한국 드라마를 보고 한국어를 배우게 됐어요 — посмотрел дорамы и так стал учить корейский; 김치를 좋아하게 됐어요 — полюбил кимчи. Основа + 게 되다, без изменений: 가게 됐어요, 먹게 됐어요.",
+          "en": "-게 되다 is for changes that “just happened” — because of circumstances, not only your own will: 회사 때문에 부산에 살게 됐어요 = because of work I ended up living in Busan; 한국 드라마를 보고 한국어를 배우게 됐어요 = I watched K-dramas and that’s how I came to learn Korean; 김치를 좋아하게 됐어요 = I’ve come to like kimchi. Stem + 게 되다, unchanged: 가게 됐어요, 먹게 됐어요.",
+          "zh": "-게 되다 表示“自然而然”发生的变化 —— 因为情况，不只是因为自己想：회사 때문에 부산에 살게 됐어요＝因为工作住到了釜山；한국 드라마를 보고 한국어를 배우게 됐어요＝看了韩剧就开始学韩语了；김치를 좋아하게 됐어요＝喜欢上了泡菜。词干 + 게 되다，不变形：가게 됐어요、먹게 됐어요。",
+          "uz": "-게 되다 — vaziyat tufayli: 부산에 살게 됐어요, 김치를 좋아하게 됐어요.",
+          "tg": "-게 되다 — аз рӯи вазъият: 부산에 살게 됐어요, 김치를 좋아하게 됐어요."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. -고 싶어 하다 — он(а) хочет",
+          "en": "4. -고 싶어 하다 — he/she wants",
+          "zh": "4. -고 싶어 하다 —— 他／她想",
+          "uz": "4. -고 싶어 하다 — u xohlaydi",
+          "tg": "4. -고 싶어 하다 — ӯ мехоҳад"
+        },
+        "body": {
+          "ru": "Повтор урока 31. О себе: -고 싶어요; о другом человеке: -고 싶어 해요 — 수아 씨는 요리사가 되고 싶어 해요 — Суа хочет стать поваром. О желаниях в прошлом: -고 싶었어요 — 어렸을 때 가수가 되고 싶었어요 — в детстве я хотел стать певцом. Чужое желание в прошлом: -고 싶어 했어요.",
+          "en": "Review of lesson 31. About yourself: -고 싶어요; about someone else: -고 싶어 해요 — 수아 씨는 요리사가 되고 싶어 해요 = Sua wants to become a chef. Past wishes: -고 싶었어요 — 어렸을 때 가수가 되고 싶었어요 = as a child I wanted to be a singer. Someone else’s past wish: -고 싶어 했어요.",
+          "zh": "复习第31课。说自己：-고 싶어요；说别人：-고 싶어 해요 —— 수아 씨는 요리사가 되고 싶어 해요＝秀雅想当厨师。过去的愿望：-고 싶었어요 —— 어렸을 때 가수가 되고 싶었어요＝小时候我想当歌手。别人过去的愿望：-고 싶어 했어요。",
+          "uz": "Oʻzim: -고 싶어요; boshqa odam: -고 싶어 해요. Oʻtmishda: -고 싶었어요.",
+          "tg": "Худам: -고 싶어요; каси дигар: -고 싶어 해요. Дар гузашта: -고 싶었어요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V/A-(으)면 좋겠어요",
+          "examples": "합격하면 좋겠어요 · 날씨가 좋으면 좋겠어요",
+          "label": {
+            "ru": "хорошо бы",
+            "en": "I hope",
+            "zh": "要是……就好了",
+            "uz": "…sa yaxshi",
+            "tg": "кошки"
+          }
+        },
+        {
+          "form": "-았/었으면 좋겠어요",
+          "examples": "돈이 많았으면 좋겠어요",
+          "label": {
+            "ru": "сильная мечта",
+            "en": "strong wish",
+            "zh": "强烈愿望",
+            "uz": "kuchli orzu",
+            "tg": "орзуи қавӣ"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "N이/가 되다",
+          "examples": "통역사가 되고 싶어요",
+          "label": {
+            "ru": "стать",
+            "en": "become",
+            "zh": "成为",
+            "uz": "boʻlmoq",
+            "tg": "шудан"
+          }
+        },
+        {
+          "form": "제 꿈은 V-는 거예요",
+          "examples": "제 꿈은 여행하는 거예요",
+          "label": {
+            "ru": "моя мечта",
+            "en": "my dream is",
+            "zh": "我的梦想是",
+            "uz": "orzuim",
+            "tg": "орзуи ман"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V-게 됐어요",
+          "examples": "부산에 살게 됐어요 · 좋아하게 됐어요",
+          "label": {
+            "ru": "так вышло",
+            "en": "ended up",
+            "zh": "结果要",
+            "uz": "…adigan boʻldim",
+            "tg": "… шуд"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "-고 싶어요 / -고 싶어 해요",
+          "examples": "수아 씨는 요리사가 되고 싶어 해요",
+          "label": {
+            "ru": "я хочу / он хочет",
+            "en": "I want / he wants",
+            "zh": "我想／他想",
+            "uz": "xohlayman / xohlaydi",
+            "tg": "мехоҳам / мехоҳад"
+          }
+        },
+        {
+          "form": "-고 싶었어요",
+          "examples": "어렸을 때 가수가 되고 싶었어요",
+          "label": {
+            "ru": "хотел (в прошлом)",
+            "en": "wanted (past)",
+            "zh": "过去想",
+            "uz": "xohlardim",
+            "tg": "мехостам"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "이번 시험에 꼭 합격하면 좋겠어요.",
+        "rom": "Ibeon siheome kkok hapgyeokamyeon jokesseoyo.",
+        "tr": {
+          "ru": "Очень хочется сдать в этот раз экзамен.",
+          "en": "I really hope I pass the exam this time.",
+          "zh": "这次考试真希望能通过。",
+          "uz": "Bu safar imtihondan albatta oʻtsam yaxshi boʻlardi.",
+          "tg": "Кошки ин дафъа аз имтиҳон гузарам."
+        }
+      },
+      {
+        "ko": "저는 한국어와 중국어 통역사가 되고 싶어요.",
+        "rom": "Jeoneun Hangukeowa Junggukeo tongyeoksaga doego sipeoyo.",
+        "tr": {
+          "ru": "Я хочу стать переводчиком с корейского и китайского.",
+          "en": "I want to become a Korean–Chinese interpreter.",
+          "zh": "我想成为韩中口译员。",
+          "uz": "Koreys va xitoy tili tarjimoni boʻlmoqchiman.",
+          "tg": "Мехоҳам тарҷумони кореягӣ ва чинӣ шавам."
+        }
+      },
+      {
+        "ko": "제 꿈은 언젠가 제 가게를 여는 거예요.",
+        "rom": "Je kkumeun eonjenga je gagereul yeoneun geoyeyo.",
+        "tr": {
+          "ru": "Моя мечта — когда-нибудь открыть свой магазин.",
+          "en": "My dream is to open my own shop one day.",
+          "zh": "我的梦想是总有一天开自己的店。",
+          "uz": "Orzuim — qachondir oʻz doʻkonimni ochish.",
+          "tg": "Орзуи ман — рӯзе мағозаи худро кушодан."
+        },
+        "note": {
+          "ru": "열다 — открывать (ㄹ: 여는)",
+          "en": "열다 = to open (ㄹ: 여는)",
+          "zh": "열다＝开（ㄹ：여는）",
+          "uz": "ochmoq",
+          "tg": "кушодан"
+        }
+      },
+      {
+        "ko": "친구 때문에 등산을 좋아하게 됐어요.",
+        "rom": "Chingu ttaemune deungsaneul joahage dwaesseoyo.",
+        "tr": {
+          "ru": "Благодаря другу я полюбил походы в горы.",
+          "en": "Thanks to a friend, I’ve come to love hiking.",
+          "zh": "因为朋友，我喜欢上了爬山。",
+          "uz": "Doʻstim tufayli togʻga chiqishni yaxshi koʻradigan boʻldim.",
+          "tg": "Ба шарофати дӯстам кӯҳгардиро дӯст доштам."
+        }
+      },
+      {
+        "ko": "다음 달부터 서울 본사에서 일하게 됐어요.",
+        "rom": "Daeum dalbuteo Seoul bonsaeseo ilhage dwaesseoyo.",
+        "tr": {
+          "ru": "Со следующего месяца я буду работать в главном офисе в Сеуле.",
+          "en": "From next month I’ll be working at the Seoul head office.",
+          "zh": "从下个月开始我要在首尔总部工作了。",
+          "uz": "Keyingi oydan Seul bosh ofisida ishlaydigan boʻldim.",
+          "tg": "Аз моҳи оянда дар идораи марказии Сеул кор мекунам."
+        },
+        "note": {
+          "ru": "본사 — головной офис",
+          "en": "본사 = head office",
+          "zh": "본사＝总公司",
+          "uz": "bosh ofis",
+          "tg": "идораи марказӣ"
+        }
+      },
+      {
+        "ko": "어머니는 제가 의사가 되기를 원하셨지만 저는 가수가 되고 싶었어요.",
+        "rom": "Eomeonineun jega uisaga doegireul wonhasyeotjiman jeoneun gasuga doego sipeosseoyo.",
+        "tr": {
+          "ru": "Мама хотела, чтобы я стал врачом, а я хотел стать певцом.",
+          "en": "My mother wanted me to be a doctor, but I wanted to be a singer.",
+          "zh": "妈妈希望我当医生，可我想当歌手。",
+          "uz": "Onam shifokor boʻlishimni xohlardi, men esa qoʻshiqchi boʻlmoqchi edim.",
+          "tg": "Модарам мехост, ки духтур шавам, ман бошам сароянда шудан мехостам."
+        },
+        "note": {
+          "ru": "-기를 원하다 — хотеть, чтобы (книжн.)",
+          "en": "-기를 원하다 = to want someone to (formal)",
+          "zh": "-기를 원하다＝希望（书面）",
+          "uz": "…ishini xohlamoq",
+          "tg": "хостан, ки"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "내일은 비가 안 오__ 좋겠어요.",
+        "options": [
+          "면",
+          "고"
+        ],
+        "answer": "면",
+        "why": {
+          "ru": "пожелание → -(으)면 좋겠어요",
+          "en": "wish → -(으)면 좋겠어요",
+          "zh": "愿望 → -(으)면 좋겠어요",
+          "uz": "→ 오면",
+          "tg": "→ 오면"
+        }
+      },
+      {
+        "question": "방이 좀 더 넓__ 좋겠어요.",
+        "options": [
+          "면서",
+          "으면"
+        ],
+        "answer": "으면",
+        "why": {
+          "ru": "после согласной → 으면",
+          "en": "after a consonant → 으면",
+          "zh": "收音后 → 으면",
+          "uz": "→ 넓으면",
+          "tg": "→ 넓으면"
+        }
+      },
+      {
+        "question": "저는 나중에 외교관__ 되고 싶어요.",
+        "options": [
+          "을",
+          "이"
+        ],
+        "answer": "이",
+        "why": {
+          "ru": "стать → N이/가 되다",
+          "en": "become → N이/가 되다",
+          "zh": "成为 → N이/가 되다",
+          "uz": "→ 외교관이",
+          "tg": "→ 외교관이"
+        }
+      },
+      {
+        "question": "제 꿈은 세계 여행을 하는 __.",
+        "options": [
+          "거예요",
+          "게 돼요"
+        ],
+        "answer": "거예요",
+        "why": {
+          "ru": "мечта → V-는 거예요",
+          "en": "dream → V-는 거예요",
+          "zh": "梦想 → V-는 거예요",
+          "uz": "→ 하는 거예요",
+          "tg": "→ 하는 거예요"
+        }
+      },
+      {
+        "question": "회사 일 때문에 중국에 __ 됐어요.",
+        "options": [
+          "가게",
+          "가기"
+        ],
+        "answer": "가게",
+        "why": {
+          "ru": "так вышло → -게 되다",
+          "en": "ended up → -게 되다",
+          "zh": "结果 → -게 되다",
+          "uz": "→ 가게 됐어요",
+          "tg": "→ 가게 됐어요"
+        }
+      },
+      {
+        "question": "한국에 살면서 매운 음식을 잘 먹__ 됐어요.",
+        "options": [
+          "고",
+          "게"
+        ],
+        "answer": "게",
+        "why": {
+          "ru": "перемена → -게 되다",
+          "en": "change → -게 되다",
+          "zh": "变化 → -게 되다",
+          "uz": "→ 먹게",
+          "tg": "→ 먹게"
+        }
+      },
+      {
+        "question": "민준 씨는 새 회사에서 일하고 싶어 __.",
+        "options": [
+          "싶어요",
+          "해요"
+        ],
+        "answer": "해요",
+        "why": {
+          "ru": "о другом → -고 싶어 해요",
+          "en": "about someone else → -고 싶어 해요",
+          "zh": "说别人 → -고 싶어 해요",
+          "uz": "→ 싶어 해요",
+          "tg": "→ 싶어 해요"
+        }
+      },
+      {
+        "question": "어렸을 때 저는 축구 선수가 되고 __.",
+        "options": [
+          "싶었어요",
+          "싶을 거예요"
+        ],
+        "answer": "싶었어요",
+        "why": {
+          "ru": "в прошлом → -고 싶었어요",
+          "en": "in the past → -고 싶었어요",
+          "zh": "过去 → -고 싶었어요",
+          "uz": "→ 싶었어요",
+          "tg": "→ 싶었어요"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "제 꿈은 한국어와 중국어 통역사가 되는 거예요.",
+      "rom": "Je kkumeun Hangukeowa Junggukeo tongyeoksaga doeneun geoyeyo.",
+      "tr": {
+        "ru": "Моя мечта — стать переводчиком с корейского и китайского.",
+        "en": "My dream is to become a Korean–Chinese interpreter.",
+        "zh": "我的梦想是成为韩中口译员。",
+        "uz": "Orzuim — koreys va xitoy tili tarjimoni boʻlish.",
+        "tg": "Орзуи ман — тарҷумони кореягӣ ва чинӣ шудан."
+      }
+    },
+    {
+      "ko": "어렸을 때는 경찰이 되고 싶었어요. 그런데 고등학교 때 한국 드라마를 보고 한국어를 배우게 됐어요.",
+      "rom": "Eoryeosseul ttaeneun gyeongchari doego sipeosseoyo. Geureonde godeunghakgyo ttae Hanguk deuramareul bogo Hangukeoreul baeuge dwaesseoyo.",
+      "tr": {
+        "ru": "В детстве я хотел стать полицейским. Но в старших классах посмотрел корейские дорамы и так начал учить корейский.",
+        "en": "As a child I wanted to be a police officer. But in high school I watched K-dramas and that’s how I started learning Korean.",
+        "zh": "小时候我想当警察。可是高中时看了韩剧，就开始学韩语了。",
+        "uz": "Bolaligimda politsiyachi boʻlmoqchi edim. Litseyda koreys dramalarini koʻrib, koreys tilini oʻrgana boshladim.",
+        "tg": "Дар кӯдакӣ мехостам полис шавам. Аммо дар мактаби миёна сериалҳои кореягиро дида, забонро омӯхтам."
+      },
+      "note": {
+        "ru": "경찰 — полицейский",
+        "en": "경찰 = police officer",
+        "zh": "경찰＝警察",
+        "uz": "politsiyachi",
+        "tg": "полис"
+      }
+    },
+    {
+      "ko": "그리고 작년에 한국에 유학을 오게 됐어요.",
+      "rom": "Geurigo jangnyeone Hanguke yuhageul oge dwaesseoyo.",
+      "tr": {
+        "ru": "А в прошлом году так получилось, что я приехал учиться в Корею.",
+        "en": "And last year I ended up coming to Korea to study.",
+        "zh": "后来去年我来韩国留学了。",
+        "uz": "Oʻtgan yili Koreyaga oʻqishga keldim.",
+        "tg": "Соли гузашта ба Корея барои таҳсил омадам."
+      }
+    },
+    {
+      "ko": "처음에는 한국어 실력이 많이 부족했어요. 하지만 포기하지 않고 매일 노력했어요.",
+      "rom": "Cheoeumeneun Hangukeo sillyeogi mani bujokaesseoyo. Hajiman pogihaji anko maeil noryeokaesseoyo.",
+      "tr": {
+        "ru": "Сначала моего корейского очень не хватало. Но я не сдавался и старался каждый день.",
+        "en": "At first my Korean wasn’t nearly good enough. But I didn’t give up and worked at it every day.",
+        "zh": "一开始我的韩语水平很不够。但是我没有放弃，每天都在努力。",
+        "uz": "Avval koreys tilim juda yetarli emasdi. Lekin taslim boʻlmay, har kuni harakat qildim.",
+        "tg": "Аввал кореягиам хеле нокифоя буд. Аммо даст накашида, ҳар рӯз кӯшиш кардам."
+      },
+      "note": {
+        "ru": "부족하다 — не хватать",
+        "en": "부족하다 = to be lacking",
+        "zh": "부족하다＝不足",
+        "uz": "yetishmaslik",
+        "tg": "нокифоя будан"
+      }
+    },
+    {
+      "ko": "어학당을 졸업한 다음에 한국 대학원에 가고 싶어요. 전공은 통역으로 하고 싶어요.",
+      "rom": "Eohakdangeul joreophan daeume Hanguk daehagwone gago sipeoyo. Jeongongeun tongyeogeuro hago sipeoyo.",
+      "tr": {
+        "ru": "Окончив языковую школу, хочу поступить в корейскую магистратуру. Специальность хочу выбрать — устный перевод.",
+        "en": "After finishing language school, I want to go to a Korean graduate school. I want to major in interpreting.",
+        "zh": "语学堂毕业以后我想读韩国的研究生，专业想选口译。",
+        "uz": "Til maktabini bitirgach, Koreya magistraturasiga kirmoqchiman, mutaxassislik — tarjima.",
+        "tg": "Пас аз хатми мактаби забон мехоҳам ба магистратураи Корея дароям, ихтисос — тарҷума."
+      }
+    },
+    {
+      "ko": "부모님은 제가 베이징에 돌아와서 취직하기를 바라세요. 그래서 조금 고민이 돼요.",
+      "rom": "Bumonimeun jega Beijinge dorawaseo chwijikagireul baraseyo. Geuraeseo jogeum gomini dwaeyo.",
+      "tr": {
+        "ru": "Родители хотят, чтобы я вернулся в Пекин и устроился на работу. Поэтому я немного в раздумьях.",
+        "en": "My parents want me to come back to Beijing and get a job. So I’m a bit torn.",
+        "zh": "父母希望我回北京工作。所以我有点儿纠结。",
+        "uz": "Ota-onam Pekinga qaytib ishga kirishimni xohlaydi. Shuning uchun biroz oʻylanyapman.",
+        "tg": "Волидайнам мехоҳанд, ки ба Пекин баргашта ба кор дароям. Барои ҳамин каме андеша мекунам."
+      },
+      "note": {
+        "ru": "-기를 바라다 — желать, чтобы (урок 51)",
+        "en": "-기를 바라다 = to hope that (lesson 51)",
+        "zh": "-기를 바라다＝希望（第51课）",
+        "uz": "…ishini xohlamoq",
+        "tg": "хостан, ки"
+      }
+    },
+    {
+      "ko": "언젠가 한국과 중국 사이에서 다리 같은 사람이 되면 좋겠어요.",
+      "rom": "Eonjenga Hangukgwa Jungguk saieseo dari gateun sarami doemyeon jokesseoyo.",
+      "tr": {
+        "ru": "Хорошо бы когда-нибудь стать человеком, который будет как мост между Кореей и Китаем.",
+        "en": "I hope one day to be someone who’s like a bridge between Korea and China.",
+        "zh": "希望总有一天能成为韩中之间桥梁一样的人。",
+        "uz": "Qachondir Koreya va Xitoy orasida koʻprik kabi inson boʻlsam yaxshi boʻlardi.",
+        "tg": "Кошки рӯзе байни Корея ва Чин мисли пул шавам."
+      },
+      "note": {
+        "ru": "다리 — мост (и «нога»)",
+        "en": "다리 = bridge (also “leg”)",
+        "zh": "다리＝桥（也是“腿”）",
+        "uz": "koʻprik",
+        "tg": "пул"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 저 좋은 소식이 있어요. 다른 회사에서 면접을 보게 됐어요!",
+        "rom": "Riwei ssi, jeo joeun sosigi isseoyo. Dareun hoesaeseo myeonjeobeul boge dwaesseoyo!",
+        "tr": {
+          "ru": "Ли Вэй, у меня хорошая новость. Меня позвали на собеседование в другую компанию!",
+          "en": "Li Wei, I’ve got good news. I’ve been invited to an interview at another company!",
+          "zh": "李伟，我有个好消息。我要去另一家公司面试了！",
+          "uz": "Li Vey, yaxshi xabar bor. Boshqa kompaniyada suhbatga boradigan boʻldim!",
+          "tg": "Ли Вей, хабари хуш дорам. Дар ширкати дигар ба мусоҳиба меравам!"
+        },
+        "note": {
+          "ru": "면접을 보다 — проходить собеседование",
+          "en": "면접을 보다 = to have an interview",
+          "zh": "면접을 보다＝面试",
+          "uz": "suhbatdan oʻtmoq",
+          "tg": "мусоҳиба додан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "와, 정말요? 이직하고 싶어 했어요? 몰랐어요.",
+        "rom": "Wa, jeongmaryo? Ijikago sipeo haesseoyo? Mollasseoyo.",
+        "tr": {
+          "ru": "Ого, правда? Вы хотели сменить работу? Я не знал.",
+          "en": "Wow, really? You wanted to change jobs? I had no idea.",
+          "zh": "哇，真的吗？你想跳槽？我都不知道。",
+          "uz": "Voy, rostdanmi? Ish almashtirmoqchi edingizmi? Bilmagan edim.",
+          "tg": "Во, ростӣ? Мехостед корро иваз кунед? Намедонистам."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "네, 요즘 많이 고민했어요. 야근이 너무 많아서 운동할 시간도 없어요.",
+        "rom": "Ne, yojeum mani gominhaesseoyo. Yageuni neomu manaseo undonghal sigando eopseoyo.",
+        "tr": {
+          "ru": "Да, я в последнее время много думал. Слишком много переработок, нет времени даже на спорт.",
+          "en": "Yes, I’ve been thinking hard lately. There’s so much overtime I don’t even have time to exercise.",
+          "zh": "是啊，最近想了很多。加班太多，连运动的时间都没有。",
+          "uz": "Ha, soʻnggi paytda koʻp oʻyladim. Qoʻshimcha ish koʻp, sportga vaqt yoʻq.",
+          "tg": "Ҳа, охирҳо бисёр андеша кардам. Изофакорӣ зиёд, барои варзиш ҳам вақт нест."
+        },
+        "note": {
+          "ru": "야근 — переработка, работа допоздна",
+          "en": "야근 = overtime, working late",
+          "zh": "야근＝加班",
+          "uz": "kechki ish",
+          "tg": "кори шабона"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "어떤 회사예요? 민준 씨는 무슨 일을 하고 싶어요?",
+        "rom": "Eotteon hoesayeyo? Minjun ssineun museun ireul hago sipeoyo?",
+        "tr": {
+          "ru": "Что за компания? А чем вы хотите заниматься?",
+          "en": "What company is it? What kind of work do you want to do?",
+          "zh": "什么公司？你想做什么工作？",
+          "uz": "Qanday kompaniya? Qanday ish qilmoqchisiz?",
+          "tg": "Кадом ширкат? Шумо чӣ кор кардан мехоҳед?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "게임 회사예요. 사실 제 꿈은 게임을 만드는 거였어요. 대학교 때 전공도 컴퓨터였어요.",
+        "rom": "Geim hoesayeyo. Sasil je kkumeun geimeul mandeuneun geoyeosseoyo. Daehakgyo ttae jeongongdo keompyuteoyeosseoyo.",
+        "tr": {
+          "ru": "Игровая компания. Вообще-то моя мечта была — делать игры. В университете я и учился на программиста.",
+          "en": "A game company. Actually, my dream was always to make games. My major at university was computing too.",
+          "zh": "是游戏公司。其实我的梦想是做游戏。大学的专业也是计算机。",
+          "uz": "Oʻyin kompaniyasi. Aslida orzuim oʻyin yaratish edi. Universitetda ham kompyuter boʻyicha oʻqiganman.",
+          "tg": "Ширкати бозиҳо. Аслан орзуи ман бозӣ сохтан буд. Дар донишгоҳ ҳам ихтисосам компютер буд."
+        },
+        "note": {
+          "ru": "사실 — на самом деле",
+          "en": "사실 = actually",
+          "zh": "사실＝其实",
+          "uz": "aslida",
+          "tg": "аслан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "멋있어요! 면접에 꼭 합격하면 좋겠어요. 면접은 언제예요?",
+        "rom": "Meosisseoyo! Myeonjeobe kkok hapgyeokamyeon jokesseoyo. Myeonjeobeun eonjeyeyo?",
+        "tr": {
+          "ru": "Здорово! Очень хочу, чтобы вы прошли. Когда собеседование?",
+          "en": "That’s great! I really hope you get it. When’s the interview?",
+          "zh": "太棒了！希望你面试一定通过。什么时候面试？",
+          "uz": "Zoʻr! Suhbatdan albatta oʻtsangiz yaxshi boʻlardi. Qachon?",
+          "tg": "Олӣ! Кошки аз мусоҳиба гузаред. Кай аст?"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "다음 주 금요일이에요. 그런데 떨어지면 어떡하죠?",
+        "rom": "Daeum ju geumyoirieyo. Geureonde tteoreojimyeon eotteokajyo?",
+        "tr": {
+          "ru": "В следующую пятницу. А вдруг не возьмут?",
+          "en": "Next Friday. But what if I don’t get it?",
+          "zh": "下周五。可是要是没通过怎么办？",
+          "uz": "Keyingi juma. Agar oʻtmasam-chi?",
+          "tg": "Ҷумъаи оянда. Агар нагузарам чӣ?"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "걱정하지 마세요. 민준 씨는 실력도 좋고 노력도 많이 하잖아요. 포기하지 마세요!",
+        "rom": "Geokjeonghaji maseyo. Minjun ssineun sillyeokdo joko noryeokdo mani hajanayo. Pogihaji maseyo!",
+        "tr": {
+          "ru": "Не волнуйтесь. Вы же и умеете много, и стараетесь. Не сдавайтесь!",
+          "en": "Don’t worry. You’re skilled and you work hard. Don’t give up!",
+          "zh": "别担心。你能力强，又很努力嘛。别放弃！",
+          "uz": "Xavotir olmang. Mahoratingiz ham bor, harakat ham qilasiz. Taslim boʻlmang!",
+          "tg": "Хавотир нашавед. Шумо ҳам моҳиред, ҳам кӯшиш мекунед. Таслим нашавед!"
+        },
+        "note": {
+          "ru": "-잖아요 — «ведь же» (урок 46)",
+          "en": "-잖아요 = “you know” (lesson 46)",
+          "zh": "-잖아요＝“不是……嘛”（第46课）",
+          "uz": "axir",
+          "tg": "охир"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "고마워요. 합격하면 제가 한턱낼게요!",
+        "rom": "Gomawoyo. Hapgyeokamyeon jega hanteongnaelgeyo!",
+        "tr": {
+          "ru": "Спасибо. Если возьмут — я угощаю!",
+          "en": "Thanks. If I get it, it’s my treat!",
+          "zh": "谢谢。要是通过了我请客！",
+          "uz": "Rahmat. Oʻtsam, men mehmon qilaman!",
+          "tg": "Ташаккур. Агар гузарам, ман зиёфат медиҳам!"
+        },
+        "note": {
+          "ru": "한턱내다 — угощать (по случаю)",
+          "en": "한턱내다 = to treat everyone",
+          "zh": "한턱내다＝请客",
+          "uz": "mehmon qilmoq",
+          "tg": "зиёфат додан"
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "꿈은 이루어진다!",
+    "fact": {
+      "ru": "Слова «꿈은 이루어진다» («мечты сбываются») стали девизом Кореи на чемпионате мира по футболу 2002 года, когда сборная неожиданно дошла до полуфинала. Их до сих пор пишут на плакатах и в поздравлениях. А на выпускных и собеседованиях корейцы часто желают друг другу 꽃길만 걷자 — «пусть ваш путь будет только по цветам».",
+      "en": "The phrase “꿈은 이루어진다” (“dreams come true”) became Korea’s motto at the 2002 World Cup, when the national team unexpectedly reached the semi-finals. You still see it on banners and in greetings. And at graduations and before interviews Koreans often wish each other 꽃길만 걷자 — “may you walk only on a path of flowers”.",
+      "zh": "“꿈은 이루어진다”（梦想会实现）是2002年世界杯时韩国的口号，那年韩国队出人意料地打进了半决赛。至今还常出现在横幅和祝福里。毕业或面试前，韩国人常互相祝福 꽃길만 걷자 ——“愿你只走开满鲜花的路”。",
+      "uz": "«꿈은 이루어진다» («orzular amalga oshadi») — 2002-yilgi jahon chempionatida Koreya shiori boʻlgan, terma jamoa yarim finalga chiqqan. Bitiruv va suhbat oldidan koreyslar 꽃길만 걷자 — «faqat gulli yoʻldan yuring» deb tilashadi.",
+      "tg": "«꿈은 이루어진다» («орзуҳо амалӣ мешаванд») — шиори Корея дар чемпионати ҷаҳонии футболи 2002, вақте даста то нимфинал расид. Пеш аз хатм ва мусоҳиба кореягиҳо 꽃길만 걷자 — «фақат дар роҳи гулҳо қадам занед» мегӯянд."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своей мечте. Шаблоны: 제 꿈은 {action}-는 거예요 — 제 꿈은 세계 여행을 하는 거예요, моя мечта — путешествовать по миру; {job}이/가 되고 싶어요 — 통역사가 되고 싶어요, хочу стать переводчиком; {action}-(으)면 좋겠어요 — 한국에서 일하면 좋겠어요, хорошо бы работать в Корее; {action}-게 됐어요 — 한국어를 배우게 됐어요, так я стал учить корейский.",
+      "en": "Talk about your dream. Patterns: 제 꿈은 {action}-는 거예요 — 제 꿈은 세계 여행을 하는 거예요, my dream is to travel the world; {job}이/가 되고 싶어요 — 통역사가 되고 싶어요, I want to be an interpreter; {action}-(으)면 좋겠어요 — 한국에서 일하면 좋겠어요, I hope to work in Korea; {action}-게 됐어요 — 한국어를 배우게 됐어요, that’s how I came to learn Korean.",
+      "zh": "说说你的梦想。句型：제 꿈은 {action}-는 거예요 —— 제 꿈은 세계 여행을 하는 거예요，我的梦想是环游世界；{job}이/가 되고 싶어요 —— 통역사가 되고 싶어요，我想当口译员；{action}-(으)면 좋겠어요 —— 한국에서 일하면 좋겠어요，希望能在韩国工作；{action}-게 됐어요 —— 한국어를 배우게 됐어요，就这样开始学韩语了。",
+      "uz": "Orzuingiz haqida gapiring: 제 꿈은 {action}-는 거예요; {job}이/가 되고 싶어요; {action}-(으)면 좋겠어요.",
+      "tg": "Дар бораи орзуятон гӯед: 제 꿈은 {action}-는 거예요; {job}이/가 되고 싶어요; {action}-(으)면 좋겠어요."
+    },
+    "summary": [
+      {
+        "ru": "-(으)면 좋겠어요 — хорошо бы, хочу, чтобы",
+        "en": "-(으)면 좋겠어요 — I hope, I wish",
+        "zh": "-(으)면 좋겠어요 —— 要是……就好了",
+        "uz": "-(으)면 좋겠어요",
+        "tg": "-(으)면 좋겠어요"
+      },
+      {
+        "ru": "N이/가 되다 — стать; 제 꿈은 V-는 거예요",
+        "en": "N이/가 되다 — to become; 제 꿈은 V-는 거예요",
+        "zh": "N이/가 되다 —— 成为；제 꿈은 V-는 거예요",
+        "uz": "N이/가 되다",
+        "tg": "N이/가 되다"
+      },
+      {
+        "ru": "-게 되다 — так получилось, что…",
+        "en": "-게 되다 — to end up, come to",
+        "zh": "-게 되다 —— 结果，变得",
+        "uz": "-게 되다",
+        "tg": "-게 되다"
+      },
+      {
+        "ru": "-고 싶어 해요 — он хочет; -고 싶었어요 — хотел",
+        "en": "-고 싶어 해요 — he wants; -고 싶었어요 — wanted",
+        "zh": "-고 싶어 해요 —— 他想；-고 싶었어요 —— 曾经想",
+        "uz": "-고 싶어 해요",
+        "tg": "-고 싶어 해요"
+      }
+    ]
+  }
+}

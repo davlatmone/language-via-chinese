@@ -1,0 +1,1241 @@
+{
+  "id": "lesson-46",
+  "slug": "lesson-46",
+  "number": 46,
+  "status": "ready",
+  "track": "learn",
+  "hz": "고향",
+  "title": {
+    "ru": "Урок 46. Мой родной город",
+    "en": "Lesson 46. My hometown",
+    "zh": "第46课 · 我的家乡",
+    "uz": "46-dars. Mening ona shahrim",
+    "tg": "Дарси 46. Зодгоҳи ман"
+  },
+  "subtitle": {
+    "ru": "Рассказать о родном городе и сравнить его с другим: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요. 20 слов, 4 темы грамматики, текст и диалог.",
+    "en": "Describe your hometown and compare it with another place: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요. 20 words, 4 grammar points, a text and a dialogue.",
+    "zh": "介绍家乡，和别的城市比较：-(으)ㄴ/는데、-는 편이에요、-잖아요、N(으)로 유명해요。20个单词、4个语法、课文和对话。",
+    "uz": "Ona shahar haqida: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요. 20 soʻz, 4 grammatika, matn va dialog.",
+    "tg": "Дар бораи зодгоҳ: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요. 20 калима, 4 грамматика, матн ва муколама."
+  },
+  "blocks": [
+    {
+      "id": "warm",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "words",
+      "minutes": 10,
+      "optional": false
+    },
+    {
+      "id": "gram",
+      "minutes": 30,
+      "optional": true
+    },
+    {
+      "id": "text",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "rep",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "rest",
+      "minutes": 5,
+      "optional": false
+    },
+    {
+      "id": "dlg",
+      "minutes": 15,
+      "optional": false
+    },
+    {
+      "id": "wrap",
+      "minutes": 5,
+      "optional": false
+    }
+  ],
+  "blockTitles": {
+    "warm": {
+      "ru": "Повторение урока 45",
+      "en": "Review of lesson 45",
+      "zh": "复习第45课",
+      "uz": "45-darsni takrorlash",
+      "tg": "Такрори дарси 45"
+    },
+    "gram": {
+      "ru": "Грамматика: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요",
+      "en": "Grammar: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요",
+      "zh": "语法：-(으)ㄴ/는데、-는 편이에요、-잖아요、N(으)로 유명해요",
+      "uz": "Grammatika: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요",
+      "tg": "Грамматика: -(으)ㄴ/는데, -는 편이에요, -잖아요, N(으)로 유명해요"
+    }
+  },
+  "blockIntro": {
+    "warm": {
+      "ru": "Вспомним советы: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요.",
+      "en": "Recall advice: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?, -지 않아도 돼요.",
+      "zh": "复习建议：-는 게 좋겠어요、-아/어 보세요、-(으)면 어때요?、-지 않아도 돼요。",
+      "uz": "Maslahatlarni eslang: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?",
+      "tg": "Маслиҳатҳоро ёд кунед: -는 게 좋겠어요, -아/어 보세요, -(으)면 어때요?"
+    },
+    "words": {
+      "ru": "20 слов о городе и крае: «столица», «деревня», «природа», «климат», «сухой», «влажный», «диалект», «местный продукт», «гордиться».",
+      "en": "20 words about a city and region: “capital”, “countryside”, “nature”, “climate”, “dry”, “humid”, “dialect”, “local speciality”, “to be proud of”.",
+      "zh": "20个关于城市和地方的词：“首都”“乡下”“自然”“气候”“干燥”“潮湿”“方言”“特产”“炫耀，自豪”。",
+      "uz": "Shahar va oʻlka haqida 20 soʻz: «poytaxt», «qishloq», «tabiat», «iqlim», «sheva».",
+      "tg": "20 калима дар бораи шаҳр ва диёр: «пойтахт», «деҳа», «табиат», «иқлим», «лаҳҷа»."
+    },
+    "gram": {
+      "ru": "Описываем и сравниваем: «Пекин — столица, и людей там много», «зимой довольно сухо», «у вас же есть море», «Пусан славится морем».",
+      "en": "Describing and comparing: “Beijing is the capital, so it’s crowded”, “winters are fairly dry”, “you’ve got the sea, after all”, “Busan is famous for its sea”.",
+      "zh": "描述和比较：“北京是首都，人很多”“冬天比较干燥”“你们不是有大海嘛”“釜山以大海闻名”。",
+      "uz": "Tasvirlash: «Pekin poytaxt, odam koʻp», «qishi ancha quruq», «Pusan dengizi bilan mashhur».",
+      "tg": "Тасвир: «Пекин пойтахт аст, одам зиёд», «зимистон хушктар», «Пусан бо баҳраш машҳур»."
+    },
+    "text": {
+      "ru": "Ли Вэй выступает в 어학당 с рассказом о родном Пекине. Найдите все -(으)ㄴ/는데 и -는 편이에요.",
+      "en": "Li Wei gives a talk at his language school about his hometown, Beijing. Find every -(으)ㄴ/는데 and -는 편이에요.",
+      "zh": "李伟在语学堂做发表，介绍家乡北京。找出所有的 -(으)ㄴ/는데 和 -는 편이에요。",
+      "uz": "Li Vey til maktabida Pekin haqida chiqish qiladi.",
+      "tg": "Ли Вей дар мактаби забон дар бораи Пекин баромад мекунад."
+    },
+    "rep": {
+      "ru": "Быстрая проверка без подсказок: напишите слово хангылем и пройдите короткий тест.",
+      "en": "A quick check without hints: write words in Hangul and take a short quiz.",
+      "zh": "不看提示，快速检测：用韩文写单词，再做一个小测验。",
+      "uz": "Yordamsiz tezkor tekshiruv: soʻzni hangulda yozing va qisqa testdan oʻting.",
+      "tg": "Санҷиши зуд бе ёрӣ: калимаро бо хангул нависед ва тести кӯтоҳро гузаред."
+    },
+    "rest": {
+      "ru": "Пять минут отдыха — часть урока. Встаньте, посмотрите вдаль, выпейте воды.",
+      "en": "Five minutes of rest are part of the lesson. Stand up, look into the distance, drink some water.",
+      "zh": "五分钟休息也是课程的一部分。站起来，望望远处，喝点水。",
+      "uz": "Besh daqiqa dam olish ham darsning bir qismi. Turing, uzoqqa qarang, suv iching.",
+      "tg": "Панҷ дақиқа истироҳат қисми дарс аст. Бархезед, ба дур нигоҳ кунед, об нӯшед."
+    },
+    "dlg": {
+      "ru": "После выступления Ли Вэя друзья спорят, чей город лучше — Пекин или Пусан. Сначала послушайте, потом выберите роль.",
+      "en": "After Li Wei’s talk, the friends argue about whose city is better — Beijing or Busan. Listen first, then pick a role.",
+      "zh": "李伟发表之后，两个朋友争论谁的家乡更好——北京还是釜山。先听，再选一个角色。",
+      "uz": "Chiqishdan keyin doʻstlar Pekin yoki Pusan yaxshiroq deb bahslashadi.",
+      "tg": "Пас аз баромад дӯстон баҳс мекунанд: Пекин беҳтар ё Пусан."
+    },
+    "wrap": {
+      "ru": "Запишите главное своими словами. Повторение через 1, 3, 7, 14 и 30 дней закрепит урок надолго.",
+      "en": "Write down the key points in your own words. Reviewing after 1, 3, 7, 14 and 30 days will make the lesson stick.",
+      "zh": "用自己的话记下重点。在第1、3、7、14、30天复习，记得更牢。",
+      "uz": "Asosiy fikrlarni oʻz soʻzlaringiz bilan yozing. 1, 3, 7, 14 va 30 kundan keyin takrorlash darsni mustahkamlaydi.",
+      "tg": "Нуктаҳои асосиро бо суханони худ нависед. Пас аз 1, 3, 7, 14 ва 30 рӯз такрор кардан дарсро мустаҳкам мекунад."
+    }
+  },
+  "review": [
+    {
+      "prompt": {
+        "ru": "«Сегодня вам лучше отдохнуть дома.»",
+        "en": "“You’d better rest at home today.”",
+        "zh": "“今天你最好在家休息。”",
+        "uz": "«Bugun uyda dam olganingiz maʼqul.»",
+        "tg": "«Имрӯз беҳтар аст дар хона истироҳат кунед.»"
+      },
+      "options": [
+        "오늘은 집에서 쉬면 좋은 게요.",
+        "오늘은 집에서 쉰 게 좋겠어요.",
+        "오늘은 집에서 쉬는 게 좋겠어요."
+      ],
+      "answer": "오늘은 집에서 쉬는 게 좋겠어요.",
+      "why": {
+        "ru": "совет → -는 게 좋겠어요",
+        "en": "advice → -는 게 좋겠어요",
+        "zh": "建议 → -는 게 좋겠어요",
+        "uz": "→ 쉬는 게",
+        "tg": "→ 쉬는 게"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Попробуйте этот чай.»",
+        "en": "“Try this tea.”",
+        "zh": "“试试这个茶。”",
+        "uz": "«Bu choyni ichib koʻring.»",
+        "tg": "«Ин чойро нӯшида бинед.»"
+      },
+      "options": [
+        "이 차를 마셔 보세요.",
+        "이 차를 마셔 봐세요.",
+        "이 차를 마시 보세요."
+      ],
+      "answer": "이 차를 마셔 보세요.",
+      "why": {
+        "ru": "попробуйте → -아/어 보세요",
+        "en": "try → -아/어 보세요",
+        "zh": "试试 → -아/어 보세요",
+        "uz": "→ 마셔 보세요",
+        "tg": "→ 마셔 보세요"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Может, погуляем вечером?»",
+        "en": "“How about a walk this evening?”",
+        "zh": "“晚上散散步怎么样？”",
+        "uz": "«Kechqurun sayr qilsak-chi?»",
+        "tg": "«Бегоҳ сайр кунем чӣ?»"
+      },
+      "options": [
+        "저녁에 산책하면 어때요?",
+        "저녁에 산책하는 어때요?",
+        "저녁에 산책하고 어때요?"
+      ],
+      "answer": "저녁에 산책하면 어때요?",
+      "why": {
+        "ru": "предложение → -(으)면 어때요?",
+        "en": "suggestion → -(으)면 어때요?",
+        "zh": "建议 → -(으)면 어때요?",
+        "uz": "→ 산책하면",
+        "tg": "→ 산책하면"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«Можно не волноваться.»",
+        "en": "“There’s no need to worry.”",
+        "zh": "“不用担心。”",
+        "uz": "«Xavotir olmasangiz ham boʻladi.»",
+        "tg": "«Хавотир нашавед ҳам мешавад.»"
+      },
+      "options": [
+        "걱정하지 말아도 돼요.",
+        "걱정하지 않아도 돼요.",
+        "걱정하지 않아야 돼요."
+      ],
+      "answer": "걱정하지 않아도 돼요.",
+      "why": {
+        "ru": "не обязательно → -지 않아도 돼요",
+        "en": "don’t have to → -지 않아도 돼요",
+        "zh": "不必 → -지 않아도 돼요",
+        "uz": "→ 않아도",
+        "tg": "→ 않아도"
+      }
+    },
+    {
+      "prompt": {
+        "ru": "«У меня накопился стресс.»",
+        "en": "“My stress has built up.”",
+        "zh": "“我压力积累了很多。”",
+        "uz": "«Stressim toʻplandi.»",
+        "tg": "«Стрессам ҷамъ шуд.»"
+      },
+      "options": [
+        "스트레스가 쌓았어요.",
+        "스트레스를 쌓였어요.",
+        "스트레스가 쌓였어요."
+      ],
+      "answer": "스트레스가 쌓였어요.",
+      "why": {
+        "ru": "накапливаться → 이/가 쌓이다",
+        "en": "build up → 이/가 쌓이다",
+        "zh": "积累 → 이/가 쌓이다",
+        "uz": "→ 쌓였어요",
+        "tg": "→ 쌓였어요"
+      }
+    }
+  ],
+  "soundRules": [],
+  "soundQuiz": [],
+  "words": [
+    {
+      "ko": "수도",
+      "rom": "sudo",
+      "meaning": {
+        "ru": "столица",
+        "en": "capital city",
+        "zh": "首都",
+        "uz": "poytaxt",
+        "tg": "пойтахт"
+      }
+    },
+    {
+      "ko": "시골",
+      "rom": "sigol",
+      "meaning": {
+        "ru": "деревня, провинция",
+        "en": "the countryside",
+        "zh": "乡下，农村",
+        "uz": "qishloq",
+        "tg": "деҳа"
+      }
+    },
+    {
+      "ko": "자연",
+      "rom": "jayeon",
+      "meaning": {
+        "ru": "природа",
+        "en": "nature",
+        "zh": "自然",
+        "uz": "tabiat",
+        "tg": "табиат"
+      }
+    },
+    {
+      "ko": "명소",
+      "rom": "myeongso",
+      "meaning": {
+        "ru": "известное место, достопримечательность",
+        "en": "famous spot, attraction",
+        "zh": "名胜",
+        "uz": "mashhur joy",
+        "tg": "ҷои машҳур"
+      }
+    },
+    {
+      "ko": "기후",
+      "rom": "gihu",
+      "meaning": {
+        "ru": "климат",
+        "en": "climate",
+        "zh": "气候",
+        "uz": "iqlim",
+        "tg": "иқлим"
+      }
+    },
+    {
+      "ko": "사계절",
+      "rom": "sagyejeol",
+      "meaning": {
+        "ru": "четыре времени года",
+        "en": "the four seasons",
+        "zh": "四季",
+        "uz": "toʻrt fasl",
+        "tg": "чор фасл"
+      }
+    },
+    {
+      "ko": "건조하다",
+      "rom": "geonjohada",
+      "meaning": {
+        "ru": "сухой",
+        "en": "dry",
+        "zh": "干燥",
+        "uz": "quruq",
+        "tg": "хушк"
+      }
+    },
+    {
+      "ko": "습하다",
+      "rom": "seuphada",
+      "meaning": {
+        "ru": "влажный",
+        "en": "humid",
+        "zh": "潮湿",
+        "uz": "nam",
+        "tg": "намнок"
+      }
+    },
+    {
+      "ko": "공기",
+      "rom": "gonggi",
+      "meaning": {
+        "ru": "воздух",
+        "en": "air",
+        "zh": "空气",
+        "uz": "havo",
+        "tg": "ҳаво"
+      },
+      "note": {
+        "ru": "공기가 맑아요 — воздух чистый",
+        "en": "공기가 맑아요 = the air is clean",
+        "zh": "공기가 맑아요＝空气清新",
+        "uz": "havo toza",
+        "tg": "ҳаво соф"
+      }
+    },
+    {
+      "ko": "현대적",
+      "rom": "hyeondaejeok",
+      "meaning": {
+        "ru": "современный",
+        "en": "modern",
+        "zh": "现代的",
+        "uz": "zamonaviy",
+        "tg": "муосир"
+      },
+      "note": {
+        "ru": "현대적인 건물 — современное здание",
+        "en": "현대적인 건물 = a modern building",
+        "zh": "현대적인 건물＝现代化的建筑",
+        "uz": "zamonaviy bino",
+        "tg": "бинои муосир"
+      }
+    },
+    {
+      "ko": "특산물",
+      "rom": "teuksanmul",
+      "meaning": {
+        "ru": "местный продукт, специалитет",
+        "en": "local speciality",
+        "zh": "特产",
+        "uz": "mahalliy mahsulot",
+        "tg": "маҳсулоти маҳаллӣ"
+      }
+    },
+    {
+      "ko": "사투리",
+      "rom": "saturi",
+      "meaning": {
+        "ru": "диалект",
+        "en": "dialect",
+        "zh": "方言",
+        "uz": "sheva",
+        "tg": "лаҳҷа"
+      },
+      "note": {
+        "ru": "부산 사투리 — пусанский диалект",
+        "en": "부산 사투리 = Busan dialect",
+        "zh": "부산 사투리＝釜山方言",
+        "uz": "Pusan shevasi",
+        "tg": "лаҳҷаи Пусан"
+      }
+    },
+    {
+      "ko": "복잡하다",
+      "rom": "bokjaphada",
+      "meaning": {
+        "ru": "сложный; людный, суматошный",
+        "en": "complicated; crowded, hectic",
+        "zh": "复杂；拥挤",
+        "uz": "murakkab; gavjum",
+        "tg": "мураккаб; серодам"
+      },
+      "note": {
+        "ru": "길이 복잡해요 — улицы запутанные, людно",
+        "en": "길이 복잡해요 = the streets are busy",
+        "zh": "길이 복잡해요＝路很乱，人多",
+        "uz": "koʻcha gavjum",
+        "tg": "кӯча серодам"
+      }
+    },
+    {
+      "ko": "바닷가",
+      "rom": "badatga",
+      "meaning": {
+        "ru": "берег моря",
+        "en": "the seaside",
+        "zh": "海边",
+        "uz": "dengiz boʻyi",
+        "tg": "соҳили баҳр"
+      }
+    },
+    {
+      "ko": "중심",
+      "rom": "jungsim",
+      "meaning": {
+        "ru": "центр",
+        "en": "centre",
+        "zh": "中心",
+        "uz": "markaz",
+        "tg": "марказ"
+      },
+      "note": {
+        "ru": "도시 중심 — центр города",
+        "en": "도시 중심 = city centre",
+        "zh": "도시 중심＝市中心",
+        "uz": "shahar markazi",
+        "tg": "маркази шаҳр"
+      }
+    },
+    {
+      "ko": "북쪽",
+      "rom": "bukjjok",
+      "meaning": {
+        "ru": "север",
+        "en": "the north",
+        "zh": "北边",
+        "uz": "shimol",
+        "tg": "шимол"
+      },
+      "note": {
+        "ru": "남쪽 — юг",
+        "en": "남쪽 = the south",
+        "zh": "남쪽＝南边",
+        "uz": "janub",
+        "tg": "ҷануб"
+      }
+    },
+    {
+      "ko": "오래되다",
+      "rom": "oraedoeda",
+      "meaning": {
+        "ru": "старый, давний",
+        "en": "to be old, long-standing",
+        "zh": "老，久",
+        "uz": "eski",
+        "tg": "кӯҳна"
+      },
+      "note": {
+        "ru": "오래된 건물 — старое здание",
+        "en": "오래된 건물 = an old building",
+        "zh": "오래된 건물＝老建筑",
+        "uz": "eski bino",
+        "tg": "бинои кӯҳна"
+      }
+    },
+    {
+      "ko": "자랑하다",
+      "rom": "jaranghada",
+      "meaning": {
+        "ru": "гордиться, хвастаться",
+        "en": "to show off, be proud of",
+        "zh": "炫耀，自豪",
+        "uz": "maqtanmoq",
+        "tg": "фахр кардан"
+      },
+      "note": {
+        "ru": "자랑 — гордость",
+        "en": "자랑 = pride",
+        "zh": "자랑＝骄傲",
+        "uz": "gʻurur",
+        "tg": "ифтихор"
+      }
+    },
+    {
+      "ko": "유적",
+      "rom": "yujeok",
+      "meaning": {
+        "ru": "исторический памятник",
+        "en": "historic site",
+        "zh": "遗迹",
+        "uz": "tarixiy yodgorlik",
+        "tg": "ёдгории таърихӣ"
+      }
+    },
+    {
+      "ko": "살기 좋다",
+      "rom": "salgi jota",
+      "meaning": {
+        "ru": "удобный для жизни",
+        "en": "a good place to live",
+        "zh": "适合居住",
+        "uz": "yashashga qulay",
+        "tg": "барои зиндагӣ хуб"
+      },
+      "note": {
+        "ru": "살기 좋은 도시 — город, где хорошо жить",
+        "en": "살기 좋은 도시 = a good city to live in",
+        "zh": "살기 좋은 도시＝宜居城市",
+        "uz": "yashashga qulay shahar",
+        "tg": "шаҳри барои зиндагӣ хуб"
+      }
+    }
+  ],
+  "grammar": {
+    "sections": [
+      {
+        "title": {
+          "ru": "1. -(으)ㄴ/는데 — фон и контраст",
+          "en": "1. -(으)ㄴ/는데 — background and contrast",
+          "zh": "1. -(으)ㄴ/는데 —— 背景和对比",
+          "uz": "1. -(으)ㄴ/는데 — fon va qarama-qarshilik",
+          "tg": "1. -(으)ㄴ/는데 — замина ва муқоиса"
+        },
+        "body": {
+          "ru": "-았/었는데 «а, но» вы знаете (урок 35). В настоящем окончание зависит от слова: глагол -는데 (비가 오는데), прилагательное -(으)ㄴ데 (추운데, 큰데), существительное 인데 (수도인데). Значений два. Фон — «вот что, а дальше главное»: 베이징은 중국의 수도인데 인구가 2천만 명이 넘어요 — Пекин — столица Китая, и там больше 20 миллионов человек. Контраст — «а вот»: 여름은 더운데 겨울은 정말 추워요 — летом жарко, а зимой очень холодно.",
+          "en": "You know -았/었는데 “but, and” (lesson 35). In the present the ending depends on the word: verb -는데 (비가 오는데), adjective -(으)ㄴ데 (추운데, 큰데), noun 인데 (수도인데). There are two meanings. Background — “here’s the setup, now the main point”: 베이징은 중국의 수도인데 인구가 2천만 명이 넘어요 = Beijing is China’s capital, with over 20 million people. Contrast — “whereas”: 여름은 더운데 겨울은 정말 추워요 = summers are hot, but winters are really cold.",
+          "zh": "-았/었는데 你学过（第35课）。现在时的词尾要看词性：动词 -는데（비가 오는데），形容词 -(으)ㄴ데（추운데、큰데），名词 인데（수도인데）。有两个意思。背景——“先交代情况，再说重点”：베이징은 중국의 수도인데 인구가 2천만 명이 넘어요＝北京是中国的首都，人口超过两千万。对比——“而”：여름은 더운데 겨울은 정말 추워요＝夏天热，冬天却特别冷。",
+          "uz": "Feʼl -는데, sifat -(으)ㄴ데, ot 인데. Fon: 수도인데 인구가 많아요. Qarama-qarshilik: 여름은 더운데 겨울은 추워요.",
+          "tg": "Феъл -는데, сифат -(으)ㄴ데, исм 인데. Замина: 수도인데 인구가 많아요. Муқоиса: 여름은 더운데 겨울은 추워요."
+        },
+        "rules": [
+          "R1"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "2. -는 편이에요 — скорее, довольно",
+          "en": "2. -는 편이에요 — rather, fairly",
+          "zh": "2. -는 편이에요 —— 比较……，算是……",
+          "uz": "2. -는 편이에요 — ancha, koʻproq",
+          "tg": "2. -는 편이에요 — бештар, нисбатан"
+        },
+        "body": {
+          "ru": "편 — «сторона». -는 편이에요 смягчает оценку: «скорее такой, чем другой». После прилагательного — -(으)ㄴ 편이에요: 베이징은 겨울에 건조한 편이에요 — в Пекине зимой довольно сухо; 부산 사람들은 목소리가 큰 편이에요. После глагола — -는 편이에요: 저는 잘 먹는 편이에요 — я скорее много ем. Часто с наречием: 많이, 잘, 일찍 자는 편이에요.",
+          "en": "편 means “side”. -는 편이에요 softens a judgement: “more this than that”. After adjectives: -(으)ㄴ 편이에요: 베이징은 겨울에 건조한 편이에요 = Beijing is fairly dry in winter; 부산 사람들은 목소리가 큰 편이에요. After verbs: -는 편이에요: 저는 잘 먹는 편이에요 = I’m a pretty good eater. Often with an adverb: 많이, 잘, 일찍 자는 편이에요.",
+          "zh": "편 是“方面”。-는 편이에요 让评价更委婉：“算是……的”。形容词后用 -(으)ㄴ 편이에요：베이징은 겨울에 건조한 편이에요＝北京冬天比较干燥；부산 사람들은 목소리가 큰 편이에요。动词后用 -는 편이에요：저는 잘 먹는 편이에요＝我算是能吃的。常和副词一起：많이、잘、일찍 자는 편이에요。",
+          "uz": "Sifat: -(으)ㄴ 편이에요 (건조한 편이에요). Feʼl: -는 편이에요 (잘 먹는 편이에요).",
+          "tg": "Сифат: -(으)ㄴ 편이에요 (건조한 편이에요). Феъл: -는 편이에요 (잘 먹는 편이에요)."
+        },
+        "rules": [
+          "R2"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "3. -잖아요 — ведь же, сами знаете",
+          "en": "3. -잖아요 — you know, after all",
+          "zh": "3. -잖아요 —— 不是……嘛",
+          "uz": "3. -잖아요 — axir",
+          "tg": "3. -잖아요 — охир"
+        },
+        "body": {
+          "ru": "-잖아요 напоминает собеседнику то, что он и так знает: «ведь же». 부산은 바다가 있잖아요 — у Пусана же есть море; 어제 말했잖아요! — я же вчера говорил! Основа + 잖아요 для любого слова: 춥잖아요, 가잖아요, 학생이잖아요; в прошлом — -았/었잖아요. Звучит разговорно и по-дружески; с начальником — осторожно: может прозвучать как упрёк.",
+          "en": "-잖아요 reminds the listener of something they already know: “you know, after all”. 부산은 바다가 있잖아요 = Busan’s got the sea, after all; 어제 말했잖아요! = I told you yesterday! Stem + 잖아요 for any word: 춥잖아요, 가잖아요, 학생이잖아요; past: -았/었잖아요. It’s chatty and friendly; careful with your boss — it can sound like a reproach.",
+          "zh": "-잖아요 提醒对方他已经知道的事：“不是……嘛”。부산은 바다가 있잖아요＝釜山不是有大海嘛；어제 말했잖아요!＝我昨天不是说了嘛！词干 + 잖아요，什么词都行：춥잖아요、가잖아요、학생이잖아요；过去：-았/었잖아요。很口语、很亲切；对上司要小心——可能听起来像责备。",
+          "uz": "-잖아요 — «axir»: 바다가 있잖아요, 말했잖아요! Boshliqqa ehtiyot boʻling.",
+          "tg": "-잖아요 — «охир»: 바다가 있잖아요, 말했잖아요! Бо роҳбар эҳтиёт шавед."
+        },
+        "rules": [
+          "R3"
+        ],
+        "compare": []
+      },
+      {
+        "title": {
+          "ru": "4. N(으)로 유명해요 — славится чем-то",
+          "en": "4. N(으)로 유명해요 — famous for",
+          "zh": "4. N(으)로 유명해요 —— 以……闻名",
+          "uz": "4. N(으)로 유명해요 — …bilan mashhur",
+          "tg": "4. N(으)로 유명해요 — бо … машҳур"
+        },
+        "body": {
+          "ru": "«Город славится чем-то» — N은/는 N(으)로 유명해요: 부산은 바다로 유명해요 — Пусан славится морем; 베이징은 오리구이로 유명해요 — Пекин знаменит уткой по-пекински. Другой вариант — N이/가 유명해요: 전주는 비빔밥이 유명해요 — в Чонджу знаменит пибимпап. Перед существительным — 유명한: 유명한 명소.",
+          "en": "“A city is famous for something” — N은/는 N(으)로 유명해요: 부산은 바다로 유명해요 = Busan is famous for its sea; 베이징은 오리구이로 유명해요 = Beijing is famous for roast duck. Another way: N이/가 유명해요: 전주는 비빔밥이 유명해요 = Jeonju is famous for bibimbap. Before a noun: 유명한: 유명한 명소.",
+          "zh": "“某城市以……闻名”——N은/는 N(으)로 유명해요：부산은 바다로 유명해요＝釜山以大海闻名；베이징은 오리구이로 유명해요＝北京以烤鸭闻名。另一种说法：N이/가 유명해요：전주는 비빔밥이 유명해요＝全州的拌饭很有名。名词前用 유명한：유명한 명소。",
+          "uz": "N(으)로 유명해요: 부산은 바다로 유명해요. Yoki: 전주는 비빔밥이 유명해요.",
+          "tg": "N(으)로 유명해요: 부산은 바다로 유명해요. Ё: 전주는 비빔밥이 유명해요."
+        },
+        "rules": [
+          "R4"
+        ],
+        "compare": []
+      }
+    ],
+    "rules": {
+      "R1": [
+        {
+          "form": "V-는데",
+          "examples": "비가 오는데 · 많이 먹는데",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        },
+        {
+          "form": "A-(으)ㄴ데",
+          "examples": "더운데 · 큰데",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        },
+        {
+          "form": "N인데",
+          "examples": "수도인데 · 학생인데",
+          "label": {
+            "ru": "существительное",
+            "en": "noun",
+            "zh": "名词",
+            "uz": "ot",
+            "tg": "исм"
+          }
+        }
+      ],
+      "R2": [
+        {
+          "form": "A-(으)ㄴ 편이에요",
+          "examples": "건조한 편이에요 · 큰 편이에요",
+          "label": {
+            "ru": "прилагательное",
+            "en": "adjective",
+            "zh": "形容词",
+            "uz": "sifat",
+            "tg": "сифат"
+          }
+        },
+        {
+          "form": "V-는 편이에요",
+          "examples": "잘 먹는 편이에요 · 일찍 자는 편이에요",
+          "label": {
+            "ru": "глагол",
+            "en": "verb",
+            "zh": "动词",
+            "uz": "feʼl",
+            "tg": "феъл"
+          }
+        }
+      ],
+      "R3": [
+        {
+          "form": "V/A-잖아요 · N이잖아요",
+          "examples": "바다가 있잖아요 · 학생이잖아요",
+          "label": {
+            "ru": "ведь же",
+            "en": "you know",
+            "zh": "不是……嘛",
+            "uz": "axir",
+            "tg": "охир"
+          }
+        },
+        {
+          "form": "-았/었잖아요",
+          "examples": "어제 말했잖아요",
+          "label": {
+            "ru": "прошлое",
+            "en": "past",
+            "zh": "过去",
+            "uz": "oʻtgan",
+            "tg": "гузашта"
+          }
+        }
+      ],
+      "R4": [
+        {
+          "form": "N은/는 N(으)로 유명해요",
+          "examples": "부산은 바다로 유명해요",
+          "label": {
+            "ru": "славится",
+            "en": "famous for",
+            "zh": "以……闻名",
+            "uz": "mashhur",
+            "tg": "машҳур"
+          }
+        },
+        {
+          "form": "N은/는 N이/가 유명해요",
+          "examples": "전주는 비빔밥이 유명해요",
+          "label": {
+            "ru": "известен (что)",
+            "en": "what’s famous",
+            "zh": "……有名",
+            "uz": "mashhur",
+            "tg": "машҳур"
+          }
+        }
+      ]
+    },
+    "compare": {},
+    "examples": [
+      {
+        "ko": "제 고향은 작은 시골인데 공기가 정말 맑아요.",
+        "rom": "Je gohyangeun jageun sigorinde gonggiga jeongmal malgayo.",
+        "tr": {
+          "ru": "Мой родной край — маленькая деревня, и воздух там очень чистый.",
+          "en": "My hometown is a small village, and the air is really clean.",
+          "zh": "我的家乡是个小村子，空气特别清新。",
+          "uz": "Ona yurtim kichik qishloq, havosi juda toza.",
+          "tg": "Зодгоҳам деҳаи хурд аст, ҳавояш хеле соф."
+        }
+      },
+      {
+        "ko": "서울은 편리한데 너무 복잡해요.",
+        "rom": "Seouleun pyeollihande neomu bokjaphaeyo.",
+        "tr": {
+          "ru": "Сеул удобный, но слишком суматошный.",
+          "en": "Seoul is convenient but too hectic.",
+          "zh": "首尔很方便，可是太拥挤了。",
+          "uz": "Seul qulay, lekin juda gavjum.",
+          "tg": "Сеул қулай, аммо хеле серодам."
+        }
+      },
+      {
+        "ko": "제 고향은 여름에 습한 편이에요.",
+        "rom": "Je gohyangeun yeoreume seuphan pyeonieyo.",
+        "tr": {
+          "ru": "В моём родном городе летом довольно влажно.",
+          "en": "My hometown is fairly humid in summer.",
+          "zh": "我的家乡夏天比较潮湿。",
+          "uz": "Ona shahrim yozda ancha nam.",
+          "tg": "Зодгоҳам тобистон нисбатан намнок."
+        }
+      },
+      {
+        "ko": "저는 아침을 많이 먹는 편이에요.",
+        "rom": "Jeoneun achimeul mani meongneun pyeonieyo.",
+        "tr": {
+          "ru": "Я завтракаю скорее плотно.",
+          "en": "I tend to eat a big breakfast.",
+          "zh": "我早饭算是吃得多的。",
+          "uz": "Men nonushtani koʻproq yeyman.",
+          "tg": "Ман наҳориро бештар мехӯрам."
+        }
+      },
+      {
+        "ko": "우산 가져가세요. 오늘 비 온다고 했잖아요.",
+        "rom": "Usan gajyeogaseyo. Oneul bi ondago haetjanayo.",
+        "tr": {
+          "ru": "Возьмите зонт. Говорили же, что сегодня будет дождь.",
+          "en": "Take an umbrella. They said it would rain today, remember?",
+          "zh": "带上伞吧。不是说今天有雨嘛。",
+          "uz": "Soyabon oling. Bugun yomgʻir yogʻadi deyishdi-ku.",
+          "tg": "Чатр гиред. Охир гуфтанд, ки имрӯз борон меборад."
+        },
+        "note": {
+          "ru": "-다고 했어요 — говорили, что (урок 47)",
+          "en": "-다고 했어요 = they said that (lesson 47)",
+          "zh": "-다고 했어요＝说是……（第47课）",
+          "uz": "deyishdi",
+          "tg": "гуфтанд"
+        }
+      },
+      {
+        "ko": "경주는 오래된 유적으로 유명해요.",
+        "rom": "Gyeongjuneun oraedoen yujeogeuro yumyeonghaeyo.",
+        "tr": {
+          "ru": "Кёнджу славится древними историческими памятниками.",
+          "en": "Gyeongju is famous for its ancient historic sites.",
+          "zh": "庆州以古迹闻名。",
+          "uz": "Kyonju qadimiy yodgorliklari bilan mashhur.",
+          "tg": "Кёнҷу бо ёдгориҳои қадимаш машҳур аст."
+        },
+        "note": {
+          "ru": "경주 — Кёнджу, древняя столица Силла",
+          "en": "경주 = Gyeongju, the old Silla capital",
+          "zh": "경주＝庆州，新罗古都",
+          "uz": "Kyonju",
+          "tg": "Кёнҷу"
+        }
+      }
+    ],
+    "exercise": [
+      {
+        "question": "베이징은 중국의 __ 인구가 아주 많아요.",
+        "options": [
+          "수도인데",
+          "수도는데"
+        ],
+        "answer": "수도인데",
+        "why": {
+          "ru": "существительное → 인데",
+          "en": "noun → 인데",
+          "zh": "名词 → 인데",
+          "uz": "→ 수도인데",
+          "tg": "→ 수도인데"
+        }
+      },
+      {
+        "question": "여름은 __ 겨울은 따뜻해요.",
+        "options": [
+          "시원하는데",
+          "시원한데"
+        ],
+        "answer": "시원한데",
+        "why": {
+          "ru": "прилагательное → -(으)ㄴ데",
+          "en": "adjective → -(으)ㄴ데",
+          "zh": "形容词 → -(으)ㄴ데",
+          "uz": "→ 시원한데",
+          "tg": "→ 시원한데"
+        }
+      },
+      {
+        "question": "지금 비가 __ 우산 있어요?",
+        "options": [
+          "온데",
+          "오는데"
+        ],
+        "answer": "오는데",
+        "why": {
+          "ru": "глагол → -는데",
+          "en": "verb → -는데",
+          "zh": "动词 → -는데",
+          "uz": "→ 오는데",
+          "tg": "→ 오는데"
+        }
+      },
+      {
+        "question": "제 동생은 키가 큰 __.",
+        "options": [
+          "편이에요",
+          "편해요"
+        ],
+        "answer": "편이에요",
+        "why": {
+          "ru": "скорее → -(으)ㄴ 편이에요",
+          "en": "rather → -(으)ㄴ 편이에요",
+          "zh": "比较 → -(으)ㄴ 편이에요",
+          "uz": "→ 큰 편이에요",
+          "tg": "→ 큰 편이에요"
+        }
+      },
+      {
+        "question": "저는 보통 일찍 __ 편이에요.",
+        "options": [
+          "잔",
+          "자는"
+        ],
+        "answer": "자는",
+        "why": {
+          "ru": "глагол → -는 편이에요",
+          "en": "verb → -는 편이에요",
+          "zh": "动词 → -는 편이에요",
+          "uz": "→ 자는",
+          "tg": "→ 자는"
+        }
+      },
+      {
+        "question": "왜 코트를 입었어요? 오늘 __.",
+        "options": [
+          "따뜻하잖아요",
+          "따뜻하자요"
+        ],
+        "answer": "따뜻하잖아요",
+        "why": {
+          "ru": "ведь же → -잖아요",
+          "en": "you know → -잖아요",
+          "zh": "不是……嘛 → -잖아요",
+          "uz": "→ 따뜻하잖아요",
+          "tg": "→ 따뜻하잖아요"
+        }
+      },
+      {
+        "question": "제주도는 바다와 귤__ 유명해요.",
+        "options": [
+          "로",
+          "를"
+        ],
+        "answer": "로",
+        "why": {
+          "ru": "славится → N(으)로 유명해요",
+          "en": "famous for → N(으)로",
+          "zh": "以……闻名 → N(으)로",
+          "uz": "→ 귤로",
+          "tg": "→ 귤로"
+        }
+      },
+      {
+        "question": "부산은 바다__ 유명해요.",
+        "options": [
+          "로",
+          "으로"
+        ],
+        "answer": "로",
+        "why": {
+          "ru": "после гласной → 로",
+          "en": "after a vowel → 로",
+          "zh": "元音后 → 로",
+          "uz": "→ 바다로",
+          "tg": "→ 바다로"
+        }
+      }
+    ]
+  },
+  "text": [
+    {
+      "ko": "안녕하세요? 오늘은 제 고향 베이징을 소개하겠습니다.",
+      "rom": "Annyeonghaseyo? Oneureun je gohyang Beijingeul sogaehagetseumnida.",
+      "tr": {
+        "ru": "Здравствуйте! Сегодня я расскажу о моём родном городе — Пекине.",
+        "en": "Hello! Today I’ll introduce my hometown, Beijing.",
+        "zh": "大家好！今天我来介绍我的家乡北京。",
+        "uz": "Salom! Bugun ona shahrim Pekinni tanishtiraman.",
+        "tg": "Салом! Имрӯз зодгоҳам Пекинро муаррифӣ мекунам."
+      },
+      "note": {
+        "ru": "-겠습니다 — вежливо «я сделаю»",
+        "en": "-겠습니다 = polite “I will”",
+        "zh": "-겠습니다＝郑重的“我要”",
+        "uz": "hurmatli «qilaman»",
+        "tg": "бо эҳтиром «мекунам»"
+      }
+    },
+    {
+      "ko": "베이징은 중국의 수도인데 인구가 2천만 명이 넘어요. 서울보다 훨씬 넓어요.",
+      "rom": "Beijingeun Junggukui sudoinde inguga 2cheonman myeongi neomeoyo. Seoulboda hwolssin neolbeoyo.",
+      "tr": {
+        "ru": "Пекин — столица Китая, и население там больше 20 миллионов. Он намного больше Сеула.",
+        "en": "Beijing is China’s capital, with a population of over 20 million. It’s much bigger than Seoul.",
+        "zh": "北京是中国的首都，人口超过两千万。比首尔大得多。",
+        "uz": "Pekin — Xitoy poytaxti, aholisi 20 milliondan ortiq. Seuldan ancha katta.",
+        "tg": "Пекин пойтахти Чин аст, аҳолиаш зиёда аз 20 миллион. Аз Сеул хеле калонтар."
+      }
+    },
+    {
+      "ko": "사계절이 있는데 봄은 짧고 바람이 많이 부는 편이에요. 겨울은 춥고 건조해요.",
+      "rom": "Sagyejeori inneunde bomeun jjalgo barami mani buneun pyeonieyo. Gyeoureun chupgo geonjohaeyo.",
+      "tr": {
+        "ru": "Там четыре времени года, но весна короткая и довольно ветреная. Зима холодная и сухая.",
+        "en": "There are four seasons, but spring is short and fairly windy. Winter is cold and dry.",
+        "zh": "四季分明，不过春天很短，风比较大。冬天又冷又干。",
+        "uz": "Toʻrt fasl bor, lekin bahor qisqa va ancha shamolli. Qish sovuq va quruq.",
+        "tg": "Чор фасл дорад, аммо баҳор кӯтоҳ ва нисбатан шамолнок. Зимистон хунук ва хушк."
+      },
+      "note": {
+        "ru": "바람이 불다 — дует ветер",
+        "en": "바람이 불다 = the wind blows",
+        "zh": "바람이 불다＝刮风",
+        "uz": "shamol esmoq",
+        "tg": "шамол вазидан"
+      }
+    },
+    {
+      "ko": "베이징은 오래된 유적으로 유명해요. 만리장성하고 고궁이 제일 유명한 명소예요.",
+      "rom": "Beijingeun oraedoen yujeogeuro yumyeonghaeyo. Mallijangseonghago gogungi jeil yumyeonghan myeongsoyeyo.",
+      "tr": {
+        "ru": "Пекин славится древними памятниками. Самые известные места — Великая стена и Запретный город.",
+        "en": "Beijing is famous for its ancient sites. The best-known are the Great Wall and the Forbidden City.",
+        "zh": "北京以古迹闻名。最有名的名胜是长城和故宫。",
+        "uz": "Pekin qadimiy yodgorliklari bilan mashhur. Eng mashhuri — Buyuk Xitoy devori va Taqiqlangan shahar.",
+        "tg": "Пекин бо ёдгориҳои қадим машҳур аст. Машҳуртарин — Девори Бузург ва Шаҳри Мамнӯъ."
+      },
+      "note": {
+        "ru": "만리장성 — Великая Китайская стена; 고궁 — Запретный город",
+        "en": "만리장성 = the Great Wall; 고궁 = the Forbidden City",
+        "zh": "만리장성＝长城；고궁＝故宫",
+        "uz": "Buyuk devor; Taqiqlangan shahar",
+        "tg": "Девори Бузург; Шаҳри Мамнӯъ"
+      }
+    },
+    {
+      "ko": "그런데 오래된 골목 옆에 현대적인 건물도 많아요. 옛날과 지금이 같이 있는 도시예요.",
+      "rom": "Geureonde oraedoen golmok yeope hyeondaejeogin geonmuldo manayo. Yennalgwa jigeumi gachi inneun dosiyeyo.",
+      "tr": {
+        "ru": "А рядом со старыми переулками много современных зданий. Это город, где прошлое и настоящее живут вместе.",
+        "en": "But there are lots of modern buildings next to the old alleys. It’s a city where old and new live side by side.",
+        "zh": "不过老胡同旁边也有很多现代化建筑。是一座古今并存的城市。",
+        "uz": "Eski tor koʻchalar yonida zamonaviy binolar ham koʻp. Oʻtmish va hozir birga yashaydigan shahar.",
+        "tg": "Дар паҳлӯи кӯчаҳои кӯҳна биноҳои муосир ҳам зиёданд. Шаҳре, ки гузашта ва ҳозир якҷоя ҳастанд."
+      },
+      "note": {
+        "ru": "옛날 — старина",
+        "en": "옛날 = the old days",
+        "zh": "옛날＝从前",
+        "uz": "qadim",
+        "tg": "қадим"
+      }
+    },
+    {
+      "ko": "베이징 사람들은 말이 빠르고 목소리가 큰 편이에요. 그래도 아주 친절해요.",
+      "rom": "Beijing saramdeureun mari ppareugo moksoriga keun pyeonieyo. Geuraedo aju chinjeolhaeyo.",
+      "tr": {
+        "ru": "Пекинцы говорят быстро и довольно громко. Но они очень приветливые.",
+        "en": "Beijing people speak fast and fairly loudly. But they’re very kind.",
+        "zh": "北京人说话快，嗓门也比较大。不过都很热情。",
+        "uz": "Pekinliklar tez va baland gapiradi. Lekin juda mehribon.",
+        "tg": "Пекиниҳо тез ва баланд гап мезананд. Аммо хеле меҳрубонанд."
+      }
+    },
+    {
+      "ko": "베이징에 오면 꼭 오리구이를 드셔 보세요. 제가 자랑하는 고향 음식이에요!",
+      "rom": "Beijinge omyeon kkok origuireul deusyeo boseyo. Jega jaranghaneun gohyang eumsigieyo!",
+      "tr": {
+        "ru": "Если приедете в Пекин, обязательно попробуйте утку по-пекински. Это блюдо моего города, которым я горжусь!",
+        "en": "If you come to Beijing, be sure to try roast duck. It’s my hometown’s pride and joy!",
+        "zh": "来北京的话一定要尝尝烤鸭。这是我引以为豪的家乡菜！",
+        "uz": "Pekinga kelsangiz, albatta oʻrdak goʻshtini tatib koʻring. Bu men faxrlanadigan taom!",
+        "tg": "Агар ба Пекин оед, ҳатман мурғобии бирёнро чашед. Ин хӯроки ифтихори зодгоҳам аст!"
+      },
+      "note": {
+        "ru": "드시다 — вежливое «есть»",
+        "en": "드시다 = honorific “eat”",
+        "zh": "드시다＝“吃”的敬语",
+        "uz": "yemoq (hurmat)",
+        "tg": "хӯрдан (эҳтиромӣ)"
+      }
+    }
+  ],
+  "dialogue": {
+    "speakers": {
+      "M": {
+        "ko": "김민준",
+        "name": {
+          "ru": "Минджун",
+          "en": "Minjun",
+          "zh": "民俊",
+          "uz": "Minjun",
+          "tg": "Минҷун"
+        }
+      },
+      "W": {
+        "ko": "리웨이",
+        "name": {
+          "ru": "Ли Вэй",
+          "en": "Li Wei",
+          "zh": "李伟",
+          "uz": "Li Vey",
+          "tg": "Ли Вей"
+        }
+      }
+    },
+    "lines": [
+      {
+        "speaker": "M",
+        "ko": "리웨이 씨, 발표 정말 잘했어요! 베이징에 가 보고 싶어졌어요.",
+        "rom": "Riwei ssi, balpyo jeongmal jalhaesseoyo! Beijinge ga bogo sipeojyeosseoyo.",
+        "tr": {
+          "ru": "Ли Вэй, выступление было отличное! Мне прямо захотелось съездить в Пекин.",
+          "en": "Li Wei, your talk was great! Now I really want to visit Beijing.",
+          "zh": "李伟，你的发表太棒了！我都想去北京看看了。",
+          "uz": "Li Vey, chiqishingiz zoʻr boʻldi! Pekinga borgim kelib qoldi.",
+          "tg": "Ли Вей, баромадатон олӣ буд! Ба Пекин рафтан хостам."
+        },
+        "note": {
+          "ru": "발표 — выступление, доклад",
+          "en": "발표 = presentation",
+          "zh": "발표＝发表，报告",
+          "uz": "chiqish",
+          "tg": "баромад"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "고마워요. 그런데 민준 씨 고향 부산도 좋잖아요. 바다가 있잖아요.",
+        "rom": "Gomawoyo. Geureonde Minjun ssi gohyang Busando jochanayo. Badaga itjanayo.",
+        "tr": {
+          "ru": "Спасибо. Но ваш родной Пусан ведь тоже хороший. Там же море.",
+          "en": "Thanks. But your hometown Busan is lovely too. It’s got the sea, after all.",
+          "zh": "谢谢。不过你的家乡釜山也很好嘛。不是有大海嘛。",
+          "uz": "Rahmat. Lekin sizning Pusaningiz ham yaxshi-ku. Dengiz bor-ku.",
+          "tg": "Ташаккур. Аммо Пусани шумо ҳам хуб-ку. Охир баҳр дорад."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "맞아요. 부산은 바다로 유명한데 산도 많아요. 그리고 겨울에 따뜻한 편이에요.",
+        "rom": "Majayo. Busaneun badaro yumyeonghande sando manayo. Geurigo gyeoure ttatteuthan pyeonieyo.",
+        "tr": {
+          "ru": "Верно. Пусан славится морем, но там и гор много. И зимой там скорее тепло.",
+          "en": "True. Busan’s famous for the sea, but there are lots of hills too. And winters are fairly mild.",
+          "zh": "对。釜山以大海闻名，不过山也很多。而且冬天比较暖和。",
+          "uz": "Toʻgʻri. Pusan dengizi bilan mashhur, togʻlari ham koʻp. Qishi ancha iliq.",
+          "tg": "Дуруст. Пусан бо баҳраш машҳур, аммо кӯҳ ҳам зиёд. Зимистонаш нисбатан гарм."
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "베이징은 겨울에 정말 추운데…. 아, 그런데 부산 사투리는 너무 어려워요.",
+        "rom": "Beijingeun gyeoure jeongmal chuunde…. A, geureonde Busan saturineun neomu eoryeowoyo.",
+        "tr": {
+          "ru": "А в Пекине зимой ужасно холодно…. Ой, зато пусанский диалект такой трудный.",
+          "en": "Beijing is freezing in winter…. Oh, but the Busan dialect is so hard.",
+          "zh": "北京冬天特别冷……。啊，不过釜山方言太难了。",
+          "uz": "Pekinda qish juda sovuq…. Lekin Pusan shevasi juda qiyin.",
+          "tg": "Дар Пекин зимистон хеле хунук…. Аммо лаҳҷаи Пусан хеле душвор."
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "하하, 우리 아버지 말씀을 하나도 못 알아들었잖아요.",
+        "rom": "Haha, uri abeoji malsseumeul hanado mot aradeureotjanayo.",
+        "tr": {
+          "ru": "Ха-ха, вы же моего отца ни слова не поняли.",
+          "en": "Ha ha, you didn’t understand a word my dad said, remember?",
+          "zh": "哈哈，你不是一句都没听懂我爸说的话嘛。",
+          "uz": "Ha-ha, otamning gapini umuman tushunmadingiz-ku.",
+          "tg": "Ҳа-ҳа, охир суханони падарамро тамоман нафаҳмидед."
+        },
+        "note": {
+          "ru": "알아듣다 — понимать на слух (ㄷ: 알아들었어요)",
+          "en": "알아듣다 = to understand (by ear) (ㄷ: 알아들었어요)",
+          "zh": "알아듣다＝听懂（ㄷ：알아들었어요）",
+          "uz": "eshitib tushunmoq",
+          "tg": "шунида фаҳмидан"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "맞아요. 그래도 부산 사람들은 정말 친절한 편이에요. 특히 민준 씨 어머니요!",
+        "rom": "Majayo. Geuraedo Busan saramdeureun jeongmal chinjeolhan pyeonieyo. Teuki Minjun ssi eomeoniyo!",
+        "tr": {
+          "ru": "Точно. Но пусанцы правда скорее добрые. Особенно ваша мама!",
+          "en": "True. But Busan people really are pretty kind. Especially your mum!",
+          "zh": "是啊。不过釜山人真的挺热情的。特别是你妈妈！",
+          "uz": "Toʻgʻri. Lekin pusanliklar juda mehribon. Ayniqsa onangiz!",
+          "tg": "Дуруст. Аммо мардуми Пусан воқеан меҳрубонанд. Махсусан модаратон!"
+        }
+      },
+      {
+        "speaker": "M",
+        "ko": "그럼 다음에는 베이징에 같이 가요. 리웨이 씨가 가이드예요!",
+        "rom": "Geureom daeumeneun Beijinge gachi gayo. Riwei ssiga gaideuyeyo!",
+        "tr": {
+          "ru": "Тогда в следующий раз поедем вместе в Пекин. Вы будете гидом!",
+          "en": "Then next time let’s go to Beijing together. You’ll be the guide!",
+          "zh": "那下次一起去北京吧。你当导游！",
+          "uz": "Unda keyingi safar birga Pekinga boramiz. Gid — siz!",
+          "tg": "Пас дафъаи оянда якҷоя ба Пекин меравем. Гид — шумо!"
+        }
+      },
+      {
+        "speaker": "W",
+        "ko": "좋아요! 대신 오리구이는 민준 씨가 사는 거예요.",
+        "rom": "Joayo! Daesin origuineun Minjun ssiga saneun geoyeyo.",
+        "tr": {
+          "ru": "Договорились! Только утка — за ваш счёт.",
+          "en": "Deal! But the roast duck is on you.",
+          "zh": "好啊！不过烤鸭你请。",
+          "uz": "Mayli! Lekin oʻrdak — sizdan.",
+          "tg": "Хуб! Аммо мурғобӣ аз шумо."
+        }
+      }
+    ]
+  },
+  "rest": {
+    "title": {
+      "ru": "Пока отдыхаете",
+      "en": "While you rest",
+      "zh": "休息时看看",
+      "uz": "Dam olayotganda",
+      "tg": "Ҳангоми истироҳат"
+    },
+    "headline": "우리 고향에 놀러 오세요!",
+    "fact": {
+      "ru": "В Корее у каждого края своё «лицо» и свой 사투리. Пусанский говор звучит резко и певуче (뭐 하노?), а на Чеджу диалект настолько особый, что ЮНЕСКО внесла его в список исчезающих языков. Местными продуктами 특산물 гордятся: мандарины 귤 с Чеджу, курица 닭갈비 из Чхунчхона — на трассах даже есть зоны отдыха с этими блюдами.",
+      "en": "Every region of Korea has its own character and 사투리. Busan speech sounds sharp and sing-song (뭐 하노?), and Jeju’s dialect is so distinct that UNESCO lists it as an endangered language. People are proud of their 특산물: Jeju 귤 tangerines, Chuncheon 닭갈비 chicken — motorway rest stops even sell the local specialities.",
+      "zh": "韩国每个地方都有自己的特色和方言 사투리。釜山话听起来又冲又有起伏（뭐 하노?），济州方言特别到被联合国教科文组织列为濒危语言。各地以特产 특산물 为傲：济州的橘子 귤、春川的辣炒鸡排 닭갈비 —— 高速公路服务区里都能买到当地特产。",
+      "uz": "Koreyaning har bir oʻlkasi oʻz sheva va 특산물iga ega: Chejuda 귤, Chunchxonda 닭갈비. Cheju shevasini YUNESKO yoʻqolayotgan tillar roʻyxatiga kiritgan.",
+      "tg": "Ҳар як вилояти Корея лаҳҷа ва 특산물и худро дорад: дар Ҷеҷу 귤, дар Чунчхон 닭갈비. Лаҳҷаи Ҷеҷуро ЮНЕСКО ба рӯйхати забонҳои нобудшаванда дохил кардааст."
+    }
+  },
+  "wrap": {
+    "prompt": {
+      "ru": "Расскажите о своём родном городе. Шаблоны: 제 고향은 {place}인데 … — 제 고향은 타슈켄트인데 인구가 300만 명쯤이에요; 여름은 …-(으)ㄴ데 겨울은 … — 여름은 더운데 겨울은 따뜻해요; 제 고향 사람들은 …-(으)ㄴ/는 편이에요 — 친절한 편이에요; {place}은/는 N(으)로 유명해요 — 사마르칸트는 유적으로 유명해요.",
+      "en": "Describe your hometown. Patterns: 제 고향은 {place}인데 … — 제 고향은 타슈켄트인데 인구가 300만 명쯤이에요; 여름은 …-(으)ㄴ데 겨울은 … — 여름은 더운데 겨울은 따뜻해요; 제 고향 사람들은 …-(으)ㄴ/는 편이에요 — 친절한 편이에요; {place}은/는 N(으)로 유명해요 — 사마르칸트는 유적으로 유명해요.",
+      "zh": "介绍你的家乡。句型：제 고향은 {place}인데 … —— 제 고향은 타슈켄트인데 인구가 300만 명쯤이에요；여름은 …-(으)ㄴ데 겨울은 … —— 여름은 더운데 겨울은 따뜻해요；제 고향 사람들은 …-(으)ㄴ/는 편이에요 —— 친절한 편이에요；{place}은/는 N(으)로 유명해요 —— 사마르칸트는 유적으로 유명해요。",
+      "uz": "Ona shahringiz haqida: 제 고향은 {place}인데 …; …-(으)ㄴ/는 편이에요; {place}은/는 N(으)로 유명해요.",
+      "tg": "Дар бораи зодгоҳатон: 제 고향은 {place}인데 …; …-(으)ㄴ/는 편이에요; {place}은/는 N(으)로 유명해요."
+    },
+    "summary": [
+      {
+        "ru": "-는데 / -(으)ㄴ데 / 인데 — фон и контраст",
+        "en": "-는데 / -(으)ㄴ데 / 인데 — background and contrast",
+        "zh": "-는데／-(으)ㄴ데／인데 —— 背景和对比",
+        "uz": "-(으)ㄴ/는데",
+        "tg": "-(으)ㄴ/는데"
+      },
+      {
+        "ru": "-(으)ㄴ / -는 편이에요 — скорее, довольно",
+        "en": "-(으)ㄴ / -는 편이에요 — rather, fairly",
+        "zh": "-(으)ㄴ／-는 편이에요 —— 比较",
+        "uz": "-는 편이에요",
+        "tg": "-는 편이에요"
+      },
+      {
+        "ru": "-잖아요 — ведь же",
+        "en": "-잖아요 — you know, after all",
+        "zh": "-잖아요 —— 不是……嘛",
+        "uz": "-잖아요",
+        "tg": "-잖아요"
+      },
+      {
+        "ru": "N(으)로 유명해요 / N이/가 유명해요",
+        "en": "N(으)로 유명해요 / N이/가 유명해요 — famous for",
+        "zh": "N(으)로 유명해요／N이/가 유명해요 —— 以……闻名",
+        "uz": "N(으)로 유명해요",
+        "tg": "N(으)로 유명해요"
+      }
+    ]
+  }
+}
